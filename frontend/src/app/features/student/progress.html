@@ -53,8 +53,9 @@
             <dp-icon name="target" [size]="18" />{{ i18n.t('prog.objectives') }}
           </h2>
           <div class="st-streak">
-            <strong class="st-big dp-num">{{ p.objectives.mastered }}</strong
-            ><span class="dp-muted">/ {{ p.objectives.total }}</span>
+            <strong class="st-big dp-num">{{ p.objectives.mastered }}</strong><span class="dp-muted"
+              >/ {{ p.objectives.total }}</span
+            >
           </div>
           <p class="dp-muted m-0 text-sm">{{ i18n.t('prog.objectives.hint') }}</p>
         </section>
@@ -65,16 +66,19 @@
           </h2>
           <div class="st-stats">
             <div>
-              <strong class="st-big dp-num">{{ p.vocabulary.learned }}</strong
-              ><span>{{ i18n.t('dash.vocab.learned') }}</span>
+              <strong class="st-big dp-num">{{ p.vocabulary.learned }}</strong><span>{{
+                i18n.t('dash.vocab.learned')
+              }}</span>
             </div>
             <div>
-              <strong class="st-big dp-num">{{ p.vocabulary.total }}</strong
-              ><span>{{ i18n.t('dash.vocab.total') }}</span>
+              <strong class="st-big dp-num">{{ p.vocabulary.total }}</strong><span>{{
+                i18n.t('dash.vocab.total')
+              }}</span>
             </div>
             <div>
-              <strong class="st-big dp-num">{{ p.streakDays }}</strong
-              ><span>{{ i18n.t('dash.streak.days') }}</span>
+              <strong class="st-big dp-num">{{ p.streakDays }}</strong><span>{{
+                i18n.t('dash.streak.days')
+              }}</span>
             </div>
           </div>
         </section>
@@ -116,8 +120,9 @@
               @for (s of p.skills; track s.skill) {
                 <li>
                   <div class="flex justify-between text-sm">
-                    <strong>{{ skillLabel(s.skill) }}</strong
-                    ><span class="dp-num dp-muted">{{ s.score | number: '1.0-0' }}</span>
+                    <strong>{{ skillLabel(s.skill) }}</strong><span class="dp-num dp-muted">{{
+                      s.score | number: '1.0-0'
+                    }}</span>
                   </div>
                   <dp-progress-bar
                     [value]="s.score"

@@ -1,0 +1,173 @@
+<div class="dp-container st-page tu-page">
+  <dp-page-state
+    [loading]="boot.loading()"
+    [error]="boot.error()"
+    [hasData]="!!boot.data()"
+    (retry)="boot.reload()"
+  >
+    @if (boot.data()) {
+      <header class="st-head dp-enter">
+        <div>
+          <p class="dp-eyebrow">{{ i18n.t('nav.tutor') }}</p>
+          <h1 class="dp-h1">{{ i18n.t('tutor.title') }}</h1>
+          <p class="st-lede">{{ i18n.t('tutor.lede') }}</p>
+        </div>
+        @if (available() && status(); as s) {
+          <span class="tu-quota dp-num">{{
+            i18n.t('tutor.remaining', { n: s.remainingToday, total: s.dailyMessageLimit })
+          }}</span>
+        }
+      </header>
+
+      @if (!available()) {
+        <div class="tu-banner" role="status">
+          <dp-icon name="info" [size]="20" />
+          <div>
+            <strong>{{ i18n.t('tutor.unavailable.title') }}</strong>
+            <p class="m-0">{{ i18n.t('tutor.unavailable.body') }}</p>
+          </div>
+        </div>
+      }
+
+      <div class="tu-layout" [class.tu-layout--chat]="!!c()">
+        <!-- Conversation list -->
+        <aside class="dp-card tu-list" [attr.aria-label]="i18n.t('tutor.conversations')">
+          <button dpButton [block]="true" icon="plus" (click)="newConversation()">
+            {{ i18n.t('tutor.new') }}
+          </button>
+          @if (conversations().length === 0) {
+            <p class="dp-muted m-0 text-sm">{{ i18n.t('tutor.noConversations') }}</p>
+          } @else {
+            <ul class="tu-convs">
+              @for (conv of conversations(); track conv.id) {
+                <li>
+                  <button
+                    type="button"
+                    class="tu-conv"
+                    [class.is-active]="conv.id === c()"
+                    [attr.aria-current]="conv.id === c() ? 'true' : null"
+                    (click)="open(conv.id)"
+                  >
+                    <span class="tu-conv__title" dir="auto">{{ conv.title }}</span>
+                    <span class="tu-conv__meta">
+                      @if (conv.lessonId) {
+                        <dp-icon name="book-open" [size]="12" />
+                      }
+                      {{ conv.updatedAt | relativeTime }}
+                    </span>
+                  </button>
+                </li>
+              }
+            </ul>
+          }
+        </aside>
+
+        <!-- Chat -->
+        <section
+          class="dp-card tu-chat"
+          [attr.aria-label]="current()?.title ?? i18n.t('tutor.title')"
+        >
+          @if (!c()) {
+            <dp-empty-state
+              [title]="i18n.t('tutor.pick.title')"
+              [message]="i18n.t('tutor.pick.body')"
+            >
+              <span dpEmptyArt class="tu-art"><dp-icon name="bot" [size]="56" /></span>
+            </dp-empty-state>
+          } @else {
+            <div class="tu-chat__head">
+              <button
+                type="button"
+                class="tu-back"
+                (click)="backToList()"
+                [attr.aria-label]="i18n.t('common.back')"
+              >
+                <dp-icon name="arrow-left" [size]="18" />
+              </button>
+              <strong class="tu-chat__title" dir="auto">{{ current()?.title }}</strong>
+              @if (confirmDelete()) {
+                <button dpButton variant="danger" size="sm" (click)="deleteCurrent()">
+                  {{ i18n.t('tutor.confirmDelete') }}
+                </button>
+                <button dpButton variant="ghost" size="sm" (click)="confirmDelete.set(false)">
+                  {{ i18n.t('common.cancel') }}
+                </button>
+              } @else {
+                <button
+                  dpButton
+                  variant="ghost"
+                  size="sm"
+                  icon="trash"
+                  [iconOnly]="true"
+                  (click)="confirmDelete.set(true)"
+                >
+                  {{ i18n.t('tutor.delete') }}
+                </button>
+              }
+            </div>
+
+            <div class="tu-thread" #thread aria-live="polite">
+              @if (loadingMessages()) {
+                <p class="dp-muted text-sm">{{ i18n.t('common.loading') }}</p>
+              } @else if (messages().length === 0 && !pending()) {
+                <div class="tu-hello">
+                  <p class="m-0 font-semibold">{{ i18n.t('tutor.hello') }}</p>
+                  <p class="dp-muted m-0 text-sm">
+                    {{
+                      current()?.lessonId
+                        ? i18n.t('tutor.hello.lesson')
+                        : i18n.t('tutor.hello.free')
+                    }}
+                  </p>
+                </div>
+              }
+              @for (m of messages(); track m.id) {
+                <dp-chat-message
+                  [role]="m.role === 'TUTOR' ? 'teacher' : 'student'"
+                  [text]="m.content"
+                  [lang]="m.role === 'TUTOR' ? tutorLang() : 'fr'"
+                />
+              }
+              @if (pending(); as p) {
+                <dp-chat-message role="student" [text]="p" lang="fr" />
+                <div class="tu-typing" role="status" [attr.aria-label]="i18n.t('tutor.thinking')">
+                  <span></span><span></span><span></span>
+                </div>
+              }
+            </div>
+
+            <form class="tu-composer" (submit)="$event.preventDefault(); send()">
+              <label class="dp-sr-only" for="tu-input">{{ i18n.t('tutor.placeholder') }}</label>
+              <textarea
+                id="tu-input"
+                class="dp-textarea tu-input"
+                rows="2"
+                [attr.maxlength]="maxChars"
+                [value]="draft()"
+                [disabled]="!available() || (status()?.remainingToday ?? 0) === 0"
+                [placeholder]="
+                  available() ? i18n.t('tutor.placeholder') : i18n.t('tutor.unavailable.title')
+                "
+                (input)="draft.set($any($event.target).value)"
+                (keydown)="onKeydown($event)"
+              ></textarea>
+              <div class="tu-composer__foot">
+                <span class="dp-muted text-xs">{{ i18n.t('tutor.hint') }}</span>
+                <button
+                  dpButton
+                  type="submit"
+                  icon="send"
+                  [disabled]="!canSend()"
+                  [loading]="sending()"
+                >
+                  {{ i18n.t('tutor.send') }}
+                </button>
+              </div>
+            </form>
+          }
+        </section>
+      </div>
+      <p class="dp-muted m-0 text-xs">{{ i18n.t('tutor.disclaimer') }}</p>
+    }
+  </dp-page-state>
+</div>

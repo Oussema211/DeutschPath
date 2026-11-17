@@ -126,6 +126,22 @@
                     }
                   </ul>
                 </section>
+                <section class="dp-card st-card" aria-labelledby="ask-title">
+                  <h2 id="ask-title" class="st-card__title">
+                    <dp-icon name="bot" [size]="18" />{{ i18n.t('nav.tutor') }}
+                  </h2>
+                  <p class="m-0 text-sm">{{ i18n.t('lesson.askTutor.body') }}</p>
+                  <button
+                    dpButton
+                    variant="secondary"
+                    size="sm"
+                    icon="message-circle"
+                    [loading]="openingTutor()"
+                    (click)="askTutor()"
+                  >
+                    {{ i18n.t('lesson.askTutor') }}
+                  </button>
+                </section>
                 @if (l.activities; as act) {
                   <section class="dp-card st-card" aria-labelledby="req-title">
                     <h2 id="req-title" class="st-card__title">

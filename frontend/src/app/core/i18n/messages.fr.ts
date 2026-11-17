@@ -347,6 +347,40 @@ export const fr = {
   'profile.appearance': 'Apparence',
   'profile.appearance.hint': 'Enregistré sur cet appareil.',
   'profile.account': 'Compte',
+
+  'common.cancel': 'Annuler',
+  'lesson.askTutor': 'Demander au professeur',
+  'lesson.askTutor.body':
+    'Une question sur cette leçon ? Le professeur IA connaît son contenu et t’explique en derja.',
+  'tutor.title': 'Ton professeur d’allemand',
+  'tutor.lede':
+    'Pose tes questions : il connaît ton niveau, ta leçon en cours et tes erreurs fréquentes.',
+  'tutor.remaining': '{n} / {total} messages aujourd’hui',
+  'tutor.unavailable.title': 'Le professeur IA n’est pas encore activé',
+  'tutor.unavailable.body':
+    'Ce serveur n’a pas de fournisseur d’IA configuré. Les leçons, exercices et révisions fonctionnent normalement.',
+  'tutor.conversations': 'Conversations',
+  'tutor.new': 'Nouvelle conversation',
+  'tutor.noConversations': 'Aucune conversation pour l’instant.',
+  'tutor.pick.title': 'Pose ta première question',
+  'tutor.pick.body': 'Commence une nouvelle conversation, ou ouvre-en une depuis une leçon.',
+  'tutor.delete': 'Supprimer la conversation',
+  'tutor.confirmDelete': 'Supprimer',
+  'tutor.hello': 'Ahla ! Je suis ton professeur d’allemand.',
+  'tutor.hello.lesson':
+    'Pose une question sur la leçon, ou écris une phrase en allemand pour que je la corrige.',
+  'tutor.hello.free':
+    'Pose une question de grammaire ou de vocabulaire, ou écris une phrase à corriger.',
+  'tutor.thinking': 'Le professeur écrit…',
+  'tutor.placeholder': 'Écris ta question…',
+  'tutor.hint': 'Entrée pour envoyer · Maj+Entrée pour une nouvelle ligne',
+  'tutor.send': 'Envoyer',
+  'tutor.quota': 'Tu as atteint ta limite de messages pour aujourd’hui.',
+  'tutor.budget': 'Le professeur IA a atteint sa limite mensuelle. Réessaie plus tard.',
+  'tutor.failed': 'Le professeur n’a pas pu répondre. Ton message est conservé, réessaie.',
+  'tutor.truncated': 'La réponse a été coupée car elle était trop longue.',
+  'tutor.disclaimer':
+    'Le professeur IA peut se tromper. Vérifie les points importants avec ta leçon.',
 } as const;
 
 export type MessageKey = keyof typeof fr;

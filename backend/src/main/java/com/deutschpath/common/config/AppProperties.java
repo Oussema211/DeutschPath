@@ -37,6 +37,8 @@ public record AppProperties(
       String apiKey,
       @NotBlank String model,
       @NotBlank String baseUrl,
+      /* Effort for tutor replies: low | medium | high. Chat does well at low; raise only if measured. */
+      @NotBlank String effort,
       @Min(1) int maxOutputTokens,
       @Min(1) int dailyMessageLimit,
       @Min(1) long dailyTokenLimitPerStudent,

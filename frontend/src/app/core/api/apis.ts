@@ -21,6 +21,10 @@ import type {
   Rating,
   RevisionSession,
   RevisionView,
+  TutorConversation,
+  TutorExchange,
+  TutorMessage,
+  TutorStatus,
   VocabStats,
 } from './models';
 
@@ -168,5 +172,36 @@ export class NotificationApi {
   }
   readAll(): Observable<void> {
     return this.http.post<void>(`${API}/notifications/read-all`, {});
+  }
+}
+
+@Injectable({ providedIn: 'root' })
+export class TutorApi {
+  private readonly http = inject(HttpClient);
+  status(): Observable<TutorStatus> {
+    return this.http.get<TutorStatus>(`${API}/tutor/status`);
+  }
+  conversations(): Observable<TutorConversation[]> {
+    return this.http.get<TutorConversation[]>(`${API}/tutor/conversations`);
+  }
+  create(lessonId?: string | null): Observable<TutorConversation> {
+    return this.http.post<TutorConversation>(
+      `${API}/tutor/conversations`,
+      lessonId ? { lessonId } : {},
+    );
+  }
+  messages(id: string): Observable<TutorMessage[]> {
+    return this.http.get<TutorMessage[]>(
+      `${API}/tutor/conversations/${encodeURIComponent(id)}/messages`,
+    );
+  }
+  send(id: string, content: string): Observable<TutorExchange> {
+    return this.http.post<TutorExchange>(
+      `${API}/tutor/conversations/${encodeURIComponent(id)}/messages`,
+      { content },
+    );
+  }
+  delete(id: string): Observable<void> {
+    return this.http.delete<void>(`${API}/tutor/conversations/${encodeURIComponent(id)}`);
   }
 }

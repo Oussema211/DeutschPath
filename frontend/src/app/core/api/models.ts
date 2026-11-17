@@ -390,3 +390,33 @@ export interface NotificationItem {
   createdAt: string;
   read: boolean;
 }
+
+export interface TutorStatus {
+  available: boolean;
+  model: string | null;
+  dailyMessageLimit: number;
+  messagesUsedToday: number;
+  remainingToday: number;
+}
+
+export interface TutorConversation {
+  id: string;
+  title: string;
+  lessonId: string | null;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface TutorMessage {
+  id: string;
+  role: 'STUDENT' | 'TUTOR';
+  content: string;
+  createdAt: string;
+}
+
+export interface TutorExchange {
+  student: TutorMessage;
+  tutor: TutorMessage;
+  truncated: boolean;
+  remainingToday: number;
+}

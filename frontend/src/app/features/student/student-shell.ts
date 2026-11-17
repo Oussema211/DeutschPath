@@ -12,6 +12,7 @@ export const STUDENT_NAV: NavItem[] = [
   { route: '/app/path', labelKey: 'nav.path', icon: 'map' },
   { route: '/app/revision', labelKey: 'nav.revision', icon: 'rotate-ccw' },
   { route: '/app/progress', labelKey: 'nav.progress', icon: 'bar-chart' },
+  { route: '/app/tutor', labelKey: 'nav.tutor', icon: 'bot' },
 ];
 
 @Component({

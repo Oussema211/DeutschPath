@@ -64,6 +64,11 @@ export const routes: Routes = [
         loadComponent: () => import('./features/student/progress').then((m) => m.ProgressPage),
       },
       {
+        path: 'tutor',
+        title: 'Professeur IA · DeutschPath',
+        loadComponent: () => import('./features/student/tutor').then((m) => m.TutorPage),
+      },
+      {
         path: 'profile',
         title: 'Profil · DeutschPath',
         loadComponent: () => import('./features/student/profile').then((m) => m.ProfilePage),

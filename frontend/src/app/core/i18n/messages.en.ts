@@ -342,4 +342,36 @@ export const en: Messages = {
   'profile.appearance': 'Appearance',
   'profile.appearance.hint': 'Saved on this device.',
   'profile.account': 'Account',
+
+  'common.cancel': 'Cancel',
+  'lesson.askTutor': 'Ask the teacher',
+  'lesson.askTutor.body':
+    'A question about this lesson? The AI teacher knows its content and explains in Derja.',
+  'tutor.title': 'Your German teacher',
+  'tutor.lede':
+    'Ask your questions: it knows your level, your current lesson and your frequent mistakes.',
+  'tutor.remaining': '{n} / {total} messages today',
+  'tutor.unavailable.title': 'The AI teacher is not enabled yet',
+  'tutor.unavailable.body':
+    'No AI provider is configured on this server. Lessons, exercises and revision work normally.',
+  'tutor.conversations': 'Conversations',
+  'tutor.new': 'New conversation',
+  'tutor.noConversations': 'No conversations yet.',
+  'tutor.pick.title': 'Ask your first question',
+  'tutor.pick.body': 'Start a new conversation, or open one from a lesson.',
+  'tutor.delete': 'Delete conversation',
+  'tutor.confirmDelete': 'Delete',
+  'tutor.hello': 'Ahla! I’m your German teacher.',
+  'tutor.hello.lesson': 'Ask about the lesson, or write a German sentence for me to correct.',
+  'tutor.hello.free': 'Ask a grammar or vocabulary question, or write a sentence to correct.',
+  'tutor.thinking': 'The teacher is writing…',
+  'tutor.placeholder': 'Write your question…',
+  'tutor.hint': 'Enter to send · Shift+Enter for a new line',
+  'tutor.send': 'Send',
+  'tutor.quota': 'You have reached today’s message limit.',
+  'tutor.budget': 'The AI teacher has reached its monthly limit. Try again later.',
+  'tutor.failed': 'The teacher could not answer. Your message is kept; try again.',
+  'tutor.truncated': 'The answer was cut off because it was too long.',
+  'tutor.disclaimer':
+    'The AI teacher can make mistakes. Check important points against your lesson.',
 };

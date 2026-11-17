@@ -8,7 +8,7 @@ import {
   signal,
 } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
-import { CurriculumApi, ExerciseApi } from '../../../core/api/apis';
+import { CurriculumApi, ExerciseApi, TutorApi } from '../../../core/api/apis';
 import { toApiError } from '../../../core/api/api-error';
 import type {
   AnswerPayload,
@@ -74,6 +74,8 @@ export class LessonPage {
   protected readonly i18n = inject(I18nService);
   private readonly curriculum = inject(CurriculumApi);
   private readonly exercisesApi = inject(ExerciseApi);
+  private readonly tutorApi = inject(TutorApi);
+  protected readonly openingTutor = signal(false);
   private readonly toast = inject(ToastService);
   private readonly router = inject(Router);
 
@@ -297,6 +299,19 @@ export class LessonPage {
             ? this.i18n.t('lesson.requirementsNotMet')
             : this.errorText(e),
         );
+      },
+    });
+  }
+
+  /** Opens a tutor conversation about this lesson (the server adds the lesson context). */
+  protected askTutor(): void {
+    if (this.openingTutor()) return;
+    this.openingTutor.set(true);
+    this.tutorApi.create(this.id()).subscribe({
+      next: (conv) => void this.router.navigate(['/app/tutor'], { queryParams: { c: conv.id } }),
+      error: (e: unknown) => {
+        this.openingTutor.set(false);
+        this.toast.error(this.errorText(e));
       },
     });
   }

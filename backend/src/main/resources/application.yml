@@ -67,7 +67,8 @@ app:
     api-key: ${TUTOR_API_KEY:}
     model: ${TUTOR_MODEL:claude-sonnet-5-5}
     base-url: ${TUTOR_BASE_URL:https://api.anthropic.com}
-    max-output-tokens: ${TUTOR_MAX_OUTPUT_TOKENS:700}
+    effort: ${TUTOR_EFFORT:low}
+    max-output-tokens: ${TUTOR_MAX_OUTPUT_TOKENS:2000}
     daily-message-limit: ${TUTOR_DAILY_MESSAGE_LIMIT:30}
     daily-token-limit-per-student: ${TUTOR_DAILY_TOKEN_LIMIT:60000}
     monthly-token-budget: ${TUTOR_MONTHLY_TOKEN_BUDGET:5000000}

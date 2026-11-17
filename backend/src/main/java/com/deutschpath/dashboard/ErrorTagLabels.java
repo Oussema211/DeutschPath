@@ -3,7 +3,7 @@ package com.deutschpath.dashboard;
 import java.util.Map;
 
 /** Student-readable names for error tags set by teachers on exercises. */
-final class ErrorTagLabels {
+public final class ErrorTagLabels {
   private ErrorTagLabels() {}
 
   private static final Map<String, String> LABELS = Map.ofEntries(
@@ -19,7 +19,7 @@ final class ErrorTagLabels {
       Map.entry("article_gender", "Genre des noms (der/die/das)"),
       Map.entry("article_plural", "Article au pluriel"));
 
-  static String label(String tag) {
+  public static String label(String tag) {
     String known = LABELS.get(tag);
     if (known != null) return known;
     String human = tag.replace('_', ' ').trim();

@@ -106,7 +106,7 @@ class AuthUnitTest {
         new AppProperties.Jwt("x", "deutschpath", Duration.ofMinutes(15), Duration.ofDays(30)),
         new AppProperties.Cors(List.of("http://localhost:4200")),
         new AppProperties.RefreshCookie("dp_refresh", "/api/auth", true, "Strict"),
-        new AppProperties.Tutor("none", "", "m", "https://x", 100, 1, 1, 1, 1, 100, Duration.ofSeconds(5)),
+        new AppProperties.Tutor("none", "", "m", "https://x", "low", 100, 1, 1, 1, 1, 100, Duration.ofSeconds(5)),
         null);
   }
 }

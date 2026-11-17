@@ -114,16 +114,19 @@
             } @else {
               <div class="st-stats">
                 <div>
-                  <strong class="st-big dp-num">{{ d.vocabulary.due }}</strong
-                  ><span>{{ i18n.t('dash.vocab.due') }}</span>
+                  <strong class="st-big dp-num">{{ d.vocabulary.due }}</strong><span>{{
+                    i18n.t('dash.vocab.due')
+                  }}</span>
                 </div>
                 <div>
-                  <strong class="st-big dp-num">{{ d.vocabulary.learned }}</strong
-                  ><span>{{ i18n.t('dash.vocab.learned') }}</span>
+                  <strong class="st-big dp-num">{{ d.vocabulary.learned }}</strong><span>{{
+                    i18n.t('dash.vocab.learned')
+                  }}</span>
                 </div>
                 <div>
-                  <strong class="st-big dp-num">{{ d.vocabulary.total }}</strong
-                  ><span>{{ i18n.t('dash.vocab.total') }}</span>
+                  <strong class="st-big dp-num">{{ d.vocabulary.total }}</strong><span>{{
+                    i18n.t('dash.vocab.total')
+                  }}</span>
                 </div>
               </div>
               @if (d.vocabulary.due > 0) {
