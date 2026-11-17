@@ -1,0 +1,262 @@
+<div class="dp-container g-page">
+  <header class="g-hero dp-enter">
+    <p class="dp-eyebrow">Design system</p>
+    <h1 class="dp-display">Composants</h1>
+    <p class="g-lede">
+      Chaque composant est accessible au clavier, lisible en mode sombre et fonctionne en arabe
+      (droite à gauche). Les exemples ci-dessous utilisent des données d’échantillon.
+    </p>
+  </header>
+
+  <!-- Buttons -->
+  <section class="g-section" aria-labelledby="buttons">
+    <h2 id="buttons" class="dp-h2">Boutons</h2>
+    <div class="dp-card g-panel g-stack">
+      <div>
+        <span class="g-label">Variantes</span>
+        <div class="g-row">
+          <button dpButton trailingIcon="arrow-right">Continuer la leçon</button>
+          <button dpButton variant="secondary" icon="book-open">Voir le module</button>
+          <button dpButton variant="accent" icon="flame">Révision du jour</button>
+          <button dpButton variant="ghost">Plus tard</button>
+          <button dpButton variant="danger" icon="log-out">Se déconnecter</button>
+        </div>
+      </div>
+      <div>
+        <span class="g-label">Tailles &amp; états</span>
+        <div class="g-row">
+          <button dpButton size="sm">Petit</button>
+          <button dpButton>Moyen</button>
+          <button dpButton size="lg">Grand</button>
+          <button dpButton variant="secondary" [loading]="busy()" (click)="simulateBusy()">
+            {{ busy() ? 'Enregistrement…' : 'Tester le chargement' }}
+          </button>
+          <button dpButton [disabled]="true">Désactivé</button>
+          <button dpButton variant="secondary" icon="volume" [iconOnly]="true">
+            Écouter la prononciation
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Badges -->
+  <section class="g-section" aria-labelledby="badges">
+    <h2 id="badges" class="dp-h2">Badges, niveaux &amp; genres</h2>
+    <div class="g-grid-2">
+      <div class="dp-card g-panel">
+        <span class="g-label">Badges</span>
+        <div class="g-row">
+          <dp-badge>Neutre</dp-badge>
+          <dp-badge tone="primary" icon="clock">12 min</dp-badge>
+          <dp-badge tone="accent" icon="flame">Série</dp-badge>
+          <dp-badge tone="success" icon="check">Terminé</dp-badge>
+          <dp-badge tone="danger">3 erreurs</dp-badge>
+          <dp-badge tone="violet">Grammaire</dp-badge>
+        </div>
+        <span class="g-label mt-6">Niveaux CECRL</span>
+        <div class="g-row">
+          <dp-level-badge level="A0" />
+          <dp-level-badge level="A1" />
+          <dp-level-badge level="A2" />
+          <dp-level-badge level="B1" />
+          <dp-level-badge level="B2" />
+          <dp-level-badge level="B1" size="lg" />
+        </div>
+      </div>
+      <div class="dp-card g-panel">
+        <span class="g-label">Genre grammatical</span>
+        <ul class="m-0 grid list-none gap-3 p-0 text-lg" lang="de" dir="ltr">
+          <li><dp-gender-tag gender="der" /> <span class="ms-2">Tisch</span></li>
+          <li><dp-gender-tag gender="die" /> <span class="ms-2">Uhr</span></li>
+          <li><dp-gender-tag gender="das" /> <span class="ms-2">Buch</span></li>
+          <li><dp-gender-tag gender="pl" /> <span class="ms-2">Bücher</span></li>
+        </ul>
+        <p class="dp-muted m-0 mt-4 text-sm">
+          L’article est toujours écrit. La couleur et le style de bordure aident, mais ne sont
+          jamais le seul indice.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Progress & states -->
+  <section class="g-section" aria-labelledby="progress">
+    <h2 id="progress" class="dp-h2">Progression &amp; états des leçons</h2>
+    <div class="g-grid-2">
+      <div class="dp-card g-panel">
+        <span class="g-specimen">Échantillon</span>
+        <div class="g-row items-center gap-6">
+          <dp-progress-ring [value]="progress()" [size]="96" label="Objectif du jour">
+            <strong class="dp-num text-xl">{{ progress() }}%</strong>
+          </dp-progress-ring>
+          <dp-progress-ring
+            [value]="progress()"
+            tone="accent"
+            [size]="64"
+            [stroke]="6"
+            label="Série"
+          />
+          <dp-progress-ring
+            [value]="100"
+            tone="success"
+            [size]="64"
+            [stroke]="6"
+            label="Unité terminée"
+          >
+            <span class="text-sm font-bold">✓</span>
+          </dp-progress-ring>
+        </div>
+        <div class="mt-6 grid gap-3">
+          <dp-progress-bar [value]="progress()" label="Progression du module" />
+          <dp-progress-bar [value]="progress()" tone="success" [height]="6" label="Maîtrise" />
+        </div>
+        <label class="mt-6 grid gap-2 text-sm">
+          <span class="g-label !m-0">Valeur : {{ progress() }}</span>
+          <input
+            type="range"
+            min="0"
+            max="100"
+            [value]="progress()"
+            (input)="setProgress($event)"
+          />
+        </label>
+      </div>
+      <div class="dp-card g-panel">
+        <span class="g-label">États des leçons</span>
+        <ul class="m-0 grid list-none gap-4 p-0">
+          <li><dp-lesson-state state="completed" [showLabel]="true" /></li>
+          <li><dp-lesson-state state="mastered" [showLabel]="true" /></li>
+          <li><dp-lesson-state state="in_progress" [showLabel]="true" /></li>
+          <li><dp-lesson-state state="available" [showLabel]="true" /></li>
+          <li><dp-lesson-state state="locked" [showLabel]="true" /></li>
+        </ul>
+      </div>
+    </div>
+    <div class="dp-card g-panel mt-6">
+      <span class="g-label">Étapes de leçon (cliquables sauf verrouillées)</span>
+      <dp-stepper
+        [steps]="steps"
+        [activeIndex]="activeStep()"
+        [navigable]="true"
+        (stepSelect)="selectStep($event)"
+      />
+    </div>
+  </section>
+
+  <!-- Forms -->
+  <section class="g-section" aria-labelledby="forms">
+    <h2 id="forms" class="dp-h2">Formulaires</h2>
+    <div class="g-grid-2">
+      <form class="dp-card g-panel g-stack" [formGroup]="form" (ngSubmit)="submitDemo()" novalidate>
+        <span class="g-specimen">Démonstration de validation — rien n’est envoyé</span>
+        <dp-field label="Adresse e-mail" [error]="error('email')">
+          <input
+            dpInput
+            type="email"
+            formControlName="email"
+            autocomplete="email"
+            placeholder="lina@mail.tn"
+          />
+        </dp-field>
+        <dp-field label="Mot de passe" hint="8 caractères minimum." [error]="error('password')">
+          <input dpInput type="password" formControlName="password" autocomplete="new-password" />
+        </dp-field>
+        <dp-field label="Note" optionalText="facultatif">
+          <textarea dpInput formControlName="note" rows="3"></textarea>
+        </dp-field>
+        <button dpButton type="submit" [block]="true">Valider</button>
+      </form>
+      <div class="dp-card g-panel g-stack">
+        <span class="g-label">Interrupteurs &amp; segments</span>
+        <dp-switch [(checked)]="notify">Rappel quotidien à 19 h</dp-switch>
+        <p class="dp-muted m-0 text-sm">État : {{ notify() ? 'activé' : 'désactivé' }}</p>
+        <dp-segmented
+          label="Vitesse audio"
+          [options]="[
+            { value: 'slow', label: 'Lente', icon: 'ear' },
+            { value: 'normal', label: 'Normale', icon: 'volume' },
+          ]"
+          [(value)]="speed"
+        />
+        <span class="g-label mt-4">Avatars</span>
+        <div class="g-row">
+          <dp-avatar name="Lina Ben Salah" />
+          <dp-avatar name="Youssef Trabelsi" [size]="48" />
+          <dp-avatar name="Amira" [size]="56" />
+        </div>
+        <span class="g-label mt-4">Notifications</span>
+        <div class="g-row">
+          <button dpButton variant="secondary" size="sm" icon="info" (click)="showToast('info')">
+            Info
+          </button>
+          <button
+            dpButton
+            variant="secondary"
+            size="sm"
+            icon="circle-check"
+            (click)="showToast('success')"
+          >
+            Succès
+          </button>
+          <button
+            dpButton
+            variant="secondary"
+            size="sm"
+            icon="triangle-alert"
+            (click)="showToast('error')"
+          >
+            Erreur
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Loading & empty -->
+  <section class="g-section" aria-labelledby="states">
+    <h2 id="states" class="dp-h2">Chargement, vide &amp; erreur</h2>
+    <div class="g-grid-3">
+      <div class="dp-card g-panel" aria-busy="true" aria-label="Exemple de chargement">
+        <span class="g-label">Squelette</span>
+        <div class="flex items-center gap-3">
+          <dp-skeleton width="48px" height="48px" radius="50%" />
+          <div class="grid flex-1 gap-2">
+            <dp-skeleton width="70%" />
+            <dp-skeleton width="45%" height="12px" />
+          </div>
+        </div>
+        <dp-skeleton class="mt-5" height="120px" radius="var(--radius-md)" />
+      </div>
+      <div class="dp-card">
+        <dp-empty-state
+          [compact]="true"
+          title="Tout est révisé"
+          message="Aucune carte à revoir aujourd’hui. Reviens demain."
+        >
+          <dp-illus-cards-done dpEmptyArt />
+        </dp-empty-state>
+      </div>
+      <div class="dp-card">
+        <dp-empty-state
+          [compact]="true"
+          title="Connexion impossible"
+          message="Vérifie ta connexion internet."
+        >
+          <dp-illus-offline dpEmptyArt />
+          <button
+            dpButton
+            dpEmptyAction
+            variant="secondary"
+            size="sm"
+            icon="rotate-ccw"
+            [loading]="busy()"
+            (click)="simulateBusy()"
+          >
+            Réessayer
+          </button>
+        </dp-empty-state>
+      </div>
+    </div>
+  </section>
+</div>

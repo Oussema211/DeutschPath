@@ -1,0 +1,68 @@
+<a class="dp-skip" href="#dp-main">{{ i18n.t('common.skipToContent') }}</a>
+
+<div class="dp-shell">
+  <aside class="dp-sidebar">
+    <a class="dp-sidebar__brand" [routerLink]="homeRoute()" aria-label="DeutschPath">
+      <dp-logo [height]="34" />
+    </a>
+
+    <nav class="dp-sidebar__nav" [attr.aria-label]="i18n.t('nav.main')">
+      @for (item of navItems(); track item.route) {
+        <a
+          class="dp-navlink"
+          [routerLink]="item.route"
+          routerLinkActive="dp-navlink--active"
+          [routerLinkActiveOptions]="{ exact: !!item.exact }"
+          ariaCurrentWhenActive="page"
+        >
+          <dp-icon [name]="item.icon" [size]="20" />
+          <span>{{ i18n.t(item.labelKey) }}</span>
+        </a>
+      }
+    </nav>
+
+    <div class="dp-sidebar__footer">
+      <ng-content select="[dpShellFooter]" />
+    </div>
+  </aside>
+
+  <div class="dp-shell__body">
+    <header class="dp-topbar">
+      <a class="dp-topbar__brand" [routerLink]="homeRoute()" aria-label="DeutschPath">
+        <dp-logo [height]="30" />
+      </a>
+      <div class="dp-topbar__spacer"></div>
+      <div class="dp-topbar__actions">
+        <ng-content select="[dpShellActions]" />
+        <button
+          type="button"
+          class="dp-iconbtn"
+          (click)="theme.toggle()"
+          [attr.aria-label]="i18n.t('theme.toggle')"
+          [attr.aria-pressed]="theme.resolved() === 'dark'"
+        >
+          <dp-icon [name]="themeIcon()" [size]="20" />
+        </button>
+      </div>
+    </header>
+
+    <main id="dp-main" class="dp-main" tabindex="-1">
+      <ng-content />
+    </main>
+  </div>
+
+  <nav class="dp-tabbar" [attr.aria-label]="i18n.t('nav.main')">
+    @for (item of navItems(); track item.route) {
+      <a
+        class="dp-tab"
+        [routerLink]="item.route"
+        routerLinkActive="dp-tab--active"
+        [routerLinkActiveOptions]="{ exact: !!item.exact }"
+        ariaCurrentWhenActive="page"
+      >
+        <span class="dp-tab__icon"><dp-icon [name]="item.icon" [size]="22" /></span>
+        <span class="dp-tab__label">{{ i18n.t(item.labelKey) }}</span>
+      </a>
+    }
+  </nav>
+</div>

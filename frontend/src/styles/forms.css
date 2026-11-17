@@ -1,0 +1,55 @@
+/* Shared form-control styling. Used by native inputs inside <dp-field>. */
+.dp-input,
+.dp-textarea,
+.dp-select {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 48px;
+  padding: 12px 14px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1.5px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  transition:
+    border-color var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out);
+}
+.dp-input::placeholder,
+.dp-textarea::placeholder {
+  color: color-mix(in srgb, var(--muted) 80%, transparent);
+}
+.dp-input:hover,
+.dp-textarea:hover,
+.dp-select:hover {
+  border-color: var(--muted);
+}
+.dp-input:focus,
+.dp-textarea:focus,
+.dp-select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: var(--focus-ring);
+}
+.dp-input[aria-invalid='true'],
+.dp-textarea[aria-invalid='true'],
+.dp-select[aria-invalid='true'] {
+  border-color: var(--danger);
+}
+.dp-input[aria-invalid='true']:focus,
+.dp-textarea[aria-invalid='true']:focus {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--danger) 25%, transparent);
+}
+.dp-input:disabled,
+.dp-textarea:disabled,
+.dp-select:disabled {
+  background: var(--surface-2);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+.dp-textarea {
+  min-height: 120px;
+  resize: vertical;
+  line-height: var(--leading-body);
+}

@@ -1,0 +1,113 @@
+.dp-btn {
+  --btn-bg: var(--primary);
+  --btn-fg: var(--primary-ink);
+  --btn-bg-hover: var(--primary-hover);
+  --btn-border: transparent;
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-sizing: border-box;
+  border: 1.5px solid var(--btn-border);
+  border-radius: var(--radius-full);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font: inherit;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out);
+}
+.dp-btn:hover {
+  background: var(--btn-bg-hover);
+}
+.dp-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.dp-btn:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+.dp-btn:disabled,
+.dp-btn[aria-disabled='true'] {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+.dp-btn[aria-busy='true'] {
+  cursor: progress;
+  opacity: 0.85;
+}
+
+/* Sizes — all ≥ 40px tall for touch */
+.dp-btn--sm {
+  min-height: 36px;
+  padding: 0 14px;
+  font-size: var(--text-small);
+}
+.dp-btn--md {
+  min-height: 44px;
+  padding: 0 20px;
+  font-size: var(--text-body);
+}
+.dp-btn--lg {
+  min-height: 54px;
+  padding: 0 28px;
+  font-size: 1.0625rem;
+}
+.dp-btn--icon-only {
+  padding: 0;
+  aspect-ratio: 1;
+}
+.dp-btn--block {
+  display: flex;
+  width: 100%;
+}
+
+/* Variants */
+.dp-btn--secondary {
+  --btn-bg: var(--surface);
+  --btn-fg: var(--ink);
+  --btn-bg-hover: var(--surface-2);
+  --btn-border: var(--line-strong);
+}
+.dp-btn--ghost {
+  --btn-bg: transparent;
+  --btn-fg: var(--ink);
+  --btn-bg-hover: color-mix(in srgb, var(--ink) 7%, transparent);
+}
+.dp-btn--accent {
+  --btn-bg: var(--accent);
+  --btn-fg: var(--accent-ink);
+  --btn-bg-hover: color-mix(in srgb, var(--accent) 85%, var(--ink));
+}
+.dp-btn--danger {
+  --btn-bg: var(--danger);
+  --btn-fg: #fff;
+  --btn-bg-hover: color-mix(in srgb, var(--danger) 85%, #000);
+}
+
+.dp-btn__spinner {
+  animation: dp-spin 0.9s linear infinite;
+}
+@keyframes dp-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dp-btn__spinner {
+    animation-duration: 2.4s !important;
+    animation-iteration-count: infinite !important;
+  }
+}

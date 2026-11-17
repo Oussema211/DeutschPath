@@ -1,0 +1,216 @@
+/* ---------- Base ---------- */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  font-feature-settings: 'cv11', 'ss01';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition:
+    background-color var(--dur-base) var(--ease-out),
+    color var(--dur-base) var(--ease-out);
+}
+
+:lang(ar) body,
+[dir='rtl'] body {
+  font-family: var(--font-arabic);
+  line-height: var(--leading-arabic);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+}
+
+/* ---------- Typography helpers ---------- */
+.dp-display-xl,
+.dp-display,
+.dp-h1,
+.dp-h2 {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  letter-spacing: -0.02em;
+  line-height: var(--leading-tight);
+  font-weight: 600;
+  margin: 0;
+  text-wrap: balance;
+}
+.dp-display-xl {
+  font-size: var(--text-display-xl);
+  letter-spacing: -0.035em;
+}
+.dp-display {
+  font-size: var(--text-display);
+  letter-spacing: -0.03em;
+}
+.dp-h1 {
+  font-size: var(--text-h1);
+}
+.dp-h2 {
+  font-size: var(--text-h2);
+  line-height: var(--leading-snug);
+}
+.dp-h3 {
+  font-size: var(--text-h3);
+  font-weight: 600;
+  line-height: var(--leading-snug);
+  margin: 0;
+}
+.dp-title {
+  font-size: var(--text-title);
+  font-weight: 600;
+  line-height: var(--leading-snug);
+  margin: 0;
+}
+.dp-eyebrow {
+  font-size: var(--text-caption);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.dp-muted {
+  color: var(--muted);
+}
+.dp-num {
+  font-variant-numeric: tabular-nums;
+}
+/* German text embedded in Derja/French: visually distinct, always LTR */
+.dp-de {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+  unicode-bidi: isolate;
+  direction: ltr;
+}
+
+/* ---------- Surfaces ---------- */
+.dp-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
+}
+.dp-card--interactive {
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out);
+}
+.dp-card--interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-2);
+  border-color: var(--line-strong);
+}
+
+.dp-container {
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+@media (min-width: 48rem) {
+  .dp-container {
+    padding-inline: 32px;
+  }
+}
+
+.dp-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Motion utilities (used with Angular animate.enter / animate.leave) ---------- */
+@keyframes dp-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@keyframes dp-fade-out {
+  to {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+@keyframes dp-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+.dp-enter {
+  animation: dp-fade-up var(--dur-slow) var(--ease-out) both;
+}
+.dp-enter-scale {
+  animation: dp-scale-in var(--dur-base) var(--ease-out) both;
+}
+.dp-leave {
+  animation: dp-fade-out var(--dur-base) var(--ease-out) both;
+}
+
+/* Native View Transitions between routes */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: var(--dur-base);
+  animation-timing-function: var(--ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
+/* Directional icons (arrows, chevrons) mirror in RTL */
+[dir='rtl'] .dp-icon--directional {
+  transform: scaleX(-1);
+}
+
+/* Inline SVG illustrations */
+.dp-illus {
+  display: block;
+}
+.dp-illus > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
