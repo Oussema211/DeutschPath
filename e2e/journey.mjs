@@ -1,4 +1,6 @@
 // Browser journey against the real stack (Angular dev server + Spring API + PostgreSQL).
+// Usage: cd e2e && pnpm add puppeteer-core && node journey.mjs <screenshot-dir>
+// Optional: ADMIN_EMAIL / ADMIN_PASSWORD (bootstrap admin) to also exercise the staff area.
 import puppeteer from 'puppeteer-core';
 
 const BASE = 'http://localhost:4200';
@@ -76,16 +78,7 @@ try {
   // 5. Practice: first exercise MC, correct answer is "Guten Morgen!"
   await clickText('Passer à la pratique', 'button');
   await waitText('Exercice 1 sur 2');
-  await new Promise((r) => setTimeout(r, 400));
-  const probe = await page.evaluate(() => {
-    const opts = [...document.querySelectorAll('[role=radio]')];
-    const target = opts.find((e) => e.textContent.includes('Guten Morgen!'));
-    target.click();
-    return { count: opts.length, disabled: target.disabled, labels: opts.map((o) => o.textContent.trim()) };
-  });
-  await new Promise((r) => setTimeout(r, 300));
-  const state = await page.evaluate(() => [...document.querySelectorAll('[role=radio]')].map((e) => e.getAttribute('aria-checked')));
-  log('probe', JSON.stringify(probe), 'aria-checked after click', JSON.stringify(state));
+  await clickText('Guten Morgen!', '[role=radio]');
   await clickText('Vérifier', 'button');
   await waitText('Correct !');
   await shot('06-practice-feedback', false);
@@ -151,13 +144,53 @@ try {
   await shot('11-mobile-lesson-ar');
   log('mobile rtl ok, horizontal overflow px =', overflow);
 
-  // 11. Logout → protected route redirects to login
+  // 11. AI tutor without a configured provider: honest unavailable state, composer disabled
+  await page.goto(`${BASE}/app/lessons/40000000-0000-4000-8000-000000000001`, { waitUntil: 'networkidle0' });
+  await clickText('اسأل الأستاذ', 'button');
+  await page.waitForFunction(() => location.pathname === '/app/tutor' && location.search.includes('c='), { timeout: 10000 });
+  await page.waitForSelector('#tu-input');
+  const tutorDisabled = await page.$eval('#tu-input', (el) => el.disabled);
+  await shot('12-tutor-mobile-ar');
+  log('tutor page ok (provider not configured → input disabled =', tutorDisabled, ')');
+
+  // 12. Logout → protected route redirects to login
   await page.goto(`${BASE}/app/profile`, { waitUntil: 'networkidle0' });
   await page.evaluate(() => [...document.querySelectorAll('button')].find((b) => b.className.includes('dp-btn--danger')).click());
   await page.waitForFunction(() => location.pathname === '/login', { timeout: 10000 });
   await page.goto(`${BASE}/app`, { waitUntil: 'networkidle0' });
   await page.waitForFunction(() => location.pathname === '/login');
   log('logout ok, guard redirects to /login');
+
+  // 13. Staff area (needs ADMIN_EMAIL / ADMIN_PASSWORD of the bootstrap admin)
+  if (process.env.ADMIN_EMAIL && process.env.ADMIN_PASSWORD) {
+    await page.evaluateOnNewDocument(() => {
+      localStorage.setItem('dp.theme', 'light');
+      localStorage.setItem('dp.locale', 'fr');
+    });
+    await page.setViewport({ width: 1366, height: 900 });
+    await page.goto(`${BASE}/login?returnUrl=%2Fadmin`, { waitUntil: 'networkidle0' });
+    await page.type('input[type="email"]', process.env.ADMIN_EMAIL);
+    await page.type('input[autocomplete="current-password"]', process.env.ADMIN_PASSWORD);
+    await clickText('Se connecter', 'button[type=submit]');
+    await page.waitForFunction(() => location.pathname === '/admin', { timeout: 15000 });
+    await waitText(email); // the student registered above is listed
+    await shot('13-admin-students', false);
+    await page.goto(`${BASE}/admin/curriculum`, { waitUntil: 'networkidle0' });
+    await clickText('Nouveau cours', 'button');
+    const slug = `e2e-${Date.now()}`;
+    await page.type('.ad-inline input:nth-of-type(1)', 'Cours E2E');
+    await page.type('.ad-inline input:nth-of-type(2)', slug);
+    await clickText('Créer', '.ad-inline button');
+    await waitText('Cours E2E');
+    log('admin created a draft course');
+    await page.goto(`${BASE}/admin/lessons/40000000-0000-4000-8000-000000000004`, { waitUntil: 'networkidle0' });
+    await waitText('Exercices (avec corrigés)');
+    await waitText('kommt'); // answer keys visible to staff only
+    await shot('14-admin-lesson');
+    log('admin lesson editor ok (answer keys visible)');
+  } else {
+    log('admin flow skipped (set ADMIN_EMAIL / ADMIN_PASSWORD)');
+  }
 } catch (e) {
   console.error('FAILED:', e.message);
   await shot('zz-failure');

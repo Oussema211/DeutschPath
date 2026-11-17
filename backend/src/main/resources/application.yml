@@ -31,7 +31,9 @@ server:
   error:
     include-stacktrace: never
     include-message: never
-  forward-headers-strategy: framework
+  # Only trust X-Forwarded-* behind a trusted reverse proxy (set FORWARD_HEADERS_STRATEGY=framework).
+  # Otherwise clients could spoof their IP and dodge the per-IP login rate limit.
+  forward-headers-strategy: ${FORWARD_HEADERS_STRATEGY:none}
 
 management:
   endpoints:
@@ -46,8 +48,10 @@ management:
 springdoc:
   swagger-ui:
     path: /api/docs
+    enabled: ${API_DOCS_ENABLED:true}
   api-docs:
     path: /api/docs/openapi.json
+    enabled: ${API_DOCS_ENABLED:true}
 
 app:
   jwt:
