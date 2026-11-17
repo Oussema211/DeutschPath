@@ -17,10 +17,13 @@ import org.springframework.web.bind.annotation.RestController;
 @SecurityRequirement(name = "bearer")
 public class LessonProgressController {
   private final LessonAccessService access;
+  private final LessonCompletionService completion;
   private final CurrentUser currentUser;
 
-  public LessonProgressController(LessonAccessService access, CurrentUser currentUser) {
+  public LessonProgressController(
+      LessonAccessService access, LessonCompletionService completion, CurrentUser currentUser) {
     this.access = access;
+    this.completion = completion;
     this.currentUser = currentUser;
   }
 
@@ -36,5 +39,12 @@ public class LessonProgressController {
   @Operation(summary = "Mark a lesson as started (idempotent). 403 LESSON_LOCKED if prerequisites are missing.")
   public LessonProgressResponse start(@PathVariable UUID id) {
     return LessonProgressResponse.of(access.start(currentUser.id(), id));
+  }
+
+  @PostMapping("/{id}/complete")
+  @Operation(
+      summary = "Complete a lesson. 409 COMPLETION_REQUIREMENTS_NOT_MET until its rule is satisfied.")
+  public LessonProgressResponse complete(@PathVariable UUID id) {
+    return LessonProgressResponse.of(completion.complete(currentUser.id(), id));
   }
 }
