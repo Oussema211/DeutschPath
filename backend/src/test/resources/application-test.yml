@@ -1,0 +1,19 @@
+# Test-only settings. The JWT key below is a throwaway test value, not a real secret.
+spring:
+  flyway:
+    locations: classpath:db/migration,classpath:db/seed-dev
+app:
+  jwt:
+    secret: dGVzdC1vbmx5LWp3dC1rZXktZm9yLWRldXRzY2hwYXRoLXRlc3RzLTEyMzQ1Njc4OTA=
+  refresh-cookie:
+    secure: false
+  tutor:
+    provider: none
+    api-key: ""
+  bootstrap-admin:
+    email: ""
+    password: ""
+logging:
+  level:
+    org.testcontainers: WARN
+    com.github.dockerjava: WARN
