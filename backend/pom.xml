@@ -20,6 +20,7 @@
   <properties>
     <java.version>21</java.version>
     <springdoc.version>2.8.17</springdoc.version>
+    <argLine></argLine>
   </properties>
 
   <dependencies>
@@ -106,9 +107,23 @@
         <artifactId>spring-boot-maven-plugin</artifactId>
       </plugin>
       <plugin>
+        <!-- Exposes ${org.mockito:mockito-core:jar} so Mockito loads as an agent (JDK 21+ way). -->
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-dependency-plugin</artifactId>
+        <executions>
+          <execution>
+            <goals>
+              <goal>properties</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
         <configuration>
+          <!-- Bounded memory so the suite runs on modest dev machines alongside Docker. -->
+          <argLine>@{argLine} -javaagent:${org.mockito:mockito-core:jar} -Xshare:off -Xmx640m -XX:MaxMetaspaceSize=256m -XX:ReservedCodeCacheSize=96m -XX:+UseSerialGC -XX:TieredStopAtLevel=1 -Xss512k</argLine>
           <includes>
             <include>**/*Test.java</include>
             <include>**/*IT.java</include>
