@@ -38,7 +38,7 @@ CREATE TABLE user_roles (
 CREATE TABLE refresh_tokens (
     id             UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     user_id        UUID        NOT NULL REFERENCES users (id) ON DELETE CASCADE,
-    token_hash     CHAR(64)    NOT NULL UNIQUE,            -- SHA-256 hex; raw token never stored
+    token_hash     VARCHAR(64) NOT NULL UNIQUE,            -- SHA-256 hex; raw token never stored
     family_id      UUID        NOT NULL,                   -- rotation chain, revoked together on reuse
     expires_at     TIMESTAMPTZ NOT NULL,
     created_at     TIMESTAMPTZ NOT NULL DEFAULT now(),
