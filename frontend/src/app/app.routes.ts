@@ -1,5 +1,11 @@
 import { Routes } from '@angular/router';
-import { authGuard, guestGuard, notOnboardedGuard, onboardedGuard } from './core/auth/guards';
+import {
+  authGuard,
+  guestGuard,
+  notOnboardedGuard,
+  onboardedGuard,
+  roleGuard,
+} from './core/auth/guards';
 
 export const routes: Routes = [
   {
@@ -72,6 +78,36 @@ export const routes: Routes = [
         path: 'profile',
         title: 'Profil · DeutschPath',
         loadComponent: () => import('./features/student/profile').then((m) => m.ProfilePage),
+      },
+    ],
+  },
+  {
+    path: 'admin',
+    canActivate: [authGuard, roleGuard('ADMIN', 'TEACHER')],
+    loadComponent: () => import('./features/admin/admin-shell').then((m) => m.AdminShell),
+    children: [
+      {
+        path: '',
+        pathMatch: 'full',
+        title: 'Élèves · Espace enseignant',
+        loadComponent: () => import('./features/admin/admin-students').then((m) => m.AdminStudents),
+      },
+      {
+        path: 'students/:id',
+        title: 'Élève · Espace enseignant',
+        loadComponent: () =>
+          import('./features/admin/admin-students').then((m) => m.AdminStudentDetail),
+      },
+      {
+        path: 'curriculum',
+        title: 'Programme · Espace enseignant',
+        loadComponent: () =>
+          import('./features/admin/admin-curriculum').then((m) => m.AdminCurriculum),
+      },
+      {
+        path: 'lessons/:id',
+        title: 'Leçon · Espace enseignant',
+        loadComponent: () => import('./features/admin/admin-lesson').then((m) => m.AdminLesson),
       },
     ],
   },

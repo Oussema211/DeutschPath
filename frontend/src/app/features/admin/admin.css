@@ -1,0 +1,117 @@
+.ad-search {
+  display: flex;
+  gap: 10px;
+  max-width: 560px;
+}
+.ad-table-wrap {
+  overflow-x: auto;
+  padding: 4px;
+}
+.ad-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-small);
+}
+.ad-table th,
+.ad-table td {
+  padding: 10px 12px;
+  text-align: start;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+.ad-table th {
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  font-size: var(--text-caption);
+  letter-spacing: 0.06em;
+}
+.ad-tree {
+  display: grid;
+  gap: 16px;
+}
+.ad-node {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+}
+.ad-node:hover {
+  background: var(--surface-2);
+}
+.ad-node__title {
+  flex: 1;
+  min-width: 160px;
+  font-weight: 600;
+}
+.ad-children {
+  display: grid;
+  gap: 2px;
+  margin-inline-start: 20px;
+  padding-inline-start: 12px;
+  border-inline-start: 2px solid var(--line);
+}
+.ad-status {
+  min-height: 34px !important;
+  width: auto !important;
+  padding: 0 28px 0 10px !important;
+  font-size: var(--text-small) !important;
+}
+.ad-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 12px;
+}
+.ad-inline .dp-input {
+  min-height: 38px;
+  max-width: 280px;
+}
+.ad-form {
+  display: grid;
+  gap: 16px;
+  padding: 20px;
+}
+.ad-row {
+  display: grid;
+  gap: 16px;
+}
+@media (min-width: 48rem) {
+  .ad-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.ad-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ad-list li {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+.ad-list li > div {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+.ad-key {
+  font-size: var(--text-small);
+  color: var(--olive);
+  font-weight: 600;
+}
+.ad-help {
+  font-size: var(--text-small);
+  color: var(--muted);
+  margin: 0;
+}

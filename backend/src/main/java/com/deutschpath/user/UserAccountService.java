@@ -95,6 +95,29 @@ public class UserAccountService {
     return dummyHash;
   }
 
+  public record StudentRow(UUID id, String email, String displayName, java.time.Instant createdAt, Instant lastLoginAt, boolean enabled) {}
+
+  public record StudentPage(java.util.List<StudentRow> items, long total, int page, int size) {}
+
+  /** Staff only (enforced by the admin controller). */
+  @Transactional(readOnly = true)
+  public StudentPage searchStudents(String query, int page, int size) {
+    String q = query == null ? "" : query.trim().toLowerCase(java.util.Locale.ROOT);
+    var result = users.searchStudents(q, org.springframework.data.domain.PageRequest.of(Math.max(0, page), Math.min(Math.max(size, 1), 100)));
+    var rows = result.getContent().stream()
+        .map(u -> new StudentRow(u.getId(), u.getEmail(),
+            profiles.findById(u.getId()).map(StudentProfile::getDisplayName).orElse(u.getEmail()),
+            u.getCreatedAt(), u.getLastLoginAt(), u.isEnabled()))
+        .toList();
+    return new StudentPage(rows, result.getTotalElements(), result.getNumber(), result.getSize());
+  }
+
+  @Transactional(readOnly = true)
+  public Optional<Account> findStudent(UUID userId) {
+    return users.findById(userId).filter(u -> u.hasRole(Role.STUDENT))
+        .map(u -> toAccount(u, profiles.findById(u.getId()).orElse(null)));
+  }
+
   static String normalizeEmail(String email) {
     return email == null ? "" : email.trim().toLowerCase(java.util.Locale.ROOT);
   }

@@ -205,3 +205,217 @@ export class TutorApi {
     return this.http.delete<void>(`${API}/tutor/conversations/${encodeURIComponent(id)}`);
   }
 }
+
+// ------------------------------------------------------------------ admin (staff only) -----
+export type ContentStatus = 'DRAFT' | 'PUBLISHED' | 'ARCHIVED';
+
+export interface AdminLessonRef {
+  id: string;
+  title: string;
+  position: number;
+  status: ContentStatus;
+  sample: boolean;
+}
+export interface AdminModuleRef {
+  id: string;
+  title: string;
+  position: number;
+  status: ContentStatus;
+  lessons: AdminLessonRef[];
+}
+export interface AdminLevelRef {
+  id: string;
+  cefr: string;
+  title: string;
+  position: number;
+  status: ContentStatus;
+  modules: AdminModuleRef[];
+}
+export interface AdminCourseTree {
+  id: string;
+  slug: string;
+  title: string;
+  description: string | null;
+  status: ContentStatus;
+  sample: boolean;
+  levels: AdminLevelRef[];
+}
+export interface AdminLessonEditor {
+  id: string;
+  moduleId: string;
+  moduleTitle: string;
+  cefr: string;
+  slug: string;
+  title: string;
+  summary: string | null;
+  explanation: string | null;
+  estimatedMinutes: number;
+  status: ContentStatus;
+  completionRule: 'ASSESSMENT_PASSED' | 'EXERCISES_ATTEMPTED' | 'MANUAL';
+  sample: boolean;
+  prerequisiteIds: string[];
+  objectives: { id: string; code: string; description: string; skill: string }[];
+  examples: {
+    german: string;
+    translationFr: string | null;
+    translationAr: string | null;
+    note: string | null;
+  }[];
+  resources: {
+    id: string;
+    type: string;
+    title: string;
+    url: string;
+    provider: string | null;
+    durationSeconds: number | null;
+    transcript: string | null;
+  }[];
+}
+export interface AdminOption {
+  id?: string;
+  label: string;
+  correct: boolean;
+  side?: 'LEFT' | 'RIGHT' | null;
+  matchKey?: string | null;
+}
+export interface AdminExercise {
+  id: string;
+  target: 'PRACTICE' | 'ASSESSMENT';
+  type: string;
+  prompt: string;
+  instructions: string | null;
+  skill: string;
+  objectiveId: string | null;
+  errorTag: string | null;
+  explanation: string | null;
+  points: number;
+  position: number;
+  options: AdminOption[];
+  config: Record<string, unknown>;
+  hasAnswers: boolean;
+}
+export interface AdminLessonExercises {
+  practice: AdminExercise[];
+  assessment: {
+    id: string;
+    title: string;
+    passingScore: number;
+    maxAttempts: number | null;
+  } | null;
+  assessmentExercises: AdminExercise[];
+}
+export interface AdminStudentRow {
+  id: string;
+  email: string;
+  displayName: string;
+  createdAt: string;
+  lastLoginAt: string | null;
+  enabled: boolean;
+}
+
+@Injectable({ providedIn: 'root' })
+export class AdminApi {
+  private readonly http = inject(HttpClient);
+  private readonly base = `${API}/admin`;
+
+  tree(): Observable<AdminCourseTree[]> {
+    return this.http.get<AdminCourseTree[]>(`${this.base}/courses`);
+  }
+  createCourse(body: {
+    slug: string;
+    title: string;
+    description?: string;
+  }): Observable<{ id: string }> {
+    return this.http.post<{ id: string }>(`${this.base}/courses`, body);
+  }
+  updateNode(
+    kind: 'courses' | 'levels' | 'modules',
+    id: string,
+    body: { title: string; description?: string | null; status: ContentStatus },
+  ): Observable<void> {
+    return this.http.put<void>(`${this.base}/${kind}/${encodeURIComponent(id)}`, body);
+  }
+  createLevel(courseId: string, body: { cefr: string; title: string }): Observable<{ id: string }> {
+    return this.http.post<{ id: string }>(
+      `${this.base}/courses/${encodeURIComponent(courseId)}/levels`,
+      body,
+    );
+  }
+  createModule(levelId: string, body: { title: string }): Observable<{ id: string }> {
+    return this.http.post<{ id: string }>(
+      `${this.base}/levels/${encodeURIComponent(levelId)}/modules`,
+      body,
+    );
+  }
+  createLesson(
+    moduleId: string,
+    body: { title: string; estimatedMinutes: number },
+  ): Observable<{ id: string }> {
+    return this.http.post<{ id: string }>(
+      `${this.base}/modules/${encodeURIComponent(moduleId)}/lessons`,
+      body,
+    );
+  }
+  lesson(id: string): Observable<AdminLessonEditor> {
+    return this.http.get<AdminLessonEditor>(`${this.base}/lessons/${encodeURIComponent(id)}`);
+  }
+  updateLesson(id: string, body: unknown): Observable<AdminLessonEditor> {
+    return this.http.put<AdminLessonEditor>(`${this.base}/lessons/${encodeURIComponent(id)}`, body);
+  }
+  replace(
+    id: string,
+    part: 'objectives' | 'examples' | 'resources',
+    items: unknown[],
+  ): Observable<AdminLessonEditor> {
+    return this.http.put<AdminLessonEditor>(
+      `${this.base}/lessons/${encodeURIComponent(id)}/${part}`,
+      { items },
+    );
+  }
+  exercises(lessonId: string): Observable<AdminLessonExercises> {
+    return this.http.get<AdminLessonExercises>(
+      `${this.base}/lessons/${encodeURIComponent(lessonId)}/exercises`,
+    );
+  }
+  createExercise(lessonId: string, body: unknown): Observable<AdminExercise> {
+    return this.http.post<AdminExercise>(
+      `${this.base}/lessons/${encodeURIComponent(lessonId)}/exercises`,
+      body,
+    );
+  }
+  deleteExercise(id: string): Observable<void> {
+    return this.http.delete<void>(`${this.base}/exercises/${encodeURIComponent(id)}`);
+  }
+  saveAssessment(
+    lessonId: string,
+    body: { title: string; passingScore: number; maxAttempts: number | null },
+  ): Observable<unknown> {
+    return this.http.put(`${this.base}/lessons/${encodeURIComponent(lessonId)}/assessment`, body);
+  }
+  students(
+    q: string,
+    page = 0,
+  ): Observable<{ items: AdminStudentRow[]; total: number; page: number; size: number }> {
+    return this.http.get<{ items: AdminStudentRow[]; total: number; page: number; size: number }>(
+      `${this.base}/students`,
+      { params: { q, page } },
+    );
+  }
+  student(
+    id: string,
+  ): Observable<{
+    id: string;
+    email: string;
+    displayName: string;
+    onboardingCompleted: boolean;
+    progress: ProgressView;
+  }> {
+    return this.http.get<{
+      id: string;
+      email: string;
+      displayName: string;
+      onboardingCompleted: boolean;
+      progress: ProgressView;
+    }>(`${this.base}/students/${encodeURIComponent(id)}`);
+  }
+}

@@ -1,0 +1,342 @@
+<div class="dp-container st-page">
+  <a
+    dpButton
+    variant="ghost"
+    size="sm"
+    routerLink="/admin/curriculum"
+    icon="arrow-left"
+    class="justify-self-start"
+    >{{ i18n.t('admin.nav.curriculum') }}</a
+  >
+  <dp-page-state
+    [loading]="lesson.loading()"
+    [error]="lesson.error()"
+    [hasData]="!!lesson.data()"
+    (retry)="lesson.reload()"
+  >
+    @if (lesson.data(); as l) {
+      <header class="st-head">
+        <div>
+          <p class="dp-eyebrow">{{ l.cefr }} · {{ l.moduleTitle }}</p>
+          <h1 class="dp-h1" dir="auto">{{ l.title }}</h1>
+        </div>
+        <div class="st-head__meta">
+          @if (l.sample) {
+            <dp-badge tone="warning">{{ i18n.t('common.sampleContent') }}</dp-badge>
+          }
+          <dp-badge [tone]="l.status === 'PUBLISHED' ? 'success' : 'warning'">{{
+            i18n.t($any('admin.status.' + l.status))
+          }}</dp-badge>
+        </div>
+      </header>
+
+      <!-- Metadata -->
+      <form class="dp-card ad-form" [formGroup]="meta" (ngSubmit)="saveMeta()" novalidate>
+        <h2 class="dp-h3">{{ i18n.t('admin.lesson.meta') }}</h2>
+        <dp-field
+          [label]="i18n.t('admin.title')"
+          [error]="
+            meta.controls.title.touched && meta.controls.title.invalid
+              ? i18n.t('validation.required')
+              : null
+          "
+        >
+          <input dpInput formControlName="title" maxlength="160" />
+        </dp-field>
+        <dp-field [label]="i18n.t('admin.lesson.summary')"
+          ><input dpInput formControlName="summary" maxlength="500"
+        /></dp-field>
+        <dp-field
+          [label]="i18n.t('admin.lesson.explanation')"
+          [hint]="i18n.t('admin.lesson.explanationHint')"
+        >
+          <textarea dpInput formControlName="explanation" rows="10"></textarea>
+        </dp-field>
+        <div class="ad-row">
+          <dp-field [label]="i18n.t('admin.minutes')"
+            ><input dpInput type="number" min="1" max="240" formControlName="estimatedMinutes"
+          /></dp-field>
+          <dp-field [label]="i18n.t('admin.status')">
+            <select dpInput formControlName="status">
+              @for (s of ['DRAFT', 'PUBLISHED', 'ARCHIVED']; track s) {
+                <option [value]="s">{{ i18n.t($any('admin.status.' + s)) }}</option>
+              }
+            </select>
+          </dp-field>
+          <dp-field [label]="i18n.t('admin.lesson.rule')">
+            <select dpInput formControlName="completionRule">
+              <option value="ASSESSMENT_PASSED">
+                {{ i18n.t('admin.rule.ASSESSMENT_PASSED') }}
+              </option>
+              <option value="EXERCISES_ATTEMPTED">
+                {{ i18n.t('admin.rule.EXERCISES_ATTEMPTED') }}
+              </option>
+              <option value="MANUAL">{{ i18n.t('admin.rule.MANUAL') }}</option>
+            </select>
+          </dp-field>
+        </div>
+        <p class="ad-help">{{ i18n.t('admin.lesson.publishHint') }}</p>
+        <button dpButton type="submit" icon="save" class="justify-self-start" [loading]="saving()">
+          {{ i18n.t('profile.save') }}
+        </button>
+      </form>
+
+      <div class="st-grid">
+        <!-- Objectives -->
+        <section class="dp-card ad-form">
+          <h2 class="dp-h3">{{ i18n.t('lesson.objectives') }}</h2>
+          <ul class="ad-list">
+            @for (o of l.objectives; track o.id; let i = $index) {
+              <li>
+                <div>
+                  <span dir="auto">{{ o.description }}</span
+                  ><span class="dp-muted text-xs">{{ i18n.t($any('skill.' + o.skill)) }}</span>
+                </div>
+                <button
+                  dpButton
+                  variant="ghost"
+                  size="sm"
+                  icon="trash"
+                  [iconOnly]="true"
+                  (click)="removeObjective(i)"
+                >
+                  {{ i18n.t('admin.remove') }}
+                </button>
+              </li>
+            }
+          </ul>
+          <form class="grid gap-2" (submit)="$event.preventDefault(); addObjective()">
+            <input
+              class="dp-input"
+              [value]="newObjective()"
+              (input)="newObjective.set($any($event.target).value)"
+              [placeholder]="i18n.t('admin.objective.placeholder')"
+              maxlength="500"
+              [attr.aria-label]="i18n.t('lesson.objectives')"
+            />
+            <div class="flex gap-2">
+              <select
+                class="dp-select"
+                [value]="newObjectiveSkill()"
+                (change)="newObjectiveSkill.set($any($event.target).value)"
+                [attr.aria-label]="i18n.t('prog.skills')"
+              >
+                @for (s of skills; track s) {
+                  <option [value]="s">{{ i18n.t($any('skill.' + s)) }}</option>
+                }
+              </select>
+              <button dpButton type="submit" size="sm" icon="plus">
+                {{ i18n.t('admin.add') }}
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Resources -->
+        <section class="dp-card ad-form">
+          <h2 class="dp-h3">{{ i18n.t('admin.resources') }}</h2>
+          <ul class="ad-list">
+            @for (r of l.resources; track r.id; let i = $index) {
+              <li>
+                <div>
+                  <strong>{{ r.title }}</strong
+                  ><a class="text-sm" [href]="r.url" target="_blank" rel="noopener noreferrer">{{
+                    r.url
+                  }}</a>
+                </div>
+                <button
+                  dpButton
+                  variant="ghost"
+                  size="sm"
+                  icon="trash"
+                  [iconOnly]="true"
+                  (click)="removeResource(i)"
+                >
+                  {{ i18n.t('admin.remove') }}
+                </button>
+              </li>
+            } @empty {
+              <p class="dp-muted m-0 text-sm">{{ i18n.t('lesson.noVideo') }}</p>
+            }
+          </ul>
+          <form class="grid gap-2" [formGroup]="newResource" (ngSubmit)="addResource()">
+            <select
+              class="dp-select"
+              formControlName="type"
+              [attr.aria-label]="i18n.t('admin.resources')"
+            >
+              @for (t of ['VIDEO', 'AUDIO', 'DOCUMENT', 'LINK']; track t) {
+                <option [value]="t">{{ t }}</option>
+              }
+            </select>
+            <input
+              class="dp-input"
+              formControlName="title"
+              [placeholder]="i18n.t('admin.title')"
+              [attr.aria-label]="i18n.t('admin.title')"
+            />
+            <input
+              class="dp-input"
+              formControlName="url"
+              placeholder="https://…"
+              [attr.aria-label]="'URL'"
+            />
+            <p class="ad-help">{{ i18n.t('admin.resource.hint') }}</p>
+            <button dpButton type="submit" size="sm" icon="plus" class="justify-self-start">
+              {{ i18n.t('admin.add') }}
+            </button>
+          </form>
+        </section>
+
+        <!-- Assessment -->
+        <section class="dp-card ad-form">
+          <h2 class="dp-h3">{{ i18n.t('lesson.step.check') }}</h2>
+          <form class="grid gap-3" [formGroup]="assessmentForm" (ngSubmit)="saveAssessment()">
+            <dp-field [label]="i18n.t('admin.title')"
+              ><input dpInput formControlName="title" maxlength="160"
+            /></dp-field>
+            <dp-field [label]="i18n.t('admin.assessment.passing')"
+              ><input dpInput type="number" min="1" max="100" formControlName="passingScore"
+            /></dp-field>
+            <dp-field
+              [label]="i18n.t('admin.assessment.attempts')"
+              [optionalText]="i18n.t('common.optional')"
+              ><input dpInput type="number" min="1" max="50" formControlName="maxAttempts"
+            /></dp-field>
+            <button dpButton type="submit" size="sm" icon="save" class="justify-self-start">
+              {{ i18n.t('profile.save') }}
+            </button>
+          </form>
+        </section>
+      </div>
+
+      <!-- Exercises -->
+      <section class="dp-card ad-form" aria-labelledby="ad-ex">
+        <h2 id="ad-ex" class="dp-h3">{{ i18n.t('admin.exercises') }}</h2>
+        @if (exercises(); as x) {
+          @for (
+            group of [
+              { label: i18n.t('lesson.step.practice'), items: x.practice },
+              { label: i18n.t('lesson.step.check'), items: x.assessmentExercises },
+            ];
+            track group.label
+          ) {
+            <h3 class="dp-title">{{ group.label }} ({{ group.items.length }})</h3>
+            <ul class="ad-list">
+              @for (e of group.items; track e.id) {
+                <li>
+                  <div>
+                    <span class="dp-muted text-xs"
+                      >{{ e.type }} · {{ i18n.t($any('skill.' + e.skill)) }}
+                      @if (e.errorTag) {
+                        · {{ e.errorTag }}
+                      }
+                    </span>
+                    <span dir="auto">{{ e.prompt }}</span>
+                    <span class="ad-key" lang="de">{{ answerKey(e) }}</span>
+                  </div>
+                  @if (!e.hasAnswers) {
+                    <button
+                      dpButton
+                      variant="ghost"
+                      size="sm"
+                      icon="trash"
+                      [iconOnly]="true"
+                      (click)="deleteExercise(e.id)"
+                    >
+                      {{ i18n.t('admin.remove') }}
+                    </button>
+                  } @else {
+                    <dp-badge>{{ i18n.t('admin.ex.answered') }}</dp-badge>
+                  }
+                </li>
+              } @empty {
+                <p class="dp-muted m-0 text-sm">—</p>
+              }
+            </ul>
+          }
+        }
+
+        <h3 class="dp-title">{{ i18n.t('admin.ex.new') }}</h3>
+        <form class="grid gap-3" [formGroup]="exForm" (ngSubmit)="createExercise()">
+          <div class="ad-row">
+            <dp-field [label]="i18n.t('admin.ex.type')">
+              <select dpInput [value]="exType()" (change)="exType.set($any($event.target).value)">
+                <option value="MULTIPLE_CHOICE">{{ i18n.t('admin.ex.MULTIPLE_CHOICE') }}</option>
+                <option value="TRUE_FALSE">{{ i18n.t('admin.ex.TRUE_FALSE') }}</option>
+                <option value="FILL_BLANK">{{ i18n.t('admin.ex.FILL_BLANK') }}</option>
+              </select>
+            </dp-field>
+            <dp-field [label]="i18n.t('admin.ex.target')">
+              <select
+                dpInput
+                [value]="exTarget()"
+                (change)="exTarget.set($any($event.target).value)"
+              >
+                <option value="PRACTICE">{{ i18n.t('lesson.step.practice') }}</option>
+                <option value="ASSESSMENT">{{ i18n.t('lesson.step.check') }}</option>
+              </select>
+            </dp-field>
+            <dp-field [label]="i18n.t('prog.skills')">
+              <select dpInput formControlName="skill">
+                @for (s of skills; track s) {
+                  <option [value]="s">{{ i18n.t($any('skill.' + s)) }}</option>
+                }
+              </select>
+            </dp-field>
+          </div>
+          <dp-field
+            [label]="i18n.t('admin.ex.prompt')"
+            [hint]="exType() === 'FILL_BLANK' ? i18n.t('admin.ex.blankHint') : ''"
+          >
+            <textarea dpInput formControlName="prompt" rows="2"></textarea>
+          </dp-field>
+          @if (exType() === 'FILL_BLANK') {
+            <dp-field [label]="i18n.t('admin.ex.answers')" [hint]="i18n.t('admin.ex.answersHint')">
+              <textarea dpInput formControlName="answers" rows="3"></textarea>
+            </dp-field>
+          } @else if (exType() === 'TRUE_FALSE') {
+            <dp-field [label]="i18n.t('admin.ex.tfCorrect')">
+              <select dpInput formControlName="options">
+                <option value="vrai">{{ i18n.t('admin.ex.true') }}</option>
+                <option value="faux">{{ i18n.t('admin.ex.false') }}</option>
+              </select>
+            </dp-field>
+          } @else {
+            <dp-field [label]="i18n.t('admin.ex.options')" [hint]="i18n.t('admin.ex.optionsHint')">
+              <textarea dpInput formControlName="options" rows="4"></textarea>
+            </dp-field>
+          }
+          <div class="ad-row">
+            <dp-field
+              [label]="i18n.t('lesson.objectives')"
+              [optionalText]="i18n.t('common.optional')"
+            >
+              <select dpInput formControlName="objectiveId">
+                <option value="">—</option>
+                @for (o of l.objectives; track o.id) {
+                  <option [value]="o.id">{{ o.description }}</option>
+                }
+              </select>
+            </dp-field>
+            <dp-field
+              [label]="i18n.t('admin.ex.errorTag')"
+              [hint]="i18n.t('admin.ex.errorTagHint')"
+              [optionalText]="i18n.t('common.optional')"
+              ><input dpInput formControlName="errorTag"
+            /></dp-field>
+            <dp-field
+              [label]="i18n.t('admin.ex.explanation')"
+              [optionalText]="i18n.t('common.optional')"
+              ><input dpInput formControlName="explanation"
+            /></dp-field>
+          </div>
+          <p class="ad-help">{{ i18n.t('admin.ex.apiHint') }}</p>
+          <button dpButton type="submit" icon="plus" class="justify-self-start">
+            {{ i18n.t('admin.create') }}
+          </button>
+        </form>
+      </section>
+    }
+  </dp-page-state>
+</div>

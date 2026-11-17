@@ -56,8 +56,15 @@ class MigrationIT extends IntegrationTest {
 
   @Test
   void devSeedIsFlaggedAsSample() {
+    // Every lesson of the seeded course is flagged (other tests may add real, non-sample content).
     Integer nonSample =
-        jdbc.queryForObject("select count(*) from lessons where is_sample = false", Integer.class);
+        jdbc.queryForObject(
+            """
+            select count(*) from lessons l join modules m on m.id = l.module_id
+            join course_levels lv on lv.id = m.level_id
+            where lv.course_id = '10000000-0000-4000-8000-000000000001' and l.is_sample = false
+            """,
+            Integer.class);
     Integer sample =
         jdbc.queryForObject("select count(*) from lessons where is_sample = true", Integer.class);
     assertThat(nonSample).isZero();

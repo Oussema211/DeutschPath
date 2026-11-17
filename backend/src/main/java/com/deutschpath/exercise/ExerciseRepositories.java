@@ -39,6 +39,8 @@ interface AssessmentAttemptRepository extends JpaRepository<AssessmentAttempt, U
 }
 
 interface StudentAnswerRepository extends JpaRepository<StudentAnswer, UUID> {
+  boolean existsByExerciseId(UUID exerciseId);
+
   @Query("select count(distinct a.exerciseId) from StudentAnswer a where a.userId = :userId and a.exerciseId in :exerciseIds")
   int countDistinctAnswered(UUID userId, Collection<UUID> exerciseIds);
 

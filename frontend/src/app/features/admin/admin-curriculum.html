@@ -1,0 +1,198 @@
+<ng-template #inlineForm let-kind="kind">
+  <form class="ad-inline" (submit)="$event.preventDefault(); save()">
+    <input
+      class="dp-input"
+      [value]="name()"
+      (input)="name.set($any($event.target).value)"
+      [placeholder]="i18n.t('admin.title')"
+      required
+      maxlength="160"
+      [attr.aria-label]="i18n.t('admin.title')"
+    />
+    @if (kind === 'course') {
+      <input
+        class="dp-input"
+        [value]="extra()"
+        (input)="extra.set($any($event.target).value)"
+        placeholder="slug-du-cours"
+        pattern="[a-z0-9]+(-[a-z0-9]+)*"
+        required
+        [attr.aria-label]="'slug'"
+      />
+    } @else if (kind === 'level') {
+      <select
+        class="dp-select ad-status"
+        [value]="extra()"
+        (change)="extra.set($any($event.target).value)"
+        [attr.aria-label]="'CEFR'"
+      >
+        @for (c of ['A0', 'A1', 'A2', 'B1', 'B2']; track c) {
+          <option [value]="c">{{ c }}</option>
+        }
+      </select>
+    } @else if (kind === 'lesson') {
+      <input
+        class="dp-input"
+        type="number"
+        min="1"
+        max="240"
+        [value]="extra()"
+        (input)="extra.set($any($event.target).value)"
+        [attr.aria-label]="i18n.t('admin.minutes')"
+        style="max-width: 100px"
+      />
+    }
+    <button dpButton type="submit" size="sm" icon="check" [loading]="busy()">
+      {{ i18n.t('admin.create') }}
+    </button>
+    <button dpButton type="button" size="sm" variant="ghost" (click)="adding.set(null)">
+      {{ i18n.t('common.cancel') }}
+    </button>
+  </form>
+</ng-template>
+
+<div class="dp-container st-page">
+  <header class="st-head">
+    <div>
+      <p class="dp-eyebrow">{{ i18n.t('admin.badge') }}</p>
+      <h1 class="dp-h1">{{ i18n.t('admin.nav.curriculum') }}</h1>
+      <p class="st-lede">{{ i18n.t('admin.curriculum.lede') }}</p>
+    </div>
+    <button dpButton icon="plus" (click)="start({ kind: 'course' })">
+      {{ i18n.t('admin.addCourse') }}
+    </button>
+  </header>
+  @if (isAdding('course')) {
+    <div class="dp-card">
+      <ng-container *ngTemplateOutlet="inlineForm; context: { kind: 'course' }" />
+    </div>
+  }
+
+  <dp-page-state
+    [loading]="tree.loading()"
+    [error]="tree.error()"
+    [hasData]="!!tree.data()"
+    (retry)="tree.reload()"
+  >
+    <div class="ad-tree">
+      @for (c of tree.data() ?? []; track c.id) {
+        <section class="dp-card p-3">
+          <div class="ad-node">
+            <dp-icon name="book-open" [size]="18" />
+            <span class="ad-node__title" dir="auto">{{ c.title }}</span>
+            @if (c.sample) {
+              <dp-badge tone="warning">{{ i18n.t('common.sampleContent') }}</dp-badge>
+            }
+            <select
+              class="dp-select ad-status"
+              [value]="c.status"
+              (change)="setStatus('courses', c.id, c.title, $any($event.target).value)"
+              [attr.aria-label]="i18n.t('admin.status')"
+            >
+              @for (s of statuses; track s) {
+                <option [value]="s" [selected]="s === c.status">
+                  {{ i18n.t($any('admin.status.' + s)) }}
+                </option>
+              }
+            </select>
+            <button
+              dpButton
+              variant="ghost"
+              size="sm"
+              icon="plus"
+              (click)="start({ kind: 'level', parent: c.id })"
+            >
+              {{ i18n.t('admin.addLevel') }}
+            </button>
+          </div>
+          @if (isAdding('level', c.id)) {
+            <ng-container *ngTemplateOutlet="inlineForm; context: { kind: 'level' }" />
+          }
+          <div class="ad-children">
+            @for (lv of c.levels; track lv.id) {
+              <div class="ad-node">
+                <strong>{{ lv.cefr }}</strong>
+                <span class="ad-node__title" dir="auto">{{ lv.title }}</span>
+                <select
+                  class="dp-select ad-status"
+                  (change)="setStatus('levels', lv.id, lv.title, $any($event.target).value)"
+                  [attr.aria-label]="i18n.t('admin.status')"
+                >
+                  @for (s of statuses; track s) {
+                    <option [value]="s" [selected]="s === lv.status">
+                      {{ i18n.t($any('admin.status.' + s)) }}
+                    </option>
+                  }
+                </select>
+                <button
+                  dpButton
+                  variant="ghost"
+                  size="sm"
+                  icon="plus"
+                  (click)="start({ kind: 'module', parent: lv.id })"
+                >
+                  {{ i18n.t('admin.addModule') }}
+                </button>
+              </div>
+              @if (isAdding('module', lv.id)) {
+                <ng-container *ngTemplateOutlet="inlineForm; context: { kind: 'module' }" />
+              }
+              <div class="ad-children">
+                @for (m of lv.modules; track m.id) {
+                  <div class="ad-node">
+                    <dp-icon name="layers" [size]="16" />
+                    <span class="ad-node__title" dir="auto">{{ m.title }}</span>
+                    <select
+                      class="dp-select ad-status"
+                      (change)="setStatus('modules', m.id, m.title, $any($event.target).value)"
+                      [attr.aria-label]="i18n.t('admin.status')"
+                    >
+                      @for (s of statuses; track s) {
+                        <option [value]="s" [selected]="s === m.status">
+                          {{ i18n.t($any('admin.status.' + s)) }}
+                        </option>
+                      }
+                    </select>
+                    <button
+                      dpButton
+                      variant="ghost"
+                      size="sm"
+                      icon="plus"
+                      (click)="start({ kind: 'lesson', parent: m.id })"
+                    >
+                      {{ i18n.t('admin.addLesson') }}
+                    </button>
+                  </div>
+                  @if (isAdding('lesson', m.id)) {
+                    <ng-container *ngTemplateOutlet="inlineForm; context: { kind: 'lesson' }" />
+                  }
+                  <div class="ad-children">
+                    @for (l of m.lessons; track l.id) {
+                      <div class="ad-node">
+                        <dp-icon name="file-text" [size]="16" />
+                        <span class="ad-node__title" dir="auto">{{ l.title }}</span>
+                        <dp-badge [tone]="tone(l.status)">{{
+                          i18n.t($any('admin.status.' + l.status))
+                        }}</dp-badge>
+                        <a
+                          dpButton
+                          variant="secondary"
+                          size="sm"
+                          icon="pencil"
+                          [routerLink]="['/admin/lessons', l.id]"
+                          >{{ i18n.t('admin.edit') }}</a
+                        >
+                      </div>
+                    }
+                  </div>
+                }
+              </div>
+            }
+          </div>
+        </section>
+      } @empty {
+        <p class="dp-muted">{{ i18n.t('admin.curriculum.empty') }}</p>
+      }
+    </div>
+  </dp-page-state>
+</div>

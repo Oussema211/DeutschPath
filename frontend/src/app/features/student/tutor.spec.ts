@@ -24,15 +24,13 @@ function setup(available: boolean) {
   fixture.componentRef.setInput('c', 'c1');
   fixture.detectChanges();
   const http = TestBed.inject(HttpTestingController);
-  http
-    .expectOne('/api/tutor/status')
-    .flush({
-      available,
-      model: null,
-      dailyMessageLimit: 30,
-      messagesUsedToday: 0,
-      remainingToday: 30,
-    });
+  http.expectOne('/api/tutor/status').flush({
+    available,
+    model: null,
+    dailyMessageLimit: 30,
+    messagesUsedToday: 0,
+    remainingToday: 30,
+  });
   http.expectOne('/api/tutor/conversations').flush([conv]);
   http.expectOne('/api/student/profile').flush(profile);
   http.expectOne('/api/tutor/conversations/c1/messages').flush([]);

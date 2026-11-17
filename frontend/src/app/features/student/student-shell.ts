@@ -28,6 +28,11 @@ export const STUDENT_NAV: NavItem[] = [
         </a>
       </ng-container>
       <div dpShellFooter class="ss-footer">
+        @if (isStaff()) {
+          <a routerLink="/admin" class="ss-row"
+            ><dp-icon name="settings" [size]="18" />{{ i18n.t('nav.admin') }}</a
+          >
+        }
         <a routerLink="/app/profile" class="ss-row">
           <dp-avatar [name]="auth.user()?.displayName ?? '?'" [size]="32" />
           <span class="ss-name">{{ auth.user()?.displayName }}</span>
@@ -89,6 +94,7 @@ export class StudentShell {
   protected readonly auth = inject(AuthService);
   protected readonly i18n = inject(I18nService);
   protected readonly nav = computed(() => STUDENT_NAV);
+  protected readonly isStaff = computed(() => this.auth.hasRole('ADMIN', 'TEACHER'));
 
   protected logout(): void {
     this.auth.logout().subscribe();
