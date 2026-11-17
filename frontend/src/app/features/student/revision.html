@@ -1,0 +1,245 @@
+<div class="dp-container st-page">
+  <dp-page-state
+    [loading]="state.loading()"
+    [error]="state.error()"
+    [hasData]="!!state.data()"
+    (retry)="state.reload()"
+  >
+    @if (state.data(); as d) {
+      <header class="st-head dp-enter">
+        <div>
+          <p class="dp-eyebrow">{{ i18n.t('nav.revision') }}</p>
+          <h1 class="dp-h1">{{ i18n.t('rev.title') }}</h1>
+          <p class="st-lede">{{ i18n.t('rev.lede') }}</p>
+        </div>
+      </header>
+
+      <!-- Flashcard session -->
+      @if (inSession()) {
+        @if (card(); as c) {
+          <section class="rev-session" aria-live="polite">
+            <div class="rev-session__top">
+              <span class="dp-eyebrow">{{
+                i18n.t('rev.cardOf', { n: index() + 1, total: queue().length })
+              }}</span>
+              <dp-progress-bar
+                class="flex-1"
+                [value]="index()"
+                [max]="queue().length"
+                [height]="6"
+                [label]="i18n.t('progress.label')"
+              />
+              <button dpButton variant="ghost" size="sm" (click)="finish()">
+                {{ i18n.t('rev.stop') }}
+              </button>
+            </div>
+            <button
+              type="button"
+              class="rev-card"
+              [class.is-revealed]="revealed()"
+              (click)="revealed.set(true)"
+              [attr.aria-label]="revealed() ? null : i18n.t('rev.reveal')"
+            >
+              <span class="rev-card__front">
+                @if (c.article) {
+                  <dp-gender-tag [gender]="c.article" />
+                }
+                <span class="rev-card__word" lang="de">{{ c.german }}</span>
+                @if (c.plural && c.article) {
+                  <span class="rev-card__plural" lang="de">die {{ c.plural }}</span>
+                }
+              </span>
+              @if (revealed()) {
+                <span class="rev-card__back">
+                  <strong>{{ translation(c) }}</strong>
+                  @if (c.exampleDe) {
+                    <span class="dp-de" lang="de">{{ c.exampleDe }}</span>
+                    @if (c.exampleTranslation) {
+                      <span class="dp-muted">{{ c.exampleTranslation }}</span>
+                    }
+                  }
+                </span>
+              } @else {
+                <span class="rev-card__hint"
+                  ><dp-icon name="eye" [size]="16" /> {{ i18n.t('rev.reveal') }}</span
+                >
+              }
+            </button>
+            @if (revealed()) {
+              <div class="rev-ratings" role="group" [attr.aria-label]="i18n.t('rev.rateLabel')">
+                @for (r of ratings; track r.value) {
+                  <button
+                    type="button"
+                    class="rev-rate rev-rate--{{ r.tone }}"
+                    [disabled]="reviewing()"
+                    (click)="rate(r.value)"
+                  >
+                    {{ i18n.t(r.key) }}
+                  </button>
+                }
+              </div>
+            } @else {
+              <button dpButton size="lg" [block]="true" icon="eye" (click)="revealed.set(true)">
+                {{ i18n.t('rev.reveal') }}
+              </button>
+            }
+          </section>
+        }
+      } @else if (finished()) {
+        <section class="dp-card">
+          <dp-empty-state
+            [title]="i18n.t('rev.done.title')"
+            [message]="i18n.t('rev.done.body', { n: reviewed(), known: known() })"
+          >
+            <dp-illus-cards-done dpEmptyArt />
+            <button dpButton dpEmptyAction (click)="close()">
+              {{ i18n.t('common.continue') }}
+            </button>
+          </dp-empty-state>
+        </section>
+      } @else {
+        <section class="dp-card st-card rev-start" aria-labelledby="rev-vocab">
+          <h2 id="rev-vocab" class="st-card__title">
+            <dp-icon name="layers" [size]="18" />{{ i18n.t('dash.vocab.title') }}
+          </h2>
+          @if (d.overview.vocabulary.total === 0) {
+            <dp-empty-state
+              [compact]="true"
+              [title]="i18n.t('rev.empty.title')"
+              [message]="i18n.t('rev.empty.body')"
+            >
+              <dp-illus-cards-done dpEmptyArt />
+              <a dpButton dpEmptyAction routerLink="/app/path" variant="secondary">{{
+                i18n.t('nav.path')
+              }}</a>
+            </dp-empty-state>
+          } @else {
+            <div class="st-stats">
+              <div>
+                <strong class="st-big dp-num">{{ d.overview.vocabulary.due }}</strong
+                ><span>{{ i18n.t('dash.vocab.due') }}</span>
+              </div>
+              <div>
+                <strong class="st-big dp-num">{{ d.overview.vocabulary.learned }}</strong
+                ><span>{{ i18n.t('dash.vocab.learned') }}</span>
+              </div>
+              <div>
+                <strong class="st-big dp-num">{{ d.overview.vocabulary.total }}</strong
+                ><span>{{ i18n.t('dash.vocab.total') }}</span>
+              </div>
+            </div>
+            @if (d.due.length) {
+              <button dpButton size="lg" variant="accent" icon="play" (click)="start()">
+                {{ i18n.t('rev.start', { n: d.due.length }) }}
+              </button>
+            } @else {
+              <p class="m-0">
+                <dp-icon name="circle-check" [size]="16" /> {{ i18n.t('rev.nothingDue') }}
+                @if (d.overview.vocabulary.nextDueAt) {
+                  {{ i18n.t('dash.vocab.next') }}
+                  {{ d.overview.vocabulary.nextDueAt | relativeTime }}
+                }
+              </p>
+            }
+          }
+        </section>
+      }
+
+      @if (!inSession()) {
+        <div class="st-grid rev-grid">
+          <section class="dp-card st-card" aria-labelledby="rev-weak">
+            <h2 id="rev-weak" class="st-card__title">
+              <dp-icon name="target" [size]="18" />{{ i18n.t('dash.weak.title') }}
+            </h2>
+            @if (d.overview.weakAreas.length === 0) {
+              <p class="dp-muted m-0">{{ i18n.t('dash.weak.empty') }}</p>
+            } @else {
+              <ul class="st-list">
+                @for (w of d.overview.weakAreas; track w.tag) {
+                  <li class="st-list__row">
+                    <span class="st-list__main">
+                      <strong dir="auto">{{ w.label }}</strong>
+                      <span class="dp-muted text-sm"
+                        >{{ i18n.t('dash.weak.count', { n: w.occurrences }) }}
+                        @if (w.lessonTitle) {
+                          · {{ w.lessonTitle }}
+                        }
+                      </span>
+                    </span>
+                    @if (w.lessonId) {
+                      <a
+                        dpButton
+                        variant="ghost"
+                        size="sm"
+                        [routerLink]="['/app/lessons', w.lessonId]"
+                        trailingIcon="chevron-right"
+                        >{{ i18n.t('dash.weak.cta') }}</a
+                      >
+                    }
+                  </li>
+                }
+              </ul>
+            }
+          </section>
+          <section class="dp-card st-card" aria-labelledby="rev-lessons">
+            <h2 id="rev-lessons" class="st-card__title">
+              <dp-icon name="book-open" [size]="18" />{{ i18n.t('rev.lessons.title') }}
+            </h2>
+            @if (d.overview.lessonsToReview.length === 0) {
+              <p class="dp-muted m-0">{{ i18n.t('rev.lessons.empty') }}</p>
+            } @else {
+              <ul class="st-list">
+                @for (l of d.overview.lessonsToReview; track l.id) {
+                  <li class="st-list__row">
+                    <span class="st-list__main">
+                      <strong dir="auto">{{ l.title }}</strong>
+                      <span class="dp-muted text-sm">
+                        {{
+                          l.reason === 'LOW_SCORE'
+                            ? i18n.t('rev.lessons.lowScore', { n: l.bestScore ?? 0 })
+                            : i18n.t('rev.lessons.old')
+                        }}
+                      </span>
+                    </span>
+                    <a
+                      dpButton
+                      variant="ghost"
+                      size="sm"
+                      [routerLink]="['/app/lessons', l.id]"
+                      trailingIcon="chevron-right"
+                      >{{ i18n.t('rev.lessons.cta') }}</a
+                    >
+                  </li>
+                }
+              </ul>
+            }
+          </section>
+          <section class="dp-card st-card" aria-labelledby="rev-history">
+            <h2 id="rev-history" class="st-card__title">
+              <dp-icon name="clock" [size]="18" />{{ i18n.t('rev.history') }}
+            </h2>
+            @if (d.overview.recentSessions.length === 0) {
+              <p class="dp-muted m-0">{{ i18n.t('rev.history.empty') }}</p>
+            } @else {
+              <ul class="st-list">
+                @for (s of d.overview.recentSessions; track s.id) {
+                  <li class="st-list__row">
+                    <span class="st-list__main">
+                      <strong>{{
+                        i18n.t('rev.history.cards', { n: s.itemsReviewed, known: s.itemsCorrect })
+                      }}</strong>
+                      <span class="dp-muted text-sm">{{ s.startedAt | relativeTime }}</span>
+                    </span>
+                    @if (!s.completedAt) {
+                      <dp-badge>{{ i18n.t('rev.history.open') }}</dp-badge>
+                    }
+                  </li>
+                }
+              </ul>
+            }
+          </section>
+        </div>
+      }
+    }
+  </dp-page-state>
+</div>

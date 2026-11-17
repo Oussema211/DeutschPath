@@ -1,9 +1,77 @@
 import { Routes } from '@angular/router';
+import { authGuard, guestGuard, notOnboardedGuard, onboardedGuard } from './core/auth/guards';
 
 export const routes: Routes = [
-  // Phase 1: the landing page arrives in Phase 2; until then the root opens the design system.
-  { path: '', pathMatch: 'full', redirectTo: 'design' },
   {
+    path: '',
+    pathMatch: 'full',
+    title: 'DeutschPath — Apprends l’allemand de A0 à B2',
+    loadComponent: () => import('./features/landing/landing').then((m) => m.Landing),
+  },
+  {
+    path: 'login',
+    title: 'Connexion · DeutschPath',
+    canActivate: [guestGuard],
+    loadComponent: () => import('./features/auth/login').then((m) => m.Login),
+  },
+  {
+    path: 'register',
+    title: 'Créer un compte · DeutschPath',
+    canActivate: [guestGuard],
+    loadComponent: () => import('./features/auth/register').then((m) => m.Register),
+  },
+  {
+    path: 'welcome',
+    title: 'Bienvenue · DeutschPath',
+    canActivate: [authGuard, notOnboardedGuard],
+    loadComponent: () => import('./features/onboarding/onboarding').then((m) => m.Onboarding),
+  },
+  {
+    path: 'app',
+    canActivate: [authGuard, onboardedGuard],
+    loadComponent: () => import('./features/student/student-shell').then((m) => m.StudentShell),
+    children: [
+      {
+        path: '',
+        pathMatch: 'full',
+        title: 'Aujourd’hui · DeutschPath',
+        loadComponent: () => import('./features/student/dashboard').then((m) => m.DashboardPage),
+      },
+      {
+        path: 'path',
+        title: 'Parcours · DeutschPath',
+        loadComponent: () => import('./features/student/path').then((m) => m.PathPage),
+      },
+      {
+        path: 'modules/:id',
+        title: 'Module · DeutschPath',
+        loadComponent: () => import('./features/student/module').then((m) => m.ModulePage),
+      },
+      {
+        path: 'lessons/:id',
+        title: 'Leçon · DeutschPath',
+        loadComponent: () =>
+          import('./features/student/lesson/lesson-page').then((m) => m.LessonPage),
+      },
+      {
+        path: 'revision',
+        title: 'Révision · DeutschPath',
+        loadComponent: () => import('./features/student/revision').then((m) => m.RevisionPage),
+      },
+      {
+        path: 'progress',
+        title: 'Progrès · DeutschPath',
+        loadComponent: () => import('./features/student/progress').then((m) => m.ProgressPage),
+      },
+      {
+        path: 'profile',
+        title: 'Profil · DeutschPath',
+        loadComponent: () => import('./features/student/profile').then((m) => m.ProfilePage),
+      },
+    ],
+  },
+  {
+    // Internal design-system reference (not linked from the product).
     path: 'design',
     loadChildren: () =>
       import('./features/design-gallery/design-gallery.routes').then(

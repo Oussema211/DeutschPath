@@ -159,8 +159,10 @@ class AuthIT extends IntegrationTest {
   }
 
   @Test
-  void refreshWithoutCookieIsUnauthorized() throws Exception {
-    mvc.perform(post("/api/auth/refresh")).andExpect(status().isUnauthorized());
+  void refreshWithoutCookieMeansNoSession() throws Exception {
+    mvc.perform(post("/api/auth/refresh")).andExpect(status().isNoContent());
+    mvc.perform(post("/api/auth/refresh").cookie(new Cookie("dp_refresh", "forged")))
+        .andExpect(status().isUnauthorized());
   }
 
   @Test

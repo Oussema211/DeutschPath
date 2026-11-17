@@ -1,0 +1,250 @@
+<div class="dp-container st-page">
+  <dp-page-state
+    [loading]="state.loading()"
+    [error]="state.error()"
+    [hasData]="!!d()"
+    (retry)="state.reload()"
+  >
+    @if (d(); as d) {
+      <header class="st-head dp-enter">
+        <div>
+          <p class="dp-eyebrow">{{ i18n.t(greeting()) }}</p>
+          <h1 class="dp-h1">{{ d.displayName }}</h1>
+        </div>
+        <div class="st-head__meta">
+          @if (d.currentLevel) {
+            <dp-level-badge [level]="d.currentLevel.cefr" />
+          }
+          @if (d.course?.sample) {
+            <dp-badge tone="warning" icon="info">{{ i18n.t('common.sampleContent') }}</dp-badge>
+          }
+        </div>
+      </header>
+
+      @if (!d.course) {
+        <div class="dp-card">
+          <dp-empty-state
+            [title]="i18n.t('dash.noCourse.title')"
+            [message]="i18n.t('dash.noCourse.body')"
+          >
+            <dp-illus-signpost dpEmptyArt />
+          </dp-empty-state>
+        </div>
+      } @else {
+        @if (d.nextLesson; as n) {
+          <dp-next-up-card
+            class="dp-enter"
+            [eyebrow]="eyebrow()"
+            [title]="n.title"
+            [objective]="n.summary ?? ''"
+            [level]="n.cefr"
+            [durationMin]="n.estimatedMinutes"
+            [reason]="n.moduleTitle"
+            [actionLabel]="
+              n.reason === 'IN_PROGRESS'
+                ? i18n.t('dash.next.resumeCta')
+                : i18n.t('dash.next.startCta')
+            "
+            [route]="['/app/lessons', n.id]"
+          />
+        } @else if (pathFinished()) {
+          <div class="dp-card st-finished">
+            <dp-empty-state
+              [title]="i18n.t('dash.finished.title')"
+              [message]="i18n.t('dash.finished.body')"
+            >
+              <dp-illus-cards-done dpEmptyArt />
+              <a dpButton dpEmptyAction routerLink="/app/revision" icon="rotate-ccw">{{
+                i18n.t('nav.revision')
+              }}</a>
+            </dp-empty-state>
+          </div>
+        }
+
+        <div class="st-grid">
+          <!-- Progress -->
+          <section class="dp-card st-card" aria-labelledby="dash-progress">
+            <h2 id="dash-progress" class="st-card__title">
+              <dp-icon name="map" [size]="18" />{{ i18n.t('dash.progress.title') }}
+            </h2>
+            <div class="st-progress">
+              <dp-progress-ring
+                [value]="d.overall.percent"
+                [size]="88"
+                [label]="i18n.t('progress.label')"
+              >
+                <strong class="dp-num text-lg">{{ d.overall.percent }}%</strong>
+              </dp-progress-ring>
+              <div class="grid gap-1">
+                <strong class="dp-num text-lg">{{
+                  i18n.t('dash.progress.lessons', {
+                    done: d.overall.completed,
+                    total: d.overall.total,
+                  })
+                }}</strong>
+                <span class="dp-muted text-sm">{{ d.course.title }}</span>
+              </div>
+            </div>
+            @if (d.currentModule; as m) {
+              <div class="st-module">
+                <div class="flex justify-between text-sm">
+                  <span class="font-semibold">{{ m.title }}</span>
+                  <span class="dp-muted dp-num">{{ m.completed }}/{{ m.total }}</span>
+                </div>
+                <dp-progress-bar [value]="m.completed" [max]="m.total" [label]="m.title" />
+              </div>
+            }
+            <a
+              dpButton
+              variant="secondary"
+              size="sm"
+              routerLink="/app/path"
+              trailingIcon="arrow-right"
+              >{{ i18n.t('dash.progress.cta') }}</a
+            >
+          </section>
+
+          <!-- Revision -->
+          <section class="dp-card st-card" aria-labelledby="dash-vocab">
+            <h2 id="dash-vocab" class="st-card__title">
+              <dp-icon name="layers" [size]="18" />{{ i18n.t('dash.vocab.title') }}
+            </h2>
+            @if (d.vocabulary.total === 0) {
+              <p class="dp-muted m-0">{{ i18n.t('dash.vocab.empty') }}</p>
+            } @else {
+              <div class="st-stats">
+                <div>
+                  <strong class="st-big dp-num">{{ d.vocabulary.due }}</strong
+                  ><span>{{ i18n.t('dash.vocab.due') }}</span>
+                </div>
+                <div>
+                  <strong class="st-big dp-num">{{ d.vocabulary.learned }}</strong
+                  ><span>{{ i18n.t('dash.vocab.learned') }}</span>
+                </div>
+                <div>
+                  <strong class="st-big dp-num">{{ d.vocabulary.total }}</strong
+                  ><span>{{ i18n.t('dash.vocab.total') }}</span>
+                </div>
+              </div>
+              @if (d.vocabulary.due > 0) {
+                <a
+                  dpButton
+                  variant="accent"
+                  size="sm"
+                  routerLink="/app/revision"
+                  icon="rotate-ccw"
+                  >{{ i18n.t('dash.vocab.cta', { n: d.vocabulary.due }) }}</a
+                >
+              } @else if (d.vocabulary.nextDueAt) {
+                <p class="dp-muted m-0 text-sm">
+                  {{ i18n.t('dash.vocab.next') }} {{ d.vocabulary.nextDueAt | relativeTime }}
+                </p>
+              }
+            }
+          </section>
+
+          <!-- Streak & goal -->
+          <section class="dp-card st-card" aria-labelledby="dash-streak">
+            <h2 id="dash-streak" class="st-card__title">
+              <dp-icon name="flame" [size]="18" />{{ i18n.t('dash.streak.title') }}
+            </h2>
+            <div class="st-streak">
+              <strong class="st-big dp-num">{{ d.streakDays }}</strong>
+              <span>{{ i18n.t(d.streakDays === 1 ? 'dash.streak.day' : 'dash.streak.days') }}</span>
+            </div>
+            <p class="dp-muted m-0 text-sm">
+              @if (d.streakDays === 0) {
+                {{ i18n.t('dash.streak.zero') }}
+              } @else {
+                {{ i18n.t('dash.streak.keep') }}
+              }
+            </p>
+            @if (d.dailyGoalMinutes) {
+              <p class="m-0 text-sm">
+                <dp-icon name="target" [size]="16" />
+                {{ i18n.t('dash.goal', { n: d.dailyGoalMinutes }) }}
+              </p>
+            }
+          </section>
+
+          <!-- Weak areas -->
+          <section class="dp-card st-card st-card--wide" aria-labelledby="dash-weak">
+            <h2 id="dash-weak" class="st-card__title">
+              <dp-icon name="target" [size]="18" />{{ i18n.t('dash.weak.title') }}
+            </h2>
+            @if (d.weakAreas.length === 0) {
+              <p class="dp-muted m-0">{{ i18n.t('dash.weak.empty') }}</p>
+            } @else {
+              <ul class="st-list">
+                @for (w of d.weakAreas; track w.tag) {
+                  <li class="st-list__row">
+                    <span class="st-list__main">
+                      <strong dir="auto">{{ w.label }}</strong>
+                      <span class="dp-muted text-sm"
+                        >{{ i18n.t('dash.weak.count', { n: w.occurrences }) }} ·
+                        {{ w.lastSeenAt | relativeTime }}</span
+                      >
+                    </span>
+                    @if (w.lessonId) {
+                      <a
+                        dpButton
+                        variant="ghost"
+                        size="sm"
+                        [routerLink]="['/app/lessons', w.lessonId]"
+                        trailingIcon="chevron-right"
+                        >{{ i18n.t('dash.weak.cta') }}</a
+                      >
+                    }
+                  </li>
+                }
+              </ul>
+            }
+          </section>
+
+          <!-- Activity -->
+          <section class="dp-card st-card st-card--wide" aria-labelledby="dash-activity">
+            <h2 id="dash-activity" class="st-card__title">
+              <dp-icon name="clock" [size]="18" />{{ i18n.t('dash.activity.title') }}
+            </h2>
+            @if (d.recentActivity.length === 0) {
+              <p class="dp-muted m-0">{{ i18n.t('dash.activity.empty') }}</p>
+            } @else {
+              <ul class="st-list">
+                @for (a of d.recentActivity; track $index) {
+                  <li class="st-list__row">
+                    <span class="st-activity-icon"
+                      ><dp-icon [name]="activity(a).icon" [size]="16"
+                    /></span>
+                    <span class="st-list__main">
+                      <strong dir="auto">{{ a.title }}</strong>
+                      <span class="dp-muted text-sm"
+                        >{{ activity(a).label }}
+                        @if (a.score != null) {
+                          · {{ a.score }}%
+                        }
+                        · {{ a.at | relativeTime }}</span
+                      >
+                    </span>
+                  </li>
+                }
+              </ul>
+            }
+          </section>
+
+          @if (d.achievements.length) {
+            <section class="dp-card st-card st-card--wide" aria-labelledby="dash-ach">
+              <h2 id="dash-ach" class="st-card__title">
+                <dp-icon name="trophy" [size]="18" />{{ i18n.t('dash.achievements') }}
+              </h2>
+              <ul class="st-achievements">
+                @for (a of d.achievements; track a.code) {
+                  <li><dp-icon name="star" [size]="16" />{{ a.title }}</li>
+                }
+              </ul>
+            </section>
+          }
+        </div>
+      }
+    }
+  </dp-page-state>
+</div>

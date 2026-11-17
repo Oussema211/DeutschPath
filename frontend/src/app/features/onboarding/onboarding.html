@@ -1,0 +1,124 @@
+<div class="onb">
+  <header class="dp-container onb__top">
+    <dp-logo [height]="32" />
+    <dp-stepper class="onb__stepper" [steps]="steps()" [activeIndex]="step()" />
+  </header>
+
+  <main class="dp-container onb__main">
+    @switch (step()) {
+      @case (0) {
+        <section class="onb__panel dp-enter" aria-labelledby="onb-goal">
+          <p class="dp-eyebrow">{{ i18n.t('onb.hello', { name: name() }) }}</p>
+          <h1 id="onb-goal" class="dp-display onb__title">{{ i18n.t('onb.goal.title') }}</h1>
+          <p class="dp-muted onb__lede">{{ i18n.t('onb.goal.lede') }}</p>
+          <div class="onb__grid" role="radiogroup" [attr.aria-labelledby]="'onb-goal'">
+            @for (g of goals; track g.value) {
+              <button
+                type="button"
+                role="radio"
+                class="onb-choice"
+                [attr.aria-checked]="goal() === g.value"
+                (click)="goal.set(g.value)"
+              >
+                <span class="onb-choice__icon"><dp-icon [name]="g.icon!" [size]="22" /></span>
+                <span class="onb-choice__text">
+                  <strong>{{ i18n.t(g.label) }}</strong>
+                  <span>{{ i18n.t(g.hint!) }}</span>
+                </span>
+                <dp-icon name="check" class="onb-choice__check" [size]="18" />
+              </button>
+            }
+          </div>
+        </section>
+      }
+      @case (1) {
+        <section class="onb__panel dp-enter" aria-labelledby="onb-time">
+          <h1 id="onb-time" class="dp-display onb__title">{{ i18n.t('onb.time.title') }}</h1>
+          <p class="dp-muted onb__lede">{{ i18n.t('onb.time.lede') }}</p>
+          <div class="onb__grid onb__grid--4" role="radiogroup" aria-labelledby="onb-time">
+            @for (m of minuteChoices; track m.value) {
+              <button
+                type="button"
+                role="radio"
+                class="onb-choice onb-choice--stack"
+                [attr.aria-checked]="minutes() === m.value"
+                (click)="minutes.set(m.value)"
+              >
+                <span class="onb-choice__big">{{ m.value }}<small> min</small></span>
+                <strong>{{ i18n.t(m.label) }}</strong>
+                <span class="dp-muted text-sm">{{ i18n.t(m.hint!) }}</span>
+              </button>
+            }
+          </div>
+        </section>
+      }
+      @case (2) {
+        <section class="onb__panel dp-enter" aria-labelledby="onb-level">
+          <h1 id="onb-level" class="dp-display onb__title">{{ i18n.t('onb.level.title') }}</h1>
+          <p class="dp-muted onb__lede">{{ i18n.t('onb.level.lede') }}</p>
+          <div class="onb__grid onb__grid--2" role="radiogroup" aria-labelledby="onb-level">
+            @for (l of levels; track l.value) {
+              <button
+                type="button"
+                role="radio"
+                class="onb-choice"
+                [attr.aria-checked]="startLevel() === l.value"
+                (click)="startLevel.set(l.value)"
+              >
+                <span class="onb-choice__icon"><dp-icon [name]="l.icon!" [size]="22" /></span>
+                <span class="onb-choice__text">
+                  <strong>{{ i18n.t(l.label) }}</strong>
+                  <span>{{ i18n.t(l.hint!) }}</span>
+                </span>
+                <dp-icon name="check" class="onb-choice__check" [size]="18" />
+              </button>
+            }
+          </div>
+          <fieldset class="onb__target">
+            <legend class="dp-title">
+              {{ i18n.t('onb.target.title') }}
+              <span class="dp-muted text-sm font-normal">({{ i18n.t('common.optional') }})</span>
+            </legend>
+            <div class="flex flex-wrap gap-2">
+              @for (t of targets; track t) {
+                <button
+                  type="button"
+                  class="onb-chip"
+                  [attr.aria-pressed]="targetLevel() === t"
+                  (click)="targetLevel.set(targetLevel() === t ? null : t)"
+                >
+                  {{ t }}
+                </button>
+              }
+            </div>
+          </fieldset>
+          <p class="dp-muted text-sm onb__note">
+            <dp-icon name="info" [size]="16" /> {{ i18n.t('onb.level.note') }}
+          </p>
+        </section>
+      }
+    }
+  </main>
+
+  <footer class="onb__footer">
+    <div class="dp-container onb__footer-inner">
+      @if (step() > 0) {
+        <button dpButton variant="ghost" icon="arrow-left" (click)="back()" [disabled]="saving()">
+          {{ i18n.t('common.back') }}
+        </button>
+      } @else {
+        <span></span>
+      }
+      <button
+        dpButton
+        size="lg"
+        trailingIcon="arrow-right"
+        [disabled]="!canContinue()"
+        [loading]="saving()"
+        (click)="next()"
+      >
+        {{ step() < 2 ? i18n.t('common.continue') : i18n.t('onb.finish') }}
+      </button>
+    </div>
+  </footer>
+</div>

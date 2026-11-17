@@ -1,0 +1,464 @@
+<div class="dp-container st-page lp">
+  <dp-page-state
+    [loading]="lesson.loading()"
+    [error]="lesson.error()"
+    [hasData]="!!lesson.data()"
+    (retry)="lesson.reload()"
+  >
+    @if (lesson.data(); as l) {
+      <nav class="lp-crumbs" [attr.aria-label]="i18n.t('lesson.breadcrumb')">
+        <a routerLink="/app/path">{{ i18n.t('nav.path') }}</a>
+        <dp-icon name="chevron-right" [size]="14" />
+        <a [routerLink]="['/app/modules', l.module.id]" dir="auto">{{ l.module.title }}</a>
+      </nav>
+
+      <header class="lp-head dp-enter">
+        <div class="lp-head__meta">
+          <dp-level-badge [level]="l.module.level.cefr" size="sm" />
+          <span class="lp-chip"
+            ><dp-icon name="clock" [size]="14" />{{
+              i18n.t('common.minutes', { n: l.estimatedMinutes })
+            }}</span
+          >
+          <dp-lesson-state
+            [state]="
+              l.state === 'LOCKED'
+                ? 'locked'
+                : l.state === 'COMPLETED'
+                  ? 'completed'
+                  : l.state === 'IN_PROGRESS'
+                    ? 'in_progress'
+                    : 'available'
+            "
+            [size]="22"
+            [showLabel]="true"
+          />
+          @if (l.sample) {
+            <dp-badge tone="warning" icon="info">{{ i18n.t('common.sampleContent') }}</dp-badge>
+          }
+        </div>
+        <h1 class="dp-display lp-title" dir="auto">{{ l.title }}</h1>
+        @if (l.summary) {
+          <p class="st-lede" dir="auto">{{ l.summary }}</p>
+        }
+      </header>
+
+      @if (l.locked) {
+        <section class="dp-card lp-locked" aria-labelledby="locked-title">
+          <dp-lesson-state state="locked" [size]="56" />
+          <h2 id="locked-title" class="dp-h3">{{ i18n.t('lesson.locked.title') }}</h2>
+          <p class="dp-muted m-0">{{ i18n.t('lesson.locked.body') }}</p>
+          <ul class="lp-prereqs">
+            @for (p of l.prerequisites; track p.id) {
+              <li>
+                <dp-icon [name]="p.completed ? 'circle-check' : 'lock'" [size]="18" />
+                <a [routerLink]="['/app/lessons', p.id]">{{ p.title }}</a>
+              </li>
+            }
+          </ul>
+        </section>
+      } @else {
+        <dp-stepper
+          [steps]="steps()"
+          [activeIndex]="stepIndex()"
+          [navigable]="true"
+          (stepSelect)="goTo($event)"
+        />
+
+        @switch (step()) {
+          <!-- ============================== LEARN ============================== -->
+          @case ('learn') {
+            <div class="lp-learn dp-enter">
+              <div class="lp-learn__main">
+                @if (media().length) {
+                  @for (r of media(); track r.id) {
+                    <dp-media-player [resource]="r" />
+                  }
+                } @else {
+                  <div class="lp-novideo">
+                    <dp-icon name="video" [size]="20" />
+                    <span>{{ i18n.t('lesson.noVideo') }}</span>
+                  </div>
+                }
+                @if (l.explanation) {
+                  <article class="dp-card lp-explain">
+                    <div class="dp-prose" dir="auto" [innerHTML]="l.explanation | markdown"></div>
+                  </article>
+                }
+                @if (l.examples?.length) {
+                  <section class="dp-card lp-examples" aria-labelledby="ex-title">
+                    <h2 id="ex-title" class="st-card__title">
+                      <dp-icon name="languages" [size]="18" />{{ i18n.t('lesson.examples') }}
+                    </h2>
+                    <ul>
+                      @for (ex of l.examples; track $index) {
+                        <li>
+                          <p class="dp-de lp-examples__de" lang="de">{{ ex.german }}</p>
+                          @if (i18n.locale() === 'ar' && ex.translationAr) {
+                            <p class="lp-examples__tr" lang="ar" dir="rtl">
+                              {{ ex.translationAr }}
+                            </p>
+                          } @else if (ex.translationFr) {
+                            <p class="lp-examples__tr" lang="fr">{{ ex.translationFr }}</p>
+                          }
+                          @if (ex.note) {
+                            <p class="lp-examples__note" dir="auto">{{ ex.note }}</p>
+                          }
+                        </li>
+                      }
+                    </ul>
+                  </section>
+                }
+                @for (r of links(); track r.id) {
+                  <a class="lp-link" [href]="r.url" target="_blank" rel="noopener noreferrer">
+                    <dp-icon name="external-link" [size]="16" />{{ r.title }}
+                  </a>
+                }
+              </div>
+              <aside class="lp-learn__side">
+                <section class="dp-card st-card" aria-labelledby="obj-title">
+                  <h2 id="obj-title" class="st-card__title">
+                    <dp-icon name="target" [size]="18" />{{ i18n.t('lesson.objectives') }}
+                  </h2>
+                  <ul class="lp-objectives">
+                    @for (o of l.objectives ?? []; track o.id) {
+                      <li dir="auto"><dp-icon name="check" [size]="16" />{{ o.description }}</li>
+                    }
+                  </ul>
+                </section>
+                @if (l.activities; as act) {
+                  <section class="dp-card st-card" aria-labelledby="req-title">
+                    <h2 id="req-title" class="st-card__title">
+                      <dp-icon name="flag" [size]="18" />{{ i18n.t('lesson.toComplete') }}
+                    </h2>
+                    <p class="m-0 text-sm">
+                      @if (act.assessment) {
+                        {{ i18n.t('lesson.rule.assessment', { n: act.assessment.passingScore }) }}
+                      } @else if (l.completionRule === 'MANUAL') {
+                        {{ i18n.t('lesson.rule.manual') }}
+                      } @else {
+                        {{ i18n.t('lesson.rule.exercises') }}
+                      }
+                    </p>
+                  </section>
+                }
+              </aside>
+            </div>
+            <div class="lp-actions">
+              <button
+                dpButton
+                size="lg"
+                trailingIcon="arrow-right"
+                (click)="goTo(l.activities?.practiceExerciseCount ? 'practice' : 'check')"
+              >
+                {{
+                  l.activities?.practiceExerciseCount
+                    ? i18n.t('lesson.toPractice')
+                    : i18n.t('lesson.toCheck')
+                }}
+              </button>
+            </div>
+          }
+
+          <!-- ============================== PRACTICE ============================== -->
+          @case ('practice') {
+            <section class="dp-card lp-panel dp-enter" aria-live="polite">
+              @if (practiceError()) {
+                <p class="m-0">{{ i18n.t('error.genericBody') }}</p>
+                <button dpButton variant="secondary" icon="rotate-ccw" (click)="loadPractice()">
+                  {{ i18n.t('common.retry') }}
+                </button>
+              } @else if (practice() === null) {
+                <p class="dp-muted m-0">{{ i18n.t('common.loading') }}</p>
+              } @else if (practice()!.length === 0) {
+                <p class="dp-muted m-0">{{ i18n.t('lesson.noPractice') }}</p>
+                <button dpButton trailingIcon="arrow-right" (click)="goTo('check')">
+                  {{ i18n.t('lesson.toCheck') }}
+                </button>
+              } @else if (currentExercise(); as ex) {
+                <div class="lp-panel__top">
+                  <span class="dp-eyebrow">{{
+                    i18n.t('lesson.exerciseOf', {
+                      n: practiceIndex() + 1,
+                      total: practice()!.length,
+                    })
+                  }}</span>
+                  <dp-progress-bar
+                    class="lp-panel__bar"
+                    [value]="practiceIndex() + (practiceFeedback() ? 1 : 0)"
+                    [max]="practice()!.length"
+                    [height]="6"
+                    [label]="i18n.t('progress.label')"
+                  />
+                </div>
+                <dp-exercise-player
+                  [exercise]="ex"
+                  [attempt]="practiceAttempt()"
+                  [disabled]="!!practiceFeedback() || checking()"
+                  (answerChange)="practiceAnswer.set($event)"
+                />
+                @if (practiceFeedback(); as fb) {
+                  <dp-exercise-feedback [feedback]="fb" />
+                  <div class="lp-actions lp-actions--split">
+                    @if (!fb.correct) {
+                      <button
+                        dpButton
+                        variant="secondary"
+                        icon="rotate-ccw"
+                        (click)="retryPractice()"
+                      >
+                        {{ i18n.t('lesson.tryAgain') }}
+                      </button>
+                    }
+                    <button dpButton trailingIcon="arrow-right" (click)="nextPractice()">
+                      {{
+                        practiceIndex() < practice()!.length - 1
+                          ? i18n.t('lesson.nextExercise')
+                          : i18n.t('lesson.toCheck')
+                      }}
+                    </button>
+                  </div>
+                } @else {
+                  <div class="lp-actions">
+                    <button
+                      dpButton
+                      size="lg"
+                      icon="check"
+                      [disabled]="!practiceAnswer()"
+                      [loading]="checking()"
+                      (click)="checkPractice()"
+                    >
+                      {{ i18n.t('lesson.check') }}
+                    </button>
+                  </div>
+                }
+              }
+            </section>
+          }
+
+          <!-- ============================== CHECK / FINISH ============================== -->
+          @case ('check') {
+            @if (hasAssessment()) {
+              @if (assessmentResult(); as res) {
+                <section
+                  class="dp-card lp-panel lp-result dp-enter"
+                  [class.lp-result--passed]="res.passed"
+                >
+                  <dp-progress-ring
+                    [value]="res.scorePercent"
+                    [size]="132"
+                    [stroke]="10"
+                    [tone]="res.passed ? 'success' : 'accent'"
+                    [label]="i18n.t('lesson.score')"
+                  >
+                    <strong class="lp-result__score dp-num">{{ res.scorePercent }}%</strong>
+                  </dp-progress-ring>
+                  <h2 class="dp-h2">
+                    {{
+                      res.passed ? i18n.t('lesson.result.passed') : i18n.t('lesson.result.failed')
+                    }}
+                  </h2>
+                  <p class="dp-muted m-0">
+                    {{ i18n.t('lesson.result.threshold', { n: res.passingScore }) }}
+                    @if (res.pendingReview) {
+                      · {{ i18n.t('lesson.result.pending') }}
+                    }
+                  </p>
+                  @if (res.lessonCompleted) {
+                    <p class="lp-result__done">
+                      <dp-icon name="circle-check" [size]="18" />
+                      {{ i18n.t('lesson.result.completed') }}
+                    </p>
+                  }
+                  <div class="lp-actions lp-actions--center">
+                    @if (res.passed) {
+                      <button dpButton size="lg" trailingIcon="arrow-right" (click)="goToNext()">
+                        {{
+                          l.next && l.next.state !== 'LOCKED'
+                            ? i18n.t('lesson.nextLesson')
+                            : i18n.t('lesson.backToPath')
+                        }}
+                      </button>
+                    } @else if (assessment()?.canAttempt) {
+                      <button dpButton size="lg" icon="rotate-ccw" (click)="startAssessment()">
+                        {{ i18n.t('lesson.retryCheck') }}
+                      </button>
+                      <button dpButton variant="secondary" (click)="goTo('learn')">
+                        {{ i18n.t('lesson.reviewLesson') }}
+                      </button>
+                    } @else {
+                      <p class="m-0">{{ i18n.t('lesson.noAttempts') }}</p>
+                    }
+                  </div>
+                </section>
+                <section aria-labelledby="fb-title" class="grid gap-3">
+                  <h2 id="fb-title" class="dp-h3">{{ i18n.t('lesson.result.details') }}</h2>
+                  @for (f of res.feedback; track f.exerciseId; let i = $index) {
+                    <div class="dp-card lp-fbitem">
+                      <p class="lp-fbitem__q">
+                        <span class="dp-muted">{{ i + 1 }}.</span> {{ exerciseTitle(f.exerciseId) }}
+                      </p>
+                      <dp-exercise-feedback [feedback]="f" />
+                    </div>
+                  }
+                </section>
+              } @else if (assessmentStarted() && assessment(); as a) {
+                <section class="grid gap-4 dp-enter" aria-labelledby="check-title">
+                  <div class="lp-panel__top">
+                    <h2 id="check-title" class="dp-h3">{{ a.title }}</h2>
+                    <span class="dp-muted dp-num text-sm">{{
+                      i18n.t('lesson.answered', { n: answeredCount(), total: a.exercises.length })
+                    }}</span>
+                  </div>
+                  @for (ex of a.exercises; track ex.id; let i = $index) {
+                    <div class="dp-card lp-panel">
+                      <span class="dp-eyebrow">{{
+                        i18n.t('lesson.question', { n: i + 1, total: a.exercises.length })
+                      }}</span>
+                      <dp-exercise-player
+                        [exercise]="ex"
+                        [disabled]="submittingAssessment()"
+                        (answerChange)="setAssessmentAnswer(ex.id, $event)"
+                      />
+                    </div>
+                  }
+                  <div class="lp-actions lp-actions--sticky">
+                    <button
+                      dpButton
+                      size="lg"
+                      icon="send"
+                      [disabled]="!allAssessmentAnswered()"
+                      [loading]="submittingAssessment()"
+                      (click)="submitAssessment()"
+                    >
+                      {{ i18n.t('lesson.submitCheck') }}
+                    </button>
+                  </div>
+                </section>
+              } @else {
+                @let s = l.activities!.assessment!;
+                <section class="dp-card lp-panel lp-intro dp-enter" aria-labelledby="intro-title">
+                  <h2 id="intro-title" class="dp-h2">{{ s.title }}</h2>
+                  <ul class="lp-facts">
+                    <li>
+                      <dp-icon name="file-text" [size]="18" />{{
+                        i18n.t('lesson.check.questions', { n: s.questionCount })
+                      }}
+                    </li>
+                    <li>
+                      <dp-icon name="target" [size]="18" />{{
+                        i18n.t('lesson.check.threshold', { n: s.passingScore })
+                      }}
+                    </li>
+                    <li>
+                      <dp-icon name="rotate-ccw" [size]="18" />
+                      @if (s.maxAttempts) {
+                        {{
+                          i18n.t('lesson.check.attemptsLimited', {
+                            used: s.attemptsUsed,
+                            max: s.maxAttempts,
+                          })
+                        }}
+                      } @else {
+                        {{ i18n.t('lesson.check.attemptsUnlimited', { used: s.attemptsUsed }) }}
+                      }
+                    </li>
+                    @if (s.bestScore != null) {
+                      <li>
+                        <dp-icon name="trophy" [size]="18" />{{
+                          i18n.t('lesson.check.best', { n: s.bestScore })
+                        }}
+                      </li>
+                    }
+                  </ul>
+                  @if (l.state === 'COMPLETED') {
+                    <p class="lp-result__done">
+                      <dp-icon name="circle-check" [size]="18" />
+                      {{ i18n.t('lesson.alreadyCompleted') }}
+                    </p>
+                  }
+                  <div class="lp-actions lp-actions--split">
+                    @if (s.maxAttempts == null || s.attemptsUsed < s.maxAttempts) {
+                      <button dpButton size="lg" icon="play" (click)="startAssessment()">
+                        {{
+                          s.attemptsUsed ? i18n.t('lesson.retryCheck') : i18n.t('lesson.startCheck')
+                        }}
+                      </button>
+                    } @else {
+                      <p class="m-0">{{ i18n.t('lesson.noAttempts') }}</p>
+                    }
+                    @if (l.state === 'COMPLETED') {
+                      <button
+                        dpButton
+                        variant="secondary"
+                        trailingIcon="arrow-right"
+                        (click)="goToNext()"
+                      >
+                        {{ i18n.t('lesson.nextLesson') }}
+                      </button>
+                    }
+                  </div>
+                </section>
+              }
+            } @else {
+              <section class="dp-card lp-panel lp-intro dp-enter">
+                @if (l.state === 'COMPLETED') {
+                  <dp-empty-state [title]="i18n.t('lesson.alreadyCompleted')" [compact]="true">
+                    <dp-illus-cards-done dpEmptyArt />
+                    <button dpButton dpEmptyAction trailingIcon="arrow-right" (click)="goToNext()">
+                      {{ i18n.t('lesson.nextLesson') }}
+                    </button>
+                  </dp-empty-state>
+                } @else {
+                  <h2 class="dp-h2">{{ i18n.t('lesson.finish.title') }}</h2>
+                  <p class="dp-muted m-0">
+                    {{
+                      l.completionRule === 'MANUAL'
+                        ? i18n.t('lesson.rule.manual')
+                        : i18n.t('lesson.rule.exercises')
+                    }}
+                  </p>
+                  @if (completionMessage()) {
+                    <p class="lp-warn" role="alert">{{ completionMessage() }}</p>
+                  }
+                  <button
+                    dpButton
+                    size="lg"
+                    icon="check"
+                    [loading]="completing()"
+                    (click)="complete()"
+                  >
+                    {{ i18n.t('lesson.markComplete') }}
+                  </button>
+                }
+              </section>
+            }
+          }
+        }
+
+        <nav class="lp-nav" [attr.aria-label]="i18n.t('lesson.navigation')">
+          @if (l.previous; as p) {
+            <a class="lp-nav__link" [routerLink]="['/app/lessons', p.id]"
+              ><dp-icon name="arrow-left" [size]="16" /><span>{{ p.title }}</span></a
+            >
+          } @else {
+            <span></span>
+          }
+          @if (l.next; as n) {
+            @if (n.state !== 'LOCKED') {
+              <a class="lp-nav__link lp-nav__link--next" [routerLink]="['/app/lessons', n.id]"
+                ><span>{{ n.title }}</span
+                ><dp-icon name="arrow-right" [size]="16"
+              /></a>
+            } @else {
+              <span class="lp-nav__link lp-nav__link--locked"
+                ><span>{{ n.title }}</span
+                ><dp-icon name="lock" [size]="16"
+              /></span>
+            }
+          }
+        </nav>
+      }
+    }
+  </dp-page-state>
+</div>

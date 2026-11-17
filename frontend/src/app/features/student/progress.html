@@ -1,0 +1,202 @@
+<div class="dp-container st-page">
+  <dp-page-state
+    [loading]="state.loading()"
+    [error]="state.error()"
+    [hasData]="!!state.data()"
+    (retry)="state.reload()"
+  >
+    @if (state.data(); as p) {
+      <header class="st-head dp-enter">
+        <div>
+          <p class="dp-eyebrow">{{ i18n.t('nav.progress') }}</p>
+          <h1 class="dp-h1">{{ i18n.t('prog.title') }}</h1>
+          @if (p.course) {
+            <p class="st-lede" dir="auto">{{ p.course.title }}</p>
+          }
+        </div>
+      </header>
+
+      <div class="st-grid">
+        <section class="dp-card st-card" aria-labelledby="pg-overall">
+          <h2 id="pg-overall" class="st-card__title">
+            <dp-icon name="map" [size]="18" />{{ i18n.t('prog.overall') }}
+          </h2>
+          <div class="st-progress">
+            <dp-progress-ring
+              [value]="p.overall.percent"
+              [size]="104"
+              [stroke]="9"
+              [label]="i18n.t('progress.label')"
+            >
+              <strong class="dp-num text-xl">{{ p.overall.percent }}%</strong>
+            </dp-progress-ring>
+            <div class="grid gap-3 flex-1">
+              @for (l of p.levels; track l.cefr) {
+                <div class="pg-level">
+                  <dp-level-badge [level]="l.cefr" size="sm" />
+                  <dp-progress-bar
+                    class="flex-1"
+                    [value]="l.completed"
+                    [max]="l.total"
+                    tone="success"
+                    [label]="l.title"
+                  />
+                  <span class="dp-num dp-muted text-sm">{{ l.completed }}/{{ l.total }}</span>
+                </div>
+              }
+            </div>
+          </div>
+        </section>
+
+        <section class="dp-card st-card" aria-labelledby="pg-obj">
+          <h2 id="pg-obj" class="st-card__title">
+            <dp-icon name="target" [size]="18" />{{ i18n.t('prog.objectives') }}
+          </h2>
+          <div class="st-streak">
+            <strong class="st-big dp-num">{{ p.objectives.mastered }}</strong
+            ><span class="dp-muted">/ {{ p.objectives.total }}</span>
+          </div>
+          <p class="dp-muted m-0 text-sm">{{ i18n.t('prog.objectives.hint') }}</p>
+        </section>
+
+        <section class="dp-card st-card" aria-labelledby="pg-vocab">
+          <h2 id="pg-vocab" class="st-card__title">
+            <dp-icon name="layers" [size]="18" />{{ i18n.t('dash.vocab.title') }}
+          </h2>
+          <div class="st-stats">
+            <div>
+              <strong class="st-big dp-num">{{ p.vocabulary.learned }}</strong
+              ><span>{{ i18n.t('dash.vocab.learned') }}</span>
+            </div>
+            <div>
+              <strong class="st-big dp-num">{{ p.vocabulary.total }}</strong
+              ><span>{{ i18n.t('dash.vocab.total') }}</span>
+            </div>
+            <div>
+              <strong class="st-big dp-num">{{ p.streakDays }}</strong
+              ><span>{{ i18n.t('dash.streak.days') }}</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="dp-card st-card st-card--wide" aria-labelledby="pg-cal">
+          <h2 id="pg-cal" class="st-card__title">
+            <dp-icon name="calendar" [size]="18" />{{
+              i18n.t('prog.activity', { n: activeCount() })
+            }}
+          </h2>
+          <div
+            class="pg-cal"
+            role="img"
+            [attr.aria-label]="i18n.t('prog.activity', { n: activeCount() })"
+          >
+            @for (week of calendar(); track $index) {
+              <div class="pg-cal__col">
+                @for (day of week; track day.date) {
+                  <span
+                    class="pg-cal__day"
+                    [class.is-active]="day.active"
+                    [class.is-future]="day.future"
+                    [attr.title]="day.date"
+                  ></span>
+                }
+              </div>
+            }
+          </div>
+        </section>
+
+        <section class="dp-card st-card" aria-labelledby="pg-skills">
+          <h2 id="pg-skills" class="st-card__title">
+            <dp-icon name="brain" [size]="18" />{{ i18n.t('prog.skills') }}
+          </h2>
+          @if (p.skills.length === 0) {
+            <p class="dp-muted m-0">{{ i18n.t('prog.skills.empty') }}</p>
+          } @else {
+            <ul class="pg-skills">
+              @for (s of p.skills; track s.skill) {
+                <li>
+                  <div class="flex justify-between text-sm">
+                    <strong>{{ skillLabel(s.skill) }}</strong
+                    ><span class="dp-num dp-muted">{{ s.score | number: '1.0-0' }}</span>
+                  </div>
+                  <dp-progress-bar
+                    [value]="s.score"
+                    [height]="6"
+                    [tone]="s.score >= 70 ? 'success' : 'accent'"
+                    [label]="skillLabel(s.skill)"
+                  />
+                  <span class="dp-muted text-xs">{{
+                    i18n.t('prog.skills.answers', { n: s.attempts })
+                  }}</span>
+                </li>
+              }
+            </ul>
+          }
+        </section>
+
+        <section class="dp-card st-card" aria-labelledby="pg-lessons">
+          <h2 id="pg-lessons" class="st-card__title">
+            <dp-icon name="circle-check" [size]="18" />{{ i18n.t('prog.completed') }}
+          </h2>
+          @if (p.completedLessons.length === 0) {
+            <p class="dp-muted m-0">{{ i18n.t('prog.completed.empty') }}</p>
+          } @else {
+            <ul class="st-list">
+              @for (l of p.completedLessons; track l.id) {
+                <li class="st-list__row">
+                  <span class="st-list__main">
+                    <a class="pg-link" [routerLink]="['/app/lessons', l.id]">{{ l.title }}</a>
+                    <span class="dp-muted text-sm"
+                      >{{ l.completedAt | shortDate }}
+                      @if (l.bestScore != null) {
+                        · {{ l.bestScore }}%
+                      }
+                    </span>
+                  </span>
+                </li>
+              }
+            </ul>
+          }
+        </section>
+
+        <section class="dp-card st-card" aria-labelledby="pg-checks">
+          <h2 id="pg-checks" class="st-card__title">
+            <dp-icon name="trophy" [size]="18" />{{ i18n.t('prog.checks') }}
+          </h2>
+          @if (p.assessments.length === 0) {
+            <p class="dp-muted m-0">{{ i18n.t('prog.checks.empty') }}</p>
+          } @else {
+            <ul class="st-list">
+              @for (a of p.assessments; track $index) {
+                <li class="st-list__row">
+                  <span class="st-list__main">
+                    <strong dir="auto">{{ a.title }}</strong>
+                    <span class="dp-muted text-sm">{{ a.at | relativeTime }}</span>
+                  </span>
+                  <span class="pg-score dp-num" [class.is-pass]="(a.score ?? 0) >= 75"
+                    >{{ a.score }}%</span
+                  >
+                </li>
+              }
+            </ul>
+          }
+        </section>
+
+        @if (p.achievements.length) {
+          <section class="dp-card st-card st-card--wide" aria-labelledby="pg-ach">
+            <h2 id="pg-ach" class="st-card__title">
+              <dp-icon name="star" [size]="18" />{{ i18n.t('dash.achievements') }}
+            </h2>
+            <ul class="st-achievements">
+              @for (a of p.achievements; track a.code) {
+                <li>
+                  <dp-icon name="star" [size]="16" />{{ a.title }} · {{ a.unlockedAt | shortDate }}
+                </li>
+              }
+            </ul>
+          </section>
+        }
+      </div>
+    }
+  </dp-page-state>
+</div>

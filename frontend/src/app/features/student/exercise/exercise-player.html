@@ -1,0 +1,194 @@
+@let e = exercise();
+<div class="ex" [class.ex--disabled]="disabled()">
+  @if (promptParts(); as parts) {
+    <p class="ex__prompt ex__prompt--inline" dir="auto">
+      @for (p of parts; track $index) {
+        @if (p.blank === null) {
+          <span>{{ p.text }}</span>
+        } @else {
+          <input
+            class="ex-blank"
+            type="text"
+            lang="de"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            [value]="blanks()[p.blank]"
+            [disabled]="disabled()"
+            [attr.aria-label]="i18n.t('ex.blank', { n: p.blank + 1 })"
+            (input)="setBlank(p.blank, $any($event.target).value)"
+          />
+        }
+      }
+    </p>
+  } @else {
+    <p class="ex__prompt" dir="auto">{{ e.prompt }}</p>
+  }
+  @if (e.instructions) {
+    <p class="ex__instructions" dir="auto">{{ e.instructions }}</p>
+  }
+
+  @switch (e.type) {
+    @case ('MULTIPLE_CHOICE') {
+      <div class="ex-options" role="radiogroup" [attr.aria-label]="e.prompt">
+        @for (o of e.options; track o.id; let i = $index) {
+          <button
+            type="button"
+            role="radio"
+            class="ex-option"
+            [attr.aria-checked]="selected() === o.id"
+            [disabled]="disabled()"
+            (click)="choose(o.id)"
+          >
+            <span class="ex-option__key" aria-hidden="true">{{ 'ABCDEFG'[i] }}</span>
+            <span lang="de">{{ o.label }}</span>
+          </button>
+        }
+      </div>
+    }
+    @case ('TRUE_FALSE') {
+      <div class="ex-options ex-options--row" role="radiogroup" [attr.aria-label]="e.prompt">
+        @for (o of e.options; track o.id) {
+          <button
+            type="button"
+            role="radio"
+            class="ex-option ex-option--center"
+            [attr.aria-checked]="selected() === o.id"
+            [disabled]="disabled()"
+            (click)="choose(o.id)"
+          >
+            {{ o.label }}
+          </button>
+        }
+      </div>
+    }
+    @case ('FILL_BLANK') {
+      @if (!promptParts()) {
+        <div class="grid gap-3">
+          @for (i of blankIndexes(); track i) {
+            <input
+              class="dp-input"
+              type="text"
+              lang="de"
+              autocomplete="off"
+              spellcheck="false"
+              [value]="blanks()[i]"
+              [disabled]="disabled()"
+              [attr.aria-label]="i18n.t('ex.blank', { n: i + 1 })"
+              (input)="setBlank(i, $any($event.target).value)"
+            />
+          }
+        </div>
+      }
+    }
+    @case ('SENTENCE_ORDER') {
+      <div class="ex-order">
+        <div class="ex-order__line" [attr.aria-label]="i18n.t('ex.order.answer')" role="list">
+          @for (o of chosen(); track o.id) {
+            <button
+              type="button"
+              role="listitem"
+              class="ex-chip ex-chip--chosen"
+              lang="de"
+              [disabled]="disabled()"
+              (click)="unpick(o)"
+              [attr.aria-label]="i18n.t('ex.order.remove', { word: o.label })"
+            >
+              {{ o.label }}
+            </button>
+          } @empty {
+            <span class="ex-order__placeholder">{{ i18n.t('ex.order.placeholder') }}</span>
+          }
+        </div>
+        <div class="ex-order__bank" role="list" [attr.aria-label]="i18n.t('ex.order.bank')">
+          @for (o of bank(); track o.id) {
+            <button
+              type="button"
+              role="listitem"
+              class="ex-chip"
+              lang="de"
+              [disabled]="disabled()"
+              (click)="pick(o)"
+            >
+              {{ o.label }}
+            </button>
+          }
+        </div>
+        @if (order().length && !disabled()) {
+          <button type="button" class="ex-link" (click)="resetOrder()">
+            <dp-icon name="undo" [size]="14" /> {{ i18n.t('ex.order.reset') }}
+          </button>
+        }
+      </div>
+    }
+    @case ('MATCHING') {
+      <p class="ex__hint">{{ i18n.t('ex.match.hint') }}</p>
+      <div class="ex-match">
+        <div class="ex-match__col">
+          @for (l of lefts(); track l.id; let i = $index) {
+            <button
+              type="button"
+              class="ex-match__item"
+              lang="de"
+              [class.is-active]="activeLeft() === l.id"
+              [class.is-paired]="!!pairs()[l.id]"
+              [attr.aria-pressed]="activeLeft() === l.id"
+              [disabled]="disabled()"
+              (click)="selectLeft(l)"
+            >
+              <span class="ex-match__tag" aria-hidden="true">{{ i + 1 }}</span>{{ l.label }}
+            </button>
+          }
+        </div>
+        <div class="ex-match__col">
+          @for (r of rights(); track r.id) {
+            @let pairedTo = rightPairedTo(r.id);
+            <button
+              type="button"
+              class="ex-match__item"
+              [class.is-paired]="!!pairedTo"
+              [disabled]="disabled() || !activeLeft()"
+              (click)="selectRight(r)"
+              [attr.aria-label]="
+                r.label +
+                (pairedTo ? ' — ' + i18n.t('ex.match.pairedWith', { n: pairIndex(pairedTo) }) : '')
+              "
+            >
+              @if (pairedTo) {
+                <span class="ex-match__tag" aria-hidden="true">{{ pairIndex(pairedTo) }}</span>
+              }
+              {{ r.label }}
+            </button>
+          }
+        </div>
+      </div>
+    }
+    @case ('TRANSLATION') {
+      <textarea
+        class="dp-textarea"
+        rows="3"
+        lang="de"
+        spellcheck="false"
+        [value]="text()"
+        [disabled]="disabled()"
+        [attr.aria-label]="i18n.t('ex.yourAnswer')"
+        [placeholder]="i18n.t('ex.translation.placeholder')"
+        (input)="setText($any($event.target).value)"
+      ></textarea>
+    }
+    @case ('SHORT_ANSWER') {
+      <textarea
+        class="dp-textarea"
+        rows="4"
+        lang="de"
+        maxlength="1000"
+        [value]="text()"
+        [disabled]="disabled()"
+        [attr.aria-label]="i18n.t('ex.yourAnswer')"
+        [placeholder]="i18n.t('ex.short.placeholder')"
+        (input)="setText($any($event.target).value)"
+      ></textarea>
+      <p class="ex__hint"><dp-icon name="info" [size]="14" /> {{ i18n.t('ex.short.note') }}</p>
+    }
+  }
+</div>

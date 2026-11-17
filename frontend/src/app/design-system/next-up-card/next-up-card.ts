@@ -24,9 +24,9 @@ import { ProgressBar } from '../progress/progress';
             <dp-level-badge [level]="level()!" size="sm" />
           }
         </div>
-        <h2 id="nu-title" class="nu__title">{{ title() }}</h2>
+        <h2 id="nu-title" class="nu__title" dir="auto">{{ title() }}</h2>
         @if (objective()) {
-          <p class="nu__objective">{{ objective() }}</p>
+          <p class="nu__objective" dir="auto">{{ objective() }}</p>
         }
         <div class="nu__facts">
           @if (durationMin()) {

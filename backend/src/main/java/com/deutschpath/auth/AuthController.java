@@ -44,9 +44,12 @@ public class AuthController {
   }
 
   @PostMapping("/refresh")
-  @Operation(summary = "Rotate the refresh cookie and get a new access token")
+  @Operation(
+      summary = "Rotate the refresh cookie and get a new access token",
+      description = "204 when no session cookie is present (anonymous visitor); 401 when the cookie is invalid.")
   public ResponseEntity<AuthResponse> refresh(
       @CookieValue(name = "${app.refresh-cookie.name}", required = false) String refreshToken) {
+    if (refreshToken == null || refreshToken.isBlank()) return ResponseEntity.noContent().build();
     return respond(HttpStatus.OK, auth.refresh(refreshToken));
   }
 

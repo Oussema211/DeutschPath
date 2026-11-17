@@ -1,0 +1,152 @@
+<a class="dp-skip-link" href="#main">{{ i18n.t('common.skipToContent') }}</a>
+
+<header class="lp-nav">
+  <div class="dp-container lp-nav__inner">
+    <a routerLink="/" aria-label="DeutschPath"><dp-logo [height]="34" /></a>
+    <div class="lp-nav__actions">
+      <label class="dp-sr-only" for="lp-locale">{{ i18n.t('locale.label') }}</label>
+      <select
+        id="lp-locale"
+        class="dp-select lp-locale"
+        [value]="i18n.locale()"
+        (change)="setLocale($any($event.target).value)"
+      >
+        @for (l of locales; track l.code) {
+          <option [value]="l.code" [selected]="l.code === i18n.locale()">{{ l.label }}</option>
+        }
+      </select>
+      <button
+        type="button"
+        class="lp-iconbtn"
+        (click)="theme.toggle()"
+        [attr.aria-label]="i18n.t('theme.toggle')"
+      >
+        <dp-icon [name]="theme.resolved() === 'dark' ? 'sun' : 'moon'" />
+      </button>
+      @if (signedIn()) {
+        <a dpButton routerLink="/app" size="sm" trailingIcon="arrow-right">{{
+          i18n.t('landing.openApp')
+        }}</a>
+      } @else {
+        <a dpButton variant="ghost" size="sm" routerLink="/login" class="max-sm:hidden">{{
+          i18n.t('auth.login')
+        }}</a>
+        <a dpButton size="sm" routerLink="/register">{{ i18n.t('auth.register') }}</a>
+      }
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="lp-hero">
+    <div class="dp-container lp-hero__grid">
+      <div class="lp-hero__copy dp-enter">
+        <p class="dp-eyebrow lp-eyebrow">{{ i18n.t('landing.eyebrow') }}</p>
+        <h1 class="dp-display-xl lp-title">
+          {{ i18n.t('landing.title.a') }}<br />
+          <span class="lp-title__accent" lang="de">Willkommen.</span>
+        </h1>
+        <p class="lp-lede">{{ i18n.t('landing.lede') }}</p>
+        <div class="lp-cta">
+          @if (signedIn()) {
+            <a dpButton size="lg" routerLink="/app" trailingIcon="arrow-right">{{
+              i18n.t('landing.openApp')
+            }}</a>
+          } @else {
+            <a dpButton size="lg" routerLink="/register" trailingIcon="arrow-right">{{
+              i18n.t('landing.cta')
+            }}</a>
+            <a dpButton size="lg" variant="secondary" routerLink="/login">{{
+              i18n.t('landing.ctaSecondary')
+            }}</a>
+          }
+        </div>
+        <ul class="lp-proof">
+          <li><dp-icon name="clock" [size]="18" />{{ i18n.t('landing.proof.short') }}</li>
+          <li><dp-icon name="languages" [size]="18" />{{ i18n.t('landing.proof.derja') }}</li>
+          <li><dp-icon name="lock" [size]="18" />{{ i18n.t('landing.proof.path') }}</li>
+        </ul>
+      </div>
+      <div class="lp-hero__art">
+        <dp-illus-hero-journey />
+        <div class="lp-hero__bubble dp-card">
+          <dp-chat-message role="teacher" lang="ar" [text]="i18n.t('landing.bubble')" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method -->
+  <section class="lp-section" aria-labelledby="method">
+    <div class="dp-container">
+      <p class="dp-eyebrow">{{ i18n.t('landing.method.eyebrow') }}</p>
+      <h2 id="method" class="dp-display lp-h2">{{ i18n.t('landing.method.title') }}</h2>
+      <ol class="lp-steps">
+        @for (s of steps; track s.title; let i = $index) {
+          <li class="lp-step">
+            <span class="lp-step__num">{{ i + 1 }}</span>
+            <dp-icon [name]="s.icon" [size]="26" class="lp-step__icon" />
+            <h3 class="dp-h3">{{ i18n.t(s.title) }}</h3>
+            <p class="dp-muted m-0">{{ i18n.t(s.body) }}</p>
+          </li>
+        }
+      </ol>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="lp-section lp-section--alt" aria-labelledby="features">
+    <div class="dp-container">
+      <h2 id="features" class="dp-display lp-h2">{{ i18n.t('landing.features.title') }}</h2>
+      <div class="lp-features">
+        @for (f of features; track f.title) {
+          <article class="dp-card lp-feature">
+            <span class="lp-feature__icon"><dp-icon [name]="f.icon" [size]="22" /></span>
+            <h3 class="dp-title">{{ i18n.t(f.title) }}</h3>
+            <p class="dp-muted m-0">{{ i18n.t(f.body) }}</p>
+          </article>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Goals -->
+  <section class="lp-section" aria-labelledby="goals">
+    <div class="dp-container lp-goals">
+      <div>
+        <h2 id="goals" class="dp-display lp-h2">{{ i18n.t('landing.goals.title') }}</h2>
+        <p class="lp-lede">{{ i18n.t('landing.goals.body') }}</p>
+      </div>
+      <ul class="lp-goal-list">
+        @for (g of goals; track g) {
+          <li>{{ i18n.t(g) }}</li>
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="lp-final">
+    <div class="dp-container lp-final__inner">
+      <h2 class="dp-display">{{ i18n.t('landing.final.title') }}</h2>
+      <p>{{ i18n.t('landing.final.body') }}</p>
+      @if (signedIn()) {
+        <a dpButton size="lg" variant="accent" routerLink="/app" trailingIcon="arrow-right">{{
+          i18n.t('landing.openApp')
+        }}</a>
+      } @else {
+        <a dpButton size="lg" variant="accent" routerLink="/register" trailingIcon="arrow-right">{{
+          i18n.t('landing.cta')
+        }}</a>
+      }
+    </div>
+  </section>
+</main>
+
+<footer class="lp-footer">
+  <div class="dp-container lp-footer__inner">
+    <dp-logo [height]="26" />
+    <p class="dp-muted m-0 text-sm">© {{ year }} DeutschPath · {{ i18n.t('app.tagline') }}</p>
+  </div>
+</footer>

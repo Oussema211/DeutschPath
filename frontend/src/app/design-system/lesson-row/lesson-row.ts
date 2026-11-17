@@ -17,7 +17,7 @@ import { LessonStateIndicator, type LessonState } from '../lesson-state/lesson-s
     <ng-template #content>
       <dp-lesson-state [state]="state()" [size]="36" />
       <span class="lr__text">
-        <span class="lr__title">{{ title() }}</span>
+        <span class="lr__title" dir="auto">{{ title() }}</span>
         <span class="lr__sub">
           <span class="lr__state">{{ stateText() }}</span>
           <span aria-hidden="true">·</span>

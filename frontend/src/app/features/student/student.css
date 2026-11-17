@@ -1,0 +1,170 @@
+/* Shared layout for student pages */
+.st-page {
+  display: grid;
+  gap: 24px;
+  padding-block: 24px 48px;
+}
+@media (min-width: 64rem) {
+  .st-page {
+    padding-block: 32px 64px;
+  }
+}
+.st-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+.st-head__meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.st-lede {
+  margin: 8px 0 0;
+  max-width: 60ch;
+  color: var(--ink-soft);
+}
+.st-grid {
+  display: grid;
+  gap: 16px;
+  margin-top: 8px;
+}
+@media (min-width: 48rem) {
+  .st-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 80rem) {
+  .st-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.st-card {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+  padding: 20px;
+}
+@media (min-width: 48rem) {
+  .st-card--wide {
+    grid-column: span 2;
+  }
+}
+@media (min-width: 80rem) {
+  .st-card--wide {
+    grid-column: span 3;
+  }
+}
+.st-card__title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.st-card > a[dpButton],
+.st-card > button[dpButton] {
+  justify-self: start;
+}
+.st-progress {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.st-module {
+  display: grid;
+  gap: 8px;
+}
+.st-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.st-stats > div {
+  display: grid;
+  gap: 2px;
+}
+.st-stats span {
+  font-size: var(--text-small);
+  color: var(--muted);
+}
+.st-big {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1;
+}
+.st-streak {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.st-streak .st-big {
+  font-size: 2.75rem;
+  color: var(--state-progress);
+}
+.st-list {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.st-list__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.st-list__row:last-child {
+  border-bottom: none;
+}
+.st-list__main {
+  display: grid;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+.st-activity-icon {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--primary);
+}
+.st-achievements {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.st-achievements li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  background: var(--accent-soft);
+  color: var(--ink);
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+.st-achievements dp-icon {
+  color: var(--state-progress);
+}
+.st-section-title {
+  margin: 8px 0 0;
+}

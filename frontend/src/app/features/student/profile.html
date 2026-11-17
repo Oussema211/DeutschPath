@@ -1,0 +1,121 @@
+<div class="dp-container st-page">
+  <dp-page-state
+    [loading]="state.loading()"
+    [error]="state.error()"
+    [hasData]="!!state.data()"
+    (retry)="state.reload()"
+  >
+    @if (state.data(); as p) {
+      <header class="pf-head dp-enter">
+        <dp-avatar [name]="p.displayName" [size]="64" />
+        <div>
+          <h1 class="dp-h1">{{ p.displayName }}</h1>
+          <p class="dp-muted m-0">{{ p.email }}</p>
+        </div>
+      </header>
+
+      <form class="dp-card pf-form" [formGroup]="form" (ngSubmit)="save()" novalidate>
+        <h2 class="dp-h3">{{ i18n.t('profile.title') }}</h2>
+        <div class="pf-row">
+          <dp-field [label]="i18n.t('auth.displayName')" [error]="error('displayName')">
+            <input dpInput formControlName="displayName" maxlength="80" autocomplete="given-name" />
+          </dp-field>
+          <dp-field [label]="i18n.t('locale.label')">
+            <select dpInput formControlName="uiLocale">
+              @for (l of locales; track l.code) {
+                <option [value]="l.code">{{ l.label }}</option>
+              }
+            </select>
+          </dp-field>
+        </div>
+        <div class="pf-row">
+          <dp-field
+            [label]="i18n.t('profile.derjaScript')"
+            [hint]="i18n.t('profile.derjaScript.hint')"
+          >
+            <select dpInput formControlName="derjaScript">
+              <option value="ARABIC">{{ i18n.t('profile.script.arabic') }}</option>
+              <option value="LATIN">{{ i18n.t('profile.script.latin') }}</option>
+            </select>
+          </dp-field>
+          <dp-field [label]="i18n.t('profile.goal')" [optionalText]="i18n.t('common.optional')">
+            <select dpInput formControlName="learningGoal">
+              <option [ngValue]="null">—</option>
+              @for (g of goals; track g) {
+                <option [value]="g">{{ i18n.t($any('goal.' + g)) }}</option>
+              }
+            </select>
+          </dp-field>
+        </div>
+        <div class="pf-row">
+          <dp-field
+            [label]="i18n.t('profile.dailyMinutes')"
+            [error]="error('dailyMinutes')"
+            [optionalText]="i18n.t('common.optional')"
+          >
+            <input
+              dpInput
+              type="number"
+              min="5"
+              max="240"
+              step="5"
+              formControlName="dailyMinutes"
+            />
+          </dp-field>
+          <dp-field
+            [label]="i18n.t('profile.targetLevel')"
+            [optionalText]="i18n.t('common.optional')"
+          >
+            <select dpInput formControlName="targetLevel">
+              <option [ngValue]="null">—</option>
+              @for (t of ['A1', 'A2', 'B1', 'B2']; track t) {
+                <option [value]="t">{{ t }}</option>
+              }
+            </select>
+          </dp-field>
+        </div>
+        <div class="pf-row">
+          <dp-field
+            [label]="i18n.t('profile.targetDate')"
+            [error]="error('targetDate')"
+            [optionalText]="i18n.t('common.optional')"
+          >
+            <input dpInput type="date" [min]="minDate" formControlName="targetDate" />
+          </dp-field>
+          <div></div>
+        </div>
+        <div class="pf-actions">
+          <button
+            dpButton
+            type="submit"
+            icon="save"
+            [loading]="saving()"
+            [disabled]="form.pristine"
+          >
+            {{ i18n.t('profile.save') }}
+          </button>
+        </div>
+      </form>
+
+      <section class="dp-card pf-form" aria-labelledby="pf-app">
+        <h2 id="pf-app" class="dp-h3">{{ i18n.t('profile.appearance') }}</h2>
+        <dp-segmented
+          [label]="i18n.t('theme.label')"
+          [options]="themeOptions()"
+          [value]="theme.preference()"
+          (valueChange)="theme.setPreference($event)"
+        />
+        <p class="dp-muted m-0 text-sm">{{ i18n.t('profile.appearance.hint') }}</p>
+      </section>
+
+      <section class="dp-card pf-form" aria-labelledby="pf-account">
+        <h2 id="pf-account" class="dp-h3">{{ i18n.t('profile.account') }}</h2>
+        <div class="pf-actions">
+          <button dpButton variant="danger" icon="log-out" (click)="logout()">
+            {{ i18n.t('auth.logout') }}
+          </button>
+        </div>
+      </section>
+    }
+  </dp-page-state>
+</div>

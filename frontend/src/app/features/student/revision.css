@@ -1,0 +1,131 @@
+.rev-start {
+  justify-items: start;
+}
+.rev-start .st-stats {
+  width: min(100%, 420px);
+}
+.rev-session {
+  display: grid;
+  gap: 16px;
+  max-width: 640px;
+  width: 100%;
+  margin-inline: auto;
+}
+.rev-session__top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.rev-card {
+  display: grid;
+  place-items: center;
+  gap: 18px;
+  min-height: 300px;
+  padding: 32px 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  box-shadow: var(--shadow-2);
+  color: var(--ink);
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    transform var(--dur-slow) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out);
+}
+.rev-card:hover {
+  box-shadow: var(--shadow-3);
+}
+.rev-card:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring), var(--shadow-2);
+}
+.rev-card.is-revealed {
+  cursor: default;
+  animation: rev-flip var(--dur-slow) var(--ease-out);
+}
+@keyframes rev-flip {
+  from {
+    transform: perspective(900px) rotateX(10deg);
+    opacity: 0.6;
+  }
+}
+.rev-card__front {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+}
+.rev-card__word {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 1.6rem + 3vw, 3.5rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+.rev-card__plural {
+  color: var(--muted);
+  font-size: var(--text-small);
+}
+.rev-card__back {
+  display: grid;
+  gap: 6px;
+  padding-top: 18px;
+  border-top: 1px dashed var(--line-strong);
+  width: 100%;
+  font-size: 1.0625rem;
+}
+.rev-card__back strong {
+  font-size: 1.375rem;
+}
+.rev-card__hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: var(--text-small);
+}
+.rev-ratings {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.rev-rate {
+  min-height: 52px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--r);
+  background: color-mix(in srgb, var(--r) 10%, var(--surface));
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+.rev-rate:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.rev-rate:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+.rev-rate:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+.rev-rate--again {
+  --r: var(--danger);
+}
+.rev-rate--hard {
+  --r: var(--terracotta);
+}
+.rev-rate--good {
+  --r: var(--primary);
+}
+.rev-rate--easy {
+  --r: var(--olive);
+}
+@media (min-width: 48rem) {
+  .rev-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

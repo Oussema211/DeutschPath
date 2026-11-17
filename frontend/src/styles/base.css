@@ -214,3 +214,81 @@ video {
   width: 100%;
   height: auto;
 }
+
+/* Skip link for pages without the app shell */
+.dp-skip-link {
+  position: fixed;
+  top: 8px;
+  inset-inline-start: 8px;
+  z-index: 2000;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-150%);
+}
+.dp-skip-link:focus {
+  transform: none;
+}
+
+/* Rendered lesson Markdown */
+.dp-prose {
+  max-width: var(--reading-max);
+  line-height: 1.7;
+}
+.dp-prose h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 600;
+  margin: 1.6em 0 0.5em;
+}
+.dp-prose h2:first-child {
+  margin-top: 0;
+}
+.dp-prose h3 {
+  font-size: var(--text-title);
+  margin: 1.3em 0 0.4em;
+}
+.dp-prose p,
+.dp-prose ul,
+.dp-prose ol {
+  margin: 0.6em 0;
+}
+.dp-prose ul,
+.dp-prose ol {
+  padding-inline-start: 1.3em;
+}
+.dp-prose li {
+  margin: 0.25em 0;
+}
+.dp-prose strong {
+  color: var(--ink);
+}
+.dp-prose em {
+  font-family: var(--font-display);
+  font-weight: 500;
+}
+.dp-prose table {
+  border-collapse: collapse;
+  margin: 1em 0;
+  width: 100%;
+  max-width: 480px;
+  font-size: var(--text-small);
+}
+.dp-prose th,
+.dp-prose td {
+  border: 1px solid var(--line);
+  padding: 8px 12px;
+  text-align: start;
+}
+.dp-prose th {
+  background: var(--surface-2);
+}
+.dp-prose code {
+  font-size: 0.9em;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--surface-2);
+}
