@@ -1,0 +1,162 @@
+{
+  "cefr": "A1",
+  "modules": [
+    {
+      "slug": "quotidien",
+      "title": { "fr": "Le quotidien", "en": "Everyday life", "ar": "الحياة اليومية" },
+      "description": {
+        "fr": "L’heure, la journée, les rendez-vous et les courses.",
+        "en": "Time, your day, appointments and shopping.",
+        "ar": "الوقت، النهار، المواعيد والقضيان."
+      },
+      "lessons": [
+        {
+          "slug": "heure-et-journee",
+          "title": { "fr": "L’heure et ma journée (verbes séparables)", "en": "Time and my day (separable verbs)", "ar": "الوقت ونهاري (الأفعال المنفصلة)" },
+          "summary": { "fr": "Dire l’heure et raconter sa journée avec aufstehen, einkaufen…", "en": "Tell the time and describe your day with aufstehen, einkaufen…", "ar": "تقول الوقت وتحكي على نهارك بـ aufstehen، einkaufen…" },
+          "min": 22,
+          "explain": {
+            "fr": "## Demander l’heure\n\n**Wie spät ist es?** / **Wie viel Uhr ist es?**\n\n## L’heure officielle (gares, rendez-vous)\n\n*Es ist 14:30 Uhr* = **vierzehn Uhr dreißig**.\n\n## L’heure de tous les jours\n\n| | |\n|---|---|\n| 8:00 | **acht Uhr** |\n| 8:15 | **Viertel nach acht** |\n| 8:30 | **halb neun** ⚠️ (= la moitié vers 9) |\n| 8:45 | **Viertel vor neun** |\n| 8:10 | **zehn nach acht** |\n| 8:50 | **zehn vor neun** |\n\nPiège : **halb neun = 8 h 30**, pas 9 h 30 !\n\n## « À » + heure : um\n\n*Ich stehe **um** 6 Uhr auf.*\n\n## Les verbes séparables\n\nCertains verbes ont un préfixe qui **part à la fin de la phrase** au présent :\n\n- **auf|stehen** : *Ich **stehe** um 6 Uhr **auf**.*\n- **ein|kaufen** : *Wir **kaufen** am Samstag **ein**.*\n- **an|rufen** : *Ich **rufe** dich morgen **an**.*\n- **fern|sehen** : *Er **sieht** am Abend **fern**.*\n- **an|fangen** : *Der Kurs **fängt** um 9 Uhr **an**.*\n\nLe verbe conjugué reste en position 2, le préfixe va **tout à la fin**. Les préfixes séparables sont accentués : **AUF**stehen.",
+            "en": "## Asking the time\n\n**Wie spät ist es?** / **Wie viel Uhr ist es?**\n\n## Official time (stations, appointments)\n\n*Es ist 14:30 Uhr* = **vierzehn Uhr dreißig**.\n\n## Everyday time\n\n| | |\n|---|---|\n| 8:00 | **acht Uhr** |\n| 8:15 | **Viertel nach acht** |\n| 8:30 | **halb neun** ⚠️ (= halfway to 9) |\n| 8:45 | **Viertel vor neun** |\n| 8:10 | **zehn nach acht** |\n| 8:50 | **zehn vor neun** |\n\nTrap: **halb neun = 8:30**, not 9:30!\n\n## \"At\" + time: um\n\n*Ich stehe **um** 6 Uhr auf.*\n\n## Separable verbs\n\nSome verbs have a prefix that **goes to the end of the sentence** in the present:\n\n- **auf|stehen**: *Ich **stehe** um 6 Uhr **auf**.*\n- **ein|kaufen**: *Wir **kaufen** am Samstag **ein**.*\n- **an|rufen**: *Ich **rufe** dich morgen **an**.*\n- **fern|sehen**: *Er **sieht** am Abend **fern**.*\n- **an|fangen**: *Der Kurs **fängt** um 9 Uhr **an**.*\n\nThe conjugated verb stays in position 2, the prefix goes **right at the end**. Separable prefixes are stressed: **AUF**stehen.",
+            "ar": "## تسأل على الوقت\n\n**Wie spät ist es?** / **Wie viel Uhr ist es?**\n\n## الوقت الرسمي (المحطّات، المواعيد)\n\n*Es ist 14:30 Uhr* = **vierzehn Uhr dreißig**.\n\n## الوقت متاع كل يوم\n\n| | |\n|---|---|\n| 8:00 | **acht Uhr** |\n| 8:15 | **Viertel nach acht** |\n| 8:30 | **halb neun** ⚠️ (= النص قبل التسعة) |\n| 8:45 | **Viertel vor neun** |\n| 8:10 | **zehn nach acht** |\n| 8:50 | **zehn vor neun** |\n\nفخ: **halb neun = الثمنية ونص**، موش التسعة ونص!\n\n## « مع » + الساعة: um\n\n*Ich stehe **um** 6 Uhr auf.*\n\n## الأفعال المنفصلة\n\nشويّة أفعال عندهم بادئة **تمشي لآخر الجملة** في الحاضر:\n\n- **auf|stehen**: *Ich **stehe** um 6 Uhr **auf**.*\n- **ein|kaufen**: *Wir **kaufen** am Samstag **ein**.*\n- **an|rufen**: *Ich **rufe** dich morgen **an**.*\n- **fern|sehen**: *Er **sieht** am Abend **fern**.*\n- **an|fangen**: *Der Kurs **fängt** um 9 Uhr **an**.*\n\nالفعل المصرّف يبقى في البلاصة 2، والبادئة تمشي **في الآخر الآخر**. البادئات المنفصلة عليهم النبرة: **AUF**stehen."
+          },
+          "obj": [
+            { "skill": "LISTENING", "d": { "fr": "Dire et comprendre l’heure (halb, Viertel)", "en": "Say and understand the time (halb, Viertel)", "ar": "تقول وتفهم الوقت (halb، Viertel)" } },
+            { "skill": "GRAMMAR", "d": { "fr": "Utiliser les verbes séparables", "en": "Use separable verbs", "ar": "تستعمل الأفعال المنفصلة" } }
+          ],
+          "video": [
+            { "yt": "9h-K4SPLgVU", "by": "Learn German", "title": { "fr": "Dire l’heure (vidéo en anglais)", "en": "Telling the time", "ar": "تقول الوقت (فيديو بالإنقليزي)" } },
+            { "yt": "Kj_L8uAffG8", "by": "Learn German", "title": { "fr": "Les verbes séparables (vidéo en anglais)", "en": "Separable verbs", "ar": "الأفعال المنفصلة (فيديو بالإنقليزي)" } }
+          ],
+          "ex": [
+            { "de": "Wie spät ist es? — Es ist halb acht.", "fr": "Quelle heure est-il ? — Il est sept heures et demie.", "en": "What time is it? — It’s half past seven.", "ar": "قدّاش الوقت؟ — السبعة ونص." },
+            { "de": "Ich stehe um sechs Uhr auf.", "fr": "Je me lève à six heures.", "en": "I get up at six.", "ar": "نقوم مع الستّة." },
+            { "de": "Der Deutschkurs fängt um neun Uhr an.", "fr": "Le cours d’allemand commence à neuf heures.", "en": "The German course starts at nine.", "ar": "كور الألماني يبدا مع التسعة." },
+            { "de": "Am Samstag kaufen wir ein.", "fr": "Le samedi, nous faisons les courses.", "en": "On Saturday we go shopping.", "ar": "نهار السبت نقضيو." },
+            { "de": "Es ist Viertel vor zwölf.", "fr": "Il est midi moins le quart.", "en": "It’s a quarter to twelve.", "ar": "منتصف النهار إلّا ربع." }
+          ],
+          "vocab": [
+            { "de": "aufstehen", "pos": "VERB", "fr": "se lever", "en": "to get up", "ar": "قام (من الرقاد)", "exDe": "Ich stehe um 7 Uhr auf.", "exTr": { "fr": "Je me lève à 7 h.", "en": "I get up at 7.", "ar": "نقوم مع السبعة." } },
+            { "de": "einkaufen", "pos": "VERB", "fr": "faire les courses", "en": "to go shopping", "ar": "قضى" },
+            { "de": "anrufen", "pos": "VERB", "fr": "téléphoner à", "en": "to call", "ar": "كلّم في التليفون" },
+            { "de": "anfangen", "pos": "VERB", "fr": "commencer", "en": "to start", "ar": "بدا" },
+            { "de": "fernsehen", "pos": "VERB", "fr": "regarder la télé", "en": "to watch TV", "ar": "تفرّج في التلفزة" },
+            { "de": "halb", "pos": "ADJECTIVE", "fr": "demi", "en": "half", "ar": "نص" },
+            { "de": "Viertel", "art": "das", "pl": "Viertel", "pos": "NOUN", "fr": "quart", "en": "quarter", "ar": "ربع" }
+          ],
+          "practice": [
+            { "t": "mc", "skill": "LISTENING", "obj": 1, "q": { "fr": "« halb neun » =", "en": "\"halb neun\" =", "ar": "« halb neun » =" }, "opts": ["8:30", "9:30", "9:00"], "ok": 0, "why": { "fr": "halb neun = la moitié vers 9 = 8 h 30.", "en": "halb neun = halfway to 9 = 8:30.", "ar": "halb neun = النص قبل التسعة = 8:30." }, "tag": "time_halb" },
+            { "t": "mc", "skill": "LISTENING", "obj": 1, "q": { "fr": "8:15 se dit…", "en": "8:15 is…", "ar": "8:15 تتقال…" }, "opts": ["Viertel nach acht", "Viertel vor acht", "halb acht"], "ok": 0, "why": { "fr": "nach = après : Viertel nach acht.", "en": "nach = past: Viertel nach acht.", "ar": "nach = بعد: Viertel nach acht." } },
+            { "t": "order", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Remets dans l’ordre : « Je me lève à 7 heures. »", "en": "Put in order: \"I get up at 7.\"", "ar": "رتّب: « نقوم مع السبعة. »" }, "words": ["Ich", "stehe", "um", "7", "Uhr", "auf."], "why": { "fr": "Le préfixe auf va à la fin.", "en": "The prefix auf goes to the end.", "ar": "البادئة auf تمشي للآخر." }, "tag": "separable_verb" },
+            { "t": "fill", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : Ich rufe dich morgen ___. (anrufen)", "en": "Complete: Ich rufe dich morgen ___. (anrufen)", "ar": "كمّل: Ich rufe dich morgen ___. (anrufen)" }, "ans": [["an"]], "why": { "fr": "an|rufen : le préfixe an à la fin.", "en": "an|rufen: prefix an at the end.", "ar": "an|rufen: البادئة an في الآخر." }, "tag": "separable_verb" },
+            { "t": "tf", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "« Ich aufstehe um 6 Uhr. » est correct.", "en": "\"Ich aufstehe um 6 Uhr.\" is correct.", "ar": "« Ich aufstehe um 6 Uhr. » صحيحة." }, "ok": false, "why": { "fr": "Correct : Ich stehe um 6 Uhr auf.", "en": "Correct: Ich stehe um 6 Uhr auf.", "ar": "الصحيح: Ich stehe um 6 Uhr auf." }, "tag": "separable_verb" }
+          ],
+          "check": {
+            "q": [
+              { "t": "mc", "skill": "LISTENING", "obj": 1, "q": { "fr": "« halb drei » =", "en": "\"halb drei\" =", "ar": "« halb drei » =" }, "opts": ["2:30", "3:30", "3:00"], "ok": 0, "why": { "fr": "halb drei = 2 h 30.", "en": "halb drei = 2:30.", "ar": "halb drei = 2:30." }, "tag": "time_halb" },
+              { "t": "mc", "skill": "LISTENING", "obj": 1, "q": { "fr": "10:45 se dit…", "en": "10:45 is…", "ar": "10:45 تتقال…" }, "opts": ["Viertel vor elf", "Viertel nach zehn", "halb elf"], "ok": 0, "why": { "fr": "Un quart avant onze.", "en": "A quarter to eleven.", "ar": "الحداش إلّا ربع." } },
+              { "t": "order", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Remets dans l’ordre : « Le cours commence à 9 heures. »", "en": "Put in order: \"The course starts at 9.\"", "ar": "رتّب: « الكور يبدا مع التسعة. »" }, "words": ["Der", "Kurs", "fängt", "um", "9", "Uhr", "an."], "why": { "fr": "Der Kurs fängt um 9 Uhr an.", "en": "Der Kurs fängt um 9 Uhr an.", "ar": "Der Kurs fängt um 9 Uhr an." }, "tag": "separable_verb" },
+              { "t": "fill", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : Wir kaufen am Samstag ___. (einkaufen)", "en": "Complete: Wir kaufen am Samstag ___. (einkaufen)", "ar": "كمّل: Wir kaufen am Samstag ___. (einkaufen)" }, "ans": [["ein"]], "why": { "fr": "ein|kaufen.", "en": "ein|kaufen.", "ar": "ein|kaufen." }, "tag": "separable_verb" }
+            ]
+          }
+        },
+        {
+          "slug": "rendez-vous-am-um-im",
+          "title": { "fr": "Prendre rendez-vous : am, um, im", "en": "Making appointments: am, um, im", "ar": "تاخو موعد: am، um، im" },
+          "summary": { "fr": "Fixer un rendez-vous et utiliser les prépositions de temps.", "en": "Arrange an appointment and use time prepositions.", "ar": "تحدّد موعد وتستعمل حروف الوقت." },
+          "min": 18,
+          "explain": {
+            "fr": "## Les prépositions de temps\n\n| | Avec | Exemple |\n|---|---|---|\n| **um** | une heure précise | **um** 10 Uhr |\n| **am** | un jour, une date, un moment de la journée | **am** Montag, **am** 3. Mai, **am** Abend |\n| **im** | un mois, une saison | **im** Juni, **im** Winter |\n| **von … bis** | une durée | **von** 9 **bis** 17 Uhr |\n\n## Prendre rendez-vous (Arzt, Behörde, Jobcenter)\n\n- **Ich möchte einen Termin machen.** : je voudrais prendre rendez-vous.\n- **Haben Sie am Dienstag Zeit?** / **Geht es am Dienstag?** : ça vous va mardi ?\n- **Ja, das geht.** / **Nein, da kann ich leider nicht.** : oui / non, malheureusement je ne peux pas\n- **Um wie viel Uhr?** : à quelle heure ?\n- **Ich muss den Termin absagen / verschieben.** : je dois annuler / reporter\n\n## Les dates\n\n*am ersten Mai* (le 1er mai), *am dritten Juni* : à l’écrit **am 1. Mai**, avec un point.\n\n## En Allemagne\n\nLa ponctualité est très importante. Si tu es en retard, préviens : *Entschuldigung, ich komme 10 Minuten später.*",
+            "en": "## Time prepositions\n\n| | With | Example |\n|---|---|---|\n| **um** | an exact time | **um** 10 Uhr |\n| **am** | a day, a date, a time of day | **am** Montag, **am** 3. Mai, **am** Abend |\n| **im** | a month, a season | **im** Juni, **im** Winter |\n| **von … bis** | a span | **von** 9 **bis** 17 Uhr |\n\n## Making an appointment (doctor, authority, Jobcenter)\n\n- **Ich möchte einen Termin machen.**: I would like to make an appointment.\n- **Haben Sie am Dienstag Zeit?** / **Geht es am Dienstag?**: does Tuesday work?\n- **Ja, das geht.** / **Nein, da kann ich leider nicht.**: yes / no, unfortunately I can’t\n- **Um wie viel Uhr?**: at what time?\n- **Ich muss den Termin absagen / verschieben.**: I have to cancel / postpone\n\n## Dates\n\n*am ersten Mai* (on 1 May), *am dritten Juni*: written **am 1. Mai**, with a full stop.\n\n## In Germany\n\nPunctuality matters a lot. If you are late, say so: *Entschuldigung, ich komme 10 Minuten später.*",
+            "ar": "## حروف الوقت\n\n| | مع | مثال |\n|---|---|---|\n| **um** | ساعة بالضبط | **um** 10 Uhr |\n| **am** | نهار، تاريخ، وقت من النهار | **am** Montag، **am** 3. Mai، **am** Abend |\n| **im** | شهر، فصل | **im** Juni، **im** Winter |\n| **von … bis** | مدّة | **von** 9 **bis** 17 Uhr |\n\n## تاخو موعد (طبيب، إدارة، Jobcenter)\n\n- **Ich möchte einen Termin machen.**: نحب ناخو موعد.\n- **Haben Sie am Dienstag Zeit?** / **Geht es am Dienstag?**: الثلاثاء يصلح؟\n- **Ja, das geht.** / **Nein, da kann ich leider nicht.**: إيه / لا، للأسف ما نجّمش\n- **Um wie viel Uhr?**: مع قدّاش؟\n- **Ich muss den Termin absagen / verschieben.**: لازمني نلغي / نأخّر الموعد\n\n## التواريخ\n\n*am ersten Mai* (نهار 1 ماي)، *am dritten Juni*: بالكتيبة **am 1. Mai** بنقطة.\n\n## في ألمانيا\n\nالوقت مهمّ برشا. كان باش تتأخّر، علّم: *Entschuldigung, ich komme 10 Minuten später.*"
+          },
+          "obj": [
+            { "skill": "GRAMMAR", "d": { "fr": "Choisir um, am, im", "en": "Choose um, am, im", "ar": "تختار um، am، im" } },
+            { "skill": "SPEAKING", "d": { "fr": "Prendre, accepter ou reporter un rendez-vous", "en": "Make, accept or postpone an appointment", "ar": "تاخو، تقبل ولا تأخّر موعد" } }
+          ],
+          "video": [ { "yt": "8MzsPJgpR7w", "by": "Learn German", "title": { "fr": "um, im ou am ? (vidéo en anglais)", "en": "um, im or am?", "ar": "um، im ولا am؟ (فيديو بالإنقليزي)" } } ],
+          "ex": [
+            { "de": "Ich möchte einen Termin beim Arzt machen.", "fr": "Je voudrais prendre rendez-vous chez le médecin.", "en": "I would like to make a doctor’s appointment.", "ar": "نحب ناخو موعد عند الطبيب." },
+            { "de": "Geht es am Donnerstag um 10 Uhr?", "fr": "Jeudi à 10 heures, ça vous va ?", "en": "Does Thursday at 10 work?", "ar": "الخميس مع العشرة يصلح؟" },
+            { "de": "Ja, das passt gut.", "fr": "Oui, ça me convient bien.", "en": "Yes, that suits me.", "ar": "إيه، يصلح." },
+            { "de": "Die Praxis ist von 8 bis 12 Uhr geöffnet.", "fr": "Le cabinet est ouvert de 8 h à 12 h.", "en": "The practice is open from 8 to 12.", "ar": "العيادة محلولة من الثمنية للثنعش." },
+            { "de": "Ich muss den Termin leider absagen.", "fr": "Je dois malheureusement annuler le rendez-vous.", "en": "Unfortunately I have to cancel the appointment.", "ar": "للأسف لازمني نلغي الموعد." }
+          ],
+          "vocab": [
+            { "de": "Termin", "art": "der", "pl": "Termine", "pos": "NOUN", "fr": "rendez-vous", "en": "appointment", "ar": "موعد" },
+            { "de": "Praxis", "art": "die", "pl": "Praxen", "pos": "NOUN", "fr": "cabinet (médical)", "en": "practice (doctor’s)", "ar": "عيادة" },
+            { "de": "absagen", "pos": "VERB", "fr": "annuler", "en": "to cancel", "ar": "ألغى" },
+            { "de": "verschieben", "pos": "VERB", "fr": "reporter", "en": "to postpone", "ar": "أخّر" },
+            { "de": "geöffnet", "pos": "ADJECTIVE", "fr": "ouvert", "en": "open", "ar": "محلول" },
+            { "de": "leider", "pos": "ADVERB", "fr": "malheureusement", "en": "unfortunately", "ar": "للأسف" },
+            { "de": "pünktlich", "pos": "ADJECTIVE", "fr": "à l’heure, ponctuel", "en": "on time", "ar": "في الوقت" }
+          ],
+          "practice": [
+            { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Der Termin ist ___ 14 Uhr.", "en": "Complete: Der Termin ist ___ 14 Uhr.", "ar": "كمّل: Der Termin ist ___ 14 Uhr." }, "opts": ["um", "am", "im"], "ok": 0, "why": { "fr": "Heure précise : um.", "en": "Exact time: um.", "ar": "ساعة بالضبط: um." }, "tag": "time_preposition" },
+            { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : ___ Winter ist es kalt.", "en": "Complete: ___ Winter ist es kalt.", "ar": "كمّل: ___ Winter ist es kalt." }, "opts": ["Im", "Am", "Um"], "ok": 0, "why": { "fr": "Saison : im.", "en": "Season: im.", "ar": "فصل: im." }, "tag": "time_preposition" },
+            { "t": "fill", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Ich arbeite ___ 8 ___ 16 Uhr. (de… à)", "en": "Complete: Ich arbeite ___ 8 ___ 16 Uhr. (from… to)", "ar": "كمّل: Ich arbeite ___ 8 ___ 16 Uhr. (من… لـ)" }, "ans": [["von"], ["bis"]], "why": { "fr": "von … bis.", "en": "von … bis.", "ar": "von … bis." }, "tag": "time_preposition" },
+            { "t": "mc", "skill": "SPEAKING", "obj": 2, "q": { "fr": "Tu ne peux pas venir. Tu dis :", "en": "You can’t come. You say:", "ar": "ما تنجمش تجي. تقول:" }, "opts": ["Ich muss den Termin leider absagen.", "Ja, das passt gut.", "Ich möchte einen Termin machen."], "ok": 0, "why": { "fr": "absagen = annuler.", "en": "absagen = cancel.", "ar": "absagen = ألغى." } },
+            { "t": "order", "skill": "SPEAKING", "obj": 2, "q": { "fr": "Remets dans l’ordre : « Je voudrais prendre un rendez-vous. »", "en": "Put in order: \"I would like to make an appointment.\"", "ar": "رتّب: « نحب ناخو موعد. »" }, "words": ["Ich", "möchte", "einen", "Termin", "machen."], "why": { "fr": "Avec möchten, l’infinitif va à la fin.", "en": "With möchten, the infinitive goes to the end.", "ar": "مع möchten، المصدر يمشي للآخر." } }
+          ],
+          "check": {
+            "q": [
+              { "t": "fill", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Wir treffen uns ___ Freitag ___ 18 Uhr.", "en": "Complete: Wir treffen uns ___ Freitag ___ 18 Uhr.", "ar": "كمّل: Wir treffen uns ___ Freitag ___ 18 Uhr." }, "ans": [["am"], ["um"]], "why": { "fr": "am + jour, um + heure.", "en": "am + day, um + time.", "ar": "am + نهار، um + ساعة." }, "tag": "time_preposition" },
+              { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Ich habe ___ September Urlaub.", "en": "Complete: Ich habe ___ September Urlaub.", "ar": "كمّل: Ich habe ___ September Urlaub." }, "opts": ["im", "am", "um"], "ok": 0, "why": { "fr": "Mois : im.", "en": "Month: im.", "ar": "شهر: im." }, "tag": "time_preposition" },
+              { "t": "mc", "skill": "SPEAKING", "obj": 2, "q": { "fr": "La secrétaire propose mardi. Ça te va. Tu dis :", "en": "The receptionist suggests Tuesday. It suits you. You say:", "ar": "السكريتيرة تقترح الثلاثاء. يصلحلك. تقول:" }, "opts": ["Ja, das geht.", "Nein, leider nicht.", "Ich muss absagen."], "ok": 0, "why": { "fr": "Ja, das geht = oui, c’est possible.", "en": "Ja, das geht = yes, that works.", "ar": "Ja, das geht = إيه، يصلح." } },
+              { "t": "tr", "skill": "WRITING", "obj": 2, "q": { "fr": "Traduis : « Je voudrais prendre un rendez-vous. »", "en": "Translate: \"I would like to make an appointment.\"", "ar": "ترجم: « نحب ناخو موعد. »" }, "ans": ["Ich möchte einen Termin machen.", "Ich möchte einen Termin vereinbaren.", "Ich möchte einen Termin machen"], "why": { "fr": "Ich möchte einen Termin machen.", "en": "Ich möchte einen Termin machen.", "ar": "Ich möchte einen Termin machen." } }
+            ]
+          }
+        },
+        {
+          "slug": "courses-et-prix",
+          "title": { "fr": "Faire les courses : aliments et prix", "en": "Shopping: food and prices", "ar": "القضيان: الماكلة والأسوام" },
+          "summary": { "fr": "Au supermarché, au marché : quantités, prix, payer.", "en": "At the supermarket and market: quantities, prices, paying.", "ar": "في السوبرماركت والسوق: الكميّات، الأسوام، الخلاص." },
+          "min": 20,
+          "explain": {
+            "fr": "## Aliments de base\n\n**das Brot** (pain), **die Milch** (lait), **das Ei / die Eier** (œuf), **der Käse** (fromage), **das Hähnchen** (poulet), **das Rindfleisch** (bœuf), **der Reis** (riz), **die Nudeln** (pâtes), **das Obst** (fruits), **das Gemüse** (légumes), **die Tomate**, **die Kartoffel**, **der Apfel**.\n\n⚠️ Attention au porc : **Schwein** / **Schweinefleisch**. Cherche **halal** ou lis la liste des ingrédients (**Zutaten**). La gélatine (**Gelatine**) est souvent de porc.\n\n## Quantités\n\n- **ein Kilo** Tomaten, **500 Gramm** Käse, **ein Liter** Milch\n- **eine Packung** Reis, **eine Flasche** Wasser, **eine Dose** Tomaten\n\n## Demander et payer\n\n- **Was kostet das?** / **Wie viel kostet …?** : combien coûte… ?\n- **Das kostet 2,49 €** = *zwei Euro neunundvierzig*\n- **Haben Sie …?** : avez-vous… ?\n- **Ich nehme das.** : je prends ça.\n- **Bar oder mit Karte?** : en espèces ou par carte ?\n- **Brauchen Sie eine Tüte?** : vous voulez un sac ?\n\n## En Allemagne\n\nLes bouteilles ont une consigne (**Pfand**) : rapporte-les à la machine du supermarché, tu récupères 0,08 à 0,25 €.",
+            "en": "## Basic food\n\n**das Brot** (bread), **die Milch** (milk), **das Ei / die Eier** (egg), **der Käse** (cheese), **das Hähnchen** (chicken), **das Rindfleisch** (beef), **der Reis** (rice), **die Nudeln** (pasta), **das Obst** (fruit), **das Gemüse** (vegetables), **die Tomate**, **die Kartoffel**, **der Apfel**.\n\n⚠️ Watch out for pork: **Schwein** / **Schweinefleisch**. Look for **halal** or read the ingredients (**Zutaten**). Gelatine (**Gelatine**) is often from pork.\n\n## Quantities\n\n- **ein Kilo** Tomaten, **500 Gramm** Käse, **ein Liter** Milch\n- **eine Packung** Reis, **eine Flasche** Wasser, **eine Dose** Tomaten\n\n## Asking and paying\n\n- **Was kostet das?** / **Wie viel kostet …?**: how much is…?\n- **Das kostet 2,49 €** = *zwei Euro neunundvierzig*\n- **Haben Sie …?**: do you have…?\n- **Ich nehme das.**: I’ll take it.\n- **Bar oder mit Karte?**: cash or card?\n- **Brauchen Sie eine Tüte?**: do you need a bag?\n\n## In Germany\n\nBottles have a deposit (**Pfand**): return them to the machine at the supermarket to get €0.08 to €0.25 back.",
+            "ar": "## الماكلة الأساسية\n\n**das Brot** (خبز)، **die Milch** (حليب)، **das Ei / die Eier** (عظمة)، **der Käse** (فرماج)، **das Hähnchen** (دجاج)، **das Rindfleisch** (لحم بقري)، **der Reis** (روز)، **die Nudeln** (مقرونة)، **das Obst** (غلّة)، **das Gemüse** (خضرة)، **die Tomate**، **die Kartoffel**، **der Apfel**.\n\n⚠️ ردّ بالك من الحلّوف: **Schwein** / **Schweinefleisch**. لوّج على **halal** ولا اقرا المكوّنات (**Zutaten**). الـ **Gelatine** برشا مرّات من الحلّوف.\n\n## الكميّات\n\n- **ein Kilo** Tomaten، **500 Gramm** Käse، **ein Liter** Milch\n- **eine Packung** Reis، **eine Flasche** Wasser، **eine Dose** Tomaten\n\n## تسأل وتخلص\n\n- **Was kostet das?** / **Wie viel kostet …?**: قدّاش سوم…؟\n- **Das kostet 2,49 €** = *zwei Euro neunundvierzig*\n- **Haben Sie …?**: عندكم…؟\n- **Ich nehme das.**: ناخو هذا.\n- **Bar oder mit Karte?**: كاش ولا بالكارطة؟\n- **Brauchen Sie eine Tüte?**: تحب ساك؟\n\n## في ألمانيا\n\nالدبابز عندهم كفالة (**Pfand**): رجّعهم للماكينة في السوبرماركت ترجعلك 0,08 لـ 0,25 أورو."
+          },
+          "obj": [
+            { "skill": "VOCABULARY", "d": { "fr": "Nommer les aliments et les quantités", "en": "Name foods and quantities", "ar": "تسمّي الماكلة والكميّات" } },
+            { "skill": "SPEAKING", "d": { "fr": "Demander un prix et payer", "en": "Ask for a price and pay", "ar": "تسأل على السوم وتخلص" } }
+          ],
+          "video": [ { "yt": "jdvvxRSOnA0", "by": "Learn German", "title": { "fr": "Au supermarché (vidéo en anglais)", "en": "In the supermarket", "ar": "في السوبرماركت (فيديو بالإنقليزي)" } } ],
+          "ex": [
+            { "de": "Was kostet ein Kilo Tomaten?", "fr": "Combien coûte un kilo de tomates ?", "en": "How much is a kilo of tomatoes?", "ar": "قدّاش كيلو طماطم؟" },
+            { "de": "Haben Sie Hähnchen halal?", "fr": "Avez-vous du poulet halal ?", "en": "Do you have halal chicken?", "ar": "عندكم دجاج حلال؟" },
+            { "de": "Ich nehme 500 Gramm Käse.", "fr": "Je prends 500 grammes de fromage.", "en": "I’ll take 500 grams of cheese.", "ar": "ناخو 500 غرام فرماج." },
+            { "de": "Das macht zwölf Euro achtzig.", "fr": "Ça fait douze euros quatre-vingts.", "en": "That’s twelve euros eighty.", "ar": "ثنعش أورو وثمانين." },
+            { "de": "Mit Karte, bitte.", "fr": "Par carte, s’il vous plaît.", "en": "By card, please.", "ar": "بالكارطة من فضلك." },
+            { "de": "Ist da Schweinefleisch drin?", "fr": "Il y a du porc dedans ?", "en": "Is there pork in it?", "ar": "فيه لحم حلّوف؟" }
+          ],
+          "vocab": [
+            { "de": "Brot", "art": "das", "pl": "Brote", "pos": "NOUN", "fr": "pain", "en": "bread", "ar": "خبز" },
+            { "de": "Milch", "art": "die", "pos": "NOUN", "fr": "lait", "en": "milk", "ar": "حليب" },
+            { "de": "Ei", "art": "das", "pl": "Eier", "pos": "NOUN", "fr": "œuf", "en": "egg", "ar": "عظمة" },
+            { "de": "Gemüse", "art": "das", "pos": "NOUN", "fr": "légumes", "en": "vegetables", "ar": "خضرة" },
+            { "de": "Obst", "art": "das", "pos": "NOUN", "fr": "fruits", "en": "fruit", "ar": "غلّة" },
+            { "de": "Flasche", "art": "die", "pl": "Flaschen", "pos": "NOUN", "fr": "bouteille", "en": "bottle", "ar": "دبوزة" },
+            { "de": "kosten", "pos": "VERB", "fr": "coûter", "en": "to cost", "ar": "سوم / يسوى" },
+            { "de": "Schweinefleisch", "art": "das", "pos": "NOUN", "fr": "viande de porc", "en": "pork", "ar": "لحم حلّوف" }
+          ],
+          "practice": [
+            { "t": "match", "skill": "VOCABULARY", "obj": 1, "q": { "fr": "Associe.", "en": "Match.", "ar": "ربط." }, "pairs": [["das Brot", { "fr": "le pain", "en": "bread", "ar": "الخبز" }], ["die Milch", { "fr": "le lait", "en": "milk", "ar": "الحليب" }], ["das Gemüse", { "fr": "les légumes", "en": "vegetables", "ar": "الخضرة" }], ["das Ei", { "fr": "l’œuf", "en": "egg", "ar": "العظمة" }]], "why": { "fr": "Brot = pain, Milch = lait, Gemüse = légumes, Ei = œuf.", "en": "Brot = bread, Milch = milk, Gemüse = vegetables, Ei = egg.", "ar": "Brot = خبز، Milch = حليب، Gemüse = خضرة، Ei = عظمة." } },
+            { "t": "mc", "skill": "SPEAKING", "obj": 2, "q": { "fr": "Tu veux connaître le prix :", "en": "You want to know the price:", "ar": "تحب تعرف السوم:" }, "opts": ["Was kostet das?", "Wie spät ist es?", "Wo ist das?"], "ok": 0, "why": { "fr": "Was kostet das? = Combien ça coûte ?", "en": "Was kostet das? = How much is it?", "ar": "Was kostet das? = قدّاش؟" } },
+            { "t": "mc", "skill": "VOCABULARY", "obj": 1, "q": { "fr": "« eine Flasche Wasser » =", "en": "\"eine Flasche Wasser\" =", "ar": "« eine Flasche Wasser » =" }, "opts": [{ "fr": "une bouteille d’eau", "en": "a bottle of water", "ar": "دبوزة ماء" }, { "fr": "un verre d’eau", "en": "a glass of water", "ar": "كاس ماء" }, { "fr": "un litre de lait", "en": "a litre of milk", "ar": "لتر حليب" }], "ok": 0, "why": { "fr": "Flasche = bouteille.", "en": "Flasche = bottle.", "ar": "Flasche = دبوزة." } },
+            { "t": "tf", "skill": "READING", "obj": 1, "q": { "fr": "« Schweinefleisch » est de la viande de porc.", "en": "\"Schweinefleisch\" is pork.", "ar": "« Schweinefleisch » لحم حلّوف." }, "ok": true, "why": { "fr": "Schwein = porc. Lis les Zutaten (ingrédients).", "en": "Schwein = pig. Read the Zutaten (ingredients).", "ar": "Schwein = حلّوف. اقرا الـ Zutaten (المكوّنات)." } },
+            { "t": "fill", "skill": "SPEAKING", "obj": 2, "q": { "fr": "Complète : Ich ___ ein Kilo Äpfel. (nehmen)", "en": "Complete: Ich ___ ein Kilo Äpfel. (nehmen)", "ar": "كمّل: Ich ___ ein Kilo Äpfel. (nehmen)" }, "ans": [["nehme"]], "why": { "fr": "ich nehme.", "en": "ich nehme.", "ar": "ich nehme." } }
+          ],
+          "check": {
+            "q": [
+              { "t": "mc", "skill": "VOCABULARY", "obj": 1, "q": { "fr": "« das Obst » =", "en": "\"das Obst\" =", "ar": "« das Obst » =" }, "opts": [{ "fr": "les fruits", "en": "fruit", "ar": "الغلّة" }, { "fr": "les légumes", "en": "vegetables", "ar": "الخضرة" }, { "fr": "la viande", "en": "meat", "ar": "اللحم" }], "ok": 0, "why": { "fr": "Obst = fruits ; Gemüse = légumes.", "en": "Obst = fruit; Gemüse = vegetables.", "ar": "Obst = غلّة؛ Gemüse = خضرة." } },
+              { "t": "mc", "skill": "SPEAKING", "obj": 2, "q": { "fr": "La caissière demande « Bar oder mit Karte? ». Elle veut savoir…", "en": "The cashier asks \"Bar oder mit Karte?\". She wants to know…", "ar": "الكاسيار تسأل « Bar oder mit Karte? ». تحب تعرف…" }, "opts": [{ "fr": "comment tu paies", "en": "how you pay", "ar": "كيفاش تخلص" }, { "fr": "si tu veux un sac", "en": "if you want a bag", "ar": "كان تحب ساك" }, { "fr": "le prix", "en": "the price", "ar": "السوم" }], "ok": 0, "why": { "fr": "bar = espèces, Karte = carte.", "en": "bar = cash, Karte = card.", "ar": "bar = كاش، Karte = كارطة." } },
+              { "t": "fill", "skill": "VOCABULARY", "obj": 1, "q": { "fr": "Complète : ein ___ Milch (un litre)", "en": "Complete: ein ___ Milch (a litre)", "ar": "كمّل: ein ___ Milch (لتر)" }, "ans": [["Liter"]], "why": { "fr": "ein Liter Milch.", "en": "ein Liter Milch.", "ar": "ein Liter Milch." } },
+              { "t": "tr", "skill": "WRITING", "obj": 2, "q": { "fr": "Traduis : « Combien coûte le pain ? »", "en": "Translate: \"How much is the bread?\"", "ar": "ترجم: « قدّاش سوم الخبز؟ »" }, "ans": ["Was kostet das Brot?", "Wie viel kostet das Brot?", "Was kostet das Brot"], "why": { "fr": "Was kostet das Brot?", "en": "Was kostet das Brot?", "ar": "Was kostet das Brot?" } }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

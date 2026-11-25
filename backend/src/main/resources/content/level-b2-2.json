@@ -1,0 +1,1047 @@
+{
+ "cefr": "B2",
+ "position": 5,
+ "title": {
+  "fr": "B2 · Études et vie professionnelle",
+  "en": "B2 · Study and professional life",
+  "ar": "B2 · القراية والحياة المهنية"
+ },
+ "description": {
+  "fr": "Écrire dans un style soutenu, rapporter des propos (Konjunktiv I), nuancer avec les modaux, maîtriser le passif et ses alternatives, présenter, réclamer et argumenter. Niveau souvent exigé pour la reconnaissance des diplômes (santé), les études et les postes qualifiés.",
+  "en": "Write in a formal style, report speech (Konjunktiv I), add nuance with modal verbs, master the passive and its alternatives, present, complain and argue. Often required for recognition of qualifications (healthcare), university studies and skilled jobs.",
+  "ar": "تكتب بأسلوب راقي، تنقل الكلام (Konjunktiv I)، تفصّل بأفعال الإمكانية، تتحكّم في المجهول وبدائلو، تقدّم، تشكي وتقدّم حجج. ياسر مرّات يطلبوه لمعادلة الشهايد (الصحّة)، القراية والخدمات المؤهّلة."
+ },
+ "modules": [
+  {
+   "slug": "rapporter-et-supposer",
+   "title": {
+    "fr": "Rapporter et supposer",
+    "en": "Reporting and assuming",
+    "ar": "تنقل وتخمّن"
+   },
+   "description": {
+    "fr": "Konjunktiv I, Konjunktiv II passé, als ob et modaux subjectifs.",
+    "en": "Konjunktiv I, past Konjunktiv II, als ob and subjective modals.",
+    "ar": "Konjunktiv I، Konjunktiv II في الماضي، als ob وأفعال الإمكانية الذاتية."
+   },
+   "lessons": [
+    {
+     "slug": "discours-indirect-konjunktiv-1",
+     "title": {
+      "fr": "Le discours indirect : Konjunktiv I",
+      "en": "Indirect speech: Konjunktiv I",
+      "ar": "الكلام غير المباشر: Konjunktiv I"
+     },
+     "summary": {
+      "fr": "Der Minister sagte, er habe keine Zeit. La langue des journaux.",
+      "en": "Der Minister sagte, er habe keine Zeit. The language of newspapers.",
+      "ar": "Der Minister sagte, er habe keine Zeit. لغة الجرايد."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## À quoi sert le Konjunktiv I ?\n\nÀ **rapporter** les paroles de quelqu’un **sans prendre position** : c’est la forme des journaux, des rapports et des comptes rendus.\n\n*Der Arzt sagt: „Der Patient **ist** stabil.“* → *Der Arzt sagt, der Patient **sei** stabil.*\n\n## Formation : radical de l’infinitif + terminaison\n\nEn pratique on l’utilise surtout à la **3e personne du singulier** :\n\n| infinitif | er/sie/es |\n|---|---|\n| sein | **sei** (ich sei, du seist, wir seien) |\n| haben | **habe** |\n| werden | **werde** |\n| können | **könne** |\n| müssen | **müsse** |\n| wollen | **wolle** |\n| kommen | **komme** |\n| wissen | **wisse** |\n\n## Quand la forme est identique à l’indicatif → Konjunktiv II\n\n*Sie sagen, sie ~~haben~~ → **hätten** keine Zeit.* (car « sie haben » = indicatif)\n\n## Les temps\n\n| discours direct | discours indirect |\n|---|---|\n| présent : *„Ich arbeite viel.“* | *Er sagt, er **arbeite** viel.* |\n| passé : *„Ich habe gearbeitet / arbeitete.“* | *Er sagt, er **habe** viel **gearbeitet**.* |\n| futur : *„Ich werde kommen.“* | *Er sagt, er **werde** kommen.* |\n\n## Questions et ordres indirects\n\n*Sie fragte, **ob** ich Zeit **habe**.* · *Er fragte, **wann** der Zug **komme**.*\n*Der Chef sagte, wir **sollten** pünktlich sein.* (ordre → sollen)\n\n## Pronoms et lieux changent\n\n*„Ich komme **morgen** zu **euch**.“* → *Sie sagte, sie komme **am nächsten Tag** zu **uns**.*\n\nÀ l’oral, on dit souvent simplement : *Er sagt, dass er keine Zeit hat.*",
+      "en": "## What is the Konjunktiv I for?\n\nTo **report** what someone said **without taking a position**: it’s the form used in newspapers, reports and minutes.\n\n*Der Arzt sagt: „Der Patient **ist** stabil.“* → *Der Arzt sagt, der Patient **sei** stabil.*\n\n## Formation: infinitive stem + ending\n\nIn practice it’s mainly used in the **3rd person singular**:\n\n| infinitive | er/sie/es |\n|---|---|\n| sein | **sei** (ich sei, du seist, wir seien) |\n| haben | **habe** |\n| werden | **werde** |\n| können | **könne** |\n| müssen | **müsse** |\n| wollen | **wolle** |\n| kommen | **komme** |\n| wissen | **wisse** |\n\n## When the form equals the indicative → Konjunktiv II\n\n*Sie sagen, sie ~~haben~~ → **hätten** keine Zeit.* (because “sie haben” = indicative)\n\n## Tenses\n\n| direct speech | indirect speech |\n|---|---|\n| present: *„Ich arbeite viel.“* | *Er sagt, er **arbeite** viel.* |\n| past: *„Ich habe gearbeitet / arbeitete.“* | *Er sagt, er **habe** viel **gearbeitet**.* |\n| future: *„Ich werde kommen.“* | *Er sagt, er **werde** kommen.* |\n\n## Indirect questions and commands\n\n*Sie fragte, **ob** ich Zeit **habe**.* · *Er fragte, **wann** der Zug **komme**.*\n*Der Chef sagte, wir **sollten** pünktlich sein.* (command → sollen)\n\n## Pronouns and places change\n\n*„Ich komme **morgen** zu **euch**.“* → *Sie sagte, sie komme **am nächsten Tag** zu **uns**.*\n\nIn speech people often simply say: *Er sagt, dass er keine Zeit hat.*",
+      "ar": "## شنوّة فايدة الـ Konjunktiv I؟\n\nباش **تنقل** كلام حدّ **من غير ما تاخذ موقف**: هو الشكل متاع الجرايد، التقارير والمحاضر.\n\n*Der Arzt sagt: „Der Patient **ist** stabil.“* ← *Der Arzt sagt, der Patient **sei** stabil.*\n\n## التكوين: جذر المصدر + نهاية\n\nفي الواقع يتستعمل خاصّة مع **الشخص الثالث المفرد**:\n\n| المصدر | er/sie/es |\n|---|---|\n| sein | **sei** (ich sei، du seist، wir seien) |\n| haben | **habe** |\n| werden | **werde** |\n| können | **könne** |\n| müssen | **müsse** |\n| wollen | **wolle** |\n| kommen | **komme** |\n| wissen | **wisse** |\n\n## كي الشكل كيف الإخباري ← Konjunktiv II\n\n*Sie sagen, sie ~~haben~~ ← **hätten** keine Zeit.* (خاطر « sie haben » = إخباري)\n\n## الأزمنة\n\n| كلام مباشر | كلام غير مباشر |\n|---|---|\n| حاضر: *„Ich arbeite viel.“* | *Er sagt, er **arbeite** viel.* |\n| ماضي: *„Ich habe gearbeitet / arbeitete.“* | *Er sagt, er **habe** viel **gearbeitet**.* |\n| مستقبل: *„Ich werde kommen.“* | *Er sagt, er **werde** kommen.* |\n\n## أسئلة وأوامر غير مباشرة\n\n*Sie fragte, **ob** ich Zeit **habe**.* · *Er fragte, **wann** der Zug **komme**.*\n*Der Chef sagte, wir **sollten** pünktlich sein.* (أمر ← sollen)\n\n## الضمائر والبلايص يتبدّلو\n\n*„Ich komme **morgen** zu **euch**.“* ← *Sie sagte, sie komme **am nächsten Tag** zu **uns**.*\n\nفي الحكي، الناس ياسر مرّات يقولو برك: *Er sagt, dass er keine Zeit hat.*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le Konjunktiv I (sei, habe, werde, könne…)",
+        "en": "Form the Konjunktiv I (sei, habe, werde, könne…)",
+        "ar": "تكوّن الـ Konjunktiv I (sei، habe، werde، könne…)"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Transformer un discours direct en discours indirect",
+        "en": "Turn direct speech into indirect speech",
+        "ar": "تحوّل كلام مباشر لغير مباشر"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre un article de presse au discours indirect",
+        "en": "Understand a news article in indirect speech",
+        "ar": "تفهم مقال جريدة بالكلام غير المباشر"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Die Ministerin sagte, die Lage sei unter Kontrolle.",
+       "fr": "La ministre a dit que la situation était sous contrôle.",
+       "en": "The minister said the situation was under control.",
+       "ar": "الوزيرة قالت اللي الوضع تحت السيطرة."
+      },
+      {
+       "de": "Der Zeuge behauptet, er habe nichts gesehen.",
+       "fr": "Le témoin affirme qu’il n’a rien vu.",
+       "en": "The witness claims he saw nothing.",
+       "ar": "الشاهد يقول اللي ما شاف شي."
+      },
+      {
+       "de": "Laut Polizei werde der Fall noch untersucht.",
+       "fr": "Selon la police, l’affaire est encore en cours d’examen.",
+       "en": "According to the police, the case is still being investigated.",
+       "ar": "حسب البوليس، القضية مازالت تحت البحث."
+      },
+      {
+       "de": "Sie fragte, ob ich morgen Zeit hätte.",
+       "fr": "Elle a demandé si j’avais le temps demain.",
+       "en": "She asked whether I had time tomorrow.",
+       "ar": "سألتني إذا عندي وقت غدوة."
+      },
+      {
+       "de": "Der Chef meinte, wir sollten die Präsentation verbessern.",
+       "fr": "Le chef a dit que nous devrions améliorer la présentation.",
+       "en": "The boss said we should improve the presentation.",
+       "ar": "الشاف قال اللي لازمنا نحسّنو العرض."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Konjunktiv",
+       "art": "der",
+       "pl": "Konjunktive",
+       "pos": "NOUN",
+       "fr": "subjonctif",
+       "en": "subjunctive",
+       "ar": "صيغة الإنشاء"
+      },
+      {
+       "de": "behaupten",
+       "pos": "VERB",
+       "fr": "affirmer, prétendre",
+       "en": "to claim",
+       "ar": "يدّعي"
+      },
+      {
+       "de": "laut",
+       "pos": "PREPOSITION",
+       "fr": "selon",
+       "en": "according to",
+       "ar": "حسب"
+      },
+      {
+       "de": "Zeuge",
+       "art": "der",
+       "pl": "Zeugen",
+       "pos": "NOUN",
+       "fr": "témoin",
+       "en": "witness",
+       "ar": "شاهد"
+      },
+      {
+       "de": "Lage",
+       "art": "die",
+       "pl": "Lagen",
+       "pos": "NOUN",
+       "fr": "situation",
+       "en": "situation",
+       "ar": "وضعية"
+      },
+      {
+       "de": "meinen",
+       "pos": "VERB",
+       "fr": "dire, penser",
+       "en": "to say, think",
+       "ar": "يرى، يقول"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Er sagt, er ___ krank. (sein, Konj. I)",
+        "en": "Complete: Er sagt, er ___ krank. (sein, Konj. I)",
+        "ar": "كمّل: Er sagt, er ___ krank. (sein, Konj. I)"
+       },
+       "why": {
+        "fr": "sein → er sei.",
+        "en": "sein → er sei.",
+        "ar": "sein ← er sei."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "sei"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Sie erklärt, sie ___ keine Zeit. (haben, Konj. I)",
+        "en": "Complete: Sie erklärt, sie ___ keine Zeit. (haben, Konj. I)",
+        "ar": "كمّل: Sie erklärt, sie ___ keine Zeit. (haben, Konj. I)"
+       },
+       "why": {
+        "fr": "haben → sie (elle) habe.",
+        "en": "haben → sie (she) habe.",
+        "ar": "haben ← sie (هي) habe."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "habe"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Discours indirect de : « Ich komme später. » (Er sagt, …)",
+        "en": "Indirect speech of: \"Ich komme später.\" (Er sagt, …)",
+        "ar": "غير مباشر متاع: « Ich komme später. » (Er sagt, …)"
+       },
+       "why": {
+        "fr": "Pronom ich → er, Konj. I : komme.",
+        "en": "Pronoun ich → er, Konj. I: komme.",
+        "ar": "الضمير ich ← er، Konj. I: komme."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "er komme später.",
+        "ich komme später.",
+        "er kommt später, sei."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Die Firmen sagen, sie ___ zu wenig Personal.",
+        "en": "Complete: Die Firmen sagen, sie ___ zu wenig Personal.",
+        "ar": "كمّل: Die Firmen sagen, sie ___ zu wenig Personal."
+       },
+       "why": {
+        "fr": "« sie haben » = indicatif → Konj. II : hätten.",
+        "en": "\"sie haben\" = indicative → Konj. II: hätten.",
+        "ar": "« sie haben » = إخباري ← Konj. II: hätten."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "haben",
+        "hätten",
+        "habe"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "« Laut dem Bericht sei die Arbeitslosigkeit gesunken. » Le journaliste…",
+        "en": "\"Laut dem Bericht sei die Arbeitslosigkeit gesunken.\" The journalist…",
+        "ar": "« Laut dem Bericht sei die Arbeitslosigkeit gesunken. » الصحفي…"
+       },
+       "why": {
+        "fr": "Konj. I = discours rapporté, neutre.",
+        "en": "Konj. I = reported speech, neutral.",
+        "ar": "Konj. I = كلام منقول، محايد."
+       },
+       "opts": [
+        {
+         "fr": "rapporte l’information du rapport.",
+         "en": "reports what the report says.",
+         "ar": "ينقل معلومة التقرير."
+        },
+        {
+         "fr": "donne son opinion personnelle.",
+         "en": "gives his personal opinion.",
+         "ar": "يعطي رأيو الشخصي."
+        },
+        {
+         "fr": "pose une question.",
+         "en": "asks a question.",
+         "ar": "يسأل سؤال."
+        }
+       ],
+       "ok": 0
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Sie sagte, sie ___ das nicht gewusst. (haben, Konj. I)",
+         "en": "Complete: Sie sagte, sie ___ das nicht gewusst. (haben, Konj. I)",
+         "ar": "كمّل: Sie sagte, sie ___ das nicht gewusst. (haben, Konj. I)"
+        },
+        "why": {
+         "fr": "Passé : habe + participe.",
+         "en": "Past: habe + participle.",
+         "ar": "ماضي: habe + participe."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "habe"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Er fragte, ob ich ihm helfen ___.",
+         "en": "Complete: Er fragte, ob ich ihm helfen ___.",
+         "ar": "كمّل: Er fragte, ob ich ihm helfen ___."
+        },
+        "why": {
+         "fr": "Konj. I de können : könne.",
+         "en": "Konj. I of können: könne.",
+         "ar": "Konj. I متاع können: könne."
+        },
+        "tag": "modal_verb",
+        "opts": [
+         "könne",
+         "kann",
+         "konnte"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Ordre « Seien Sie pünktlich! » au discours indirect :",
+         "en": "Command \"Seien Sie pünktlich!\" in indirect speech:",
+         "ar": "الأمر « Seien Sie pünktlich! » في غير المباشر:"
+        },
+        "why": {
+         "fr": "Ordre → sollen au Konjunktiv.",
+         "en": "Command → sollen in the subjunctive.",
+         "ar": "أمر ← sollen في الـ Konjunktiv."
+        },
+        "tag": "modal_verb",
+        "opts": [
+         "Er sagte, wir sollten pünktlich sein.",
+         "Er sagte, wir sind pünktlich.",
+         "Er sagte, sei pünktlich."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Mets au discours indirect : Der Arzt sagt: „Die Operation ist gut verlaufen.“",
+         "en": "Put into indirect speech: Der Arzt sagt: „Die Operation ist gut verlaufen.“",
+         "ar": "حوّل لغير مباشر: Der Arzt sagt: „Die Operation ist gut verlaufen.“"
+        },
+        "why": {
+         "fr": "Der Arzt sagt, die Operation sei gut verlaufen.",
+         "en": "Der Arzt sagt, die Operation sei gut verlaufen.",
+         "ar": "Der Arzt sagt, die Operation sei gut verlaufen."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         "Der Arzt sagt, die Operation sei gut verlaufen.",
+         "Der Arzt sagt, dass die Operation gut verlaufen sei."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "konjunktiv-2-passe-als-ob",
+     "title": {
+      "fr": "Le Konjunktiv II passé et als ob",
+      "en": "Past Konjunktiv II and als ob",
+      "ar": "الـ Konjunktiv II في الماضي و als ob"
+     },
+     "summary": {
+      "fr": "Wenn ich das gewusst hätte… · Er tut so, als ob er alles wüsste.",
+      "en": "Wenn ich das gewusst hätte… · Er tut so, als ob er alles wüsste.",
+      "ar": "Wenn ich das gewusst hätte… · Er tut so, als ob er alles wüsste."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## L’irréel du passé\n\n**hätte / wäre + participe II** : ce qui ne s’est **pas** passé.\n\n*Ich habe den Zug verpasst.* → ***Wenn** ich früher aufgestanden **wäre**, **hätte** ich den Zug nicht **verpasst**.*\n\n- verbes avec haben au Perfekt → **hätte** + participe : *ich hätte gelernt*\n- verbes avec sein → **wäre** + participe : *ich wäre gefahren*\n\n## Avec un modal : double infinitif\n\n*Ich **hätte** mehr **lernen sollen**.* (j’aurais dû) · *Wir **hätten** früher **anfangen können**.* (nous aurions pu)\nDans une subordonnée, l’auxiliaire se place **avant** le double infinitif : *…, weil ich mehr **hätte** lernen **sollen**.*\n\n## Les regrets\n\n*Hätte ich doch mehr Zeit gehabt!* · *Ich wünschte, ich wäre damals mitgekommen.*\n\n## als ob / als wenn / als + verbe = comme si\n\n*Er tut so, **als ob** er alles **wüsste**.* (verbe à la fin)\n*Er tut so, **als wüsste** er alles.* (avec *als* seul : verbe juste après !)\n*Du siehst aus, **als ob** du nicht **geschlafen hättest**.* (passé)\n\n## Mélange présent / passé\n\n*Wenn ich damals Deutsch gelernt **hätte**, **wäre** ich heute schon in Deutschland.* (condition passée, conséquence présente)",
+      "en": "## The unreal past\n\n**hätte / wäre + past participle**: what did **not** happen.\n\n*Ich habe den Zug verpasst.* → ***Wenn** ich früher aufgestanden **wäre**, **hätte** ich den Zug nicht **verpasst**.*\n\n- verbs with haben in the Perfekt → **hätte** + participle: *ich hätte gelernt*\n- verbs with sein → **wäre** + participle: *ich wäre gefahren*\n\n## With a modal: double infinitive\n\n*Ich **hätte** mehr **lernen sollen**.* (I should have) · *Wir **hätten** früher **anfangen können**.* (we could have)\nIn a subordinate clause the auxiliary goes **before** the double infinitive: *…, weil ich mehr **hätte** lernen **sollen**.*\n\n## Regrets\n\n*Hätte ich doch mehr Zeit gehabt!* · *Ich wünschte, ich wäre damals mitgekommen.*\n\n## als ob / als wenn / als + verb = as if\n\n*Er tut so, **als ob** er alles **wüsste**.* (verb at the end)\n*Er tut so, **als wüsste** er alles.* (with *als* alone: verb right after!)\n*Du siehst aus, **als ob** du nicht **geschlafen hättest**.* (past)\n\n## Mixing present / past\n\n*Wenn ich damals Deutsch gelernt **hätte**, **wäre** ich heute schon in Deutschland.* (past condition, present result)",
+      "ar": "## غير الواقعي في الماضي\n\n**hätte / wäre + participe II**: اللي **ما** صارش.\n\n*Ich habe den Zug verpasst.* ← ***Wenn** ich früher aufgestanden **wäre**, **hätte** ich den Zug nicht **verpasst**.*\n\n- الأفعال اللي ياخذو haben في الـ Perfekt ← **hätte** + participe: *ich hätte gelernt*\n- الأفعال اللي ياخذو sein ← **wäre** + participe: *ich wäre gefahren*\n\n## مع فعل إمكانية: زوز مصادر\n\n*Ich **hätte** mehr **lernen sollen**.* (كان لازمني) · *Wir **hätten** früher **anfangen können**.* (كنّا نجمو)\nفي جملة تابعة، المساعد يجي **قبل** المصدرين: *…, weil ich mehr **hätte** lernen **sollen**.*\n\n## الندم\n\n*Hätte ich doch mehr Zeit gehabt!* · *Ich wünschte, ich wäre damals mitgekommen.*\n\n## als ob / als wenn / als + فعل = كإنّو\n\n*Er tut so, **als ob** er alles **wüsste**.* (الفعل في الآخر)\n*Er tut so, **als wüsste** er alles.* (مع *als* وحدها: الفعل طول بعدها!)\n*Du siehst aus, **als ob** du nicht **geschlafen hättest**.* (ماضي)\n\n## تخليط حاضر / ماضي\n\n*Wenn ich damals Deutsch gelernt **hätte**, **wäre** ich heute schon in Deutschland.* (شرط في الماضي، نتيجة في الحاضر)"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former l’irréel du passé avec hätte/wäre + participe",
+        "en": "Form the unreal past with hätte/wäre + participle",
+        "ar": "تكوّن غير الواقعي في الماضي بـ hätte/wäre + participe"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser als ob / als + Konjunktiv II",
+        "en": "Use als ob / als + Konjunktiv II",
+        "ar": "تستعمل als ob / als + Konjunktiv II"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Exprimer un regret",
+        "en": "Express regret",
+        "ar": "تعبّر على الندم"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Wenn ich das gewusst hätte, wäre ich nicht gekommen.",
+       "fr": "Si j’avais su, je ne serais pas venu(e).",
+       "en": "If I had known, I wouldn’t have come.",
+       "ar": "لو كنت نعرف، ما كنتش نجي."
+      },
+      {
+       "de": "Wir hätten früher buchen sollen.",
+       "fr": "Nous aurions dû réserver plus tôt.",
+       "en": "We should have booked earlier.",
+       "ar": "كان لازمنا نحجزو قبل."
+      },
+      {
+       "de": "Er redet, als ob er der Chef wäre.",
+       "fr": "Il parle comme s’il était le chef.",
+       "en": "He talks as if he were the boss.",
+       "ar": "يحكي كإنّو هو الشاف."
+      },
+      {
+       "de": "Sie sah aus, als hätte sie die ganze Nacht nicht geschlafen.",
+       "fr": "Elle avait l’air de ne pas avoir dormi de la nuit.",
+       "en": "She looked as if she hadn’t slept all night.",
+       "ar": "كانت تبان كإنّها ما رقدتش الليل الكل."
+      },
+      {
+       "de": "Hätte ich doch früher mit Deutsch angefangen!",
+       "fr": "Si seulement j’avais commencé l’allemand plus tôt !",
+       "en": "If only I had started German earlier!",
+       "ar": "يا ريت كنت بديت الألماني قبل!"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "als ob",
+       "pos": "OTHER",
+       "fr": "comme si",
+       "en": "as if",
+       "ar": "كإنّو"
+      },
+      {
+       "de": "damals",
+       "pos": "ADVERB",
+       "fr": "à l’époque",
+       "en": "back then",
+       "ar": "وقتها"
+      },
+      {
+       "de": "bereuen",
+       "pos": "VERB",
+       "fr": "regretter",
+       "en": "to regret",
+       "ar": "يندم"
+      },
+      {
+       "de": "verpassen",
+       "pos": "VERB",
+       "fr": "rater",
+       "en": "to miss",
+       "ar": "يفوتو"
+      },
+      {
+       "de": "so tun, als ob",
+       "pos": "PHRASE",
+       "fr": "faire semblant",
+       "en": "to pretend",
+       "ar": "يعمل روحو"
+      },
+      {
+       "de": "Gelegenheit",
+       "art": "die",
+       "pl": "Gelegenheiten",
+       "pos": "NOUN",
+       "fr": "occasion",
+       "en": "opportunity",
+       "ar": "فرصة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Wenn ich mehr gelernt ___, hätte ich die Prüfung bestanden. (haben)",
+        "en": "Complete: Wenn ich mehr gelernt ___, hätte ich die Prüfung bestanden. (haben)",
+        "ar": "كمّل: Wenn ich mehr gelernt ___, hätte ich die Prüfung bestanden. (haben)"
+       },
+       "why": {
+        "fr": "lernen → haben : hätte gelernt.",
+        "en": "lernen → haben: hätte gelernt.",
+        "ar": "lernen ← haben: hätte gelernt."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "hätte"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Wenn wir früher losgefahren ___, wären wir pünktlich gewesen.",
+        "en": "Complete: Wenn wir früher losgefahren ___, wären wir pünktlich gewesen.",
+        "ar": "كمّل: Wenn wir früher losgefahren ___, wären wir pünktlich gewesen."
+       },
+       "why": {
+        "fr": "losfahren → sein : wären losgefahren.",
+        "en": "losfahren → sein: wären losgefahren.",
+        "ar": "losfahren ← sein: wären losgefahren."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "hätten",
+        "wären",
+        "würden"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich hätte dich anrufen ___.",
+        "en": "Complete: Ich hätte dich anrufen ___.",
+        "ar": "كمّل: Ich hätte dich anrufen ___."
+       },
+       "why": {
+        "fr": "Double infinitif : anrufen sollen.",
+        "en": "Double infinitive: anrufen sollen.",
+        "ar": "زوز مصادر: anrufen sollen."
+       },
+       "tag": "modal_verb",
+       "opts": [
+        "gesollt",
+        "sollen",
+        "soll"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Er tut so, als ob er krank ___.",
+        "en": "Complete: Er tut so, als ob er krank ___.",
+        "ar": "كمّل: Er tut so, als ob er krank ___."
+       },
+       "why": {
+        "fr": "als ob + Konjunktiv II : wäre.",
+        "en": "als ob + Konjunktiv II: wäre.",
+        "ar": "als ob + Konjunktiv II: wäre."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "ist",
+        "wäre",
+        "sei"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "als seul → verbe juste après.",
+        "en": "als alone → verb right after.",
+        "ar": "als وحدها ← الفعل طول بعدها."
+       },
+       "tag": "word_order",
+       "words": [
+        "Sie",
+        "tut",
+        "so",
+        ",",
+        "als",
+        "wüsste",
+        "sie",
+        "nichts"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 3,
+        "q": {
+         "fr": "Quelle phrase exprime un regret ?",
+         "en": "Which sentence expresses regret?",
+         "ar": "أنهي جملة تعبّر على الندم؟"
+        },
+        "why": {
+         "fr": "Hätte ich doch… = si seulement j’avais…",
+         "en": "Hätte ich doch… = if only I had…",
+         "ar": "Hätte ich doch… = يا ريت كنت…"
+        },
+        "opts": [
+         "Hätte ich doch mehr gespart!",
+         "Ich spare viel.",
+         "Ich werde sparen."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wenn ich damals Deutsch gelernt hätte, ___ ich heute in Berlin. (sein → Konj. II présent)",
+         "en": "Complete: Wenn ich damals Deutsch gelernt hätte, ___ ich heute in Berlin. (sein → Konj. II présent)",
+         "ar": "كمّل: Wenn ich damals Deutsch gelernt hätte, ___ ich heute in Berlin. (sein → Konj. II présent)"
+        },
+        "why": {
+         "fr": "Conséquence présente : wäre.",
+         "en": "Present consequence: wäre.",
+         "ar": "نتيجة في الحاضر: wäre."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "wäre"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Er sah aus, als ob er ein Gespenst gesehen ___.",
+         "en": "Complete: Er sah aus, als ob er ein Gespenst gesehen ___.",
+         "ar": "كمّل: Er sah aus, als ob er ein Gespenst gesehen ___."
+        },
+        "why": {
+         "fr": "als ob + passé : hätte + participe.",
+         "en": "als ob + past: hätte + participle.",
+         "ar": "als ob + ماضي: hätte + participe."
+        },
+        "tag": "verb_conjugation",
+        "opts": [
+         "hat",
+         "hätte",
+         "habe"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : Nous aurions pu gagner.",
+         "en": "Translate: We could have won.",
+         "ar": "ترجم: كنّا نجمو نربحو."
+        },
+        "why": {
+         "fr": "Wir hätten gewinnen können.",
+         "en": "Wir hätten gewinnen können.",
+         "ar": "Wir hätten gewinnen können."
+        },
+        "tag": "modal_verb",
+        "ans": [
+         "Wir hätten gewinnen können."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "modaux-subjectifs",
+     "title": {
+      "fr": "Les modaux subjectifs : er soll, sie dürfte, das muss…",
+      "en": "Subjective modals: er soll, sie dürfte, das muss…",
+      "ar": "أفعال الإمكانية الذاتية: er soll، sie dürfte، das muss…"
+     },
+     "summary": {
+      "fr": "Exprimer une supposition ou une information rapportée.",
+      "en": "Expressing an assumption or a reported claim.",
+      "ar": "تعبّر على تخمين ولا معلومة منقولة."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Les modaux peuvent exprimer le degré de certitude\n\n| phrase | sens | certitude |\n|---|---|---|\n| *Er **muss** krank sein.* | il doit sûrement être malade | ≈ 90 % |\n| *Er **dürfte** krank sein.* | il est probablement malade | ≈ 75 % |\n| *Er **wird** (wohl) krank sein.* | il est sans doute malade | ≈ 70 % |\n| *Er **kann / könnte** krank sein.* | il est peut-être malade | ≈ 50 % |\n| *Er **kann nicht** krank sein.* | impossible qu’il soit malade | 0 % |\n\n## Information rapportée : sollen et wollen\n\n- **sollen** = on dit que (l’info vient d’autres personnes) : *Das Restaurant **soll** sehr gut sein.* (paraît-il)\n- **wollen** = il prétend lui-même : *Er **will** das Geld nicht genommen haben.* (il prétend ne pas…)\n\n## Au passé : modal + infinitif passé\n\n*Er **muss** den Termin **vergessen haben**.* (il a dû oublier)\n*Sie **dürfte** schon **angekommen sein**.* (elle est probablement déjà arrivée)\n*Der Täter **soll** ins Ausland **geflohen sein**.* (l’auteur se serait enfui)\n\n## Alternatives avec adverbes\n\n*wahrscheinlich* (probablement), *vermutlich* (vraisemblablement), *vielleicht* (peut-être), *bestimmt / sicher* (sûrement), *angeblich* (prétendument).",
+      "en": "## Modals can express degrees of certainty\n\n| sentence | meaning | certainty |\n|---|---|---|\n| *Er **muss** krank sein.* | he must be ill | ≈ 90% |\n| *Er **dürfte** krank sein.* | he’s probably ill | ≈ 75% |\n| *Er **wird** (wohl) krank sein.* | he’s presumably ill | ≈ 70% |\n| *Er **kann / könnte** krank sein.* | he may/might be ill | ≈ 50% |\n| *Er **kann nicht** krank sein.* | he can’t be ill | 0% |\n\n## Reported claims: sollen and wollen\n\n- **sollen** = it’s said that (from other people): *Das Restaurant **soll** sehr gut sein.* (supposedly)\n- **wollen** = he himself claims: *Er **will** das Geld nicht genommen haben.* (he claims not to…)\n\n## In the past: modal + past infinitive\n\n*Er **muss** den Termin **vergessen haben**.* (he must have forgotten)\n*Sie **dürfte** schon **angekommen sein**.* (she has probably arrived)\n*Der Täter **soll** ins Ausland **geflohen sein**.* (the offender is said to have fled)\n\n## Alternatives with adverbs\n\n*wahrscheinlich* (probably), *vermutlich* (presumably), *vielleicht* (maybe), *bestimmt / sicher* (surely), *angeblich* (allegedly).",
+      "ar": "## أفعال الإمكانية تنجم تعبّر على درجة اليقين\n\n| الجملة | المعنى | اليقين |\n|---|---|---|\n| *Er **muss** krank sein.* | أكيد مريض | ≈ 90% |\n| *Er **dürfte** krank sein.* | الأرجح مريض | ≈ 75% |\n| *Er **wird** (wohl) krank sein.* | يظهرلي مريض | ≈ 70% |\n| *Er **kann / könnte** krank sein.* | يمكن مريض | ≈ 50% |\n| *Er **kann nicht** krank sein.* | مستحيل يكون مريض | 0% |\n\n## معلومة منقولة: sollen و wollen\n\n- **sollen** = يقولو اللي (المعلومة من عند ناس أخرين): *Das Restaurant **soll** sehr gut sein.* (حسب ما يقولو)\n- **wollen** = هو بيدو يدّعي: *Er **will** das Geld nicht genommen haben.* (يدّعي اللي ما خذاش…)\n\n## في الماضي: فعل إمكانية + مصدر ماضي\n\n*Er **muss** den Termin **vergessen haben**.* (أكيد نسى)\n*Sie **dürfte** schon **angekommen sein**.* (الأرجح وصلت)\n*Der Täter **soll** ins Ausland **geflohen sein**.* (يقولو المجرم هرب للخارج)\n\n## بدائل بالظروف\n\n*wahrscheinlich* (الأرجح)، *vermutlich* (على ما يظهر)، *vielleicht* (يمكن)، *bestimmt / sicher* (أكيد)، *angeblich* (حسب ما يدّعيو)."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Exprimer une supposition avec muss, dürfte, könnte, wird",
+        "en": "Express an assumption with muss, dürfte, könnte, wird",
+        "ar": "تعبّر على تخمين بـ muss، dürfte، könnte، wird"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre sollen et wollen au sens « on dit que / il prétend »",
+        "en": "Understand sollen and wollen meaning \"it’s said / he claims\"",
+        "ar": "تفهم sollen و wollen بمعنى « يقولو / يدّعي »"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Das Licht ist an, sie muss zu Hause sein.",
+       "fr": "La lumière est allumée, elle doit être à la maison.",
+       "en": "The light is on, she must be at home.",
+       "ar": "الضوء شاعل، أكيد هي في الدار."
+      },
+      {
+       "de": "Der Zug dürfte gleich ankommen.",
+       "fr": "Le train devrait arriver d’un instant à l’autre.",
+       "en": "The train should arrive any minute.",
+       "ar": "التران الأرجح باش يوصل توا."
+      },
+      {
+       "de": "Das neue Café soll sehr gemütlich sein.",
+       "fr": "Le nouveau café serait très agréable (paraît-il).",
+       "en": "The new café is said to be very cosy.",
+       "ar": "القهوة الجديدة يقولو مريحة برشا."
+      },
+      {
+       "de": "Er will von nichts gewusst haben.",
+       "fr": "Il prétend n’avoir rien su.",
+       "en": "He claims to have known nothing.",
+       "ar": "يدّعي اللي ما كان يعرف شي."
+      },
+      {
+       "de": "Sie muss den Bus verpasst haben.",
+       "fr": "Elle a dû rater le bus.",
+       "en": "She must have missed the bus.",
+       "ar": "أكيد فاتها الكار."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "vermutlich",
+       "pos": "ADVERB",
+       "fr": "vraisemblablement",
+       "en": "presumably",
+       "ar": "على ما يظهر"
+      },
+      {
+       "de": "wahrscheinlich",
+       "pos": "ADVERB",
+       "fr": "probablement",
+       "en": "probably",
+       "ar": "الأرجح"
+      },
+      {
+       "de": "angeblich",
+       "pos": "ADVERB",
+       "fr": "prétendument",
+       "en": "allegedly",
+       "ar": "حسب ما يدّعيو"
+      },
+      {
+       "de": "Vermutung",
+       "art": "die",
+       "pl": "Vermutungen",
+       "pos": "NOUN",
+       "fr": "supposition",
+       "en": "assumption",
+       "ar": "تخمين"
+      },
+      {
+       "de": "Täter",
+       "art": "der",
+       "pl": "Täter",
+       "pos": "NOUN",
+       "fr": "auteur (d’un délit)",
+       "en": "offender",
+       "ar": "المجرم"
+      },
+      {
+       "de": "fliehen",
+       "pos": "VERB",
+       "fr": "fuir",
+       "en": "to flee",
+       "ar": "يهرب"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Le plus certain :",
+        "en": "The most certain:",
+        "ar": "الأكثر يقين:"
+       },
+       "why": {
+        "fr": "muss ≈ 90 % sûr.",
+        "en": "muss ≈ 90% sure.",
+        "ar": "muss ≈ 90% متأكّد."
+       },
+       "tag": "modal_verb",
+       "opts": [
+        "Er könnte im Büro sein.",
+        "Er muss im Büro sein.",
+        "Er dürfte im Büro sein."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "« Der Film soll toll sein » signifie…",
+        "en": "\"Der Film soll toll sein\" means…",
+        "ar": "« Der Film soll toll sein » معناها…"
+       },
+       "why": {
+        "fr": "sollen = information rapportée.",
+        "en": "sollen = reported information.",
+        "ar": "sollen = معلومة منقولة."
+       },
+       "tag": "modal_verb",
+       "opts": [
+        {
+         "fr": "Le film doit être génial (obligation).",
+         "en": "The film has to be great (obligation).",
+         "ar": "الفيلم لازم يكون يهبل (إلزام)."
+        },
+        {
+         "fr": "On dit que le film est génial.",
+         "en": "The film is said to be great.",
+         "ar": "يقولو الفيلم يهبل."
+        },
+        {
+         "fr": "Je veux que le film soit génial.",
+         "en": "I want the film to be great.",
+         "ar": "نحب الفيلم يكون يهبل."
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Er ___ den Schlüssel verloren haben. (sûrement → müssen)",
+        "en": "Complete: Er ___ den Schlüssel verloren haben. (sûrement → müssen)",
+        "ar": "كمّل: Er ___ den Schlüssel verloren haben. (sûrement → müssen)"
+       },
+       "why": {
+        "fr": "Supposition forte au passé : muss … verloren haben.",
+        "en": "Strong assumption about the past: muss … verloren haben.",
+        "ar": "تخمين قوي في الماضي: muss … verloren haben."
+       },
+       "tag": "modal_verb",
+       "ans": [
+        [
+         "muss"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "« Sie will die Chefin nie gesehen haben » signifie…",
+        "en": "\"Sie will die Chefin nie gesehen haben\" means…",
+        "ar": "« Sie will die Chefin nie gesehen haben » معناها…"
+       },
+       "why": {
+        "fr": "wollen + infinitif passé = prétendre.",
+        "en": "wollen + past infinitive = to claim.",
+        "ar": "wollen + مصدر ماضي = يدّعي."
+       },
+       "tag": "modal_verb",
+       "opts": [
+        {
+         "fr": "Elle veut ne jamais voir la cheffe.",
+         "en": "She wants never to see the boss.",
+         "ar": "تحب عمرها ما تشوف الشافة."
+        },
+        {
+         "fr": "Elle prétend n’avoir jamais vu la cheffe.",
+         "en": "She claims never to have seen the boss.",
+         "ar": "تدّعي اللي عمرها ما شافت الشافة."
+        },
+        {
+         "fr": "Elle va voir la cheffe.",
+         "en": "She’ll see the boss.",
+         "ar": "باش تشوف الشافة."
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Sie ___ schon zu Hause sein. (probablement → dürfen)",
+        "en": "Complete: Sie ___ schon zu Hause sein. (probablement → dürfen)",
+        "ar": "كمّل: Sie ___ schon zu Hause sein. (probablement → dürfen)"
+       },
+       "why": {
+        "fr": "dürfte = probablement.",
+        "en": "dürfte = probably.",
+        "ar": "dürfte = الأرجح."
+       },
+       "tag": "modal_verb",
+       "ans": [
+        [
+         "dürfte"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Das ___ nicht wahr sein! (impossible)",
+         "en": "Complete: Das ___ nicht wahr sein! (impossible)",
+         "ar": "كمّل: Das ___ nicht wahr sein! (impossible)"
+        },
+        "why": {
+         "fr": "kann nicht = impossible.",
+         "en": "kann nicht = impossible.",
+         "ar": "kann nicht = مستحيل."
+        },
+        "tag": "modal_verb",
+        "opts": [
+         "kann",
+         "muss",
+         "soll"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Article : « Der Politiker soll Steuern hinterzogen haben. » Le journaliste dit…",
+         "en": "Article: \"Der Politiker soll Steuern hinterzogen haben.\" The journalist says…",
+         "ar": "مقال: « Der Politiker soll Steuern hinterzogen haben. » الصحفي يقول…"
+        },
+        "why": {
+         "fr": "sollen = rapporté, pas confirmé.",
+         "en": "sollen = reported, not confirmed.",
+         "ar": "sollen = منقول، موش مؤكّد."
+        },
+        "opts": [
+         {
+          "fr": "que c’est prouvé.",
+          "en": "it’s proven.",
+          "ar": "اللي هذا ثابت."
+         },
+         {
+          "fr": "que c’est ce qu’on dit (non prouvé).",
+          "en": "it’s what is being said (unproven).",
+          "ar": "اللي هذا اللي يقولوه (موش ثابت)."
+         },
+         {
+          "fr": "que le politicien l’avoue.",
+          "en": "the politician admits it.",
+          "ar": "اللي السياسي اعترف."
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Er ___ den Termin vergessen haben. (sûrement)",
+         "en": "Complete: Er ___ den Termin vergessen haben. (sûrement)",
+         "ar": "كمّل: Er ___ den Termin vergessen haben. (sûrement)"
+        },
+        "why": {
+         "fr": "muss + infinitif passé.",
+         "en": "muss + past infinitive.",
+         "ar": "muss + مصدر ماضي."
+        },
+        "tag": "modal_verb",
+        "ans": [
+         [
+          "muss"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis avec un modal : Elle est peut-être malade.",
+         "en": "Translate with a modal: She might be ill.",
+         "ar": "ترجم بفعل إمكانية: يمكن هي مريضة."
+        },
+        "why": {
+         "fr": "Sie könnte krank sein.",
+         "en": "Sie könnte krank sein.",
+         "ar": "Sie könnte krank sein."
+        },
+        "tag": "modal_verb",
+        "ans": [
+         "Sie könnte krank sein.",
+         "Sie kann krank sein."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

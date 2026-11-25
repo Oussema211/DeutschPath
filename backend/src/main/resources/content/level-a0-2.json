@@ -1,0 +1,1048 @@
+{
+ "cefr": "A0",
+ "modules": [
+  {
+   "slug": "nombres-et-temps",
+   "title": {
+    "fr": "Nombres et temps",
+    "en": "Numbers and time",
+    "ar": "الأرقام والوقت"
+   },
+   "description": {
+    "fr": "Compter, dire son âge et son numéro, les jours et les mois.",
+    "en": "Count, say your age and phone number, days and months.",
+    "ar": "تحسب، تقول عمرك ونمرتك، الأيام والشهور."
+   },
+   "lessons": [
+    {
+     "slug": "nombres-0-20",
+     "title": {
+      "fr": "Les nombres de 0 à 20",
+      "en": "Numbers 0 to 20",
+      "ar": "الأرقام من 0 لـ 20"
+     },
+     "summary": {
+      "fr": "Compter jusqu’à 20 et éviter les pièges de 16 et 17.",
+      "en": "Count to 20 and avoid the traps of 16 and 17.",
+      "ar": "تحسب حتى 20 وما تطيحش في فخ 16 و 17."
+     },
+     "min": 15,
+     "explain": {
+      "fr": "## De 0 à 12 : à apprendre par cœur\n\n**null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf**\n\n## De 13 à 19 : unité + zehn\n\n**dreizehn** (3 + 10), **vierzehn**, **fünfzehn**, **achtzehn**, **neunzehn**\n\nDeux pièges :\n- **sechzehn** (pas ~~sechszehn~~) : le s disparaît\n- **siebzehn** (pas ~~siebenzehn~~) : le en disparaît\n\n## 20\n\n**zwanzig**\n\n## Astuce de prononciation\n\n**zwei** se dit « tsvaï ». Au téléphone, les Allemands disent souvent **zwo** pour ne pas confondre avec **drei**.",
+      "en": "## 0 to 12: learn them by heart\n\n**null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf**\n\n## 13 to 19: unit + zehn\n\n**dreizehn** (3 + 10), **vierzehn**, **fünfzehn**, **achtzehn**, **neunzehn**\n\nTwo traps:\n- **sechzehn** (not ~~sechszehn~~): the s disappears\n- **siebzehn** (not ~~siebenzehn~~): the en disappears\n\n## 20\n\n**zwanzig**\n\n## Pronunciation tip\n\n**zwei** sounds like \"tsvy\". On the phone Germans often say **zwo** so it is not confused with **drei**.",
+      "ar": "## من 0 لـ 12: احفظهم\n\n**null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf**\n\n## من 13 لـ 19: الوحدة + zehn\n\n**dreizehn** (3 + 10)، **vierzehn**، **fünfzehn**، **achtzehn**، **neunzehn**\n\nزوز فخاخ:\n- **sechzehn** (موش ~~sechszehn~~): الـ s تطيح\n- **siebzehn** (موش ~~siebenzehn~~): الـ en تطيح\n\n## 20\n\n**zwanzig**\n\n## نصيحة في النطق\n\n**zwei** تتقال « تسفاي ». في التليفون الألمان برشا يقولو **zwo** باش ما تتلخبطش مع **drei**."
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Dire et reconnaître les nombres de 0 à 20",
+        "en": "Say and recognise numbers 0 to 20",
+        "ar": "تقول وتعرف الأرقام من 0 لـ 20"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "d54ioeKA-jc",
+       "by": "Learn German",
+       "title": {
+        "fr": "Les nombres 0–20 (vidéo en anglais)",
+        "en": "Numbers 0–20",
+        "ar": "الأرقام 0–20 (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich habe zwei Brüder.",
+       "fr": "J’ai deux frères.",
+       "en": "I have two brothers.",
+       "ar": "عندي زوز خوت."
+      },
+      {
+       "de": "Das kostet zwölf Euro.",
+       "fr": "Ça coûte douze euros.",
+       "en": "That costs twelve euros.",
+       "ar": "هذا بـ 12 أورو."
+      },
+      {
+       "de": "Ich bin siebzehn.",
+       "fr": "J’ai dix-sept ans.",
+       "en": "I am seventeen.",
+       "ar": "عمري 17 سنة."
+      },
+      {
+       "de": "Zimmer sechzehn, bitte.",
+       "fr": "Chambre seize, s’il vous plaît.",
+       "en": "Room sixteen, please.",
+       "ar": "البيت 16 من فضلك."
+      },
+      {
+       "de": "Bus Nummer acht",
+       "fr": "le bus numéro huit",
+       "en": "bus number eight",
+       "ar": "الكار نمرو 8"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "eins",
+       "pos": "NUMBER",
+       "fr": "un",
+       "en": "one",
+       "ar": "واحد"
+      },
+      {
+       "de": "zwei",
+       "pos": "NUMBER",
+       "fr": "deux",
+       "en": "two",
+       "ar": "زوز"
+      },
+      {
+       "de": "drei",
+       "pos": "NUMBER",
+       "fr": "trois",
+       "en": "three",
+       "ar": "ثلاثة"
+      },
+      {
+       "de": "zwölf",
+       "pos": "NUMBER",
+       "fr": "douze",
+       "en": "twelve",
+       "ar": "ثنعش"
+      },
+      {
+       "de": "sechzehn",
+       "pos": "NUMBER",
+       "fr": "seize",
+       "en": "sixteen",
+       "ar": "سطاش"
+      },
+      {
+       "de": "siebzehn",
+       "pos": "NUMBER",
+       "fr": "dix-sept",
+       "en": "seventeen",
+       "ar": "سبعطاش"
+      },
+      {
+       "de": "zwanzig",
+       "pos": "NUMBER",
+       "fr": "vingt",
+       "en": "twenty",
+       "ar": "عشرين"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "q": {
+        "fr": "Associe le nombre et le mot.",
+        "en": "Match the number and the word.",
+        "ar": "ربط الرقم بالكلمة."
+       },
+       "pairs": [
+        [
+         "3",
+         "drei"
+        ],
+        [
+         "8",
+         "acht"
+        ],
+        [
+         "11",
+         "elf"
+        ],
+        [
+         "15",
+         "fünfzehn"
+        ]
+       ],
+       "why": {
+        "fr": "3 drei, 8 acht, 11 elf, 15 fünfzehn.",
+        "en": "3 drei, 8 acht, 11 elf, 15 fünfzehn.",
+        "ar": "3 drei، 8 acht، 11 elf، 15 fünfzehn."
+       }
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "q": {
+        "fr": "Comment écrit-on 16 ?",
+        "en": "How do you write 16?",
+        "ar": "كيفاش نكتبو 16؟"
+       },
+       "opts": [
+        "sechzehn",
+        "sechszehn",
+        "sechtzehn"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Le s de sechs disparaît : sechzehn.",
+        "en": "The s of sechs disappears: sechzehn.",
+        "ar": "الـ s متاع sechs تطيح: sechzehn."
+       },
+       "tag": "number_spelling"
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "q": {
+        "fr": "Comment écrit-on 17 ?",
+        "en": "How do you write 17?",
+        "ar": "كيفاش نكتبو 17؟"
+       },
+       "opts": [
+        "siebzehn",
+        "siebenzehn",
+        "siebzig"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "siebzehn = 17 ; siebzig = 70.",
+        "en": "siebzehn = 17; siebzig = 70.",
+        "ar": "siebzehn = 17؛ siebzig = 70."
+       },
+       "tag": "number_spelling"
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "q": {
+        "fr": "Écris en lettres : 12 = ___",
+        "en": "Write in letters: 12 = ___",
+        "ar": "اكتب بالحروف: 12 = ___"
+       },
+       "ans": [
+        [
+         "zwölf",
+         "zwoelf"
+        ]
+       ],
+       "why": {
+        "fr": "12 = zwölf.",
+        "en": "12 = zwölf.",
+        "ar": "12 = zwölf."
+       }
+      },
+      {
+       "t": "tf",
+       "skill": "LISTENING",
+       "q": {
+        "fr": "Au téléphone, on peut dire « zwo » à la place de « zwei ».",
+        "en": "On the phone you can say \"zwo\" instead of \"zwei\".",
+        "ar": "في التليفون تنجم تقول « zwo » في بلاصة « zwei »."
+       },
+       "ok": true,
+       "why": {
+        "fr": "Oui, pour éviter la confusion avec drei.",
+        "en": "Yes, to avoid confusion with drei.",
+        "ar": "إيه، باش ما تتلخبطش مع drei."
+       }
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "q": {
+         "fr": "Écris en lettres : 20 = ___",
+         "en": "Write in letters: 20 = ___",
+         "ar": "اكتب بالحروف: 20 = ___"
+        },
+        "ans": [
+         [
+          "zwanzig"
+         ]
+        ],
+        "why": {
+         "fr": "20 = zwanzig.",
+         "en": "20 = zwanzig.",
+         "ar": "20 = zwanzig."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "q": {
+         "fr": "Quel nombre est « neunzehn » ?",
+         "en": "Which number is \"neunzehn\"?",
+         "ar": "أنا رقم هو « neunzehn »؟"
+        },
+        "opts": [
+         "19",
+         "9",
+         "90"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "neun + zehn = 19.",
+         "en": "neun + zehn = 19.",
+         "ar": "neun + zehn = 19."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "q": {
+         "fr": "Quelle orthographe est correcte ?",
+         "en": "Which spelling is correct?",
+         "ar": "أنا كتيبة صحيحة؟"
+        },
+        "opts": [
+         "siebzehn",
+         "siebenzehn",
+         "siebtzehn"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "siebzehn, sans « en ».",
+         "en": "siebzehn, without \"en\".",
+         "ar": "siebzehn، بلا « en »."
+        },
+        "tag": "number_spelling"
+       },
+       {
+        "t": "match",
+        "skill": "VOCABULARY",
+        "q": {
+         "fr": "Associe.",
+         "en": "Match.",
+         "ar": "ربط."
+        },
+        "pairs": [
+         [
+          "6",
+          "sechs"
+         ],
+         [
+          "13",
+          "dreizehn"
+         ],
+         [
+          "0",
+          "null"
+         ],
+         [
+          "14",
+          "vierzehn"
+         ]
+        ],
+        "why": {
+         "fr": "6 sechs, 13 dreizehn, 0 null, 14 vierzehn.",
+         "en": "6 sechs, 13 dreizehn, 0 null, 14 vierzehn.",
+         "ar": "6 sechs، 13 dreizehn، 0 null، 14 vierzehn."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "nombres-21-100-age",
+     "title": {
+      "fr": "Nombres jusqu’à 100, âge et téléphone",
+      "en": "Numbers to 100, age and phone",
+      "ar": "الأرقام حتى 100، العمر والتليفون"
+     },
+     "summary": {
+      "fr": "Lire les nombres à l’envers, dire son âge et son numéro.",
+      "en": "Read numbers backwards, say your age and your number.",
+      "ar": "تقرا الأرقام بالمقلوب، تقول عمرك ونمرتك."
+     },
+     "min": 18,
+     "explain": {
+      "fr": "## Les dizaines\n\n**zwanzig (20), dreißig (30), vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig, hundert (100)**\n\nAttention : **dreißig** s’écrit avec ß.\n\n## L’unité d’abord !\n\nEntre 21 et 99, l’allemand dit **l’unité, puis « und », puis la dizaine**, en un seul mot :\n\n- 21 = **einundzwanzig** (un-et-vingt)\n- 35 = **fünfunddreißig**\n- 98 = **achtundneunzig**\n\nC’est comme en arabe : « واحد وعشرين » ! Tu as déjà le bon réflexe.\n\n## Dire son âge\n\n**Wie alt bist du?** → **Ich bin 24 Jahre alt.** (ou simplement *Ich bin 24.*)\n\n## Le numéro de téléphone\n\n**Wie ist deine Telefonnummer?** On lit les chiffres un par un ou par deux : *null – eins – sieben – sechs…*",
+      "en": "## The tens\n\n**zwanzig (20), dreißig (30), vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig, hundert (100)**\n\nNote: **dreißig** is written with ß.\n\n## Unit first!\n\nBetween 21 and 99, German says **the unit, then \"und\", then the ten**, as one word:\n\n- 21 = **einundzwanzig** (one-and-twenty)\n- 35 = **fünfunddreißig**\n- 98 = **achtundneunzig**\n\nArabic does the same: « واحد وعشرين ».\n\n## Saying your age\n\n**Wie alt bist du?** → **Ich bin 24 Jahre alt.** (or just *Ich bin 24.*)\n\n## Phone numbers\n\n**Wie ist deine Telefonnummer?** Digits are read one by one or in pairs: *null – eins – sieben – sechs…*",
+      "ar": "## العشرات\n\n**zwanzig (20)، dreißig (30)، vierzig، fünfzig، sechzig، siebzig، achtzig، neunzig، hundert (100)**\n\nردّ بالك: **dreißig** تتكتب بـ ß.\n\n## الوحدة الأولى!\n\nبين 21 و 99، الألماني يقول **الوحدة، من بعد « und »، من بعد العشرات**، في كلمة وحدة:\n\n- 21 = **einundzwanzig** (واحد و عشرين)\n- 35 = **fünfunddreißig**\n- 98 = **achtundneunzig**\n\nكيف العربي بالضبط: « واحد وعشرين »! عندك الرفلاكس الصحيح.\n\n## تقول عمرك\n\n**Wie alt bist du?** ← **Ich bin 24 Jahre alt.** (ولا *Ich bin 24.* برك)\n\n## نمرة التليفون\n\n**Wie ist deine Telefonnummer?** نقراو الأرقام واحد بواحد ولا زوز بزوز: *null – eins – sieben – sechs…*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Dire les nombres de 21 à 100",
+        "en": "Say numbers from 21 to 100",
+        "ar": "تقول الأرقام من 21 لـ 100"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Dire son âge et son numéro de téléphone",
+        "en": "Say your age and phone number",
+        "ar": "تقول عمرك ونمرة التليفون"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "IaerX0Y6wmE",
+       "by": "Learn German",
+       "title": {
+        "fr": "Les nombres 21–100 (vidéo en anglais)",
+        "en": "Numbers 21–100",
+        "ar": "الأرقام 21–100 (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Wie alt bist du?",
+       "fr": "Quel âge as-tu ?",
+       "en": "How old are you?",
+       "ar": "قدّاش عمرك؟"
+      },
+      {
+       "de": "Ich bin dreiundzwanzig Jahre alt.",
+       "fr": "J’ai vingt-trois ans.",
+       "en": "I am twenty-three years old.",
+       "ar": "عمري 23 سنة."
+      },
+      {
+       "de": "Meine Mutter ist fünfzig.",
+       "fr": "Ma mère a cinquante ans.",
+       "en": "My mother is fifty.",
+       "ar": "أمّي عمرها 50 سنة."
+      },
+      {
+       "de": "Das kostet fünfundvierzig Euro.",
+       "fr": "Ça coûte quarante-cinq euros.",
+       "en": "That costs forty-five euros.",
+       "ar": "هذا بـ 45 أورو."
+      },
+      {
+       "de": "Wie ist deine Telefonnummer?",
+       "fr": "Quel est ton numéro de téléphone ?",
+       "en": "What is your phone number?",
+       "ar": "شنيّة نمرة التليفون متاعك؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "dreißig",
+       "pos": "NUMBER",
+       "fr": "trente",
+       "en": "thirty",
+       "ar": "ثلاثين"
+      },
+      {
+       "de": "fünfzig",
+       "pos": "NUMBER",
+       "fr": "cinquante",
+       "en": "fifty",
+       "ar": "خمسين"
+      },
+      {
+       "de": "hundert",
+       "pos": "NUMBER",
+       "fr": "cent",
+       "en": "hundred",
+       "ar": "مية"
+      },
+      {
+       "de": "alt",
+       "pos": "ADJECTIVE",
+       "fr": "vieux, âgé",
+       "en": "old",
+       "ar": "كبير (في العمر)"
+      },
+      {
+       "de": "Jahr",
+       "art": "das",
+       "pl": "Jahre",
+       "pos": "NOUN",
+       "fr": "an, année",
+       "en": "year",
+       "ar": "عام"
+      },
+      {
+       "de": "Telefonnummer",
+       "art": "die",
+       "pl": "Telefonnummern",
+       "pos": "NOUN",
+       "fr": "numéro de téléphone",
+       "en": "phone number",
+       "ar": "نمرة التليفون"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Comment dit-on 21 ?",
+        "en": "How do you say 21?",
+        "ar": "كيفاش نقولو 21؟"
+       },
+       "opts": [
+        "einundzwanzig",
+        "zwanzigeins",
+        "zweiundeins"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Unité + und + dizaine : einundzwanzig.",
+        "en": "Unit + und + ten: einundzwanzig.",
+        "ar": "الوحدة + und + العشرات: einundzwanzig."
+       },
+       "tag": "number_order"
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "« achtundsechzig » =",
+        "en": "\"achtundsechzig\" =",
+        "ar": "« achtundsechzig » ="
+       },
+       "opts": [
+        "68",
+        "86",
+        "608"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "acht (8) und sechzig (60) = 68.",
+        "en": "acht (8) und sechzig (60) = 68.",
+        "ar": "acht (8) und sechzig (60) = 68."
+       },
+       "tag": "number_order"
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Écris 30 en lettres : ___",
+        "en": "Write 30 in letters: ___",
+        "ar": "اكتب 30 بالحروف: ___"
+       },
+       "ans": [
+        [
+         "dreißig",
+         "dreissig"
+        ]
+       ],
+       "why": {
+        "fr": "30 = dreißig (avec ß).",
+        "en": "30 = dreißig (with ß).",
+        "ar": "30 = dreißig (بـ ß)."
+       }
+      },
+      {
+       "t": "order",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Remets dans l’ordre : « J’ai 25 ans. »",
+        "en": "Put in order: \"I am 25 years old.\"",
+        "ar": "رتّب: « عمري 25 سنة. »"
+       },
+       "words": [
+        "Ich",
+        "bin",
+        "25",
+        "Jahre",
+        "alt."
+       ],
+       "why": {
+        "fr": "Ich bin 25 Jahre alt.",
+        "en": "Ich bin 25 Jahre alt.",
+        "ar": "Ich bin 25 Jahre alt."
+       }
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Comment demander l’âge à un ami ?",
+        "en": "How do you ask a friend’s age?",
+        "ar": "كيفاش تسأل صاحبك على عمرو؟"
+       },
+       "opts": [
+        "Wie alt bist du?",
+        "Wie heißt du?",
+        "Wie geht’s?"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Wie alt bist du? = Quel âge as-tu ?",
+        "en": "Wie alt bist du? = How old are you?",
+        "ar": "Wie alt bist du? = قدّاش عمرك؟"
+       }
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Comment dit-on 47 ?",
+         "en": "How do you say 47?",
+         "ar": "كيفاش نقولو 47؟"
+        },
+        "opts": [
+         "siebenundvierzig",
+         "vierundsiebzig",
+         "vierzigsieben"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "sieben und vierzig.",
+         "en": "sieben und vierzig.",
+         "ar": "sieben und vierzig."
+        },
+        "tag": "number_order"
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "« zweiundneunzig » =",
+         "en": "\"zweiundneunzig\" =",
+         "ar": "« zweiundneunzig » ="
+        },
+        "opts": [
+         "92",
+         "29",
+         "902"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "zwei (2) und neunzig (90).",
+         "en": "zwei (2) und neunzig (90).",
+         "ar": "zwei (2) und neunzig (90)."
+        },
+        "tag": "number_order"
+       },
+       {
+        "t": "fill",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich bin 30 Jahre ___.",
+         "en": "Complete: Ich bin 30 Jahre ___.",
+         "ar": "كمّل: Ich bin 30 Jahre ___."
+        },
+        "ans": [
+         [
+          "alt"
+         ]
+        ],
+        "why": {
+         "fr": "… Jahre alt.",
+         "en": "… Jahre alt.",
+         "ar": "… Jahre alt."
+        }
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : « J’ai vingt et un ans. » (écris le nombre en chiffres ou en lettres)",
+         "en": "Translate: \"I am twenty-one years old.\" (number in digits or letters)",
+         "ar": "ترجم: « عمري 21 سنة. » (الرقم بالأرقام ولا بالحروف)"
+        },
+        "ans": [
+         "Ich bin einundzwanzig Jahre alt.",
+         "Ich bin 21 Jahre alt.",
+         "Ich bin einundzwanzig.",
+         "Ich bin 21."
+        ],
+        "why": {
+         "fr": "Ich bin einundzwanzig (Jahre alt).",
+         "en": "Ich bin einundzwanzig (Jahre alt).",
+         "ar": "Ich bin einundzwanzig (Jahre alt)."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "jours-mois-dates",
+     "title": {
+      "fr": "Les jours, les mois et les moments de la journée",
+      "en": "Days, months and times of day",
+      "ar": "الأيام، الشهور وأوقات النهار"
+     },
+     "summary": {
+      "fr": "Dire quel jour on est, parler des mois et des moments de la journée.",
+      "en": "Say what day it is, talk about months and times of day.",
+      "ar": "تقول اليوم شنوّة، تحكي على الشهور وأوقات النهار."
+     },
+     "min": 15,
+     "explain": {
+      "fr": "## Les jours (der Tag)\n\n**Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag**\n\nTous sont masculins : **der Montag**. Pour dire « lundi » (ce jour-là) : **am Montag**.\n\n## Les mois (der Monat)\n\n**Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember**\n\nEn + mois : **im Mai**, **im Dezember**.\n\n## Les moments de la journée\n\n| Allemand | Français |\n|---|---|\n| **der Morgen** | le matin |\n| **der Mittag** | midi |\n| **der Nachmittag** | l’après-midi |\n| **der Abend** | le soir |\n| **die Nacht** | la nuit |\n\n**am Morgen, am Abend**… mais **in der Nacht**.\n\n## Résumé\n\n- jour, moment : **am** — *am Freitag, am Abend*\n- mois, saison : **im** — *im Juli, im Winter*\n\n**Heute ist Freitag.** = Aujourd’hui, c’est vendredi.",
+      "en": "## Days (der Tag)\n\n**Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag**\n\nAll are masculine: **der Montag**. \"On Monday\": **am Montag**.\n\n## Months (der Monat)\n\n**Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember**\n\n\"In\" + month: **im Mai**, **im Dezember**.\n\n## Times of day\n\n| German | English |\n|---|---|\n| **der Morgen** | morning |\n| **der Mittag** | noon |\n| **der Nachmittag** | afternoon |\n| **der Abend** | evening |\n| **die Nacht** | night |\n\n**am Morgen, am Abend**… but **in der Nacht**.\n\n## Summary\n\n- day, time of day: **am** — *am Freitag, am Abend*\n- month, season: **im** — *im Juli, im Winter*\n\n**Heute ist Freitag.** = Today is Friday.",
+      "ar": "## الأيام (der Tag)\n\n**Montag، Dienstag، Mittwoch، Donnerstag، Freitag، Samstag، Sonntag**\n\nالكل مذكّر: **der Montag**. باش تقول « نهار الاثنين »: **am Montag**.\n\n## الشهور (der Monat)\n\n**Januar، Februar، März، April، Mai، Juni، Juli، August، September، Oktober، November، Dezember**\n\nفي + شهر: **im Mai**، **im Dezember**.\n\n## أوقات النهار\n\n| بالألماني | بالتونسي |\n|---|---|\n| **der Morgen** | الصباح |\n| **der Mittag** | القايلة / منتصف النهار |\n| **der Nachmittag** | العشيّة |\n| **der Abend** | الليل الأوّل / المساء |\n| **die Nacht** | الليل |\n\n**am Morgen، am Abend**… أما **in der Nacht**.\n\n## الخلاصة\n\n- نهار، وقت من النهار: **am** — *am Freitag، am Abend*\n- شهر، فصل: **im** — *im Juli، im Winter*\n\n**Heute ist Freitag.** = اليوم الجمعة."
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Connaître les jours et les mois",
+        "en": "Know the days and months",
+        "ar": "تعرف الأيام والشهور"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser am et im",
+        "en": "Use am and im",
+        "ar": "تستعمل am و im"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "BtDsNX2i_uU",
+       "by": "YourGermanTeacher",
+       "title": {
+        "fr": "Jours, moments de la journée et mois",
+        "en": "Weekdays, times of day and months",
+        "ar": "الأيام، أوقات النهار والشهور"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Heute ist Montag.",
+       "fr": "Aujourd’hui, c’est lundi.",
+       "en": "Today is Monday.",
+       "ar": "اليوم الاثنين."
+      },
+      {
+       "de": "Am Freitag gehe ich in die Moschee.",
+       "fr": "Vendredi, je vais à la mosquée.",
+       "en": "On Friday I go to the mosque.",
+       "ar": "نهار الجمعة نمشي للجامع."
+      },
+      {
+       "de": "Im August ist es sehr heiß.",
+       "fr": "En août, il fait très chaud.",
+       "en": "In August it is very hot.",
+       "ar": "في أوت الطقس سخون برشا."
+      },
+      {
+       "de": "Am Abend lerne ich Deutsch.",
+       "fr": "Le soir, j’apprends l’allemand.",
+       "en": "In the evening I learn German.",
+       "ar": "في الليل نقرا ألماني."
+      },
+      {
+       "de": "Mein Kurs beginnt im Oktober.",
+       "fr": "Mon cours commence en octobre.",
+       "en": "My course starts in October.",
+       "ar": "الكور متاعي يبدا في أكتوبر."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Montag",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "lundi",
+       "en": "Monday",
+       "ar": "الاثنين"
+      },
+      {
+       "de": "Mittwoch",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "mercredi",
+       "en": "Wednesday",
+       "ar": "الإربعاء"
+      },
+      {
+       "de": "Freitag",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "vendredi",
+       "en": "Friday",
+       "ar": "الجمعة"
+      },
+      {
+       "de": "Sonntag",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "dimanche",
+       "en": "Sunday",
+       "ar": "الأحد"
+      },
+      {
+       "de": "Monat",
+       "art": "der",
+       "pl": "Monate",
+       "pos": "NOUN",
+       "fr": "mois",
+       "en": "month",
+       "ar": "شهر"
+      },
+      {
+       "de": "Abend",
+       "art": "der",
+       "pl": "Abende",
+       "pos": "NOUN",
+       "fr": "soir",
+       "en": "evening",
+       "ar": "مساء"
+      },
+      {
+       "de": "heute",
+       "pos": "ADVERB",
+       "fr": "aujourd’hui",
+       "en": "today",
+       "ar": "اليوم"
+      }
+     ],
+     "practice": [
+      {
+       "t": "order",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les jours dans l’ordre (de lundi à jeudi).",
+        "en": "Put the days in order (Monday to Thursday).",
+        "ar": "رتّب الأيام (من الاثنين للخميس)."
+       },
+       "words": [
+        "Montag",
+        "Dienstag",
+        "Mittwoch",
+        "Donnerstag"
+       ],
+       "why": {
+        "fr": "Montag, Dienstag, Mittwoch, Donnerstag.",
+        "en": "Montag, Dienstag, Mittwoch, Donnerstag.",
+        "ar": "Montag، Dienstag، Mittwoch، Donnerstag."
+       }
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : ___ Samstag gehe ich einkaufen.",
+        "en": "Complete: ___ Samstag gehe ich einkaufen.",
+        "ar": "كمّل: ___ Samstag gehe ich einkaufen."
+       },
+       "opts": [
+        "Am",
+        "Im",
+        "Um"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Avec un jour : am.",
+        "en": "With a day: am.",
+        "ar": "مع نهار: am."
+       },
+       "tag": "time_preposition"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : ___ Juli habe ich Urlaub.",
+        "en": "Complete: ___ Juli habe ich Urlaub.",
+        "ar": "كمّل: ___ Juli habe ich Urlaub."
+       },
+       "opts": [
+        "Im",
+        "Am",
+        "Um"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Avec un mois : im.",
+        "en": "With a month: im.",
+        "ar": "مع شهر: im."
+       },
+       "tag": "time_preposition"
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe.",
+        "en": "Match.",
+        "ar": "ربط."
+       },
+       "pairs": [
+        [
+         "Freitag",
+         {
+          "fr": "vendredi",
+          "en": "Friday",
+          "ar": "الجمعة"
+         }
+        ],
+        [
+         "Sonntag",
+         {
+          "fr": "dimanche",
+          "en": "Sunday",
+          "ar": "الأحد"
+         }
+        ],
+        [
+         "Mittwoch",
+         {
+          "fr": "mercredi",
+          "en": "Wednesday",
+          "ar": "الإربعاء"
+         }
+        ],
+        [
+         "Dienstag",
+         {
+          "fr": "mardi",
+          "en": "Tuesday",
+          "ar": "الثلاثاء"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Freitag = vendredi, Sonntag = dimanche, Mittwoch = mercredi, Dienstag = mardi.",
+        "en": "Freitag = Friday, Sonntag = Sunday, Mittwoch = Wednesday, Dienstag = Tuesday.",
+        "ar": "Freitag = الجمعة، Sonntag = الأحد، Mittwoch = الإربعاء، Dienstag = الثلاثاء."
+       }
+      },
+      {
+       "t": "tf",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "On dit « in der Nacht » mais « am Abend ».",
+        "en": "You say \"in der Nacht\" but \"am Abend\".",
+        "ar": "نقولو « in der Nacht » أما « am Abend »."
+       },
+       "ok": true,
+       "why": {
+        "fr": "Exception à retenir : in der Nacht.",
+        "en": "An exception to remember: in der Nacht.",
+        "ar": "استثناء لازم تحفظو: in der Nacht."
+       }
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Quel jour vient après Donnerstag ?",
+         "en": "Which day comes after Donnerstag?",
+         "ar": "أنا نهار يجي بعد Donnerstag؟"
+        },
+        "opts": [
+         "Freitag",
+         "Mittwoch",
+         "Samstag"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Jeudi → vendredi (Freitag).",
+         "en": "Thursday → Friday (Freitag).",
+         "ar": "الخميس ← الجمعة (Freitag)."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich komme ___ Montag. (lundi)",
+         "en": "Complete: Ich komme ___ Montag. (on Monday)",
+         "ar": "كمّل: Ich komme ___ Montag. (نهار الاثنين)"
+        },
+        "ans": [
+         [
+          "am"
+         ]
+        ],
+        "why": {
+         "fr": "am + jour.",
+         "en": "am + day.",
+         "ar": "am + نهار."
+        },
+        "tag": "time_preposition"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Mein Geburtstag ist ___ März.",
+         "en": "Complete: Mein Geburtstag ist ___ März.",
+         "ar": "كمّل: Mein Geburtstag ist ___ März."
+        },
+        "ans": [
+         [
+          "im"
+         ]
+        ],
+        "why": {
+         "fr": "im + mois.",
+         "en": "im + month.",
+         "ar": "im + شهر."
+        },
+        "tag": "time_preposition"
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "« der Nachmittag » =",
+         "en": "\"der Nachmittag\" =",
+         "ar": "« der Nachmittag » ="
+        },
+        "opts": [
+         {
+          "fr": "l’après-midi",
+          "en": "the afternoon",
+          "ar": "العشيّة"
+         },
+         {
+          "fr": "la nuit",
+          "en": "the night",
+          "ar": "الليل"
+         },
+         {
+          "fr": "le matin",
+          "en": "the morning",
+          "ar": "الصباح"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "nach (après) + Mittag (midi).",
+         "en": "nach (after) + Mittag (noon).",
+         "ar": "nach (بعد) + Mittag (القايلة)."
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

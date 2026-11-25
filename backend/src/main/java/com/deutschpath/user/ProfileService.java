@@ -52,6 +52,13 @@ public class ProfileService {
   }
 
   @Transactional
+  public ProfileResponse updateLocale(UUID userId, String uiLocale) {
+    StudentProfile p = load(userId);
+    p.setUiLocale(uiLocale);
+    return toResponse(p);
+  }
+
+  @Transactional
   public ProfileResponse update(UUID userId, UpdateProfileRequest req) {
     StudentProfile p = load(userId);
     p.setDisplayName(req.displayName().trim());
@@ -78,6 +85,37 @@ public class ProfileService {
     curriculum.defaultPlacement(req.startLevel()).ifPresent(pl -> p.placeIn(pl.courseId(), pl.levelId()));
     p.markOnboardingCompleted(Instant.now(clock));
     return toResponse(p);
+  }
+
+  /**
+   * Applies a placement-test result: moves the student to the matching level (never above what the
+   * course offers). Lessons of lower levels become unlocked through the access rules.
+   */
+  @Transactional
+  public Optional<CurriculumQueryService.Placement> applyPlacement(UUID userId, String cefr) {
+    StudentProfile p = load(userId);
+    Optional<CurriculumQueryService.Placement> placement = curriculum.placementAtOrBelow(cefr);
+    placement.ifPresent(pl -> p.placeIn(pl.courseId(), pl.levelId()));
+    return placement;
+  }
+
+  /**
+   * After a passed level exam: moves the student to {@code nextLevelId} of {@code courseId}, but
+   * never down (a student already placed higher, e.g. by the placement test, stays where they are).
+   *
+   * @param examLevelPosition position of the level whose exam was passed
+   * @param currentLevelPosition position of the student's current level in that course (0 if none)
+   * @return true when the level changed
+   */
+  @Transactional
+  public boolean advanceAfterExam(UUID userId, UUID courseId, UUID nextLevelId, int examLevelPosition, int currentLevelPosition) {
+    StudentProfile p = profiles.findById(userId).orElse(null);
+    if (p == null || nextLevelId == null) return false;
+    boolean sameCourse = p.getCurrentCourseId() == null || p.getCurrentCourseId().equals(courseId);
+    if (sameCourse && currentLevelPosition > examLevelPosition) return false;
+    if (nextLevelId.equals(p.getCurrentLevelId())) return false;
+    p.placeIn(courseId, nextLevelId);
+    return true;
   }
 
   private StudentProfile load(UUID userId) {

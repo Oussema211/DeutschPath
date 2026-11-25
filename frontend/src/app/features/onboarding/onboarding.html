@@ -5,12 +5,21 @@
   </header>
 
   <main class="dp-container onb__main">
+    <div class="onb__layout">
+    <div class="onb__content">
     @switch (step()) {
       @case (0) {
         <section class="onb__panel dp-enter" aria-labelledby="onb-goal">
           <p class="dp-eyebrow">{{ i18n.t('onb.hello', { name: name() }) }}</p>
           <h1 id="onb-goal" class="dp-display onb__title">{{ i18n.t('onb.goal.title') }}</h1>
           <p class="dp-muted onb__lede">{{ i18n.t('onb.goal.lede') }}</p>
+          <div class="onb__trial" role="note">
+            <dp-icon name="clock" [size]="18" />
+            <div>
+              <strong>{{ i18n.t('onb.trial.title', plan.params()) }}</strong>
+              <span>{{ i18n.t('onb.trial.body', plan.params()) }}</span>
+            </div>
+          </div>
           <div class="onb__grid" role="radiogroup" [attr.aria-labelledby]="'onb-goal'">
             @for (g of goals; track g.value) {
               <button
@@ -98,6 +107,23 @@
         </section>
       }
     }
+    </div>
+
+    <aside class="onb__visual" aria-hidden="true">
+      @for (img of visuals; track img; let i = $index) {
+        <img
+          [src]="'images/' + img + '-sm.webp'"
+          alt=""
+          decoding="async"
+          [class.is-active]="step() === i"
+        />
+      }
+      <div class="onb__visual-shade"></div>
+      <div class="onb__visual-caption">
+        <span lang="de" dir="ltr">{{ captions[step()] }}</span>
+      </div>
+    </aside>
+    </div>
   </main>
 
   <footer class="onb__footer">

@@ -65,7 +65,8 @@ import { PageState } from '../../shared/page-state';
                   [state]="rowState(l.state)"
                   [durationMin]="l.estimatedMinutes"
                   [subtitle]="
-                    l.bestScore != null ? i18n.t('module.bestScore', { n: l.bestScore }) : ''
+                    (l.kind === 'EXAM' ? i18n.t('exam.row') + (l.bestScore != null ? ' · ' : '') : '') +
+                    (l.bestScore != null ? i18n.t('module.bestScore', { n: l.bestScore }) : '')
                   "
                   [route]="l.state === 'LOCKED' ? null : ['/app/lessons', l.id]"
                   [current]="l.next"

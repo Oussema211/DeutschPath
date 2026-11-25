@@ -41,9 +41,24 @@
         @if (l.summary) {
           <p class="st-lede" dir="auto">{{ l.summary }}</p>
         }
+        @if (l.kind === 'EXAM') {
+          <p class="lp-exam-banner">
+            <dp-icon name="trophy" [size]="18" />
+            <span>{{ i18n.t('exam.banner') }}</span>
+          </p>
+        }
       </header>
 
-      @if (l.locked) {
+      @if (l.subscriptionRequired) {
+        <section class="dp-card lp-locked lp-paywall" aria-labelledby="paywall-title">
+          <span class="lp-paywall__icon"><dp-icon name="key" [size]="28" /></span>
+          <h2 id="paywall-title" class="dp-h3">{{ i18n.t('billing.locked.title') }}</h2>
+          <p class="dp-muted m-0">{{ i18n.t('billing.locked.body') }}</p>
+          <a dpButton variant="accent" routerLink="/app/subscription" trailingIcon="arrow-right">
+            {{ i18n.t('billing.locked.cta') }}
+          </a>
+        </section>
+      } @else if (l.locked) {
         <section class="dp-card lp-locked" aria-labelledby="locked-title">
           <dp-lesson-state state="locked" [size]="56" />
           <h2 id="locked-title" class="dp-h3">{{ i18n.t('lesson.locked.title') }}</h2>
@@ -98,6 +113,8 @@
                             <p class="lp-examples__tr" lang="ar" dir="rtl">
                               {{ ex.translationAr }}
                             </p>
+                          } @else if (i18n.locale() === 'en' && ex.translationEn) {
+                            <p class="lp-examples__tr" lang="en">{{ ex.translationEn }}</p>
                           } @else if (ex.translationFr) {
                             <p class="lp-examples__tr" lang="fr">{{ ex.translationFr }}</p>
                           }

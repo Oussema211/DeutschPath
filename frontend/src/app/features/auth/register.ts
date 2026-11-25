@@ -9,12 +9,15 @@ import {
 } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { toApiError } from '../../core/api/api-error';
+import { PlanService } from '../../core/api/billing-api';
 import { AuthService } from '../../core/auth/auth.service';
 import { I18nService } from '../../core/i18n/i18n.service';
 import { Button } from '../../design-system/button/button';
 import { Field, FieldInput } from '../../design-system/field/field';
 import { Icon } from '../../design-system/icon/icon';
+import { authErrorMessage } from './auth-errors';
 import { AuthLayout } from './auth-layout';
+import { GoogleButton } from './google-button';
 
 /** Mirrors the backend rule: 8–72 chars with at least one letter and one digit. */
 export function passwordPolicy(control: AbstractControl<string>): ValidationErrors | null {
@@ -29,12 +32,12 @@ type FieldName = 'displayName' | 'email' | 'password';
 
 @Component({
   selector: 'dp-register',
-  imports: [ReactiveFormsModule, RouterLink, AuthLayout, Field, FieldInput, Button, Icon],
+  imports: [ReactiveFormsModule, RouterLink, AuthLayout, Field, FieldInput, Button, Icon, GoogleButton],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <dp-auth-layout
       [title]="i18n.t('auth.register.title')"
-      [subtitle]="i18n.t('auth.register.subtitle')"
+      [subtitle]="i18n.t('auth.register.subtitle', plan.params())"
     >
       <form class="grid gap-5" [formGroup]="form" (ngSubmit)="submit()" novalidate>
         @if (serverError()) {
@@ -50,6 +53,7 @@ type FieldName = 'displayName' | 'email' | 'password';
             formControlName="displayName"
             autocomplete="given-name"
             maxlength="80"
+            placeholder="Amira"
           />
         </dp-field>
         <dp-field [label]="i18n.t('auth.email')" [error]="fieldError('email')">
@@ -59,6 +63,7 @@ type FieldName = 'displayName' | 'email' | 'password';
             formControlName="email"
             autocomplete="email"
             inputmode="email"
+            placeholder="nom@exemple.tn"
           />
         </dp-field>
         <dp-field
@@ -73,6 +78,7 @@ type FieldName = 'displayName' | 'email' | 'password';
               formControlName="password"
               autocomplete="new-password"
               class="!pe-12"
+              placeholder="••••••••••••"
             />
             <button
               type="button"
@@ -90,9 +96,17 @@ type FieldName = 'displayName' | 'email' | 'password';
             <span></span><span></span><span></span>
           </div>
         }
-        <button dpButton type="submit" size="lg" [block]="true" [loading]="submitting()">
+        <div class="auth-trial" role="note">
+          <dp-icon name="clock" [size]="18" />
+          <div>
+            <strong>{{ i18n.t('auth.register.trialTitle', plan.params()) }}</strong>
+            <span>{{ i18n.t('auth.register.trialBody', plan.params()) }}</span>
+          </div>
+        </div>
+        <button dpButton type="submit" size="lg" [block]="true" [loading]="submitting()" trailingIcon="arrow-right">
           {{ i18n.t('auth.register.submit') }}
         </button>
+        <dp-google-button (credential)="google($event)" />
         <p class="dp-muted m-0 text-center text-sm">
           {{ i18n.t('auth.register.haveAccount') }}
           <a routerLink="/login" class="auth-link">{{ i18n.t('auth.login') }}</a>
@@ -104,6 +118,7 @@ type FieldName = 'displayName' | 'email' | 'password';
 })
 export class Register {
   protected readonly i18n = inject(I18nService);
+  protected readonly plan = inject(PlanService);
   private readonly auth = inject(AuthService);
   private readonly router = inject(Router);
   private readonly fb = inject(FormBuilder);
@@ -144,6 +159,19 @@ export class Register {
     if (c.hasError('passwordMix')) return this.i18n.t('validation.passwordMix');
     if (c.hasError('maxlength')) return this.i18n.t('validation.tooLong');
     return null;
+  }
+
+  protected google(credential: string): void {
+    this.serverError.set(null);
+    this.submitting.set(true);
+    this.auth.loginWithGoogle(credential).subscribe({
+      // New Google accounts go through onboarding; returning ones land in the app (guards decide).
+      next: (u) => void this.router.navigateByUrl(u.onboardingCompleted ? '/app' : '/welcome'),
+      error: (e: unknown) => {
+        this.submitting.set(false);
+        this.serverError.set(authErrorMessage(e, this.i18n));
+      },
+    });
   }
 
   protected submit(): void {

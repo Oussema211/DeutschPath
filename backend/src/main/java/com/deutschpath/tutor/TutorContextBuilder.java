@@ -30,16 +30,33 @@ class TutorContextBuilder {
   private final CurriculumQueryService curriculum;
   private final ProgressQueries progress;
   private final ExerciseQueries exercises;
+  private final com.deutschpath.vocabulary.VocabularyService vocabulary;
+  private final TutorMemoryService memory;
 
   TutorContextBuilder(
       ProfileService profiles,
       CurriculumQueryService curriculum,
       ProgressQueries progress,
-      ExerciseQueries exercises) {
+      ExerciseQueries exercises,
+      com.deutschpath.vocabulary.VocabularyService vocabulary,
+      TutorMemoryService memory) {
     this.profiles = profiles;
     this.curriculum = curriculum;
     this.progress = progress;
     this.exercises = exercises;
+    this.vocabulary = vocabulary;
+    this.memory = memory;
+  }
+
+  /** How much German to use, by CEFR level: the teacher must talk at the student's level. */
+  static String levelGuide(String cefr) {
+    return switch (cefr) {
+      case "A0" -> "Absolute beginner. Almost everything in the explanation language. German only as single words or 2-4 word phrases, always translated right away. One new thing at a time.";
+      case "A1" -> "Beginner. Explain in the explanation language. German sentences of at most 6-8 words, present tense, everyday words (family, food, numbers, time, shopping), each translated.";
+      case "A2" -> "Elementary. Mix: short simple German sentences (Perfekt allowed, common connectors weil/dann), explanation language for grammar and anything new.";
+      case "B1" -> "Intermediate. Mostly simple German; switch to the explanation language only for tricky grammar or when the student is lost.";
+      default -> "Upper intermediate or above. Talk in German at a natural but clear pace; the explanation language only on request.";
+    };
   }
 
   @Transactional(readOnly = true)
@@ -50,7 +67,13 @@ class TutorContextBuilder {
     sb.append("- Derja script: ")
         .append("LATIN".equals(p.derjaScript()) ? "Arabizi (Latin letters)" : "Arabic letters")
         .append('\n');
-    sb.append("- App language: ").append(p.uiLocale()).append('\n');
+    sb.append("- Explanation language: ")
+        .append(switch (p.uiLocale()) {
+          case "en" -> "English";
+          case "ar" -> "Tunisian Derja";
+          default -> "French";
+        })
+        .append(" (the language the student chose in the app)\n");
     if (p.learningGoal() != null) sb.append("- Goal: ").append(p.learningGoal()).append('\n');
     if (p.targetLevel() != null) sb.append("- Target level: ").append(p.targetLevel()).append('\n');
 
@@ -68,6 +91,10 @@ class TutorContextBuilder {
       level = lesson.module().level().cefr();
     }
     sb.append("- Current level: ").append(level).append('\n');
+    sb.append("- How to talk to this student: ").append(levelGuide(level)).append('\n');
+    memory.notes(userId).ifPresent(n ->
+        sb.append("\nYOUR NOTES ABOUT THIS STUDENT (from earlier conversations; use them, do not read them out):\n")
+            .append(n).append('\n'));
 
     if (lesson != null) {
       LessonContent content = curriculum.content(lessonId);
@@ -93,6 +120,15 @@ class TutorContextBuilder {
       }
     }
 
+    var skillScores = progress.skills(userId).stream().filter(s -> s.attempts() >= 3).toList();
+    if (!skillScores.isEmpty()) {
+      sb.append("\nSKILL SCORES (0-100, from exercises, writing and speaking feedback): ");
+      sb.append(String.join(", ", skillScores.stream()
+          .map(s -> s.skill().name().toLowerCase(java.util.Locale.ROOT) + " " + Math.round(s.score()))
+          .toList()));
+      sb.append('\n');
+    }
+
     var errors = progress.openErrors(userId, 5);
     if (!errors.isEmpty()) {
       sb.append("\nREPEATED MISTAKES (not yet resolved):\n");
@@ -103,20 +139,45 @@ class TutorContextBuilder {
 
     if (course.isPresent()) {
       CourseStructure c = course.get();
+      var activity = progress.lessonActivity(userId); // most recent first
+      Set<UUID> completed = activity.stream().filter(a -> "COMPLETED".equals(a.status()))
+          .map(a -> a.lessonId()).collect(java.util.stream.Collectors.toSet());
       List<String> done =
-          progress.lessonActivity(userId).stream()
+          activity.stream()
               .filter(a -> "COMPLETED".equals(a.status()))
               .map(a -> c.lesson(a.lessonId()))
               .filter(java.util.Objects::nonNull)
               .map(LessonNode::title)
               .limit(8)
               .toList();
-      sb.append("\nCOMPLETED LESSONS: ").append(done.isEmpty() ? "none yet" : String.join("; ", done)).append('\n');
+      sb.append("\nPROGRESS: ").append(completed.size()).append(" of ").append(c.lessons().size())
+          .append(" lessons completed\n");
+      sb.append("RECENTLY COMPLETED (newest first): ").append(done.isEmpty() ? "none yet" : String.join("; ", done)).append('\n');
+      activity.stream()
+          .filter(a -> !"COMPLETED".equals(a.status()))
+          .map(a -> c.lesson(a.lessonId()))
+          .filter(java.util.Objects::nonNull)
+          .findFirst()
+          .ifPresent(l -> sb.append("IN PROGRESS: ").append(l.title()).append('\n'));
+      c.lessons().stream().filter(l -> !completed.contains(l.id())).findFirst()
+          .ifPresent(l -> sb.append("NEXT LESSON ON THEIR PATH: ").append(l.title())
+              .append(" (").append(l.module().level().cefr()).append(")\n"));
       sb.append("COURSE: ").append(c.title());
       if (c.sample()) sb.append(" (sample content, not yet teacher-approved)");
       sb.append('\n');
     } else {
       sb.append("\nCOURSE: none published yet\n");
+    }
+
+    var vocab = vocabulary.stats(userId);
+    if (vocab.total() > 0) {
+      sb.append("VOCABULARY: ").append(vocab.learned()).append(" words learned, ").append(vocab.due())
+          .append(" due for review");
+      List<String> due = vocabulary.due(userId, 6).stream()
+          .map(w -> (w.article() == null || w.article().isBlank() ? "" : w.article() + " ") + w.german())
+          .toList();
+      if (!due.isEmpty()) sb.append(" (e.g. ").append(String.join(", ", due)).append(": reuse them when it fits)");
+      sb.append('\n');
     }
     return sb.toString();
   }

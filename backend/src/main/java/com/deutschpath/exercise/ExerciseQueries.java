@@ -47,7 +47,7 @@ public class ExerciseQueries {
     assessments.findAllById(list.stream().map(a -> a.assessmentId).distinct().toList()).forEach(a -> byId.put(a.id, a));
     return list.stream()
         .filter(a -> byId.containsKey(a.assessmentId))
-        .map(a -> new AttemptRecord(byId.get(a.assessmentId).lessonId, byId.get(a.assessmentId).title,
+        .map(a -> new AttemptRecord(byId.get(a.assessmentId).lessonId, byId.get(a.assessmentId).localizedTitle(),
             a.scorePercent, a.passed, a.submittedAt))
         .toList();
   }

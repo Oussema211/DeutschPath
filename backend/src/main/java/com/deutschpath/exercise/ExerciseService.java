@@ -77,7 +77,7 @@ public class ExerciseService {
     }
     CourseStructure course = access.requireUnlocked(userId, ex.lessonId);
     String cefr = course.lesson(ex.lessonId).module().level().cefr();
-    ExerciseGrader.Grade grade = grader.grade(ex, answer, cefr);
+    ExerciseGrader.Grade grade = grader.grade(ex, answer, cefr, userId);
     save(userId, ex, null, answer, grade);
     recorder.record(userId, signal(ex, ex.lessonId, grade));
     return feedback(ex, grade, curriculum.objectivesOf(ex.lessonId));
@@ -106,7 +106,7 @@ public class ExerciseService {
     ObjectiveView o = ex.objectiveId == null ? null : objectives.get(ex.objectiveId);
     return new Feedback(
         ex.id, g.result().name(), g.score(), g.result() == AnswerResult.CORRECT, g.correctAnswer(),
-        ex.explanation, g.feedback(), o == null ? null : new ObjectiveRef(o.id(), o.description()));
+        ex.localized(ex.explanation, "explanation"), g.feedback(), o == null ? null : new ObjectiveRef(o.id(), o.description()));
   }
 
   /** Strips answer keys; shuffles order-revealing option lists. */
@@ -114,26 +114,26 @@ public class ExerciseService {
     List<OptionView> options;
     switch (e.type) {
       case SENTENCE_ORDER -> {
-        List<OptionView> shuffled = new ArrayList<>(e.options.stream().map(o -> new OptionView(o.id, o.label, null)).toList());
+        List<OptionView> shuffled = new ArrayList<>(e.options.stream().map(o -> new OptionView(o.id, o.localizedLabel(), null)).toList());
         shuffleAvoidingSolution(shuffled);
         options = shuffled;
       }
       case MATCHING -> {
         List<OptionView> left = e.options.stream().filter(o -> "LEFT".equals(o.side))
-            .sorted(Comparator.comparing(o -> o.position)).map(o -> new OptionView(o.id, o.label, "LEFT")).toList();
+            .sorted(Comparator.comparing(o -> o.position)).map(o -> new OptionView(o.id, o.localizedLabel(), "LEFT")).toList();
         List<OptionView> right = new ArrayList<>(e.options.stream().filter(o -> "RIGHT".equals(o.side))
-            .map(o -> new OptionView(o.id, o.label, "RIGHT")).toList());
+            .map(o -> new OptionView(o.id, o.localizedLabel(), "RIGHT")).toList());
         shuffleAvoidingSolution(right);
         options = new ArrayList<>(left);
         options.addAll(right);
       }
-      case MULTIPLE_CHOICE, TRUE_FALSE -> options = e.options.stream().map(o -> new OptionView(o.id, o.label, null)).toList();
+      case MULTIPLE_CHOICE, TRUE_FALSE -> options = e.options.stream().map(o -> new OptionView(o.id, o.localizedLabel(), null)).toList();
       default -> options = List.of();
     }
     Integer blankCount = null;
     if (e.type == ExerciseType.FILL_BLANK && e.config.get("blanks") instanceof List<?> b) blankCount = b.size();
     return new ExerciseView(
-        e.id, e.type.name(), e.prompt, e.instructions, e.skill.name(), e.points, e.position, e.objectiveId,
+        e.id, e.type.name(), e.localized(e.prompt, "prompt"), e.localized(e.instructions, "instructions"), e.skill.name(), e.points, e.position, e.objectiveId,
         options, blankCount, last == null ? null : new LastAnswer(last.result.name(), last.createdAt));
   }
 

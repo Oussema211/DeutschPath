@@ -129,7 +129,7 @@ export class LessonPage {
   protected readonly steps = computed<StepItem[]>(() => {
     const l = this.lesson.data();
     const act = l?.activities;
-    return [
+    const items: StepItem[] = [
       { id: 'learn', label: this.i18n.t('lesson.step.learn'), done: this.step() !== 'learn' },
       {
         id: 'practice',
@@ -147,9 +147,12 @@ export class LessonPage {
         done: l?.state === 'COMPLETED',
       },
     ];
+    // A level exam has no practice set: instructions, then the exam itself.
+    return this.isExam() ? items.filter((i) => i.id !== 'practice') : items;
   });
+  protected readonly isExam = computed(() => this.lesson.data()?.kind === 'EXAM');
   protected readonly stepIndex = computed(() =>
-    (['learn', 'practice', 'check'] as StepId[]).indexOf(this.step()),
+    this.steps().findIndex((s) => s.id === this.step()),
   );
 
   constructor() {
@@ -169,7 +172,7 @@ export class LessonPage {
   }
 
   protected goTo(id: string): void {
-    const step = id as StepId;
+    const step = (id === 'practice' && this.isExam() ? 'check' : id) as StepId;
     this.step.set(step);
     if (step === 'practice' && this.practice() === null) this.loadPractice();
     if (step === 'check' && this.hasAssessment() && this.assessment() === null)

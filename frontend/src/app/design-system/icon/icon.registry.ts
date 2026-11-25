@@ -1,11 +1,14 @@
 import {
   ArrowLeft,
+  KeyRound,
+  Mail,
   ArrowRight,
   BarChart3,
   Bell,
   BookOpen,
   Bot,
   Brain,
+  Dumbbell,
   Check,
   CheckCheck,
   ChevronDown,
@@ -59,6 +62,16 @@ import {
   Pencil,
   Trash2,
   Save,
+  MicOff,
+  PhoneOff,
+  AudioLines,
+  Square,
+  VolumeX,
+  Keyboard,
+  Gamepad2,
+  Zap,
+  Puzzle,
+  Timer,
   type IconNode,
 } from 'lucide';
 
@@ -67,6 +80,12 @@ import {
  * Add new icons here to make them available to <dp-icon name="...">.
  */
 export const ICONS = {
+  'mic-off': MicOff,
+  'phone-off': PhoneOff,
+  'audio-lines': AudioLines,
+  square: Square,
+  'volume-x': VolumeX,
+  keyboard: Keyboard,
   'arrow-left': ArrowLeft,
   'arrow-right': ArrowRight,
   'bar-chart': BarChart3,
@@ -74,6 +93,7 @@ export const ICONS = {
   'book-open': BookOpen,
   bot: Bot,
   brain: Brain,
+  dumbbell: Dumbbell,
   check: Check,
   'check-check': CheckCheck,
   'chevron-down': ChevronDown,
@@ -81,6 +101,7 @@ export const ICONS = {
   'chevron-right': ChevronRight,
   'circle-alert': CircleAlert,
   'circle-check': CircleCheck,
+  'check-circle': CircleCheck,
   clock: Clock,
   ear: Ear,
   eye: Eye,
@@ -94,6 +115,8 @@ export const ICONS = {
   layers: Layers,
   loader: LoaderCircle,
   lock: Lock,
+  key: KeyRound,
+  mail: Mail,
   'log-out': LogOut,
   map: Map,
   menu: Menu,
@@ -127,6 +150,10 @@ export const ICONS = {
   'external-link': ExternalLink,
   'file-text': FileText,
   video: Video,
+  gamepad: Gamepad2,
+  zap: Zap,
+  puzzle: Puzzle,
+  timer: Timer,
 } satisfies Record<string, IconNode>;
 
 export type IconName = keyof typeof ICONS;

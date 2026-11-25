@@ -1,0 +1,997 @@
+{
+ "cefr": "B1",
+ "position": 4,
+ "title": {
+  "fr": "B1 · L’autonomie",
+  "en": "B1 · Independence",
+  "ar": "B1 · الاستقلالية"
+ },
+ "description": {
+  "fr": "Raconter une histoire au passé, construire des phrases complexes (relatives, infinitives), utiliser le passif et le subjonctif II, travailler et défendre son opinion. Niveau demandé pour beaucoup d’emplois, de formations et pour la naturalisation.",
+  "en": "Tell a story in the past, build complex sentences (relative and infinitive clauses), use the passive and the Konjunktiv II, work and defend your opinion. The level required for many jobs, training programmes and for naturalisation.",
+  "ar": "تحكي حكاية في الماضي، تبني جمل معقّدة (relatives، infinitives)، تستعمل المبني للمجهول والـ Konjunktiv II، تخدم وتدافع على رأيك. المستوى اللي يطلبوه في برشا خدمات، تكوينات وللجنسية."
+ },
+ "modules": [
+  {
+   "slug": "passif-et-genitif",
+   "title": {
+    "fr": "Le passif et le génitif",
+    "en": "The passive and the genitive",
+    "ar": "المجهول والجينيتيف"
+   },
+   "description": {
+    "fr": "Le passif à tous les temps et avec les modaux, le génitif et ses prépositions.",
+    "en": "The passive in all tenses and with modals, the genitive and its prepositions.",
+    "ar": "المجهول في الأزمنة الكل ومع أفعال الإمكانية، الجينيتيف وحروفو."
+   },
+   "lessons": [
+    {
+     "slug": "passif-present",
+     "title": {
+      "fr": "Le passif au présent : wird gemacht",
+      "en": "The present passive: wird gemacht",
+      "ar": "المبني للمجهول في الحاضر: wird gemacht"
+     },
+     "summary": {
+      "fr": "Quand l’action compte plus que la personne.",
+      "en": "When the action matters more than the person.",
+      "ar": "كي الفعل أهمّ من الشخص."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Actif ou passif ?\n\n- **Actif** : on dit **qui** fait l’action. *Der Arzt **untersucht** den Patienten.*\n- **Passif** : l’action est au centre ; la personne est inconnue ou pas importante. *Der Patient **wird untersucht**.*\n\nTrès fréquent dans les règlements, les modes d’emploi, les recettes, au travail (hôpital, usine, bureau).\n\n## Formation : werden + participe (à la fin)\n\n| | werden | participe |\n|---|---|---|\n| ich | werde | … gefragt |\n| du | wirst | … gefragt |\n| er/sie/es | **wird** | … gefragt |\n| wir | werden | … gefragt |\n| sie/Sie | **werden** | … gefragt |\n\n*Hier **wird** Deutsch **gesprochen**.* · *Die Briefe **werden** morgen **geschickt**.*\n\n## Qui fait l’action ? von + datif\n\n*Das Essen wird **von meiner Mutter** gekocht.* (si c’est important)\n\n## L’objet de l’actif devient sujet\n\n*Man repariert **den Fernseher**.* → ***Der Fernseher** wird repariert.* (accusatif → nominatif)\n\n## man : l’alternative orale\n\n*Man spricht hier Deutsch.* = *Hier wird Deutsch gesprochen.*",
+      "en": "## Active or passive?\n\n- **Active**: you say **who** does the action. *Der Arzt **untersucht** den Patienten.*\n- **Passive**: the action is central; the person is unknown or unimportant. *Der Patient **wird untersucht**.*\n\nVery common in rules, instructions, recipes and at work (hospital, factory, office).\n\n## Formation: werden + participle (at the end)\n\n| | werden | participle |\n|---|---|---|\n| ich | werde | … gefragt |\n| du | wirst | … gefragt |\n| er/sie/es | **wird** | … gefragt |\n| wir | werden | … gefragt |\n| sie/Sie | **werden** | … gefragt |\n\n*Hier **wird** Deutsch **gesprochen**.* · *Die Briefe **werden** morgen **geschickt**.*\n\n## Who does it? von + dative\n\n*Das Essen wird **von meiner Mutter** gekocht.* (if it matters)\n\n## The active object becomes the subject\n\n*Man repariert **den Fernseher**.* → ***Der Fernseher** wird repariert.* (accusative → nominative)\n\n## man: the spoken alternative\n\n*Man spricht hier Deutsch.* = *Hier wird Deutsch gesprochen.*",
+      "ar": "## معلوم ولا مجهول؟\n\n- **معلوم**: تقول **شكون** يعمل الفعل. *Der Arzt **untersucht** den Patienten.*\n- **مجهول**: الفعل هو المهم؛ الشخص ما نعرفوهش ولا موش مهم. *Der Patient **wird untersucht**.*\n\nيتعاود برشا في القوانين، طريقة الاستعمال، الوصفات، وفي الخدمة (سبيطار، معمل، بيرو).\n\n## التكوين: werden + participe (في الآخر)\n\n| | werden | participe |\n|---|---|---|\n| ich | werde | … gefragt |\n| du | wirst | … gefragt |\n| er/sie/es | **wird** | … gefragt |\n| wir | werden | … gefragt |\n| sie/Sie | **werden** | … gefragt |\n\n*Hier **wird** Deutsch **gesprochen**.* · *Die Briefe **werden** morgen **geschickt**.*\n\n## شكون عمل الفعل؟ von + داتيف\n\n*Das Essen wird **von meiner Mutter** gekocht.* (كان مهم)\n\n## مفعول المعلوم يولّي فاعل\n\n*Man repariert **den Fernseher**.* ← ***Der Fernseher** wird repariert.* (أكوزاتيف ← نوميناتيف)\n\n## man: البديل في الحكي\n\n*Man spricht hier Deutsch.* = *Hier wird Deutsch gesprochen.*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le passif présent avec werden + participe",
+        "en": "Form the present passive with werden + participle",
+        "ar": "تكوّن المجهول في الحاضر بـ werden + participe"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Transformer une phrase active en passive",
+        "en": "Turn an active sentence into a passive one",
+        "ar": "تحوّل جملة معلومة لمجهولة"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre des consignes et règlements au passif",
+        "en": "Understand instructions and rules in the passive",
+        "ar": "تفهم تعليمات وقوانين بالمجهول"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Der Patient wird jetzt operiert.",
+       "fr": "Le patient est opéré en ce moment.",
+       "en": "The patient is being operated on now.",
+       "ar": "المريض قاعد يتعمّلو عملية توا."
+      },
+      {
+       "de": "In diesem Restaurant wird nur frisch gekocht.",
+       "fr": "Dans ce restaurant, on cuisine uniquement frais.",
+       "en": "In this restaurant everything is cooked fresh.",
+       "ar": "في الريستورون هذا يطيّبو كان طازج."
+      },
+      {
+       "de": "Die Post wird jeden Morgen gebracht.",
+       "fr": "Le courrier est apporté chaque matin.",
+       "en": "The post is delivered every morning.",
+       "ar": "البوسطة تجي كل صباح."
+      },
+      {
+       "de": "Das Formular wird vom Arzt unterschrieben.",
+       "fr": "Le formulaire est signé par le médecin.",
+       "en": "The form is signed by the doctor.",
+       "ar": "الفورميلار يمضيه الطبيب."
+      },
+      {
+       "de": "Hier wird nicht geraucht!",
+       "fr": "Ici, on ne fume pas !",
+       "en": "No smoking here!",
+       "ar": "هوني ممنوع التدخين!"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Passiv",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "passif",
+       "en": "passive",
+       "ar": "المبني للمجهول"
+      },
+      {
+       "de": "untersuchen",
+       "pos": "VERB",
+       "fr": "examiner",
+       "en": "to examine",
+       "ar": "يعاين"
+      },
+      {
+       "de": "operieren",
+       "pos": "VERB",
+       "fr": "opérer",
+       "en": "to operate",
+       "ar": "يعمل عملية"
+      },
+      {
+       "de": "schicken",
+       "pos": "VERB",
+       "fr": "envoyer",
+       "en": "to send",
+       "ar": "يبعث"
+      },
+      {
+       "de": "rauchen",
+       "pos": "VERB",
+       "fr": "fumer",
+       "en": "to smoke",
+       "ar": "يدخّن"
+      },
+      {
+       "de": "Gebrauchsanweisung",
+       "art": "die",
+       "pl": "Gebrauchsanweisungen",
+       "pos": "NOUN",
+       "fr": "mode d’emploi",
+       "en": "instructions for use",
+       "ar": "طريقة الاستعمال"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das Auto ___ gerade repariert. (werden)",
+        "en": "Complete: Das Auto ___ gerade repariert. (werden)",
+        "ar": "كمّل: Das Auto ___ gerade repariert. (werden)"
+       },
+       "why": {
+        "fr": "Sujet singulier → wird.",
+        "en": "Singular subject → wird.",
+        "ar": "فاعل مفرد ← wird."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "wird"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Die Fenster ___ jeden Freitag geputzt.",
+        "en": "Complete: Die Fenster ___ jeden Freitag geputzt.",
+        "ar": "كمّل: Die Fenster ___ jeden Freitag geputzt."
+       },
+       "why": {
+        "fr": "Sujet pluriel (die Fenster) → werden.",
+        "en": "Plural subject (die Fenster) → werden.",
+        "ar": "فاعل جمع (die Fenster) ← werden."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "wird",
+        "werden",
+        "wurden"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Hier wird Deutsch ___. (sprechen)",
+        "en": "Complete: Hier wird Deutsch ___. (sprechen)",
+        "ar": "كمّل: Hier wird Deutsch ___. (sprechen)"
+       },
+       "why": {
+        "fr": "Participe de sprechen : gesprochen.",
+        "en": "Participle of sprechen: gesprochen.",
+        "ar": "participe متاع sprechen: gesprochen."
+       },
+       "tag": "tense_perfekt",
+       "ans": [
+        [
+         "gesprochen"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Passif de : « Man macht die Tür zu. »",
+        "en": "Passive of: \"Man macht die Tür zu.\"",
+        "ar": "المجهول متاع: « Man macht die Tür zu. »"
+       },
+       "why": {
+        "fr": "die Tür devient sujet + wird + participe.",
+        "en": "die Tür becomes the subject + wird + participle.",
+        "ar": "die Tür تولّي فاعل + wird + participe."
+       },
+       "opts": [
+        "Die Tür wird zugemacht.",
+        "Die Tür wurde zumachen.",
+        "Man wird die Tür zugemacht."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "Panneau : « Hier wird nicht geparkt! » → Il est interdit de se garer ici.",
+        "en": "Sign: \"Hier wird nicht geparkt!\" → Parking is not allowed here.",
+        "ar": "لافتة: « Hier wird nicht geparkt! » ← ممنوع تركينة هوني."
+       },
+       "why": {
+        "fr": "Passif d’interdiction : on ne se gare pas ici.",
+        "en": "Passive used as a ban: no parking here.",
+        "ar": "مجهول للمنع: ما تركّنش هوني."
+       },
+       "ok": true
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Die Briefe ___ morgen geschickt. (werden)",
+         "en": "Complete: Die Briefe ___ morgen geschickt. (werden)",
+         "ar": "كمّل: Die Briefe ___ morgen geschickt. (werden)"
+        },
+        "why": {
+         "fr": "Pluriel → werden.",
+         "en": "Plural → werden.",
+         "ar": "جمع ← werden."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "werden"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Das Essen wird ___ meinem Vater gekocht.",
+         "en": "Complete: Das Essen wird ___ meinem Vater gekocht.",
+         "ar": "كمّل: Das Essen wird ___ meinem Vater gekocht."
+        },
+        "why": {
+         "fr": "Agent : von + datif.",
+         "en": "Agent: von + dative.",
+         "ar": "الفاعل: von + داتيف."
+        },
+        "tag": "preposition_choice",
+        "opts": [
+         "durch",
+         "von",
+         "mit"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Passif de : « Der Lehrer korrigiert die Tests. »",
+         "en": "Passive of: \"Der Lehrer korrigiert die Tests.\"",
+         "ar": "المجهول متاع: « Der Lehrer korrigiert die Tests. »"
+        },
+        "why": {
+         "fr": "die Tests (pluriel) + werden + vom Lehrer + korrigiert.",
+         "en": "die Tests (plural) + werden + vom Lehrer + korrigiert.",
+         "ar": "die Tests (جمع) + werden + vom Lehrer + korrigiert."
+        },
+        "opts": [
+         "Die Tests werden vom Lehrer korrigiert.",
+         "Die Tests wird vom Lehrer korrigiert.",
+         "Der Lehrer wird die Tests korrigiert."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 3,
+        "q": {
+         "fr": "Mode d’emploi : « Zuerst wird das Gerät eingeschaltet. » Que faut-il faire d’abord ?",
+         "en": "Instructions: \"Zuerst wird das Gerät eingeschaltet.\" What must you do first?",
+         "ar": "طريقة استعمال: « Zuerst wird das Gerät eingeschaltet. » شنوّة لازم تعمل في الأوّل؟"
+        },
+        "why": {
+         "fr": "einschalten = allumer.",
+         "en": "einschalten = to switch on.",
+         "ar": "einschalten = يشعّل."
+        },
+        "opts": [
+         {
+          "fr": "Allumer l’appareil.",
+          "en": "Switch the device on.",
+          "ar": "تشعّل الآلة."
+         },
+         {
+          "fr": "Débrancher l’appareil.",
+          "en": "Unplug the device.",
+          "ar": "تنحّي الآلة من الضوء."
+         },
+         {
+          "fr": "Nettoyer l’appareil.",
+          "en": "Clean the device.",
+          "ar": "تنظّف الآلة."
+         }
+        ],
+        "ok": 0
+       }
+      ]
+     }
+    },
+    {
+     "slug": "passif-passe-modaux",
+     "title": {
+      "fr": "Le passif au passé et avec les modaux",
+      "en": "The passive in the past and with modals",
+      "ar": "المجهول في الماضي ومع أفعال الإمكانية"
+     },
+     "summary": {
+      "fr": "wurde gebaut, ist gebaut worden, muss gemacht werden.",
+      "en": "wurde gebaut, ist gebaut worden, muss gemacht werden.",
+      "ar": "wurde gebaut، ist gebaut worden، muss gemacht werden."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Passif au Präteritum : wurde + participe\n\nC’est la forme la plus utilisée pour raconter (journaux, histoire) :\n*Der Kölner Dom **wurde** im Mittelalter **begonnen**.*\n*Die Pakete **wurden** gestern **geliefert**.*\n\n| | wurde |\n|---|---|\n| ich / er / sie / es | **wurde** |\n| du | wurdest |\n| wir / sie / Sie | **wurden** |\n\n## Passif au Perfekt : ist + participe + worden\n\n*Das Paket **ist** gestern **geliefert worden**.*\n⚠️ Au passif, on dit **worden** (pas *geworden*) et toujours avec **sein**.\n\n## Passif avec un modal : modal + participe + werden\n\n*Das Formular **muss** bis Freitag **ausgefüllt werden**.* (doit être rempli)\n*Die Medikamente **dürfen** nicht mit Alkohol **eingenommen werden**.*\n*Kann das Problem schnell **gelöst werden**?*\n\n## Récapitulatif\n\n| temps | exemple |\n|---|---|\n| présent | Das Haus **wird gebaut**. |\n| Präteritum | Das Haus **wurde gebaut**. |\n| Perfekt | Das Haus **ist gebaut worden**. |\n| modal | Das Haus **muss gebaut werden**. |",
+      "en": "## Passive in the Präteritum: wurde + participle\n\nThe most common form for narrating (newspapers, history):\n*Der Kölner Dom **wurde** im Mittelalter **begonnen**.*\n*Die Pakete **wurden** gestern **geliefert**.*\n\n| | wurde |\n|---|---|\n| ich / er / sie / es | **wurde** |\n| du | wurdest |\n| wir / sie / Sie | **wurden** |\n\n## Passive in the Perfekt: ist + participle + worden\n\n*Das Paket **ist** gestern **geliefert worden**.*\n⚠️ In the passive you say **worden** (not *geworden*) and always with **sein**.\n\n## Passive with a modal: modal + participle + werden\n\n*Das Formular **muss** bis Freitag **ausgefüllt werden**.* (must be filled in)\n*Die Medikamente **dürfen** nicht mit Alkohol **eingenommen werden**.*\n*Kann das Problem schnell **gelöst werden**?*\n\n## Summary\n\n| tense | example |\n|---|---|\n| present | Das Haus **wird gebaut**. |\n| Präteritum | Das Haus **wurde gebaut**. |\n| Perfekt | Das Haus **ist gebaut worden**. |\n| modal | Das Haus **muss gebaut werden**. |",
+      "ar": "## المجهول في الـ Präteritum: wurde + participe\n\nهو الشكل اللي يتستعمل أكثر في الحكي (جرايد، تاريخ):\n*Der Kölner Dom **wurde** im Mittelalter **begonnen**.*\n*Die Pakete **wurden** gestern **geliefert**.*\n\n| | wurde |\n|---|---|\n| ich / er / sie / es | **wurde** |\n| du | wurdest |\n| wir / sie / Sie | **wurden** |\n\n## المجهول في الـ Perfekt: ist + participe + worden\n\n*Das Paket **ist** gestern **geliefert worden**.*\n⚠️ في المجهول نقولو **worden** (موش *geworden*) وديما مع **sein**.\n\n## المجهول مع فعل إمكانية: فعل إمكانية + participe + werden\n\n*Das Formular **muss** bis Freitag **ausgefüllt werden**.* (لازم يتعمّر)\n*Die Medikamente **dürfen** nicht mit Alkohol **eingenommen werden**.*\n*Kann das Problem schnell **gelöst werden**?*\n\n## الخلاصة\n\n| الزمن | مثال |\n|---|---|\n| حاضر | Das Haus **wird gebaut**. |\n| Präteritum | Das Haus **wurde gebaut**. |\n| Perfekt | Das Haus **ist gebaut worden**. |\n| مع فعل إمكانية | Das Haus **muss gebaut werden**. |"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le passif au Präteritum et au Perfekt",
+        "en": "Form the passive in the Präteritum and Perfekt",
+        "ar": "تكوّن المجهول في الـ Präteritum والـ Perfekt"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le passif avec un verbe de modalité",
+        "en": "Form the passive with a modal verb",
+        "ar": "تكوّن المجهول مع فعل إمكانية"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Das Krankenhaus wurde 1998 gebaut.",
+       "fr": "L’hôpital a été construit en 1998.",
+       "en": "The hospital was built in 1998.",
+       "ar": "السبيطار تبنى في 1998."
+      },
+      {
+       "de": "Mein Antrag ist leider abgelehnt worden.",
+       "fr": "Ma demande a malheureusement été refusée.",
+       "en": "My application was unfortunately rejected.",
+       "ar": "المطلب متاعي ترفض للأسف."
+      },
+      {
+       "de": "Die Rechnung muss bis Ende des Monats bezahlt werden.",
+       "fr": "La facture doit être payée avant la fin du mois.",
+       "en": "The bill must be paid by the end of the month.",
+       "ar": "الفاتورة لازم تتخلّص قبل آخر الشهر."
+      },
+      {
+       "de": "Die Fahrkarten können online gekauft werden.",
+       "fr": "Les billets peuvent être achetés en ligne.",
+       "en": "Tickets can be bought online.",
+       "ar": "التذاكر تنجم تتشرى أونلاين."
+      },
+      {
+       "de": "Wann wurde das Telefon erfunden?",
+       "fr": "Quand le téléphone a-t-il été inventé ?",
+       "en": "When was the telephone invented?",
+       "ar": "وقتاش تخترع التليفون؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Antrag",
+       "art": "der",
+       "pl": "Anträge",
+       "pos": "NOUN",
+       "fr": "demande (officielle)",
+       "en": "application",
+       "ar": "مطلب"
+      },
+      {
+       "de": "ablehnen",
+       "pos": "VERB",
+       "fr": "refuser",
+       "en": "to reject",
+       "ar": "يرفض"
+      },
+      {
+       "de": "Rechnung",
+       "art": "die",
+       "pl": "Rechnungen",
+       "pos": "NOUN",
+       "fr": "facture",
+       "en": "bill, invoice",
+       "ar": "فاتورة"
+      },
+      {
+       "de": "liefern",
+       "pos": "VERB",
+       "fr": "livrer",
+       "en": "to deliver",
+       "ar": "يوصّل (سلعة)"
+      },
+      {
+       "de": "erfinden",
+       "pos": "VERB",
+       "fr": "inventer",
+       "en": "to invent",
+       "ar": "يخترع"
+      },
+      {
+       "de": "lösen",
+       "pos": "VERB",
+       "fr": "résoudre",
+       "en": "to solve",
+       "ar": "يحلّ"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das Haus ___ 1950 gebaut. (Präteritum)",
+        "en": "Complete: Das Haus ___ 1950 gebaut. (Präteritum)",
+        "ar": "كمّل: Das Haus ___ 1950 gebaut. (Präteritum)"
+       },
+       "why": {
+        "fr": "Passif Präteritum : wurde + participe.",
+        "en": "Präteritum passive: wurde + participle.",
+        "ar": "مجهول Präteritum: wurde + participe."
+       },
+       "tag": "tense_praeteritum",
+       "ans": [
+        [
+         "wurde"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Die Pakete sind gestern geliefert ___.",
+        "en": "Complete: Die Pakete sind gestern geliefert ___.",
+        "ar": "كمّل: Die Pakete sind gestern geliefert ___."
+       },
+       "why": {
+        "fr": "Passif Perfekt : … worden.",
+        "en": "Perfekt passive: … worden.",
+        "ar": "مجهول Perfekt: … worden."
+       },
+       "tag": "tense_perfekt",
+       "opts": [
+        "geworden",
+        "worden",
+        "werden"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Das Formular muss heute ausgefüllt ___.",
+        "en": "Complete: Das Formular muss heute ausgefüllt ___.",
+        "ar": "كمّل: Das Formular muss heute ausgefüllt ___."
+       },
+       "why": {
+        "fr": "Modal + participe + werden.",
+        "en": "Modal + participle + werden.",
+        "ar": "فعل إمكانية + participe + werden."
+       },
+       "tag": "modal_verb",
+       "opts": [
+        "werden",
+        "worden",
+        "wird"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Die Gäste ___ herzlich begrüßt. (Präteritum, pluriel)",
+        "en": "Complete: Die Gäste ___ herzlich begrüßt. (Präteritum, pluriel)",
+        "ar": "كمّل: Die Gäste ___ herzlich begrüßt. (Präteritum, pluriel)"
+       },
+       "why": {
+        "fr": "Pluriel → wurden.",
+        "en": "Plural → wurden.",
+        "ar": "جمع ← wurden."
+       },
+       "tag": "tense_praeteritum",
+       "ans": [
+        [
+         "wurden"
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Modal en 2e, puis participe + werden à la fin.",
+        "en": "Modal second, then participle + werden at the end.",
+        "ar": "فعل الإمكانية في الثانية، ومن بعد participe + werden في الآخر."
+       },
+       "tag": "word_order",
+       "words": [
+        "Die",
+        "Rechnung",
+        "muss",
+        "sofort",
+        "bezahlt",
+        "werden"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Mein Antrag ___ abgelehnt worden.",
+         "en": "Complete: Mein Antrag ___ abgelehnt worden.",
+         "ar": "كمّل: Mein Antrag ___ abgelehnt worden."
+        },
+        "why": {
+         "fr": "Passif Perfekt avec sein : ist … worden.",
+         "en": "Perfekt passive with sein: ist … worden.",
+         "ar": "مجهول Perfekt بـ sein: ist … worden."
+        },
+        "tag": "tense_perfekt",
+        "opts": [
+         "hat",
+         "ist",
+         "wird"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Das Problem kann leicht gelöst ___.",
+         "en": "Complete: Das Problem kann leicht gelöst ___.",
+         "ar": "كمّل: Das Problem kann leicht gelöst ___."
+        },
+        "why": {
+         "fr": "Modal + participe + werden.",
+         "en": "Modal + participle + werden.",
+         "ar": "فعل إمكانية + participe + werden."
+        },
+        "tag": "modal_verb",
+        "ans": [
+         [
+          "werden"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Quelle phrase est au passif Präteritum ?",
+         "en": "Which sentence is in the Präteritum passive?",
+         "ar": "أنهي جملة في المجهول Präteritum؟"
+        },
+        "why": {
+         "fr": "wurde + participe = Präteritum.",
+         "en": "wurde + participle = Präteritum.",
+         "ar": "wurde + participe = Präteritum."
+        },
+        "tag": "tense_praeteritum",
+        "opts": [
+         "Der Brief wurde geschrieben.",
+         "Der Brief wird geschrieben.",
+         "Der Brief ist geschrieben worden."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : La voiture a été réparée hier. (Präteritum)",
+         "en": "Translate: The car was repaired yesterday. (Präteritum)",
+         "ar": "ترجم: الكرهبة تصلّحت البارح. (Präteritum)"
+        },
+        "why": {
+         "fr": "Das Auto wurde gestern repariert.",
+         "en": "Das Auto wurde gestern repariert.",
+         "ar": "Das Auto wurde gestern repariert."
+        },
+        "tag": "tense_praeteritum",
+        "ans": [
+         "Das Auto wurde gestern repariert.",
+         "Gestern wurde das Auto repariert."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "genitif",
+     "title": {
+      "fr": "Le génitif : des, der et wegen, trotz, während",
+      "en": "The genitive: des, der and wegen, trotz, während",
+      "ar": "الجينيتيف: des، der و wegen، trotz، während"
+     },
+     "summary": {
+      "fr": "das Auto meines Bruders, wegen des Wetters.",
+      "en": "das Auto meines Bruders, wegen des Wetters.",
+      "ar": "das Auto meines Bruders، wegen des Wetters."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## À quoi sert le génitif ?\n\n1. **Appartenance** (« de ») : *das Auto **meines Bruders*** (la voiture de mon frère)\n2. Après certaines **prépositions** : *wegen, trotz, während, statt, innerhalb*.\n\n## Les articles au génitif\n\n| | masc. | fém. | neutre | pluriel |\n|---|---|---|---|---|\n| défini | **des** Mann**es** | **der** Frau | **des** Kind**es** | **der** Kinder |\n| indéfini | **eines** Mann**es** | **einer** Frau | **eines** Kind**es** | — |\n| possessif | **meines** Bruder**s** | **meiner** Schwester | **meines** Auto**s** | **meiner** Eltern |\n\n⚠️ Masculin et neutre : le **nom prend -s ou -es** (-es surtout après une syllabe : *des Mannes, des Tages*).\n\n## Noms propres\n\n*Saras Handy* · *Herrn Müllers Büro* · *Tunesiens Hauptstadt* (-s collé, sans apostrophe).\n\n## Prépositions + génitif\n\n| | |\n|---|---|\n| **wegen** | à cause de : *wegen **des** Regens* |\n| **trotz** | malgré : *trotz **der** Kälte* |\n| **während** | pendant : *während **des** Kurses* |\n| **statt** | au lieu de : *statt **eines** Autos* |\n\n## À l’oral : von + datif\n\n*das Auto **von meinem** Bruder* · *wegen **dem** Regen* (familier). À l’écrit et dans les examens, utilise le génitif.",
+      "en": "## What is the genitive for?\n\n1. **Possession** (“of”, “’s”): *das Auto **meines Bruders*** (my brother’s car)\n2. After some **prepositions**: *wegen, trotz, während, statt, innerhalb*.\n\n## Articles in the genitive\n\n| | masc. | fem. | neuter | plural |\n|---|---|---|---|---|\n| definite | **des** Mann**es** | **der** Frau | **des** Kind**es** | **der** Kinder |\n| indefinite | **eines** Mann**es** | **einer** Frau | **eines** Kind**es** | — |\n| possessive | **meines** Bruder**s** | **meiner** Schwester | **meines** Auto**s** | **meiner** Eltern |\n\n⚠️ Masculine and neuter: the **noun takes -s or -es** (-es mainly after one syllable: *des Mannes, des Tages*).\n\n## Proper names\n\n*Saras Handy* · *Herrn Müllers Büro* · *Tunesiens Hauptstadt* (-s attached, no apostrophe).\n\n## Prepositions + genitive\n\n| | |\n|---|---|\n| **wegen** | because of: *wegen **des** Regens* |\n| **trotz** | despite: *trotz **der** Kälte* |\n| **während** | during: *während **des** Kurses* |\n| **statt** | instead of: *statt **eines** Autos* |\n\n## In speech: von + dative\n\n*das Auto **von meinem** Bruder* · *wegen **dem** Regen* (colloquial). In writing and exams, use the genitive.",
+      "ar": "## شنوّة فايدة الجينيتيف؟\n\n1. **الملكية** (« متاع »): *das Auto **meines Bruders*** (كرهبة خويا)\n2. بعد شويّة **حروف جرّ**: *wegen، trotz، während، statt، innerhalb*.\n\n## الأدوات في الجينيتيف\n\n| | مذكّر | مؤنّث | محايد | جمع |\n|---|---|---|---|---|\n| تعريف | **des** Mann**es** | **der** Frau | **des** Kind**es** | **der** Kinder |\n| نكرة | **eines** Mann**es** | **einer** Frau | **eines** Kind**es** | — |\n| ملكية | **meines** Bruder**s** | **meiner** Schwester | **meines** Auto**s** | **meiner** Eltern |\n\n⚠️ المذكّر والمحايد: **الاسم ياخذ -s ولا -es** (-es خاصة بعد مقطع واحد: *des Mannes، des Tages*).\n\n## الأسامي\n\n*Saras Handy* · *Herrn Müllers Büro* · *Tunesiens Hauptstadt* (-s لاصقة، بلاش فاصلة فوق).\n\n## حروف الجرّ + جينيتيف\n\n| | |\n|---|---|\n| **wegen** | بسبب: *wegen **des** Regens* |\n| **trotz** | رغم: *trotz **der** Kälte* |\n| **während** | في وسط: *während **des** Kurses* |\n| **statt** | عوض: *statt **eines** Autos* |\n\n## في الحكي: von + داتيف\n\n*das Auto **von meinem** Bruder* · *wegen **dem** Regen* (شعبي). في الكتيبة والامتحانات، استعمل الجينيتيف."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le génitif des articles et des noms",
+        "en": "Form the genitive of articles and nouns",
+        "ar": "تكوّن الجينيتيف متاع الأدوات والأسماء"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser wegen, trotz, während, statt + génitif",
+        "en": "Use wegen, trotz, während, statt + genitive",
+        "ar": "تستعمل wegen، trotz، während، statt + جينيتيف"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Das ist das Auto meines Bruders.",
+       "fr": "C’est la voiture de mon frère.",
+       "en": "That’s my brother’s car.",
+       "ar": "هاذي كرهبة خويا."
+      },
+      {
+       "de": "Wegen des Streiks fahren heute keine Züge.",
+       "fr": "À cause de la grève, aucun train ne circule aujourd’hui.",
+       "en": "Because of the strike, no trains are running today.",
+       "ar": "بسبب الإضراب ما فماش ترانات اليوم."
+      },
+      {
+       "de": "Trotz des Regens sind wir spazieren gegangen.",
+       "fr": "Malgré la pluie, nous sommes allés nous promener.",
+       "en": "Despite the rain, we went for a walk.",
+       "ar": "رغم المطر خرجنا نتمشّاو."
+      },
+      {
+       "de": "Während der Arbeit darf man nicht telefonieren.",
+       "fr": "Pendant le travail, on n’a pas le droit de téléphoner.",
+       "en": "You’re not allowed to make calls during work.",
+       "ar": "في وسط الخدمة ممنوع تكلّم في التليفون."
+      },
+      {
+       "de": "Saras Bruder arbeitet in einer Klinik.",
+       "fr": "Le frère de Sara travaille dans une clinique.",
+       "en": "Sara’s brother works in a clinic.",
+       "ar": "خو سارة يخدم في كلينيك."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "wegen",
+       "pos": "PREPOSITION",
+       "fr": "à cause de",
+       "en": "because of",
+       "ar": "بسبب"
+      },
+      {
+       "de": "trotz",
+       "pos": "PREPOSITION",
+       "fr": "malgré",
+       "en": "despite",
+       "ar": "رغم"
+      },
+      {
+       "de": "während",
+       "pos": "PREPOSITION",
+       "fr": "pendant",
+       "en": "during",
+       "ar": "في وسط"
+      },
+      {
+       "de": "statt",
+       "pos": "PREPOSITION",
+       "fr": "au lieu de",
+       "en": "instead of",
+       "ar": "عوض"
+      },
+      {
+       "de": "Streik",
+       "art": "der",
+       "pl": "Streiks",
+       "pos": "NOUN",
+       "fr": "grève",
+       "en": "strike",
+       "ar": "إضراب"
+      },
+      {
+       "de": "Hauptstadt",
+       "art": "die",
+       "pl": "Hauptstädte",
+       "pos": "NOUN",
+       "fr": "capitale",
+       "en": "capital city",
+       "ar": "عاصمة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das ist das Büro ___ Chefs.",
+        "en": "Complete: Das ist das Büro ___ Chefs.",
+        "ar": "كمّل: Das ist das Büro ___ Chefs."
+       },
+       "why": {
+        "fr": "der Chef → génitif : des Chefs.",
+        "en": "der Chef → genitive: des Chefs.",
+        "ar": "der Chef ← جينيتيف: des Chefs."
+       },
+       "tag": "case_genitive",
+       "opts": [
+        "der",
+        "des",
+        "dem"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Die Tasche ___ Frau ist rot. (die → génitif)",
+        "en": "Complete: Die Tasche ___ Frau ist rot. (die → génitif)",
+        "ar": "كمّل: Die Tasche ___ Frau ist rot. (die → génitif)"
+       },
+       "why": {
+        "fr": "Féminin génitif : der.",
+        "en": "Feminine genitive: der.",
+        "ar": "مؤنّث جينيتيف: der."
+       },
+       "tag": "case_genitive",
+       "ans": [
+        [
+         "der"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : ___ des schlechten Wetters bleiben wir zu Hause.",
+        "en": "Complete: ___ des schlechten Wetters bleiben wir zu Hause.",
+        "ar": "كمّل: ___ des schlechten Wetters bleiben wir zu Hause."
+       },
+       "why": {
+        "fr": "Cause → wegen.",
+        "en": "Cause → wegen.",
+        "ar": "سبب ← wegen."
+       },
+       "tag": "preposition_choice",
+       "opts": [
+        "Trotz",
+        "Wegen",
+        "Statt"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : ___ der Kälte gehen sie schwimmen.",
+        "en": "Complete: ___ der Kälte gehen sie schwimmen.",
+        "ar": "كمّل: ___ der Kälte gehen sie schwimmen."
+       },
+       "why": {
+        "fr": "Opposition → trotz (malgré).",
+        "en": "Contrast → trotz (despite).",
+        "ar": "تناقض ← trotz (رغم)."
+       },
+       "tag": "preposition_choice",
+       "opts": [
+        "Wegen",
+        "Trotz",
+        "Während"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das ist das Zimmer meines ___. (Sohn)",
+        "en": "Complete: Das ist das Zimmer meines ___. (Sohn)",
+        "ar": "كمّل: Das ist das Zimmer meines ___. (Sohn)"
+       },
+       "why": {
+        "fr": "Masculin d’une syllabe : -es → Sohnes.",
+        "en": "One-syllable masculine: -es → Sohnes.",
+        "ar": "مذكّر بمقطع واحد: -es ← Sohnes."
+       },
+       "tag": "case_genitive",
+       "ans": [
+        [
+         "Sohnes"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Während ___ Kurses ist das Handy aus. (der → génitif)",
+         "en": "Complete: Während ___ Kurses ist das Handy aus. (der → génitif)",
+         "ar": "كمّل: Während ___ Kurses ist das Handy aus. (der → génitif)"
+        },
+        "why": {
+         "fr": "während + génitif ; der Kurs → des Kurses.",
+         "en": "während + genitive; der Kurs → des Kurses.",
+         "ar": "während + جينيتيف؛ der Kurs ← des Kurses."
+        },
+        "tag": "case_genitive",
+        "ans": [
+         [
+          "des"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Das ist die Wohnung ___ Eltern.",
+         "en": "Complete: Das ist die Wohnung ___ Eltern.",
+         "ar": "كمّل: Das ist die Wohnung ___ Eltern."
+        },
+        "why": {
+         "fr": "Pluriel génitif : meiner.",
+         "en": "Plural genitive: meiner.",
+         "ar": "جمع جينيتيف: meiner."
+        },
+        "tag": "case_genitive",
+        "opts": [
+         "meinen",
+         "meiner",
+         "meines"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Quelle forme est correcte à l’écrit ?",
+         "en": "Which form is correct in writing?",
+         "ar": "أنهو شكل صحيح في الكتيبة؟"
+        },
+        "why": {
+         "fr": "À l’écrit : wegen + génitif.",
+         "en": "In writing: wegen + genitive.",
+         "ar": "في الكتيبة: wegen + جينيتيف."
+        },
+        "tag": "case_genitive",
+        "opts": [
+         "wegen dem Regen",
+         "wegen des Regens",
+         "wegen den Regen"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : la capitale de la Tunisie",
+         "en": "Translate: the capital of Tunisia",
+         "ar": "ترجم: عاصمة تونس"
+        },
+        "why": {
+         "fr": "die Hauptstadt Tunesiens / Tunesiens Hauptstadt.",
+         "en": "die Hauptstadt Tunesiens / Tunesiens Hauptstadt.",
+         "ar": "die Hauptstadt Tunesiens / Tunesiens Hauptstadt."
+        },
+        "tag": "case_genitive",
+        "ans": [
+         "die Hauptstadt Tunesiens",
+         "Tunesiens Hauptstadt",
+         "die Hauptstadt von Tunesien"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

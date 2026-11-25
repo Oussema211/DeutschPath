@@ -45,6 +45,12 @@ public class Course extends AuditedEntity {
   @Column(name = "is_sample", nullable = false)
   private boolean sample;
 
+  @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.JSON)
+  @Column(nullable = false, columnDefinition = "jsonb")
+  private java.util.Map<String, java.util.Map<String, String>> translations = new java.util.HashMap<>();
+
+  public java.util.Map<String, java.util.Map<String, String>> getTranslations() { return translations; }
+
   @OneToMany(mappedBy = "course", cascade = CascadeType.ALL, orphanRemoval = true)
   @OrderBy("position ASC")
   private List<CourseLevel> levels = new ArrayList<>();

@@ -3,7 +3,8 @@ import { Injectable, computed, inject, signal } from '@angular/core';
 import { Router } from '@angular/router';
 import { Observable, catchError, finalize, firstValueFrom, map, of, shareReplay, tap } from 'rxjs';
 import { environment } from '../../../environments/environment';
-import type { AuthResponse, Role, SessionUser } from '../api/models';
+import type { AuthConfig, AuthResponse, Role, SessionUser } from '../api/models';
+import { I18nService } from '../i18n/i18n.service';
 
 export type AuthStatus = 'unknown' | 'authenticated' | 'anonymous';
 
@@ -26,6 +27,7 @@ export class AuthService {
   private readonly http = new HttpClient(inject(HttpBackend));
   private readonly router = inject(Router);
   private readonly api = environment.apiBaseUrl;
+  private readonly i18n = inject(I18nService);
 
   private readonly token = signal<string | null>(null);
   private readonly _user = signal<SessionUser | null>(null);
@@ -55,14 +57,83 @@ export class AuthService {
 
   login(email: string, password: string): Observable<SessionUser> {
     return this.http
-      .post<AuthResponse>(`${this.api}/auth/login`, { email, password }, { withCredentials: true })
+      .post<AuthResponse>(`${this.api}/auth/login`, { email, password }, { withCredentials: true, headers: this.langHeader() })
       .pipe(map((res) => this.accept(res)));
   }
 
   register(body: RegisterRequest): Observable<SessionUser> {
+    return this.session('register', body);
+  }
+
+  private configCache: Observable<AuthConfig> | null = null;
+
+  /** Public sign-in options (cached; a failure falls back to "no Google, no delivery"). */
+  config(): Observable<AuthConfig> {
+    this.configCache ??= this.http.get<AuthConfig>(`${this.api}/auth/config`).pipe(
+      catchError(() => {
+        this.configCache = null;
+        return of<AuthConfig>({ googleClientId: null, emailDelivery: false });
+      }),
+      shareReplay(1),
+    );
+    return this.configCache;
+  }
+
+  /** Exchanges a Google Identity Services credential (ID token) for a session. */
+  loginWithGoogle(credential: string): Observable<SessionUser> {
+    return this.session('google', { credential });
+  }
+
+  /** Link token from the email, or email + 6-digit code. */
+  confirmEmail(body: { token?: string; email?: string; code?: string }): Observable<SessionUser> {
+    return this.session('confirm-email', body);
+  }
+
+  loginWithCode(body: { token?: string; email?: string; code?: string }): Observable<SessionUser> {
+    return this.session('login-with-code', body);
+  }
+
+  resetPassword(token: string, password: string): Observable<SessionUser> {
+    return this.session('reset-password', { token, password });
+  }
+
+  requestLoginCode(email: string): Observable<void> {
+    return this.sendEmail('request-login-code', email);
+  }
+
+  forgotPassword(email: string): Observable<void> {
+    return this.sendEmail('forgot-password', email);
+  }
+
+  resendConfirmation(email: string): Observable<void> {
+    return this.sendEmail('resend-confirmation', email);
+  }
+
+  /** Signed-in: change the password (or set the first one on a Google account). */
+  changePassword(newPassword: string, currentPassword?: string): Observable<SessionUser> {
+    const token = this.token();
     return this.http
-      .post<AuthResponse>(`${this.api}/auth/register`, body, { withCredentials: true })
+      .post<AuthResponse>(
+        `${this.api}/auth/change-password`,
+        { newPassword, ...(currentPassword ? { currentPassword } : {}) },
+        {
+          withCredentials: true,
+          headers: token ? { Authorization: `Bearer ${token}` } : {},
+        },
+      )
       .pipe(map((res) => this.accept(res)));
+  }
+
+  private session(path: string, body: unknown): Observable<SessionUser> {
+    return this.http
+      .post<AuthResponse>(`${this.api}/auth/${path}`, body, { withCredentials: true, headers: this.langHeader() })
+      .pipe(map((res) => this.accept(res)));
+  }
+
+  private sendEmail(path: string, email: string): Observable<void> {
+    return this.http
+      .post(`${this.api}/auth/${path}`, { email }, { headers: this.langHeader() })
+      .pipe(map(() => undefined));
   }
 
   /** Returns the new access token, or null when the session cannot be refreshed. */
@@ -113,9 +184,17 @@ export class AuthService {
     if (u) this._user.set({ ...u, ...patch });
   }
 
+  /** Interface language of this visitor: a new account is created in it, emails are sent in it. */
+  private langHeader(): Record<string, string> {
+    return { 'X-DP-Lang': this.i18n.locale() };
+  }
+
   private accept(res: AuthResponse): SessionUser {
     this.token.set(res.accessToken);
     this._user.set(res.user);
+    // The account language wins after sign-in, on every device, until the student changes it.
+    const lang = res.user.uiLocale;
+    if (lang && lang !== this.i18n.locale()) this.i18n.setLocale(lang);
     this._status.set('authenticated');
     return res.user;
   }

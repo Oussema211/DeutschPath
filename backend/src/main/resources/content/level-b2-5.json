@@ -1,0 +1,1117 @@
+{
+ "cefr": "B2",
+ "position": 5,
+ "title": {
+  "fr": "B2 · Études et vie professionnelle",
+  "en": "B2 · Study and professional life",
+  "ar": "B2 · القراية والحياة المهنية"
+ },
+ "description": {
+  "fr": "Écrire dans un style soutenu, rapporter des propos (Konjunktiv I), nuancer avec les modaux, maîtriser le passif et ses alternatives, présenter, réclamer et argumenter. Niveau souvent exigé pour la reconnaissance des diplômes (santé), les études et les postes qualifiés.",
+  "en": "Write in a formal style, report speech (Konjunktiv I), add nuance with modal verbs, master the passive and its alternatives, present, complain and argue. Often required for recognition of qualifications (healthcare), university studies and skilled jobs.",
+  "ar": "تكتب بأسلوب راقي، تنقل الكلام (Konjunktiv I)، تفصّل بأفعال الإمكانية، تتحكّم في المجهول وبدائلو، تقدّم، تشكي وتقدّم حجج. ياسر مرّات يطلبوه لمعادلة الشهايد (الصحّة)، القراية والخدمات المؤهّلة."
+ },
+ "modules": [
+  {
+   "slug": "communication-professionnelle",
+   "title": {
+    "fr": "Communication professionnelle",
+    "en": "Professional communication",
+    "ar": "التواصل المهني"
+   },
+   "description": {
+    "fr": "Réclamation formelle, présentation et graphique, discussion et Erörterung.",
+    "en": "Formal complaint, presentation and chart, discussion and argumentative essay.",
+    "ar": "شكوى رسمية، عرض ورسم بياني، نقاش و Erörterung."
+   },
+   "lessons": [
+    {
+     "slug": "reclamation-formelle",
+     "title": {
+      "fr": "La réclamation formelle (Beschwerde)",
+      "en": "The formal complaint (Beschwerde)",
+      "ar": "الشكوى الرسمية (Beschwerde)"
+     },
+     "summary": {
+      "fr": "Se plaindre poliment mais fermement, et exiger une solution.",
+      "en": "Complaining politely but firmly, and demanding a solution.",
+      "ar": "تشكي بأدب أما بحزم، وتطلب حلّ."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Structure d’une Beschwerde\n\n| étape | formules |\n|---|---|\n| **Objet** | *Betreff: Beschwerde über meine Bestellung Nr. 45821* |\n| **Contexte** | *Am 12. März habe ich bei Ihnen einen Laptop bestellt.* |\n| **Problème** | *Leider musste ich feststellen, dass das Gerät beschädigt ist.* / *Zu meinem Bedauern…* |\n| **Conséquences** | *Dadurch ist mir ein erheblicher Schaden entstanden.* / *Ich konnte deshalb nicht arbeiten.* |\n| **Démarches déjà faites** | *Ich habe mich bereits zweimal telefonisch an Ihren Kundenservice gewandt, jedoch ohne Erfolg.* |\n| **Exigence** | *Ich erwarte, dass Sie mir das Gerät umgehend ersetzen.* / *Ich bitte Sie, mir den Kaufpreis zu erstatten.* |\n| **Délai** | *Bitte teilen Sie mir bis zum 30. März mit, wie Sie das Problem lösen werden.* |\n| **Menace polie (si besoin)** | *Andernfalls sehe ich mich gezwungen, rechtliche Schritte einzuleiten.* |\n| **Formule** | *Mit freundlichen Grüßen* |\n\n## Le ton\n\n- Toujours **poli** et **factuel** (dates, numéros, faits).\n- Konjunktiv II pour adoucir : *Ich wäre Ihnen dankbar, wenn…*\n- Mots clés : **die Reklamation**, **der Umtausch** (échange), **die Rückerstattung** (remboursement), **die Gewährleistung / Garantie**, **mangelhaft** (défectueux), **die Entschädigung** (dédommagement).\n\n## Répondre à une réclamation (côté entreprise)\n\n*Wir bedauern die entstandenen Unannehmlichkeiten sehr und bieten Ihnen als Entschädigung einen Gutschein an.*",
+      "en": "## Structure of a Beschwerde\n\n| step | phrases |\n|---|---|\n| **Subject** | *Betreff: Beschwerde über meine Bestellung Nr. 45821* |\n| **Context** | *Am 12. März habe ich bei Ihnen einen Laptop bestellt.* |\n| **Problem** | *Leider musste ich feststellen, dass das Gerät beschädigt ist.* / *Zu meinem Bedauern…* |\n| **Consequences** | *Dadurch ist mir ein erheblicher Schaden entstanden.* / *Ich konnte deshalb nicht arbeiten.* |\n| **Steps already taken** | *Ich habe mich bereits zweimal telefonisch an Ihren Kundenservice gewandt, jedoch ohne Erfolg.* |\n| **Demand** | *Ich erwarte, dass Sie mir das Gerät umgehend ersetzen.* / *Ich bitte Sie, mir den Kaufpreis zu erstatten.* |\n| **Deadline** | *Bitte teilen Sie mir bis zum 30. März mit, wie Sie das Problem lösen werden.* |\n| **Polite warning (if needed)** | *Andernfalls sehe ich mich gezwungen, rechtliche Schritte einzuleiten.* |\n| **Sign-off** | *Mit freundlichen Grüßen* |\n\n## Tone\n\n- Always **polite** and **factual** (dates, numbers, facts).\n- Konjunktiv II to soften: *Ich wäre Ihnen dankbar, wenn…*\n- Key words: **die Reklamation**, **der Umtausch** (exchange), **die Rückerstattung** (refund), **die Gewährleistung / Garantie**, **mangelhaft** (defective), **die Entschädigung** (compensation).\n\n## Replying to a complaint (company side)\n\n*Wir bedauern die entstandenen Unannehmlichkeiten sehr und bieten Ihnen als Entschädigung einen Gutschein an.*",
+      "ar": "## هيكلة الـ Beschwerde\n\n| المرحلة | العبارات |\n|---|---|\n| **الموضوع** | *Betreff: Beschwerde über meine Bestellung Nr. 45821* |\n| **السياق** | *Am 12. März habe ich bei Ihnen einen Laptop bestellt.* |\n| **المشكلة** | *Leider musste ich feststellen, dass das Gerät beschädigt ist.* / *Zu meinem Bedauern…* |\n| **النتايج** | *Dadurch ist mir ein erheblicher Schaden entstanden.* / *Ich konnte deshalb nicht arbeiten.* |\n| **اللي عملتو قبل** | *Ich habe mich bereits zweimal telefonisch an Ihren Kundenservice gewandt, jedoch ohne Erfolg.* |\n| **الطلب** | *Ich erwarte, dass Sie mir das Gerät umgehend ersetzen.* / *Ich bitte Sie, mir den Kaufpreis zu erstatten.* |\n| **الأجل** | *Bitte teilen Sie mir bis zum 30. März mit, wie Sie das Problem lösen werden.* |\n| **تهديد مؤدّب (كان لازم)** | *Andernfalls sehe ich mich gezwungen, rechtliche Schritte einzuleiten.* |\n| **السلام** | *Mit freundlichen Grüßen* |\n\n## اللهجة\n\n- ديما **مؤدّب** و**واقعي** (تواريخ، نومروات، وقائع).\n- Konjunktiv II باش تليّن: *Ich wäre Ihnen dankbar, wenn…*\n- كلمات مفاتيح: **die Reklamation**، **der Umtausch** (تبديل)، **die Rückerstattung** (ترجيع الفلوس)، **die Gewährleistung / Garantie**، **mangelhaft** (فيه عيب)، **die Entschädigung** (تعويض).\n\n## تجاوب على شكوى (من جهة الشركة)\n\n*Wir bedauern die entstandenen Unannehmlichkeiten sehr und bieten Ihnen als Entschädigung einen Gutschein an.*"
+     },
+     "obj": [
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Rédiger une réclamation formelle complète",
+        "en": "Write a complete formal complaint",
+        "ar": "تكتب شكوى رسمية كاملة"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Utiliser le vocabulaire de la réclamation (Umtausch, Rückerstattung…)",
+        "en": "Use complaint vocabulary (Umtausch, Rückerstattung…)",
+        "ar": "تستعمل كلمات الشكوى (Umtausch، Rückerstattung…)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Leider musste ich feststellen, dass die Ware beschädigt ist.",
+       "fr": "J’ai malheureusement constaté que la marchandise est endommagée.",
+       "en": "Unfortunately I found that the goods are damaged.",
+       "ar": "للأسف لقيت السلعة متكسّرة."
+      },
+      {
+       "de": "Ich habe mich bereits zweimal an Ihren Kundenservice gewandt.",
+       "fr": "Je me suis déjà adressé(e) deux fois à votre service client.",
+       "en": "I have already contacted your customer service twice.",
+       "ar": "ديجا كلّمت خدمة الحرفاء متاعكم مرّتين."
+      },
+      {
+       "de": "Ich bitte Sie, mir den Kaufpreis zu erstatten.",
+       "fr": "Je vous prie de me rembourser le prix d’achat.",
+       "en": "I ask you to refund the purchase price.",
+       "ar": "نطلب منكم ترجعولي سوم الشراء."
+      },
+      {
+       "de": "Bitte teilen Sie mir bis Ende der Woche mit, wie Sie vorgehen werden.",
+       "fr": "Veuillez m’indiquer d’ici la fin de la semaine comment vous allez procéder.",
+       "en": "Please let me know by the end of the week how you will proceed.",
+       "ar": "علموني قبل آخر الجمعة كيفاش باش تتصرّفو."
+      },
+      {
+       "de": "Wir bedauern die entstandenen Unannehmlichkeiten.",
+       "fr": "Nous regrettons les désagréments occasionnés.",
+       "en": "We apologise for the inconvenience caused.",
+       "ar": "نتأسّفو على الإزعاج اللي صار."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Beschwerde",
+       "art": "die",
+       "pl": "Beschwerden",
+       "pos": "NOUN",
+       "fr": "réclamation, plainte",
+       "en": "complaint",
+       "ar": "شكوى"
+      },
+      {
+       "de": "Umtausch",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "échange (d’un article)",
+       "en": "exchange",
+       "ar": "تبديل"
+      },
+      {
+       "de": "Rückerstattung",
+       "art": "die",
+       "pl": "Rückerstattungen",
+       "pos": "NOUN",
+       "fr": "remboursement",
+       "en": "refund",
+       "ar": "ترجيع الفلوس"
+      },
+      {
+       "de": "mangelhaft",
+       "pos": "ADJECTIVE",
+       "fr": "défectueux",
+       "en": "defective",
+       "ar": "فيه عيب"
+      },
+      {
+       "de": "feststellen",
+       "pos": "VERB",
+       "fr": "constater",
+       "en": "to find, notice",
+       "ar": "يلاحظ"
+      },
+      {
+       "de": "erstatten",
+       "pos": "VERB",
+       "fr": "rembourser",
+       "en": "to refund",
+       "ar": "يرجّع (فلوس)"
+      },
+      {
+       "de": "Entschädigung",
+       "art": "die",
+       "pl": "Entschädigungen",
+       "pos": "NOUN",
+       "fr": "dédommagement",
+       "en": "compensation",
+       "ar": "تعويض"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "La meilleure phrase pour décrire le problème :",
+        "en": "The best sentence to describe the problem:",
+        "ar": "أحسن جملة باش توصف المشكلة:"
+       },
+       "why": {
+        "fr": "Poli et factuel.",
+        "en": "Polite and factual.",
+        "ar": "مؤدّب وواقعي."
+       },
+       "tag": "register",
+       "opts": [
+        "Ihr Laptop ist Müll!",
+        "Leider musste ich feststellen, dass der Laptop nicht funktioniert.",
+        "Laptop kaputt."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich bitte Sie, mir den Kaufpreis zu ___. (rembourser)",
+        "en": "Complete: Ich bitte Sie, mir den Kaufpreis zu ___. (rembourser)",
+        "ar": "كمّل: Ich bitte Sie, mir den Kaufpreis zu ___. (rembourser)"
+       },
+       "why": {
+        "fr": "erstatten = rembourser.",
+        "en": "erstatten = to refund.",
+        "ar": "erstatten = يرجّع الفلوس."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "erstatten"
+        ]
+       ]
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Associe.",
+        "en": "Match.",
+        "ar": "ربط."
+       },
+       "why": {
+        "fr": "Vocabulaire de la réclamation.",
+        "en": "Complaint vocabulary.",
+        "ar": "كلمات الشكوى."
+       },
+       "pairs": [
+        [
+         "Umtausch",
+         {
+          "fr": "échange",
+          "en": "exchange",
+          "ar": "تبديل"
+         }
+        ],
+        [
+         "Rückerstattung",
+         {
+          "fr": "remboursement",
+          "en": "refund",
+          "ar": "ترجيع الفلوس"
+         }
+        ],
+        [
+         "mangelhaft",
+         {
+          "fr": "défectueux",
+          "en": "defective",
+          "ar": "فيه عيب"
+         }
+        ],
+        [
+         "Entschädigung",
+         {
+          "fr": "dédommagement",
+          "en": "compensation",
+          "ar": "تعويض"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "Où place-t-on « Andernfalls sehe ich mich gezwungen, rechtliche Schritte einzuleiten » ?",
+        "en": "Where do you put \"Andernfalls sehe ich mich gezwungen, rechtliche Schritte einzuleiten\"?",
+        "ar": "وين تحطّ « Andernfalls sehe ich mich gezwungen, rechtliche Schritte einzuleiten »؟"
+       },
+       "why": {
+        "fr": "C’est l’avertissement final.",
+        "en": "It’s the final warning.",
+        "ar": "هاذي آخر تنبيه."
+       },
+       "opts": [
+        {
+         "fr": "au début",
+         "en": "at the beginning",
+         "ar": "في الأوّل"
+        },
+        {
+         "fr": "après l’exigence et le délai, à la fin",
+         "en": "after the demand and deadline, at the end",
+         "ar": "بعد الطلب والأجل، في الآخر"
+        },
+        {
+         "fr": "dans l’objet",
+         "en": "in the subject line",
+         "ar": "في الموضوع"
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich habe mich bereits an Ihren Kundenservice ___. (sich wenden, participe)",
+        "en": "Complete: Ich habe mich bereits an Ihren Kundenservice ___. (sich wenden, participe)",
+        "ar": "كمّل: Ich habe mich bereits an Ihren Kundenservice ___. (sich wenden, participe)"
+       },
+       "why": {
+        "fr": "sich wenden an → gewandt.",
+        "en": "sich wenden an → gewandt.",
+        "ar": "sich wenden an ← gewandt."
+       },
+       "tag": "tense_perfekt",
+       "ans": [
+        [
+         "gewandt"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich erwarte, dass Sie mir das Gerät umgehend ___.",
+         "en": "Complete: Ich erwarte, dass Sie mir das Gerät umgehend ___.",
+         "ar": "كمّل: Ich erwarte, dass Sie mir das Gerät umgehend ___."
+        },
+        "why": {
+         "fr": "dass + verbe à la fin.",
+         "en": "dass + verb at the end.",
+         "ar": "dass + فعل في الآخر."
+        },
+        "tag": "verb_position_subordinate",
+        "opts": [
+         "ersetzen",
+         "ersetzen werden Sie",
+         "zu ersetzen"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "« Betreff » dans une lettre, c’est…",
+         "en": "\"Betreff\" in a letter is…",
+         "ar": "« Betreff » في جواب هي…"
+        },
+        "why": {
+         "fr": "Betreff = objet.",
+         "en": "Betreff = subject.",
+         "ar": "Betreff = الموضوع."
+        },
+        "opts": [
+         {
+          "fr": "la signature",
+          "en": "the signature",
+          "ar": "الإمضاء"
+         },
+         {
+          "fr": "l’objet",
+          "en": "the subject line",
+          "ar": "الموضوع"
+         },
+         {
+          "fr": "la date",
+          "en": "the date",
+          "ar": "التاريخ"
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tf",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Dans une réclamation formelle, on peut écrire « Hallo Leute ».",
+         "en": "In a formal complaint you can write \"Hallo Leute\".",
+         "ar": "في شكوى رسمية تنجم تكتب « Hallo Leute »."
+        },
+        "why": {
+         "fr": "Registre formel : Sehr geehrte Damen und Herren.",
+         "en": "Formal register: Sehr geehrte Damen und Herren.",
+         "ar": "رسمي: Sehr geehrte Damen und Herren."
+        },
+        "tag": "register",
+        "ok": false
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Écris une réclamation (6 à 8 phrases) : tu as commandé une machine à laver, livrée avec 2 semaines de retard et qui fuit. Décris le problème, ce que tu as déjà fait, ce que tu exiges et un délai.",
+         "en": "Write a complaint (6 to 8 sentences): you ordered a washing machine, delivered 2 weeks late and leaking. Describe the problem, what you have already done, what you demand and a deadline.",
+         "ar": "اكتب شكوى (6 لـ 8 جمل): طلبت ماكينة صابون، وصلت متأخّرة جمعتين وتقطّر. وصف المشكلة، اللي عملتو، اللي تطلبو وأجل."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Sehr geehrte Damen und Herren, am 2. Mai habe ich bei Ihnen eine Waschmaschine (Bestellnummer 77812) bestellt. Statt nach drei Tagen wurde sie leider erst zwei Wochen später geliefert. Außerdem musste ich feststellen, dass die Maschine beim ersten Waschgang Wasser verliert. Ich habe mich bereits telefonisch an Ihren Kundenservice gewandt, jedoch ohne Ergebnis. Ich erwarte, dass Sie die Maschine umgehend abholen und mir ein neues Gerät liefern. Bitte teilen Sie mir bis zum 25. Mai mit, wie Sie vorgehen werden. Andernfalls werde ich vom Kaufvertrag zurücktreten. Mit freundlichen Grüßen, Walid Ayari",
+         "en": "Example of a good answer: Sehr geehrte Damen und Herren, am 2. Mai habe ich bei Ihnen eine Waschmaschine (Bestellnummer 77812) bestellt. Statt nach drei Tagen wurde sie leider erst zwei Wochen später geliefert. Außerdem musste ich feststellen, dass die Maschine beim ersten Waschgang Wasser verliert. Ich habe mich bereits telefonisch an Ihren Kundenservice gewandt, jedoch ohne Ergebnis. Ich erwarte, dass Sie die Maschine umgehend abholen und mir ein neues Gerät liefern. Bitte teilen Sie mir bis zum 25. Mai mit, wie Sie vorgehen werden. Andernfalls werde ich vom Kaufvertrag zurücktreten. Mit freundlichen Grüßen, Walid Ayari",
+         "ar": "مثال على جواب باهي: Sehr geehrte Damen und Herren, am 2. Mai habe ich bei Ihnen eine Waschmaschine (Bestellnummer 77812) bestellt. Statt nach drei Tagen wurde sie leider erst zwei Wochen später geliefert. Außerdem musste ich feststellen, dass die Maschine beim ersten Waschgang Wasser verliert. Ich habe mich bereits telefonisch an Ihren Kundenservice gewandt, jedoch ohne Ergebnis. Ich erwarte, dass Sie die Maschine umgehend abholen und mir ein neues Gerät liefern. Bitte teilen Sie mir bis zum 25. Mai mit, wie Sie vorgehen werden. Andernfalls werde ich vom Kaufvertrag zurücktreten. Mit freundlichen Grüßen, Walid Ayari"
+        },
+        "pts": 3,
+        "sample": "Sehr geehrte Damen und Herren, am 2. Mai habe ich bei Ihnen eine Waschmaschine (Bestellnummer 77812) bestellt. Statt nach drei Tagen wurde sie leider erst zwei Wochen später geliefert. Außerdem musste ich feststellen, dass die Maschine beim ersten Waschgang Wasser verliert. Ich habe mich bereits telefonisch an Ihren Kundenservice gewandt, jedoch ohne Ergebnis. Ich erwarte, dass Sie die Maschine umgehend abholen und mir ein neues Gerät liefern. Bitte teilen Sie mir bis zum 25. Mai mit, wie Sie vorgehen werden. Andernfalls werde ich vom Kaufvertrag zurücktreten. Mit freundlichen Grüßen, Walid Ayari",
+        "rubric": "B2 lesson check, formal complaint. Full credit if the letter has a formal greeting and closing, states context with date/order number, clearly describes both problems (late delivery, leak), mentions steps already taken, formulates a clear demand and a deadline, uses formal register and B2 structures (dass-clauses, Konjunktiv II or nominal style) with good coherence. Partial credit if one or two elements are missing or the tone is impolite. Ignore minor spelling."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "presenter-et-decrire-un-graphique",
+     "title": {
+      "fr": "Présenter et décrire un graphique",
+      "en": "Presenting and describing a chart",
+      "ar": "تقدّم وتوصف رسم بياني"
+     },
+     "summary": {
+      "fr": "Die Grafik zeigt… Der Anteil ist um 5 % gestiegen.",
+      "en": "Die Grafik zeigt… Der Anteil ist um 5 % gestiegen.",
+      "ar": "Die Grafik zeigt… Der Anteil ist um 5 % gestiegen."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Structurer une présentation\n\n1. **Introduction** : *In meiner Präsentation geht es um… / Ich möchte Ihnen heute… vorstellen.*\n2. **Plan** : *Zuerst gehe ich auf… ein, danach… und zum Schluss…*\n3. **Transition** : *Damit komme ich zum nächsten Punkt.*\n4. **Conclusion** : *Zusammenfassend lässt sich sagen, dass… Vielen Dank für Ihre Aufmerksamkeit. Haben Sie Fragen?*\n\n## Décrire un graphique\n\n| rôle | formules |\n|---|---|\n| présenter | *Die Grafik / Das Diagramm **zeigt**, …* · *Die Daten **stammen** vom Statistischen Bundesamt (2024).* |\n| hausse | *steigen, zunehmen, wachsen* · *ein Anstieg / eine Zunahme* |\n| baisse | *sinken, abnehmen, zurückgehen* · *ein Rückgang* |\n| stabilité | *gleich bleiben, stagnieren* |\n| précision | *um 5 Prozent* (de 5 %) · *auf 20 Prozent* (jusqu’à 20 %) · *von 10 auf 15 Prozent* |\n| comparaison | *Im Vergleich zu 2010…* · *Während…, …* · *doppelt so viele wie…* |\n| proportions | *Der Anteil der Frauen liegt bei 40 %.* · *mehr als die Hälfte* · *knapp ein Drittel* · *ein Viertel* |\n| interprétation | *Das lässt sich dadurch erklären, dass…* · *Auffällig ist, dass…* |\n\n⚠️ **um** = la différence (*um 3 %* = +3 points) ; **auf** = le nouveau niveau (*auf 3 %*).\n\n## Le verbe au Perfekt avec sein\n\n*Die Zahl **ist** um 10 % **gestiegen** / **gesunken**.* (steigen, sinken → sein)",
+      "en": "## Structuring a presentation\n\n1. **Introduction**: *In meiner Präsentation geht es um… / Ich möchte Ihnen heute… vorstellen.*\n2. **Outline**: *Zuerst gehe ich auf… ein, danach… und zum Schluss…*\n3. **Transition**: *Damit komme ich zum nächsten Punkt.*\n4. **Conclusion**: *Zusammenfassend lässt sich sagen, dass… Vielen Dank für Ihre Aufmerksamkeit. Haben Sie Fragen?*\n\n## Describing a chart\n\n| role | phrases |\n|---|---|\n| present | *Die Grafik / Das Diagramm **zeigt**, …* · *Die Daten **stammen** vom Statistischen Bundesamt (2024).* |\n| increase | *steigen, zunehmen, wachsen* · *ein Anstieg / eine Zunahme* |\n| decrease | *sinken, abnehmen, zurückgehen* · *ein Rückgang* |\n| stability | *gleich bleiben, stagnieren* |\n| precision | *um 5 Prozent* (by 5%) · *auf 20 Prozent* (to 20%) · *von 10 auf 15 Prozent* |\n| comparison | *Im Vergleich zu 2010…* · *Während…, …* · *doppelt so viele wie…* |\n| proportions | *Der Anteil der Frauen liegt bei 40 %.* · *mehr als die Hälfte* · *knapp ein Drittel* · *ein Viertel* |\n| interpretation | *Das lässt sich dadurch erklären, dass…* · *Auffällig ist, dass…* |\n\n⚠️ **um** = the difference (*um 3 %* = +3 points); **auf** = the new level (*auf 3 %*).\n\n## Perfekt with sein\n\n*Die Zahl **ist** um 10 % **gestiegen** / **gesunken**.* (steigen, sinken → sein)",
+      "ar": "## تنظّم عرض\n\n1. **المقدّمة**: *In meiner Präsentation geht es um… / Ich möchte Ihnen heute… vorstellen.*\n2. **الخطّة**: *Zuerst gehe ich auf… ein, danach… und zum Schluss…*\n3. **الانتقال**: *Damit komme ich zum nächsten Punkt.*\n4. **الخاتمة**: *Zusammenfassend lässt sich sagen, dass… Vielen Dank für Ihre Aufmerksamkeit. Haben Sie Fragen?*\n\n## توصف رسم بياني\n\n| الدور | العبارات |\n|---|---|\n| تقديم | *Die Grafik / Das Diagramm **zeigt**, …* · *Die Daten **stammen** vom Statistischen Bundesamt (2024).* |\n| طلوع | *steigen، zunehmen، wachsen* · *ein Anstieg / eine Zunahme* |\n| هبوط | *sinken، abnehmen، zurückgehen* · *ein Rückgang* |\n| استقرار | *gleich bleiben، stagnieren* |\n| الدقّة | *um 5 Prozent* (بـ 5%) · *auf 20 Prozent* (لـ 20%) · *von 10 auf 15 Prozent* |\n| مقارنة | *Im Vergleich zu 2010…* · *Während…, …* · *doppelt so viele wie…* |\n| النسب | *Der Anteil der Frauen liegt bei 40 %.* · *mehr als die Hälfte* · *knapp ein Drittel* · *ein Viertel* |\n| تفسير | *Das lässt sich dadurch erklären, dass…* · *Auffällig ist, dass…* |\n\n⚠️ **um** = الفرق (*um 3 %* = +3 نقاط)؛ **auf** = المستوى الجديد (*auf 3 %*).\n\n## الـ Perfekt مع sein\n\n*Die Zahl **ist** um 10 % **gestiegen** / **gesunken**.* (steigen، sinken ← sein)"
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Structurer une courte présentation",
+        "en": "Structure a short presentation",
+        "ar": "تنظّم عرض قصير"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Décrire des évolutions et des proportions",
+        "en": "Describe trends and proportions",
+        "ar": "توصف تطوّرات ونسب"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Interpréter des données chiffrées",
+        "en": "Interpret numerical data",
+        "ar": "تفسّر معطيات بالأرقام"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Die Grafik zeigt die Entwicklung der Mietpreise zwischen 2015 und 2024.",
+       "fr": "Le graphique montre l’évolution des loyers entre 2015 et 2024.",
+       "en": "The chart shows the development of rents between 2015 and 2024.",
+       "ar": "الرسم يورّي تطوّر الكرا بين 2015 و 2024."
+      },
+      {
+       "de": "Die Zahl der Pflegekräfte ist um 12 Prozent gestiegen.",
+       "fr": "Le nombre de soignants a augmenté de 12 %.",
+       "en": "The number of care workers rose by 12 percent.",
+       "ar": "عدد العاملين في التمريض طلع بـ 12%."
+      },
+      {
+       "de": "Der Anteil der Fahrradfahrer liegt bei knapp einem Drittel.",
+       "fr": "La part des cyclistes est d’à peine un tiers.",
+       "en": "The share of cyclists is just under a third.",
+       "ar": "نسبة اللي يركبو البيسكلات تقريب الثلث."
+      },
+      {
+       "de": "Im Vergleich zum Vorjahr ist die Arbeitslosigkeit leicht zurückgegangen.",
+       "fr": "Par rapport à l’année précédente, le chômage a légèrement baissé.",
+       "en": "Compared with the previous year, unemployment fell slightly.",
+       "ar": "مقارنة بالعام اللي فات، البطالة نقصت شويّة."
+      },
+      {
+       "de": "Damit komme ich zum letzten Punkt meiner Präsentation.",
+       "fr": "J’en viens ainsi au dernier point de ma présentation.",
+       "en": "That brings me to the last point of my presentation.",
+       "ar": "وهكّا نوصل لآخر نقطة في العرض متاعي."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Grafik",
+       "art": "die",
+       "pl": "Grafiken",
+       "pos": "NOUN",
+       "fr": "graphique",
+       "en": "chart",
+       "ar": "رسم بياني"
+      },
+      {
+       "de": "Anteil",
+       "art": "der",
+       "pl": "Anteile",
+       "pos": "NOUN",
+       "fr": "part, proportion",
+       "en": "share",
+       "ar": "نسبة"
+      },
+      {
+       "de": "Anstieg",
+       "art": "der",
+       "pl": "Anstiege",
+       "pos": "NOUN",
+       "fr": "hausse",
+       "en": "increase",
+       "ar": "طلوع، ارتفاع"
+      },
+      {
+       "de": "Rückgang",
+       "art": "der",
+       "pl": "Rückgänge",
+       "pos": "NOUN",
+       "fr": "baisse",
+       "en": "decrease",
+       "ar": "هبوط، تراجع"
+      },
+      {
+       "de": "zunehmen",
+       "pos": "VERB",
+       "fr": "augmenter",
+       "en": "to increase",
+       "ar": "يزيد"
+      },
+      {
+       "de": "abnehmen",
+       "pos": "VERB",
+       "fr": "diminuer",
+       "en": "to decrease",
+       "ar": "ينقص"
+      },
+      {
+       "de": "Präsentation",
+       "art": "die",
+       "pl": "Präsentationen",
+       "pos": "NOUN",
+       "fr": "présentation",
+       "en": "presentation",
+       "ar": "عرض"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Die Preise sind ___ 5 Prozent gestiegen. (+5 points)",
+        "en": "Complete: Die Preise sind ___ 5 Prozent gestiegen. (+5 points)",
+        "ar": "كمّل: Die Preise sind ___ 5 Prozent gestiegen. (+5 points)"
+       },
+       "why": {
+        "fr": "Différence → um.",
+        "en": "Difference → um.",
+        "ar": "الفرق ← um."
+       },
+       "tag": "preposition_choice",
+       "opts": [
+        "auf",
+        "um",
+        "bei"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Die Arbeitslosigkeit ist von 7 ___ 5 Prozent gesunken.",
+        "en": "Complete: Die Arbeitslosigkeit ist von 7 ___ 5 Prozent gesunken.",
+        "ar": "كمّل: Die Arbeitslosigkeit ist von 7 ___ 5 Prozent gesunken."
+       },
+       "why": {
+        "fr": "Nouveau niveau → auf.",
+        "en": "New level → auf.",
+        "ar": "المستوى الجديد ← auf."
+       },
+       "tag": "preposition_choice",
+       "opts": [
+        "um",
+        "auf",
+        "bis"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Die Zahl der Studierenden ___ um 8 % gestiegen. (sein)",
+        "en": "Complete: Die Zahl der Studierenden ___ um 8 % gestiegen. (sein)",
+        "ar": "كمّل: Die Zahl der Studierenden ___ um 8 % gestiegen. (sein)"
+       },
+       "why": {
+        "fr": "steigen → sein.",
+        "en": "steigen → sein.",
+        "ar": "steigen ← sein."
+       },
+       "tag": "tense_perfekt",
+       "ans": [
+        [
+         "ist"
+        ]
+       ]
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Associe les contraires.",
+        "en": "Match the opposites.",
+        "ar": "ربط الأضداد."
+       },
+       "why": {
+        "fr": "Vocabulaire des évolutions.",
+        "en": "Trend vocabulary.",
+        "ar": "كلمات التطوّرات."
+       },
+       "pairs": [
+        [
+         "steigen",
+         "sinken"
+        ],
+        [
+         "zunehmen",
+         "abnehmen"
+        ],
+        [
+         "der Anstieg",
+         "der Rückgang"
+        ],
+        [
+         "mehr als",
+         "weniger als"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Pour passer au point suivant d’une présentation :",
+        "en": "To move to the next point of a presentation:",
+        "ar": "باش تتعدّى للنقطة اللي بعدها في عرض:"
+       },
+       "why": {
+        "fr": "Formule de transition.",
+        "en": "Transition phrase.",
+        "ar": "عبارة انتقال."
+       },
+       "opts": [
+        "Damit komme ich zum nächsten Punkt.",
+        "Tschüss!",
+        "Das ist alles falsch."
+       ],
+       "ok": 0
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "« Knapp die Hälfte » signifie…",
+         "en": "\"Knapp die Hälfte\" means…",
+         "ar": "« Knapp die Hälfte » معناها…"
+        },
+        "why": {
+         "fr": "knapp = à peine, un peu moins.",
+         "en": "knapp = just under.",
+         "ar": "knapp = شويّة أقل."
+        },
+        "opts": [
+         {
+          "fr": "un peu plus de la moitié",
+          "en": "a little more than half",
+          "ar": "شويّة أكثر من النص"
+         },
+         {
+          "fr": "un peu moins de la moitié",
+          "en": "just under half",
+          "ar": "شويّة أقل من النص"
+         },
+         {
+          "fr": "exactement la moitié",
+          "en": "exactly half",
+          "ar": "النص بالضبط"
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 3,
+        "q": {
+         "fr": "Données : 2010 = 20 %, 2020 = 30 %. Quelle phrase est correcte ?",
+         "en": "Data: 2010 = 20%, 2020 = 30%. Which sentence is correct?",
+         "ar": "معطيات: 2010 = 20%، 2020 = 30%. أنهي جملة صحيحة؟"
+        },
+        "why": {
+         "fr": "+10 points (um), nouveau niveau 30 % (auf).",
+         "en": "+10 points (um), new level 30% (auf).",
+         "ar": "+10 نقاط (um)، المستوى الجديد 30% (auf)."
+        },
+        "opts": [
+         "Der Anteil ist um 10 Prozentpunkte auf 30 % gestiegen.",
+         "Der Anteil ist auf 10 % gesunken.",
+         "Der Anteil ist gleich geblieben."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Die Grafik ___ die Entwicklung der Bevölkerung. (montrer)",
+         "en": "Complete: Die Grafik ___ die Entwicklung der Bevölkerung. (montrer)",
+         "ar": "كمّل: Die Grafik ___ die Entwicklung der Bevölkerung. (montrer)"
+        },
+        "why": {
+         "fr": "Die Grafik zeigt…",
+         "en": "Die Grafik zeigt…",
+         "ar": "Die Grafik zeigt…"
+        },
+        "tag": "vocabulary_choice",
+        "ans": [
+         [
+          "zeigt"
+         ]
+        ]
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Décris ce graphique en 4 à 5 phrases : « Anteil der Menschen, die mit dem Fahrrad zur Arbeit fahren (Deutschland) : 2014 – 9 %, 2019 – 11 %, 2024 – 14 %. » Présente, décris l’évolution, interprète.",
+         "en": "Describe this chart in 4–5 sentences: \"Share of people cycling to work (Germany): 2014 – 9%, 2019 – 11%, 2024 – 14%.\" Introduce, describe the trend, interpret.",
+         "ar": "وصف الرسم هذا في 4 لـ 5 جمل: « نسبة الناس اللي يمشيو للخدمة بالبيسكلات (ألمانيا): 2014 – 9%، 2019 – 11%، 2024 – 14%. » قدّم، وصف التطوّر، فسّر."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Die Grafik zeigt, wie viele Menschen in Deutschland mit dem Fahrrad zur Arbeit fahren. Im Jahr 2014 lag der Anteil bei 9 Prozent. Bis 2019 ist er leicht auf 11 Prozent gestiegen. 2024 waren es bereits 14 Prozent, also ist der Anteil in zehn Jahren um 5 Prozentpunkte gewachsen. Das lässt sich dadurch erklären, dass viele Städte neue Radwege gebaut haben und das Umweltbewusstsein zugenommen hat.",
+         "en": "Example of a good answer: Die Grafik zeigt, wie viele Menschen in Deutschland mit dem Fahrrad zur Arbeit fahren. Im Jahr 2014 lag der Anteil bei 9 Prozent. Bis 2019 ist er leicht auf 11 Prozent gestiegen. 2024 waren es bereits 14 Prozent, also ist der Anteil in zehn Jahren um 5 Prozentpunkte gewachsen. Das lässt sich dadurch erklären, dass viele Städte neue Radwege gebaut haben und das Umweltbewusstsein zugenommen hat.",
+         "ar": "مثال على جواب باهي: Die Grafik zeigt, wie viele Menschen in Deutschland mit dem Fahrrad zur Arbeit fahren. Im Jahr 2014 lag der Anteil bei 9 Prozent. Bis 2019 ist er leicht auf 11 Prozent gestiegen. 2024 waren es bereits 14 Prozent, also ist der Anteil in zehn Jahren um 5 Prozentpunkte gewachsen. Das lässt sich dadurch erklären, dass viele Städte neue Radwege gebaut haben und das Umweltbewusstsein zugenommen hat."
+        },
+        "pts": 3,
+        "sample": "Die Grafik zeigt, wie viele Menschen in Deutschland mit dem Fahrrad zur Arbeit fahren. Im Jahr 2014 lag der Anteil bei 9 Prozent. Bis 2019 ist er leicht auf 11 Prozent gestiegen. 2024 waren es bereits 14 Prozent, also ist der Anteil in zehn Jahren um 5 Prozentpunkte gewachsen. Das lässt sich dadurch erklären, dass viele Städte neue Radwege gebaut haben und das Umweltbewusstsein zugenommen hat.",
+        "rubric": "B2 lesson check, chart description. Full credit if the text introduces the chart, reports the three values with correct trend verbs (steigen/zunehmen/wachsen in the Perfekt with sein) and correct use of um/auf/bei, summarises the overall change and gives a plausible interpretation. Partial credit if the interpretation is missing or prepositions/verbs are frequently wrong. Ignore minor spelling."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "discussion-et-erorterung",
+     "title": {
+      "fr": "Discuter et rédiger une Erörterung",
+      "en": "Discussing and writing an argumentative essay",
+      "ar": "النقاش وكتابة Erörterung"
+     },
+     "summary": {
+      "fr": "Pro und Contra, nuancer, convaincre et conclure.",
+      "en": "Pros and cons, nuance, persuade and conclude.",
+      "ar": "مع وضد، تفصّل، تقنع وتختم."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Dans une discussion (épreuve orale B2)\n\n| intention | formules |\n|---|---|\n| prendre la parole | *Darf ich dazu etwas sagen?* · *Ich möchte kurz einhaken.* |\n| donner son avis | *Ich vertrete die Ansicht, dass…* · *Ich bin fest davon überzeugt, dass…* |\n| nuancer | *Das sehe ich etwas differenzierter.* · *Grundsätzlich ja, allerdings…* |\n| contredire | *Da muss ich Ihnen widersprechen.* · *Das halte ich für übertrieben.* |\n| céder un point | *Da gebe ich Ihnen recht, trotzdem…* · *Zugegeben, …* |\n| proposer un compromis | *Wie wäre es, wenn wir uns darauf einigen, dass…?* |\n| faire préciser | *Wie meinen Sie das genau?* · *Könnten Sie ein Beispiel nennen?* |\n\n## L’Erörterung (texte argumentatif écrit)\n\n1. **Einleitung** : amener le sujet, poser la question. *In letzter Zeit wird immer häufiger darüber diskutiert, ob…*\n2. **Hauptteil** : arguments **pour** puis **contre** (ou l’inverse), du plus faible au plus fort, chacun avec **exemple**.\n   *Ein wichtiges Argument für… ist… · Hinzu kommt, dass… · Dagegen spricht, dass… · Nicht zu vergessen ist…*\n3. **Schluss** : position personnelle justifiée. *Nach Abwägung aller Argumente komme ich zu dem Schluss, dass…*\n\n## Les connecteurs qui font gagner des points\n\n*zudem, darüber hinaus, ferner* (de plus) · *jedoch, allerdings* (cependant) · *folglich, somit* (par conséquent) · *zum einen … zum anderen* · *nicht zuletzt* (enfin et surtout).",
+      "en": "## In a discussion (B2 speaking exam)\n\n| intention | phrases |\n|---|---|\n| taking the floor | *Darf ich dazu etwas sagen?* · *Ich möchte kurz einhaken.* |\n| giving your view | *Ich vertrete die Ansicht, dass…* · *Ich bin fest davon überzeugt, dass…* |\n| nuancing | *Das sehe ich etwas differenzierter.* · *Grundsätzlich ja, allerdings…* |\n| contradicting | *Da muss ich Ihnen widersprechen.* · *Das halte ich für übertrieben.* |\n| conceding | *Da gebe ich Ihnen recht, trotzdem…* · *Zugegeben, …* |\n| compromise | *Wie wäre es, wenn wir uns darauf einigen, dass…?* |\n| asking for detail | *Wie meinen Sie das genau?* · *Könnten Sie ein Beispiel nennen?* |\n\n## The Erörterung (written argumentative essay)\n\n1. **Einleitung**: introduce the topic, raise the question. *In letzter Zeit wird immer häufiger darüber diskutiert, ob…*\n2. **Hauptteil**: arguments **for** then **against** (or vice versa), weakest to strongest, each with an **example**.\n   *Ein wichtiges Argument für… ist… · Hinzu kommt, dass… · Dagegen spricht, dass… · Nicht zu vergessen ist…*\n3. **Schluss**: justified personal position. *Nach Abwägung aller Argumente komme ich zu dem Schluss, dass…*\n\n## Connectors that earn points\n\n*zudem, darüber hinaus, ferner* (moreover) · *jedoch, allerdings* (however) · *folglich, somit* (consequently) · *zum einen … zum anderen* · *nicht zuletzt* (last but not least).",
+      "ar": "## في نقاش (امتحان شفاهي B2)\n\n| الهدف | العبارات |\n|---|---|\n| تاخذ الكلمة | *Darf ich dazu etwas sagen?* · *Ich möchte kurz einhaken.* |\n| تعطي رأيك | *Ich vertrete die Ansicht, dass…* · *Ich bin fest davon überzeugt, dass…* |\n| تفصّل | *Das sehe ich etwas differenzierter.* · *Grundsätzlich ja, allerdings…* |\n| تعارض | *Da muss ich Ihnen widersprechen.* · *Das halte ich für übertrieben.* |\n| تتنازل على نقطة | *Da gebe ich Ihnen recht, trotzdem…* · *Zugegeben, …* |\n| تقترح حلّ وسط | *Wie wäre es, wenn wir uns darauf einigen, dass…?* |\n| تطلب توضيح | *Wie meinen Sie das genau?* · *Könnten Sie ein Beispiel nennen?* |\n\n## الـ Erörterung (نص حججي مكتوب)\n\n1. **Einleitung**: تقدّم الموضوع، تطرح السؤال. *In letzter Zeit wird immer häufiger darüber diskutiert, ob…*\n2. **Hauptteil**: الحجج **مع** ومن بعد **ضد** (ولا العكس)، من الأضعف للأقوى، كل حجّة بـ **مثال**.\n   *Ein wichtiges Argument für… ist… · Hinzu kommt, dass… · Dagegen spricht, dass… · Nicht zu vergessen ist…*\n3. **Schluss**: رأيك الشخصي مبرّر. *Nach Abwägung aller Argumente komme ich zu dem Schluss, dass…*\n\n## الروابط اللي تربّحك نقاط\n\n*zudem، darüber hinaus، ferner* (زيادة على ذلك) · *jedoch، allerdings* (لكن) · *folglich، somit* (بالتالي) · *zum einen … zum anderen* · *nicht zuletzt* (وأخيراً وموش آخراً)."
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Participer à une discussion formelle (contredire, nuancer, négocier)",
+        "en": "Take part in a formal discussion (contradict, nuance, negotiate)",
+        "ar": "تشارك في نقاش رسمي (تعارض، تفصّل، تتفاوض)"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Rédiger une Erörterung structurée",
+        "en": "Write a structured argumentative essay",
+        "ar": "تكتب Erörterung منظّمة"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich vertrete die Ansicht, dass Homeoffice die Produktivität steigert.",
+       "fr": "Je défends l’idée que le télétravail augmente la productivité.",
+       "en": "I take the view that working from home increases productivity.",
+       "ar": "نعتبر اللي الخدمة من الدار تزيد في الإنتاجية."
+      },
+      {
+       "de": "Da muss ich Ihnen widersprechen.",
+       "fr": "Là, je dois vous contredire.",
+       "en": "I have to disagree with you there.",
+       "ar": "هوني لازمني نعارضك."
+      },
+      {
+       "de": "Zugegeben, die Kosten sind hoch, trotzdem lohnt sich die Investition.",
+       "fr": "Certes, les coûts sont élevés, mais l’investissement en vaut la peine.",
+       "en": "Admittedly, the costs are high, but the investment is worth it.",
+       "ar": "صحيح المصاريف عالية، أما الاستثمار يستاهل."
+      },
+      {
+       "de": "Hinzu kommt, dass viele Fachkräfte fehlen.",
+       "fr": "À cela s’ajoute qu’il manque beaucoup de spécialistes.",
+       "en": "In addition, there is a shortage of many skilled workers.",
+       "ar": "زيد على هذا، فمّا نقص كبير في المختصّين."
+      },
+      {
+       "de": "Nach Abwägung aller Argumente komme ich zu dem Schluss, dass…",
+       "fr": "Après avoir pesé tous les arguments, j’en arrive à la conclusion que…",
+       "en": "Having weighed up all the arguments, I conclude that…",
+       "ar": "بعد ما نوزن الحجج الكل، نوصل للخلاصة اللي…"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Ansicht",
+       "art": "die",
+       "pl": "Ansichten",
+       "pos": "NOUN",
+       "fr": "point de vue",
+       "en": "view",
+       "ar": "وجهة نظر"
+      },
+      {
+       "de": "widersprechen",
+       "pos": "VERB",
+       "fr": "contredire",
+       "en": "to contradict",
+       "ar": "يعارض"
+      },
+      {
+       "de": "überzeugt",
+       "pos": "ADJECTIVE",
+       "fr": "convaincu",
+       "en": "convinced",
+       "ar": "مقتنع"
+      },
+      {
+       "de": "Argument",
+       "art": "das",
+       "pl": "Argumente",
+       "pos": "NOUN",
+       "fr": "argument",
+       "en": "argument",
+       "ar": "حجّة"
+      },
+      {
+       "de": "abwägen",
+       "pos": "VERB",
+       "fr": "peser (le pour et le contre)",
+       "en": "to weigh up",
+       "ar": "يوزن"
+      },
+      {
+       "de": "allerdings",
+       "pos": "ADVERB",
+       "fr": "cependant, toutefois",
+       "en": "however",
+       "ar": "لكن"
+      },
+      {
+       "de": "darüber hinaus",
+       "pos": "PHRASE",
+       "fr": "en outre",
+       "en": "furthermore",
+       "ar": "زيادة على ذلك"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Pour contredire poliment :",
+        "en": "To contradict politely:",
+        "ar": "باش تعارض بأدب:"
+       },
+       "why": {
+        "fr": "Formule polie et formelle.",
+        "en": "Polite formal phrase.",
+        "ar": "عبارة مؤدّبة ورسمية."
+       },
+       "tag": "register",
+       "opts": [
+        "Da muss ich Ihnen widersprechen.",
+        "Das ist dumm.",
+        "Sie haben keine Ahnung."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Dans une Erörterung, la position personnelle se trouve…",
+        "en": "In an Erörterung, the personal position goes…",
+        "ar": "في Erörterung، الرأي الشخصي يجي…"
+       },
+       "why": {
+        "fr": "Schluss = position justifiée.",
+        "en": "Schluss = justified position.",
+        "ar": "Schluss = رأي مبرّر."
+       },
+       "opts": [
+        {
+         "fr": "dans l’introduction",
+         "en": "in the introduction",
+         "ar": "في المقدّمة"
+        },
+        {
+         "fr": "dans la conclusion (Schluss)",
+         "en": "in the conclusion (Schluss)",
+         "ar": "في الخاتمة (Schluss)"
+        },
+        {
+         "fr": "nulle part",
+         "en": "nowhere",
+         "ar": "حتى بلاصة"
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich bin fest davon ___, dass Bildung kostenlos sein sollte. (convaincu)",
+        "en": "Complete: Ich bin fest davon ___, dass Bildung kostenlos sein sollte. (convaincu)",
+        "ar": "كمّل: Ich bin fest davon ___, dass Bildung kostenlos sein sollte. (convaincu)"
+       },
+       "why": {
+        "fr": "fest davon überzeugt sein.",
+        "en": "fest davon überzeugt sein.",
+        "ar": "fest davon überzeugt sein."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "überzeugt"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Die Idee ist gut, ___ ist sie teuer.",
+        "en": "Complete: Die Idee ist gut, ___ ist sie teuer.",
+        "ar": "كمّل: Die Idee ist gut, ___ ist sie teuer."
+       },
+       "why": {
+        "fr": "Opposition → allerdings (cependant).",
+        "en": "Contrast → allerdings (however).",
+        "ar": "تناقض ← allerdings (لكن)."
+       },
+       "opts": [
+        "allerdings",
+        "darüber hinaus",
+        "folglich"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Associe le connecteur à sa fonction.",
+        "en": "Match the connector with its function.",
+        "ar": "ربط الرابط بوظيفتو."
+       },
+       "why": {
+        "fr": "Connecteurs de l’argumentation.",
+        "en": "Argumentation connectors.",
+        "ar": "روابط الحجج."
+       },
+       "pairs": [
+        [
+         "darüber hinaus",
+         {
+          "fr": "ajout",
+          "en": "addition",
+          "ar": "إضافة"
+         }
+        ],
+        [
+         "jedoch",
+         {
+          "fr": "opposition",
+          "en": "contrast",
+          "ar": "تناقض"
+         }
+        ],
+        [
+         "folglich",
+         {
+          "fr": "conséquence",
+          "en": "consequence",
+          "ar": "نتيجة"
+         }
+        ],
+        [
+         "zugegeben",
+         {
+          "fr": "concession",
+          "en": "concession",
+          "ar": "تنازل"
+         }
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Pour demander un exemple dans une discussion :",
+         "en": "To ask for an example in a discussion:",
+         "ar": "باش تطلب مثال في نقاش:"
+        },
+        "why": {
+         "fr": "Demande polie de précision.",
+         "en": "Polite request for detail.",
+         "ar": "طلب توضيح مؤدّب."
+        },
+        "tag": "register",
+        "opts": [
+         "Könnten Sie ein Beispiel nennen?",
+         "Ein Beispiel ist falsch.",
+         "Beispiel, bitte schnell!"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Nach ___ aller Argumente bin ich dafür. (le fait de peser → nom)",
+         "en": "Complete: Nach ___ aller Argumente bin ich dafür. (le fait de peser → nom)",
+         "ar": "كمّل: Nach ___ aller Argumente bin ich dafür. (le fait de peser → nom)"
+        },
+        "why": {
+         "fr": "abwägen → die Abwägung.",
+         "en": "abwägen → die Abwägung.",
+         "ar": "abwägen ← die Abwägung."
+        },
+        "tag": "vocabulary_choice",
+        "ans": [
+         [
+          "Abwägung"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Zum einen spart man Zeit, zum ___ schont man die Umwelt.",
+         "en": "Complete: Zum einen spart man Zeit, zum ___ schont man die Umwelt.",
+         "ar": "كمّل: Zum einen spart man Zeit, zum ___ schont man die Umwelt."
+        },
+        "why": {
+         "fr": "zum einen … zum anderen.",
+         "en": "zum einen … zum anderen.",
+         "ar": "zum einen … zum anderen."
+        },
+        "opts": [
+         "anderen",
+         "zweiten",
+         "andererseits"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Erörterung (environ 150 mots) : « Sollte das Studium in Deutschland für alle kostenlos bleiben? » Introduction, 2 arguments pour, 2 contre, conclusion personnelle.",
+         "en": "Erörterung (about 150 words): \"Sollte das Studium in Deutschland für alle kostenlos bleiben?\" Introduction, 2 arguments for, 2 against, personal conclusion.",
+         "ar": "Erörterung (حوالي 150 كلمة): « Sollte das Studium in Deutschland für alle kostenlos bleiben? » مقدّمة، زوز حجج مع، زوز ضد، خاتمة شخصية."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : In letzter Zeit wird immer häufiger darüber diskutiert, ob das Studium in Deutschland kostenlos bleiben sollte. Ein wichtiges Argument dafür ist die Chancengleichheit: Auch junge Menschen aus ärmeren Familien können studieren. Hinzu kommt, dass Deutschland dringend Fachkräfte braucht und von gut ausgebildeten Absolventen profitiert. Dagegen spricht allerdings, dass die Universitäten oft unterfinanziert sind. Darüber hinaus zahlen alle Steuerzahler für das Studium, auch diejenigen, die selbst nie studiert haben. Nach Abwägung aller Argumente komme ich zu dem Schluss, dass das Studium kostenlos bleiben sollte, weil Bildung keine Frage des Geldbeutels sein darf. Der Staat sollte jedoch mehr in die Hochschulen investieren.",
+         "en": "Example of a good answer: In letzter Zeit wird immer häufiger darüber diskutiert, ob das Studium in Deutschland kostenlos bleiben sollte. Ein wichtiges Argument dafür ist die Chancengleichheit: Auch junge Menschen aus ärmeren Familien können studieren. Hinzu kommt, dass Deutschland dringend Fachkräfte braucht und von gut ausgebildeten Absolventen profitiert. Dagegen spricht allerdings, dass die Universitäten oft unterfinanziert sind. Darüber hinaus zahlen alle Steuerzahler für das Studium, auch diejenigen, die selbst nie studiert haben. Nach Abwägung aller Argumente komme ich zu dem Schluss, dass das Studium kostenlos bleiben sollte, weil Bildung keine Frage des Geldbeutels sein darf. Der Staat sollte jedoch mehr in die Hochschulen investieren.",
+         "ar": "مثال على جواب باهي: In letzter Zeit wird immer häufiger darüber diskutiert, ob das Studium in Deutschland kostenlos bleiben sollte. Ein wichtiges Argument dafür ist die Chancengleichheit: Auch junge Menschen aus ärmeren Familien können studieren. Hinzu kommt, dass Deutschland dringend Fachkräfte braucht und von gut ausgebildeten Absolventen profitiert. Dagegen spricht allerdings, dass die Universitäten oft unterfinanziert sind. Darüber hinaus zahlen alle Steuerzahler für das Studium, auch diejenigen, die selbst nie studiert haben. Nach Abwägung aller Argumente komme ich zu dem Schluss, dass das Studium kostenlos bleiben sollte, weil Bildung keine Frage des Geldbeutels sein darf. Der Staat sollte jedoch mehr in die Hochschulen investieren."
+        },
+        "pts": 3,
+        "sample": "In letzter Zeit wird immer häufiger darüber diskutiert, ob das Studium in Deutschland kostenlos bleiben sollte. Ein wichtiges Argument dafür ist die Chancengleichheit: Auch junge Menschen aus ärmeren Familien können studieren. Hinzu kommt, dass Deutschland dringend Fachkräfte braucht und von gut ausgebildeten Absolventen profitiert. Dagegen spricht allerdings, dass die Universitäten oft unterfinanziert sind. Darüber hinaus zahlen alle Steuerzahler für das Studium, auch diejenigen, die selbst nie studiert haben. Nach Abwägung aller Argumente komme ich zu dem Schluss, dass das Studium kostenlos bleiben sollte, weil Bildung keine Frage des Geldbeutels sein darf. Der Staat sollte jedoch mehr in die Hochschulen investieren.",
+        "rubric": "B2 lesson check, argumentative essay. Full credit for about 150 words with an introduction, at least two arguments for and two against with examples or justification, a reasoned personal conclusion, varied B2 connectors (hinzu kommt, dagegen spricht, darüber hinaus, allerdings, folglich...) and mostly correct complex syntax. Partial credit if the structure is incomplete, one side is missing or errors reduce clarity. Ignore minor spelling."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

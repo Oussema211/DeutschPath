@@ -15,25 +15,49 @@
   background: var(--btn-bg);
   color: var(--btn-fg);
   font: inherit;
-  font-weight: 600;
+  font-weight: 650;
+  letter-spacing: 0.01em;
   line-height: 1;
   text-decoration: none;
   white-space: nowrap;
   cursor: pointer;
   user-select: none;
   -webkit-tap-highlight-color: transparent;
+  overflow: hidden;
   transition:
-    background-color var(--dur-fast) var(--ease-out),
-    border-color var(--dur-fast) var(--ease-out),
-    color var(--dur-fast) var(--ease-out),
-    box-shadow var(--dur-fast) var(--ease-out),
-    transform var(--dur-fast) var(--ease-out);
+    background-color var(--dur-fast) var(--ease-luxury),
+    border-color var(--dur-fast) var(--ease-luxury),
+    color var(--dur-fast) var(--ease-luxury),
+    box-shadow var(--dur-fast) var(--ease-luxury),
+    transform var(--dur-fast) var(--ease-luxury);
 }
+
+/* Shimmer effect on primary buttons */
+.dp-btn--primary::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 40%,
+    rgb(255 255 255 / 0.22) 50%,
+    transparent 60%
+  );
+  transform: translateX(-100%);
+  transition: transform 0.6s var(--ease-luxury);
+  pointer-events: none;
+}
+.dp-btn--primary:hover::after {
+  transform: translateX(100%);
+}
+
 .dp-btn:hover {
   background: var(--btn-bg-hover);
+  box-shadow: 0 4px 16px -4px color-mix(in srgb, var(--btn-bg) 50%, transparent);
 }
 .dp-btn:active:not(:disabled) {
-  transform: scale(0.97);
+  transform: scale(0.96);
+  box-shadow: none;
 }
 .dp-btn:focus-visible {
   outline: none;
@@ -42,28 +66,30 @@
 .dp-btn:disabled,
 .dp-btn[aria-disabled='true'] {
   cursor: not-allowed;
-  opacity: 0.55;
+  opacity: 0.5;
+  box-shadow: none;
 }
 .dp-btn[aria-busy='true'] {
   cursor: progress;
-  opacity: 0.85;
+  opacity: 0.82;
 }
 
-/* Sizes — all ≥ 40px tall for touch */
+/* Sizes */
 .dp-btn--sm {
   min-height: 36px;
-  padding: 0 14px;
+  padding: 0 16px;
   font-size: var(--text-small);
 }
 .dp-btn--md {
-  min-height: 44px;
-  padding: 0 20px;
+  min-height: 46px;
+  padding: 0 22px;
   font-size: var(--text-body);
 }
 .dp-btn--lg {
-  min-height: 54px;
-  padding: 0 28px;
+  min-height: 56px;
+  padding: 0 32px;
   font-size: 1.0625rem;
+  letter-spacing: 0.012em;
 }
 .dp-btn--icon-only {
   padding: 0;
@@ -81,33 +107,70 @@
   --btn-bg-hover: var(--surface-2);
   --btn-border: var(--line-strong);
 }
+.dp-btn--secondary::after { display: none; }
 .dp-btn--ghost {
   --btn-bg: transparent;
   --btn-fg: var(--ink);
-  --btn-bg-hover: color-mix(in srgb, var(--ink) 7%, transparent);
+  --btn-bg-hover: color-mix(in srgb, var(--ink) 6%, transparent);
 }
+.dp-btn--ghost::after { display: none; }
 .dp-btn--accent {
   --btn-bg: var(--accent);
   --btn-fg: var(--accent-ink);
-  --btn-bg-hover: color-mix(in srgb, var(--accent) 85%, var(--ink));
+  --btn-bg-hover: color-mix(in srgb, var(--accent) 82%, var(--ink));
+}
+.dp-btn--accent::after {
+  background: linear-gradient(
+    105deg,
+    transparent 40%,
+    rgb(255 255 255 / 0.3) 50%,
+    transparent 60%
+  );
 }
 .dp-btn--danger {
   --btn-bg: var(--danger);
   --btn-fg: #fff;
-  --btn-bg-hover: color-mix(in srgb, var(--danger) 85%, #000);
+  --btn-bg-hover: color-mix(in srgb, var(--danger) 82%, #000);
 }
+.dp-btn--danger::after { display: none; }
 
 .dp-btn__spinner {
   animation: dp-spin 0.9s linear infinite;
 }
 @keyframes dp-spin {
-  to {
-    transform: rotate(360deg);
-  }
+  to { transform: rotate(360deg); }
 }
 @media (prefers-reduced-motion: reduce) {
   .dp-btn__spinner {
     animation-duration: 2.4s !important;
     animation-iteration-count: infinite !important;
   }
+}
+
+/* ---------- Nachtblau & Bernstein: gradient fills ---------- */
+.dp-btn--primary {
+  --btn-fg: #ffffff;
+  background-image: var(--grad-brand);
+  box-shadow:
+    0 8px 22px -10px rgb(91 91 246 / 0.75),
+    inset 0 1px 0 rgb(255 255 255 / 0.22);
+}
+.dp-btn--primary:hover:not(:disabled) {
+  background-image: var(--grad-brand);
+  filter: brightness(1.07) saturate(1.05);
+  box-shadow:
+    0 14px 30px -12px rgb(91 91 246 / 0.85),
+    inset 0 1px 0 rgb(255 255 255 / 0.25);
+  transform: translateY(-1px);
+}
+.dp-btn--accent {
+  background-image: var(--grad-warm);
+  box-shadow:
+    0 8px 22px -10px rgb(242 118 46 / 0.7),
+    inset 0 1px 0 rgb(255 255 255 / 0.35);
+}
+.dp-btn--accent:hover:not(:disabled) {
+  background-image: var(--grad-warm);
+  filter: brightness(1.05);
+  transform: translateY(-1px);
 }

@@ -47,6 +47,18 @@ public interface LlmClient {
   /** @throws LlmException on provider/network failure */
   Result complete(Request request);
 
+  /**
+   * Like {@link #complete} but reports text as it is generated, so the client can render and speak
+   * the reply before it is finished. Adapters without native streaming emit the whole text once.
+   *
+   * @throws LlmException on provider/network failure
+   */
+  default Result stream(Request request, java.util.function.Consumer<String> onText) {
+    Result r = complete(request);
+    if (!r.text().isEmpty()) onText.accept(r.text());
+    return r;
+  }
+
   /** Provider failure; {@code retryable} distinguishes rate limits / outages from bad requests. */
   class LlmException extends RuntimeException {
     private final boolean retryable;

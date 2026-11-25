@@ -52,40 +52,54 @@ import { LessonStateIndicator, type LessonState } from '../lesson-state/lesson-s
     .lr {
       display: flex;
       align-items: center;
-      gap: 14px;
-      padding: 12px 14px;
+      gap: 16px;
+      padding: 14px 18px;
       border-radius: var(--radius-md);
       color: inherit;
       text-decoration: none;
       border: 1.5px solid transparent;
+      background: var(--surface);
+      box-shadow: var(--shadow-1);
       transition:
-        background-color var(--dur-fast) var(--ease-out),
-        border-color var(--dur-fast);
+        background-color var(--dur-fast) var(--ease-luxury),
+        border-color var(--dur-fast) var(--ease-luxury),
+        box-shadow var(--dur-fast) var(--ease-luxury),
+        transform var(--dur-fast) var(--ease-spring);
     }
     a.lr:hover {
-      background: var(--surface-2);
+      background: var(--surface);
+      border-color: var(--line-strong);
+      transform: translateX(4px);
+      box-shadow: var(--shadow-2);
+    }
+    a.lr:active {
+      transform: translateX(2px);
     }
     .lr--current {
-      background: var(--primary-soft);
-      border-color: color-mix(in srgb, var(--primary) 35%, transparent);
+      background: linear-gradient(135deg, var(--primary-soft), color-mix(in srgb, var(--primary-soft) 40%, var(--surface)));
+      border-color: color-mix(in srgb, var(--primary) 40%, transparent);
+      box-shadow: 0 2px 12px -2px color-mix(in srgb, var(--primary) 20%, transparent);
     }
     a.lr--current:hover {
-      background: var(--primary-soft);
       border-color: var(--primary);
+      box-shadow: 0 4px 18px -2px color-mix(in srgb, var(--primary) 30%, transparent);
     }
     .lr--locked {
-      opacity: 0.62;
+      opacity: 0.6;
       cursor: not-allowed;
+      background: var(--surface-2);
+      box-shadow: none;
     }
     .lr__text {
       display: grid;
-      gap: 2px;
+      gap: 3px;
       flex: 1;
       min-width: 0;
     }
     .lr__title {
-      font-weight: 600;
+      font-weight: 650;
       line-height: 1.3;
+      letter-spacing: -0.01em;
     }
     .lr__sub {
       display: flex;
@@ -96,6 +110,11 @@ import { LessonStateIndicator, type LessonState } from '../lesson-state/lesson-s
     }
     .lr__chev {
       color: var(--muted);
+      transition: transform var(--dur-fast) var(--ease-spring), color var(--dur-fast);
+    }
+    a.lr:hover .lr__chev {
+      color: var(--primary);
+      transform: translateX(3px);
     }
   `,
 })

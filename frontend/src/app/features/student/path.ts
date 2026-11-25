@@ -38,21 +38,34 @@ import { PageState } from '../../shared/page-state';
         (retry)="state.reload()"
       >
         @if (state.data(); as c) {
-          <header class="st-head dp-enter">
-            <div>
-              <p class="dp-eyebrow">{{ i18n.t('nav.path') }}</p>
-              <h1 class="dp-h1" dir="auto">{{ c.title }}</h1>
-              <p class="st-lede">
+          <header class="st-head dp-enter path-hero">
+            <div class="path-hero__content">
+              <div class="path-hero__badges">
+                <span class="path-badge-quest">
+                  <span class="path-pulse-gem"></span>{{ i18n.t('nav.path') }}
+                </span>
+                @if (c.sample) {
+                  <dp-badge tone="warning" icon="info">{{ i18n.t('common.sampleContent') }}</dp-badge>
+                }
+              </div>
+              <h1 class="dp-h1 path-hero__title" dir="auto">{{ c.title }}</h1>
+              <p class="st-lede path-hero__lede">
                 {{ i18n.t('path.lede', { done: c.lessons.completed, total: c.lessons.total }) }}
               </p>
             </div>
-            <div class="st-head__meta">
-              @if (c.sample) {
-                <dp-badge tone="warning" icon="info">{{ i18n.t('common.sampleContent') }}</dp-badge>
-              }
+            <div class="path-hero__right">
+              <div class="path-meter">
+                <div class="path-meter__dial">
+                  <span class="path-meter__num">{{ percent(c.lessons.completed, c.lessons.total) }}%</span>
+                  <span class="path-meter__sub">{{ c.lessons.completed }}/{{ c.lessons.total }}</span>
+                </div>
+              </div>
               @if (c.nextLessonId) {
                 <a
                   dpButton
+                  size="lg"
+                  variant="accent"
+                  class="path-hero__cta"
                   [routerLink]="['/app/lessons', c.nextLessonId]"
                   trailingIcon="arrow-right"
                   >{{ i18n.t('path.continue') }}</a
@@ -64,63 +77,98 @@ import { PageState } from '../../shared/page-state';
           @for (level of c.levels; track level.id) {
             <section class="path-level" [attr.aria-labelledby]="'lvl-' + level.id">
               <div class="path-level__head">
-                <dp-level-badge [level]="level.cefr" size="lg" />
-                <div class="grid gap-1">
-                  <h2 class="dp-h2" [id]="'lvl-' + level.id">{{ level.title }}</h2>
+                <div class="path-level__badge-box">
+                  <dp-level-badge [level]="level.cefr" size="lg" />
+                </div>
+                <div class="path-level__info">
+                  <h2 class="path-level__title" [id]="'lvl-' + level.id">{{ level.title }}</h2>
                   @if (level.description) {
-                    <p class="dp-muted m-0" dir="auto">{{ level.description }}</p>
+                    <p class="path-level__desc" dir="auto">{{ level.description }}</p>
                   }
                 </div>
-                <span class="dp-muted dp-num path-level__count"
-                  >{{ level.lessons.completed }}/{{ level.lessons.total }}</span
-                >
+                <div class="path-level__stats">
+                  <span class="path-level__count">{{ level.lessons.completed }}/{{ level.lessons.total }}</span>
+                  <span class="path-level__count-label">{{ i18n.t('module.lessons') }}</span>
+                </div>
               </div>
-              <ol class="path-modules">
+
+              <ol class="path-trail">
                 @for (m of modulesOf(c, level.id); track m.id) {
-                  <li>
+                  <li class="path-step">
                     @if (m.state === 'LOCKED') {
-                      <div class="dp-card path-module path-module--locked" aria-disabled="true">
-                        <dp-lesson-state state="locked" [size]="40" />
-                        <div class="path-module__body">
-                          <h3 class="dp-title" dir="auto">{{ m.title }}</h3>
-                          <p class="dp-muted m-0 text-sm">{{ i18n.t('path.moduleLocked') }}</p>
+                      <div class="path-node path-node--locked" aria-disabled="true">
+                        <div class="path-node__pedestal">
+                          <dp-lesson-state state="locked" [size]="44" />
+                        </div>
+                        <div class="path-node__body">
+                          <div class="path-node__header">
+                            <h3 class="path-node__title" dir="auto">{{ m.title }}</h3>
+                            <span class="path-node__pill path-node__pill--locked">
+                              <dp-icon name="lock" [size]="12" />{{ i18n.t('path.status.locked') }}
+                            </span>
+                          </div>
+                          <p class="path-node__hint">{{ i18n.t('path.moduleLocked') }}</p>
                         </div>
                       </div>
                     } @else {
                       <a
-                        class="dp-card dp-card--interactive path-module"
+                        class="path-node"
+                        [class.path-node--active]="m.state === 'IN_PROGRESS'"
+                        [class.path-node--completed]="m.state === 'COMPLETED'"
+                        [class.path-node--available]="m.state === 'AVAILABLE'"
                         [routerLink]="['/app/modules', m.id]"
                       >
-                        <dp-lesson-state [state]="stateOf(m)" [size]="40" />
-                        <div class="path-module__body">
-                          <h3 class="dp-title" dir="auto">{{ m.title }}</h3>
-                          @if (m.description) {
-                            <p class="dp-muted m-0 text-sm" dir="auto">{{ m.description }}</p>
+                        <div class="path-node__pedestal">
+                          <dp-lesson-state [state]="stateOf(m)" [size]="44" />
+                          @if (m.state === 'IN_PROGRESS') {
+                            <span class="path-node__beacon-ring" aria-hidden="true"></span>
                           }
-                          <div class="path-module__meta">
-                            <span
-                              ><dp-icon name="book-open" [size]="14" />
-                              {{
-                                i18n.t('path.lessons', {
-                                  done: m.lessons.completed,
-                                  total: m.lessons.total,
-                                })
-                              }}</span
-                            >
-                            <span
-                              ><dp-icon name="clock" [size]="14" />
-                              {{ i18n.t('common.minutes', { n: m.estimatedMinutes }) }}</span
-                            >
-                          </div>
-                          <dp-progress-bar
-                            [value]="m.lessons.completed"
-                            [max]="m.lessons.total"
-                            [height]="6"
-                            tone="success"
-                            [label]="m.title"
-                          />
                         </div>
-                        <dp-icon name="chevron-right" class="dp-muted" />
+                        <div class="path-node__body">
+                          <div class="path-node__header">
+                            <h3 class="path-node__title" dir="auto">{{ m.title }}</h3>
+                            @if (m.state === 'IN_PROGRESS') {
+                              <span class="path-node__pill path-node__pill--active">
+                                <span class="path-live-dot"></span>{{ i18n.t('path.status.inProgress') }}
+                              </span>
+                            } @else if (m.state === 'COMPLETED') {
+                              <span class="path-node__pill path-node__pill--completed">
+                                <dp-icon name="check" [size]="12" />{{ i18n.t('path.status.completed') }}
+                              </span>
+                            }
+                          </div>
+
+                          @if (m.description) {
+                            <p class="path-node__desc" dir="auto">{{ m.description }}</p>
+                          }
+
+                          <div class="path-node__meta">
+                            <span class="path-node__meta-item">
+                              <dp-icon name="book-open" [size]="14" />
+                              {{ i18n.t('path.lessons', { done: m.lessons.completed, total: m.lessons.total }) }}
+                            </span>
+                            <span class="path-node__meta-item">
+                              <dp-icon name="clock" [size]="14" />
+                              {{ i18n.t('common.minutes', { n: m.estimatedMinutes }) }}
+                            </span>
+                          </div>
+
+                          <div class="path-node__progress">
+                            <dp-progress-bar
+                              [value]="m.lessons.completed"
+                              [max]="m.lessons.total"
+                              [height]="7"
+                              tone="success"
+                              [label]="m.title"
+                            />
+                          </div>
+                        </div>
+
+                        <div class="path-node__action">
+                          <span class="path-node__btn">
+                            <dp-icon name="arrow-right" [size]="18" />
+                          </span>
+                        </div>
                       </a>
                     }
                   </li>
@@ -175,5 +223,9 @@ export class PathPage {
       : m.state === 'IN_PROGRESS'
         ? 'in_progress'
         : 'available';
+  }
+
+  protected percent(done: number, total: number): number {
+    return total > 0 ? Math.round((done / total) * 100) : 0;
   }
 }

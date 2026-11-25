@@ -80,6 +80,11 @@ class Exercise extends AuditedEntity {
   @Column(columnDefinition = "text")
   String explanation;
 
+  /** {"en": {"field": "…"}, "ar": {…}}; French source text stays in the regular columns. */
+  @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.JSON)
+  @Column(nullable = false, columnDefinition = "jsonb")
+  java.util.Map<String, java.util.Map<String, String>> translations = new java.util.HashMap<>();
+
   @Column(name = "objective_id")
   UUID objectiveId;
 
@@ -101,6 +106,10 @@ class Exercise extends AuditedEntity {
   List<ExerciseOption> options = new ArrayList<>();
 
   protected Exercise() {}
+
+  String localized(String base, String field) {
+    return com.deutschpath.common.i18n.ContentLang.pick(base, translations, field);
+  }
 
   Exercise(ExerciseType type, String prompt, Skill skill, short position) {
     this.type = type;
@@ -124,6 +133,11 @@ class ExerciseOption {
   @Column(nullable = false, length = 500)
   String label;
 
+  /** {"en": {"field": "…"}, "ar": {…}}; French source text stays in the regular columns. */
+  @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.JSON)
+  @Column(nullable = false, columnDefinition = "jsonb")
+  java.util.Map<String, java.util.Map<String, String>> translations = new java.util.HashMap<>();
+
   @Column(name = "is_correct", nullable = false)
   boolean correct;
 
@@ -137,6 +151,11 @@ class ExerciseOption {
   String matchKey;
 
   protected ExerciseOption() {}
+
+  /** Label in the request language (German answers simply have no translation). */
+  String localizedLabel() {
+    return com.deutschpath.common.i18n.ContentLang.pick(label, translations, "label");
+  }
 
   ExerciseOption(Exercise exercise, String label, boolean correct, short position, String side, String matchKey) {
     this.exercise = exercise;
@@ -161,6 +180,11 @@ class Assessment extends AuditedEntity {
   @Column(nullable = false, length = 160)
   String title;
 
+  /** {"en": {"field": "…"}, "ar": {…}}; French source text stays in the regular columns. */
+  @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.JSON)
+  @Column(nullable = false, columnDefinition = "jsonb")
+  java.util.Map<String, java.util.Map<String, String>> translations = new java.util.HashMap<>();
+
   @Column(name = "passing_score", nullable = false)
   Short passingScore = 80;
 
@@ -168,6 +192,10 @@ class Assessment extends AuditedEntity {
   Short maxAttempts;
 
   protected Assessment() {}
+
+  String localizedTitle() {
+    return com.deutschpath.common.i18n.ContentLang.pick(title, translations, "title");
+  }
 
   Assessment(UUID lessonId, String title, short passingScore) {
     this.lessonId = lessonId;

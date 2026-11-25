@@ -1,0 +1,164 @@
+{
+  "cefr": "A1",
+  "position": 2,
+  "title": { "fr": "A1 · Les bases", "en": "A1 · The basics", "ar": "A1 · الأساسيات" },
+  "description": {
+    "fr": "Le présent, les cas nominatif et accusatif, la vie quotidienne, les verbes de modalité, le passé composé. Niveau requis pour le regroupement familial.",
+    "en": "Present tense, nominative and accusative, daily life, modal verbs, the perfect tense. The level required for family reunion.",
+    "ar": "الحاضر، النوميناتيف والأكوزاتيف، الحياة اليومية، أفعال الإمكانية، الماضي. المستوى المطلوب للمّ الشمل."
+  },
+  "modules": [
+    {
+      "slug": "le-present",
+      "title": { "fr": "Le présent", "en": "The present tense", "ar": "الحاضر" },
+      "description": {
+        "fr": "Conjuguer les verbes et placer le verbe au bon endroit.",
+        "en": "Conjugate verbs and put the verb in the right place.",
+        "ar": "تصرّف الأفعال وتحطّ الفعل في بلاصتو."
+      },
+      "lessons": [
+        {
+          "slug": "verbes-reguliers",
+          "title": { "fr": "Les verbes réguliers au présent", "en": "Regular verbs in the present", "ar": "الأفعال العاديّة في الحاضر" },
+          "summary": { "fr": "Les terminaisons -e, -st, -t, -en, -t, -en.", "en": "The endings -e, -st, -t, -en, -t, -en.", "ar": "النهايات -e، -st، -t، -en، -t، -en." },
+          "min": 20,
+          "explain": {
+            "fr": "## Radical + terminaison\n\nOn enlève **-en** de l’infinitif (*lern-en*) et on ajoute la terminaison :\n\n| | terminaison | lernen | wohnen |\n|---|---|---|---|\n| ich | **-e** | lerne | wohne |\n| du | **-st** | lernst | wohnst |\n| er/sie/es | **-t** | lernt | wohnt |\n| wir | **-en** | lernen | wohnen |\n| ihr | **-t** | lernt | wohnt |\n| sie/Sie | **-en** | lernen | wohnen |\n\n## Radical en -t ou -d : on ajoute un e\n\n**arbeiten** : du arbeit**e**st, er arbeit**e**t, ihr arbeit**e**t — sinon on ne peut pas prononcer.\n\n## Radical en -s, -ß, -z : du = -t\n\n**heißen** : du hei**ßt** (pas *heißst*) · **tanzen** : du tanz**t**\n\n## Verbes utiles\n\nlernen, wohnen, kommen, machen, spielen, kaufen, kochen, arbeiten, brauchen, suchen, hören, gehen.\n\n## Un seul présent\n\nL’allemand n’a pas de « je suis en train de » : *Ich lerne* = j’apprends / je suis en train d’apprendre.",
+            "en": "## Stem + ending\n\nRemove **-en** from the infinitive (*lern-en*) and add the ending:\n\n| | ending | lernen | wohnen |\n|---|---|---|---|\n| ich | **-e** | lerne | wohne |\n| du | **-st** | lernst | wohnst |\n| er/sie/es | **-t** | lernt | wohnt |\n| wir | **-en** | lernen | wohnen |\n| ihr | **-t** | lernt | wohnt |\n| sie/Sie | **-en** | lernen | wohnen |\n\n## Stem ending in -t or -d: add an e\n\n**arbeiten**: du arbeit**e**st, er arbeit**e**t, ihr arbeit**e**t — otherwise it can’t be pronounced.\n\n## Stem ending in -s, -ß, -z: du = -t\n\n**heißen**: du hei**ßt** (not *heißst*) · **tanzen**: du tanz**t**\n\n## Useful verbs\n\nlernen, wohnen, kommen, machen, spielen, kaufen, kochen, arbeiten, brauchen, suchen, hören, gehen.\n\n## Only one present tense\n\nGerman has no \"-ing\" form: *Ich lerne* = I learn / I am learning.",
+            "ar": "## الجذر + النهاية\n\nنحّي **-en** من المصدر (*lern-en*) وزيد النهاية:\n\n| | النهاية | lernen | wohnen |\n|---|---|---|---|\n| ich | **-e** | lerne | wohne |\n| du | **-st** | lernst | wohnst |\n| er/sie/es | **-t** | lernt | wohnt |\n| wir | **-en** | lernen | wohnen |\n| ihr | **-t** | lernt | wohnt |\n| sie/Sie | **-en** | lernen | wohnen |\n\n## جذر يكمل بـ -t ولا -d: نزيدو e\n\n**arbeiten**: du arbeit**e**st، er arbeit**e**t، ihr arbeit**e**t — وإلّا ما تنجمش تنطقها.\n\n## جذر يكمل بـ -s، -ß، -z: du = -t\n\n**heißen**: du hei**ßt** (موش *heißst*) · **tanzen**: du tanz**t**\n\n## أفعال مفيدة\n\nlernen، wohnen، kommen، machen، spielen، kaufen، kochen، arbeiten، brauchen، suchen، hören، gehen.\n\n## حاضر واحد برك\n\nالألماني ما عندوش « قاعد ن… »: *Ich lerne* = نقرا / قاعد نقرا."
+          },
+          "obj": [
+            { "skill": "GRAMMAR", "d": { "fr": "Conjuguer un verbe régulier au présent", "en": "Conjugate a regular verb in the present", "ar": "تصرّف فعل عادي في الحاضر" } },
+            { "skill": "GRAMMAR", "d": { "fr": "Appliquer les cas particuliers (arbeiten, heißen)", "en": "Apply the special cases (arbeiten, heißen)", "ar": "تطبّق الحالات الخاصّة (arbeiten، heißen)" } }
+          ],
+          "video": [ { "yt": "IowuDehrLFk", "by": "Learn German", "title": { "fr": "Les verbes réguliers (vidéo en anglais)", "en": "Regular verbs", "ar": "الأفعال العاديّة (فيديو بالإنقليزي)" } } ],
+          "ex": [
+            { "de": "Ich lerne jeden Tag Deutsch.", "fr": "J’apprends l’allemand tous les jours.", "en": "I learn German every day.", "ar": "نقرا ألماني كل يوم." },
+            { "de": "Wo wohnst du?", "fr": "Où habites-tu ?", "en": "Where do you live?", "ar": "وين تسكن؟" },
+            { "de": "Sie arbeitet im Krankenhaus.", "fr": "Elle travaille à l’hôpital.", "en": "She works at the hospital.", "ar": "تخدم في السبيطار." },
+            { "de": "Wir kochen heute Couscous.", "fr": "Aujourd’hui nous cuisinons du couscous.", "en": "Today we are cooking couscous.", "ar": "اليوم نطيبو كسكسي." },
+            { "de": "Was macht ihr am Wochenende?", "fr": "Que faites-vous le week-end ?", "en": "What are you doing at the weekend?", "ar": "شنوّة تعملو في الويكاند؟" }
+          ],
+          "vocab": [
+            { "de": "lernen", "pos": "VERB", "fr": "apprendre", "en": "to learn", "ar": "قرا / تعلّم" },
+            { "de": "arbeiten", "pos": "VERB", "fr": "travailler", "en": "to work", "ar": "خدم" },
+            { "de": "machen", "pos": "VERB", "fr": "faire", "en": "to do, to make", "ar": "عمل" },
+            { "de": "kaufen", "pos": "VERB", "fr": "acheter", "en": "to buy", "ar": "شرى" },
+            { "de": "kochen", "pos": "VERB", "fr": "cuisiner", "en": "to cook", "ar": "طيّب" },
+            { "de": "brauchen", "pos": "VERB", "fr": "avoir besoin de", "en": "to need", "ar": "يلزمو" },
+            { "de": "Wochenende", "art": "das", "pl": "Wochenenden", "pos": "NOUN", "fr": "week-end", "en": "weekend", "ar": "ويكاند" }
+          ],
+          "practice": [
+            { "t": "fill", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Du ___ Deutsch. (lernen)", "en": "Complete: Du ___ Deutsch. (lernen)", "ar": "كمّل: Du ___ Deutsch. (lernen)" }, "ans": [["lernst"]], "why": { "fr": "du → -st : lernst.", "en": "du → -st: lernst.", "ar": "du ← -st: lernst." }, "tag": "verb_ending" },
+            { "t": "fill", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Wir ___ in Hamburg. (wohnen)", "en": "Complete: Wir ___ in Hamburg. (wohnen)", "ar": "كمّل: Wir ___ in Hamburg. (wohnen)" }, "ans": [["wohnen"]], "why": { "fr": "wir → -en.", "en": "wir → -en.", "ar": "wir ← -en." }, "tag": "verb_ending" },
+            { "t": "mc", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : Er ___ bei Siemens. (arbeiten)", "en": "Complete: Er ___ bei Siemens. (arbeiten)", "ar": "كمّل: Er ___ bei Siemens. (arbeiten)" }, "opts": ["arbeitet", "arbeitt", "arbeite"], "ok": 0, "why": { "fr": "Radical en -t : on ajoute e → arbeitet.", "en": "Stem in -t: add e → arbeitet.", "ar": "جذر بـ -t: نزيدو e ← arbeitet." }, "tag": "verb_ending" },
+            { "t": "mc", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : Wie ___ du? (heißen)", "en": "Complete: Wie ___ du? (heißen)", "ar": "كمّل: Wie ___ du? (heißen)" }, "opts": ["heißt", "heißst", "heiße"], "ok": 0, "why": { "fr": "Radical en -ß : du heißt.", "en": "Stem in -ß: du heißt.", "ar": "جذر بـ -ß: du heißt." }, "tag": "verb_ending" },
+            { "t": "match", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Associe le pronom à la bonne forme de machen.", "en": "Match the pronoun with the right form of machen.", "ar": "ربط الضمير بالتصريف الصحيح لـ machen." }, "pairs": [["ich", "mache"], ["du", "machst"], ["sie (elle)", "macht"], ["wir", "machen"]], "why": { "fr": "ich mache, du machst, sie macht, wir machen.", "en": "ich mache, du machst, sie macht, wir machen.", "ar": "ich mache، du machst، sie macht، wir machen." }, "tag": "verb_ending" }
+          ],
+          "check": {
+            "q": [
+              { "t": "fill", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Ihr ___ Fußball. (spielen)", "en": "Complete: Ihr ___ Fußball. (spielen)", "ar": "كمّل: Ihr ___ Fußball. (spielen)" }, "ans": [["spielt"]], "why": { "fr": "ihr → -t : spielt.", "en": "ihr → -t: spielt.", "ar": "ihr ← -t: spielt." }, "tag": "verb_ending" },
+              { "t": "fill", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : Du ___ viel. (arbeiten)", "en": "Complete: Du ___ viel. (arbeiten)", "ar": "كمّل: Du ___ viel. (arbeiten)" }, "ans": [["arbeitest"]], "why": { "fr": "du arbeitest (e ajouté).", "en": "du arbeitest (added e).", "ar": "du arbeitest (زدنا e)." }, "tag": "verb_ending" },
+              { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Ich ___ eine Wohnung. (suchen)", "en": "Complete: Ich ___ eine Wohnung. (suchen)", "ar": "كمّل: Ich ___ eine Wohnung. (suchen)" }, "opts": ["suche", "suchst", "sucht"], "ok": 0, "why": { "fr": "ich → -e.", "en": "ich → -e.", "ar": "ich ← -e." }, "tag": "verb_ending" },
+              { "t": "tr", "skill": "WRITING", "obj": 1, "q": { "fr": "Traduis : « Nous apprenons l’allemand. »", "en": "Translate: \"We are learning German.\"", "ar": "ترجم: « أحنا نقراو ألماني. »" }, "ans": ["Wir lernen Deutsch.", "Wir lernen Deutsch"], "why": { "fr": "Wir lernen Deutsch.", "en": "Wir lernen Deutsch.", "ar": "Wir lernen Deutsch." } }
+            ]
+          }
+        },
+        {
+          "slug": "verbes-irreguliers",
+          "title": { "fr": "Verbes irréguliers : fahren, essen, lesen…", "en": "Irregular verbs: fahren, essen, lesen…", "ar": "الأفعال الشاذّة: fahren، essen، lesen…" },
+          "summary": { "fr": "Les verbes qui changent de voyelle avec du et er/sie/es.", "en": "Verbs that change their vowel with du and er/sie/es.", "ar": "الأفعال اللي تبدّل الحرف مع du و er/sie/es." },
+          "min": 20,
+          "explain": {
+            "fr": "## Le changement de voyelle\n\nCertains verbes changent de voyelle **seulement avec du et er/sie/es**. Les terminaisons restent normales.\n\n| a → ä | e → i | e → ie |\n|---|---|---|\n| **fahren** : du fährst, er fährt | **essen** : du isst, er isst | **lesen** : du liest, er liest |\n| **schlafen** : du schläfst, er schläft | **sprechen** : du sprichst, er spricht | **sehen** : du siehst, er sieht |\n| **tragen** : du trägst, er trägt | **helfen** : du hilfst, er hilft | |\n| | **geben** : du gibst, er gibt | |\n| | **nehmen** : du nimmst, er nimmt | |\n\n**wir, ihr, sie** gardent la voyelle de l’infinitif : *wir fahren, ihr esst*.\n\n## Deux verbes à part\n\n- **wissen** (savoir) : ich weiß, du weißt, er weiß, wir wissen\n- **werden** (devenir) : ich werde, du wirst, er wird, wir werden\n\n## Astuce\n\nDans le dictionnaire, ces verbes sont marqués : *fahren (fährt)*. Apprends-les avec la forme **er**.",
+            "en": "## The vowel change\n\nSome verbs change their vowel **only with du and er/sie/es**. Endings stay normal.\n\n| a → ä | e → i | e → ie |\n|---|---|---|\n| **fahren**: du fährst, er fährt | **essen**: du isst, er isst | **lesen**: du liest, er liest |\n| **schlafen**: du schläfst, er schläft | **sprechen**: du sprichst, er spricht | **sehen**: du siehst, er sieht |\n| **tragen**: du trägst, er trägt | **helfen**: du hilfst, er hilft | |\n| | **geben**: du gibst, er gibt | |\n| | **nehmen**: du nimmst, er nimmt | |\n\n**wir, ihr, sie** keep the infinitive vowel: *wir fahren, ihr esst*.\n\n## Two special verbs\n\n- **wissen** (to know): ich weiß, du weißt, er weiß, wir wissen\n- **werden** (to become): ich werde, du wirst, er wird, wir werden\n\n## Tip\n\nDictionaries mark these verbs: *fahren (fährt)*. Learn them with the **er** form.",
+            "ar": "## تبديل الحرف\n\nشويّة أفعال يبدّلو الحرف الصوتي **مع du و er/sie/es برك**. النهايات تبقى عاديّة.\n\n| a ← ä | e ← i | e ← ie |\n|---|---|---|\n| **fahren**: du fährst، er fährt | **essen**: du isst، er isst | **lesen**: du liest، er liest |\n| **schlafen**: du schläfst، er schläft | **sprechen**: du sprichst، er spricht | **sehen**: du siehst، er sieht |\n| **tragen**: du trägst، er trägt | **helfen**: du hilfst، er hilft | |\n| | **geben**: du gibst، er gibt | |\n| | **nehmen**: du nimmst، er nimmt | |\n\n**wir، ihr، sie** يخلّيو الحرف متاع المصدر: *wir fahren، ihr esst*.\n\n## زوز أفعال وحدهم\n\n- **wissen** (عرف): ich weiß، du weißt، er weiß، wir wissen\n- **werden** (ولّى): ich werde، du wirst، er wird، wir werden\n\n## نصيحة\n\nفي القاموس الأفعال هاذم معلّمين: *fahren (fährt)*. احفظهم مع صيغة **er**."
+          },
+          "obj": [
+            { "skill": "GRAMMAR", "d": { "fr": "Conjuguer les verbes à changement de voyelle", "en": "Conjugate vowel-changing verbs", "ar": "تصرّف الأفعال اللي تبدّل الحرف" } },
+            { "skill": "GRAMMAR", "d": { "fr": "Conjuguer wissen et werden", "en": "Conjugate wissen and werden", "ar": "تصرّف wissen و werden" } }
+          ],
+          "video": [ { "yt": "15hmmpt15ag", "by": "Learn German", "title": { "fr": "Les verbes irréguliers (vidéo en anglais)", "en": "Irregular verbs", "ar": "الأفعال الشاذّة (فيديو بالإنقليزي)" } } ],
+          "ex": [
+            { "de": "Er fährt mit dem Bus zur Arbeit.", "fr": "Il va au travail en bus.", "en": "He goes to work by bus.", "ar": "يمشي للخدمة بالكار." },
+            { "de": "Was isst du gern?", "fr": "Qu’est-ce que tu aimes manger ?", "en": "What do you like to eat?", "ar": "شنوّة تحب تاكل؟" },
+            { "de": "Sie spricht drei Sprachen.", "fr": "Elle parle trois langues.", "en": "She speaks three languages.", "ar": "تحكي ثلاثة لغات." },
+            { "de": "Liest du gern?", "fr": "Tu aimes lire ?", "en": "Do you like reading?", "ar": "تحب تقرا؟" },
+            { "de": "Ich weiß es nicht.", "fr": "Je ne sais pas.", "en": "I don’t know.", "ar": "ما نعرفش." },
+            { "de": "Mein Bruder wird Elektriker.", "fr": "Mon frère devient électricien.", "en": "My brother is becoming an electrician.", "ar": "خويا باش يولّي تريسيان." }
+          ],
+          "vocab": [
+            { "de": "fahren", "pos": "VERB", "fr": "aller (en véhicule), conduire", "en": "to go (by vehicle), to drive", "ar": "مشى (بالكرهبة/الكار)، ساق" },
+            { "de": "essen", "pos": "VERB", "fr": "manger", "en": "to eat", "ar": "كلا" },
+            { "de": "lesen", "pos": "VERB", "fr": "lire", "en": "to read", "ar": "قرا" },
+            { "de": "helfen", "pos": "VERB", "fr": "aider", "en": "to help", "ar": "عاون" },
+            { "de": "nehmen", "pos": "VERB", "fr": "prendre", "en": "to take", "ar": "خذا" },
+            { "de": "wissen", "pos": "VERB", "fr": "savoir", "en": "to know (a fact)", "ar": "عرف" },
+            { "de": "schlafen", "pos": "VERB", "fr": "dormir", "en": "to sleep", "ar": "رقد" }
+          ],
+          "practice": [
+            { "t": "fill", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Er ___ nach Berlin. (fahren)", "en": "Complete: Er ___ nach Berlin. (fahren)", "ar": "كمّل: Er ___ nach Berlin. (fahren)" }, "ans": [["fährt", "faehrt"]], "why": { "fr": "a → ä : er fährt.", "en": "a → ä: er fährt.", "ar": "a ← ä: er fährt." }, "tag": "verb_stem_change" },
+            { "t": "fill", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Du ___ sehr gut Deutsch. (sprechen)", "en": "Complete: Du ___ sehr gut Deutsch. (sprechen)", "ar": "كمّل: Du ___ sehr gut Deutsch. (sprechen)" }, "ans": [["sprichst"]], "why": { "fr": "e → i : du sprichst.", "en": "e → i: du sprichst.", "ar": "e ← i: du sprichst." }, "tag": "verb_stem_change" },
+            { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Wir ___ Pizza. (essen)", "en": "Complete: Wir ___ Pizza. (essen)", "ar": "كمّل: Wir ___ Pizza. (essen)" }, "opts": ["essen", "isst", "esst"], "ok": 0, "why": { "fr": "Avec wir, pas de changement : wir essen.", "en": "With wir, no change: wir essen.", "ar": "مع wir ما فمّاش تبديل: wir essen." }, "tag": "verb_stem_change" },
+            { "t": "mc", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : ___ du, wo der Bahnhof ist? (wissen)", "en": "Complete: ___ du, wo der Bahnhof ist? (wissen)", "ar": "كمّل: ___ du, wo der Bahnhof ist? (wissen)" }, "opts": ["Weißt", "Wisst", "Wissst"], "ok": 0, "why": { "fr": "du weißt.", "en": "du weißt.", "ar": "du weißt." }, "tag": "verb_stem_change" },
+            { "t": "match", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Associe l’infinitif à la forme « er ».", "en": "Match the infinitive with the \"er\" form.", "ar": "ربط المصدر بصيغة « er »." }, "pairs": [["lesen", "liest"], ["helfen", "hilft"], ["schlafen", "schläft"], ["nehmen", "nimmt"]], "why": { "fr": "er liest, er hilft, er schläft, er nimmt.", "en": "er liest, er hilft, er schläft, er nimmt.", "ar": "er liest، er hilft، er schläft، er nimmt." }, "tag": "verb_stem_change" }
+          ],
+          "check": {
+            "q": [
+              { "t": "fill", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Sie ___ ein Buch. (lesen, elle)", "en": "Complete: Sie ___ ein Buch. (lesen, she)", "ar": "كمّل: Sie ___ ein Buch. (lesen، هي)" }, "ans": [["liest"]], "why": { "fr": "sie liest.", "en": "sie liest.", "ar": "sie liest." }, "tag": "verb_stem_change" },
+              { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Du ___ den Bus. (nehmen)", "en": "Complete: Du ___ den Bus. (nehmen)", "ar": "كمّل: Du ___ den Bus. (nehmen)" }, "opts": ["nimmst", "nehmst", "nimmt"], "ok": 0, "why": { "fr": "du nimmst.", "en": "du nimmst.", "ar": "du nimmst." }, "tag": "verb_stem_change" },
+              { "t": "mc", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : Er ___ Arzt. (werden)", "en": "Complete: Er ___ Arzt. (werden)", "ar": "كمّل: Er ___ Arzt. (werden)" }, "opts": ["wird", "werdet", "wirst"], "ok": 0, "why": { "fr": "er wird.", "en": "er wird.", "ar": "er wird." }, "tag": "verb_stem_change" },
+              { "t": "tr", "skill": "WRITING", "obj": 1, "q": { "fr": "Traduis : « Il parle allemand. »", "en": "Translate: \"He speaks German.\"", "ar": "ترجم: « هو يحكي ألماني. »" }, "ans": ["Er spricht Deutsch.", "Er spricht Deutsch"], "why": { "fr": "Er spricht Deutsch.", "en": "Er spricht Deutsch.", "ar": "Er spricht Deutsch." } }
+            ]
+          }
+        },
+        {
+          "slug": "verbe-position-2",
+          "title": { "fr": "Le verbe en position 2", "en": "The verb in second position", "ar": "الفعل في البلاصة الثانية" },
+          "summary": { "fr": "La règle d’or de la phrase allemande, et les questions oui/non.", "en": "The golden rule of the German sentence, and yes/no questions.", "ar": "القاعدة الذهبية في الجملة الألمانية، وأسئلة إيه/لا." },
+          "min": 18,
+          "explain": {
+            "fr": "## La règle d’or\n\nDans une phrase déclarative, le **verbe conjugué est toujours le 2e élément**. Ce qui vient en 1er peut changer.\n\n| Position 1 | Position 2 (verbe) | Reste |\n|---|---|---|\n| Ich | **lerne** | heute Deutsch. |\n| Heute | **lerne** | ich Deutsch. |\n| Deutsch | **lerne** | ich heute. |\n\nSi on commence par autre chose que le sujet, **le sujet passe après le verbe** : *Heute lerne ich* (pas *Heute ich lerne*). C’est l’erreur la plus fréquente des débutants !\n\n## Un « élément » peut être un groupe\n\n*Am Montag um 8 Uhr* **fahre** *ich zur Schule.* — tout le groupe de temps compte comme 1 élément.\n\n## und, aber, oder ne comptent pas\n\n*Ich lerne Deutsch, **und** mein Bruder **lernt** Englisch.*\n\n## Questions\n\n- Question en W : W-mot + verbe : *Wann **kommst** du?*\n- Question oui/non : verbe en 1er : ***Kommst** du morgen?*",
+            "en": "## The golden rule\n\nIn a statement, the **conjugated verb is always the 2nd element**. What comes 1st can change.\n\n| Position 1 | Position 2 (verb) | Rest |\n|---|---|---|\n| Ich | **lerne** | heute Deutsch. |\n| Heute | **lerne** | ich Deutsch. |\n| Deutsch | **lerne** | ich heute. |\n\nIf you start with something other than the subject, **the subject moves after the verb**: *Heute lerne ich* (not *Heute ich lerne*). This is the most common beginner mistake!\n\n## An \"element\" can be a group\n\n*Am Montag um 8 Uhr* **fahre** *ich zur Schule.* — the whole time phrase counts as 1 element.\n\n## und, aber, oder don’t count\n\n*Ich lerne Deutsch, **und** mein Bruder **lernt** Englisch.*\n\n## Questions\n\n- W-question: W-word + verb: *Wann **kommst** du?*\n- Yes/no question: verb first: ***Kommst** du morgen?*",
+            "ar": "## القاعدة الذهبية\n\nفي الجملة العاديّة، **الفعل المصرّف ديما هو العنصر الثاني**. اللي يجي الأوّل ينجم يتبدّل.\n\n| البلاصة 1 | البلاصة 2 (الفعل) | الباقي |\n|---|---|---|\n| Ich | **lerne** | heute Deutsch. |\n| Heute | **lerne** | ich Deutsch. |\n| Deutsch | **lerne** | ich heute. |\n\nكي تبدا بحاجة أخرى غير الفاعل، **الفاعل يمشي بعد الفعل**: *Heute lerne ich* (موش *Heute ich lerne*). هاذي أكثر غلطة يعملوها المبتدئين!\n\n## العنصر ينجم يكون مجموعة كلمات\n\n*Am Montag um 8 Uhr* **fahre** *ich zur Schule.* — مجموعة الوقت الكل تتحسب عنصر واحد.\n\n## und، aber، oder ما يتحسبوش\n\n*Ich lerne Deutsch, **und** mein Bruder **lernt** Englisch.*\n\n## الأسئلة\n\n- سؤال W: كلمة W + فعل: *Wann **kommst** du?*\n- سؤال إيه/لا: الفعل الأوّل: ***Kommst** du morgen?*"
+          },
+          "obj": [
+            { "skill": "GRAMMAR", "d": { "fr": "Placer le verbe en 2e position", "en": "Place the verb in 2nd position", "ar": "تحطّ الفعل في البلاصة الثانية" } },
+            { "skill": "GRAMMAR", "d": { "fr": "Inverser sujet et verbe après un complément", "en": "Invert subject and verb after another element", "ar": "تقلب الفاعل والفعل بعد عنصر آخر" } }
+          ],
+          "video": [ { "yt": "NjOB6yr-km8", "by": "Übungszeit", "title": { "fr": "La règle du verbe en 2e position (V2)", "en": "The verb-second rule (V2)", "ar": "قاعدة الفعل في البلاصة الثانية" } } ],
+          "ex": [
+            { "de": "Heute arbeite ich bis 18 Uhr.", "fr": "Aujourd’hui je travaille jusqu’à 18 h.", "en": "Today I work until 6 pm.", "ar": "اليوم نخدم حتى الستّة." },
+            { "de": "Am Wochenende besuche ich meine Tante.", "fr": "Le week-end, je rends visite à ma tante.", "en": "At the weekend I visit my aunt.", "ar": "في الويكاند نزور عمّتي/خالتي." },
+            { "de": "In München wohnt mein Cousin.", "fr": "Mon cousin habite à Munich.", "en": "My cousin lives in Munich.", "ar": "ولد عمّي يسكن في ميونيخ." },
+            { "de": "Morgen fährt sie nach Köln.", "fr": "Demain elle va à Cologne.", "en": "Tomorrow she goes to Cologne.", "ar": "غدوة تمشي لكولونيا." },
+            { "de": "Kommst du heute Abend?", "fr": "Tu viens ce soir ?", "en": "Are you coming tonight?", "ar": "تجي الليلة؟" }
+          ],
+          "vocab": [
+            { "de": "heute", "pos": "ADVERB", "fr": "aujourd’hui", "en": "today", "ar": "اليوم" },
+            { "de": "morgen", "pos": "ADVERB", "fr": "demain", "en": "tomorrow", "ar": "غدوة" },
+            { "de": "jetzt", "pos": "ADVERB", "fr": "maintenant", "en": "now", "ar": "توّا" },
+            { "de": "dann", "pos": "ADVERB", "fr": "ensuite, alors", "en": "then", "ar": "من بعد" },
+            { "de": "besuchen", "pos": "VERB", "fr": "rendre visite, visiter", "en": "to visit", "ar": "زار" },
+            { "de": "oft", "pos": "ADVERB", "fr": "souvent", "en": "often", "ar": "برشا مرّات" }
+          ],
+          "practice": [
+            { "t": "order", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Remets dans l’ordre en commençant par « Heute » : « Aujourd’hui j’apprends l’allemand. »", "en": "Put in order starting with \"Heute\": \"Today I am learning German.\"", "ar": "رتّب وابدا بـ « Heute »: « اليوم نقرا ألماني. »" }, "words": ["Heute", "lerne", "ich", "Deutsch."], "why": { "fr": "Heute (1) lerne (2) ich…", "en": "Heute (1) lerne (2) ich…", "ar": "Heute (1) lerne (2) ich…" }, "tag": "verb_position_v2" },
+            { "t": "mc", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Quelle phrase est correcte ?", "en": "Which sentence is correct?", "ar": "أنا جملة صحيحة؟" }, "opts": ["Morgen fahre ich nach Bonn.", "Morgen ich fahre nach Bonn.", "Morgen nach Bonn ich fahre."], "ok": 0, "why": { "fr": "Après « Morgen », le verbe vient en 2e, puis le sujet.", "en": "After \"Morgen\" the verb comes 2nd, then the subject.", "ar": "بعد « Morgen » الفعل يجي الثاني، من بعد الفاعل." }, "tag": "verb_position_v2" },
+            { "t": "tf", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "« Am Montag ich arbeite. » est correct.", "en": "\"Am Montag ich arbeite.\" is correct.", "ar": "« Am Montag ich arbeite. » صحيحة." }, "ok": false, "why": { "fr": "Correct : Am Montag arbeite ich.", "en": "Correct: Am Montag arbeite ich.", "ar": "الصحيح: Am Montag arbeite ich." }, "tag": "verb_position_v2" },
+            { "t": "order", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Remets dans l’ordre (question oui/non) : « Tu viens demain ? »", "en": "Put in order (yes/no question): \"Are you coming tomorrow?\"", "ar": "رتّب (سؤال إيه/لا): « تجي غدوة؟ »" }, "words": ["Kommst", "du", "morgen?"], "why": { "fr": "Verbe en 1er pour une question oui/non.", "en": "Verb first in a yes/no question.", "ar": "الفعل الأوّل في سؤال إيه/لا." }, "tag": "word_order_question" },
+            { "t": "fill", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète avec le bon ordre : Am Abend ___ ich. (kochen)", "en": "Complete in the right order: Am Abend ___ ich. (kochen)", "ar": "كمّل بالترتيب الصحيح: Am Abend ___ ich. (kochen)" }, "ans": [["koche"]], "why": { "fr": "Am Abend koche ich.", "en": "Am Abend koche ich.", "ar": "Am Abend koche ich." }, "tag": "verb_position_v2" }
+          ],
+          "check": {
+            "q": [
+              { "t": "order", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Remets dans l’ordre en commençant par « Am Samstag » : « Samedi, je joue au football. »", "en": "Put in order starting with \"Am Samstag\": \"On Saturday I play football.\"", "ar": "رتّب وابدا بـ « Am Samstag »: « نهار السبت نلعب كورة. »" }, "words": ["Am Samstag", "spiele", "ich", "Fußball."], "why": { "fr": "Am Samstag spiele ich Fußball.", "en": "Am Samstag spiele ich Fußball.", "ar": "Am Samstag spiele ich Fußball." }, "tag": "verb_position_v2" },
+              { "t": "mc", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Quelle phrase est correcte ?", "en": "Which sentence is correct?", "ar": "أنا جملة صحيحة؟" }, "opts": ["Jetzt wohnt meine Familie in Stuttgart.", "Jetzt meine Familie wohnt in Stuttgart.", "Jetzt meine Familie in Stuttgart wohnt."], "ok": 0, "why": { "fr": "Jetzt (1) wohnt (2) meine Familie…", "en": "Jetzt (1) wohnt (2) meine Familie…", "ar": "Jetzt (1) wohnt (2) meine Familie…" }, "tag": "verb_position_v2" },
+              { "t": "tf", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "« und » ne compte pas comme une position.", "en": "\"und\" does not count as a position.", "ar": "« und » ما تتحسبش بلاصة." }, "ok": true, "why": { "fr": "…, und mein Bruder lernt Englisch.", "en": "…, und mein Bruder lernt Englisch.", "ar": "…، und mein Bruder lernt Englisch." } },
+              { "t": "tr", "skill": "WRITING", "obj": 2, "q": { "fr": "Traduis en commençant par « Heute » : « Aujourd’hui je travaille. »", "en": "Translate starting with \"Heute\": \"Today I am working.\"", "ar": "ترجم وابدا بـ « Heute »: « اليوم نخدم. »" }, "ans": ["Heute arbeite ich.", "Heute arbeite ich"], "why": { "fr": "Heute arbeite ich.", "en": "Heute arbeite ich.", "ar": "Heute arbeite ich." }, "tag": "verb_position_v2" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

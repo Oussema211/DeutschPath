@@ -43,6 +43,14 @@ class VocabularyItem {
   @Column(name = "translation_ar", length = 255)
   String translationAr;
 
+  @Column(name = "translation_en", length = 255)
+  String translationEn;
+
+  /** {"en": {"exampleTranslation": "…"}, "ar": {…}} */
+  @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.JSON)
+  @Column(nullable = false, columnDefinition = "jsonb")
+  java.util.Map<String, java.util.Map<String, String>> translations = new java.util.HashMap<>();
+
   @Column(name = "example_de", length = 500)
   String exampleDe;
 

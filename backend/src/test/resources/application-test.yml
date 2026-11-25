@@ -3,13 +3,37 @@ spring:
   flyway:
     locations: classpath:db/migration,classpath:db/seed-dev
 app:
+  # ITs use the small sample course (db/seed-dev); the content pack has its own test.
+  content:
+    import-enabled: false
   jwt:
     secret: dGVzdC1vbmx5LWp3dC1rZXktZm9yLWRldXRzY2hwYXRoLXRlc3RzLTEyMzQ1Njc4OTA=
   refresh-cookie:
     secure: false
   tutor:
     provider: none
+    # Background memory refresh would race with request assertions; LiveTutorIT tests it directly.
+    memory-enabled: false
     api-key: ""
+  ai:
+    # Tests never reach a real provider: AI tests plug in a scripted StructuredAi.
+    gemini:
+      api-key: ""
+  auth:
+    expose-dev-codes: true
+    google-client-id: test-client-id.apps.googleusercontent.com
+    email-resend-cooldown: PT0S
+    max-emails-per-ip: 10000
+  mail:
+    smtp-host: ""
+    log-content: false
+  billing:
+    trial-days: 7
+    price-millimes: 49000
+    # Fake test account so the payment flow can be exercised; D17 stays disabled.
+    flouci-account: "00000000"
+    flouci-holder: Test School
+    d17-account: ""
   bootstrap-admin:
     email: ""
     password: ""

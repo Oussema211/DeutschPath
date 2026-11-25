@@ -1,45 +1,53 @@
 /*
- * DeutschPath design tokens — "Jasmin & Tinte"
- * Single source of truth for color, type, space, shape, elevation and motion.
- * Tailwind utilities are mapped onto these variables in styles.css (@theme inline),
- * so light/dark switching happens here only.
+ * DeutschPath design tokens — "Nachtblau & Bernstein"
+ * Deep indigo ink, electric indigo→violet brand, warm amber for momentum (streaks, CTAs, German
+ * highlights). Single source of truth for color, type, space, shape, elevation and motion.
  */
 
 :root {
   color-scheme: light;
 
   /* ---------- Color: surfaces & text ---------- */
-  --ink: #0f1530;
-  --ink-soft: #2a3150;
-  --paper: #fbf8f2;
+  --ink: #0d1130;
+  --ink-soft: #2b3156;
+  --paper: #f6f7fc;
   --surface: #ffffff;
-  --surface-2: #f3eee4;
-  --surface-3: #ebe4d6;
-  --line: #e6e0d3;
-  --line-strong: #d3cab8;
-  --muted: #646a82;
+  --surface-2: #f0f2fa;
+  --surface-3: #e5e8f4;
+  --line: #e4e7f1;
+  --line-strong: #cdd2e4;
+  --muted: #5d6488;
 
   /* ---------- Color: brand ---------- */
-  --primary: #1b5fd9; /* Sidi Bou Said blue */
-  --primary-hover: #164fb8;
-  --primary-soft: #e6eefc;
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-soft: #eef0ff;
   --primary-ink: #ffffff;
-  --accent: #f2a93b; /* Saffron — fills only, never text on paper */
-  --accent-soft: #fdf1dc;
-  --accent-ink: #0f1530;
-  --terracotta: #b9502d;
-  --terracotta-soft: #fbe9e2;
-  --olive: #26784b; /* success / completed */
-  --olive-soft: #e3f2e9;
-  --danger: #c8333a;
-  --danger-soft: #fbe6e7;
-  --violet: #6d44c9;
-  --violet-soft: #efe9fb;
+  --accent: #f5a524;
+  --accent-soft: #fff4dc;
+  --accent-ink: #1d1300;
+  --terracotta: #e2553a;
+  --terracotta-soft: #fdeae5;
+  --olive: #0e9f6e;
+  --olive-soft: #e2f7ee;
+  --danger: #dc2f3c;
+  --danger-soft: #fde8ea;
+  --violet: #7c3aed;
+  --violet-soft: #f1eafe;
+
+  /* Signature gradients */
+  --grad-brand: linear-gradient(135deg, #5b5bf6 0%, #7c3aed 55%, #b23ad8 100%);
+  --grad-warm: linear-gradient(135deg, #ffc248 0%, #f5a524 45%, #f2762e 100%);
+  --grad-night: radial-gradient(120% 140% at 0% 0%, #2a2a8f 0%, #15164d 45%, #0b0c2a 100%);
+  --grad-aurora:
+    radial-gradient(60% 50% at 15% 10%, rgb(99 102 241 / 0.16), transparent 70%),
+    radial-gradient(50% 40% at 90% 0%, rgb(178 58 216 / 0.12), transparent 70%),
+    radial-gradient(40% 40% at 70% 100%, rgb(245 165 36 / 0.1), transparent 70%);
 
   /* ---------- Color: learning states ---------- */
   --state-completed: var(--olive);
   --state-completed-soft: var(--olive-soft);
-  --state-progress: #c98a1e; /* saffron, darkened for icon contrast */
+  --state-progress: #c77d06;
   --state-progress-soft: var(--accent-soft);
   --state-available: var(--primary);
   --state-available-soft: var(--primary-soft);
@@ -47,99 +55,118 @@
   --state-locked-soft: var(--surface-2);
 
   /* ---------- Color: German grammatical gender ---------- */
-  --gender-der: var(--primary);
+  --gender-der: #2563eb;
   --gender-die: var(--terracotta);
   --gender-das: var(--olive);
   --gender-plural: var(--violet);
 
+  /* ---------- Legacy aliases (kept so older component styles stay valid) ---------- */
+  --gold: var(--accent);
+  --gold-soft: var(--accent-soft);
+  --shimmer-start: color-mix(in srgb, var(--primary) 14%, transparent);
+  --shimmer-end: transparent;
+
   /* ---------- Focus ---------- */
-  --focus-ring: 0 0 0 3px color-mix(in srgb, var(--primary) 35%, transparent);
+  --focus-ring: 0 0 0 4px color-mix(in srgb, var(--primary) 26%, transparent);
 
   /* ---------- Typography ---------- */
-  --font-display: 'Fraunces Variable', 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-display:
+    'Bricolage Grotesque Variable', 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-sans:
     'Inter Variable', 'Inter', 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', Roboto,
     sans-serif;
   --font-arabic: 'IBM Plex Sans Arabic', 'Inter Variable', system-ui, sans-serif;
 
-  --text-display-xl: clamp(2.75rem, 1.6rem + 4.6vw, 6rem);
-  --text-display: clamp(2.25rem, 1.5rem + 3vw, 4rem);
-  --text-h1: clamp(1.875rem, 1.5rem + 1.4vw, 2.75rem);
+  --text-display-xl: clamp(2.75rem, 1.4rem + 5.2vw, 6.25rem);
+  --text-display: clamp(2.25rem, 1.4rem + 3.2vw, 4.25rem);
+  --text-h1: clamp(1.875rem, 1.45rem + 1.6vw, 2.75rem);
   --text-h2: clamp(1.5rem, 1.3rem + 0.8vw, 2rem);
-  --text-h3: clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem);
-  --text-title: 1.125rem;
+  --text-h3: clamp(1.2rem, 1.12rem + 0.35vw, 1.45rem);
+  --text-title: 1.0625rem;
   --text-body: 1rem;
   --text-small: 0.875rem;
   --text-caption: 0.75rem;
 
-  --leading-tight: 1.1;
-  --leading-snug: 1.3;
+  --leading-tight: 1.04;
+  --leading-snug: 1.25;
   --leading-body: 1.6;
-  --leading-arabic: 1.8;
+  --leading-arabic: 1.85;
 
   /* ---------- Shape ---------- */
-  --radius-sm: 8px;
-  --radius-md: 12px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
   --radius-lg: 20px;
   --radius-xl: 28px;
   --radius-full: 999px;
 
-  /* ---------- Elevation (warm-tinted) ---------- */
-  --shadow-1: 0 1px 2px rgb(60 40 10 / 0.06), 0 1px 3px rgb(60 40 10 / 0.05);
-  --shadow-2: 0 4px 12px -2px rgb(60 40 10 / 0.08), 0 2px 4px rgb(60 40 10 / 0.04);
-  --shadow-3: 0 18px 40px -12px rgb(30 25 60 / 0.18), 0 4px 10px rgb(60 40 10 / 0.05);
+  /* ---------- Elevation (soft, indigo-tinted) ---------- */
+  --shadow-1: 0 1px 2px rgb(23 26 74 / 0.05), 0 1px 1px rgb(23 26 74 / 0.03);
+  --shadow-2: 0 10px 30px -10px rgb(23 26 74 / 0.18), 0 2px 6px rgb(23 26 74 / 0.05);
+  --shadow-3: 0 30px 60px -18px rgb(23 26 74 / 0.3), 0 10px 20px -8px rgb(23 26 74 / 0.1);
+  --shadow-glow: 0 12px 40px -10px color-mix(in srgb, var(--primary) 55%, transparent);
+  --shadow-accent-glow: 0 12px 34px -10px color-mix(in srgb, var(--accent) 70%, transparent);
 
   /* ---------- Motion ---------- */
   --dur-fast: 120ms;
   --dur-base: 220ms;
   --dur-slow: 420ms;
+  --dur-slower: 650ms;
   --dur-progress: 900ms;
-  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
 
   /* ---------- Layout ---------- */
   --content-max: 1200px;
-  --reading-max: 68ch;
-  --sidebar-w: 248px;
-  --topbar-h: 64px;
-  --bottomnav-h: 68px;
+  --reading-max: 70ch;
+  --sidebar-w: 268px;
+  --topbar-h: 68px;
+  --bottomnav-h: 70px;
 }
 
 :root[data-theme='dark'] {
   color-scheme: dark;
 
-  --ink: #eef0f8;
-  --ink-soft: #c9cde0;
-  --paper: #0b1024;
-  --surface: #131a36;
-  --surface-2: #1a2246;
-  --surface-3: #222b55;
-  --line: #252e55;
-  --line-strong: #34406f;
-  --muted: #8e94b0;
+  --ink: #eef0ff;
+  --ink-soft: #c5c9ea;
+  --paper: #070917;
+  --surface: #0e1126;
+  --surface-2: #151935;
+  --surface-3: #1d2244;
+  --line: #20264a;
+  --line-strong: #323a66;
+  --muted: #8d94bd;
 
-  --primary: #5b8cff;
-  --primary-hover: #7aa2ff;
-  --primary-soft: #1c2a5c;
-  --primary-ink: #0b1024;
-  --accent: #ffc163;
-  --accent-soft: #3a2f1a;
-  --accent-ink: #0b1024;
-  --terracotta: #ff8a64;
-  --terracotta-soft: #3d2420;
-  --olive: #4cc38a;
-  --olive-soft: #173a2b;
-  --danger: #ff6b70;
-  --danger-soft: #3d1c22;
-  --violet: #a98bff;
-  --violet-soft: #2b2352;
+  --primary: #8b8dff;
+  --primary-hover: #a5a7ff;
+  --primary-soft: #1b1e4d;
+  --primary-ink: #0a0b22;
+  --accent: #ffbe4d;
+  --accent-soft: #3a2a10;
+  --accent-ink: #1d1300;
+  --terracotta: #ff8a70;
+  --terracotta-soft: #3a1d18;
+  --olive: #3fd49b;
+  --olive-soft: #0f3326;
+  --danger: #ff6b78;
+  --danger-soft: #3a1820;
+  --violet: #b896ff;
+  --violet-soft: #271c4d;
 
+  --gender-der: #7aa7ff;
   --state-progress: var(--accent);
 
-  --shadow-1: 0 0 0 1px rgb(255 255 255 / 0.04);
-  --shadow-2: 0 0 0 1px rgb(255 255 255 / 0.05), 0 6px 16px -4px rgb(0 0 0 / 0.5);
-  --shadow-3: 0 0 0 1px rgb(255 255 255 / 0.06), 0 24px 48px -12px rgb(0 0 0 / 0.6);
+  --grad-aurora:
+    radial-gradient(60% 50% at 15% 0%, rgb(99 102 241 / 0.22), transparent 70%),
+    radial-gradient(50% 40% at 90% 0%, rgb(178 58 216 / 0.14), transparent 70%),
+    radial-gradient(40% 40% at 70% 100%, rgb(245 165 36 / 0.06), transparent 70%);
+
+  --shadow-1: 0 0 0 1px rgb(255 255 255 / 0.03);
+  --shadow-2: 0 0 0 1px rgb(255 255 255 / 0.05), 0 12px 30px -10px rgb(0 0 0 / 0.7);
+  --shadow-3: 0 0 0 1px rgb(255 255 255 / 0.06), 0 30px 60px -16px rgb(0 0 0 / 0.8);
+  --shadow-glow: 0 12px 44px -10px color-mix(in srgb, var(--primary) 50%, transparent);
+  --shadow-accent-glow: 0 12px 40px -8px color-mix(in srgb, var(--accent) 50%, transparent);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -147,6 +174,7 @@
     --dur-fast: 0ms;
     --dur-base: 0ms;
     --dur-slow: 0ms;
+    --dur-slower: 0ms;
     --dur-progress: 0ms;
   }
 }

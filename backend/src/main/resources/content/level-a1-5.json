@@ -1,0 +1,1119 @@
+{
+ "cefr": "A1",
+ "modules": [
+  {
+   "slug": "ville-et-logement",
+   "title": {
+    "fr": "En ville et à la maison",
+    "en": "In town and at home",
+    "ar": "في المدينة وفي الدار"
+   },
+   "description": {
+    "fr": "Le datif, s’orienter, les transports et le logement.",
+    "en": "The dative, finding your way, transport and housing.",
+    "ar": "الداتيف، تلقى ثنيتك، النقل والسكنى."
+   },
+   "lessons": [
+    {
+     "slug": "prepositions-datif",
+     "title": {
+      "fr": "Prépositions avec le datif : mit, bei, zu, aus…",
+      "en": "Dative prepositions: mit, bei, zu, aus…",
+      "ar": "حروف الجر مع الداتيف: mit، bei، zu، aus…"
+     },
+     "summary": {
+      "fr": "Le datif après mit, bei, zu, aus, von, nach, seit.",
+      "en": "The dative after mit, bei, zu, aus, von, nach, seit.",
+      "ar": "الداتيف بعد mit، bei، zu، aus، von، nach، seit."
+     },
+     "min": 24,
+     "explain": {
+      "fr": "## Le datif\n\nAprès certaines prépositions, l’article change : c’est le **datif**.\n\n| | masc. | fém. | neutre | pluriel |\n|---|---|---|---|---|\n| défini | **dem** | **der** | **dem** | **den** (+n) |\n| indéfini | **einem** | **einer** | **einem** | — |\n| possessif | mein**em** | mein**er** | mein**em** | mein**en** |\n\n## Les prépositions toujours suivies du datif\n\n**aus, bei, mit, nach, seit, von, zu** (+ gegenüber)\n\n- **mit** : *Ich fahre **mit dem** Bus.* (avec / en)\n- **bei** : *Ich arbeite **bei einer** Firma.* / *Ich bin **beim** Arzt.* (chez)\n- **zu** : *Ich gehe **zum** Arzt / **zur** Arbeit.* (vers une personne, un lieu)\n- **aus** : *Er kommt **aus dem** Irak.* (de, origine)\n- **von** : *Das Geschenk ist **von meiner** Mutter.* (de, de la part de)\n- **nach** : *Nach **dem** Essen…* (après) ; *nach Berlin* (vers une ville, sans article)\n- **seit** : *Ich wohne **seit einem** Jahr hier.* (depuis)\n\n## Contractions fréquentes\n\n**zu dem = zum**, **zu der = zur**, **bei dem = beim**, **von dem = vom**\n\n## Pronoms au datif\n\nmir, dir, ihm, ihr, uns, euch, ihnen / Ihnen — *Kommst du **mit mir**?*",
+      "en": "## The dative\n\nAfter some prepositions the article changes: this is the **dative**.\n\n| | masc. | fem. | neuter | plural |\n|---|---|---|---|---|\n| definite | **dem** | **der** | **dem** | **den** (+n) |\n| indefinite | **einem** | **einer** | **einem** | — |\n| possessive | mein**em** | mein**er** | mein**em** | mein**en** |\n\n## Prepositions always followed by the dative\n\n**aus, bei, mit, nach, seit, von, zu** (+ gegenüber)\n\n- **mit**: *Ich fahre **mit dem** Bus.* (with / by)\n- **bei**: *Ich arbeite **bei einer** Firma.* / *Ich bin **beim** Arzt.* (at)\n- **zu**: *Ich gehe **zum** Arzt / **zur** Arbeit.* (to a person or place)\n- **aus**: *Er kommt **aus dem** Irak.* (from, origin)\n- **von**: *Das Geschenk ist **von meiner** Mutter.* (from)\n- **nach**: *Nach **dem** Essen…* (after); *nach Berlin* (to a city, no article)\n- **seit**: *Ich wohne **seit einem** Jahr hier.* (for / since)\n\n## Common contractions\n\n**zu dem = zum**, **zu der = zur**, **bei dem = beim**, **von dem = vom**\n\n## Dative pronouns\n\nmir, dir, ihm, ihr, uns, euch, ihnen / Ihnen — *Kommst du **mit mir**?*",
+      "ar": "## الداتيف\n\nبعد شويّة حروف جر، الأداة تتبدّل: هذا هو **الداتيف**.\n\n| | مذكّر | مؤنّث | محايد | جمع |\n|---|---|---|---|---|\n| معرفة | **dem** | **der** | **dem** | **den** (+n) |\n| نكرة | **einem** | **einer** | **einem** | — |\n| ملكيّة | mein**em** | mein**er** | mein**em** | mein**en** |\n\n## حروف ديما يجي بعدها داتيف\n\n**aus، bei، mit، nach، seit، von، zu** (+ gegenüber)\n\n- **mit**: *Ich fahre **mit dem** Bus.* (مع / بـ)\n- **bei**: *Ich arbeite **bei einer** Firma.* / *Ich bin **beim** Arzt.* (عند)\n- **zu**: *Ich gehe **zum** Arzt / **zur** Arbeit.* (لـ شخص ولا بلاصة)\n- **aus**: *Er kommt **aus dem** Irak.* (من، الأصل)\n- **von**: *Das Geschenk ist **von meiner** Mutter.* (من عند)\n- **nach**: *Nach **dem** Essen…* (بعد)؛ *nach Berlin* (لمدينة، بلا أداة)\n- **seit**: *Ich wohne **seit einem** Jahr hier.* (من…)\n\n## اختصارات معروفة\n\n**zu dem = zum**، **zu der = zur**، **bei dem = beim**، **von dem = vom**\n\n## الضمائر في الداتيف\n\nmir، dir، ihm، ihr، uns، euch، ihnen / Ihnen — *Kommst du **mit mir**?*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Mettre l’article au datif après mit, bei, zu…",
+        "en": "Put the article in the dative after mit, bei, zu…",
+        "ar": "تحطّ الأداة في الداتيف بعد mit، bei، zu…"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser zum, zur, beim, vom",
+        "en": "Use zum, zur, beim, vom",
+        "ar": "تستعمل zum، zur، beim، vom"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "X6db08GLuHw",
+       "by": "Learn German",
+       "title": {
+        "fr": "Les prépositions avec datif (vidéo en anglais)",
+        "en": "Dative prepositions",
+        "ar": "حروف الجر مع الداتيف (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich fahre mit dem Zug nach Hamburg.",
+       "fr": "Je vais à Hambourg en train.",
+       "en": "I go to Hamburg by train.",
+       "ar": "نمشي لهامبورغ بالترينو."
+      },
+      {
+       "de": "Sie arbeitet bei einer Pflegefirma.",
+       "fr": "Elle travaille dans une entreprise de soins.",
+       "en": "She works for a care company.",
+       "ar": "تخدم في شركة تمريض."
+      },
+      {
+       "de": "Ich gehe heute zum Jobcenter.",
+       "fr": "Aujourd’hui, je vais au Jobcenter.",
+       "en": "Today I am going to the Jobcenter.",
+       "ar": "اليوم نمشي للـ Jobcenter."
+      },
+      {
+       "de": "Nach der Arbeit gehe ich zur Sprachschule.",
+       "fr": "Après le travail, je vais à l’école de langues.",
+       "en": "After work I go to language school.",
+       "ar": "بعد الخدمة نمشي لمدرسة اللغة."
+      },
+      {
+       "de": "Wir wohnen seit drei Monaten in Dortmund.",
+       "fr": "Nous habitons à Dortmund depuis trois mois.",
+       "en": "We have lived in Dortmund for three months.",
+       "ar": "نسكنو في دورتموند من ثلاثة شهور."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Zug",
+       "art": "der",
+       "pl": "Züge",
+       "pos": "NOUN",
+       "fr": "train",
+       "en": "train",
+       "ar": "ترينو"
+      },
+      {
+       "de": "Firma",
+       "art": "die",
+       "pl": "Firmen",
+       "pos": "NOUN",
+       "fr": "entreprise",
+       "en": "company",
+       "ar": "شركة"
+      },
+      {
+       "de": "Arbeit",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "travail",
+       "en": "work",
+       "ar": "خدمة"
+      },
+      {
+       "de": "Geschenk",
+       "art": "das",
+       "pl": "Geschenke",
+       "pos": "NOUN",
+       "fr": "cadeau",
+       "en": "present",
+       "ar": "هديّة"
+      },
+      {
+       "de": "mit",
+       "pos": "PREPOSITION",
+       "fr": "avec, en (transport)",
+       "en": "with, by",
+       "ar": "مع، بـ"
+      },
+      {
+       "de": "seit",
+       "pos": "PREPOSITION",
+       "fr": "depuis",
+       "en": "since, for",
+       "ar": "من (مدّة)"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich fahre mit ___ Bus. (der Bus)",
+        "en": "Complete: Ich fahre mit ___ Bus. (der Bus)",
+        "ar": "كمّل: Ich fahre mit ___ Bus. (der Bus)"
+       },
+       "opts": [
+        "dem",
+        "den",
+        "der"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "mit + datif ; der → dem.",
+        "en": "mit + dative; der → dem.",
+        "ar": "mit + داتيف؛ der ← dem."
+       },
+       "tag": "dative_article"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich wohne bei ___ Tante. (die Tante, meine)",
+        "en": "Complete: Ich wohne bei ___ Tante. (die Tante, my)",
+        "ar": "كمّل: Ich wohne bei ___ Tante. (die Tante، متاعي)"
+       },
+       "opts": [
+        "meiner",
+        "meine",
+        "meinem"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Datif féminin : meiner.",
+        "en": "Feminine dative: meiner.",
+        "ar": "داتيف مؤنّث: meiner."
+       },
+       "tag": "dative_article"
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich gehe ___ Arzt. (zu + dem)",
+        "en": "Complete: Ich gehe ___ Arzt. (zu + dem)",
+        "ar": "كمّل: Ich gehe ___ Arzt. (zu + dem)"
+       },
+       "ans": [
+        [
+         "zum"
+        ]
+       ],
+       "why": {
+        "fr": "zu dem = zum.",
+        "en": "zu dem = zum.",
+        "ar": "zu dem = zum."
+       },
+       "tag": "dative_contraction"
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Sie geht ___ Arbeit. (zu + der)",
+        "en": "Complete: Sie geht ___ Arbeit. (zu + der)",
+        "ar": "كمّل: Sie geht ___ Arbeit. (zu + der)"
+       },
+       "ans": [
+        [
+         "zur"
+        ]
+       ],
+       "why": {
+        "fr": "zu der = zur.",
+        "en": "zu der = zur.",
+        "ar": "zu der = zur."
+       },
+       "tag": "dative_contraction"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Kommst du mit ___? (moi)",
+        "en": "Complete: Kommst du mit ___? (me)",
+        "ar": "كمّل: Kommst du mit ___? (أنا)"
+       },
+       "opts": [
+        "mir",
+        "mich",
+        "ich"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "mit + datif : mir.",
+        "en": "mit + dative: mir.",
+        "ar": "mit + داتيف: mir."
+       },
+       "tag": "dative_pronoun"
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich wohne seit ___ Jahr in Bonn. (ein Jahr, datif)",
+         "en": "Complete: Ich wohne seit ___ Jahr in Bonn. (ein Jahr, dative)",
+         "ar": "كمّل: Ich wohne seit ___ Jahr in Bonn. (ein Jahr، داتيف)"
+        },
+        "ans": [
+         [
+          "einem"
+         ]
+        ],
+        "why": {
+         "fr": "seit + datif, das Jahr → einem.",
+         "en": "seit + dative, das Jahr → einem.",
+         "ar": "seit + داتيف، das Jahr ← einem."
+        },
+        "tag": "dative_article"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich bin morgen ___ Zahnarzt. (chez le)",
+         "en": "Complete: Ich bin morgen ___ Zahnarzt. (at the)",
+         "ar": "كمّل: Ich bin morgen ___ Zahnarzt. (عند)"
+        },
+        "opts": [
+         "beim",
+         "zum",
+         "vom"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Être chez : bei dem = beim.",
+         "en": "Being at: bei dem = beim.",
+         "ar": "تكون عند: bei dem = beim."
+        },
+        "tag": "dative_contraction"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Quelle préposition est toujours suivie du datif ?",
+         "en": "Which preposition always takes the dative?",
+         "ar": "أنا حرف جر ديما يجي بعدو داتيف؟"
+        },
+        "opts": [
+         "mit",
+         "für",
+         "ohne"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "mit + datif ; für et ohne + accusatif.",
+         "en": "mit + dative; für and ohne + accusative.",
+         "ar": "mit + داتيف؛ für و ohne + أكوزاتيف."
+        }
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : « Je vais au travail en bus. »",
+         "en": "Translate: \"I go to work by bus.\"",
+         "ar": "ترجم: « نمشي للخدمة بالكار. »"
+        },
+        "ans": [
+         "Ich fahre mit dem Bus zur Arbeit.",
+         "Ich fahre zur Arbeit mit dem Bus.",
+         "Ich gehe mit dem Bus zur Arbeit."
+        ],
+        "why": {
+         "fr": "Ich fahre mit dem Bus zur Arbeit.",
+         "en": "Ich fahre mit dem Bus zur Arbeit.",
+         "ar": "Ich fahre mit dem Bus zur Arbeit."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "orientation-transports",
+     "title": {
+      "fr": "Demander son chemin et les transports",
+      "en": "Asking the way and transport",
+      "ar": "تسأل على الثنيّة والنقل"
+     },
+     "summary": {
+      "fr": "Où est… ? À gauche, tout droit… Billets et horaires.",
+      "en": "Where is…? Left, straight on… Tickets and timetables.",
+      "ar": "وين…؟ على اليسار، دغري… التذاكر والأوقات."
+     },
+     "min": 20,
+     "explain": {
+      "fr": "## Demander\n\n- **Entschuldigung, wo ist der Bahnhof?**\n- **Wie komme ich zum Rathaus / zur Post?**\n- **Ist das weit?** — **Nein, nur fünf Minuten zu Fuß.**\n\n## Indiquer le chemin\n\n| | |\n|---|---|\n| **geradeaus** | tout droit |\n| **links / nach links** | à gauche |\n| **rechts / nach rechts** | à droite |\n| **die erste / zweite Straße links** | la 1re / 2e rue à gauche |\n| **an der Ampel** | au feu |\n| **an der Kreuzung** | au carrefour |\n| **gegenüber** | en face |\n| **neben der Bank** | à côté de la banque |\n\n*Gehen Sie geradeaus und dann die zweite Straße rechts.*\n\n## Les transports\n\n**der Bus, die U-Bahn (métro), die S-Bahn, die Straßenbahn (tram), der Zug**\n\n- **eine Fahrkarte / ein Ticket kaufen** : acheter un billet (au distributeur ou dans l’app)\n- **umsteigen** : changer — *Sie müssen in Mainz umsteigen.*\n- **Der Zug hat Verspätung.** : le train a du retard\n- **Gleis 4** : voie 4\n\n## En Allemagne\n\nLe **Deutschlandticket** permet de prendre tous les transports régionaux pour un prix mensuel fixe. Sans billet valide, l’amende (**Schwarzfahren**) est d’au moins 60 €.",
+      "en": "## Asking\n\n- **Entschuldigung, wo ist der Bahnhof?**\n- **Wie komme ich zum Rathaus / zur Post?**\n- **Ist das weit?** — **Nein, nur fünf Minuten zu Fuß.**\n\n## Giving directions\n\n| | |\n|---|---|\n| **geradeaus** | straight on |\n| **links / nach links** | left |\n| **rechts / nach rechts** | right |\n| **die erste / zweite Straße links** | the 1st / 2nd street on the left |\n| **an der Ampel** | at the traffic lights |\n| **an der Kreuzung** | at the crossroads |\n| **gegenüber** | opposite |\n| **neben der Bank** | next to the bank |\n\n*Gehen Sie geradeaus und dann die zweite Straße rechts.*\n\n## Transport\n\n**der Bus, die U-Bahn (underground), die S-Bahn, die Straßenbahn (tram), der Zug**\n\n- **eine Fahrkarte / ein Ticket kaufen**: buy a ticket (machine or app)\n- **umsteigen**: change — *Sie müssen in Mainz umsteigen.*\n- **Der Zug hat Verspätung.**: the train is late\n- **Gleis 4**: platform 4\n\n## In Germany\n\nThe **Deutschlandticket** covers all regional transport for a fixed monthly price. Without a valid ticket (**Schwarzfahren**) the fine is at least €60.",
+      "ar": "## تسأل\n\n- **Entschuldigung, wo ist der Bahnhof?**\n- **Wie komme ich zum Rathaus / zur Post?**\n- **Ist das weit?** — **Nein, nur fünf Minuten zu Fuß.**\n\n## توصف الثنيّة\n\n| | |\n|---|---|\n| **geradeaus** | دغري |\n| **links / nach links** | على اليسار |\n| **rechts / nach rechts** | على اليمين |\n| **die erste / zweite Straße links** | أوّل / ثاني شارع على اليسار |\n| **an der Ampel** | عند الضوء |\n| **an der Kreuzung** | في الكروازمون |\n| **gegenüber** | قبالة |\n| **neben der Bank** | بحذا البنكة |\n\n*Gehen Sie geradeaus und dann die zweite Straße rechts.*\n\n## النقل\n\n**der Bus، die U-Bahn (ميترو)، die S-Bahn، die Straßenbahn (ترامواي)، der Zug**\n\n- **eine Fahrkarte / ein Ticket kaufen**: تشري تذكرة (من الماكينة ولا الأبليكاسيون)\n- **umsteigen**: تبدّل — *Sie müssen in Mainz umsteigen.*\n- **Der Zug hat Verspätung.**: الترينو متأخّر\n- **Gleis 4**: الرصيف 4\n\n## في ألمانيا\n\nالـ **Deutschlandticket** يخلّيك تركب النقل الجهوي الكل بسوم ثابت في الشهر. بلا تذكرة (**Schwarzfahren**) الخطيّة على الأقل 60 أورو."
+     },
+     "obj": [
+      {
+       "skill": "LISTENING",
+       "d": {
+        "fr": "Comprendre une indication de chemin",
+        "en": "Understand directions",
+        "ar": "تفهم وصف الثنيّة"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Demander son chemin et un billet",
+        "en": "Ask the way and for a ticket",
+        "ar": "تسأل على الثنيّة وعلى تذكرة"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "zR5VsqYQZ9A",
+       "by": "Learn German",
+       "title": {
+        "fr": "Demander et indiquer le chemin (vidéo en anglais)",
+        "en": "Directions",
+        "ar": "وصف الثنيّة (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Entschuldigung, wie komme ich zum Bahnhof?",
+       "fr": "Excusez-moi, comment aller à la gare ?",
+       "en": "Excuse me, how do I get to the station?",
+       "ar": "سامحني، كيفاش نمشي للمحطّة؟"
+      },
+      {
+       "de": "Gehen Sie geradeaus und dann links.",
+       "fr": "Allez tout droit, puis à gauche.",
+       "en": "Go straight on and then left.",
+       "ar": "امشي دغري ومن بعد على اليسار."
+      },
+      {
+       "de": "Die Apotheke ist neben der Bank.",
+       "fr": "La pharmacie est à côté de la banque.",
+       "en": "The pharmacy is next to the bank.",
+       "ar": "الفارماسي بحذا البنكة."
+      },
+      {
+       "de": "Sie müssen in Frankfurt umsteigen.",
+       "fr": "Vous devez changer à Francfort.",
+       "en": "You have to change in Frankfurt.",
+       "ar": "لازمك تبدّل في فرانكفورت."
+      },
+      {
+       "de": "Der Zug fährt von Gleis 7.",
+       "fr": "Le train part de la voie 7.",
+       "en": "The train leaves from platform 7.",
+       "ar": "الترينو يخرج من الرصيف 7."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "geradeaus",
+       "pos": "ADVERB",
+       "fr": "tout droit",
+       "en": "straight on",
+       "ar": "دغري"
+      },
+      {
+       "de": "links",
+       "pos": "ADVERB",
+       "fr": "à gauche",
+       "en": "left",
+       "ar": "على اليسار"
+      },
+      {
+       "de": "rechts",
+       "pos": "ADVERB",
+       "fr": "à droite",
+       "en": "right",
+       "ar": "على اليمين"
+      },
+      {
+       "de": "Ampel",
+       "art": "die",
+       "pl": "Ampeln",
+       "pos": "NOUN",
+       "fr": "feu (de circulation)",
+       "en": "traffic light",
+       "ar": "الضوء"
+      },
+      {
+       "de": "Fahrkarte",
+       "art": "die",
+       "pl": "Fahrkarten",
+       "pos": "NOUN",
+       "fr": "billet",
+       "en": "ticket",
+       "ar": "تذكرة"
+      },
+      {
+       "de": "umsteigen",
+       "pos": "VERB",
+       "fr": "changer (de train)",
+       "en": "to change (trains)",
+       "ar": "بدّل (الترينو)"
+      },
+      {
+       "de": "Verspätung",
+       "art": "die",
+       "pl": "Verspätungen",
+       "pos": "NOUN",
+       "fr": "retard",
+       "en": "delay",
+       "ar": "تأخير"
+      },
+      {
+       "de": "Apotheke",
+       "art": "die",
+       "pl": "Apotheken",
+       "pos": "NOUN",
+       "fr": "pharmacie",
+       "en": "pharmacy",
+       "ar": "فارماسي"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe.",
+        "en": "Match.",
+        "ar": "ربط."
+       },
+       "pairs": [
+        [
+         "geradeaus",
+         {
+          "fr": "tout droit",
+          "en": "straight on",
+          "ar": "دغري"
+         }
+        ],
+        [
+         "links",
+         {
+          "fr": "à gauche",
+          "en": "left",
+          "ar": "يسار"
+         }
+        ],
+        [
+         "rechts",
+         {
+          "fr": "à droite",
+          "en": "right",
+          "ar": "يمين"
+         }
+        ],
+        [
+         "gegenüber",
+         {
+          "fr": "en face",
+          "en": "opposite",
+          "ar": "قبالة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "geradeaus = tout droit, links = gauche, rechts = droite, gegenüber = en face.",
+        "en": "geradeaus = straight on, links = left, rechts = right, gegenüber = opposite.",
+        "ar": "geradeaus = دغري، links = يسار، rechts = يمين، gegenüber = قبالة."
+       }
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Tu cherches la poste. Tu demandes :",
+        "en": "You are looking for the post office. You ask:",
+        "ar": "تلوّج على البوسطة. تسأل:"
+       },
+       "opts": [
+        "Wie komme ich zur Post?",
+        "Wie komme ich zum Post?",
+        "Wo komme ich Post?"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "die Post → zur Post.",
+        "en": "die Post → zur Post.",
+        "ar": "die Post ← zur Post."
+       },
+       "tag": "dative_contraction"
+      },
+      {
+       "t": "mc",
+       "skill": "LISTENING",
+       "obj": 1,
+       "q": {
+        "fr": "« Der Zug hat Verspätung » veut dire…",
+        "en": "\"Der Zug hat Verspätung\" means…",
+        "ar": "« Der Zug hat Verspätung » معناها…"
+       },
+       "opts": [
+        {
+         "fr": "le train a du retard",
+         "en": "the train is late",
+         "ar": "الترينو متأخّر"
+        },
+        {
+         "fr": "le train est annulé",
+         "en": "the train is cancelled",
+         "ar": "الترينو ملغي"
+        },
+        {
+         "fr": "le train est à l’heure",
+         "en": "the train is on time",
+         "ar": "الترينو في الوقت"
+        }
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Verspätung = retard.",
+        "en": "Verspätung = delay.",
+        "ar": "Verspätung = تأخير."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Sie müssen in Köln ___. (changer)",
+        "en": "Complete: Sie müssen in Köln ___. (change)",
+        "ar": "كمّل: Sie müssen in Köln ___. (تبدّل)"
+       },
+       "ans": [
+        [
+         "umsteigen"
+        ]
+       ],
+       "why": {
+        "fr": "Modal + infinitif à la fin : umsteigen.",
+        "en": "Modal + infinitive at the end: umsteigen.",
+        "ar": "مساعد + مصدر في الآخر: umsteigen."
+       }
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 1,
+       "q": {
+        "fr": "« an der Ampel » veut dire « au feu ».",
+        "en": "\"an der Ampel\" means \"at the traffic lights\".",
+        "ar": "« an der Ampel » معناها « عند الضوء »."
+       },
+       "ok": true,
+       "why": {
+        "fr": "die Ampel = le feu de circulation.",
+        "en": "die Ampel = traffic light.",
+        "ar": "die Ampel = الضوء."
+       }
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "mc",
+        "skill": "LISTENING",
+        "obj": 1,
+        "q": {
+         "fr": "« Nehmen Sie die zweite Straße rechts. » →",
+         "en": "\"Nehmen Sie die zweite Straße rechts.\" →",
+         "ar": "« Nehmen Sie die zweite Straße rechts. » ←"
+        },
+        "opts": [
+         {
+          "fr": "la 2e rue à droite",
+          "en": "the 2nd street on the right",
+          "ar": "ثاني شارع على اليمين"
+         },
+         {
+          "fr": "la 1re rue à gauche",
+          "en": "the 1st street on the left",
+          "ar": "أوّل شارع على اليسار"
+         },
+         {
+          "fr": "tout droit 2 minutes",
+          "en": "straight on for 2 minutes",
+          "ar": "دغري دقيقتين"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "zweite = 2e, rechts = droite.",
+         "en": "zweite = 2nd, rechts = right.",
+         "ar": "zweite = الثاني، rechts = يمين."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Où achètes-tu des médicaments ?",
+         "en": "Where do you buy medicine?",
+         "ar": "وين تشري الدوا؟"
+        },
+        "opts": [
+         "in der Apotheke",
+         "in der Bank",
+         "am Bahnhof"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "die Apotheke = la pharmacie.",
+         "en": "die Apotheke = pharmacy.",
+         "ar": "die Apotheke = الفارماسي."
+        }
+       },
+       {
+        "t": "order",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Remets dans l’ordre : « Comment aller à la gare ? »",
+         "en": "Put in order: \"How do I get to the station?\"",
+         "ar": "رتّب: « كيفاش نمشي للمحطّة؟ »"
+        },
+        "words": [
+         "Wie",
+         "komme",
+         "ich",
+         "zum",
+         "Bahnhof?"
+        ],
+        "why": {
+         "fr": "Wie komme ich zum Bahnhof?",
+         "en": "Wie komme ich zum Bahnhof?",
+         "ar": "Wie komme ich zum Bahnhof?"
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich möchte eine ___ nach Leipzig. (un billet)",
+         "en": "Complete: Ich möchte eine ___ nach Leipzig. (a ticket)",
+         "ar": "كمّل: Ich möchte eine ___ nach Leipzig. (تذكرة)"
+        },
+        "ans": [
+         [
+          "Fahrkarte"
+         ]
+        ],
+        "why": {
+         "fr": "die Fahrkarte = le billet.",
+         "en": "die Fahrkarte = ticket.",
+         "ar": "die Fahrkarte = التذكرة."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "logement",
+     "title": {
+      "fr": "Le logement : chercher un appartement",
+      "en": "Housing: looking for a flat",
+      "ar": "السكنى: تلوّج على شقّة"
+     },
+     "summary": {
+      "fr": "Les pièces, les annonces (Kaltmiete, WG…) et la visite.",
+      "en": "Rooms, ads (Kaltmiete, WG…) and the viewing.",
+      "ar": "البيوت، الإعلانات (Kaltmiete، WG…) والزيارة."
+     },
+     "min": 20,
+     "explain": {
+      "fr": "## Les pièces\n\n**das Zimmer** (pièce, chambre), **das Wohnzimmer** (salon), **das Schlafzimmer** (chambre), **die Küche** (cuisine), **das Bad** (salle de bain), **der Flur** (couloir), **der Balkon**.\n\n## Lire une annonce\n\n| Abréviation | Sens |\n|---|---|\n| **2-Zi.-Whg.** | appartement 2 pièces |\n| **60 m²** | 60 mètres carrés |\n| **Kaltmiete (KM)** | loyer sans charges |\n| **Nebenkosten (NK)** | charges (eau, chauffage…) |\n| **Warmmiete** | loyer charges comprises |\n| **Kaution** | caution (souvent 3 loyers) |\n| **WG** (Wohngemeinschaft) | colocation |\n| **möbliert** | meublé |\n\n## Contacter et visiter\n\n- *Ist die Wohnung noch frei?* — l’appartement est-il encore libre ?\n- *Wann kann ich die Wohnung besichtigen?* — quand puis-je visiter ?\n- *Wie hoch ist die Warmmiete?* — combien fait le loyer charges comprises ?\n- *Ab wann ist die Wohnung frei?* — à partir de quand est-il libre ?\n\n## Décrire\n\nadjectifs : **groß / klein, hell / dunkel, ruhig / laut, teuer / billig, neu / alt**\n\n*Die Küche ist klein, aber hell.*\n\n## En Allemagne\n\nPour louer, on demande souvent la **SCHUFA** (solvabilité) et des fiches de paie. Une fois installé, il faut s’enregistrer à la mairie (**Anmeldung**) dans les 14 jours.",
+      "en": "## Rooms\n\n**das Zimmer** (room), **das Wohnzimmer** (living room), **das Schlafzimmer** (bedroom), **die Küche** (kitchen), **das Bad** (bathroom), **der Flur** (hallway), **der Balkon**.\n\n## Reading an ad\n\n| Abbreviation | Meaning |\n|---|---|\n| **2-Zi.-Whg.** | 2-room flat |\n| **60 m²** | 60 square metres |\n| **Kaltmiete (KM)** | rent without bills |\n| **Nebenkosten (NK)** | service charges (water, heating…) |\n| **Warmmiete** | rent including charges |\n| **Kaution** | deposit (often 3 months’ rent) |\n| **WG** (Wohngemeinschaft) | flat share |\n| **möbliert** | furnished |\n\n## Contacting and viewing\n\n- *Ist die Wohnung noch frei?* — is the flat still available?\n- *Wann kann ich die Wohnung besichtigen?* — when can I view it?\n- *Wie hoch ist die Warmmiete?* — how much is the rent including charges?\n- *Ab wann ist die Wohnung frei?* — from when is it available?\n\n## Describing\n\nadjectives: **groß / klein, hell / dunkel, ruhig / laut, teuer / billig, neu / alt**\n\n*Die Küche ist klein, aber hell.*\n\n## In Germany\n\nLandlords often ask for a **SCHUFA** (credit report) and payslips. Once you move in, you must register at the town hall (**Anmeldung**) within 14 days.",
+      "ar": "## البيوت\n\n**das Zimmer** (بيت)، **das Wohnzimmer** (صالة)، **das Schlafzimmer** (بيت الرقاد)، **die Küche** (كوجينة)، **das Bad** (بيت البانو)، **der Flur** (الكولوار)، **der Balkon**.\n\n## تقرا إعلان\n\n| الاختصار | المعنى |\n|---|---|\n| **2-Zi.-Whg.** | شقّة زوز بيوت |\n| **60 m²** | 60 متر مربّع |\n| **Kaltmiete (KM)** | الكراء بلا مصاريف |\n| **Nebenkosten (NK)** | المصاريف (ماء، تسخين…) |\n| **Warmmiete** | الكراء بالمصاريف |\n| **Kaution** | الضمان (برشا مرّات 3 شهريات) |\n| **WG** (Wohngemeinschaft) | colocation |\n| **möbliert** | مفروشة |\n\n## تتّصل وتزور\n\n- *Ist die Wohnung noch frei?* — الشقّة مازالت فارغة؟\n- *Wann kann ich die Wohnung besichtigen?* — وقتاش نجّم نزورها؟\n- *Wie hoch ist die Warmmiete?* — قدّاش الكراء بالمصاريف؟\n- *Ab wann ist die Wohnung frei?* — من وقتاش تولّي فارغة؟\n\n## توصف\n\nصفات: **groß / klein، hell / dunkel، ruhig / laut، teuer / billig، neu / alt**\n\n*Die Küche ist klein, aber hell.*\n\n## في ألمانيا\n\nباش تكري، برشا يطلبو **SCHUFA** (ملف القدرة على الخلاص) وفيش الشهرية. كي تسكن، لازمك تسجّل في البلديّة (**Anmeldung**) في ظرف 14 يوم."
+     },
+     "obj": [
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre une annonce de logement",
+        "en": "Understand a housing ad",
+        "ar": "تفهم إعلان كراء"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Poser des questions sur un appartement",
+        "en": "Ask questions about a flat",
+        "ar": "تسأل على شقّة"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "JphfVvja3Bs",
+       "by": "Learn German",
+       "title": {
+        "fr": "Chercher un appartement (vidéo en anglais)",
+        "en": "Apartment hunting",
+        "ar": "التلويج على شقّة (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich suche eine Zwei-Zimmer-Wohnung.",
+       "fr": "Je cherche un deux-pièces.",
+       "en": "I am looking for a two-room flat.",
+       "ar": "نلوّج على شقّة بزوز بيوت."
+      },
+      {
+       "de": "Ist die Wohnung noch frei?",
+       "fr": "L’appartement est-il encore libre ?",
+       "en": "Is the flat still available?",
+       "ar": "الشقّة مازالت فارغة؟"
+      },
+      {
+       "de": "Die Kaltmiete beträgt 550 Euro.",
+       "fr": "Le loyer hors charges est de 550 euros.",
+       "en": "The rent without bills is 550 euros.",
+       "ar": "الكراء بلا مصاريف 550 أورو."
+      },
+      {
+       "de": "Das Wohnzimmer ist groß und hell.",
+       "fr": "Le salon est grand et lumineux.",
+       "en": "The living room is big and bright.",
+       "ar": "الصالة كبيرة وفيها ضوء."
+      },
+      {
+       "de": "Wann kann ich die Wohnung besichtigen?",
+       "fr": "Quand puis-je visiter l’appartement ?",
+       "en": "When can I view the flat?",
+       "ar": "وقتاش نجّم نزور الشقّة؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Zimmer",
+       "art": "das",
+       "pl": "Zimmer",
+       "pos": "NOUN",
+       "fr": "pièce, chambre",
+       "en": "room",
+       "ar": "بيت"
+      },
+      {
+       "de": "Küche",
+       "art": "die",
+       "pl": "Küchen",
+       "pos": "NOUN",
+       "fr": "cuisine",
+       "en": "kitchen",
+       "ar": "كوجينة"
+      },
+      {
+       "de": "Bad",
+       "art": "das",
+       "pl": "Bäder",
+       "pos": "NOUN",
+       "fr": "salle de bain",
+       "en": "bathroom",
+       "ar": "بيت البانو"
+      },
+      {
+       "de": "Miete",
+       "art": "die",
+       "pl": "Mieten",
+       "pos": "NOUN",
+       "fr": "loyer",
+       "en": "rent",
+       "ar": "كراء"
+      },
+      {
+       "de": "Kaution",
+       "art": "die",
+       "pl": "Kautionen",
+       "pos": "NOUN",
+       "fr": "caution",
+       "en": "deposit",
+       "ar": "ضمان"
+      },
+      {
+       "de": "hell",
+       "pos": "ADJECTIVE",
+       "fr": "clair, lumineux",
+       "en": "bright",
+       "ar": "فيها ضوء"
+      },
+      {
+       "de": "ruhig",
+       "pos": "ADJECTIVE",
+       "fr": "calme",
+       "en": "quiet",
+       "ar": "هادية"
+      },
+      {
+       "de": "besichtigen",
+       "pos": "VERB",
+       "fr": "visiter",
+       "en": "to view",
+       "ar": "زار (شقّة)"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 1,
+       "q": {
+        "fr": "« Warmmiete » =",
+        "en": "\"Warmmiete\" =",
+        "ar": "« Warmmiete » ="
+       },
+       "opts": [
+        {
+         "fr": "loyer charges comprises",
+         "en": "rent including charges",
+         "ar": "الكراء بالمصاريف"
+        },
+        {
+         "fr": "loyer sans charges",
+         "en": "rent without charges",
+         "ar": "الكراء بلا مصاريف"
+        },
+        {
+         "fr": "caution",
+         "en": "deposit",
+         "ar": "الضمان"
+        }
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Warmmiete = Kaltmiete + Nebenkosten.",
+        "en": "Warmmiete = Kaltmiete + Nebenkosten.",
+        "ar": "Warmmiete = Kaltmiete + Nebenkosten."
+       }
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 1,
+       "q": {
+        "fr": "« WG » est…",
+        "en": "\"WG\" is…",
+        "ar": "« WG » هي…"
+       },
+       "opts": [
+        {
+         "fr": "une colocation",
+         "en": "a flat share",
+         "ar": "colocation"
+        },
+        {
+         "fr": "un garage",
+         "en": "a garage",
+         "ar": "قاراج"
+        },
+        {
+         "fr": "une salle de bain",
+         "en": "a bathroom",
+         "ar": "بيت البانو"
+        }
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "WG = Wohngemeinschaft.",
+        "en": "WG = Wohngemeinschaft.",
+        "ar": "WG = Wohngemeinschaft."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe les contraires.",
+        "en": "Match the opposites.",
+        "ar": "ربط الأضداد."
+       },
+       "pairs": [
+        [
+         "groß",
+         "klein"
+        ],
+        [
+         "hell",
+         "dunkel"
+        ],
+        [
+         "ruhig",
+         "laut"
+        ],
+        [
+         "teuer",
+         "billig"
+        ]
+       ],
+       "why": {
+        "fr": "grand/petit, clair/sombre, calme/bruyant, cher/bon marché.",
+        "en": "big/small, bright/dark, quiet/loud, expensive/cheap.",
+        "ar": "كبير/صغير، ضاوي/مظلم، هادي/فيه حس، غالي/رخيص."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ist die Wohnung noch ___? (libre)",
+        "en": "Complete: Ist die Wohnung noch ___? (available)",
+        "ar": "كمّل: Ist die Wohnung noch ___? (فارغة)"
+       },
+       "ans": [
+        [
+         "frei"
+        ]
+       ],
+       "why": {
+        "fr": "frei = libre.",
+        "en": "frei = free, available.",
+        "ar": "frei = فارغة."
+       }
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 1,
+       "q": {
+        "fr": "Après un emménagement en Allemagne, il faut faire l’« Anmeldung » en mairie.",
+        "en": "After moving in Germany you must do the \"Anmeldung\" at the town hall.",
+        "ar": "بعد ما تسكن في ألمانيا لازمك تعمل « Anmeldung » في البلديّة."
+       },
+       "ok": true,
+       "why": {
+        "fr": "Dans les 14 jours.",
+        "en": "Within 14 days.",
+        "ar": "في ظرف 14 يوم."
+       }
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 1,
+        "q": {
+         "fr": "« Kaution: 3 Kaltmieten » veut dire…",
+         "en": "\"Kaution: 3 Kaltmieten\" means…",
+         "ar": "« Kaution: 3 Kaltmieten » معناها…"
+        },
+        "opts": [
+         {
+          "fr": "la caution est de 3 loyers sans charges",
+          "en": "the deposit is 3 months’ rent without charges",
+          "ar": "الضمان 3 شهريات بلا مصاريف"
+         },
+         {
+          "fr": "il y a 3 pièces",
+          "en": "there are 3 rooms",
+          "ar": "فمّا 3 بيوت"
+         },
+         {
+          "fr": "le loyer est payé 3 fois par an",
+          "en": "rent is paid 3 times a year",
+          "ar": "الكراء يتخلص 3 مرّات في العام"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Kaution = caution.",
+         "en": "Kaution = deposit.",
+         "ar": "Kaution = ضمان."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Où cuisines-tu ?",
+         "en": "Where do you cook?",
+         "ar": "وين تطيّب؟"
+        },
+        "opts": [
+         "in der Küche",
+         "im Schlafzimmer",
+         "im Bad"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "die Küche = la cuisine.",
+         "en": "die Küche = kitchen.",
+         "ar": "die Küche = الكوجينة."
+        }
+       },
+       {
+        "t": "order",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Remets dans l’ordre : « Quand puis-je visiter l’appartement ? »",
+         "en": "Put in order: \"When can I view the flat?\"",
+         "ar": "رتّب: « وقتاش نجّم نزور الشقّة؟ »"
+        },
+        "words": [
+         "Wann",
+         "kann",
+         "ich",
+         "die Wohnung",
+         "besichtigen?"
+        ],
+        "why": {
+         "fr": "Wann kann ich die Wohnung besichtigen?",
+         "en": "Wann kann ich die Wohnung besichtigen?",
+         "ar": "Wann kann ich die Wohnung besichtigen?"
+        }
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Écris 2 ou 3 phrases pour décrire ton logement (pièces, taille, adjectifs).",
+         "en": "Write 2 or 3 sentences describing your home (rooms, size, adjectives).",
+         "ar": "اكتب جملتين ولا ثلاثة توصف فيهم دارك (البيوت، القدّ، صفات)."
+        },
+        "sample": "Meine Wohnung hat zwei Zimmer. Die Küche ist klein, aber hell. Das Wohnzimmer ist groß und ruhig.",
+        "rubric": "A1 level. Accept simple correct sentences describing a home with room vocabulary (Zimmer, Küche, Bad, Wohnzimmer) and adjectives (groß, klein, hell, ruhig...). Check verb conjugation (hat, ist) and articles; tolerate minor spelling mistakes.",
+        "why": {
+         "fr": "Exemple de bonne réponse : Meine Wohnung hat zwei Zimmer. Die Küche ist klein, aber hell. Das Wohnzimmer ist groß und ruhig.",
+         "en": "Example of a good answer: Meine Wohnung hat zwei Zimmer. Die Küche ist klein, aber hell. Das Wohnzimmer ist groß und ruhig.",
+         "ar": "مثال على جواب باهي: Meine Wohnung hat zwei Zimmer. Die Küche ist klein, aber hell. Das Wohnzimmer ist groß und ruhig."
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

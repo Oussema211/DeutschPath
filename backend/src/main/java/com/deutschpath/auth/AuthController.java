@@ -2,6 +2,9 @@ package com.deutschpath.auth;
 
 import com.deutschpath.auth.AuthDtos.AuthResponse;
 import com.deutschpath.common.config.AppProperties;
+import com.deutschpath.common.config.AuthProperties;
+import com.deutschpath.common.mail.Mailer;
+import com.deutschpath.common.security.CurrentUser;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.servlet.http.HttpServletRequest;
@@ -13,21 +16,51 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseCookie;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.CookieValue;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/api/auth")
 @Tag(name = "Authentication")
 public class AuthController {
+  /** Same answer whether or not the address has an account (no enumeration). */
+  private static final AuthDtos.MessageResponse SENT_IF_EXISTS =
+      new AuthDtos.MessageResponse(true, "If an account exists for this address, an email is on its way.");
+
   private final AuthService auth;
+  private final EmailService emailService;
+  private final LoginRateLimiter limiter;
+  private final AuthProperties authProps;
+  private final Mailer mailer;
+  private final CurrentUser currentUser;
   private final AppProperties.RefreshCookie cookie;
 
-  public AuthController(AuthService auth, AppProperties props) {
+  public AuthController(
+      AuthService auth,
+      EmailService emailService,
+      AppProperties props,
+      AuthProperties authProps,
+      Mailer mailer,
+      CurrentUser currentUser,
+      LoginRateLimiter limiter) {
     this.auth = auth;
+    this.limiter = limiter;
+    this.emailService = emailService;
+    this.authProps = authProps;
+    this.mailer = mailer;
+    this.currentUser = currentUser;
     this.cookie = props.refreshCookie();
+  }
+
+  @GetMapping("/config")
+  @Operation(summary = "Public sign-in options (Google client id, email delivery)")
+  public AuthDtos.AuthConfig config() {
+    return new AuthDtos.AuthConfig(
+        authProps.googleEnabled() ? authProps.googleClientId() : null, mailer.delivers());
   }
 
   @PostMapping("/register")
@@ -41,6 +74,73 @@ public class AuthController {
   public ResponseEntity<AuthResponse> login(
       @Valid @RequestBody AuthDtos.LoginRequest req, HttpServletRequest http) {
     return respond(HttpStatus.OK, auth.login(req, http.getRemoteAddr()));
+  }
+
+  @PostMapping("/google")
+  @Operation(summary = "Sign in (or sign up) with a Google ID token from Sign in with Google")
+  public ResponseEntity<AuthResponse> google(@Valid @RequestBody AuthDtos.GoogleLoginRequest req) {
+    return respond(HttpStatus.OK, auth.loginWithGoogle(req));
+  }
+
+  @PostMapping("/confirm-email")
+  @Operation(summary = "Confirm the email address with the link token, or email + 6-digit code")
+  public ResponseEntity<AuthResponse> confirmEmail(
+      @Valid @RequestBody AuthDtos.ConfirmEmailRequest req, HttpServletRequest http) {
+    return respond(HttpStatus.OK, auth.confirmEmail(req, http.getRemoteAddr()));
+  }
+
+  @PostMapping("/resend-confirmation")
+  @Operation(summary = "Send the confirmation email again")
+  public AuthDtos.MessageResponse resendConfirmation(
+      @Valid @RequestBody AuthDtos.EmailRequest req, HttpServletRequest http) {
+    limiter.acquire("mail:" + http.getRemoteAddr(), authProps.maxEmailsPerIp());
+    auth.resendConfirmation(req.email());
+    return SENT_IF_EXISTS;
+  }
+
+  @PostMapping("/request-login-code")
+  @Operation(summary = "Email a one-time 6-digit sign-in code")
+  public AuthDtos.MessageResponse requestLoginCode(
+      @Valid @RequestBody AuthDtos.EmailRequest req, HttpServletRequest http) {
+    limiter.acquire("mail:" + http.getRemoteAddr(), authProps.maxEmailsPerIp());
+    auth.requestLoginCode(req.email());
+    return SENT_IF_EXISTS;
+  }
+
+  @PostMapping("/login-with-code")
+  @Operation(summary = "Sign in with the emailed link token, or email + 6-digit code")
+  public ResponseEntity<AuthResponse> loginWithCode(
+      @Valid @RequestBody AuthDtos.LoginWithCodeRequest req, HttpServletRequest http) {
+    return respond(HttpStatus.OK, auth.loginWithCode(req, http.getRemoteAddr()));
+  }
+
+  @PostMapping("/forgot-password")
+  @Operation(summary = "Email a password reset link")
+  public AuthDtos.MessageResponse forgotPassword(
+      @Valid @RequestBody AuthDtos.EmailRequest req, HttpServletRequest http) {
+    limiter.acquire("mail:" + http.getRemoteAddr(), authProps.maxEmailsPerIp());
+    auth.forgotPassword(req.email());
+    return SENT_IF_EXISTS;
+  }
+
+  @PostMapping("/reset-password")
+  @Operation(summary = "Set a new password from a reset link; signs out all other sessions")
+  public ResponseEntity<AuthResponse> resetPassword(
+      @Valid @RequestBody AuthDtos.ResetPasswordRequest req) {
+    return respond(HttpStatus.OK, auth.resetPassword(req));
+  }
+
+  @PostMapping("/change-password")
+  @Operation(summary = "Change (or first set) the password of the signed-in user")
+  public ResponseEntity<AuthResponse> changePassword(
+      @Valid @RequestBody AuthDtos.ChangePasswordRequest req) {
+    return respond(HttpStatus.OK, auth.changePassword(currentUser.id(), req));
+  }
+
+  @GetMapping("/me")
+  @Operation(summary = "The signed-in user")
+  public AuthDtos.SessionUser me() {
+    return auth.me(currentUser.id());
   }
 
   @PostMapping("/refresh")
@@ -61,6 +161,20 @@ public class AuthController {
     return ResponseEntity.noContent()
         .header(HttpHeaders.SET_COOKIE, buildCookie("", Duration.ZERO).toString())
         .build();
+  }
+
+  /**
+   * Development only (app.auth.expose-dev-codes=true): the last emailed code for an address, so
+   * flows can be tested without SMTP. Returns 404 when disabled, as if the route did not exist.
+   */
+  @GetMapping("/dev/latest-code")
+  @Operation(hidden = true)
+  public ResponseEntity<EmailService.DevCodeEntry> devLatestCode(@RequestParam String email) {
+    if (!authProps.exposeDevCodes()) return ResponseEntity.notFound().build();
+    return emailService
+        .getDevLatest(email)
+        .map(ResponseEntity::ok)
+        .orElseGet(() -> ResponseEntity.noContent().build());
   }
 
   private ResponseEntity<AuthResponse> respond(HttpStatus status, AuthService.Session session) {

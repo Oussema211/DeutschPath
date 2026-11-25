@@ -1,0 +1,1008 @@
+{
+ "cefr": "A2",
+ "position": 3,
+ "title": {
+  "fr": "A2 · Se débrouiller au quotidien",
+  "en": "A2 · Getting by in everyday life",
+  "ar": "A2 · تتصرّف في الحياة اليومية"
+ },
+ "description": {
+  "fr": "Raconter au passé, relier ses idées (weil, dass, wenn), décrire avec des adjectifs, comparer, parler de ses projets et être poli. Niveau souvent demandé pour une formation (Ausbildung) ou un premier emploi.",
+  "en": "Tell stories in the past, link ideas (weil, dass, wenn), describe with adjectives, compare, talk about plans and be polite. A level often required for vocational training (Ausbildung) or a first job.",
+  "ar": "تحكي على اللي فات، تربط أفكارك (weil، dass، wenn)، توصف بالصفات، تقارن، تحكي على مشاريعك وتكون مؤدّب. مستوى ياسر مرّات يطلبوه للـ Ausbildung ولا لأوّل خدمة."
+ },
+ "modules": [
+  {
+   "slug": "datif-et-espace",
+   "title": {
+    "fr": "Le datif et l’espace",
+    "en": "The dative and space",
+    "ar": "الداتيف والبلايص"
+   },
+   "description": {
+    "fr": "Verbes au datif, prépositions wo/wohin et verbes pronominaux.",
+    "en": "Dative verbs, wo/wohin prepositions and reflexive verbs.",
+    "ar": "أفعال الداتيف، حروف wo/wohin والأفعال الانعكاسية."
+   },
+   "lessons": [
+    {
+     "slug": "verbes-au-datif",
+     "title": {
+      "fr": "Les verbes au datif : helfen, gefallen, gehören",
+      "en": "Dative verbs: helfen, gefallen, gehören",
+      "ar": "الأفعال بالداتيف: helfen، gefallen، gehören"
+     },
+     "summary": {
+      "fr": "mir, dir, ihm, ihr : les pronoms au datif.",
+      "en": "mir, dir, ihm, ihr: dative pronouns.",
+      "ar": "mir، dir، ihm، ihr: الضمائر في الداتيف."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Certains verbes veulent le datif\n\n| verbe | exemple |\n|---|---|\n| **helfen** (aider) | Kannst du **mir** helfen? |\n| **gefallen** (plaire) | Die Stadt gefällt **mir**. |\n| **gehören** (appartenir) | Das Buch gehört **ihm**. |\n| **danken** (remercier) | Ich danke **Ihnen**. |\n| **schmecken** (avoir bon goût) | Schmeckt **dir** das Essen? |\n| **passen** (aller, convenir) | Passt **Ihnen** Montag? |\n| **gratulieren** (féliciter) | Wir gratulieren **dir**! |\n\n⚠️ En français on dit « aider **quelqu’un** » (COD), mais en allemand *helfen* prend le **datif** : *Ich helfe **dem** Mann* (pas *den Mann*).\n\n## Les pronoms personnels au datif\n\n| nominatif | ich | du | er | sie | es | wir | ihr | sie/Sie |\n|---|---|---|---|---|---|---|---|---|\n| **datif** | **mir** | **dir** | **ihm** | **ihr** | **ihm** | **uns** | **euch** | **ihnen/Ihnen** |\n\n## gefallen : attention au sujet\n\nC’est la chose qui plaît qui est le sujet : *Die Schuhe **gefallen** mir.* (pluriel → gefallen)\n\n## Expressions utiles\n\n*Wie geht es **dir**?* · *Mir ist kalt.* (j’ai froid) · *Das ist **mir** egal.* (ça m’est égal) · *Tut **mir** leid.*",
+      "en": "## Some verbs take the dative\n\n| verb | example |\n|---|---|\n| **helfen** (to help) | Kannst du **mir** helfen? |\n| **gefallen** (to please, to like) | Die Stadt gefällt **mir**. |\n| **gehören** (to belong) | Das Buch gehört **ihm**. |\n| **danken** (to thank) | Ich danke **Ihnen**. |\n| **schmecken** (to taste good) | Schmeckt **dir** das Essen? |\n| **passen** (to suit) | Passt **Ihnen** Montag? |\n| **gratulieren** (to congratulate) | Wir gratulieren **dir**! |\n\n⚠️ In English you “help **someone**” (direct object), but German *helfen* takes the **dative**: *Ich helfe **dem** Mann* (not *den Mann*).\n\n## Personal pronouns in the dative\n\n| nominative | ich | du | er | sie | es | wir | ihr | sie/Sie |\n|---|---|---|---|---|---|---|---|---|\n| **dative** | **mir** | **dir** | **ihm** | **ihr** | **ihm** | **uns** | **euch** | **ihnen/Ihnen** |\n\n## gefallen: watch the subject\n\nThe thing you like is the subject: *Die Schuhe **gefallen** mir.* (plural → gefallen)\n\n## Useful expressions\n\n*Wie geht es **dir**?* · *Mir ist kalt.* (I’m cold) · *Das ist **mir** egal.* (I don’t mind) · *Tut **mir** leid.*",
+      "ar": "## فمّا أفعال تحب الداتيف\n\n| الفعل | مثال |\n|---|---|\n| **helfen** (يعاون) | Kannst du **mir** helfen? |\n| **gefallen** (يعجب) | Die Stadt gefällt **mir**. |\n| **gehören** (متاع) | Das Buch gehört **ihm**. |\n| **danken** (يشكر) | Ich danke **Ihnen**. |\n| **schmecken** (بنين) | Schmeckt **dir** das Essen? |\n| **passen** (يناسب) | Passt **Ihnen** Montag? |\n| **gratulieren** (يبارك) | Wir gratulieren **dir**! |\n\n⚠️ بالفرنسي نقولو « aider **quelqu’un** »، أما *helfen* بالألماني تاخذ **الداتيف**: *Ich helfe **dem** Mann* (موش *den Mann*).\n\n## الضمائر في الداتيف\n\n| نوميناتيف | ich | du | er | sie | es | wir | ihr | sie/Sie |\n|---|---|---|---|---|---|---|---|---|\n| **داتيف** | **mir** | **dir** | **ihm** | **ihr** | **ihm** | **uns** | **euch** | **ihnen/Ihnen** |\n\n## gefallen: ردّ بالك من الفاعل\n\nالحاجة اللي تعجبك هي الفاعل: *Die Schuhe **gefallen** mir.* (جمع ← gefallen)\n\n## عبارات مفيدة\n\n*Wie geht es **dir**?* · *Mir ist kalt.* (بردان) · *Das ist **mir** egal.* (كيف كيف عندي) · *Tut **mir** leid.*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser les verbes qui demandent le datif",
+        "en": "Use verbs that take the dative",
+        "ar": "تستعمل الأفعال اللي تحب الداتيف"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Employer les pronoms personnels au datif",
+        "en": "Use personal pronouns in the dative",
+        "ar": "تستعمل الضمائر في الداتيف"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Kannst du mir bitte helfen?",
+       "fr": "Tu peux m’aider, s’il te plaît ?",
+       "en": "Can you help me, please?",
+       "ar": "تنجم تعاونّي يعيشك؟"
+      },
+      {
+       "de": "Die Wohnung gefällt uns sehr.",
+       "fr": "L’appartement nous plaît beaucoup.",
+       "en": "We really like the flat.",
+       "ar": "الدار عجبتنا برشا."
+      },
+      {
+       "de": "Gehört das Handy dir?",
+       "fr": "Le portable est à toi ?",
+       "en": "Is the phone yours?",
+       "ar": "التليفون متاعك؟"
+      },
+      {
+       "de": "Das Essen schmeckt mir gut.",
+       "fr": "Le repas est bon (je trouve).",
+       "en": "I like the food.",
+       "ar": "الماكلة بنينة."
+      },
+      {
+       "de": "Ich danke Ihnen für Ihre Hilfe.",
+       "fr": "Je vous remercie pour votre aide.",
+       "en": "Thank you for your help.",
+       "ar": "نشكرك على المعاونة متاعك."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "helfen",
+       "pos": "VERB",
+       "fr": "aider",
+       "en": "to help",
+       "ar": "يعاون"
+      },
+      {
+       "de": "gefallen",
+       "pos": "VERB",
+       "fr": "plaire",
+       "en": "to please, to like",
+       "ar": "يعجب"
+      },
+      {
+       "de": "gehören",
+       "pos": "VERB",
+       "fr": "appartenir",
+       "en": "to belong",
+       "ar": "متاع"
+      },
+      {
+       "de": "danken",
+       "pos": "VERB",
+       "fr": "remercier",
+       "en": "to thank",
+       "ar": "يشكر"
+      },
+      {
+       "de": "schmecken",
+       "pos": "VERB",
+       "fr": "avoir bon goût",
+       "en": "to taste (good)",
+       "ar": "بنين"
+      },
+      {
+       "de": "egal",
+       "pos": "ADJECTIVE",
+       "fr": "égal (ça m’est égal)",
+       "en": "all the same",
+       "ar": "كيف كيف"
+      },
+      {
+       "de": "Hilfe",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "aide",
+       "en": "help",
+       "ar": "معاونة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Kannst du ___ helfen?",
+        "en": "Complete: Kannst du ___ helfen?",
+        "ar": "كمّل: Kannst du ___ helfen?"
+       },
+       "why": {
+        "fr": "helfen + datif → mir.",
+        "en": "helfen + dative → mir.",
+        "ar": "helfen + داتيف ← mir."
+       },
+       "tag": "case_dative",
+       "opts": [
+        "mich",
+        "mir",
+        "ich"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Das Buch gehört ___. (à elle)",
+        "en": "Complete: Das Buch gehört ___. (à elle)",
+        "ar": "كمّل: Das Buch gehört ___. (à elle)"
+       },
+       "why": {
+        "fr": "sie (elle) → datif ihr.",
+        "en": "sie (she) → dative ihr.",
+        "ar": "sie (هي) ← داتيف ihr."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "sie",
+        "ihr",
+        "ihm"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Die Schuhe ___ mir gut. (gefallen)",
+        "en": "Complete: Die Schuhe ___ mir gut. (gefallen)",
+        "ar": "كمّل: Die Schuhe ___ mir gut. (gefallen)"
+       },
+       "why": {
+        "fr": "Le sujet est die Schuhe (pluriel) → gefallen.",
+        "en": "The subject is die Schuhe (plural) → gefallen.",
+        "ar": "الفاعل die Schuhe (جمع) ← gefallen."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "gefallen"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich helfe ___ Frau. (die → datif)",
+        "en": "Complete: Ich helfe ___ Frau. (die → datif)",
+        "ar": "كمّل: Ich helfe ___ Frau. (die → datif)"
+       },
+       "why": {
+        "fr": "Datif féminin : der.",
+        "en": "Feminine dative: der.",
+        "ar": "داتيف مؤنّث: der."
+       },
+       "tag": "case_dative",
+       "ans": [
+        [
+         "der"
+        ]
+       ]
+      },
+      {
+       "t": "match",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Associe le nominatif et le datif.",
+        "en": "Match the nominative and the dative.",
+        "ar": "ربط النوميناتيف بالداتيف."
+       },
+       "why": {
+        "fr": "Pronoms au datif.",
+        "en": "Dative pronouns.",
+        "ar": "ضمائر الداتيف."
+       },
+       "tag": "pronoun",
+       "pairs": [
+        [
+         "ich",
+         "mir"
+        ],
+        [
+         "du",
+         "dir"
+        ],
+        [
+         "er",
+         "ihm"
+        ],
+        [
+         "wir",
+         "uns"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Wie geht es ___? (du)",
+         "en": "Complete: Wie geht es ___? (du)",
+         "ar": "كمّل: Wie geht es ___? (du)"
+        },
+        "why": {
+         "fr": "es geht + datif : dir.",
+         "en": "es geht + dative: dir.",
+         "ar": "es geht + داتيف: dir."
+        },
+        "tag": "pronoun",
+        "ans": [
+         [
+          "dir"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Schmeckt ___ der Kuchen, Kinder?",
+         "en": "Complete: Schmeckt ___ der Kuchen, Kinder?",
+         "ar": "كمّل: Schmeckt ___ der Kuchen, Kinder?"
+        },
+        "why": {
+         "fr": "ihr (vous) → datif euch.",
+         "en": "ihr (you all) → dative euch.",
+         "ar": "ihr (إنتوما) ← داتيف euch."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "euch",
+         "ihr",
+         "dich"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich danke ___ für die Einladung, Frau Weber.",
+         "en": "Complete: Ich danke ___ für die Einladung, Frau Weber.",
+         "ar": "كمّل: Ich danke ___ für die Einladung, Frau Weber."
+        },
+        "why": {
+         "fr": "Vouvoiement au datif : Ihnen.",
+         "en": "Formal you in the dative: Ihnen.",
+         "ar": "الاحترام في الداتيف: Ihnen."
+        },
+        "tag": "register",
+        "opts": [
+         "Sie",
+         "Ihnen",
+         "ihr"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : La ville me plaît.",
+         "en": "Translate: I like the city.",
+         "ar": "ترجم: المدينة عجبتني."
+        },
+        "why": {
+         "fr": "Die Stadt gefällt mir.",
+         "en": "Die Stadt gefällt mir.",
+         "ar": "Die Stadt gefällt mir."
+        },
+        "tag": "case_dative",
+        "ans": [
+         "Die Stadt gefällt mir.",
+         "Mir gefällt die Stadt."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "prepositions-wo-wohin",
+     "title": {
+      "fr": "Wo ou wohin ? Les prépositions à deux cas",
+      "en": "Wo or wohin? Two-way prepositions",
+      "ar": "Wo ولا wohin؟ حروف الجرّ بزوز حالات"
+     },
+     "summary": {
+      "fr": "in, an, auf, unter, über, vor, hinter, neben, zwischen : datif ou accusatif.",
+      "en": "in, an, auf, unter, über, vor, hinter, neben, zwischen: dative or accusative.",
+      "ar": "in، an، auf، unter، über، vor، hinter، neben، zwischen: داتيف ولا أكوزاتيف."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Neuf prépositions, deux cas\n\n**in, an, auf, unter, über, vor, hinter, neben, zwischen**\n\n| question | sens | cas | exemple |\n|---|---|---|---|\n| **Wo?** (où ?) | position, pas de déplacement | **datif** | Das Buch liegt auf **dem** Tisch. |\n| **Wohin?** (vers où ?) | direction, mouvement vers | **accusatif** | Ich lege das Buch auf **den** Tisch. |\n\n## Les paires de verbes\n\n| Wohin? + accusatif (action) | Wo? + datif (résultat) |\n|---|---|\n| **legen** (poser à plat) | **liegen** (être posé) |\n| **stellen** (poser debout) | **stehen** (être debout) |\n| **hängen** (accrocher) | **hängen** (être accroché) |\n| **setzen** (s’asseoir) → sich setzen | **sitzen** (être assis) |\n| **gehen / fahren** in… | **sein / wohnen / arbeiten** in… |\n\n*Ich **stelle** die Flasche in **den** Kühlschrank.* → *Die Flasche **steht** im Kühlschrank.*\n\n## Contractions\n\nin + dem = **im** · an + dem = **am** · in + das = **ins** · an + das = **ans**\n\n*Ich gehe **ins** Kino. Ich bin **im** Kino.*",
+      "en": "## Nine prepositions, two cases\n\n**in, an, auf, unter, über, vor, hinter, neben, zwischen**\n\n| question | meaning | case | example |\n|---|---|---|---|\n| **Wo?** (where?) | position, no movement | **dative** | Das Buch liegt auf **dem** Tisch. |\n| **Wohin?** (where to?) | direction, movement towards | **accusative** | Ich lege das Buch auf **den** Tisch. |\n\n## Verb pairs\n\n| Wohin? + accusative (action) | Wo? + dative (result) |\n|---|---|\n| **legen** (to lay down) | **liegen** (to lie) |\n| **stellen** (to stand sth up) | **stehen** (to stand) |\n| **hängen** (to hang sth) | **hängen** (to be hanging) |\n| **sich setzen** (to sit down) | **sitzen** (to be sitting) |\n| **gehen / fahren** in… | **sein / wohnen / arbeiten** in… |\n\n*Ich **stelle** die Flasche in **den** Kühlschrank.* → *Die Flasche **steht** im Kühlschrank.*\n\n## Contractions\n\nin + dem = **im** · an + dem = **am** · in + das = **ins** · an + das = **ans**\n\n*Ich gehe **ins** Kino. Ich bin **im** Kino.*",
+      "ar": "## تسعة حروف، زوز حالات\n\n**in، an، auf، unter، über، vor، hinter، neben، zwischen**\n\n| السؤال | المعنى | الحالة | مثال |\n|---|---|---|---|\n| **Wo?** (وين؟) | بلاصة، ما فماش حركة | **داتيف** | Das Buch liegt auf **dem** Tisch. |\n| **Wohin?** (لوين؟) | اتّجاه، حركة لـ | **أكوزاتيف** | Ich lege das Buch auf **den** Tisch. |\n\n## الأفعال بالزوز\n\n| Wohin? + أكوزاتيف (فعل) | Wo? + داتيف (نتيجة) |\n|---|---|\n| **legen** (يحطّ مبسوط) | **liegen** (محطوط مبسوط) |\n| **stellen** (يحطّ واقف) | **stehen** (واقف) |\n| **hängen** (يعلّق) | **hängen** (معلّق) |\n| **sich setzen** (يقعد) | **sitzen** (قاعد) |\n| **gehen / fahren** in… | **sein / wohnen / arbeiten** in… |\n\n*Ich **stelle** die Flasche in **den** Kühlschrank.* ← *Die Flasche **steht** im Kühlschrank.*\n\n## الاختصارات\n\nin + dem = **im** · an + dem = **am** · in + das = **ins** · an + das = **ans**\n\n*Ich gehe **ins** Kino. Ich bin **im** Kino.*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Choisir datif (wo?) ou accusatif (wohin?)",
+        "en": "Choose dative (wo?) or accusative (wohin?)",
+        "ar": "تختار داتيف (wo?) ولا أكوزاتيف (wohin?)"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Utiliser legen/liegen, stellen/stehen, hängen",
+        "en": "Use legen/liegen, stellen/stehen, hängen",
+        "ar": "تستعمل legen/liegen، stellen/stehen، hängen"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Der Schlüssel liegt auf dem Tisch.",
+       "fr": "La clé est sur la table.",
+       "en": "The key is on the table.",
+       "ar": "المفتاح على الطاولة."
+      },
+      {
+       "de": "Ich lege den Schlüssel auf den Tisch.",
+       "fr": "Je pose la clé sur la table.",
+       "en": "I put the key on the table.",
+       "ar": "نحطّ المفتاح على الطاولة."
+      },
+      {
+       "de": "Das Bild hängt an der Wand.",
+       "fr": "Le tableau est accroché au mur.",
+       "en": "The picture is hanging on the wall.",
+       "ar": "التصويرة معلّقة في الحيط."
+      },
+      {
+       "de": "Wir gehen heute Abend ins Kino.",
+       "fr": "Nous allons au cinéma ce soir.",
+       "en": "We’re going to the cinema tonight.",
+       "ar": "ماشين للسينما الليلة."
+      },
+      {
+       "de": "Die Katze sitzt unter dem Stuhl.",
+       "fr": "Le chat est assis sous la chaise.",
+       "en": "The cat is sitting under the chair.",
+       "ar": "القطّوس قاعد تحت الكرسي."
+      },
+      {
+       "de": "Stell die Milch bitte in den Kühlschrank.",
+       "fr": "Mets le lait au frigo, s’il te plaît.",
+       "en": "Put the milk in the fridge, please.",
+       "ar": "حطّ الحليب في الفريجيدار يعيشك."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "legen",
+       "pos": "VERB",
+       "fr": "poser (à plat)",
+       "en": "to lay, to put",
+       "ar": "يحطّ (مبسوط)"
+      },
+      {
+       "de": "liegen",
+       "pos": "VERB",
+       "fr": "être posé, se trouver",
+       "en": "to lie",
+       "ar": "محطوط"
+      },
+      {
+       "de": "stellen",
+       "pos": "VERB",
+       "fr": "poser (debout)",
+       "en": "to stand, to put",
+       "ar": "يحطّ (واقف)"
+      },
+      {
+       "de": "stehen",
+       "pos": "VERB",
+       "fr": "être debout",
+       "en": "to stand",
+       "ar": "واقف"
+      },
+      {
+       "de": "hängen",
+       "pos": "VERB",
+       "fr": "accrocher / être accroché",
+       "en": "to hang",
+       "ar": "يعلّق / معلّق"
+      },
+      {
+       "de": "Kühlschrank",
+       "art": "der",
+       "pl": "Kühlschränke",
+       "pos": "NOUN",
+       "fr": "réfrigérateur",
+       "en": "fridge",
+       "ar": "فريجيدار"
+      },
+      {
+       "de": "Wand",
+       "art": "die",
+       "pl": "Wände",
+       "pos": "NOUN",
+       "fr": "mur",
+       "en": "wall",
+       "ar": "حيط"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das Handy liegt auf ___ Tisch.",
+        "en": "Complete: Das Handy liegt auf ___ Tisch.",
+        "ar": "كمّل: Das Handy liegt auf ___ Tisch."
+       },
+       "why": {
+        "fr": "liegen = position (wo?) → datif : dem.",
+        "en": "liegen = position (wo?) → dative: dem.",
+        "ar": "liegen = بلاصة (wo?) ← داتيف: dem."
+       },
+       "tag": "case_dative",
+       "opts": [
+        "den",
+        "dem",
+        "der"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich lege das Handy auf ___ Tisch.",
+        "en": "Complete: Ich lege das Handy auf ___ Tisch.",
+        "ar": "كمّل: Ich lege das Handy auf ___ Tisch."
+       },
+       "why": {
+        "fr": "legen = direction (wohin?) → accusatif : den.",
+        "en": "legen = direction (wohin?) → accusative: den.",
+        "ar": "legen = اتّجاه (wohin?) ← أكوزاتيف: den."
+       },
+       "tag": "case_accusative",
+       "opts": [
+        "den",
+        "dem",
+        "des"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Wir gehen heute ___ Kino. (in + das)",
+        "en": "Complete: Wir gehen heute ___ Kino. (in + das)",
+        "ar": "كمّل: Wir gehen heute ___ Kino. (in + das)"
+       },
+       "why": {
+        "fr": "in + das = ins (direction).",
+        "en": "in + das = ins (direction).",
+        "ar": "in + das = ins (اتّجاه)."
+       },
+       "tag": "preposition_choice",
+       "ans": [
+        [
+         "ins"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Das Bild ___ an der Wand.",
+        "en": "Complete: Das Bild ___ an der Wand.",
+        "ar": "كمّل: Das Bild ___ an der Wand."
+       },
+       "why": {
+        "fr": "Position d’un tableau → hängen.",
+        "en": "A picture’s position → hängen.",
+        "ar": "بلاصة تصويرة ← hängen."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "hängt",
+        "stellt",
+        "legt"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Die Flaschen ___ im Kühlschrank. (stehen)",
+        "en": "Complete: Die Flaschen ___ im Kühlschrank. (stehen)",
+        "ar": "كمّل: Die Flaschen ___ im Kühlschrank. (stehen)"
+       },
+       "why": {
+        "fr": "Position debout → stehen (+ datif im).",
+        "en": "Standing position → stehen (+ dative im).",
+        "ar": "واقفين ← stehen (+ داتيف im)."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "stehen"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich stelle die Lampe neben ___ Sofa.",
+         "en": "Complete: Ich stelle die Lampe neben ___ Sofa.",
+         "ar": "كمّل: Ich stelle die Lampe neben ___ Sofa."
+        },
+        "why": {
+         "fr": "stellen = wohin? → accusatif neutre : das.",
+         "en": "stellen = wohin? → neuter accusative: das.",
+         "ar": "stellen = wohin? ← أكوزاتيف محايد: das."
+        },
+        "tag": "case_accusative",
+        "opts": [
+         "dem",
+         "das",
+         "den"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Die Kinder spielen ___ Garten.",
+         "en": "Complete: Die Kinder spielen ___ Garten.",
+         "ar": "كمّل: Die Kinder spielen ___ Garten."
+        },
+        "why": {
+         "fr": "Position (spielen, wo?) → im = in dem.",
+         "en": "Position (spielen, wo?) → im = in dem.",
+         "ar": "بلاصة (spielen، wo?) ← im = in dem."
+        },
+        "tag": "case_dative",
+        "opts": [
+         "in den",
+         "im",
+         "ins"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Leg das Buch bitte auf ___ Regal. (das)",
+         "en": "Complete: Leg das Buch bitte auf ___ Regal. (das)",
+         "ar": "كمّل: Leg das Buch bitte auf ___ Regal. (das)"
+        },
+        "why": {
+         "fr": "legen → accusatif ; neutre : das.",
+         "en": "legen → accusative; neuter: das.",
+         "ar": "legen ← أكوزاتيف؛ محايد: das."
+        },
+        "tag": "case_accusative",
+        "ans": [
+         [
+          "das"
+         ]
+        ]
+       },
+       {
+        "t": "tf",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "« Ich bin ins Büro. » est correct.",
+         "en": "\"Ich bin ins Büro.\" is correct.",
+         "ar": "« Ich bin ins Büro. » صحيحة."
+        },
+        "why": {
+         "fr": "Position → im Büro : Ich bin im Büro. (ins = direction : Ich gehe ins Büro.)",
+         "en": "Position → im Büro: Ich bin im Büro. (ins = direction: Ich gehe ins Büro.)",
+         "ar": "بلاصة ← im Büro: Ich bin im Büro. (ins = اتّجاه: Ich gehe ins Büro.)"
+        },
+        "tag": "preposition_choice",
+        "ok": false
+       }
+      ]
+     }
+    },
+    {
+     "slug": "verbes-reflechis",
+     "title": {
+      "fr": "Les verbes pronominaux : sich freuen, sich beeilen",
+      "en": "Reflexive verbs: sich freuen, sich beeilen",
+      "ar": "الأفعال الانعكاسية: sich freuen، sich beeilen"
+     },
+     "summary": {
+      "fr": "ich freue mich, du freust dich…",
+      "en": "ich freue mich, du freust dich…",
+      "ar": "ich freue mich، du freust dich…"
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Le pronom réfléchi\n\n| | pronom |\n|---|---|\n| ich | **mich** |\n| du | **dich** |\n| er/sie/es/man | **sich** |\n| wir | **uns** |\n| ihr | **euch** |\n| sie/Sie | **sich** |\n\n*Ich wasche **mich**.* (je me lave) · *Wir treffen **uns** um acht.* (nous nous retrouvons à huit heures)\n\n## Verbes pronominaux fréquents\n\n| | |\n|---|---|\n| **sich freuen** | se réjouir |\n| **sich beeilen** | se dépêcher |\n| **sich ausruhen** | se reposer |\n| **sich anziehen** | s’habiller |\n| **sich treffen** | se retrouver |\n| **sich fühlen** | se sentir |\n| **sich anmelden** | s’inscrire |\n| **sich setzen** | s’asseoir |\n\n## Pas toujours comme en français !\n\n*sich erholen* (se reposer, récupérer) · mais *aufstehen* (se lever) n’est **pas** pronominal en allemand ! *Ich stehe um 7 Uhr auf.*\n\n## Place du pronom\n\nJuste après le verbe conjugué : *Ich **freue mich** auf das Wochenende.*\nAvec inversion, souvent après le sujet : *Morgen **treffen wir uns**.*\nAu Perfekt avec **haben** : *Ich **habe mich** beeilt.*",
+      "en": "## The reflexive pronoun\n\n| | pronoun |\n|---|---|\n| ich | **mich** |\n| du | **dich** |\n| er/sie/es/man | **sich** |\n| wir | **uns** |\n| ihr | **euch** |\n| sie/Sie | **sich** |\n\n*Ich wasche **mich**.* (I wash myself) · *Wir treffen **uns** um acht.* (we meet at eight)\n\n## Common reflexive verbs\n\n| | |\n|---|---|\n| **sich freuen** | to be happy, look forward |\n| **sich beeilen** | to hurry |\n| **sich ausruhen** | to rest |\n| **sich anziehen** | to get dressed |\n| **sich treffen** | to meet |\n| **sich fühlen** | to feel |\n| **sich anmelden** | to register |\n| **sich setzen** | to sit down |\n\n## Not always like in English!\n\n*sich beeilen* is reflexive in German but “to hurry” isn’t in English. And *aufstehen* (to get up) is **not** reflexive: *Ich stehe um 7 Uhr auf.*\n\n## Pronoun position\n\nRight after the conjugated verb: *Ich **freue mich** auf das Wochenende.*\nWith inversion, usually after the subject: *Morgen **treffen wir uns**.*\nIn the Perfekt with **haben**: *Ich **habe mich** beeilt.*",
+      "ar": "## الضمير الانعكاسي\n\n| | الضمير |\n|---|---|\n| ich | **mich** |\n| du | **dich** |\n| er/sie/es/man | **sich** |\n| wir | **uns** |\n| ihr | **euch** |\n| sie/Sie | **sich** |\n\n*Ich wasche **mich**.* (نغسل روحي) · *Wir treffen **uns** um acht.* (نتلاقاو على الثمنية)\n\n## أفعال انعكاسية تتعاود برشا\n\n| | |\n|---|---|\n| **sich freuen** | يفرح |\n| **sich beeilen** | يزرب |\n| **sich ausruhen** | يرتاح |\n| **sich anziehen** | يلبس |\n| **sich treffen** | يتلاقاو |\n| **sich fühlen** | يحسّ روحو |\n| **sich anmelden** | يسجّل روحو |\n| **sich setzen** | يقعد |\n\n## موش ديما كيف بالعربي!\n\n*aufstehen* (يقوم من الفرش) **موش** انعكاسي: *Ich stehe um 7 Uhr auf.*\n\n## بلاصة الضمير\n\nطول بعد الفعل المصرّف: *Ich **freue mich** auf das Wochenende.*\nمع القلبان، عادة بعد الفاعل: *Morgen **treffen wir uns**.*\nفي الـ Perfekt مع **haben**: *Ich **habe mich** beeilt.*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Conjuguer un verbe pronominal avec le bon pronom",
+        "en": "Conjugate a reflexive verb with the right pronoun",
+        "ar": "تصرّف فعل انعكاسي بالضمير الصحيح"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Parler de sa routine et de ses rendez-vous",
+        "en": "Talk about your routine and meetings",
+        "ar": "تحكي على روتينك ومواعيدك"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich freue mich auf die Ferien.",
+       "fr": "Je me réjouis des vacances (à venir).",
+       "en": "I’m looking forward to the holidays.",
+       "ar": "فرحان بالعطلة اللي جاية."
+      },
+      {
+       "de": "Beeil dich, der Zug fährt gleich!",
+       "fr": "Dépêche-toi, le train part tout de suite !",
+       "en": "Hurry up, the train is leaving!",
+       "ar": "زرب روحك، التران باش يمشي!"
+      },
+      {
+       "de": "Wir treffen uns um acht vor dem Kino.",
+       "fr": "On se retrouve à huit heures devant le cinéma.",
+       "en": "We’re meeting at eight in front of the cinema.",
+       "ar": "نتلاقاو على الثمنية قدّام السينما."
+      },
+      {
+       "de": "Wie fühlen Sie sich heute?",
+       "fr": "Comment vous sentez-vous aujourd’hui ?",
+       "en": "How are you feeling today?",
+       "ar": "كيفاش تحسّ روحك اليوم؟"
+      },
+      {
+       "de": "Ich habe mich für den Kurs angemeldet.",
+       "fr": "Je me suis inscrit(e) au cours.",
+       "en": "I registered for the course.",
+       "ar": "سجّلت روحي في الكور."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "sich freuen",
+       "pos": "VERB",
+       "fr": "se réjouir",
+       "en": "to be happy",
+       "ar": "يفرح"
+      },
+      {
+       "de": "sich beeilen",
+       "pos": "VERB",
+       "fr": "se dépêcher",
+       "en": "to hurry",
+       "ar": "يزرب"
+      },
+      {
+       "de": "sich ausruhen",
+       "pos": "VERB",
+       "fr": "se reposer",
+       "en": "to rest",
+       "ar": "يرتاح"
+      },
+      {
+       "de": "sich anziehen",
+       "pos": "VERB",
+       "fr": "s’habiller",
+       "en": "to get dressed",
+       "ar": "يلبس"
+      },
+      {
+       "de": "sich treffen",
+       "pos": "VERB",
+       "fr": "se retrouver",
+       "en": "to meet",
+       "ar": "يتلاقاو"
+      },
+      {
+       "de": "sich fühlen",
+       "pos": "VERB",
+       "fr": "se sentir",
+       "en": "to feel",
+       "ar": "يحسّ روحو"
+      },
+      {
+       "de": "sich anmelden",
+       "pos": "VERB",
+       "fr": "s’inscrire",
+       "en": "to register",
+       "ar": "يسجّل روحو"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich freue ___ auf das Wochenende.",
+        "en": "Complete: Ich freue ___ auf das Wochenende.",
+        "ar": "كمّل: Ich freue ___ auf das Wochenende."
+       },
+       "why": {
+        "fr": "ich → mich.",
+        "en": "ich → mich.",
+        "ar": "ich ← mich."
+       },
+       "tag": "pronoun",
+       "ans": [
+        [
+         "mich"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Beeil ___!",
+        "en": "Complete: Beeil ___!",
+        "ar": "كمّل: Beeil ___!"
+       },
+       "why": {
+        "fr": "Impératif du → dich.",
+        "en": "du imperative → dich.",
+        "ar": "أمر لـ du ← dich."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "dich",
+        "dir",
+        "sich"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Wir treffen ___ um 18 Uhr.",
+        "en": "Complete: Wir treffen ___ um 18 Uhr.",
+        "ar": "كمّل: Wir treffen ___ um 18 Uhr."
+       },
+       "why": {
+        "fr": "wir → uns.",
+        "en": "wir → uns.",
+        "ar": "wir ← uns."
+       },
+       "tag": "pronoun",
+       "ans": [
+        [
+         "uns"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Er fühlt ___ nicht gut.",
+        "en": "Complete: Er fühlt ___ nicht gut.",
+        "ar": "كمّل: Er fühlt ___ nicht gut."
+       },
+       "why": {
+        "fr": "er → sich.",
+        "en": "er → sich.",
+        "ar": "er ← sich."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "ihn",
+        "sich",
+        "ihm"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Morgen + verbe + sujet + pronom.",
+        "en": "Morgen + verb + subject + pronoun.",
+        "ar": "Morgen + فعل + فاعل + ضمير."
+       },
+       "tag": "word_order",
+       "words": [
+        "Morgen",
+        "treffen",
+        "wir",
+        "uns",
+        "im",
+        "Café"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Habt ihr ___ schon angemeldet?",
+         "en": "Complete: Habt ihr ___ schon angemeldet?",
+         "ar": "كمّل: Habt ihr ___ schon angemeldet?"
+        },
+        "why": {
+         "fr": "ihr → euch.",
+         "en": "ihr → euch.",
+         "ar": "ihr ← euch."
+        },
+        "tag": "pronoun",
+        "ans": [
+         [
+          "euch"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich habe ___ beeilt, aber der Bus war weg.",
+         "en": "Complete: Ich habe ___ beeilt, aber der Bus war weg.",
+         "ar": "كمّل: Ich habe ___ beeilt, aber der Bus war weg."
+        },
+        "why": {
+         "fr": "Perfekt : ich habe mich beeilt.",
+         "en": "Perfekt: ich habe mich beeilt.",
+         "ar": "Perfekt: ich habe mich beeilt."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "mich",
+         "mir",
+         "ich"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tf",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "« aufstehen » est un verbe pronominal en allemand (ich stehe mich auf).",
+         "en": "\"aufstehen\" is reflexive in German (ich stehe mich auf).",
+         "ar": "« aufstehen » فعل انعكاسي بالألماني (ich stehe mich auf)."
+        },
+        "why": {
+         "fr": "On dit : Ich stehe auf.",
+         "en": "You say: Ich stehe auf.",
+         "ar": "نقولو: Ich stehe auf."
+        },
+        "tag": "pronoun",
+        "ok": false
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : Je me sens bien.",
+         "en": "Translate: I feel good.",
+         "ar": "ترجم: نحسّ روحي لاباس."
+        },
+        "why": {
+         "fr": "Ich fühle mich gut.",
+         "en": "Ich fühle mich gut.",
+         "ar": "Ich fühle mich gut."
+        },
+        "tag": "pronoun",
+        "ans": [
+         "Ich fühle mich gut.",
+         "Ich fühle mich wohl."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1717 @@
+{
+ "cefr": "B1",
+ "position": 4,
+ "title": {
+  "fr": "B1 · L’autonomie",
+  "en": "B1 · Independence",
+  "ar": "B1 · الاستقلالية"
+ },
+ "description": {
+  "fr": "Raconter une histoire au passé, construire des phrases complexes (relatives, infinitives), utiliser le passif et le subjonctif II, travailler et défendre son opinion. Niveau demandé pour beaucoup d’emplois, de formations et pour la naturalisation.",
+  "en": "Tell a story in the past, build complex sentences (relative and infinitive clauses), use the passive and the Konjunktiv II, work and defend your opinion. The level required for many jobs, training programmes and for naturalisation.",
+  "ar": "تحكي حكاية في الماضي، تبني جمل معقّدة (relatives، infinitives)، تستعمل المبني للمجهول والـ Konjunktiv II، تخدم وتدافع على رأيك. المستوى اللي يطلبوه في برشا خدمات، تكوينات وللجنسية."
+ },
+ "modules": [
+  {
+   "slug": "monde-du-travail",
+   "title": {
+    "fr": "Le monde du travail",
+    "en": "The world of work",
+    "ar": "عالم الخدمة"
+   },
+   "description": {
+    "fr": "Candidature, entretien d’embauche et argumentation.",
+    "en": "Applications, job interviews and argumentation.",
+    "ar": "المطلب، مقابلة الخدمة والحجج."
+   },
+   "lessons": [
+    {
+     "slug": "candidature-et-cv",
+     "title": {
+      "fr": "La candidature : lettre de motivation et CV",
+      "en": "Applying: cover letter and CV",
+      "ar": "المطلب: رسالة التحفيز والسي في"
+     },
+     "summary": {
+      "fr": "Anschreiben et Lebenslauf à l’allemande.",
+      "en": "German-style Anschreiben and Lebenslauf.",
+      "ar": "Anschreiben و Lebenslauf على الطريقة الألمانية."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Le dossier de candidature (Bewerbungsunterlagen)\n\n1. **Anschreiben** (lettre de motivation, 1 page)\n2. **Lebenslauf** (CV, tabellarisch, souvent avec photo, daté et signé)\n3. **Zeugnisse** (diplômes, certificats de travail, certificats de langue) traduits si besoin\n\n## Structure de l’Anschreiben\n\n| partie | formule |\n|---|---|\n| objet | *Bewerbung als Pflegefachkraft – Ihre Anzeige vom 3. Mai* |\n| salutation | *Sehr geehrte Frau Becker,* (si le nom est connu) / *Sehr geehrte Damen und Herren,* |\n| accroche | *mit großem Interesse habe ich Ihre Stellenanzeige gelesen.* |\n| qui suis-je | *Ich bin ausgebildete Krankenschwester und habe drei Jahre Berufserfahrung.* |\n| pourquoi vous | *Ihr Krankenhaus interessiert mich besonders, weil…* |\n| compétences | *Zu meinen Stärken gehören Teamfähigkeit und Zuverlässigkeit.* |\n| disponibilité | *Ich kann ab dem 1. September anfangen.* |\n| conclusion | *Über eine Einladung zu einem Vorstellungsgespräch freue ich mich sehr.* |\n| formule | *Mit freundlichen Grüßen* + signature |\n\n⚠️ Après la virgule de la salutation, la phrase suivante commence par une **minuscule**.\n\n## Le Lebenslauf (CV tabellarisch)\n\n**Persönliche Daten** · **Berufserfahrung** (du plus récent au plus ancien) · **Ausbildung / Studium** · **Sprachkenntnisse** (Deutsch B1, Arabisch Muttersprache, Französisch fließend) · **EDV-Kenntnisse** (informatique) · **Interessen**.",
+      "en": "## The application file (Bewerbungsunterlagen)\n\n1. **Anschreiben** (cover letter, 1 page)\n2. **Lebenslauf** (CV, in table form, often with a photo, dated and signed)\n3. **Zeugnisse** (diplomas, employer references, language certificates), translated if needed\n\n## Structure of the Anschreiben\n\n| part | phrase |\n|---|---|\n| subject | *Bewerbung als Pflegefachkraft – Ihre Anzeige vom 3. Mai* |\n| greeting | *Sehr geehrte Frau Becker,* (if you know the name) / *Sehr geehrte Damen und Herren,* |\n| opening | *mit großem Interesse habe ich Ihre Stellenanzeige gelesen.* |\n| who I am | *Ich bin ausgebildete Krankenschwester und habe drei Jahre Berufserfahrung.* |\n| why you | *Ihr Krankenhaus interessiert mich besonders, weil…* |\n| skills | *Zu meinen Stärken gehören Teamfähigkeit und Zuverlässigkeit.* |\n| availability | *Ich kann ab dem 1. September anfangen.* |\n| closing | *Über eine Einladung zu einem Vorstellungsgespräch freue ich mich sehr.* |\n| sign-off | *Mit freundlichen Grüßen* + signature |\n\n⚠️ After the comma of the greeting, the next sentence starts with a **lowercase** letter.\n\n## The Lebenslauf (CV in table form)\n\n**Persönliche Daten** · **Berufserfahrung** (most recent first) · **Ausbildung / Studium** · **Sprachkenntnisse** (Deutsch B1, Arabisch Muttersprache, Französisch fließend) · **EDV-Kenntnisse** (IT skills) · **Interessen**.",
+      "ar": "## ملف المطلب (Bewerbungsunterlagen)\n\n1. **Anschreiben** (رسالة تحفيز، صفحة وحدة)\n2. **Lebenslauf** (سي في في جدول، ياسر مرّات بتصويرة، بتاريخ وإمضاء)\n3. **Zeugnisse** (شهايد، شهايد خدمة، شهايد لغة) مترجمين كان لازم\n\n## هيكلة الـ Anschreiben\n\n| الجزء | العبارة |\n|---|---|\n| الموضوع | *Bewerbung als Pflegefachkraft – Ihre Anzeige vom 3. Mai* |\n| التحيّة | *Sehr geehrte Frau Becker,* (كان تعرف الاسم) / *Sehr geehrte Damen und Herren,* |\n| البداية | *mit großem Interesse habe ich Ihre Stellenanzeige gelesen.* |\n| شكون أنا | *Ich bin ausgebildete Krankenschwester und habe drei Jahre Berufserfahrung.* |\n| علاش إنتوما | *Ihr Krankenhaus interessiert mich besonders, weil…* |\n| المهارات | *Zu meinen Stärken gehören Teamfähigkeit und Zuverlässigkeit.* |\n| الوقت | *Ich kann ab dem 1. September anfangen.* |\n| الخاتمة | *Über eine Einladung zu einem Vorstellungsgespräch freue ich mich sehr.* |\n| السلام | *Mit freundlichen Grüßen* + إمضاء |\n\n⚠️ بعد فاصلة التحيّة، الجملة اللي بعدها تبدا **بحرف صغير**.\n\n## الـ Lebenslauf (سي في في جدول)\n\n**Persönliche Daten** · **Berufserfahrung** (من الأجدد للأقدم) · **Ausbildung / Studium** · **Sprachkenntnisse** (Deutsch B1، Arabisch Muttersprache، Französisch fließend) · **EDV-Kenntnisse** (إعلامية) · **Interessen**."
+     },
+     "obj": [
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Rédiger une lettre de motivation structurée",
+        "en": "Write a structured cover letter",
+        "ar": "تكتب رسالة تحفيز مهيكلة"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Connaître le vocabulaire du CV et de la candidature",
+        "en": "Know CV and application vocabulary",
+        "ar": "تعرف كلمات السي في والمطلب"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre une offre d’emploi",
+        "en": "Understand a job advert",
+        "ar": "تفهم إعلان خدمة"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Hiermit bewerbe ich mich um die Stelle als Elektriker.",
+       "fr": "Par la présente, je postule au poste d’électricien.",
+       "en": "I hereby apply for the position of electrician.",
+       "ar": "بهذا نقدّم مطلبي على خدمة كهربائي."
+      },
+      {
+       "de": "Ich habe fünf Jahre Berufserfahrung im Hotelbereich.",
+       "fr": "J’ai cinq ans d’expérience professionnelle dans l’hôtellerie.",
+       "en": "I have five years of professional experience in hotels.",
+       "ar": "عندي خمسة سنين خبرة في الأوتيلات."
+      },
+      {
+       "de": "Zu meinen Stärken gehören Pünktlichkeit und Teamfähigkeit.",
+       "fr": "Parmi mes points forts : la ponctualité et l’esprit d’équipe.",
+       "en": "My strengths include punctuality and teamwork.",
+       "ar": "من نقاط قوّتي: احترام الوقت والخدمة في فريق."
+      },
+      {
+       "de": "Ich kann ab sofort anfangen.",
+       "fr": "Je peux commencer immédiatement.",
+       "en": "I can start immediately.",
+       "ar": "نجم نبدا من توا."
+      },
+      {
+       "de": "Über eine Einladung zu einem Vorstellungsgespräch würde ich mich sehr freuen.",
+       "fr": "Je serais très heureux(se) d’être invité(e) à un entretien.",
+       "en": "I would be very pleased to be invited to an interview.",
+       "ar": "نفرح برشا كان تعرضوني لمقابلة."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Bewerbung",
+       "art": "die",
+       "pl": "Bewerbungen",
+       "pos": "NOUN",
+       "fr": "candidature",
+       "en": "application",
+       "ar": "مطلب خدمة"
+      },
+      {
+       "de": "Anschreiben",
+       "art": "das",
+       "pl": "Anschreiben",
+       "pos": "NOUN",
+       "fr": "lettre de motivation",
+       "en": "cover letter",
+       "ar": "رسالة تحفيز"
+      },
+      {
+       "de": "Lebenslauf",
+       "art": "der",
+       "pl": "Lebensläufe",
+       "pos": "NOUN",
+       "fr": "CV",
+       "en": "CV",
+       "ar": "سي في"
+      },
+      {
+       "de": "Berufserfahrung",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "expérience professionnelle",
+       "en": "work experience",
+       "ar": "خبرة مهنية"
+      },
+      {
+       "de": "Stellenanzeige",
+       "art": "die",
+       "pl": "Stellenanzeigen",
+       "pos": "NOUN",
+       "fr": "offre d’emploi",
+       "en": "job advert",
+       "ar": "إعلان خدمة"
+      },
+      {
+       "de": "Stärke",
+       "art": "die",
+       "pl": "Stärken",
+       "pos": "NOUN",
+       "fr": "point fort",
+       "en": "strength",
+       "ar": "نقطة قوّة"
+      },
+      {
+       "de": "Sprachkenntnisse",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "connaissances linguistiques",
+       "en": "language skills",
+       "ar": "معرفة اللغات"
+      },
+      {
+       "de": "zuverlässig",
+       "pos": "ADJECTIVE",
+       "fr": "fiable",
+       "en": "reliable",
+       "ar": "يتعوّل عليه"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "La salutation formelle quand on ne connaît pas le nom :",
+        "en": "The formal greeting when you don’t know the name:",
+        "ar": "التحيّة الرسمية كي ما تعرفش الاسم:"
+       },
+       "why": {
+        "fr": "Formule standard des lettres formelles.",
+        "en": "Standard formal letter greeting.",
+        "ar": "التحيّة العادية في الجوابات الرسمية."
+       },
+       "tag": "register",
+       "opts": [
+        "Hallo zusammen,",
+        "Sehr geehrte Damen und Herren,",
+        "Liebe Firma,"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Hiermit bewerbe ich mich ___ die Stelle als Kellner.",
+        "en": "Complete: Hiermit bewerbe ich mich ___ die Stelle als Kellner.",
+        "ar": "كمّل: Hiermit bewerbe ich mich ___ die Stelle als Kellner."
+       },
+       "why": {
+        "fr": "sich bewerben um + accusatif.",
+        "en": "sich bewerben um + accusative.",
+        "ar": "sich bewerben um + أكوزاتيف."
+       },
+       "tag": "preposition_choice",
+       "ans": [
+        [
+         "um"
+        ]
+       ]
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Associe les rubriques du CV.",
+        "en": "Match the CV sections.",
+        "ar": "ربط أجزاء السي في."
+       },
+       "why": {
+        "fr": "Rubriques standard du Lebenslauf.",
+        "en": "Standard Lebenslauf sections.",
+        "ar": "أجزاء الـ Lebenslauf العادية."
+       },
+       "pairs": [
+        [
+         "Berufserfahrung",
+         {
+          "fr": "expérience professionnelle",
+          "en": "work experience",
+          "ar": "خبرة مهنية"
+         }
+        ],
+        [
+         "Sprachkenntnisse",
+         {
+          "fr": "langues",
+          "en": "language skills",
+          "ar": "اللغات"
+         }
+        ],
+        [
+         "Ausbildung",
+         {
+          "fr": "formation",
+          "en": "education/training",
+          "ar": "تكوين"
+         }
+        ],
+        [
+         "EDV-Kenntnisse",
+         {
+          "fr": "informatique",
+          "en": "IT skills",
+          "ar": "إعلامية"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "La formule finale d’une lettre formelle :",
+        "en": "The closing of a formal letter:",
+        "ar": "السلام في آخر جواب رسمي:"
+       },
+       "why": {
+        "fr": "Mit freundlichen Grüßen = salutations distinguées.",
+        "en": "Mit freundlichen Grüßen = yours sincerely.",
+        "ar": "Mit freundlichen Grüßen = مع فائق الاحترام."
+       },
+       "tag": "register",
+       "opts": [
+        "Tschüss",
+        "Mit freundlichen Grüßen",
+        "Bis bald"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "Annonce : « Wir suchen ab sofort eine Pflegefachkraft in Vollzeit. Erfahrung erwünscht, aber nicht Bedingung. » → L’expérience est obligatoire.",
+        "en": "Ad: \"Wir suchen ab sofort eine Pflegefachkraft in Vollzeit. Erfahrung erwünscht, aber nicht Bedingung.\" → Experience is required.",
+        "ar": "إعلان: « Wir suchen ab sofort eine Pflegefachkraft in Vollzeit. Erfahrung erwünscht, aber nicht Bedingung. » ← الخبرة إجبارية."
+       },
+       "why": {
+        "fr": "erwünscht = souhaitée, nicht Bedingung = pas obligatoire.",
+        "en": "erwünscht = desired, nicht Bedingung = not required.",
+        "ar": "erwünscht = مستحبّة، nicht Bedingung = موش شرط."
+       },
+       "ok": false
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Zu meinen ___ gehören Geduld und Zuverlässigkeit. (points forts)",
+         "en": "Complete: Zu meinen ___ gehören Geduld und Zuverlässigkeit. (points forts)",
+         "ar": "كمّل: Zu meinen ___ gehören Geduld und Zuverlässigkeit. (points forts)"
+        },
+        "why": {
+         "fr": "die Stärken = les points forts.",
+         "en": "die Stärken = strengths.",
+         "ar": "die Stärken = نقاط القوّة."
+        },
+        "tag": "vocabulary_choice",
+        "ans": [
+         [
+          "Stärken"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Après « Sehr geehrte Frau Becker, » la phrase suivante commence…",
+         "en": "After \"Sehr geehrte Frau Becker,\" the next sentence starts…",
+         "ar": "بعد « Sehr geehrte Frau Becker, » الجملة اللي بعدها تبدا…"
+        },
+        "why": {
+         "fr": "Ex. : …, mit großem Interesse habe ich…",
+         "en": "E.g.: …, mit großem Interesse habe ich…",
+         "ar": "مثال: …, mit großem Interesse habe ich…"
+        },
+        "tag": "punctuation",
+        "opts": [
+         {
+          "fr": "par une majuscule",
+          "en": "with a capital letter",
+          "ar": "بحرف كبير"
+         },
+         {
+          "fr": "par une minuscule",
+          "en": "with a lowercase letter",
+          "ar": "بحرف صغير"
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 3,
+        "q": {
+         "fr": "« Vollzeit » veut dire…",
+         "en": "\"Vollzeit\" means…",
+         "ar": "« Vollzeit » معناها…"
+        },
+        "why": {
+         "fr": "Vollzeit ≠ Teilzeit.",
+         "en": "Vollzeit ≠ Teilzeit.",
+         "ar": "Vollzeit ≠ Teilzeit."
+        },
+        "opts": [
+         {
+          "fr": "temps partiel",
+          "en": "part-time",
+          "ar": "نص وقت"
+         },
+         {
+          "fr": "temps plein",
+          "en": "full-time",
+          "ar": "وقت كامل"
+         },
+         {
+          "fr": "stage",
+          "en": "internship",
+          "ar": "تربّص"
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Écris le début d’une lettre de motivation (4 à 5 phrases) pour un poste de ton choix : objet, salutation, accroche, ton expérience, pourquoi cette entreprise.",
+         "en": "Write the beginning of a cover letter (4 to 5 sentences) for a job of your choice: subject, greeting, opening, your experience, why this company.",
+         "ar": "اكتب بداية رسالة تحفيز (4 لـ 5 جمل) لخدمة تختارها: الموضوع، التحيّة، البداية، الخبرة متاعك، علاش الشركة هاذي."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Bewerbung als Koch – Ihre Anzeige vom 10. Juni. Sehr geehrte Damen und Herren, mit großem Interesse habe ich Ihre Stellenanzeige gelesen. Ich bin ausgebildeter Koch und habe vier Jahre in einem Hotel in Hammamet gearbeitet. Ihr Restaurant interessiert mich besonders, weil Sie mit frischen und regionalen Produkten arbeiten.",
+         "en": "Example of a good answer: Bewerbung als Koch – Ihre Anzeige vom 10. Juni. Sehr geehrte Damen und Herren, mit großem Interesse habe ich Ihre Stellenanzeige gelesen. Ich bin ausgebildeter Koch und habe vier Jahre in einem Hotel in Hammamet gearbeitet. Ihr Restaurant interessiert mich besonders, weil Sie mit frischen und regionalen Produkten arbeiten.",
+         "ar": "مثال على جواب باهي: Bewerbung als Koch – Ihre Anzeige vom 10. Juni. Sehr geehrte Damen und Herren, mit großem Interesse habe ich Ihre Stellenanzeige gelesen. Ich bin ausgebildeter Koch und habe vier Jahre in einem Hotel in Hammamet gearbeitet. Ihr Restaurant interessiert mich besonders, weil Sie mit frischen und regionalen Produkten arbeiten."
+        },
+        "pts": 3,
+        "sample": "Bewerbung als Koch – Ihre Anzeige vom 10. Juni. Sehr geehrte Damen und Herren, mit großem Interesse habe ich Ihre Stellenanzeige gelesen. Ich bin ausgebildeter Koch und habe vier Jahre in einem Hotel in Hammamet gearbeitet. Ihr Restaurant interessiert mich besonders, weil Sie mit frischen und regionalen Produkten arbeiten.",
+        "rubric": "B1 lesson check, formal writing. Full credit if the text has a subject line, a formal greeting, a formal opening sentence (lowercase after the comma), information about qualifications/experience and a reason with weil (verb at the end), all in the Sie register. Partial credit if one element is missing or the register is informal. Ignore minor spelling."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "entretien-d-embauche",
+     "title": {
+      "fr": "L’entretien d’embauche",
+      "en": "The job interview",
+      "ar": "مقابلة الخدمة"
+     },
+     "summary": {
+      "fr": "Se présenter, parler de ses forces et faiblesses, poser des questions.",
+      "en": "Introducing yourself, strengths and weaknesses, asking questions.",
+      "ar": "تعرّف بروحك، تحكي على نقاط القوّة والضعف، تسأل أسئلة."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Les questions classiques\n\n| question | piste de réponse |\n|---|---|\n| *Erzählen Sie etwas über sich.* | Formation → expérience → pourquoi l’Allemagne |\n| *Warum möchten Sie bei uns arbeiten?* | *Ihr Unternehmen hat einen sehr guten Ruf…* |\n| *Was sind Ihre Stärken?* | *Ich bin belastbar, flexibel und arbeite gern im Team.* |\n| *Und Ihre Schwächen?* | *Manchmal bin ich zu perfektionistisch, aber ich arbeite daran.* |\n| *Wo sehen Sie sich in fünf Jahren?* | *Ich möchte mich weiterbilden und mehr Verantwortung übernehmen.* |\n| *Welche Gehaltsvorstellungen haben Sie?* | *Ich habe an etwa … Euro brutto im Monat gedacht.* |\n\n## Parler de son parcours (Perfekt et Präteritum)\n\n*Nach dem Abitur **habe** ich in Tunis Informatik **studiert**. Danach **war** ich zwei Jahre bei einer Bank **tätig**.*\n\n## Poser des questions à la fin (toujours !)\n\n*Wie sieht ein typischer Arbeitstag aus?* · *Gibt es Möglichkeiten zur Weiterbildung?* · *Wie geht es nach dem Gespräch weiter?*\n\n## Le vocabulaire du contrat\n\n**die Probezeit** (période d’essai) · **brutto / netto** · **Vollzeit / Teilzeit** · **der Schichtdienst** (travail posté) · **die Überstunden** (heures supplémentaires) · **der Urlaubsanspruch** (droit aux congés).",
+      "en": "## Classic questions\n\n| question | answer idea |\n|---|---|\n| *Erzählen Sie etwas über sich.* | Education → experience → why Germany |\n| *Warum möchten Sie bei uns arbeiten?* | *Ihr Unternehmen hat einen sehr guten Ruf…* |\n| *Was sind Ihre Stärken?* | *Ich bin belastbar, flexibel und arbeite gern im Team.* |\n| *Und Ihre Schwächen?* | *Manchmal bin ich zu perfektionistisch, aber ich arbeite daran.* |\n| *Wo sehen Sie sich in fünf Jahren?* | *Ich möchte mich weiterbilden und mehr Verantwortung übernehmen.* |\n| *Welche Gehaltsvorstellungen haben Sie?* | *Ich habe an etwa … Euro brutto im Monat gedacht.* |\n\n## Talking about your background (Perfekt and Präteritum)\n\n*Nach dem Abitur **habe** ich in Tunis Informatik **studiert**. Danach **war** ich zwei Jahre bei einer Bank **tätig**.*\n\n## Ask questions at the end (always!)\n\n*Wie sieht ein typischer Arbeitstag aus?* · *Gibt es Möglichkeiten zur Weiterbildung?* · *Wie geht es nach dem Gespräch weiter?*\n\n## Contract vocabulary\n\n**die Probezeit** (probation period) · **brutto / netto** (gross/net) · **Vollzeit / Teilzeit** · **der Schichtdienst** (shift work) · **die Überstunden** (overtime) · **der Urlaubsanspruch** (holiday entitlement).",
+      "ar": "## الأسئلة الكلاسيكية\n\n| السؤال | فكرة للجواب |\n|---|---|\n| *Erzählen Sie etwas über sich.* | القراية ← الخبرة ← علاش ألمانيا |\n| *Warum möchten Sie bei uns arbeiten?* | *Ihr Unternehmen hat einen sehr guten Ruf…* |\n| *Was sind Ihre Stärken?* | *Ich bin belastbar, flexibel und arbeite gern im Team.* |\n| *Und Ihre Schwächen?* | *Manchmal bin ich zu perfektionistisch, aber ich arbeite daran.* |\n| *Wo sehen Sie sich in fünf Jahren?* | *Ich möchte mich weiterbilden und mehr Verantwortung übernehmen.* |\n| *Welche Gehaltsvorstellungen haben Sie?* | *Ich habe an etwa … Euro brutto im Monat gedacht.* |\n\n## تحكي على مسيرتك (Perfekt و Präteritum)\n\n*Nach dem Abitur **habe** ich in Tunis Informatik **studiert**. Danach **war** ich zwei Jahre bei einer Bank **tätig**.*\n\n## اسأل أسئلة في الآخر (ديما!)\n\n*Wie sieht ein typischer Arbeitstag aus?* · *Gibt es Möglichkeiten zur Weiterbildung?* · *Wie geht es nach dem Gespräch weiter?*\n\n## كلمات العقد\n\n**die Probezeit** (فترة التجربة) · **brutto / netto** (الخام/الصافي) · **Vollzeit / Teilzeit** · **der Schichtdienst** (خدمة بالنوبة) · **die Überstunden** (ساعات زايدة) · **der Urlaubsanspruch** (الحق في الكونجي)."
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Répondre aux questions classiques d’un entretien",
+        "en": "Answer classic interview questions",
+        "ar": "تجاوب على الأسئلة الكلاسيكية متاع المقابلة"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre le vocabulaire du contrat de travail",
+        "en": "Understand employment contract vocabulary",
+        "ar": "تفهم كلمات عقد الخدمة"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Poser des questions pertinentes au recruteur",
+        "en": "Ask the recruiter relevant questions",
+        "ar": "تسأل أسئلة في بلاصتها للمشغّل"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich arbeite gern im Team und bin sehr belastbar.",
+       "fr": "J’aime travailler en équipe et je résiste bien au stress.",
+       "en": "I enjoy teamwork and cope well with pressure.",
+       "ar": "نحب نخدم في فريق ونتحمّل الضغط."
+      },
+      {
+       "de": "In fünf Jahren möchte ich eine Leitungsposition übernehmen.",
+       "fr": "Dans cinq ans, j’aimerais occuper un poste de responsable.",
+       "en": "In five years I’d like to take on a management role.",
+       "ar": "بعد خمسة سنين نحب ناخذ مسؤولية."
+      },
+      {
+       "de": "Wie lange dauert die Probezeit?",
+       "fr": "Combien de temps dure la période d’essai ?",
+       "en": "How long is the probation period?",
+       "ar": "قدّاش تدوم فترة التجربة؟"
+      },
+      {
+       "de": "Gibt es Möglichkeiten zur Weiterbildung?",
+       "fr": "Y a-t-il des possibilités de formation continue ?",
+       "en": "Are there opportunities for further training?",
+       "ar": "فمّا إمكانيات تكوين؟"
+      },
+      {
+       "de": "Ich habe an 3000 Euro brutto gedacht.",
+       "fr": "J’avais pensé à 3000 euros brut.",
+       "en": "I was thinking of 3,000 euros gross.",
+       "ar": "خمّمت في 3000 أورو خام."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Vorstellungsgespräch",
+       "art": "das",
+       "pl": "Vorstellungsgespräche",
+       "pos": "NOUN",
+       "fr": "entretien d’embauche",
+       "en": "job interview",
+       "ar": "مقابلة خدمة"
+      },
+      {
+       "de": "belastbar",
+       "pos": "ADJECTIVE",
+       "fr": "résistant au stress",
+       "en": "resilient",
+       "ar": "يتحمّل الضغط"
+      },
+      {
+       "de": "Schwäche",
+       "art": "die",
+       "pl": "Schwächen",
+       "pos": "NOUN",
+       "fr": "faiblesse",
+       "en": "weakness",
+       "ar": "نقطة ضعف"
+      },
+      {
+       "de": "Probezeit",
+       "art": "die",
+       "pl": "Probezeiten",
+       "pos": "NOUN",
+       "fr": "période d’essai",
+       "en": "probation period",
+       "ar": "فترة التجربة"
+      },
+      {
+       "de": "Gehalt",
+       "art": "das",
+       "pl": "Gehälter",
+       "pos": "NOUN",
+       "fr": "salaire",
+       "en": "salary",
+       "ar": "شهريّة"
+      },
+      {
+       "de": "Weiterbildung",
+       "art": "die",
+       "pl": "Weiterbildungen",
+       "pos": "NOUN",
+       "fr": "formation continue",
+       "en": "further training",
+       "ar": "تكوين مستمر"
+      },
+      {
+       "de": "Überstunde",
+       "art": "die",
+       "pl": "Überstunden",
+       "pos": "NOUN",
+       "fr": "heure supplémentaire",
+       "en": "overtime hour",
+       "ar": "ساعة زايدة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "« Was sind Ihre Stärken? » — La meilleure réponse :",
+        "en": "\"Was sind Ihre Stärken?\" — The best answer:",
+        "ar": "« Was sind Ihre Stärken? » — أحسن جواب:"
+       },
+       "why": {
+        "fr": "Qualités concrètes et utiles au poste.",
+        "en": "Concrete qualities useful for the job.",
+        "ar": "صفات واضحة ومفيدة للخدمة."
+       },
+       "opts": [
+        "Ich bin zuverlässig und arbeite gern im Team.",
+        "Ich habe keine.",
+        "Ich will viel Geld."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Associe.",
+        "en": "Match.",
+        "ar": "ربط."
+       },
+       "why": {
+        "fr": "Vocabulaire du contrat.",
+        "en": "Contract vocabulary.",
+        "ar": "كلمات العقد."
+       },
+       "pairs": [
+        [
+         "Probezeit",
+         {
+          "fr": "période d’essai",
+          "en": "probation",
+          "ar": "فترة التجربة"
+         }
+        ],
+        [
+         "brutto",
+         {
+          "fr": "brut",
+          "en": "gross",
+          "ar": "خام"
+         }
+        ],
+        [
+         "Überstunden",
+         {
+          "fr": "heures sup.",
+          "en": "overtime",
+          "ar": "ساعات زايدة"
+         }
+        ],
+        [
+         "Teilzeit",
+         {
+          "fr": "temps partiel",
+          "en": "part-time",
+          "ar": "نص وقت"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Nach dem Studium ___ ich zwei Jahre in einer Bank gearbeitet. (haben)",
+        "en": "Complete: Nach dem Studium ___ ich zwei Jahre in einer Bank gearbeitet. (haben)",
+        "ar": "كمّل: Nach dem Studium ___ ich zwei Jahre in einer Bank gearbeitet. (haben)"
+       },
+       "why": {
+        "fr": "Perfekt : habe … gearbeitet.",
+        "en": "Perfekt: habe … gearbeitet.",
+        "ar": "Perfekt: habe … gearbeitet."
+       },
+       "tag": "tense_perfekt",
+       "ans": [
+        [
+         "habe"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Une bonne question à poser à la fin :",
+        "en": "A good question to ask at the end:",
+        "ar": "سؤال باهي تسألو في الآخر:"
+       },
+       "why": {
+        "fr": "Montre l’intérêt pour le poste.",
+        "en": "Shows interest in the job.",
+        "ar": "يورّي اهتمامك بالخدمة."
+       },
+       "tag": "register",
+       "opts": [
+        "Wie sieht ein typischer Arbeitstag aus?",
+        "Wann habe ich Urlaub?",
+        "Muss ich wirklich arbeiten?"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "« Netto » est le salaire avant impôts.",
+        "en": "\"Netto\" is the salary before tax.",
+        "ar": "« Netto » هي الشهريّة قبل الأداءات."
+       },
+       "why": {
+        "fr": "brutto = avant impôts ; netto = après.",
+        "en": "brutto = before tax; netto = after.",
+        "ar": "brutto = قبل الأداءات؛ netto = بعد."
+       },
+       "ok": false
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wo sehen Sie sich in fünf ___?",
+         "en": "Complete: Wo sehen Sie sich in fünf ___?",
+         "ar": "كمّل: Wo sehen Sie sich in fünf ___?"
+        },
+        "why": {
+         "fr": "in + datif pluriel : in fünf Jahren.",
+         "en": "in + dative plural: in fünf Jahren.",
+         "ar": "in + داتيف جمع: in fünf Jahren."
+        },
+        "tag": "case_dative",
+        "opts": [
+         "Jahre",
+         "Jahren",
+         "Jahres"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : Gibt es Möglichkeiten zur ___? (formation continue)",
+         "en": "Complete: Gibt es Möglichkeiten zur ___? (formation continue)",
+         "ar": "كمّل: Gibt es Möglichkeiten zur ___? (formation continue)"
+        },
+        "why": {
+         "fr": "die Weiterbildung = formation continue.",
+         "en": "die Weiterbildung = further training.",
+         "ar": "die Weiterbildung = تكوين مستمر."
+        },
+        "tag": "vocabulary_choice",
+        "ans": [
+         [
+          "Weiterbildung"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Comment parler d’une faiblesse de façon positive ?",
+         "en": "How do you talk about a weakness positively?",
+         "ar": "كيفاش تحكي على نقطة ضعف بطريقة إيجابية؟"
+        },
+        "why": {
+         "fr": "Faiblesse + effort d’amélioration.",
+         "en": "Weakness + effort to improve.",
+         "ar": "نقطة ضعف + مجهود باش تتحسّن."
+        },
+        "opts": [
+         "Ich bin manchmal ungeduldig, aber ich arbeite daran.",
+         "Ich komme oft zu spät.",
+         "Ich habe keine Lust auf Arbeit."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "short",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Réponds à « Erzählen Sie etwas über sich » en 4 à 5 phrases : formation, expérience, pourquoi tu veux travailler en Allemagne.",
+         "en": "Answer \"Erzählen Sie etwas über sich\" in 4 to 5 sentences: education, experience, why you want to work in Germany.",
+         "ar": "جاوب على « Erzählen Sie etwas über sich » في 4 لـ 5 جمل: القراية، الخبرة، علاش تحب تخدم في ألمانيا."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Mein Name ist Karim Trabelsi, ich bin 27 Jahre alt und komme aus Monastir. Nach dem Abitur habe ich eine Ausbildung als Elektroniker gemacht. Danach habe ich drei Jahre in einer Firma für Solaranlagen gearbeitet. Ich möchte in Deutschland arbeiten, weil ich mich beruflich weiterentwickeln möchte und die Technik hier sehr modern ist.",
+         "en": "Example of a good answer: Mein Name ist Karim Trabelsi, ich bin 27 Jahre alt und komme aus Monastir. Nach dem Abitur habe ich eine Ausbildung als Elektroniker gemacht. Danach habe ich drei Jahre in einer Firma für Solaranlagen gearbeitet. Ich möchte in Deutschland arbeiten, weil ich mich beruflich weiterentwickeln möchte und die Technik hier sehr modern ist.",
+         "ar": "مثال على جواب باهي: Mein Name ist Karim Trabelsi, ich bin 27 Jahre alt und komme aus Monastir. Nach dem Abitur habe ich eine Ausbildung als Elektroniker gemacht. Danach habe ich drei Jahre in einer Firma für Solaranlagen gearbeitet. Ich möchte in Deutschland arbeiten, weil ich mich beruflich weiterentwickeln möchte und die Technik hier sehr modern ist."
+        },
+        "pts": 3,
+        "sample": "Mein Name ist Karim Trabelsi, ich bin 27 Jahre alt und komme aus Monastir. Nach dem Abitur habe ich eine Ausbildung als Elektroniker gemacht. Danach habe ich drei Jahre in einer Firma für Solaranlagen gearbeitet. Ich möchte in Deutschland arbeiten, weil ich mich beruflich weiterentwickeln möchte und die Technik hier sehr modern ist.",
+        "rubric": "B1 lesson check, speaking/writing. Full credit if the answer introduces the person, describes education and experience in a correct past tense (Perfekt/Präteritum), and gives a motivated reason with weil (verb at the end), in a formal register. Partial credit if one element is missing or frequent tense/word-order errors. Ignore spelling."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "donner-son-avis-argumenter",
+     "title": {
+      "fr": "Donner son avis et argumenter",
+      "en": "Giving your opinion and arguing",
+      "ar": "تعطي رأيك وتقدّم حجج"
+     },
+     "summary": {
+      "fr": "Meiner Meinung nach… Einerseits … andererseits… Da stimme ich zu.",
+      "en": "Meiner Meinung nach… Einerseits … andererseits… Da stimme ich zu.",
+      "ar": "Meiner Meinung nach… Einerseits … andererseits… Da stimme ich zu."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Exprimer son opinion\n\n*Ich bin der Meinung, dass…* · *Meiner Meinung nach **ist** das…* (inversion !) · *Ich finde/denke/glaube, dass…* · *Für mich ist wichtig, dass…*\n\n## Être d’accord / pas d’accord\n\n| d’accord | pas d’accord | nuancé |\n|---|---|---|\n| *Da stimme ich dir zu.* | *Da bin ich anderer Meinung.* | *Da hast du teilweise recht, aber…* |\n| *Genau! / Das sehe ich auch so.* | *Das sehe ich anders.* | *Das stimmt, aber man muss auch bedenken, dass…* |\n\n## Structurer ses arguments\n\n*Einerseits … andererseits …* (d’un côté … de l’autre)\n*Ein Vorteil ist, dass… Ein Nachteil ist, dass…*\n*Erstens… Zweitens… Außerdem… Schließlich…*\n*Zum Beispiel… / Ein Beispiel dafür ist…*\n\n## Conclure\n\n*Zusammenfassend kann man sagen, dass…* · *Alles in allem…* · *Deshalb bin ich der Meinung, dass…*\n\n## Le modèle de l’épreuve B1 (Goethe/telc)\n\nOn te demande souvent d’écrire un **commentaire sur un forum** (environ 80 mots) : donne ton avis, un avantage, un inconvénient, un exemple personnel, une conclusion.",
+      "en": "## Expressing your opinion\n\n*Ich bin der Meinung, dass…* · *Meiner Meinung nach **ist** das…* (inversion!) · *Ich finde/denke/glaube, dass…* · *Für mich ist wichtig, dass…*\n\n## Agreeing / disagreeing\n\n| agree | disagree | nuanced |\n|---|---|---|\n| *Da stimme ich dir zu.* | *Da bin ich anderer Meinung.* | *Da hast du teilweise recht, aber…* |\n| *Genau! / Das sehe ich auch so.* | *Das sehe ich anders.* | *Das stimmt, aber man muss auch bedenken, dass…* |\n\n## Structuring arguments\n\n*Einerseits … andererseits …* (on the one hand … on the other)\n*Ein Vorteil ist, dass… Ein Nachteil ist, dass…*\n*Erstens… Zweitens… Außerdem… Schließlich…*\n*Zum Beispiel… / Ein Beispiel dafür ist…*\n\n## Concluding\n\n*Zusammenfassend kann man sagen, dass…* · *Alles in allem…* · *Deshalb bin ich der Meinung, dass…*\n\n## The B1 exam task (Goethe/telc)\n\nYou’re often asked to write a **forum comment** (about 80 words): your opinion, an advantage, a disadvantage, a personal example, a conclusion.",
+      "ar": "## تعبّر على رأيك\n\n*Ich bin der Meinung, dass…* · *Meiner Meinung nach **ist** das…* (قلبان!) · *Ich finde/denke/glaube, dass…* · *Für mich ist wichtig, dass…*\n\n## متّفق / موش متّفق\n\n| متّفق | موش متّفق | بين بين |\n|---|---|---|\n| *Da stimme ich dir zu.* | *Da bin ich anderer Meinung.* | *Da hast du teilweise recht, aber…* |\n| *Genau! / Das sehe ich auch so.* | *Das sehe ich anders.* | *Das stimmt, aber man muss auch bedenken, dass…* |\n\n## تنظّم حججك\n\n*Einerseits … andererseits …* (من جهة … ومن جهة أخرى)\n*Ein Vorteil ist, dass… Ein Nachteil ist, dass…*\n*Erstens… Zweitens… Außerdem… Schließlich…*\n*Zum Beispiel… / Ein Beispiel dafür ist…*\n\n## تختم\n\n*Zusammenfassend kann man sagen, dass…* · *Alles in allem…* · *Deshalb bin ich der Meinung, dass…*\n\n## نموذج امتحان B1 (Goethe/telc)\n\nياسر مرّات يطلبو منك تكتب **تعليق في فوروم** (حوالي 80 كلمة): رأيك، إيجابية، سلبية، مثال من حياتك، وخاتمة."
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Exprimer son accord ou son désaccord de façon nuancée",
+        "en": "Agree or disagree with nuance",
+        "ar": "تعبّر على اتفاقك ولا اختلافك بطريقة مفصّلة"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Structurer une argumentation (avantages, inconvénients, conclusion)",
+        "en": "Structure an argument (pros, cons, conclusion)",
+        "ar": "تنظّم حجّة (إيجابيات، سلبيات، خاتمة)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Meiner Meinung nach ist Homeoffice sehr praktisch.",
+       "fr": "À mon avis, le télétravail est très pratique.",
+       "en": "In my opinion, working from home is very practical.",
+       "ar": "حسب رأيي، الخدمة من الدار عملية برشا."
+      },
+      {
+       "de": "Einerseits spart man Zeit, andererseits fehlt der Kontakt zu Kollegen.",
+       "fr": "D’un côté on gagne du temps, de l’autre le contact avec les collègues manque.",
+       "en": "On the one hand you save time, on the other you miss contact with colleagues.",
+       "ar": "من جهة تربح وقت، ومن جهة أخرى يخصّك الاتصال بالزملاء."
+      },
+      {
+       "de": "Da bin ich anderer Meinung.",
+       "fr": "Je ne suis pas de cet avis.",
+       "en": "I see it differently.",
+       "ar": "عندي رأي آخر."
+      },
+      {
+       "de": "Da hast du teilweise recht, aber man muss auch an die Kosten denken.",
+       "fr": "Tu as en partie raison, mais il faut aussi penser aux coûts.",
+       "en": "You’re partly right, but you also have to think about the costs.",
+       "ar": "عندك الحق شويّة، أما لازم نخمّمو زادة في المصاريف."
+      },
+      {
+       "de": "Zusammenfassend kann man sagen, dass es Vor- und Nachteile gibt.",
+       "fr": "En résumé, on peut dire qu’il y a des avantages et des inconvénients.",
+       "en": "In summary, there are advantages and disadvantages.",
+       "ar": "باختصار، فمّا إيجابيات وسلبيات."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Meinung",
+       "art": "die",
+       "pl": "Meinungen",
+       "pos": "NOUN",
+       "fr": "opinion",
+       "en": "opinion",
+       "ar": "رأي"
+      },
+      {
+       "de": "zustimmen",
+       "pos": "VERB",
+       "fr": "être d’accord",
+       "en": "to agree",
+       "ar": "يوافق"
+      },
+      {
+       "de": "Vorteil",
+       "art": "der",
+       "pl": "Vorteile",
+       "pos": "NOUN",
+       "fr": "avantage",
+       "en": "advantage",
+       "ar": "إيجابية، فايدة"
+      },
+      {
+       "de": "Nachteil",
+       "art": "der",
+       "pl": "Nachteile",
+       "pos": "NOUN",
+       "fr": "inconvénient",
+       "en": "disadvantage",
+       "ar": "سلبية"
+      },
+      {
+       "de": "einerseits … andererseits",
+       "pos": "PHRASE",
+       "fr": "d’un côté … de l’autre",
+       "en": "on the one hand … on the other",
+       "ar": "من جهة … ومن جهة أخرى"
+      },
+      {
+       "de": "außerdem",
+       "pos": "ADVERB",
+       "fr": "en outre",
+       "en": "moreover",
+       "ar": "زيادة على هذا"
+      },
+      {
+       "de": "zusammenfassend",
+       "pos": "ADVERB",
+       "fr": "en résumé",
+       "en": "in summary",
+       "ar": "باختصار"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Meiner Meinung nach ___ das eine gute Idee.",
+        "en": "Complete: Meiner Meinung nach ___ das eine gute Idee.",
+        "ar": "كمّل: Meiner Meinung nach ___ das eine gute Idee."
+       },
+       "why": {
+        "fr": "Meiner Meinung nach = 1re place → verbe ensuite.",
+        "en": "Meiner Meinung nach = 1st place → verb next.",
+        "ar": "Meiner Meinung nach = البلاصة الأولى ← الفعل بعدها."
+       },
+       "tag": "verb_position_v2",
+       "opts": [
+        "ist",
+        "das ist",
+        "sein"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Pour exprimer son désaccord poliment :",
+        "en": "To disagree politely:",
+        "ar": "باش تعبّر على اختلافك بأدب:"
+       },
+       "why": {
+        "fr": "Formule neutre et polie.",
+        "en": "Neutral, polite phrase.",
+        "ar": "عبارة محايدة ومؤدّبة."
+       },
+       "tag": "register",
+       "opts": [
+        "Das ist Quatsch!",
+        "Da bin ich anderer Meinung.",
+        "Du hast keine Ahnung."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Einerseits ist das Leben in der Stadt teuer, ___ gibt es viele Jobs.",
+        "en": "Complete: Einerseits ist das Leben in der Stadt teuer, ___ gibt es viele Jobs.",
+        "ar": "كمّل: Einerseits ist das Leben in der Stadt teuer, ___ gibt es viele Jobs."
+       },
+       "why": {
+        "fr": "einerseits … andererseits.",
+        "en": "einerseits … andererseits.",
+        "ar": "einerseits … andererseits."
+       },
+       "ans": [
+        [
+         "andererseits"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich stimme dir ___. (d’accord)",
+        "en": "Complete: Ich stimme dir ___. (d’accord)",
+        "ar": "كمّل: Ich stimme dir ___. (d’accord)"
+       },
+       "why": {
+        "fr": "zustimmen : ich stimme … zu.",
+        "en": "zustimmen: ich stimme … zu.",
+        "ar": "zustimmen: ich stimme … zu."
+       },
+       "tag": "separable_verb",
+       "ans": [
+        [
+         "zu"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ein großer ___ ist, dass man flexibel arbeiten kann.",
+        "en": "Complete: Ein großer ___ ist, dass man flexibel arbeiten kann.",
+        "ar": "كمّل: Ein großer ___ ist, dass man flexibel arbeiten kann."
+       },
+       "why": {
+        "fr": "Flexibilité = avantage.",
+        "en": "Flexibility = advantage.",
+        "ar": "المرونة = إيجابية."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "Nachteil",
+        "Vorteil",
+        "Meinung"
+       ],
+       "ok": 1
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich bin der Meinung, dass Kinder früh Sprachen lernen ___.",
+         "en": "Complete: Ich bin der Meinung, dass Kinder früh Sprachen lernen ___.",
+         "ar": "كمّل: Ich bin der Meinung, dass Kinder früh Sprachen lernen ___."
+        },
+        "why": {
+         "fr": "dass + … + verbe à la fin.",
+         "en": "dass + … + verb at the end.",
+         "ar": "dass + … + فعل في الآخر."
+        },
+        "tag": "verb_position_subordinate",
+        "opts": [
+         "sollten",
+         "sollten sie",
+         "sie sollten"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Pour conclure, on dit…",
+         "en": "To conclude you say…",
+         "ar": "باش تختم تقول…"
+        },
+        "why": {
+         "fr": "Formule de conclusion.",
+         "en": "Concluding phrase.",
+         "ar": "عبارة خاتمة."
+        },
+        "opts": [
+         "Erstens…",
+         "Zusammenfassend kann man sagen, dass…",
+         "Zum Beispiel…"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tf",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "« Da hast du teilweise recht » exprime un accord total.",
+         "en": "\"Da hast du teilweise recht\" expresses full agreement.",
+         "ar": "« Da hast du teilweise recht » تعبّر على اتفاق كامل."
+        },
+        "why": {
+         "fr": "teilweise = en partie → accord nuancé.",
+         "en": "teilweise = partly → nuanced agreement.",
+         "ar": "teilweise = شويّة ← اتفاق مش كامل."
+        },
+        "ok": false
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Forum : « Sollten alle Schüler eine Schuluniform tragen? » Écris un commentaire d’environ 60 à 80 mots : ton avis, un avantage, un inconvénient, une conclusion.",
+         "en": "Forum: \"Sollten alle Schüler eine Schuluniform tragen?\" Write a comment of about 60–80 words: your opinion, an advantage, a disadvantage, a conclusion.",
+         "ar": "فوروم: « Sollten alle Schüler eine Schuluniform tragen? » اكتب تعليق حوالي 60 لـ 80 كلمة: رأيك، إيجابية، سلبية، خاتمة."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Meiner Meinung nach ist eine Schuluniform eine gute Idee. Ein Vorteil ist, dass alle Schüler gleich aussehen und niemand wegen seiner Kleidung ausgelacht wird. Außerdem sparen die Eltern Geld. Andererseits können die Jugendlichen ihren eigenen Stil nicht zeigen. Zusammenfassend bin ich aber für eine Schuluniform, weil sie mehr Vorteile als Nachteile hat.",
+         "en": "Example of a good answer: Meiner Meinung nach ist eine Schuluniform eine gute Idee. Ein Vorteil ist, dass alle Schüler gleich aussehen und niemand wegen seiner Kleidung ausgelacht wird. Außerdem sparen die Eltern Geld. Andererseits können die Jugendlichen ihren eigenen Stil nicht zeigen. Zusammenfassend bin ich aber für eine Schuluniform, weil sie mehr Vorteile als Nachteile hat.",
+         "ar": "مثال على جواب باهي: Meiner Meinung nach ist eine Schuluniform eine gute Idee. Ein Vorteil ist, dass alle Schüler gleich aussehen und niemand wegen seiner Kleidung ausgelacht wird. Außerdem sparen die Eltern Geld. Andererseits können die Jugendlichen ihren eigenen Stil nicht zeigen. Zusammenfassend bin ich aber für eine Schuluniform, weil sie mehr Vorteile als Nachteile hat."
+        },
+        "pts": 3,
+        "sample": "Meiner Meinung nach ist eine Schuluniform eine gute Idee. Ein Vorteil ist, dass alle Schüler gleich aussehen und niemand wegen seiner Kleidung ausgelacht wird. Außerdem sparen die Eltern Geld. Andererseits können die Jugendlichen ihren eigenen Stil nicht zeigen. Zusammenfassend bin ich aber für eine Schuluniform, weil sie mehr Vorteile als Nachteile hat.",
+        "rubric": "B1 lesson check, writing (forum comment). Full credit if the text (about 60-80 words) states an opinion with a correct opinion phrase, gives at least one advantage and one disadvantage, uses connectors (außerdem, einerseits/andererseits, deshalb...) with correct word order and ends with a conclusion. Partial credit if the structure is incomplete or errors hinder understanding. Ignore minor spelling."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "examen-b1",
+   "title": {
+    "fr": "Examen B1",
+    "en": "B1 exam",
+    "ar": "امتحان B1"
+   },
+   "description": {
+    "fr": "L’examen final du niveau B1 et ton certificat.",
+    "en": "The B1 final exam and your certificate.",
+    "ar": "الامتحان النهائي متاع B1 والشهادة متاعك."
+   },
+   "lessons": [
+    {
+     "slug": "examen-final-b1",
+     "kind": "EXAM",
+     "title": {
+      "fr": "Examen final B1",
+      "en": "B1 final exam",
+      "ar": "الامتحان النهائي B1"
+     },
+     "summary": {
+      "fr": "25 questions sur le niveau B1 : grammaire, vocabulaire, lecture, écriture. 70 % pour réussir.",
+      "en": "25 questions on level B1: grammar, vocabulary, reading, writing. 70% to pass.",
+      "ar": "25 سؤال على مستوى B1: قواعد، كلمات، قراية، كتيبة. 70% باش تنجح."
+     },
+     "min": 45,
+     "explain": {
+      "fr": "## Comment se passe l’examen\n\n- **25 questions** couvrant tout le niveau B1 : Präteritum, Plusquamperfekt, als/wenn/nachdem, relatives, zu + infinitif, um…zu/damit, verbes à préposition, da-/wo-, lassen, passif, génitif, Konjunktiv II, connecteurs doubles, candidature, entretien et argumentation.\n- Des textes à lire et deux productions écrites (e-mail formel et avis argumenté), corrigées selon une grille.\n- Il faut **70 %** pour réussir. Tu peux le repasser après révision.\n\n## Quand tu réussis\n\nTu obtiens ton **certificat DeutschPath B1**, vérifiable en ligne, et ton niveau passe automatiquement à **B2**.\n\n⚠️ Pour un visa, une naturalisation ou un employeur, il faut un certificat **officiel** (Goethe-Zertifikat B1, telc Deutsch B1, DTZ, ÖSD). Ce niveau t’y prépare.\n\n**Viel Erfolg!**",
+      "en": "## How the exam works\n\n- **25 questions** covering all of B1: Präteritum, Plusquamperfekt, als/wenn/nachdem, relative clauses, zu + infinitive, um…zu/damit, verbs with prepositions, da-/wo-, lassen, passive, genitive, Konjunktiv II, two-part connectors, applications, interviews and argumentation.\n- Texts to read and two pieces of writing (formal email and argued opinion), marked with a rubric.\n- You need **70%** to pass. You can retake it after revising.\n\n## When you pass\n\nYou get your **DeutschPath B1 certificate**, verifiable online, and your level automatically moves up to **B2**.\n\n⚠️ For a visa, naturalisation or an employer you need an **official** certificate (Goethe-Zertifikat B1, telc Deutsch B1, DTZ, ÖSD). This level prepares you for it.\n\n**Viel Erfolg!**",
+      "ar": "## كيفاش يتعدّى الامتحان\n\n- **25 سؤال** على مستوى B1 الكل: Präteritum، Plusquamperfekt، als/wenn/nachdem، الجمل الموصولة، zu + مصدر، um…zu/damit، الأفعال بحرف جرّ، da-/wo-، lassen، المجهول، الجينيتيف، Konjunktiv II، الروابط المزدوجة، المطلب، المقابلة والحجج.\n- نصوص تقراهم وزوز كتيبات (إيميل رسمي ورأي بالحجج)، يتصلّحو حسب شبكة.\n- لازمك **70%** باش تنجح. تنجم تعاودو بعد ما تراجع.\n\n## كي تنجح\n\nتاخذ **شهادة DeutschPath B1**، تتثبّت منها على الإنترنت، والمستوى متاعك يطلع وحدو لـ **B2**.\n\n⚠️ للفيزا، الجنسية ولا الخدمة، يلزمك شهادة **رسمية** (Goethe-Zertifikat B1، telc Deutsch B1، DTZ، ÖSD). المستوى هذا يحضّرك ليها.\n\n**Viel Erfolg!**"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Maîtriser la grammaire du niveau B1",
+        "en": "Master B1 grammar",
+        "ar": "تتحكّم في قواعد مستوى B1"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre des textes courants et professionnels",
+        "en": "Understand everyday and work-related texts",
+        "ar": "تفهم نصوص يومية ومهنية"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un e-mail formel et un avis argumenté",
+        "en": "Write a formal email and an argued opinion",
+        "ar": "تكتب إيميل رسمي ورأي بالحجج"
+       }
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "title": {
+       "fr": "Examen final B1",
+       "en": "B1 final exam",
+       "ar": "الامتحان النهائي B1"
+      },
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Als ich in Berlin ankam, ___ es stark.",
+         "en": "Complete: Als ich in Berlin ankam, ___ es stark.",
+         "ar": "كمّل: Als ich in Berlin ankam, ___ es stark."
+        },
+        "why": {
+         "fr": "Récit au passé : regnete.",
+         "en": "Past narration: regnete.",
+         "ar": "حكاية في الماضي: regnete."
+        },
+        "tag": "tense_praeteritum",
+        "opts": [
+         "regnet",
+         "regnete",
+         "geregnet"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Gestern ___ ich meinen alten Lehrer in der Stadt.",
+         "en": "Complete: Gestern ___ ich meinen alten Lehrer in der Stadt.",
+         "ar": "كمّل: Gestern ___ ich meinen alten Lehrer in der Stadt."
+        },
+        "why": {
+         "fr": "treffen → traf.",
+         "en": "treffen → traf.",
+         "ar": "treffen ← traf."
+        },
+        "tag": "tense_praeteritum",
+        "opts": [
+         "traf",
+         "treffte",
+         "trifft"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Nachdem wir gegessen ___, gingen wir spazieren. (haben)",
+         "en": "Complete: Nachdem wir gegessen ___, gingen wir spazieren. (haben)",
+         "ar": "كمّل: Nachdem wir gegessen ___, gingen wir spazieren. (haben)"
+        },
+        "why": {
+         "fr": "nachdem + Plusquamperfekt : hatten gegessen.",
+         "en": "nachdem + Plusquamperfekt: hatten gegessen.",
+         "ar": "nachdem + Plusquamperfekt: hatten gegessen."
+        },
+        "tag": "tense_perfekt",
+        "ans": [
+         [
+          "hatten"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : ___ ich ein Kind war, wohnten wir in Kairouan.",
+         "en": "Complete: ___ ich ein Kind war, wohnten wir in Kairouan.",
+         "ar": "كمّل: ___ ich ein Kind war, wohnten wir in Kairouan."
+        },
+        "why": {
+         "fr": "Une période unique au passé → als.",
+         "en": "One period in the past → als.",
+         "ar": "فترة وحدة في الماضي ← als."
+        },
+        "opts": [
+         "Wenn",
+         "Als",
+         "Wann"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Das ist der Kollege, ___ ich jeden Tag helfe.",
+         "en": "Complete: Das ist der Kollege, ___ ich jeden Tag helfe.",
+         "ar": "كمّل: Das ist der Kollege, ___ ich jeden Tag helfe."
+        },
+        "why": {
+         "fr": "helfen + datif, masculin → dem.",
+         "en": "helfen + dative, masculine → dem.",
+         "ar": "helfen + داتيف، مذكّر ← dem."
+        },
+        "tag": "case_dative",
+        "opts": [
+         "den",
+         "dem",
+         "der"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Die Stadt, in ___ ich wohne, ist sehr grün. (die → datif)",
+         "en": "Complete: Die Stadt, in ___ ich wohne, ist sehr grün. (die → datif)",
+         "ar": "كمّل: Die Stadt, in ___ ich wohne, ist sehr grün. (die → datif)"
+        },
+        "why": {
+         "fr": "in + datif (wo?), féminin → der.",
+         "en": "in + dative (wo?), feminine → der.",
+         "ar": "in + داتيف (wo?)، مؤنّث ← der."
+        },
+        "tag": "case_dative",
+        "ans": [
+         [
+          "der"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich habe vergessen, dich ___.",
+         "en": "Complete: Ich habe vergessen, dich ___.",
+         "ar": "كمّل: Ich habe vergessen, dich ___."
+        },
+        "why": {
+         "fr": "Séparable : an-zu-rufen.",
+         "en": "Separable: an-zu-rufen.",
+         "ar": "يتفرّق: an-zu-rufen."
+        },
+        "tag": "separable_verb",
+        "opts": [
+         "anrufen",
+         "anzurufen",
+         "zu anrufen"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Er macht einen Kurs, ___ bessere Chancen zu haben.",
+         "en": "Complete: Er macht einen Kurs, ___ bessere Chancen zu haben.",
+         "ar": "كمّل: Er macht einen Kurs, ___ bessere Chancen zu haben."
+        },
+        "why": {
+         "fr": "Même sujet + zu → um … zu.",
+         "en": "Same subject + zu → um … zu.",
+         "ar": "نفس الفاعل + zu ← um … zu."
+        },
+        "opts": [
+         "damit",
+         "um",
+         "weil"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich interessiere mich sehr ___ Politik.",
+         "en": "Complete: Ich interessiere mich sehr ___ Politik.",
+         "ar": "كمّل: Ich interessiere mich sehr ___ Politik."
+        },
+        "why": {
+         "fr": "sich interessieren für.",
+         "en": "sich interessieren für.",
+         "ar": "sich interessieren für."
+        },
+        "tag": "preposition_choice",
+        "opts": [
+         "an",
+         "für",
+         "über"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wartest du auf das Paket? — Ja, ich warte ___.",
+         "en": "Complete: Wartest du auf das Paket? — Ja, ich warte ___.",
+         "ar": "كمّل: Wartest du auf das Paket? — Ja, ich warte ___."
+        },
+        "why": {
+         "fr": "Chose → darauf.",
+         "en": "Thing → darauf.",
+         "ar": "حاجة ← darauf."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "darauf",
+         "auf es",
+         "worauf"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich ___ meine Zeugnisse übersetzen. (lassen)",
+         "en": "Complete: Ich ___ meine Zeugnisse übersetzen. (lassen)",
+         "ar": "كمّل: Ich ___ meine Zeugnisse übersetzen. (lassen)"
+        },
+        "why": {
+         "fr": "ich lasse + infinitif.",
+         "en": "ich lasse + infinitive.",
+         "ar": "ich lasse + مصدر."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "lasse"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Das neue Krankenhaus ___ letztes Jahr eröffnet.",
+         "en": "Complete: Das neue Krankenhaus ___ letztes Jahr eröffnet.",
+         "ar": "كمّل: Das neue Krankenhaus ___ letztes Jahr eröffnet."
+        },
+        "why": {
+         "fr": "Passif Präteritum : wurde + participe.",
+         "en": "Präteritum passive: wurde + participle.",
+         "ar": "مجهول Präteritum: wurde + participe."
+        },
+        "tag": "tense_praeteritum",
+        "opts": [
+         "wurde",
+         "wird",
+         "worden"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Das Formular muss bis Freitag abgegeben ___.",
+         "en": "Complete: Das Formular muss bis Freitag abgegeben ___.",
+         "ar": "كمّل: Das Formular muss bis Freitag abgegeben ___."
+        },
+        "why": {
+         "fr": "Modal + participe + werden.",
+         "en": "Modal + participle + werden.",
+         "ar": "فعل إمكانية + participe + werden."
+        },
+        "tag": "modal_verb",
+        "ans": [
+         [
+          "werden"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : ___ des Streiks kam ich zu spät zur Arbeit.",
+         "en": "Complete: ___ des Streiks kam ich zu spät zur Arbeit.",
+         "ar": "كمّل: ___ des Streiks kam ich zu spät zur Arbeit."
+        },
+        "why": {
+         "fr": "Cause → wegen + génitif.",
+         "en": "Cause → wegen + genitive.",
+         "ar": "سبب ← wegen + جينيتيف."
+        },
+        "tag": "case_genitive",
+        "opts": [
+         "Trotz",
+         "Wegen",
+         "Während"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wenn ich mehr Zeit ___, würde ich ein Instrument lernen.",
+         "en": "Complete: Wenn ich mehr Zeit ___, würde ich ein Instrument lernen.",
+         "ar": "كمّل: Wenn ich mehr Zeit ___, würde ich ein Instrument lernen."
+        },
+        "why": {
+         "fr": "Irréel : wenn … hätte.",
+         "en": "Unreal: wenn … hätte.",
+         "ar": "غير واقعي: wenn … hätte."
+        },
+        "tag": "verb_conjugation",
+        "opts": [
+         "habe",
+         "hätte",
+         "hatte"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Du ___ mir früher Bescheid sagen sollen! (haben → Konj. II)",
+         "en": "Complete: Du ___ mir früher Bescheid sagen sollen! (haben → Konj. II)",
+         "ar": "كمّل: Du ___ mir früher Bescheid sagen sollen! (haben → Konj. II)"
+        },
+        "why": {
+         "fr": "Reproche : du hättest … sollen.",
+         "en": "Reproach: du hättest … sollen.",
+         "ar": "لوم: du hättest … sollen."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "hättest"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich habe ___ Zeit noch Geld für einen Urlaub.",
+         "en": "Complete: Ich habe ___ Zeit noch Geld für einen Urlaub.",
+         "ar": "كمّل: Ich habe ___ Zeit noch Geld für einen Urlaub."
+        },
+        "why": {
+         "fr": "weder … noch.",
+         "en": "weder … noch.",
+         "ar": "weder … noch."
+        },
+        "opts": [
+         "weder",
+         "entweder",
+         "sowohl"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "je … verbe à la fin ; desto + comparatif + verbe.",
+         "en": "je … verb at the end; desto + comparative + verb.",
+         "ar": "je … فعل في الآخر؛ desto + مقارنة + فعل."
+        },
+        "tag": "word_order",
+        "words": [
+         "Je",
+         "mehr",
+         "ich",
+         "übe",
+         ",",
+         "desto",
+         "sicherer",
+         "werde",
+         "ich"
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Annonce : « Wir bieten: unbefristeter Vertrag, 30 Tage Urlaub, Zuschuss zum Deutschlandticket. » Que propose l’entreprise ?",
+         "en": "Ad: \"Wir bieten: unbefristeter Vertrag, 30 Tage Urlaub, Zuschuss zum Deutschlandticket.\" What does the company offer?",
+         "ar": "إعلان: « Wir bieten: unbefristeter Vertrag, 30 Tage Urlaub, Zuschuss zum Deutschlandticket. » شنوّة تعرض الشركة؟"
+        },
+        "why": {
+         "fr": "unbefristet = à durée indéterminée ; Zuschuss = aide financière.",
+         "en": "unbefristet = permanent; Zuschuss = subsidy.",
+         "ar": "unbefristet = دائم؛ Zuschuss = مساعدة مالية."
+        },
+        "opts": [
+         {
+          "fr": "Un CDI, 30 jours de congé et une aide pour le ticket de transport.",
+          "en": "A permanent contract, 30 days’ holiday and a transport ticket subsidy.",
+          "ar": "عقد دائم، 30 يوم كونجي ومساعدة على تذكرة النقل."
+         },
+         {
+          "fr": "Un contrat de 30 jours.",
+          "en": "A 30-day contract.",
+          "ar": "عقد 30 يوم."
+         },
+         {
+          "fr": "Un ticket de train gratuit et un stage.",
+          "en": "A free train ticket and an internship.",
+          "ar": "تذكرة تران بلاش وتربّص."
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tf",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Texte : « Seit 2020 arbeiten viele Angestellte teilweise von zu Hause aus. Laut einer Studie sind sie dadurch zufriedener, fühlen sich aber manchmal einsam. » → Selon l’étude, le télétravail n’a que des avantages.",
+         "en": "Text: \"Seit 2020 arbeiten viele Angestellte teilweise von zu Hause aus. Laut einer Studie sind sie dadurch zufriedener, fühlen sich aber manchmal einsam.\" → According to the study, working from home only has advantages.",
+         "ar": "نص: « Seit 2020 arbeiten viele Angestellte teilweise von zu Hause aus. Laut einer Studie sind sie dadurch zufriedener, fühlen sich aber manchmal einsam. » ← حسب الدراسة، الخدمة من الدار فيها كان الإيجابيات."
+        },
+        "why": {
+         "fr": "Ils sont plus satisfaits mais parfois seuls (einsam).",
+         "en": "They’re more satisfied but sometimes lonely (einsam).",
+         "ar": "مرتاحين أكثر أما ساعات يحسّو بالوحدة (einsam)."
+        },
+        "ok": false
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Dans un entretien, « Wo sehen Sie sich in fünf Jahren? » demande…",
+         "en": "In an interview, \"Wo sehen Sie sich in fünf Jahren?\" asks…",
+         "ar": "في مقابلة، « Wo sehen Sie sich in fünf Jahren? » تسأل…"
+        },
+        "why": {
+         "fr": "Question sur l’avenir professionnel.",
+         "en": "A question about your career future.",
+         "ar": "سؤال على مستقبلك المهني."
+        },
+        "opts": [
+         {
+          "fr": "tes projets professionnels",
+          "en": "your career plans",
+          "ar": "مشاريعك المهنية"
+         },
+         {
+          "fr": "ton adresse",
+          "en": "your address",
+          "ar": "العنوان متاعك"
+         },
+         {
+          "fr": "ton âge",
+          "en": "your age",
+          "ar": "عمرك"
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Meiner Meinung nach ___ Homeoffice viele Vorteile.",
+         "en": "Complete: Meiner Meinung nach ___ Homeoffice viele Vorteile.",
+         "ar": "كمّل: Meiner Meinung nach ___ Homeoffice viele Vorteile."
+        },
+        "why": {
+         "fr": "Meiner Meinung nach + verbe en 2e position.",
+         "en": "Meiner Meinung nach + verb in 2nd position.",
+         "ar": "Meiner Meinung nach + فعل في البلاصة الثانية."
+        },
+        "tag": "verb_position_v2",
+        "opts": [
+         "hat",
+         "es hat",
+         "haben"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Formule de fin d’une lettre de motivation :",
+         "en": "Closing line of a cover letter:",
+         "ar": "آخر جملة في رسالة تحفيز:"
+        },
+        "why": {
+         "fr": "Formule standard et formelle.",
+         "en": "Standard formal phrase.",
+         "ar": "عبارة رسمية عادية."
+        },
+        "tag": "register",
+        "opts": [
+         "Über eine Einladung zu einem Vorstellungsgespräch freue ich mich.",
+         "Ruf mich mal an!",
+         "Bis morgen!"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Écris un e-mail formel (5 à 6 phrases) à une école de langue : tu veux t’inscrire à un cours B2 intensif. Demande les dates, le prix et s’il y a un test d’entrée.",
+         "en": "Write a formal email (5 to 6 sentences) to a language school: you want to register for an intensive B2 course. Ask about the dates, the price and whether there is an entrance test.",
+         "ar": "اكتب إيميل رسمي (5 لـ 6 جمل) لمدرسة لغات: تحب تسجّل في كور B2 مكثّف. اسأل على التواريخ، السوم وإذا فمّا امتحان دخول."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Sehr geehrte Damen und Herren, ich habe gerade meine B1-Prüfung bestanden und möchte mich für einen Intensivkurs B2 anmelden. Könnten Sie mir bitte mitteilen, wann der nächste Kurs beginnt und wie viel er kostet? Außerdem würde ich gern wissen, ob es einen Einstufungstest gibt. Ich wäre Ihnen dankbar, wenn Sie mir bald antworten könnten. Mit freundlichen Grüßen, Ines Gharbi",
+         "en": "Example of a good answer: Sehr geehrte Damen und Herren, ich habe gerade meine B1-Prüfung bestanden und möchte mich für einen Intensivkurs B2 anmelden. Könnten Sie mir bitte mitteilen, wann der nächste Kurs beginnt und wie viel er kostet? Außerdem würde ich gern wissen, ob es einen Einstufungstest gibt. Ich wäre Ihnen dankbar, wenn Sie mir bald antworten könnten. Mit freundlichen Grüßen, Ines Gharbi",
+         "ar": "مثال على جواب باهي: Sehr geehrte Damen und Herren, ich habe gerade meine B1-Prüfung bestanden und möchte mich für einen Intensivkurs B2 anmelden. Könnten Sie mir bitte mitteilen, wann der nächste Kurs beginnt und wie viel er kostet? Außerdem würde ich gern wissen, ob es einen Einstufungstest gibt. Ich wäre Ihnen dankbar, wenn Sie mir bald antworten könnten. Mit freundlichen Grüßen, Ines Gharbi"
+        },
+        "pts": 3,
+        "sample": "Sehr geehrte Damen und Herren, ich habe gerade meine B1-Prüfung bestanden und möchte mich für einen Intensivkurs B2 anmelden. Könnten Sie mir bitte mitteilen, wann der nächste Kurs beginnt und wie viel er kostet? Außerdem würde ich gern wissen, ob es einen Einstufungstest gibt. Ich wäre Ihnen dankbar, wenn Sie mir bald antworten könnten. Mit freundlichen Grüßen, Ines Gharbi",
+        "rubric": "B1 final exam, formal email. Full credit if the email has a formal greeting and closing, states the purpose (registration for an intensive B2 course), asks all three questions (dates, price, entrance test) using polite forms (Konjunktiv II) and indirect questions with the verb at the end (wann..., wie viel..., ob...), in the Sie register and with good coherence. Partial credit if one content point is missing or there are frequent grammar errors. Ignore minor spelling."
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Forum : « Ist es besser, in der Stadt oder auf dem Land zu leben? » Écris ton avis (environ 80 mots) avec des arguments pour et contre et une conclusion.",
+         "en": "Forum: \"Ist es besser, in der Stadt oder auf dem Land zu leben?\" Write your opinion (about 80 words) with arguments for and against and a conclusion.",
+         "ar": "فوروم: « Ist es besser, in der Stadt oder auf dem Land zu leben? » اكتب رأيك (حوالي 80 كلمة) بحجج مع وضد وخاتمة."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Meiner Meinung nach hat das Leben in der Stadt mehr Vorteile. Einerseits gibt es dort viele Arbeitsplätze, Ärzte und Schulen, und man braucht kein Auto. Andererseits ist die Miete sehr teuer und es ist oft laut. Auf dem Land ist die Luft sauberer, aber man ist weit weg von allem. Ich habe selbst in einem kleinen Dorf gewohnt und musste jeden Tag eine Stunde zur Arbeit fahren. Deshalb lebe ich lieber in der Stadt.",
+         "en": "Example of a good answer: Meiner Meinung nach hat das Leben in der Stadt mehr Vorteile. Einerseits gibt es dort viele Arbeitsplätze, Ärzte und Schulen, und man braucht kein Auto. Andererseits ist die Miete sehr teuer und es ist oft laut. Auf dem Land ist die Luft sauberer, aber man ist weit weg von allem. Ich habe selbst in einem kleinen Dorf gewohnt und musste jeden Tag eine Stunde zur Arbeit fahren. Deshalb lebe ich lieber in der Stadt.",
+         "ar": "مثال على جواب باهي: Meiner Meinung nach hat das Leben in der Stadt mehr Vorteile. Einerseits gibt es dort viele Arbeitsplätze, Ärzte und Schulen, und man braucht kein Auto. Andererseits ist die Miete sehr teuer und es ist oft laut. Auf dem Land ist die Luft sauberer, aber man ist weit weg von allem. Ich habe selbst in einem kleinen Dorf gewohnt und musste jeden Tag eine Stunde zur Arbeit fahren. Deshalb lebe ich lieber in der Stadt."
+        },
+        "pts": 3,
+        "sample": "Meiner Meinung nach hat das Leben in der Stadt mehr Vorteile. Einerseits gibt es dort viele Arbeitsplätze, Ärzte und Schulen, und man braucht kein Auto. Andererseits ist die Miete sehr teuer und es ist oft laut. Auf dem Land ist die Luft sauberer, aber man ist weit weg von allem. Ich habe selbst in einem kleinen Dorf gewohnt und musste jeden Tag eine Stunde zur Arbeit fahren. Deshalb lebe ich lieber in der Stadt.",
+        "rubric": "B1 final exam, argumentative writing. Full credit for about 80 words with a clear opinion, arguments for and against, appropriate connectors (einerseits/andererseits, außerdem, deshalb, weil...) with correct word order, a personal example or concrete detail, and a conclusion. Partial credit if the text is one-sided, too short, or errors hinder understanding. Ignore minor spelling."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

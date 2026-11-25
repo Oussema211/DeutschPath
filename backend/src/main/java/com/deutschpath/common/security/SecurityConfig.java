@@ -62,7 +62,10 @@ public class SecurityConfig {
                     .referrerPolicy(r -> r.policy(ReferrerPolicyHeaderWriter.ReferrerPolicy.NO_REFERRER)))
         .authorizeHttpRequests(
             auth ->
-                auth.requestMatchers("/actuator/health/**", "/actuator/info")
+                // Streaming responses finish on an ASYNC dispatch of a request already authorized.
+                auth.dispatcherTypeMatchers(jakarta.servlet.DispatcherType.ASYNC)
+                    .permitAll()
+                    .requestMatchers("/actuator/health/**", "/actuator/info")
                     .permitAll()
                     .requestMatchers("/api/docs/**", "/swagger-ui/**", "/v3/api-docs/**")
                     .permitAll()
@@ -71,7 +74,23 @@ public class SecurityConfig {
                         "/api/auth/register",
                         "/api/auth/login",
                         "/api/auth/refresh",
-                        "/api/auth/logout")
+                        "/api/auth/logout",
+                        "/api/auth/confirm-email",
+                        "/api/auth/resend-confirmation",
+                        "/api/auth/request-login-code",
+                        "/api/auth/login-with-code",
+                        "/api/auth/google",
+                        "/api/auth/forgot-password",
+                        "/api/auth/reset-password")
+                    .permitAll()
+                    // dev/latest-code answers 404 unless app.auth.expose-dev-codes=true (dev only).
+                    .requestMatchers(HttpMethod.GET, "/api/auth/config", "/api/auth/dev/latest-code")
+                    .permitAll()
+                    // Certificate verification is public by design (employers, schools).
+                    .requestMatchers(HttpMethod.GET, "/api/public/certificates/*")
+                    .permitAll()
+                    // Trial length and price are shown before sign-up.
+                    .requestMatchers(HttpMethod.GET, "/api/public/plan")
                     .permitAll()
                     .requestMatchers("/api/admin/**")
                     .hasAnyRole("ADMIN", "TEACHER")
@@ -142,7 +161,7 @@ public class SecurityConfig {
     CorsConfiguration cfg = new CorsConfiguration();
     cfg.setAllowedOrigins(props.cors().allowedOrigins());
     cfg.setAllowedMethods(List.of("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"));
-    cfg.setAllowedHeaders(List.of("Authorization", "Content-Type", "Accept"));
+    cfg.setAllowedHeaders(List.of("Authorization", "Content-Type", "Accept", "X-DP-Lang"));
     cfg.setAllowCredentials(true);
     cfg.setMaxAge(3600L);
     UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();

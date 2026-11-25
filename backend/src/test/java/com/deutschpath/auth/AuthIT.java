@@ -200,6 +200,61 @@ class AuthIT extends IntegrationTest {
         .andExpect(jsonPath("$.code").value("FORBIDDEN"));
   }
 
+  @Test
+  void confirmEmailWithValidCodeMarksUserVerified() throws Exception {
+    String email = TestAuth.uniqueEmail();
+    mvc.perform(
+            post("/api/auth/register")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(body(Map.of("email", email, "password", "Passwort123", "displayName", "Amira"))))
+        .andExpect(status().isCreated())
+        .andExpect(jsonPath("$.user.emailVerified").value(false));
+
+    String code =
+        jdbc.queryForObject(
+            "select code from email_verification_tokens t join users u on u.id = t.user_id where u.email = ? and t.token_type = 'EMAIL_CONFIRMATION'",
+            String.class,
+            email);
+    assertThat(code).hasSize(6);
+
+    mvc.perform(
+            post("/api/auth/confirm-email")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(body(Map.of("email", email, "code", code))))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.user.emailVerified").value(true));
+
+    Boolean verified = jdbc.queryForObject("select email_verified from users where email = ?", Boolean.class, email);
+    assertThat(verified).isTrue();
+  }
+
+  @Test
+  void passwordlessEmailLoginCodeFlow() throws Exception {
+    TestAuth.Session s = TestAuth.register(mvc, json);
+
+    mvc.perform(
+            post("/api/auth/request-login-code")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(body(Map.of("email", s.email()))))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.success").value(true));
+
+    String code =
+        jdbc.queryForObject(
+            "select code from email_verification_tokens t join users u on u.id = t.user_id where u.email = ? and t.token_type = 'LOGIN_CODE'",
+            String.class,
+            s.email());
+    assertThat(code).hasSize(6);
+
+    mvc.perform(
+            post("/api/auth/login-with-code")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(body(Map.of("email", s.email(), "code", code))))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.accessToken").isNotEmpty())
+        .andExpect(jsonPath("$.user.email").value(s.email()));
+  }
+
   private String token(UUID sub, List<String> roles, String issuer, Instant exp) {
     JwtClaimsSet claims =
         JwtClaimsSet.builder()

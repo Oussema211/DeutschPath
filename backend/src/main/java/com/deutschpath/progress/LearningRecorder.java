@@ -67,6 +67,29 @@ public class LearningRecorder {
     }
   }
 
+  /**
+   * Learning signal from work outside a lesson (AI writing/speaking feedback, generated practice):
+   * updates the skill score and adds each detected mistake to the student's repeated errors, which
+   * the revision center and the AI tutor read.
+   */
+  @Transactional
+  public void recordFreePractice(UUID userId, Skill skill, double score, java.util.Collection<String> errorTags) {
+    Instant now = Instant.now(clock);
+    StudentSkill s =
+        skills
+            .findById(new StudentSkillId(userId, skill))
+            .orElseGet(() -> skills.save(new StudentSkill(userId, skill, now)));
+    s.record(Math.max(0, Math.min(1, score)), now);
+    for (String tag : new java.util.LinkedHashSet<>(errorTags)) {
+      if (tag == null || tag.isBlank()) continue;
+      errors
+          .findByUserIdAndErrorTag(userId, tag)
+          .ifPresentOrElse(
+              e -> e.occurred(null, null, now),
+              () -> errors.save(new StudentError(userId, tag, null, null, now)));
+    }
+  }
+
   /** Stores the best assessment score on the lesson. */
   @Transactional
   public void recordAssessmentScore(UUID userId, UUID lessonId, int scorePercent) {

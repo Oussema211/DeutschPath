@@ -1,0 +1,1039 @@
+{
+ "cefr": "A2",
+ "position": 3,
+ "title": {
+  "fr": "A2 · Se débrouiller au quotidien",
+  "en": "A2 · Getting by in everyday life",
+  "ar": "A2 · تتصرّف في الحياة اليومية"
+ },
+ "description": {
+  "fr": "Raconter au passé, relier ses idées (weil, dass, wenn), décrire avec des adjectifs, comparer, parler de ses projets et être poli. Niveau souvent demandé pour une formation (Ausbildung) ou un premier emploi.",
+  "en": "Tell stories in the past, link ideas (weil, dass, wenn), describe with adjectives, compare, talk about plans and be polite. A level often required for vocational training (Ausbildung) or a first job.",
+  "ar": "تحكي على اللي فات، تربط أفكارك (weil، dass، wenn)، توصف بالصفات، تقارن، تحكي على مشاريعك وتكون مؤدّب. مستوى ياسر مرّات يطلبوه للـ Ausbildung ولا لأوّل خدمة."
+ },
+ "modules": [
+  {
+   "slug": "parler-du-passe",
+   "title": {
+    "fr": "Parler du passé",
+    "en": "Talking about the past",
+    "ar": "نحكيو على اللي فات"
+   },
+   "description": {
+    "fr": "war, hatte, konnte, le Perfekt des verbes à particule et raconter dans l’ordre.",
+    "en": "war, hatte, konnte, the Perfekt of prefix verbs and telling events in order.",
+    "ar": "war، hatte، konnte، الـ Perfekt متاع الأفعال بالبادئة والحكي بالترتيب."
+   },
+   "lessons": [
+    {
+     "slug": "praeteritum-sein-haben-modaux",
+     "title": {
+      "fr": "war, hatte, konnte : le prétérit des verbes clés",
+      "en": "war, hatte, konnte: the simple past of key verbs",
+      "ar": "war، hatte، konnte: الماضي متاع الأفعال المهمّة"
+     },
+     "summary": {
+      "fr": "Au passé, on dit « ich war » et « ich hatte » plutôt que le Perfekt.",
+      "en": "In the past, Germans say \"ich war\" and \"ich hatte\" rather than the Perfekt.",
+      "ar": "في الماضي، الألمان يقولو « ich war » و« ich hatte » عوض الـ Perfekt."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Pourquoi ce temps ?\n\nÀ l’oral, on raconte surtout au **Perfekt** (*ich habe gearbeitet*). Mais pour **sein**, **haben** et les **verbes de modalité**, on utilise presque toujours le **Präteritum** : c’est plus court et plus naturel.\n\n| | sein | haben | können | müssen | wollen |\n|---|---|---|---|---|---|\n| ich | **war** | **hatte** | **konnte** | **musste** | **wollte** |\n| du | warst | hattest | konntest | musstest | wolltest |\n| er/sie/es | **war** | **hatte** | **konnte** | **musste** | **wollte** |\n| wir | waren | hatten | konnten | mussten | wollten |\n| ihr | wart | hattet | konntet | musstet | wolltet |\n| sie/Sie | waren | hatten | konnten | mussten | wollten |\n\n## Les pièges\n\n- **ich = er/sie/es** : pas de -t à la 3e personne (*er war*, *sie konnte*).\n- Les modaux **perdent leur tréma** : können → **konnte**, müssen → **musste**, dürfen → **durfte**. Aussi : sollen → sollte, mögen → **mochte**.\n- Le verbe à l’infinitif reste **à la fin** : *Ich **konnte** gestern nicht **kommen**.*\n\n## Expressions de temps\n\n**gestern** (hier), **vorgestern** (avant-hier), **letzte Woche** (la semaine dernière), **letztes Jahr**, **vor zwei Tagen** (il y a deux jours), **früher** (avant, autrefois).",
+      "en": "## Why this tense?\n\nIn speech, Germans mostly tell stories in the **Perfekt** (*ich habe gearbeitet*). But for **sein**, **haben** and the **modal verbs** they almost always use the **Präteritum**: shorter and more natural.\n\n| | sein | haben | können | müssen | wollen |\n|---|---|---|---|---|---|\n| ich | **war** | **hatte** | **konnte** | **musste** | **wollte** |\n| du | warst | hattest | konntest | musstest | wolltest |\n| er/sie/es | **war** | **hatte** | **konnte** | **musste** | **wollte** |\n| wir | waren | hatten | konnten | mussten | wollten |\n| ihr | wart | hattet | konntet | musstet | wolltet |\n| sie/Sie | waren | hatten | konnten | mussten | wollten |\n\n## Traps\n\n- **ich = er/sie/es**: no -t in the 3rd person (*er war*, *sie konnte*).\n- Modals **lose their umlaut**: können → **konnte**, müssen → **musste**, dürfen → **durfte**. Also: sollen → sollte, mögen → **mochte**.\n- The infinitive stays **at the end**: *Ich **konnte** gestern nicht **kommen**.*\n\n## Time expressions\n\n**gestern** (yesterday), **vorgestern** (the day before yesterday), **letzte Woche** (last week), **letztes Jahr**, **vor zwei Tagen** (two days ago), **früher** (in the past, formerly).",
+      "ar": "## علاش الزمن هذا؟\n\nفي الحكي، الألمان يحكيو اللي فات بالـ **Perfekt** (*ich habe gearbeitet*). أما مع **sein** و**haben** و**أفعال الإمكانية**، ديما يستعملو الـ **Präteritum**: أقصر وأطبع.\n\n| | sein | haben | können | müssen | wollen |\n|---|---|---|---|---|---|\n| ich | **war** | **hatte** | **konnte** | **musste** | **wollte** |\n| du | warst | hattest | konntest | musstest | wolltest |\n| er/sie/es | **war** | **hatte** | **konnte** | **musste** | **wollte** |\n| wir | waren | hatten | konnten | mussten | wollten |\n| ihr | wart | hattet | konntet | musstet | wolltet |\n| sie/Sie | waren | hatten | konnten | mussten | wollten |\n\n## الفخاخ\n\n- **ich = er/sie/es**: ما فماش -t مع الشخص الثالث (*er war*، *sie konnte*).\n- أفعال الإمكانية **تطيح منها النقطتين**: können ← **konnte**، müssen ← **musste**، dürfen ← **durfte**. زادة: sollen ← sollte، mögen ← **mochte**.\n- الفعل في المصدر يقعد **في الآخر**: *Ich **konnte** gestern nicht **kommen**.*\n\n## عبارات الوقت\n\n**gestern** (البارح)، **vorgestern** (أوّل البارح)، **letzte Woche** (الجمعة اللي فاتت)، **letztes Jahr**، **vor zwei Tagen** (هاذي يومين)، **früher** (قبل، زمان)."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Conjuguer sein et haben au prétérit",
+        "en": "Conjugate sein and haben in the simple past",
+        "ar": "تصرّف sein و haben في الـ Präteritum"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Conjuguer les verbes de modalité au prétérit",
+        "en": "Conjugate modal verbs in the simple past",
+        "ar": "تصرّف أفعال الإمكانية في الـ Präteritum"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Dire ce qu’on a pu, dû ou voulu faire",
+        "en": "Say what you could, had to or wanted to do",
+        "ar": "تقول شنوّة نجمت، لزمك ولا حبّيت تعمل"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Gestern war ich müde.",
+       "fr": "Hier, j’étais fatigué(e).",
+       "en": "Yesterday I was tired.",
+       "ar": "البارح كنت عيّان."
+      },
+      {
+       "de": "Wir hatten keine Zeit.",
+       "fr": "Nous n’avions pas le temps.",
+       "en": "We had no time.",
+       "ar": "ما كانش عندنا وقت."
+      },
+      {
+       "de": "Ich konnte nicht schlafen.",
+       "fr": "Je ne pouvais pas dormir.",
+       "en": "I couldn’t sleep.",
+       "ar": "ما نجمتش نرقد."
+      },
+      {
+       "de": "Sie musste am Samstag arbeiten.",
+       "fr": "Elle a dû travailler samedi.",
+       "en": "She had to work on Saturday.",
+       "ar": "لزمها تخدم نهار السبت."
+      },
+      {
+       "de": "Früher wollte ich Arzt werden.",
+       "fr": "Avant, je voulais devenir médecin.",
+       "en": "I used to want to become a doctor.",
+       "ar": "قبل كنت نحب نولّي طبيب."
+      },
+      {
+       "de": "Wart ihr schon in Berlin?",
+       "fr": "Vous êtes déjà allés à Berlin ?",
+       "en": "Have you been to Berlin before?",
+       "ar": "مشيتو قبل لبرلين؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "gestern",
+       "pos": "ADVERB",
+       "fr": "hier",
+       "en": "yesterday",
+       "ar": "البارح"
+      },
+      {
+       "de": "früher",
+       "pos": "ADVERB",
+       "fr": "avant, autrefois",
+       "en": "in the past",
+       "ar": "قبل، زمان"
+      },
+      {
+       "de": "letzte Woche",
+       "pos": "PHRASE",
+       "fr": "la semaine dernière",
+       "en": "last week",
+       "ar": "الجمعة اللي فاتت"
+      },
+      {
+       "de": "vor zwei Tagen",
+       "pos": "PHRASE",
+       "fr": "il y a deux jours",
+       "en": "two days ago",
+       "ar": "هاذي يومين"
+      },
+      {
+       "de": "müde",
+       "pos": "ADJECTIVE",
+       "fr": "fatigué",
+       "en": "tired",
+       "ar": "عيّان"
+      },
+      {
+       "de": "Zeit",
+       "art": "die",
+       "pl": "Zeiten",
+       "pos": "NOUN",
+       "fr": "temps",
+       "en": "time",
+       "ar": "وقت"
+      },
+      {
+       "de": "Kindheit",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "enfance",
+       "en": "childhood",
+       "ar": "الصغر"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Gestern ___ ich krank. (sein)",
+        "en": "Complete: Gestern ___ ich krank. (sein)",
+        "ar": "كمّل: Gestern ___ ich krank. (sein)"
+       },
+       "why": {
+        "fr": "ich → war (pas de -t).",
+        "en": "ich → war (no -t).",
+        "ar": "ich ← war (بلاش -t)."
+       },
+       "tag": "tense_praeteritum",
+       "ans": [
+        [
+         "war"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Wir ___ letzte Woche keine Zeit. (haben)",
+        "en": "Complete: Wir ___ letzte Woche keine Zeit. (haben)",
+        "ar": "كمّل: Wir ___ letzte Woche keine Zeit. (haben)"
+       },
+       "why": {
+        "fr": "wir → hatten.",
+        "en": "wir → hatten.",
+        "ar": "wir ← hatten."
+       },
+       "tag": "tense_praeteritum",
+       "ans": [
+        [
+         "hatten"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Er ___ gestern nicht kommen.",
+        "en": "Complete: Er ___ gestern nicht kommen.",
+        "ar": "كمّل: Er ___ gestern nicht kommen."
+       },
+       "why": {
+        "fr": "können → konnte, sans tréma ; er = ich, sans -t.",
+        "en": "können → konnte, no umlaut; er = ich, no -t.",
+        "ar": "können ← konnte، بلاش نقطتين؛ er = ich، بلاش -t."
+       },
+       "tag": "modal_verb",
+       "opts": [
+        "konnte",
+        "konntet",
+        "könnte"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich ___ am Sonntag arbeiten.",
+        "en": "Complete: Ich ___ am Sonntag arbeiten.",
+        "ar": "كمّل: Ich ___ am Sonntag arbeiten."
+       },
+       "why": {
+        "fr": "Au passé : müssen → musste.",
+        "en": "In the past: müssen → musste.",
+        "ar": "في الماضي: müssen ← musste."
+       },
+       "tag": "modal_verb",
+       "opts": [
+        "muss",
+        "musste",
+        "müsste"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Modal en 2e position, infinitif à la fin.",
+        "en": "Modal in 2nd position, infinitive at the end.",
+        "ar": "فعل الإمكانية في البلاصة الثانية، والمصدر في الآخر."
+       },
+       "tag": "word_order",
+       "words": [
+        "Ich",
+        "konnte",
+        "gestern",
+        "nicht",
+        "kommen"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : ___ du gestern im Kurs? (sein)",
+         "en": "Complete: ___ du gestern im Kurs? (sein)",
+         "ar": "كمّل: ___ du gestern im Kurs? (sein)"
+        },
+        "why": {
+         "fr": "du → warst.",
+         "en": "du → warst.",
+         "ar": "du ← warst."
+        },
+        "tag": "tense_praeteritum",
+        "ans": [
+         [
+          "Warst"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Als Kind ___ ich keinen Fisch.",
+         "en": "Complete: Als Kind ___ ich keinen Fisch.",
+         "ar": "كمّل: Als Kind ___ ich keinen Fisch."
+        },
+        "why": {
+         "fr": "mögen → mochte. (möchte = je voudrais, au présent.)",
+         "en": "mögen → mochte. (möchte = I would like, present.)",
+         "ar": "mögen ← mochte. (möchte = نحب، في الحاضر.)"
+        },
+        "tag": "modal_verb",
+        "opts": [
+         "mochte",
+         "mögte",
+         "möchte"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Sie ___ früher oft in Sousse. Jetzt wohnt sie in Köln. (sein)",
+         "en": "Complete: Sie ___ früher oft in Sousse. Jetzt wohnt sie in Köln. (sein)",
+         "ar": "كمّل: Sie ___ früher oft in Sousse. Jetzt wohnt sie in Köln. (sein)"
+        },
+        "why": {
+         "fr": "sie (elle) → war.",
+         "en": "sie (she) → war.",
+         "ar": "sie (هي) ← war."
+        },
+        "tag": "tense_praeteritum",
+        "ans": [
+         [
+          "war"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Quelle phrase est correcte ?",
+         "en": "Which sentence is correct?",
+         "ar": "أنهي جملة صحيحة؟"
+        },
+        "why": {
+         "fr": "wir → mussten ; l’infinitif warten à la fin.",
+         "en": "wir → mussten; infinitive warten at the end.",
+         "ar": "wir ← mussten؛ المصدر warten في الآخر."
+        },
+        "tag": "modal_verb",
+        "opts": [
+         "Wir mussten lange warten.",
+         "Wir mussten warten lange.",
+         "Wir musstet lange warten."
+        ],
+        "ok": 0
+       }
+      ]
+     }
+    },
+    {
+     "slug": "perfekt-particules",
+     "title": {
+      "fr": "Le Perfekt des verbes à particule et en -ieren",
+      "en": "The Perfekt of prefix verbs and -ieren verbs",
+      "ar": "الـ Perfekt متاع الأفعال بالبادئة وبـ -ieren"
+     },
+     "summary": {
+      "fr": "eingekauft, besucht, studiert : où mettre (ou pas) le ge- ?",
+      "en": "eingekauft, besucht, studiert: where to put (or not) the ge-?",
+      "ar": "eingekauft، besucht، studiert: وين نحطّو الـ ge- (ولا لا)؟"
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Rappel\n\nPerfekt = **haben/sein** (2e position) + **participe** (à la fin) : *Ich **habe** Deutsch **gelernt**.*\n\n## 1. Particule séparable : ge- au milieu\n\nein|kaufen → ein**ge**kauft · auf|stehen → auf**ge**standen · an|rufen → an**ge**rufen · fern|sehen → fern**ge**sehen\n\n*Ich **habe** gestern **eingekauft**.* · *Er **ist** um 6 Uhr **aufgestanden**.*\n\n## 2. Préfixe inséparable : pas de ge-\n\nLes préfixes **be-, ver-, er-, ent-, emp-, ge-, zer-, miss-** restent collés et le participe n’a **pas de ge-** :\n\nbesuchen → **besucht** · verstehen → **verstanden** · bekommen → **bekommen** · erzählen → **erzählt** · vergessen → **vergessen**\n\n## 3. Verbes en -ieren : pas de ge-\n\nstudieren → **studiert** · telefonieren → **telefoniert** · reparieren → **repariert** · passieren → **ist passiert**\n\n## Astuce\n\nL’accent tombe sur la particule séparable (*EINkaufen*), jamais sur un préfixe inséparable (*beSUchen*). Pas d’accent sur la première syllabe → pas de ge-.",
+      "en": "## Reminder\n\nPerfekt = **haben/sein** (2nd position) + **participle** (at the end): *Ich **habe** Deutsch **gelernt**.*\n\n## 1. Separable prefix: ge- in the middle\n\nein|kaufen → ein**ge**kauft · auf|stehen → auf**ge**standen · an|rufen → an**ge**rufen · fern|sehen → fern**ge**sehen\n\n*Ich **habe** gestern **eingekauft**.* · *Er **ist** um 6 Uhr **aufgestanden**.*\n\n## 2. Inseparable prefix: no ge-\n\nThe prefixes **be-, ver-, er-, ent-, emp-, ge-, zer-, miss-** stay attached and the participle has **no ge-**:\n\nbesuchen → **besucht** · verstehen → **verstanden** · bekommen → **bekommen** · erzählen → **erzählt** · vergessen → **vergessen**\n\n## 3. -ieren verbs: no ge-\n\nstudieren → **studiert** · telefonieren → **telefoniert** · reparieren → **repariert** · passieren → **ist passiert**\n\n## Tip\n\nThe stress falls on a separable prefix (*EINkaufen*), never on an inseparable one (*beSUchen*). No stress on the first syllable → no ge-.",
+      "ar": "## نفكّرو\n\nPerfekt = **haben/sein** (البلاصة الثانية) + **participe** (في الآخر): *Ich **habe** Deutsch **gelernt**.*\n\n## 1. بادئة تتفرّق: ge- في الوسط\n\nein|kaufen ← ein**ge**kauft · auf|stehen ← auf**ge**standen · an|rufen ← an**ge**rufen · fern|sehen ← fern**ge**sehen\n\n*Ich **habe** gestern **eingekauft**.* · *Er **ist** um 6 Uhr **aufgestanden**.*\n\n## 2. بادئة ما تتفرّقش: بلاش ge-\n\nالبادئات **be-، ver-، er-، ent-، emp-، ge-، zer-، miss-** يقعدو لاصقين والـ participe **ما فيهش ge-**:\n\nbesuchen ← **besucht** · verstehen ← **verstanden** · bekommen ← **bekommen** · erzählen ← **erzählt** · vergessen ← **vergessen**\n\n## 3. الأفعال بـ -ieren: بلاش ge-\n\nstudieren ← **studiert** · telefonieren ← **telefoniert** · reparieren ← **repariert** · passieren ← **ist passiert**\n\n## حيلة\n\nالضغط يطيح على البادئة اللي تتفرّق (*EINkaufen*)، وعمرو ما يطيح على بادئة ما تتفرّقش (*beSUchen*). ما فماش ضغط على أوّل مقطع ← ما فماش ge-."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le participe des verbes séparables",
+        "en": "Form the participle of separable verbs",
+        "ar": "تكوّن الـ participe متاع الأفعال اللي تتفرّق"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le participe des verbes inséparables et en -ieren",
+        "en": "Form the participle of inseparable and -ieren verbs",
+        "ar": "تكوّن الـ participe متاع الأفعال اللي ما تتفرّقش واللي بـ -ieren"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich habe im Supermarkt eingekauft.",
+       "fr": "J’ai fait les courses au supermarché.",
+       "en": "I did the shopping at the supermarket.",
+       "ar": "قضيت من السوبرمارشي."
+      },
+      {
+       "de": "Wann bist du aufgestanden?",
+       "fr": "Quand t’es-tu levé(e) ?",
+       "en": "When did you get up?",
+       "ar": "وقتاش نضت؟"
+      },
+      {
+       "de": "Wir haben unsere Oma besucht.",
+       "fr": "Nous avons rendu visite à notre grand-mère.",
+       "en": "We visited our grandmother.",
+       "ar": "زرنا جدّتنا."
+      },
+      {
+       "de": "Ich habe die Frage nicht verstanden.",
+       "fr": "Je n’ai pas compris la question.",
+       "en": "I didn’t understand the question.",
+       "ar": "ما فهمتش السؤال."
+      },
+      {
+       "de": "Sie hat in Tunis Informatik studiert.",
+       "fr": "Elle a étudié l’informatique à Tunis.",
+       "en": "She studied computer science in Tunis.",
+       "ar": "قرات إعلامية في تونس."
+      },
+      {
+       "de": "Was ist passiert?",
+       "fr": "Qu’est-ce qui s’est passé ?",
+       "en": "What happened?",
+       "ar": "شنوّة صار؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "einkaufen",
+       "pos": "VERB",
+       "fr": "faire les courses",
+       "en": "to go shopping",
+       "ar": "يقضي",
+       "exDe": "Ich habe eingekauft."
+      },
+      {
+       "de": "anrufen",
+       "pos": "VERB",
+       "fr": "appeler (téléphone)",
+       "en": "to call",
+       "ar": "يكلّم في التليفون",
+       "exDe": "Sie hat mich angerufen."
+      },
+      {
+       "de": "besuchen",
+       "pos": "VERB",
+       "fr": "rendre visite, visiter",
+       "en": "to visit",
+       "ar": "يزور"
+      },
+      {
+       "de": "verstehen",
+       "pos": "VERB",
+       "fr": "comprendre",
+       "en": "to understand",
+       "ar": "يفهم"
+      },
+      {
+       "de": "vergessen",
+       "pos": "VERB",
+       "fr": "oublier",
+       "en": "to forget",
+       "ar": "ينسى"
+      },
+      {
+       "de": "erzählen",
+       "pos": "VERB",
+       "fr": "raconter",
+       "en": "to tell",
+       "ar": "يحكي"
+      },
+      {
+       "de": "reparieren",
+       "pos": "VERB",
+       "fr": "réparer",
+       "en": "to repair",
+       "ar": "يصلّح"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich habe gestern ___. (einkaufen)",
+        "en": "Complete: Ich habe gestern ___. (einkaufen)",
+        "ar": "كمّل: Ich habe gestern ___. (einkaufen)"
+       },
+       "why": {
+        "fr": "Séparable : ein + ge + kauft.",
+        "en": "Separable: ein + ge + kauft.",
+        "ar": "تتفرّق: ein + ge + kauft."
+       },
+       "tag": "tense_perfekt",
+       "ans": [
+        [
+         "eingekauft"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Wir haben unsere Freunde ___.",
+        "en": "Complete: Wir haben unsere Freunde ___.",
+        "ar": "كمّل: Wir haben unsere Freunde ___."
+       },
+       "why": {
+        "fr": "be- est inséparable : pas de ge- → besucht.",
+        "en": "be- is inseparable: no ge- → besucht.",
+        "ar": "be- ما تتفرّقش: بلاش ge- ← besucht."
+       },
+       "tag": "tense_perfekt",
+       "opts": [
+        "gebesucht",
+        "besucht",
+        "besuchen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Er hat das Auto ___.",
+        "en": "Complete: Er hat das Auto ___.",
+        "ar": "كمّل: Er hat das Auto ___."
+       },
+       "why": {
+        "fr": "-ieren : pas de ge- → repariert.",
+        "en": "-ieren: no ge- → repariert.",
+        "ar": "-ieren: بلاش ge- ← repariert."
+       },
+       "tag": "tense_perfekt",
+       "opts": [
+        "repariert",
+        "gerepariert",
+        "reparierte"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Hast du deine Mutter ___? (anrufen)",
+        "en": "Complete: Hast du deine Mutter ___? (anrufen)",
+        "ar": "كمّل: Hast du deine Mutter ___? (anrufen)"
+       },
+       "why": {
+        "fr": "an + ge + rufen.",
+        "en": "an + ge + rufen.",
+        "ar": "an + ge + rufen."
+       },
+       "tag": "tense_perfekt",
+       "ans": [
+        [
+         "angerufen"
+        ]
+       ]
+      },
+      {
+       "t": "match",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Associe l’infinitif et le participe.",
+        "en": "Match the infinitive and the participle.",
+        "ar": "ربط المصدر بالـ participe."
+       },
+       "why": {
+        "fr": "Séparable → ge au milieu ; ver- ou -ieren → pas de ge-.",
+        "en": "Separable → ge in the middle; ver- or -ieren → no ge-.",
+        "ar": "تتفرّق ← ge في الوسط؛ ver- ولا -ieren ← بلاش ge-."
+       },
+       "tag": "tense_perfekt",
+       "pairs": [
+        [
+         "aufstehen",
+         "aufgestanden"
+        ],
+        [
+         "verstehen",
+         "verstanden"
+        ],
+        [
+         "fernsehen",
+         "ferngesehen"
+        ],
+        [
+         "telefonieren",
+         "telefoniert"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich habe meinen Schlüssel ___. (vergessen)",
+         "en": "Complete: Ich habe meinen Schlüssel ___. (vergessen)",
+         "ar": "كمّل: Ich habe meinen Schlüssel ___. (vergessen)"
+        },
+        "why": {
+         "fr": "ver- inséparable et verbe fort : vergessen.",
+         "en": "ver- inseparable, strong verb: vergessen.",
+         "ar": "ver- ما تتفرّقش وفعل قوي: vergessen."
+        },
+        "tag": "tense_perfekt",
+        "ans": [
+         [
+          "vergessen"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wann ___ du heute aufgestanden?",
+         "en": "Complete: Wann ___ du heute aufgestanden?",
+         "ar": "كمّل: Wann ___ du heute aufgestanden?"
+        },
+        "why": {
+         "fr": "aufstehen = mouvement/changement → sein.",
+         "en": "aufstehen = movement/change → sein.",
+         "ar": "aufstehen = حركة ← sein."
+        },
+        "tag": "tense_perfekt",
+        "opts": [
+         "hast",
+         "bist",
+         "warst"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Sie hat uns eine Geschichte ___. (erzählen)",
+         "en": "Complete: Sie hat uns eine Geschichte ___. (erzählen)",
+         "ar": "كمّل: Sie hat uns eine Geschichte ___. (erzählen)"
+        },
+        "why": {
+         "fr": "er- inséparable : erzählt.",
+         "en": "er- inseparable: erzählt.",
+         "ar": "er- ما تتفرّقش: erzählt."
+        },
+        "tag": "tense_perfekt",
+        "ans": [
+         [
+          "erzählt"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Quel participe est FAUX ?",
+         "en": "Which participle is WRONG?",
+         "ar": "أنهو participe غالط؟"
+        },
+        "why": {
+         "fr": "studieren → studiert, sans ge-.",
+         "en": "studieren → studiert, without ge-.",
+         "ar": "studieren ← studiert، بلاش ge-."
+        },
+        "tag": "tense_perfekt",
+        "opts": [
+         "eingeladen",
+         "gestudiert",
+         "bekommen"
+        ],
+        "ok": 1
+       }
+      ]
+     }
+    },
+    {
+     "slug": "raconter-son-week-end",
+     "title": {
+      "fr": "Raconter son week-end",
+      "en": "Talking about your weekend",
+      "ar": "تحكي على الويكاند متاعك"
+     },
+     "summary": {
+      "fr": "Enchaîner les étapes : zuerst, dann, danach, am Ende.",
+      "en": "Link the steps: zuerst, dann, danach, am Ende.",
+      "ar": "تربط المراحل: zuerst، dann، danach، am Ende."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Les mots pour enchaîner\n\n| | |\n|---|---|\n| **zuerst** | d’abord |\n| **dann** | ensuite |\n| **danach** | après ça |\n| **später** | plus tard |\n| **am Ende / zum Schluss** | à la fin |\n\n## Attention à l’ordre des mots\n\nCes mots prennent la **1re place** : le verbe reste en **2e position**, le sujet passe **après** le verbe.\n\n*Zuerst **habe ich** gefrühstückt. Dann **bin ich** in die Stadt gefahren. Danach **habe ich** Freunde getroffen.*\n\n❌ *Dann ich bin…* → ✅ *Dann **bin ich**…*\n\n## Situer dans le temps\n\n**am Samstagmorgen** (samedi matin), **am Nachmittag**, **am Abend**, **am Wochenende**, **um 10 Uhr**.\n\n## Réagir quand on t’écoute\n\n*Wie war dein Wochenende?* — *Super! / Ganz okay. / Leider langweilig.*\n*Und was hast du gemacht?* · *Das klingt toll!* (Ça a l’air génial !)",
+      "en": "## Words to link steps\n\n| | |\n|---|---|\n| **zuerst** | first |\n| **dann** | then |\n| **danach** | after that |\n| **später** | later |\n| **am Ende / zum Schluss** | in the end |\n\n## Watch the word order\n\nThese words take **1st place**: the verb stays in **2nd position**, the subject moves **after** the verb.\n\n*Zuerst **habe ich** gefrühstückt. Dann **bin ich** in die Stadt gefahren. Danach **habe ich** Freunde getroffen.*\n\n❌ *Dann ich bin…* → ✅ *Dann **bin ich**…*\n\n## Placing things in time\n\n**am Samstagmorgen** (on Saturday morning), **am Nachmittag**, **am Abend**, **am Wochenende**, **um 10 Uhr**.\n\n## Reacting when you listen\n\n*Wie war dein Wochenende?* — *Super! / Ganz okay. / Leider langweilig.*\n*Und was hast du gemacht?* · *Das klingt toll!* (That sounds great!)",
+      "ar": "## الكلمات اللي تربط\n\n| | |\n|---|---|\n| **zuerst** | في الأوّل |\n| **dann** | من بعد |\n| **danach** | بعد هذاكة |\n| **später** | بعد شويّة |\n| **am Ende / zum Schluss** | في الآخر |\n\n## ردّ بالك من ترتيب الكلمات\n\nالكلمات هاذم ياخذو **البلاصة الأولى**: الفعل يقعد في **البلاصة الثانية**، والفاعل يتعدّى **بعد** الفعل.\n\n*Zuerst **habe ich** gefrühstückt. Dann **bin ich** in die Stadt gefahren. Danach **habe ich** Freunde getroffen.*\n\n❌ *Dann ich bin…* ← ✅ *Dann **bin ich**…*\n\n## تحدّد الوقت\n\n**am Samstagmorgen** (السبت الصباح)، **am Nachmittag**، **am Abend**، **am Wochenende**، **um 10 Uhr**.\n\n## تتفاعل كي تسمع\n\n*Wie war dein Wochenende?* — *Super! / Ganz okay. / Leider langweilig.*\n*Und was hast du gemacht?* · *Das klingt toll!* (يظهر يهبل!)"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Mettre le verbe en 2e position après zuerst, dann, danach",
+        "en": "Put the verb in 2nd position after zuerst, dann, danach",
+        "ar": "تحطّ الفعل في البلاصة الثانية بعد zuerst، dann، danach"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Raconter des activités passées dans l’ordre",
+        "en": "Tell past activities in order",
+        "ar": "تحكي حاجات عملتها بالترتيب"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un court message sur son week-end",
+        "en": "Write a short message about your weekend",
+        "ar": "تكتب ميساج قصير على الويكاند متاعك"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Zuerst habe ich lange geschlafen.",
+       "fr": "D’abord, j’ai dormi longtemps.",
+       "en": "First I slept for a long time.",
+       "ar": "في الأوّل رقدت برشا."
+      },
+      {
+       "de": "Dann bin ich joggen gegangen.",
+       "fr": "Ensuite je suis allé(e) courir.",
+       "en": "Then I went jogging.",
+       "ar": "من بعد مشيت نجري."
+      },
+      {
+       "de": "Danach haben wir zusammen gekocht.",
+       "fr": "Après, nous avons cuisiné ensemble.",
+       "en": "After that we cooked together.",
+       "ar": "بعد هذاكة طيّبنا مع بعضنا."
+      },
+      {
+       "de": "Am Abend habe ich einen Film gesehen.",
+       "fr": "Le soir, j’ai regardé un film.",
+       "en": "In the evening I watched a film.",
+       "ar": "في العشيّة تفرّجت في فيلم."
+      },
+      {
+       "de": "Wie war dein Wochenende?",
+       "fr": "Comment s’est passé ton week-end ?",
+       "en": "How was your weekend?",
+       "ar": "كيفاش كان الويكاند متاعك؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "zuerst",
+       "pos": "ADVERB",
+       "fr": "d’abord",
+       "en": "first",
+       "ar": "في الأوّل"
+      },
+      {
+       "de": "dann",
+       "pos": "ADVERB",
+       "fr": "ensuite",
+       "en": "then",
+       "ar": "من بعد"
+      },
+      {
+       "de": "danach",
+       "pos": "ADVERB",
+       "fr": "après ça",
+       "en": "after that",
+       "ar": "بعد هذاكة"
+      },
+      {
+       "de": "am Ende",
+       "pos": "PHRASE",
+       "fr": "à la fin",
+       "en": "in the end",
+       "ar": "في الآخر"
+      },
+      {
+       "de": "treffen",
+       "pos": "VERB",
+       "fr": "rencontrer, retrouver",
+       "en": "to meet",
+       "ar": "يتلاقى"
+      },
+      {
+       "de": "langweilig",
+       "pos": "ADJECTIVE",
+       "fr": "ennuyeux",
+       "en": "boring",
+       "ar": "مملّ"
+      },
+      {
+       "de": "Ausflug",
+       "art": "der",
+       "pl": "Ausflüge",
+       "pos": "NOUN",
+       "fr": "excursion, sortie",
+       "en": "trip, outing",
+       "ar": "خرجة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "dann + verbe + sujet.",
+        "en": "dann + verb + subject.",
+        "ar": "dann + فعل + فاعل."
+       },
+       "tag": "verb_position_v2",
+       "words": [
+        "Dann",
+        "bin",
+        "ich",
+        "in",
+        "die",
+        "Stadt",
+        "gefahren"
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Danach ___ Freunde getroffen.",
+        "en": "Complete: Danach ___ Freunde getroffen.",
+        "ar": "كمّل: Danach ___ Freunde getroffen."
+       },
+       "why": {
+        "fr": "Après danach : verbe puis sujet.",
+        "en": "After danach: verb, then subject.",
+        "ar": "بعد danach: الفعل ومن بعد الفاعل."
+       },
+       "tag": "verb_position_v2",
+       "opts": [
+        "ich habe",
+        "habe ich",
+        "ich hat"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "« Ensuite » se dit…",
+        "en": "\"Then\" is…",
+        "ar": "« من بعد » نقولوها…"
+       },
+       "why": {
+        "fr": "dann = ensuite.",
+        "en": "dann = then.",
+        "ar": "dann = من بعد."
+       },
+       "opts": [
+        "zuerst",
+        "dann",
+        "früher"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Am Samstag ___ wir einen Ausflug gemacht. (haben)",
+        "en": "Complete: Am Samstag ___ wir einen Ausflug gemacht. (haben)",
+        "ar": "كمّل: Am Samstag ___ wir einen Ausflug gemacht. (haben)"
+       },
+       "why": {
+        "fr": "Am Samstag (1re place) + haben + wir.",
+        "en": "Am Samstag (1st place) + haben + wir.",
+        "ar": "Am Samstag (البلاصة الأولى) + haben + wir."
+       },
+       "tag": "verb_position_v2",
+       "ans": [
+        [
+         "haben"
+        ]
+       ]
+      },
+      {
+       "t": "tf",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "« Zuerst ich habe gegessen. » est correct.",
+        "en": "\"Zuerst ich habe gegessen.\" is correct.",
+        "ar": "« Zuerst ich habe gegessen. » صحيحة."
+       },
+       "why": {
+        "fr": "Il faut : Zuerst habe ich gegessen.",
+        "en": "It must be: Zuerst habe ich gegessen.",
+        "ar": "لازم: Zuerst habe ich gegessen."
+       },
+       "tag": "verb_position_v2",
+       "ok": false
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "Am Ende + haben + wir…",
+         "en": "Am Ende + haben + wir…",
+         "ar": "Am Ende + haben + wir…"
+        },
+        "tag": "verb_position_v2",
+        "words": [
+         "Am",
+         "Ende",
+         "haben",
+         "wir",
+         "Kuchen",
+         "gegessen"
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Zuerst ___ ich ins Kino gegangen.",
+         "en": "Complete: Zuerst ___ ich ins Kino gegangen.",
+         "ar": "كمّل: Zuerst ___ ich ins Kino gegangen."
+        },
+        "why": {
+         "fr": "gehen → sein : bin … gegangen.",
+         "en": "gehen → sein: bin … gegangen.",
+         "ar": "gehen ← sein: bin … gegangen."
+        },
+        "tag": "tense_perfekt",
+        "opts": [
+         "habe",
+         "bin",
+         "war"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Wie ___ dein Wochenende? (sein, passé)",
+         "en": "Complete: Wie ___ dein Wochenende? (sein, passé)",
+         "ar": "كمّل: Wie ___ dein Wochenende? (sein, passé)"
+        },
+        "why": {
+         "fr": "Wie war…? = Comment était… ?",
+         "en": "Wie war…? = How was…?",
+         "ar": "Wie war…؟ = كيفاش كان…؟"
+        },
+        "tag": "tense_praeteritum",
+        "ans": [
+         [
+          "war"
+         ]
+        ]
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Écris 3 ou 4 phrases sur ton dernier week-end avec zuerst, dann et danach.",
+         "en": "Write 3 or 4 sentences about your last weekend using zuerst, dann and danach.",
+         "ar": "اكتب 3 ولا 4 جمل على الويكاند اللي فات بـ zuerst، dann و danach."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Am Samstag habe ich lange geschlafen. Zuerst habe ich gefrühstückt. Dann bin ich mit Freunden in die Stadt gegangen. Danach haben wir Pizza gegessen.",
+         "en": "Example of a good answer: Am Samstag habe ich lange geschlafen. Zuerst habe ich gefrühstückt. Dann bin ich mit Freunden in die Stadt gegangen. Danach haben wir Pizza gegessen.",
+         "ar": "مثال على جواب باهي: Am Samstag habe ich lange geschlafen. Zuerst habe ich gefrühstückt. Dann bin ich mit Freunden in die Stadt gegangen. Danach haben wir Pizza gegessen."
+        },
+        "pts": 3,
+        "sample": "Am Samstag habe ich lange geschlafen. Zuerst habe ich gefrühstückt. Dann bin ich mit Freunden in die Stadt gegangen. Danach haben wir Pizza gegessen.",
+        "rubric": "A2 lesson check, writing. Full credit if there are at least 3 sentences in the Perfekt about past weekend activities, using zuerst, dann and/or danach with correct verb-second inversion (Dann bin ich...). Partial credit if the Perfekt is mostly right but inversion is missing. Ignore small spelling mistakes."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

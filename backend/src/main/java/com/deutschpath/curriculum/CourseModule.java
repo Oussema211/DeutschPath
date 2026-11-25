@@ -40,6 +40,11 @@ public class CourseModule extends AuditedEntity {
   @Column(columnDefinition = "text")
   private String description;
 
+  /** {"en": {"field": "…"}, "ar": {…}}; French source text stays in the regular columns. */
+  @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.JSON)
+  @Column(nullable = false, columnDefinition = "jsonb")
+  private java.util.Map<String, java.util.Map<String, String>> translations = new java.util.HashMap<>();
+
   @Column(nullable = false)
   private Short position;
 
@@ -73,4 +78,12 @@ public class CourseModule extends AuditedEntity {
   public ContentStatus getStatus() { return status; }
   public void setStatus(ContentStatus status) { this.status = status; }
   public List<Lesson> getLessons() { return lessons; }
+
+  public java.util.Map<String, java.util.Map<String, String>> getTranslations() {
+    return translations;
+  }
+
+  public void setTranslations(java.util.Map<String, java.util.Map<String, String>> translations) {
+    this.translations = translations == null ? new java.util.HashMap<>() : translations;
+  }
 }

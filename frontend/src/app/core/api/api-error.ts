@@ -25,5 +25,10 @@ export function toApiError(err: unknown): ApiError {
       fieldErrors: body.errors ?? {},
     };
   }
+  // Errors thrown by fetch-based calls (e.g. the tutor stream): { status, code, error? }.
+  if (err && typeof err === 'object' && 'status' in err && 'code' in err) {
+    const e = err as { status: number; code: string; error?: { detail?: string } };
+    return { status: e.status, code: e.code, message: e.error?.detail ?? e.code, fieldErrors: {} };
+  }
   return { status: -1, code: 'UNKNOWN', message: String(err), fieldErrors: {} };
 }

@@ -53,7 +53,8 @@ public final class CurriculumDtos {
       LessonState state,
       Integer bestScore,
       boolean next,
-      boolean sample) {}
+      boolean sample,
+      String kind) {}
 
   public record ModuleLessons(UUID courseId, ModuleItem module, List<LessonItem> lessons) {}
 
@@ -82,5 +83,8 @@ public final class CurriculumDtos {
       List<ResourceView> resources,
       ActivitySummary activities,
       Neighbor previous,
-      Neighbor next) {}
+      Neighbor next,
+      /* True when the trial is over and no payment covers today: content is withheld. */
+      boolean subscriptionRequired,
+      String kind) {}
 }

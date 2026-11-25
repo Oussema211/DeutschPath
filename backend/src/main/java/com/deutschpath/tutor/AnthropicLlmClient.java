@@ -8,6 +8,9 @@ import com.anthropic.errors.BadRequestException;
 import com.anthropic.errors.InternalServerException;
 import com.anthropic.errors.RateLimitException;
 import com.anthropic.errors.UnauthorizedException;
+import com.anthropic.core.http.StreamResponse;
+import com.anthropic.helpers.BetaMessageAccumulator;
+import com.anthropic.models.beta.messages.BetaRawMessageStreamEvent;
 import com.anthropic.models.beta.messages.BetaCacheControlEphemeral;
 import com.anthropic.models.beta.messages.BetaContentBlock;
 import com.anthropic.models.beta.messages.BetaFallbacksParam;
@@ -69,6 +72,33 @@ public class AnthropicLlmClient implements LlmClient {
 
   @Override
   public Result complete(Request request) {
+    BetaMessage response = call(() -> client.beta().messages().create(params(request)));
+    return toResult(response);
+  }
+
+  /**
+   * True token streaming: text deltas are forwarded as they arrive; the accumulator rebuilds the
+   * final message so usage and stop reason are recorded exactly as for {@link #complete}.
+   */
+  @Override
+  public Result stream(Request request, java.util.function.Consumer<String> onText) {
+    BetaMessage message =
+        call(() -> {
+          BetaMessageAccumulator acc = BetaMessageAccumulator.create();
+          try (StreamResponse<BetaRawMessageStreamEvent> events =
+              client.beta().messages().createStreaming(params(request))) {
+            events.stream()
+                .peek(acc::accumulate)
+                .flatMap(e -> e.contentBlockDelta().stream())
+                .flatMap(d -> d.delta().text().stream())
+                .forEach(t -> onText.accept(t.text()));
+          }
+          return acc.message();
+        });
+    return toResult(message);
+  }
+
+  private MessageCreateParams params(Request request) {
     MessageCreateParams.Builder params =
         MessageCreateParams.builder()
             .model(cfg.model())
@@ -87,10 +117,13 @@ public class AnthropicLlmClient implements LlmClient {
       if (t.role() == Role.USER) params.addUserMessage(t.text());
       else params.addAssistantMessage(t.text());
     }
+    return params.build();
+  }
 
-    BetaMessage response;
+  /** Maps SDK failures onto {@link LlmException} (retryable vs not); never logs prompts or keys. */
+  private static BetaMessage call(java.util.function.Supplier<BetaMessage> request) {
     try {
-      response = client.beta().messages().create(params.build());
+      return request.get();
     } catch (RateLimitException e) {
       throw new LlmException("Provider rate limit", true, e);
     } catch (UnauthorizedException e) {
@@ -106,7 +139,9 @@ public class AnthropicLlmClient implements LlmClient {
     } catch (AnthropicIoException e) {
       throw new LlmException("Provider unreachable", true, e);
     }
+  }
 
+  private Result toResult(BetaMessage response) {
     String text =
         response.content().stream()
             .map(BetaContentBlock::text)

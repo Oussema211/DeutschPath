@@ -10,6 +10,18 @@ export interface SessionUser {
   displayName: string;
   roles: Role[];
   onboardingCompleted: boolean;
+  emailVerified: boolean;
+  /** False for Google-only accounts until a password is set. */
+  hasPassword: boolean;
+  googleLinked: boolean;
+  /** Account language (interface, lessons, AI teacher, emails). */
+  uiLocale?: 'fr' | 'ar' | 'en';
+}
+
+/** Public sign-in options served by GET /api/auth/config. */
+export interface AuthConfig {
+  googleClientId: string | null;
+  emailDelivery: boolean;
 }
 
 export interface AuthResponse {
@@ -87,6 +99,7 @@ export interface LessonItem {
   bestScore: number | null;
   next: boolean;
   sample: boolean;
+  kind?: 'LESSON' | 'EXAM';
 }
 
 export interface ModuleLessons {
@@ -116,6 +129,7 @@ export interface Example {
   german: string;
   translationFr: string | null;
   translationAr: string | null;
+  translationEn?: string | null;
   note: string | null;
 }
 
@@ -163,6 +177,9 @@ export interface LessonDetail {
   activities?: ActivitySummary;
   previous?: Neighbor;
   next?: Neighbor;
+  /** Trial over and no active payment: content withheld until the subscription is renewed. */
+  subscriptionRequired?: boolean;
+  kind?: 'LESSON' | 'EXAM';
 }
 
 export type ExerciseType =
@@ -363,6 +380,7 @@ export interface VocabCard {
   partOfSpeech: string;
   translationFr: string;
   translationAr: string | null;
+  translationEn?: string | null;
   exampleDe: string | null;
   exampleTranslation: string | null;
   audioUrl: string | null;
@@ -397,7 +415,31 @@ export interface TutorStatus {
   dailyMessageLimit: number;
   messagesUsedToday: number;
   remainingToday: number;
+  /** How replies are spoken: a server voice provider, or the browser's built-in voices. */
+  voice?: 'gemini' | 'elevenlabs' | 'openai' | 'browser';
+  /** Real-time voice calls (Gemini Live). */
+  live?: LiveStatus;
 }
+
+export interface LiveStatus {
+  available: boolean;
+  model: string;
+  dailySeconds: number;
+  secondsLeftToday: number;
+  maxSessionSeconds: number;
+}
+
+export interface LiveEnded {
+  usedSeconds: number;
+  secondsLeftToday: number;
+  savedTurns: number;
+}
+
+/** One line of the NDJSON reply stream. */
+export type TutorStreamEvent =
+  | { type: 'delta'; text: string }
+  | { type: 'done'; exchange: TutorExchange }
+  | { type: 'error'; code: string };
 
 export interface TutorConversation {
   id: string;

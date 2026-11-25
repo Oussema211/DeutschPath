@@ -34,16 +34,19 @@ public class LessonAccessService implements LessonStateProvider {
   private final ProfileService profiles;
   private final CurriculumQueryService curriculum;
   private final Clock clock;
+  private final com.deutschpath.billing.BillingService billing;
 
   public LessonAccessService(
       LessonProgressRepository progressRepo,
       ProfileService profiles,
       CurriculumQueryService curriculum,
-      Clock clock) {
+      Clock clock,
+      com.deutschpath.billing.BillingService billing) {
     this.progressRepo = progressRepo;
     this.profiles = profiles;
     this.curriculum = curriculum;
     this.clock = clock;
+    this.billing = billing;
   }
 
   @Override
@@ -113,6 +116,7 @@ public class LessonAccessService implements LessonStateProvider {
   @Transactional(readOnly = true)
   public CourseStructure requireUnlocked(UUID userId, UUID lessonId) {
     CourseStructure course = curriculum.courseOfLesson(lessonId);
+    billing.requireAccess(userId);
     if (viewFor(userId, course).stateOf(lessonId) == LessonState.LOCKED) {
       throw new ApiException(
           HttpStatus.FORBIDDEN, "LESSON_LOCKED", "Complete the previous lessons to unlock this one.");

@@ -1,0 +1,1037 @@
+{
+ "cefr": "B2",
+ "position": 5,
+ "title": {
+  "fr": "B2 · Études et vie professionnelle",
+  "en": "B2 · Study and professional life",
+  "ar": "B2 · القراية والحياة المهنية"
+ },
+ "description": {
+  "fr": "Écrire dans un style soutenu, rapporter des propos (Konjunktiv I), nuancer avec les modaux, maîtriser le passif et ses alternatives, présenter, réclamer et argumenter. Niveau souvent exigé pour la reconnaissance des diplômes (santé), les études et les postes qualifiés.",
+  "en": "Write in a formal style, report speech (Konjunktiv I), add nuance with modal verbs, master the passive and its alternatives, present, complain and argue. Often required for recognition of qualifications (healthcare), university studies and skilled jobs.",
+  "ar": "تكتب بأسلوب راقي، تنقل الكلام (Konjunktiv I)، تفصّل بأفعال الإمكانية، تتحكّم في المجهول وبدائلو، تقدّم، تشكي وتقدّم حجج. ياسر مرّات يطلبوه لمعادلة الشهايد (الصحّة)، القراية والخدمات المؤهّلة."
+ },
+ "modules": [
+  {
+   "slug": "style-ecrit",
+   "title": {
+    "fr": "Le style écrit soutenu",
+    "en": "Formal written style",
+    "ar": "الأسلوب الكتابي الراقي"
+   },
+   "description": {
+    "fr": "Nominalisation, connecteurs avancés et attributs participiaux.",
+    "en": "Nominalisation, advanced connectors and participle attributes.",
+    "ar": "التسمية، روابط متقدّمة وصفات الـ participes."
+   },
+   "lessons": [
+    {
+     "slug": "nominalisation",
+     "title": {
+      "fr": "La nominalisation : du style verbal au style nominal",
+      "en": "Nominalisation: from verbal to nominal style",
+      "ar": "التسمية: من الأسلوب الفعلي للأسلوب الاسمي"
+     },
+     "summary": {
+      "fr": "Weil es regnete → wegen des Regens. Le style des textes officiels et universitaires.",
+      "en": "Weil es regnete → wegen des Regens. The style of official and academic texts.",
+      "ar": "Weil es regnete ← wegen des Regens. أسلوب النصوص الرسمية والجامعية."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Pourquoi c’est important au B2\n\nLes textes officiels, scientifiques et journalistiques préfèrent les **noms** aux verbes. Il faut savoir **comprendre** et **transformer** les deux styles.\n\n| style verbal (oral) | style nominal (écrit) |\n|---|---|\n| *Weil es stark **regnete**, …* | ***Wegen des starken Regens** …* |\n| *Nachdem er **angekommen war**, …* | ***Nach seiner Ankunft** …* |\n| *Während wir **essen**, …* | ***Während des Essens** …* |\n| *Wenn man den Antrag **stellt**, …* | ***Bei der Antragstellung** …* |\n| *Obwohl sie **krank war**, …* | ***Trotz ihrer Krankheit** …* |\n\n## Comment on forme les noms\n\n| procédé | exemple |\n|---|---|\n| infinitif → **das** + infinitif | lesen → **das Lesen** |\n| radical (souvent masculin) | beginnen → **der Beginn**, besuchen → **der Besuch** |\n| **-ung** (toujours féminin) | entwickeln → **die Entwicklung**, prüfen → **die Prüfung** |\n| **-heit / -keit** (adjectifs, féminin) | frei → **die Freiheit**, möglich → **die Möglichkeit** |\n| **-tion** (féminin) | informieren → **die Information** |\n\n## Les compléments deviennent des génitifs ou des prépositions\n\n*Die Firma **entwickelt** ein neues Produkt.* → *die Entwicklung **eines neuen Produkts** durch die Firma*\n*Man **wartet** auf die Antwort.* → *das Warten **auf** die Antwort*\n\n⚠️ Trop de nominalisations rendent un texte lourd : à l’oral, garde le style verbal.",
+      "en": "## Why it matters at B2\n\nOfficial, scientific and news texts prefer **nouns** to verbs. You need to **understand** and **transform** both styles.\n\n| verbal style (spoken) | nominal style (written) |\n|---|---|\n| *Weil es stark **regnete**, …* | ***Wegen des starken Regens** …* |\n| *Nachdem er **angekommen war**, …* | ***Nach seiner Ankunft** …* |\n| *Während wir **essen**, …* | ***Während des Essens** …* |\n| *Wenn man den Antrag **stellt**, …* | ***Bei der Antragstellung** …* |\n| *Obwohl sie **krank war**, …* | ***Trotz ihrer Krankheit** …* |\n\n## How nouns are formed\n\n| process | example |\n|---|---|\n| infinitive → **das** + infinitive | lesen → **das Lesen** |\n| stem (often masculine) | beginnen → **der Beginn**, besuchen → **der Besuch** |\n| **-ung** (always feminine) | entwickeln → **die Entwicklung**, prüfen → **die Prüfung** |\n| **-heit / -keit** (adjectives, feminine) | frei → **die Freiheit**, möglich → **die Möglichkeit** |\n| **-tion** (feminine) | informieren → **die Information** |\n\n## Complements become genitives or prepositions\n\n*Die Firma **entwickelt** ein neues Produkt.* → *die Entwicklung **eines neuen Produkts** durch die Firma*\n*Man **wartet** auf die Antwort.* → *das Warten **auf** die Antwort*\n\n⚠️ Too many nominalisations make a text heavy: when speaking, keep the verbal style.",
+      "ar": "## علاش مهمّة في B2\n\nالنصوص الرسمية، العلمية والصحفية يفضّلو **الأسماء** على الأفعال. لازم تعرف **تفهم** و**تحوّل** الأسلوبين.\n\n| أسلوب فعلي (حكي) | أسلوب اسمي (كتيبة) |\n|---|---|\n| *Weil es stark **regnete**, …* | ***Wegen des starken Regens** …* |\n| *Nachdem er **angekommen war**, …* | ***Nach seiner Ankunft** …* |\n| *Während wir **essen**, …* | ***Während des Essens** …* |\n| *Wenn man den Antrag **stellt**, …* | ***Bei der Antragstellung** …* |\n| *Obwohl sie **krank war**, …* | ***Trotz ihrer Krankheit** …* |\n\n## كيفاش نكوّنو الأسماء\n\n| الطريقة | مثال |\n|---|---|\n| مصدر ← **das** + مصدر | lesen ← **das Lesen** |\n| الجذر (عادة مذكّر) | beginnen ← **der Beginn**، besuchen ← **der Besuch** |\n| **-ung** (ديما مؤنّث) | entwickeln ← **die Entwicklung**، prüfen ← **die Prüfung** |\n| **-heit / -keit** (صفات، مؤنّث) | frei ← **die Freiheit**، möglich ← **die Möglichkeit** |\n| **-tion** (مؤنّث) | informieren ← **die Information** |\n\n## المكمّلات يوليو جينيتيف ولا حروف جرّ\n\n*Die Firma **entwickelt** ein neues Produkt.* ← *die Entwicklung **eines neuen Produkts** durch die Firma*\n*Man **wartet** auf die Antwort.* ← *das Warten **auf** die Antwort*\n\n⚠️ برشا تسمية تثقّل النص: في الحكي، اقعد بالأسلوب الفعلي."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Transformer une subordonnée en groupe nominal (et inversement)",
+        "en": "Turn a subordinate clause into a noun phrase (and back)",
+        "ar": "تحوّل جملة تابعة لمجموعة اسمية (والعكس)"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Former des noms avec -ung, -heit/-keit, -tion",
+        "en": "Form nouns with -ung, -heit/-keit, -tion",
+        "ar": "تكوّن أسماء بـ -ung، -heit/-keit، -tion"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre des phrases au style nominal",
+        "en": "Understand sentences in nominal style",
+        "ar": "تفهم جمل بالأسلوب الاسمي"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Nach Abschluss des Studiums begann sie zu arbeiten.",
+       "fr": "Après la fin de ses études, elle a commencé à travailler.",
+       "en": "After finishing her studies, she started work.",
+       "ar": "بعد ما كمّلت القراية، بدات تخدم."
+      },
+      {
+       "de": "Wegen der hohen Nachfrage sind die Preise gestiegen.",
+       "fr": "En raison de la forte demande, les prix ont augmenté.",
+       "en": "Due to high demand, prices have risen.",
+       "ar": "بسبب الطلب الكبير، الأسوام طلعت."
+      },
+      {
+       "de": "Bei der Anmeldung brauchen Sie einen gültigen Pass.",
+       "fr": "Pour l’inscription, vous avez besoin d’un passeport valide.",
+       "en": "To register you need a valid passport.",
+       "ar": "في التسجيل يلزمك باسبور صالح."
+      },
+      {
+       "de": "Die Anerkennung ausländischer Abschlüsse dauert oft Monate.",
+       "fr": "La reconnaissance des diplômes étrangers prend souvent des mois.",
+       "en": "Recognition of foreign qualifications often takes months.",
+       "ar": "معادلة الشهايد الأجنبية ياسر مرّات تاخذ أشهر."
+      },
+      {
+       "de": "Trotz intensiver Vorbereitung war die Prüfung schwer.",
+       "fr": "Malgré une préparation intensive, l’examen était difficile.",
+       "en": "Despite intensive preparation, the exam was hard.",
+       "ar": "رغم التحضير المكثّف، الامتحان كان صعيب."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Entwicklung",
+       "art": "die",
+       "pl": "Entwicklungen",
+       "pos": "NOUN",
+       "fr": "développement",
+       "en": "development",
+       "ar": "تطوّر"
+      },
+      {
+       "de": "Anerkennung",
+       "art": "die",
+       "pl": "Anerkennungen",
+       "pos": "NOUN",
+       "fr": "reconnaissance (diplôme)",
+       "en": "recognition",
+       "ar": "معادلة، اعتراف"
+      },
+      {
+       "de": "Abschluss",
+       "art": "der",
+       "pl": "Abschlüsse",
+       "pos": "NOUN",
+       "fr": "diplôme, fin",
+       "en": "degree, completion",
+       "ar": "شهادة، نهاية"
+      },
+      {
+       "de": "Nachfrage",
+       "art": "die",
+       "pl": "Nachfragen",
+       "pos": "NOUN",
+       "fr": "demande (économie)",
+       "en": "demand",
+       "ar": "طلب"
+      },
+      {
+       "de": "Vorbereitung",
+       "art": "die",
+       "pl": "Vorbereitungen",
+       "pos": "NOUN",
+       "fr": "préparation",
+       "en": "preparation",
+       "ar": "تحضير"
+      },
+      {
+       "de": "Möglichkeit",
+       "art": "die",
+       "pl": "Möglichkeiten",
+       "pos": "NOUN",
+       "fr": "possibilité",
+       "en": "possibility",
+       "ar": "إمكانية"
+      },
+      {
+       "de": "Ankunft",
+       "art": "die",
+       "pl": "Ankünfte",
+       "pos": "NOUN",
+       "fr": "arrivée",
+       "en": "arrival",
+       "ar": "وصول"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Style nominal de « Weil das Wetter schlecht war, … »",
+        "en": "Nominal style of \"Weil das Wetter schlecht war, …\"",
+        "ar": "الأسلوب الاسمي متاع « Weil das Wetter schlecht war, … »"
+       },
+       "why": {
+        "fr": "weil → wegen + génitif.",
+        "en": "weil → wegen + genitive.",
+        "ar": "weil ← wegen + جينيتيف."
+       },
+       "tag": "case_genitive",
+       "opts": [
+        "Wegen des schlechten Wetters …",
+        "Trotz des schlechten Wetters …",
+        "Bei schlechtem Wetter war …"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : entwickeln → die ___",
+        "en": "Complete: entwickeln → die ___",
+        "ar": "كمّل: entwickeln → die ___"
+       },
+       "why": {
+        "fr": "-ung, féminin.",
+        "en": "-ung, feminine.",
+        "ar": "-ung، مؤنّث."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "Entwicklung"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : möglich → die ___",
+        "en": "Complete: möglich → die ___",
+        "ar": "كمّل: möglich → die ___"
+       },
+       "why": {
+        "fr": "-keit, féminin.",
+        "en": "-keit, feminine.",
+        "ar": "-keit، مؤنّث."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "Möglichkeit"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 1,
+       "q": {
+        "fr": "« Nach seiner Ankunft » correspond à…",
+        "en": "\"Nach seiner Ankunft\" corresponds to…",
+        "ar": "« Nach seiner Ankunft » تقابل…"
+       },
+       "why": {
+        "fr": "nach + nom = nachdem + verbe.",
+        "en": "nach + noun = nachdem + verb.",
+        "ar": "nach + اسم = nachdem + فعل."
+       },
+       "opts": [
+        "Nachdem er angekommen war, …",
+        "Bevor er ankam, …",
+        "Weil er ankam, …"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Associe le verbe et le nom.",
+        "en": "Match the verb and the noun.",
+        "ar": "ربط الفعل بالاسم."
+       },
+       "why": {
+        "fr": "Les procédés de nominalisation.",
+        "en": "Nominalisation patterns.",
+        "ar": "طرق التسمية."
+       },
+       "tag": "vocabulary_choice",
+       "pairs": [
+        [
+         "beginnen",
+         "der Beginn"
+        ],
+        [
+         "prüfen",
+         "die Prüfung"
+        ],
+        [
+         "informieren",
+         "die Information"
+        ],
+        [
+         "frei",
+         "die Freiheit"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Style verbal de « Während des Essens telefoniert er nicht. »",
+         "en": "Verbal style of \"Während des Essens telefoniert er nicht.\"",
+         "ar": "الأسلوب الفعلي متاع « Während des Essens telefoniert er nicht. »"
+        },
+        "why": {
+         "fr": "während + génitif ↔ während + subordonnée.",
+         "en": "während + genitive ↔ während + clause.",
+         "ar": "während + جينيتيف ↔ während + جملة."
+        },
+        "opts": [
+         "Während er isst, telefoniert er nicht.",
+         "Nachdem er gegessen hat, telefoniert er.",
+         "Weil er isst, telefoniert er."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Trotz ___ Krankheit ging sie zur Arbeit. (ihr → génitif)",
+         "en": "Complete: Trotz ___ Krankheit ging sie zur Arbeit. (ihr → génitif)",
+         "ar": "كمّل: Trotz ___ Krankheit ging sie zur Arbeit. (ihr → génitif)"
+        },
+        "why": {
+         "fr": "trotz + génitif : ihrer Krankheit.",
+         "en": "trotz + genitive: ihrer Krankheit.",
+         "ar": "trotz + جينيتيف: ihrer Krankheit."
+        },
+        "tag": "case_genitive",
+        "ans": [
+         [
+          "ihrer"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Le nom de « vorbereiten » :",
+         "en": "The noun of \"vorbereiten\":",
+         "ar": "الاسم متاع « vorbereiten »:"
+        },
+        "why": {
+         "fr": "-ung.",
+         "en": "-ung.",
+         "ar": "-ung."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "die Vorbereitung",
+         "das Vorbereit",
+         "die Vorbereitheit"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Transforme au style nominal : « Nachdem sie das Studium abgeschlossen hatte, … » (Commence par « Nach … »)",
+         "en": "Turn into nominal style: \"Nachdem sie das Studium abgeschlossen hatte, …\" (Start with \"Nach …\")",
+         "ar": "حوّل للأسلوب الاسمي: « Nachdem sie das Studium abgeschlossen hatte, … » (ابدا بـ « Nach … »)"
+        },
+        "why": {
+         "fr": "Nach (dem) Abschluss ihres Studiums …",
+         "en": "Nach (dem) Abschluss ihres Studiums …",
+         "ar": "Nach (dem) Abschluss ihres Studiums …"
+        },
+        "tag": "case_genitive",
+        "ans": [
+         "Nach dem Abschluss ihres Studiums",
+         "Nach Abschluss ihres Studiums",
+         "Nach dem Abschluss des Studiums",
+         "Nach Abschluss des Studiums"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "connecteurs-b2",
+     "title": {
+      "fr": "Les connecteurs du B2 : obwohl, falls, indem, sodass",
+      "en": "B2 connectors: obwohl, falls, indem, sodass",
+      "ar": "روابط B2: obwohl، falls، indem، sodass"
+     },
+     "summary": {
+      "fr": "Concession, condition, moyen et conséquence.",
+      "en": "Concession, condition, means and consequence.",
+      "ar": "التنازل، الشرط، الوسيلة والنتيجة."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Concession : malgré cela\n\n| subordonnée (verbe à la fin) | principale (inversion) |\n|---|---|\n| **obwohl / obgleich** | **trotzdem / dennoch** |\n\n***Obwohl** sie müde **war**, arbeitete sie weiter.* = *Sie war müde, **dennoch arbeitete** sie weiter.*\n\n## Condition\n\n- **falls** = au cas où : *Falls es regnet, findet das Fest im Saal statt.*\n- **sofern / soweit** = dans la mesure où : *Sofern Sie Fragen haben, melden Sie sich.*\n- **es sei denn** = à moins que : *Ich komme, es sei denn, ich muss arbeiten.*\n\n## Moyen : en faisant\n\n- **indem** = en + participe présent : *Man lernt eine Sprache, **indem** man viel **spricht**.*\n- **dadurch, dass** : *Dadurch, dass er viel las, verbesserte er seinen Wortschatz.*\n\n## Conséquence\n\n- **sodass / so dass** : *Es regnete stark, **sodass** das Spiel abgesagt **wurde**.*\n- **so …, dass** : *Er war **so** müde, **dass** er sofort einschlief.*\n- **folglich / infolgedessen** (position 1) : *Die Nachfrage stieg, folglich stiegen die Preise.*\n\n## Opposition et alternative\n\n- **während** (alors que) : *Während mein Bruder Sport liebt, lese ich lieber.*\n- **anstatt dass / anstatt … zu** : *Anstatt zu klagen, sollten wir handeln.*\n- **wohingegen** (tandis que, écrit).\n\nRappel : subordonnée → **verbe à la fin** ; adverbe de liaison (trotzdem, folglich, dennoch) → **verbe juste après**.",
+      "en": "## Concession: despite that\n\n| subordinate (verb at the end) | main clause (inversion) |\n|---|---|\n| **obwohl / obgleich** | **trotzdem / dennoch** |\n\n***Obwohl** sie müde **war**, arbeitete sie weiter.* = *Sie war müde, **dennoch arbeitete** sie weiter.*\n\n## Condition\n\n- **falls** = in case: *Falls es regnet, findet das Fest im Saal statt.*\n- **sofern / soweit** = provided that: *Sofern Sie Fragen haben, melden Sie sich.*\n- **es sei denn** = unless: *Ich komme, es sei denn, ich muss arbeiten.*\n\n## Means: by doing\n\n- **indem** = by + -ing: *Man lernt eine Sprache, **indem** man viel **spricht**.*\n- **dadurch, dass**: *Dadurch, dass er viel las, verbesserte er seinen Wortschatz.*\n\n## Consequence\n\n- **sodass / so dass**: *Es regnete stark, **sodass** das Spiel abgesagt **wurde**.*\n- **so …, dass**: *Er war **so** müde, **dass** er sofort einschlief.*\n- **folglich / infolgedessen** (position 1): *Die Nachfrage stieg, folglich stiegen die Preise.*\n\n## Contrast and alternative\n\n- **während** (whereas): *Während mein Bruder Sport liebt, lese ich lieber.*\n- **anstatt dass / anstatt … zu**: *Anstatt zu klagen, sollten wir handeln.*\n- **wohingegen** (whereas, written).\n\nReminder: subordinate clause → **verb at the end**; linking adverb (trotzdem, folglich, dennoch) → **verb right after**.",
+      "ar": "## التنازل: رغم هذا\n\n| جملة تابعة (الفعل في الآخر) | رئيسية (قلبان) |\n|---|---|\n| **obwohl / obgleich** | **trotzdem / dennoch** |\n\n***Obwohl** sie müde **war**, arbeitete sie weiter.* = *Sie war müde, **dennoch arbeitete** sie weiter.*\n\n## الشرط\n\n- **falls** = في صورة: *Falls es regnet, findet das Fest im Saal statt.*\n- **sofern / soweit** = بشرط/بقدر ما: *Sofern Sie Fragen haben, melden Sie sich.*\n- **es sei denn** = إلّا إذا: *Ich komme, es sei denn, ich muss arbeiten.*\n\n## الوسيلة: بـ…\n\n- **indem** = بـ (كي تعمل): *Man lernt eine Sprache, **indem** man viel **spricht**.*\n- **dadurch, dass**: *Dadurch, dass er viel las, verbesserte er seinen Wortschatz.*\n\n## النتيجة\n\n- **sodass / so dass**: *Es regnete stark, **sodass** das Spiel abgesagt **wurde**.*\n- **so …, dass**: *Er war **so** müde, **dass** er sofort einschlief.*\n- **folglich / infolgedessen** (البلاصة 1): *Die Nachfrage stieg, folglich stiegen die Preise.*\n\n## التناقض والبديل\n\n- **während** (في حين): *Während mein Bruder Sport liebt, lese ich lieber.*\n- **anstatt dass / anstatt … zu**: *Anstatt zu klagen, sollten wir handeln.*\n- **wohingegen** (في حين، كتيبة).\n\nنفكّرو: جملة تابعة ← **الفعل في الآخر**؛ ظرف ربط (trotzdem، folglich، dennoch) ← **الفعل طول بعدو**."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Exprimer la concession et la condition (obwohl, dennoch, falls, sofern)",
+        "en": "Express concession and condition (obwohl, dennoch, falls, sofern)",
+        "ar": "تعبّر على التنازل والشرط (obwohl، dennoch، falls، sofern)"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Exprimer le moyen et la conséquence (indem, sodass, folglich)",
+        "en": "Express means and consequence (indem, sodass, folglich)",
+        "ar": "تعبّر على الوسيلة والنتيجة (indem، sodass، folglich)"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Relier des idées dans un texte argumentatif",
+        "en": "Link ideas in an argumentative text",
+        "ar": "تربط الأفكار في نص حججي"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Obwohl er keine Erfahrung hatte, bekam er die Stelle.",
+       "fr": "Bien qu’il n’ait pas d’expérience, il a obtenu le poste.",
+       "en": "Although he had no experience, he got the job.",
+       "ar": "رغم اللي ما عندوش خبرة، خذا الخدمة."
+      },
+      {
+       "de": "Falls Sie verhindert sind, sagen Sie bitte rechtzeitig ab.",
+       "fr": "Au cas où vous seriez empêché, annulez à temps, s’il vous plaît.",
+       "en": "If you can’t make it, please cancel in good time.",
+       "ar": "في صورة ما تنجمش، بطّل في الوقت يعيشك."
+      },
+      {
+       "de": "Sie verbessert ihr Deutsch, indem sie täglich Nachrichten hört.",
+       "fr": "Elle améliore son allemand en écoutant les informations tous les jours.",
+       "en": "She improves her German by listening to the news every day.",
+       "ar": "تحسّن الألماني متاعها كي تسمع الأخبار كل يوم."
+      },
+      {
+       "de": "Der Zug hatte Verspätung, sodass ich den Termin verpasste.",
+       "fr": "Le train avait du retard, si bien que j’ai raté le rendez-vous.",
+       "en": "The train was late, so I missed the appointment.",
+       "ar": "التران تأخّر، وفاتني الموعد."
+      },
+      {
+       "de": "Die Mieten steigen, dennoch ziehen viele Menschen in die Städte.",
+       "fr": "Les loyers augmentent, pourtant beaucoup de gens s’installent en ville.",
+       "en": "Rents are rising, yet many people move to cities.",
+       "ar": "الكرا يطلع، ومع هذا برشا ناس يجيو يسكنو في المدن."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "obwohl",
+       "pos": "OTHER",
+       "fr": "bien que",
+       "en": "although",
+       "ar": "رغم اللي"
+      },
+      {
+       "de": "dennoch",
+       "pos": "ADVERB",
+       "fr": "pourtant, néanmoins",
+       "en": "nevertheless",
+       "ar": "ومع ذلك"
+      },
+      {
+       "de": "falls",
+       "pos": "OTHER",
+       "fr": "au cas où",
+       "en": "in case, if",
+       "ar": "في صورة"
+      },
+      {
+       "de": "indem",
+       "pos": "OTHER",
+       "fr": "en (faisant)",
+       "en": "by (doing)",
+       "ar": "بـ (كي تعمل)"
+      },
+      {
+       "de": "sodass",
+       "pos": "OTHER",
+       "fr": "si bien que",
+       "en": "so that (result)",
+       "ar": "وبالتالي"
+      },
+      {
+       "de": "folglich",
+       "pos": "ADVERB",
+       "fr": "par conséquent",
+       "en": "consequently",
+       "ar": "بالتالي"
+      },
+      {
+       "de": "rechtzeitig",
+       "pos": "ADVERB",
+       "fr": "à temps",
+       "en": "in good time",
+       "ar": "في الوقت"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : ___ es regnete, gingen wir spazieren.",
+        "en": "Complete: ___ es regnete, gingen wir spazieren.",
+        "ar": "كمّل: ___ es regnete, gingen wir spazieren."
+       },
+       "why": {
+        "fr": "Subordonnée de concession → obwohl.",
+        "en": "Concessive clause → obwohl.",
+        "ar": "جملة تنازل ← obwohl."
+       },
+       "opts": [
+        "Obwohl",
+        "Trotzdem",
+        "Falls"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Er war krank, ___ ging er zur Arbeit.",
+        "en": "Complete: Er war krank, ___ ging er zur Arbeit.",
+        "ar": "كمّل: Er war krank, ___ ging er zur Arbeit."
+       },
+       "why": {
+        "fr": "Adverbe de liaison + inversion → dennoch ging er.",
+        "en": "Linking adverb + inversion → dennoch ging er.",
+        "ar": "ظرف ربط + قلبان ← dennoch ging er."
+       },
+       "tag": "verb_position_v2",
+       "opts": [
+        "obwohl",
+        "dennoch",
+        "indem"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Man lernt am besten, ___ man viel übt. (en …)",
+        "en": "Complete: Man lernt am besten, ___ man viel übt. (en …)",
+        "ar": "كمّل: Man lernt am besten, ___ man viel übt. (en …)"
+       },
+       "why": {
+        "fr": "Moyen → indem.",
+        "en": "Means → indem.",
+        "ar": "وسيلة ← indem."
+       },
+       "ans": [
+        [
+         "indem"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Es schneite so stark, ___ die Schulen geschlossen wurden.",
+        "en": "Complete: Es schneite so stark, ___ die Schulen geschlossen wurden.",
+        "ar": "كمّل: Es schneite so stark, ___ die Schulen geschlossen wurden."
+       },
+       "why": {
+        "fr": "so …, dass = si … que.",
+        "en": "so …, dass = so … that.",
+        "ar": "so …, dass = لدرجة اللي."
+       },
+       "opts": [
+        "dass",
+        "damit",
+        "obwohl"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : ___ Sie Fragen haben, rufen Sie uns an. (au cas où)",
+        "en": "Complete: ___ Sie Fragen haben, rufen Sie uns an. (au cas où)",
+        "ar": "كمّل: ___ Sie Fragen haben, rufen Sie uns an. (au cas où)"
+       },
+       "why": {
+        "fr": "falls = au cas où.",
+        "en": "falls = in case.",
+        "ar": "falls = في صورة."
+       },
+       "ans": [
+        [
+         "Falls"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Die Preise stiegen, ___ kauften die Leute weniger.",
+         "en": "Complete: Die Preise stiegen, ___ kauften die Leute weniger.",
+         "ar": "كمّل: Die Preise stiegen, ___ kauften die Leute weniger."
+        },
+        "why": {
+         "fr": "folglich en position 1 → verbe juste après (kauften).",
+         "en": "folglich in position 1 → verb right after (kauften).",
+         "ar": "folglich في البلاصة 1 ← الفعل طول بعدها (kauften)."
+        },
+        "tag": "verb_position_v2",
+        "opts": [
+         "folglich",
+         "sodass",
+         "obwohl"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "obwohl … verbe à la fin, puis verbe principal.",
+         "en": "obwohl … verb at the end, then main verb.",
+         "ar": "obwohl … فعل في الآخر، ومن بعد الفعل الرئيسي."
+        },
+        "tag": "verb_position_subordinate",
+        "words": [
+         "Obwohl",
+         "sie",
+         "wenig",
+         "Zeit",
+         "hatte",
+         ",",
+         "half",
+         "sie",
+         "mir"
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich komme morgen, es sei ___, ich werde krank.",
+         "en": "Complete: Ich komme morgen, es sei ___, ich werde krank.",
+         "ar": "كمّل: Ich komme morgen, es sei ___, ich werde krank."
+        },
+        "why": {
+         "fr": "es sei denn = à moins que.",
+         "en": "es sei denn = unless.",
+         "ar": "es sei denn = إلّا إذا."
+        },
+        "opts": [
+         "dass",
+         "denn",
+         "ob"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Écris 3 phrases sur l’apprentissage d’une langue avec obwohl, indem et sodass.",
+         "en": "Write 3 sentences about learning a language using obwohl, indem and sodass.",
+         "ar": "اكتب 3 جمل على تعلّم لغة بـ obwohl، indem و sodass."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Obwohl Deutsch eine schwere Sprache ist, macht mir das Lernen Spaß. Ich verbessere meine Aussprache, indem ich jeden Tag Podcasts höre. Ich habe viel geübt, sodass ich jetzt im Alltag gut zurechtkomme.",
+         "en": "Example of a good answer: Obwohl Deutsch eine schwere Sprache ist, macht mir das Lernen Spaß. Ich verbessere meine Aussprache, indem ich jeden Tag Podcasts höre. Ich habe viel geübt, sodass ich jetzt im Alltag gut zurechtkomme.",
+         "ar": "مثال على جواب باهي: Obwohl Deutsch eine schwere Sprache ist, macht mir das Lernen Spaß. Ich verbessere meine Aussprache, indem ich jeden Tag Podcasts höre. Ich habe viel geübt, sodass ich jetzt im Alltag gut zurechtkomme."
+        },
+        "pts": 3,
+        "sample": "Obwohl Deutsch eine schwere Sprache ist, macht mir das Lernen Spaß. Ich verbessere meine Aussprache, indem ich jeden Tag Podcasts höre. Ich habe viel geübt, sodass ich jetzt im Alltag gut zurechtkomme.",
+        "rubric": "B2 lesson check, writing. Full credit if the three connectors obwohl, indem and sodass are each used correctly with meaning-appropriate content and the conjugated verb at the end of the subordinate clause. Partial credit for two correct connectors. Ignore spelling."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "participes-attributs",
+     "title": {
+      "fr": "Les participes comme adjectifs : der lachende Mann, das gekaufte Buch",
+      "en": "Participles as adjectives: der lachende Mann, das gekaufte Buch",
+      "ar": "الـ participes كصفات: der lachende Mann، das gekaufte Buch"
+     },
+     "summary": {
+      "fr": "Condenser une relative en un groupe nominal.",
+      "en": "Condensing a relative clause into a noun phrase.",
+      "ar": "تختصر جملة موصولة في مجموعة اسمية."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Participe I : action en cours (actif)\n\n**infinitif + d + terminaison d’adjectif** :\n*das **lachende** Kind* (l’enfant qui rit) · *die **steigenden** Preise* (les prix qui augmentent) · *bei **fallenden** Temperaturen*\n\n## Participe II : action terminée ou passive\n\n*das **gekaufte** Buch* (le livre acheté) · *die **reparierte** Maschine* · *ein **gut ausgebildeter** Mitarbeiter* (un employé bien formé)\n\n## Les attributs étendus (erweitertes Partizipialattribut)\n\nTypique des textes écrits : tout le groupe se place **entre l’article et le nom** !\n\n*die Kollegin, **die seit drei Jahren in Berlin arbeitet*** → *die **seit drei Jahren in Berlin arbeitende** Kollegin*\n*das Gesetz, **das 2020 beschlossen wurde*** → *das **2020 beschlossene** Gesetz*\n\n## Comment les lire\n\n1. Trouve l’**article** (*die*).\n2. Saute jusqu’au **nom** (*Kollegin*).\n3. Lis ce qu’il y a au milieu comme une relative (*die seit drei Jahren in Berlin arbeitet*).\n\n## Participe I + zu : ce qui doit être fait\n\n*die **zu erledigenden** Aufgaben* = die Aufgaben, die erledigt werden müssen.",
+      "en": "## Present participle: ongoing action (active)\n\n**infinitive + d + adjective ending**:\n*das **lachende** Kind* (the laughing child) · *die **steigenden** Preise* (rising prices) · *bei **fallenden** Temperaturen*\n\n## Past participle: completed or passive action\n\n*das **gekaufte** Buch* (the bought book) · *die **reparierte** Maschine* · *ein **gut ausgebildeter** Mitarbeiter* (a well-trained employee)\n\n## Extended attributes (erweitertes Partizipialattribut)\n\nTypical of written texts: the whole group goes **between the article and the noun**!\n\n*die Kollegin, **die seit drei Jahren in Berlin arbeitet*** → *die **seit drei Jahren in Berlin arbeitende** Kollegin*\n*das Gesetz, **das 2020 beschlossen wurde*** → *das **2020 beschlossene** Gesetz*\n\n## How to read them\n\n1. Find the **article** (*die*).\n2. Jump to the **noun** (*Kollegin*).\n3. Read what’s in between as a relative clause (*die seit drei Jahren in Berlin arbeitet*).\n\n## Present participle + zu: what must be done\n\n*die **zu erledigenden** Aufgaben* = die Aufgaben, die erledigt werden müssen.",
+      "ar": "## الـ Partizip I: حاجة قاعدة تصير (معلوم)\n\n**مصدر + d + نهاية صفة**:\n*das **lachende** Kind* (الصغير اللي يضحك) · *die **steigenden** Preise* (الأسوام اللي طالعة) · *bei **fallenden** Temperaturen*\n\n## الـ Partizip II: حاجة كمّلت ولا مجهول\n\n*das **gekaufte** Buch* (الكتاب اللي تشرى) · *die **reparierte** Maschine* · *ein **gut ausgebildeter** Mitarbeiter* (خدّام متكوّن مليح)\n\n## الصفات الطويلة (erweitertes Partizipialattribut)\n\nموجودة برشا في النصوص المكتوبة: المجموعة الكل تتحطّ **بين الأداة والاسم**!\n\n*die Kollegin, **die seit drei Jahren in Berlin arbeitet*** ← *die **seit drei Jahren in Berlin arbeitende** Kollegin*\n*das Gesetz, **das 2020 beschlossen wurde*** ← *das **2020 beschlossene** Gesetz*\n\n## كيفاش تقراهم\n\n1. لوّج على **الأداة** (*die*).\n2. انقز **للاسم** (*Kollegin*).\n3. اقرا اللي في الوسط كيف جملة موصولة (*die seit drei Jahren in Berlin arbeitet*).\n\n## Partizip I + zu: اللي لازم يتعمل\n\n*die **zu erledigenden** Aufgaben* = die Aufgaben, die erledigt werden müssen."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former et accorder les participes I et II employés comme adjectifs",
+        "en": "Form and decline present and past participles used as adjectives",
+        "ar": "تكوّن وتعطي النهاية للـ participes I و II كصفات"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Décoder un attribut participial étendu",
+        "en": "Decode an extended participle attribute",
+        "ar": "تفكّ صفة participe طويلة"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Die steigenden Mieten sind ein großes Problem.",
+       "fr": "Les loyers en hausse sont un gros problème.",
+       "en": "Rising rents are a big problem.",
+       "ar": "الكرا اللي طالع مشكلة كبيرة."
+      },
+      {
+       "de": "Das gestern bestellte Paket ist schon angekommen.",
+       "fr": "Le colis commandé hier est déjà arrivé.",
+       "en": "The parcel ordered yesterday has already arrived.",
+       "ar": "الكوليّة اللي طلبتها البارح وصلت ديجا."
+      },
+      {
+       "de": "Wir suchen gut ausgebildete Fachkräfte.",
+       "fr": "Nous cherchons des spécialistes bien formés.",
+       "en": "We are looking for well-trained skilled workers.",
+       "ar": "نلوّجو على مختصّين متكوّنين مليح."
+      },
+      {
+       "de": "Die seit Jahren steigende Zahl der Studierenden überrascht niemanden.",
+       "fr": "Le nombre d’étudiants, en hausse depuis des années, ne surprend personne.",
+       "en": "The number of students, which has been rising for years, surprises no one.",
+       "ar": "عدد الطلبة اللي يطلع من سنين ما يفاجئ حتى حد."
+      },
+      {
+       "de": "Die noch zu erledigenden Aufgaben stehen auf der Liste.",
+       "fr": "Les tâches encore à faire sont sur la liste.",
+       "en": "The tasks still to be done are on the list.",
+       "ar": "المهام اللي مازالت لازم تتعمل مكتوبة في الليستة."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Fachkraft",
+       "art": "die",
+       "pl": "Fachkräfte",
+       "pos": "NOUN",
+       "fr": "spécialiste, main-d’œuvre qualifiée",
+       "en": "skilled worker",
+       "ar": "مختصّ، يد عاملة مؤهّلة"
+      },
+      {
+       "de": "ausgebildet",
+       "pos": "ADJECTIVE",
+       "fr": "formé, qualifié",
+       "en": "trained",
+       "ar": "متكوّن"
+      },
+      {
+       "de": "steigend",
+       "pos": "ADJECTIVE",
+       "fr": "croissant, en hausse",
+       "en": "rising",
+       "ar": "طالع"
+      },
+      {
+       "de": "beschließen",
+       "pos": "VERB",
+       "fr": "décider (officiellement)",
+       "en": "to decide, pass (law)",
+       "ar": "يقرّر"
+      },
+      {
+       "de": "Gesetz",
+       "art": "das",
+       "pl": "Gesetze",
+       "pos": "NOUN",
+       "fr": "loi",
+       "en": "law",
+       "ar": "قانون"
+      },
+      {
+       "de": "erledigen",
+       "pos": "VERB",
+       "fr": "régler, accomplir",
+       "en": "to deal with, complete",
+       "ar": "يقضي، يكمّل"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : die ___ Preise (steigen, participe I, nominatif pluriel)",
+        "en": "Complete: die ___ Preise (steigen, participe I, nominatif pluriel)",
+        "ar": "كمّل: die ___ Preise (steigen, participe I, nominatif pluriel)"
+       },
+       "why": {
+        "fr": "steigen + d + en (pluriel après die).",
+        "en": "steigen + d + en (plural after die).",
+        "ar": "steigen + d + en (جمع بعد die)."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "steigenden"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : das gestern ___ Auto (kaufen)",
+        "en": "Complete: das gestern ___ Auto (kaufen)",
+        "ar": "كمّل: das gestern ___ Auto (kaufen)"
+       },
+       "why": {
+        "fr": "Action terminée/passive → participe II + -e.",
+        "en": "Completed/passive → past participle + -e.",
+        "ar": "كمّلت/مجهول ← participe II + -e."
+       },
+       "tag": "adjective_ending",
+       "opts": [
+        "gekaufte",
+        "kaufende",
+        "gekauft"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 1,
+       "q": {
+        "fr": "« die lachenden Kinder » veut dire…",
+        "en": "\"die lachenden Kinder\" means…",
+        "ar": "« die lachenden Kinder » معناها…"
+       },
+       "why": {
+        "fr": "Participe I = action en cours.",
+        "en": "Present participle = ongoing action.",
+        "ar": "Partizip I = حاجة قاعدة تصير."
+       },
+       "opts": [
+        {
+         "fr": "les enfants qui rient",
+         "en": "the laughing children",
+         "ar": "الصغار اللي يضحكو"
+        },
+        {
+         "fr": "les enfants qui ont ri",
+         "en": "the children who laughed",
+         "ar": "الصغار اللي ضحكو"
+        },
+        {
+         "fr": "les enfants dont on rit",
+         "en": "the children laughed at",
+         "ar": "الصغار اللي يضحكو عليهم"
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "Équivalent de « der in Tunis geborene Ingenieur » :",
+        "en": "Equivalent of \"der in Tunis geborene Ingenieur\":",
+        "ar": "المعنى متاع « der in Tunis geborene Ingenieur »:"
+       },
+       "why": {
+        "fr": "geboren = participe II → relative passive/passée.",
+        "en": "geboren = past participle → passive/past relative.",
+        "ar": "geboren = participe II ← جملة موصولة في الماضي."
+       },
+       "opts": [
+        "der Ingenieur, der in Tunis geboren wurde",
+        "der Ingenieur, der in Tunis wohnt",
+        "der Ingenieur, der nach Tunis fährt"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : ein gut ___ Mitarbeiter (ausbilden, participe II, nominatif après ein)",
+        "en": "Complete: ein gut ___ Mitarbeiter (ausbilden, participe II, nominatif après ein)",
+        "ar": "كمّل: ein gut ___ Mitarbeiter (ausbilden, participe II, nominatif après ein)"
+       },
+       "why": {
+        "fr": "Participe II + -er (masculin après ein).",
+        "en": "Past participle + -er (masculine after ein).",
+        "ar": "participe II + -er (مذكّر بعد ein)."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "ausgebildeter"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : bei ___ Temperaturen (fallen)",
+         "en": "Complete: bei ___ Temperaturen (fallen)",
+         "ar": "كمّل: bei ___ Temperaturen (fallen)"
+        },
+        "why": {
+         "fr": "Action en cours, datif pluriel → fallenden.",
+         "en": "Ongoing, dative plural → fallenden.",
+         "ar": "قاعدة تصير، داتيف جمع ← fallenden."
+        },
+        "tag": "adjective_ending",
+        "opts": [
+         "fallenden",
+         "gefallenen",
+         "fallende"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Transforme : « die Aufgaben, die man noch erledigen muss »",
+         "en": "Transform: \"die Aufgaben, die man noch erledigen muss\"",
+         "ar": "حوّل: « die Aufgaben, die man noch erledigen muss »"
+        },
+        "why": {
+         "fr": "Obligation → zu + participe I.",
+         "en": "Obligation → zu + present participle.",
+         "ar": "إلزام ← zu + Partizip I."
+        },
+        "opts": [
+         "die noch zu erledigenden Aufgaben",
+         "die noch erledigten Aufgaben",
+         "die noch erledigenden Aufgaben"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Dans « die seit Jahren in Deutschland lebenden Familien », le nom est…",
+         "en": "In \"die seit Jahren in Deutschland lebenden Familien\", the noun is…",
+         "ar": "في « die seit Jahren in Deutschland lebenden Familien »، الاسم هو…"
+        },
+        "why": {
+         "fr": "Article die … nom Familien ; le reste est l’attribut.",
+         "en": "Article die … noun Familien; the rest is the attribute.",
+         "ar": "الأداة die … الاسم Familien؛ البقيّة هي الصفة."
+        },
+        "opts": [
+         "Jahren",
+         "Deutschland",
+         "Familien"
+        ],
+        "ok": 2
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Condense en attribut : « das Formular, das ausgefüllt wurde »",
+         "en": "Condense into an attribute: \"das Formular, das ausgefüllt wurde\"",
+         "ar": "اختصر في صفة: « das Formular, das ausgefüllt wurde »"
+        },
+        "why": {
+         "fr": "das ausgefüllte Formular.",
+         "en": "das ausgefüllte Formular.",
+         "ar": "das ausgefüllte Formular."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         "das ausgefüllte Formular"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -220,4 +220,78 @@ class TutorIT extends IntegrationTest {
         .andExpect(jsonPath("$.code").value("MESSAGE_TOO_LONG"));
     assertThat(llm.requests).isEmpty();
   }
+
+  @Test
+  void streamingEndpointSendsDeltasThenTheSavedExchange() throws Exception {
+    TestAuth.Session s = student();
+    String id = conversation(s, null);
+    var started = post(s, "/api/tutor/conversations/" + id + "/messages/stream", Map.of("content", "Hallo!", "voice", true, "voiceLang", "ar-TN"))
+        .andExpect(org.springframework.test.web.servlet.result.MockMvcResultMatchers.request().asyncStarted())
+        .andReturn();
+    String body = mvc.perform(org.springframework.test.web.servlet.request.MockMvcRequestBuilders.asyncDispatch(started))
+        .andExpect(status().isOk())
+        .andReturn().getResponse().getContentAsString(java.nio.charset.StandardCharsets.UTF_8);
+    List<String> lines = body.lines().filter(l -> !l.isBlank()).toList();
+    assertThat(lines).hasSizeGreaterThanOrEqualTo(2);
+    assertThat(json.readTree(lines.get(0)).get("type").asText()).isEqualTo("delta");
+    var done = json.readTree(lines.get(lines.size() - 1));
+    assertThat(done.get("type").asText()).isEqualTo("done");
+    assertThat(done.at("/exchange/tutor/content").asText()).contains("⟦Guten Morgen⟧");
+    assertThat(done.at("/exchange/remainingToday").asInt()).isEqualTo(3);
+    // voice=true asks the model for a short, speakable reply; the cached prefix is unchanged.
+    assertThat(llm.requests.get(0).studentContext()).contains("Voice conversation mode");
+    assertThat(llm.requests.get(0).stableInstructions()).doesNotContain("Voice conversation mode");
+    // Talking in Derja in the voice panel overrides the app language (French for this student).
+    assertThat(llm.requests.get(0).studentContext())
+        .contains("Explanation language: French")
+        .contains("Spoken language (overrides the Explanation language above)")
+        .contains("Tunisian Derja, written in Arabic letters");
+    mvc.perform(get("/api/tutor/conversations/" + id + "/messages").header("Authorization", s.bearer()))
+        .andExpect(jsonPath("$", hasSize(2)));
+  }
+
+  @Test
+  void streamingRejectsAnUnknownVoiceLanguage() throws Exception {
+    TestAuth.Session s = student();
+    String id = conversation(s, null);
+    post(s, "/api/tutor/conversations/" + id + "/messages/stream", Map.of("content", "Hallo", "voice", true, "voiceLang", "xx"))
+        .andExpect(status().isBadRequest());
+    assertThat(llm.requests).isEmpty();
+  }
+
+  @Test
+  void streamingRejectsOverQuotaBeforeStreaming() throws Exception {
+    TestAuth.Session s = student();
+    String id = conversation(s, null);
+    for (int i = 0; i < 4; i++) {
+      post(s, "/api/tutor/conversations/" + id + "/messages", Map.of("content", "Frage " + i)).andExpect(status().isOk());
+    }
+    post(s, "/api/tutor/conversations/" + id + "/messages/stream", Map.of("content", "Noch eine"))
+        .andExpect(status().isTooManyRequests())
+        .andExpect(jsonPath("$.code").value("TUTOR_QUOTA_EXCEEDED"));
+  }
+
+  @Test
+  void streamingReportsProviderFailureAsAnErrorEventAndReleasesQuota() throws Exception {
+    TestAuth.Session s = student();
+    String id = conversation(s, null);
+    llm.next.set(new LlmClient.LlmException("down", true, null));
+    var started = post(s, "/api/tutor/conversations/" + id + "/messages/stream", Map.of("content", "Hallo"))
+        .andReturn();
+    String body = mvc.perform(org.springframework.test.web.servlet.request.MockMvcRequestBuilders.asyncDispatch(started))
+        .andReturn().getResponse().getContentAsString(java.nio.charset.StandardCharsets.UTF_8);
+    assertThat(body).contains("\"type\":\"error\"").contains("TUTOR_FAILED");
+    mvc.perform(get("/api/tutor/status").header("Authorization", s.bearer()))
+        .andExpect(jsonPath("$.messagesUsedToday").value(0));
+  }
+
+  @Test
+  void withoutVoiceProviderTheBrowserSpeaks() throws Exception {
+    TestAuth.Session s = student();
+    mvc.perform(get("/api/tutor/status").header("Authorization", s.bearer()))
+        .andExpect(jsonPath("$.voice").value("browser"));
+    post(s, "/api/tutor/speech", Map.of("text", "Hallo"))
+        .andExpect(status().isServiceUnavailable())
+        .andExpect(jsonPath("$.code").value("VOICE_UNAVAILABLE"));
+  }
 }

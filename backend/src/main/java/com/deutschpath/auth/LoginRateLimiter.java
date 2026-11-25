@@ -39,6 +39,18 @@ public class LoginRateLimiter {
     }
   }
 
+  /**
+   * Generic budget: allows at most {@code max} calls per window for the key, counting this one.
+   * Used for endpoints that send email, keyed by client IP.
+   */
+  public void acquire(String key, int max) {
+    if (count("b:" + key) >= max) {
+      throw new ApiException(
+          HttpStatus.TOO_MANY_REQUESTS, "TOO_MANY_ATTEMPTS", "Too many requests. Try again in a few minutes.");
+    }
+    add("b:" + key, Instant.now(clock));
+  }
+
   public void recordFailure(String email, String ip) {
     Instant now = Instant.now(clock);
     add("e:" + email, now);

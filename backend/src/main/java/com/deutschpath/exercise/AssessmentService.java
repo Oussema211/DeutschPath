@@ -77,7 +77,7 @@ public class AssessmentService {
     int used = attempts.countByUserIdAndAssessmentId(userId, a.id);
     Short best = attempts.bestScore(userId, a.id);
     return new AssessmentView(
-        a.id, a.lessonId, a.title, a.passingScore,
+        a.id, a.lessonId, a.localizedTitle(), a.passingScore,
         a.maxAttempts == null ? null : a.maxAttempts.intValue(), used,
         best == null ? null : best.intValue(), attempts.hasPassed(userId, a.id),
         a.maxAttempts == null || used < a.maxAttempts,
@@ -115,7 +115,7 @@ public class AssessmentService {
     double max = 0;
     boolean pending = false;
     for (Exercise q : questions) {
-      ExerciseGrader.Grade g = grader.grade(q, byExercise.get(q.id), cefr);
+      ExerciseGrader.Grade g = grader.grade(q, byExercise.get(q.id), cefr, userId);
       grades.put(q.id, g);
       if (g.result() == AnswerResult.PENDING_REVIEW) {
         pending = true; // excluded from the score; never counted as correct

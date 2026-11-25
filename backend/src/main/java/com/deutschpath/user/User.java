@@ -27,11 +27,19 @@ public class User extends AuditedEntity {
   @Column(nullable = false, length = 254)
   private String email;
 
-  @Column(name = "password_hash", nullable = false, length = 100)
+  /** Null for accounts created with Google until the student sets a password. */
+  @Column(name = "password_hash", length = 100)
   private String passwordHash;
+
+  /** Google account id ("sub"), set once the account is linked to Google sign-in. */
+  @Column(name = "google_subject", length = 255)
+  private String googleSubject;
 
   @Column(nullable = false)
   private boolean enabled = true;
+
+  @Column(name = "email_verified", nullable = false)
+  private boolean emailVerified = false;
 
   @Column(name = "last_login_at")
   private Instant lastLoginAt;
@@ -66,12 +74,32 @@ public class User extends AuditedEntity {
     this.passwordHash = hash;
   }
 
+  public boolean hasPassword() {
+    return passwordHash != null;
+  }
+
+  public String getGoogleSubject() {
+    return googleSubject;
+  }
+
+  public void linkGoogle(String subject) {
+    this.googleSubject = subject;
+  }
+
   public boolean isEnabled() {
     return enabled;
   }
 
   public void setEnabled(boolean enabled) {
     this.enabled = enabled;
+  }
+
+  public boolean isEmailVerified() {
+    return emailVerified;
+  }
+
+  public void setEmailVerified(boolean emailVerified) {
+    this.emailVerified = emailVerified;
   }
 
   public Instant getLastLoginAt() {

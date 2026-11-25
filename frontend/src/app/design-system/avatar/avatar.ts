@@ -1,6 +1,13 @@
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 
-const HUES = ['#1b5fd9', '#6d44c9', '#26784b', '#b9502d', '#9a6212', '#3d4fd0'];
+const HUES = [
+  'linear-gradient(135deg, #1a56d4, #103ba0)',
+  'linear-gradient(135deg, #6638c0, #421e8e)',
+  'linear-gradient(135deg, #22704a, #13462d)',
+  'linear-gradient(135deg, #b44a28, #7a2d14)',
+  'linear-gradient(135deg, #be7d14, #825208)',
+  'linear-gradient(135deg, #384ec8, #1e2e94)',
+];
 
 /** Profile avatar: photo if provided, otherwise initials on a stable brand hue. */
 @Component({
@@ -31,6 +38,13 @@ const HUES = ['#1b5fd9', '#6d44c9', '#26784b', '#b9502d', '#9a6212', '#3d4fd0'];
       font-weight: 700;
       font-size: calc(var(--av-size) * 0.38);
       letter-spacing: 0.02em;
+      box-shadow: 0 2px 8px -1px rgb(0 0 0 / 0.15), inset 0 1px 0 rgb(255 255 255 / 0.25);
+      border: 2px solid var(--surface);
+      transition: transform var(--dur-fast) var(--ease-spring);
+      user-select: none;
+    }
+    :host:hover {
+      transform: scale(1.06);
     }
     img {
       width: 100%;

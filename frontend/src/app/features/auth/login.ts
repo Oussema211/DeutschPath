@@ -2,13 +2,14 @@ import { ChangeDetectionStrategy, Component, inject, input, signal } from '@angu
 import { toSignal } from '@angular/core/rxjs-interop';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
-import { toApiError } from '../../core/api/api-error';
 import { AuthService } from '../../core/auth/auth.service';
 import { I18nService } from '../../core/i18n/i18n.service';
 import { Button } from '../../design-system/button/button';
 import { Field, FieldInput } from '../../design-system/field/field';
 import { Icon } from '../../design-system/icon/icon';
+import { authErrorMessage } from './auth-errors';
 import { AuthLayout } from './auth-layout';
+import { GoogleButton } from './google-button';
 
 /** Only same-app relative paths are accepted as post-login redirects (no open redirect). */
 export function safeReturnUrl(url: string | null | undefined): string {
@@ -19,7 +20,7 @@ export function safeReturnUrl(url: string | null | undefined): string {
 
 @Component({
   selector: 'dp-login',
-  imports: [ReactiveFormsModule, RouterLink, AuthLayout, Field, FieldInput, Button, Icon],
+  imports: [ReactiveFormsModule, RouterLink, AuthLayout, Field, FieldInput, Button, Icon, GoogleButton],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <dp-auth-layout [title]="i18n.t('auth.login.title')" [subtitle]="i18n.t('auth.login.subtitle')">
@@ -37,6 +38,7 @@ export function safeReturnUrl(url: string | null | undefined): string {
             formControlName="email"
             autocomplete="email"
             inputmode="email"
+            placeholder="nom@exemple.tn"
           />
         </dp-field>
         <dp-field [label]="i18n.t('auth.password')" [error]="fieldError('password')">
@@ -47,6 +49,7 @@ export function safeReturnUrl(url: string | null | undefined): string {
               formControlName="password"
               autocomplete="current-password"
               class="!pe-12"
+              placeholder="••••••••••••"
             />
             <button
               type="button"
@@ -59,9 +62,16 @@ export function safeReturnUrl(url: string | null | undefined): string {
             </button>
           </div>
         </dp-field>
-        <button dpButton type="submit" size="lg" [block]="true" [loading]="submitting()">
+        <div class="auth-row text-sm">
+          <a routerLink="/forgot-password" class="auth-link">{{ i18n.t('auth.forgot.link') }}</a>
+          <a routerLink="/login/code" [queryParams]="{ returnUrl: returnUrl() }" class="auth-link">
+            {{ i18n.t('auth.code.link') }}
+          </a>
+        </div>
+        <button dpButton type="submit" size="lg" [block]="true" [loading]="submitting()" trailingIcon="arrow-right">
           {{ i18n.t('auth.login.submit') }}
         </button>
+        <dp-google-button (credential)="google($event)" />
         <p class="dp-muted m-0 text-center text-sm">
           {{ i18n.t('auth.login.noAccount') }}
           <a routerLink="/register" class="auth-link">{{ i18n.t('auth.register') }}</a>
@@ -109,17 +119,20 @@ export class Login {
     this.auth.login(email.trim(), password).subscribe({
       next: () => void this.router.navigateByUrl(safeReturnUrl(this.returnUrl())),
       error: (e: unknown) => {
-        const err = toApiError(e);
         this.submitting.set(false);
-        this.serverError.set(
-          err.code === 'INVALID_CREDENTIALS'
-            ? this.i18n.t('auth.error.credentials')
-            : err.code === 'TOO_MANY_ATTEMPTS'
-              ? this.i18n.t('auth.error.tooMany')
-              : err.status === 0
-                ? this.i18n.t('error.offlineBody')
-                : this.i18n.t('error.genericBody'),
-        );
+        this.serverError.set(authErrorMessage(e, this.i18n));
+      },
+    });
+  }
+
+  protected google(credential: string): void {
+    this.serverError.set(null);
+    this.submitting.set(true);
+    this.auth.loginWithGoogle(credential).subscribe({
+      next: () => void this.router.navigateByUrl(safeReturnUrl(this.returnUrl())),
+      error: (e: unknown) => {
+        this.submitting.set(false);
+        this.serverError.set(authErrorMessage(e, this.i18n));
       },
     });
   }

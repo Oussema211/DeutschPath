@@ -17,7 +17,8 @@ public record AppProperties(
     @Valid @NotNull Cors cors,
     @Valid @NotNull RefreshCookie refreshCookie,
     @Valid @NotNull Tutor tutor,
-    BootstrapAdmin bootstrapAdmin) {
+    BootstrapAdmin bootstrapAdmin,
+    @Valid Voice voice) {
 
   public record Jwt(
       /* Base64-encoded HMAC key, at least 256 bits. */
@@ -48,6 +49,25 @@ public record AppProperties(
       @NotNull Duration requestTimeout) {
     public boolean configured() {
       return !"none".equalsIgnoreCase(provider) && apiKey != null && !apiKey.isBlank();
+    }
+  }
+
+  /**
+   * Text-to-speech for the AI teacher's spoken replies. Without a provider the browser's built-in
+   * voices are used (free, quality depends on the device).
+   */
+  public record Voice(
+      /* "auto" (Gemini when GEMINI_API_KEY is set, else browser), "gemini", "elevenlabs", "openai" or "none" (browser voices). */
+      String provider,
+      String apiKey,
+      /* ElevenLabs voice id, OpenAI voice name (e.g. "coral") or Gemini voice name (e.g. "Sulafat"). */
+      String voiceId,
+      String model,
+      /* Characters of speech per student per day (cost control). */
+      @Min(1) int dailyCharLimit,
+      @Min(1) int maxCharsPerRequest) {
+    public boolean configured() {
+      return provider != null && !"none".equalsIgnoreCase(provider) && apiKey != null && !apiKey.isBlank();
     }
   }
 

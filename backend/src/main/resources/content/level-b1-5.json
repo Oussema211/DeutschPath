@@ -1,0 +1,1026 @@
+{
+ "cefr": "B1",
+ "position": 4,
+ "title": {
+  "fr": "B1 · L’autonomie",
+  "en": "B1 · Independence",
+  "ar": "B1 · الاستقلالية"
+ },
+ "description": {
+  "fr": "Raconter une histoire au passé, construire des phrases complexes (relatives, infinitives), utiliser le passif et le subjonctif II, travailler et défendre son opinion. Niveau demandé pour beaucoup d’emplois, de formations et pour la naturalisation.",
+  "en": "Tell a story in the past, build complex sentences (relative and infinitive clauses), use the passive and the Konjunktiv II, work and defend your opinion. The level required for many jobs, training programmes and for naturalisation.",
+  "ar": "تحكي حكاية في الماضي، تبني جمل معقّدة (relatives، infinitives)، تستعمل المبني للمجهول والـ Konjunktiv II، تخدم وتدافع على رأيك. المستوى اللي يطلبوه في برشا خدمات، تكوينات وللجنسية."
+ },
+ "modules": [
+  {
+   "slug": "hypotheses-et-nuances",
+   "title": {
+    "fr": "Hypothèses et nuances",
+    "en": "Hypotheses and nuance",
+    "ar": "الفرضيات والتفاصيل"
+   },
+   "description": {
+    "fr": "Le Konjunktiv II (souhaits, irréel, conseils, politesse) et les connecteurs doubles.",
+    "en": "The Konjunktiv II (wishes, unreal, advice, politeness) and two-part connectors.",
+    "ar": "الـ Konjunktiv II (أماني، غير واقعي، نصايح، أدب) والروابط المزدوجة."
+   },
+   "lessons": [
+    {
+     "slug": "konjunktiv-souhaits-irreel",
+     "title": {
+      "fr": "Le Konjunktiv II : souhaits et hypothèses",
+      "en": "Konjunktiv II: wishes and hypotheses",
+      "ar": "الـ Konjunktiv II: الأماني والفرضيات"
+     },
+     "summary": {
+      "fr": "Wenn ich mehr Zeit hätte, würde ich… · Ich wünschte, ich wäre…",
+      "en": "Wenn ich mehr Zeit hätte, würde ich… · Ich wünschte, ich wäre…",
+      "ar": "Wenn ich mehr Zeit hätte, würde ich… · Ich wünschte, ich wäre…"
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## L’irréel : ce qui n’est pas vrai (maintenant)\n\n*Ich habe keine Zeit.* → ***Wenn** ich Zeit **hätte**, **würde** ich mehr Sport **machen**.* (si j’avais… je ferais…)\n\n| réalité | hypothèse (Konjunktiv II) |\n|---|---|\n| Ich bin nicht reich. | Wenn ich reich **wäre**, … |\n| Ich habe kein Auto. | Wenn ich ein Auto **hätte**, … |\n| Ich kann nicht kommen. | Wenn ich kommen **könnte**, … |\n\n## Formes\n\n- **würde + infinitif** pour la plupart des verbes : *ich würde reisen, du würdest helfen*.\n- Formes propres (à utiliser !) : **wäre, hätte, könnte, müsste, dürfte, sollte, wüsste** (wissen), **käme**, **ginge**, **gäbe** (es gäbe = il y aurait).\n\n## La phrase conditionnelle\n\n***Wenn** ich du **wäre**, **würde** ich die Stelle **nehmen**.*\nL’ordre peut s’inverser : *Ich **würde** die Stelle **nehmen**, wenn ich du **wäre**.*\nSans wenn (style écrit) : ***Hätte** ich mehr Geld, **würde** ich ein Haus kaufen.*\n\n## Les souhaits\n\n*Ich **wünschte**, ich **wäre** schon in Deutschland.* · ***Wenn** ich nur besser Deutsch **sprechen könnte**!* · ***Hätte** ich doch mehr Zeit!*\n\n⚠️ Ne jamais mettre *würde* dans la partie avec **wenn** pour *sein/haben/modaux* : ❌ *wenn ich reich sein würde* → ✅ *wenn ich reich wäre*.",
+      "en": "## The unreal: what isn’t true (now)\n\n*Ich habe keine Zeit.* → ***Wenn** ich Zeit **hätte**, **würde** ich mehr Sport **machen**.* (if I had… I would…)\n\n| reality | hypothesis (Konjunktiv II) |\n|---|---|\n| Ich bin nicht reich. | Wenn ich reich **wäre**, … |\n| Ich habe kein Auto. | Wenn ich ein Auto **hätte**, … |\n| Ich kann nicht kommen. | Wenn ich kommen **könnte**, … |\n\n## Forms\n\n- **würde + infinitive** for most verbs: *ich würde reisen, du würdest helfen*.\n- Own forms (do use them!): **wäre, hätte, könnte, müsste, dürfte, sollte, wüsste** (wissen), **käme**, **ginge**, **gäbe** (es gäbe = there would be).\n\n## The conditional sentence\n\n***Wenn** ich du **wäre**, **würde** ich die Stelle **nehmen**.*\nThe order can be reversed: *Ich **würde** die Stelle **nehmen**, wenn ich du **wäre**.*\nWithout wenn (written style): ***Hätte** ich mehr Geld, **würde** ich ein Haus kaufen.*\n\n## Wishes\n\n*Ich **wünschte**, ich **wäre** schon in Deutschland.* · ***Wenn** ich nur besser Deutsch **sprechen könnte**!* · ***Hätte** ich doch mehr Zeit!*\n\n⚠️ Don’t use *würde* in the **wenn** part with *sein/haben/modals*: ❌ *wenn ich reich sein würde* → ✅ *wenn ich reich wäre*.",
+      "ar": "## غير الواقعي: اللي موش صحيح (توا)\n\n*Ich habe keine Zeit.* ← ***Wenn** ich Zeit **hätte**, **würde** ich mehr Sport **machen**.* (لو كان عندي… راني…)\n\n| الواقع | الفرضية (Konjunktiv II) |\n|---|---|\n| Ich bin nicht reich. | Wenn ich reich **wäre**, … |\n| Ich habe kein Auto. | Wenn ich ein Auto **hätte**, … |\n| Ich kann nicht kommen. | Wenn ich kommen **könnte**, … |\n\n## الأشكال\n\n- **würde + مصدر** لأغلب الأفعال: *ich würde reisen، du würdest helfen*.\n- أشكال خاصّة (استعملهم!): **wäre، hätte، könnte، müsste، dürfte، sollte، wüsste** (wissen)، **käme**، **ginge**، **gäbe** (es gäbe = يكون فمّا).\n\n## الجملة الشرطية\n\n***Wenn** ich du **wäre**, **würde** ich die Stelle **nehmen**.*\nتنجم تقلب الترتيب: *Ich **würde** die Stelle **nehmen**, wenn ich du **wäre**.*\nمن غير wenn (كتيبة): ***Hätte** ich mehr Geld, **würde** ich ein Haus kaufen.*\n\n## الأماني\n\n*Ich **wünschte**, ich **wäre** schon in Deutschland.* · ***Wenn** ich nur besser Deutsch **sprechen könnte**!* · ***Hätte** ich doch mehr Zeit!*\n\n⚠️ ما تحطّش *würde* في جزء **wenn** مع *sein/haben/أفعال الإمكانية*: ❌ *wenn ich reich sein würde* ← ✅ *wenn ich reich wäre*."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le Konjunktiv II (würde, wäre, hätte, könnte…)",
+        "en": "Form the Konjunktiv II (würde, wäre, hätte, könnte…)",
+        "ar": "تكوّن الـ Konjunktiv II (würde، wäre، hätte، könnte…)"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Construire une phrase conditionnelle irréelle avec wenn",
+        "en": "Build an unreal conditional sentence with wenn",
+        "ar": "تبني جملة شرطية غير واقعية بـ wenn"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Exprimer un souhait ou un rêve",
+        "en": "Express a wish or a dream",
+        "ar": "تعبّر على أمنية ولا حلم"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Wenn ich mehr Geld hätte, würde ich meine Familie öfter besuchen.",
+       "fr": "Si j’avais plus d’argent, je rendrais visite à ma famille plus souvent.",
+       "en": "If I had more money, I’d visit my family more often.",
+       "ar": "لو كان عندي فلوس أكثر، نزور عايلتي أكثر."
+      },
+      {
+       "de": "Wenn das Wetter besser wäre, könnten wir grillen.",
+       "fr": "S’il faisait meilleur, nous pourrions faire un barbecue.",
+       "en": "If the weather were better, we could have a barbecue.",
+       "ar": "لو كان الطقس خير، نجمو نعملو مشوي."
+      },
+      {
+       "de": "Ich wünschte, ich könnte fließend Deutsch sprechen.",
+       "fr": "J’aimerais pouvoir parler allemand couramment.",
+       "en": "I wish I could speak German fluently.",
+       "ar": "يا ريت نجم نحكي ألماني بطلاقة."
+      },
+      {
+       "de": "An deiner Stelle würde ich das Angebot annehmen.",
+       "fr": "À ta place, j’accepterais l’offre.",
+       "en": "If I were you, I’d accept the offer.",
+       "ar": "لو كنت في بلاصتك، نقبل العرض."
+      },
+      {
+       "de": "Es wäre schön, wenn du kommen könntest.",
+       "fr": "Ce serait bien si tu pouvais venir.",
+       "en": "It would be nice if you could come.",
+       "ar": "يكون باهي كان تنجم تجي."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "wäre",
+       "pos": "VERB",
+       "fr": "serait (sein)",
+       "en": "would be (sein)",
+       "ar": "يكون (sein)"
+      },
+      {
+       "de": "hätte",
+       "pos": "VERB",
+       "fr": "aurait (haben)",
+       "en": "would have (haben)",
+       "ar": "يكون عندو (haben)"
+      },
+      {
+       "de": "würde",
+       "pos": "VERB",
+       "fr": "(conditionnel)",
+       "en": "would",
+       "ar": "(الشرطي)"
+      },
+      {
+       "de": "wünschen",
+       "pos": "VERB",
+       "fr": "souhaiter",
+       "en": "to wish",
+       "ar": "يتمنّى"
+      },
+      {
+       "de": "Angebot",
+       "art": "das",
+       "pl": "Angebote",
+       "pos": "NOUN",
+       "fr": "offre",
+       "en": "offer",
+       "ar": "عرض"
+      },
+      {
+       "de": "fließend",
+       "pos": "ADJECTIVE",
+       "fr": "couramment",
+       "en": "fluent(ly)",
+       "ar": "بطلاقة"
+      },
+      {
+       "de": "annehmen",
+       "pos": "VERB",
+       "fr": "accepter",
+       "en": "to accept",
+       "ar": "يقبل"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Wenn ich Zeit ___, würde ich dir helfen. (haben)",
+        "en": "Complete: Wenn ich Zeit ___, würde ich dir helfen. (haben)",
+        "ar": "كمّل: Wenn ich Zeit ___, würde ich dir helfen. (haben)"
+       },
+       "why": {
+        "fr": "Konjunktiv II de haben : hätte.",
+        "en": "Konjunktiv II of haben: hätte.",
+        "ar": "Konjunktiv II متاع haben: hätte."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "hätte"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Wenn ich reich ___, würde ich reisen.",
+        "en": "Complete: Wenn ich reich ___, würde ich reisen.",
+        "ar": "كمّل: Wenn ich reich ___, würde ich reisen."
+       },
+       "why": {
+        "fr": "Avec sein : wäre (pas würde sein).",
+        "en": "With sein: wäre (not würde sein).",
+        "ar": "مع sein: wäre (موش würde sein)."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "wäre",
+        "würde sein",
+        "war"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich ___ gern in Hamburg wohnen. (werden → Konj. II)",
+        "en": "Complete: Ich ___ gern in Hamburg wohnen. (werden → Konj. II)",
+        "ar": "كمّل: Ich ___ gern in Hamburg wohnen. (werden → Konj. II)"
+       },
+       "why": {
+        "fr": "würde + infinitif.",
+        "en": "würde + infinitive.",
+        "ar": "würde + مصدر."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "würde"
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "wenn … wäre, puis würde + infinitif à la fin.",
+        "en": "wenn … wäre, then würde + infinitive at the end.",
+        "ar": "wenn … wäre، ومن بعد würde + مصدر في الآخر."
+       },
+       "tag": "verb_position_subordinate",
+       "words": [
+        "Wenn",
+        "ich",
+        "du",
+        "wäre",
+        ",",
+        "würde",
+        "ich",
+        "mehr",
+        "lernen"
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Irréel au présent : « Wenn ich das ___, würde ich es dir sagen. »",
+        "en": "Present unreal: \"Wenn ich das ___, würde ich es dir sagen.\"",
+        "ar": "غير واقعي في الحاضر: « Wenn ich das ___, würde ich es dir sagen. »"
+       },
+       "why": {
+        "fr": "wissen → Konj. II : wüsste.",
+        "en": "wissen → Konj. II: wüsste.",
+        "ar": "wissen ← Konj. II: wüsste."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "wüsste",
+        "wusste",
+        "weiß"
+       ],
+       "ok": 0
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wenn ich besser Deutsch sprechen ___, hätte ich mehr Chancen. (können)",
+         "en": "Complete: Wenn ich besser Deutsch sprechen ___, hätte ich mehr Chancen. (können)",
+         "ar": "كمّل: Wenn ich besser Deutsch sprechen ___, hätte ich mehr Chancen. (können)"
+        },
+        "why": {
+         "fr": "können → könnte.",
+         "en": "können → könnte.",
+         "ar": "können ← könnte."
+        },
+        "tag": "modal_verb",
+        "ans": [
+         [
+          "könnte"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : Ich wünschte, ich ___ schon in Berlin.",
+         "en": "Complete: Ich wünschte, ich ___ schon in Berlin.",
+         "ar": "كمّل: Ich wünschte, ich ___ schon in Berlin."
+        },
+        "why": {
+         "fr": "Souhait irréel : ich wünschte, ich wäre…",
+         "en": "Unreal wish: ich wünschte, ich wäre…",
+         "ar": "أمنية غير واقعية: ich wünschte, ich wäre…"
+        },
+        "tag": "verb_conjugation",
+        "opts": [
+         "wäre",
+         "bin",
+         "würde"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Quelle phrase est correcte ?",
+         "en": "Which sentence is correct?",
+         "ar": "أنهي جملة صحيحة؟"
+        },
+        "why": {
+         "fr": "wenn + hätte, puis würde + infinitif.",
+         "en": "wenn + hätte, then würde + infinitive.",
+         "ar": "wenn + hätte، ومن بعد würde + مصدر."
+        },
+        "tag": "verb_conjugation",
+        "opts": [
+         "Wenn ich ein Auto hätte, würde ich zur Arbeit fahren.",
+         "Wenn ich ein Auto haben würde, würde ich zur Arbeit fahren.",
+         "Wenn ich ein Auto hatte, ich würde zur Arbeit fahren."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Écris 3 phrases : « Wenn ich… wäre / hätte / könnte, würde ich… ». Parle de tes rêves.",
+         "en": "Write 3 sentences: \"Wenn ich… wäre / hätte / könnte, würde ich…\". Talk about your dreams.",
+         "ar": "اكتب 3 جمل: « Wenn ich… wäre / hätte / könnte, würde ich… ». احكي على أحلامك."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Wenn ich mehr Zeit hätte, würde ich jeden Tag Sport machen. Wenn ich schon B2 hätte, könnte ich als Pflegefachkraft arbeiten. Wenn ich reich wäre, würde ich meinen Eltern ein Haus kaufen.",
+         "en": "Example of a good answer: Wenn ich mehr Zeit hätte, würde ich jeden Tag Sport machen. Wenn ich schon B2 hätte, könnte ich als Pflegefachkraft arbeiten. Wenn ich reich wäre, würde ich meinen Eltern ein Haus kaufen.",
+         "ar": "مثال على جواب باهي: Wenn ich mehr Zeit hätte, würde ich jeden Tag Sport machen. Wenn ich schon B2 hätte, könnte ich als Pflegefachkraft arbeiten. Wenn ich reich wäre, würde ich meinen Eltern ein Haus kaufen."
+        },
+        "pts": 3,
+        "sample": "Wenn ich mehr Zeit hätte, würde ich jeden Tag Sport machen. Wenn ich schon B2 hätte, könnte ich als Pflegefachkraft arbeiten. Wenn ich reich wäre, würde ich meinen Eltern ein Haus kaufen.",
+        "rubric": "B1 lesson check, writing. Full credit for 3 unreal conditional sentences with correct Konjunktiv II in the wenn-clause (wäre/hätte/könnte, verb at the end) and würde + infinitive (or a Konjunktiv II form) in the main clause with inversion. Partial credit if würde is wrongly used with sein/haben in the wenn-clause or word order errors are frequent. Ignore spelling."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "conseils-et-politesse-b1",
+     "title": {
+      "fr": "Conseiller, reprocher, demander avec tact",
+      "en": "Advising, reproaching, asking tactfully",
+      "ar": "تنصح، تلوم، تطلب بلطف"
+     },
+     "summary": {
+      "fr": "Du solltest… · Du hättest … sollen · Würde es Ihnen etwas ausmachen…?",
+      "en": "Du solltest… · Du hättest … sollen · Würde es Ihnen etwas ausmachen…?",
+      "ar": "Du solltest… · Du hättest … sollen · Würde es Ihnen etwas ausmachen…?"
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Donner un conseil\n\n| | |\n|---|---|\n| *Du **solltest** mehr schlafen.* | Tu devrais… |\n| *An deiner Stelle **würde** ich zum Arzt gehen.* | À ta place… |\n| *Es **wäre** besser, wenn du früher anfangen würdest.* | Ce serait mieux si… |\n| ***Wie wäre es**, wenn wir eine Pause machen?* | Et si… ? |\n| *Ich **an deiner Stelle** würde…* / *Ich **rate** dir, … zu …* | Je te conseille de… |\n\n## Le Konjunktiv II du passé (pour comprendre)\n\n**hätte / wäre + participe** = ce qui aurait pu se passer.\n*Wenn ich früher aufgestanden **wäre**, **hätte** ich den Zug nicht **verpasst**.*\n\nReproche avec un modal (double infinitif) :\n*Du **hättest** mich anrufen **sollen**!* (tu aurais dû m’appeler)\n*Wir **hätten** früher losfahren **müssen**.*\n\n## Demandes très polies (registre formel)\n\n*Würde es Ihnen etwas **ausmachen**, das Fenster zu schließen?* (cela vous dérangerait-il…)\n*Ich **wäre** Ihnen sehr **dankbar**, wenn Sie mir antworten könnten.*\n***Dürfte** ich Sie kurz stören?*\n\n## Nuancer son refus\n\n*Das **würde** ich so nicht sagen.* · *Ich **würde** eher vorschlagen, dass…*",
+      "en": "## Giving advice\n\n| | |\n|---|---|\n| *Du **solltest** mehr schlafen.* | You should… |\n| *An deiner Stelle **würde** ich zum Arzt gehen.* | If I were you… |\n| *Es **wäre** besser, wenn du früher anfangen würdest.* | It would be better if… |\n| ***Wie wäre es**, wenn wir eine Pause machen?* | How about…? |\n| *Ich **rate** dir, … zu …* | I advise you to… |\n\n## Konjunktiv II in the past (to understand)\n\n**hätte / wäre + participle** = what could have happened.\n*Wenn ich früher aufgestanden **wäre**, **hätte** ich den Zug nicht **verpasst**.*\n\nReproach with a modal (double infinitive):\n*Du **hättest** mich anrufen **sollen**!* (you should have called me)\n*Wir **hätten** früher losfahren **müssen**.*\n\n## Very polite requests (formal register)\n\n*Würde es Ihnen etwas **ausmachen**, das Fenster zu schließen?* (would you mind…)\n*Ich **wäre** Ihnen sehr **dankbar**, wenn Sie mir antworten könnten.*\n*Dürfte ich Sie kurz stören?*\n\n## Softening disagreement\n\n*Das **würde** ich so nicht sagen.* · *Ich **würde** eher vorschlagen, dass…*",
+      "ar": "## تعطي نصيحة\n\n| | |\n|---|---|\n| *Du **solltest** mehr schlafen.* | خير لك… |\n| *An deiner Stelle **würde** ich zum Arzt gehen.* | لو كنت في بلاصتك… |\n| *Es **wäre** besser, wenn du früher anfangen würdest.* | يكون خير لو… |\n| ***Wie wäre es**, wenn wir eine Pause machen?* | شنوّة رأيك كان…؟ |\n| *Ich **rate** dir, … zu …* | ننصحك… |\n\n## الـ Konjunktiv II في الماضي (باش تفهم)\n\n**hätte / wäre + participe** = اللي كان ينجم يصير.\n*Wenn ich früher aufgestanden **wäre**, **hätte** ich den Zug nicht **verpasst**.*\n\nلوم مع فعل إمكانية (زوز مصادر):\n*Du **hättest** mich anrufen **sollen**!* (كان لازمك تكلّمني)\n*Wir **hätten** früher losfahren **müssen**.*\n\n## طلبات مؤدّبة برشا (رسمي)\n\n*Würde es Ihnen etwas **ausmachen**, das Fenster zu schließen?* (يقلقك كان…)\n*Ich **wäre** Ihnen sehr **dankbar**, wenn Sie mir antworten könnten.*\n*Dürfte ich Sie kurz stören?*\n\n## تليّن الرفض\n\n*Das **würde** ich so nicht sagen.* · *Ich **würde** eher vorschlagen, dass…*"
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Donner un conseil de plusieurs façons",
+        "en": "Give advice in several ways",
+        "ar": "تعطي نصيحة بأكثر من طريقة"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Comprendre le Konjunktiv II du passé (hätte … sollen)",
+        "en": "Understand the past Konjunktiv II (hätte … sollen)",
+        "ar": "تفهم الـ Konjunktiv II في الماضي (hätte … sollen)"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Formuler une demande formelle très polie",
+        "en": "Write a very polite formal request",
+        "ar": "تكتب طلب رسمي مؤدّب برشا"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Du solltest dich bei mehreren Firmen bewerben.",
+       "fr": "Tu devrais postuler dans plusieurs entreprises.",
+       "en": "You should apply to several companies.",
+       "ar": "خير لك تقدّم في برشا شركات."
+      },
+      {
+       "de": "Du hättest mir früher Bescheid sagen sollen.",
+       "fr": "Tu aurais dû me prévenir plus tôt.",
+       "en": "You should have told me earlier.",
+       "ar": "كان لازمك تعلمني قبل."
+      },
+      {
+       "de": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+       "fr": "Si j’avais su, je serais venu(e).",
+       "en": "If I had known, I would have come.",
+       "ar": "لو كنت نعرف، راني جيت."
+      },
+      {
+       "de": "Würde es Ihnen etwas ausmachen, später anzurufen?",
+       "fr": "Cela vous dérangerait-il de rappeler plus tard ?",
+       "en": "Would you mind calling back later?",
+       "ar": "يقلقك كان تكلّم بعد شويّة؟"
+      },
+      {
+       "de": "Ich wäre Ihnen dankbar, wenn Sie mir die Unterlagen schicken könnten.",
+       "fr": "Je vous serais reconnaissant(e) de m’envoyer les documents.",
+       "en": "I would be grateful if you could send me the documents.",
+       "ar": "نكون ممنون ليك كان تبعثلي الأوراق."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "raten",
+       "pos": "VERB",
+       "fr": "conseiller",
+       "en": "to advise",
+       "ar": "ينصح"
+      },
+      {
+       "de": "ausmachen",
+       "pos": "VERB",
+       "fr": "déranger (es macht mir nichts aus)",
+       "en": "to mind",
+       "ar": "يقلق"
+      },
+      {
+       "de": "dankbar",
+       "pos": "ADJECTIVE",
+       "fr": "reconnaissant",
+       "en": "grateful",
+       "ar": "ممنون"
+      },
+      {
+       "de": "stören",
+       "pos": "VERB",
+       "fr": "déranger",
+       "en": "to disturb",
+       "ar": "يقلق، يزعج"
+      },
+      {
+       "de": "vorschlagen",
+       "pos": "VERB",
+       "fr": "proposer",
+       "en": "to suggest",
+       "ar": "يقترح"
+      },
+      {
+       "de": "Rat",
+       "art": "der",
+       "pl": "Ratschläge",
+       "pos": "NOUN",
+       "fr": "conseil",
+       "en": "advice",
+       "ar": "نصيحة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Le conseil le plus naturel :",
+        "en": "The most natural piece of advice:",
+        "ar": "أطبع نصيحة:"
+       },
+       "why": {
+        "fr": "solltest = tu devrais (conseil).",
+        "en": "solltest = you should (advice).",
+        "ar": "solltest = خير لك (نصيحة)."
+       },
+       "tag": "modal_verb",
+       "opts": [
+        "Du solltest mehr Wasser trinken.",
+        "Du sollst mehr Wasser trinken!",
+        "Du trinkst mehr Wasser."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Du ___ mich anrufen sollen! (haben → Konj. II)",
+        "en": "Complete: Du ___ mich anrufen sollen! (haben → Konj. II)",
+        "ar": "كمّل: Du ___ mich anrufen sollen! (haben → Konj. II)"
+       },
+       "why": {
+        "fr": "Reproche : du hättest … sollen.",
+        "en": "Reproach: du hättest … sollen.",
+        "ar": "لوم: du hättest … sollen."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "hättest"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Wenn ich früher losgefahren ___, wäre ich pünktlich gewesen.",
+        "en": "Complete: Wenn ich früher losgefahren ___, wäre ich pünktlich gewesen.",
+        "ar": "كمّل: Wenn ich früher losgefahren ___, wäre ich pünktlich gewesen."
+       },
+       "why": {
+        "fr": "losfahren → sein : wäre losgefahren.",
+        "en": "losfahren → sein: wäre losgefahren.",
+        "ar": "losfahren ← sein: wäre losgefahren."
+       },
+       "tag": "tense_perfekt",
+       "opts": [
+        "hätte",
+        "wäre",
+        "würde"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Würde es Ihnen etwas ___, die Tür zu schließen?",
+        "en": "Complete: Würde es Ihnen etwas ___, die Tür zu schließen?",
+        "ar": "كمّل: Würde es Ihnen etwas ___, die Tür zu schließen?"
+       },
+       "why": {
+        "fr": "Würde es Ihnen etwas ausmachen… = cela vous dérangerait-il…",
+        "en": "Würde es Ihnen etwas ausmachen… = would you mind…",
+        "ar": "Würde es Ihnen etwas ausmachen… = يقلقك كان…"
+       },
+       "tag": "register",
+       "ans": [
+        [
+         "ausmachen"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "« Wie wäre es, wenn wir morgen anfangen? » est…",
+        "en": "\"Wie wäre es, wenn wir morgen anfangen?\" is…",
+        "ar": "« Wie wäre es, wenn wir morgen anfangen? » هي…"
+       },
+       "why": {
+        "fr": "Wie wäre es…? = Et si… ?",
+        "en": "Wie wäre es…? = How about…?",
+        "ar": "Wie wäre es…؟ = شنوّة رأيك…؟"
+       },
+       "opts": [
+        {
+         "fr": "une proposition",
+         "en": "a suggestion",
+         "ar": "اقتراح"
+        },
+        {
+         "fr": "un reproche",
+         "en": "a reproach",
+         "ar": "لوم"
+        },
+        {
+         "fr": "un refus",
+         "en": "a refusal",
+         "ar": "رفض"
+        }
+       ],
+       "ok": 0
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : An deiner Stelle ___ ich mit dem Chef sprechen. (werden → Konj. II)",
+         "en": "Complete: An deiner Stelle ___ ich mit dem Chef sprechen. (werden → Konj. II)",
+         "ar": "كمّل: An deiner Stelle ___ ich mit dem Chef sprechen. (werden → Konj. II)"
+        },
+        "why": {
+         "fr": "An deiner Stelle würde ich…",
+         "en": "An deiner Stelle würde ich…",
+         "ar": "An deiner Stelle würde ich…"
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "würde"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : Ich ___ Ihnen dankbar, wenn Sie mir schnell antworten könnten.",
+         "en": "Complete: Ich ___ Ihnen dankbar, wenn Sie mir schnell antworten könnten.",
+         "ar": "كمّل: Ich ___ Ihnen dankbar, wenn Sie mir schnell antworten könnten."
+        },
+        "why": {
+         "fr": "Formule formelle : Ich wäre Ihnen dankbar…",
+         "en": "Formal phrase: Ich wäre Ihnen dankbar…",
+         "ar": "عبارة رسمية: Ich wäre Ihnen dankbar…"
+        },
+        "tag": "register",
+        "opts": [
+         "bin",
+         "wäre",
+         "hätte"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "« Wir hätten früher buchen müssen » signifie…",
+         "en": "\"Wir hätten früher buchen müssen\" means…",
+         "ar": "« Wir hätten früher buchen müssen » معناها…"
+        },
+        "why": {
+         "fr": "hätten … müssen = aurions dû.",
+         "en": "hätten … müssen = should have.",
+         "ar": "hätten … müssen = كان لازمنا."
+        },
+        "tag": "modal_verb",
+        "opts": [
+         {
+          "fr": "Nous aurions dû réserver plus tôt.",
+          "en": "We should have booked earlier.",
+          "ar": "كان لازمنا نحجزو قبل."
+         },
+         {
+          "fr": "Nous devons réserver plus tôt.",
+          "en": "We must book earlier.",
+          "ar": "لازمنا نحجزو قبل."
+         },
+         {
+          "fr": "Nous avons réservé plus tôt.",
+          "en": "We booked earlier.",
+          "ar": "حجزنا قبل."
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : Tu devrais te reposer.",
+         "en": "Translate: You should rest.",
+         "ar": "ترجم: خير لك ترتاح."
+        },
+        "why": {
+         "fr": "Du solltest dich ausruhen.",
+         "en": "Du solltest dich ausruhen.",
+         "ar": "Du solltest dich ausruhen."
+        },
+        "tag": "modal_verb",
+        "ans": [
+         "Du solltest dich ausruhen.",
+         "Du solltest dich erholen."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "connecteurs-doubles",
+     "title": {
+      "fr": "Les connecteurs doubles : entweder … oder, sowohl … als auch",
+      "en": "Two-part connectors: entweder … oder, sowohl … als auch",
+      "ar": "الروابط المزدوجة: entweder … oder، sowohl … als auch"
+     },
+     "summary": {
+      "fr": "Nuancer : nicht nur … sondern auch, weder … noch, je … desto.",
+      "en": "Nuance: nicht nur … sondern auch, weder … noch, je … desto.",
+      "ar": "تفصّل: nicht nur … sondern auch، weder … noch، je … desto."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Les connecteurs en deux parties\n\n| connecteur | sens | exemple |\n|---|---|---|\n| **entweder … oder** | soit … soit | *Wir fahren **entweder** mit dem Zug **oder** mit dem Bus.* |\n| **sowohl … als auch** | aussi bien … que | *Sie spricht **sowohl** Arabisch **als auch** Deutsch.* |\n| **nicht nur … sondern auch** | non seulement … mais aussi | *Der Job ist **nicht nur** interessant, **sondern auch** gut bezahlt.* |\n| **weder … noch** | ni … ni | *Ich habe **weder** Zeit **noch** Geld.* |\n| **zwar … aber** | certes … mais | *Die Wohnung ist **zwar** klein, **aber** gemütlich.* |\n| **je … desto** | plus … plus | ***Je** mehr ich übe, **desto** besser spreche ich.* |\n\n## Ordre des mots\n\n- *entweder, zwar, nicht nur* en tête de phrase → inversion possible : ***Entweder** komme ich morgen **oder** übermorgen.*\n- **weder … noch** contient déjà la négation : pas de *nicht* ni de *kein* en plus.\n- **je … desto** : *je* + subordonnée (verbe à la fin), puis *desto* + comparatif + **verbe** + sujet :\n  *Je **länger** ich in Deutschland **wohne**, **desto besser verstehe** ich die Kultur.*\n\n## Pourquoi c’est important ?\n\nAu B1 (et au B2), les examinateurs valorisent les **phrases nuancées** à l’écrit et à l’oral.",
+      "en": "## Two-part connectors\n\n| connector | meaning | example |\n|---|---|---|\n| **entweder … oder** | either … or | *Wir fahren **entweder** mit dem Zug **oder** mit dem Bus.* |\n| **sowohl … als auch** | both … and | *Sie spricht **sowohl** Arabisch **als auch** Deutsch.* |\n| **nicht nur … sondern auch** | not only … but also | *Der Job ist **nicht nur** interessant, **sondern auch** gut bezahlt.* |\n| **weder … noch** | neither … nor | *Ich habe **weder** Zeit **noch** Geld.* |\n| **zwar … aber** | admittedly … but | *Die Wohnung ist **zwar** klein, **aber** gemütlich.* |\n| **je … desto** | the more … the more | ***Je** mehr ich übe, **desto** besser spreche ich.* |\n\n## Word order\n\n- *entweder, zwar, nicht nur* at the start → inversion possible: ***Entweder** komme ich morgen **oder** übermorgen.*\n- **weder … noch** already contains the negation: no extra *nicht* or *kein*.\n- **je … desto**: *je* + subordinate clause (verb at the end), then *desto* + comparative + **verb** + subject:\n  *Je **länger** ich in Deutschland **wohne**, **desto besser verstehe** ich die Kultur.*\n\n## Why it matters\n\nAt B1 (and B2), examiners reward **nuanced sentences** in writing and speaking.",
+      "ar": "## الروابط اللي في جزئين\n\n| الرابط | المعنى | مثال |\n|---|---|---|\n| **entweder … oder** | يا … يا | *Wir fahren **entweder** mit dem Zug **oder** mit dem Bus.* |\n| **sowohl … als auch** | كيف … كيف | *Sie spricht **sowohl** Arabisch **als auch** Deutsch.* |\n| **nicht nur … sondern auch** | موش برك … أما زادة | *Der Job ist **nicht nur** interessant, **sondern auch** gut bezahlt.* |\n| **weder … noch** | لا … لا | *Ich habe **weder** Zeit **noch** Geld.* |\n| **zwar … aber** | صحيح … أما | *Die Wohnung ist **zwar** klein, **aber** gemütlich.* |\n| **je … desto** | ما … ما | ***Je** mehr ich übe, **desto** besser spreche ich.* |\n\n## ترتيب الكلمات\n\n- *entweder، zwar، nicht nur* في أوّل الجملة ← قلبان ممكن: ***Entweder** komme ich morgen **oder** übermorgen.*\n- **weder … noch** فيها ديجا النفي: ما تزيدش *nicht* ولا *kein*.\n- **je … desto**: *je* + جملة تابعة (الفعل في الآخر)، ومن بعد *desto* + مقارنة + **فعل** + فاعل:\n  *Je **länger** ich in Deutschland **wohne**, **desto besser verstehe** ich die Kultur.*\n\n## علاش مهم؟\n\nفي B1 (و B2)، الممتحنين يعطيو قيمة **للجمل المفصّلة** في الكتيبة والحكي."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser les connecteurs doubles correctement",
+        "en": "Use two-part connectors correctly",
+        "ar": "تستعمل الروابط المزدوجة صحيح"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Construire une phrase avec je … desto",
+        "en": "Build a sentence with je … desto",
+        "ar": "تبني جملة بـ je … desto"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Nuancer une description ou un avis",
+        "en": "Add nuance to a description or opinion",
+        "ar": "تفصّل وصف ولا رأي"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich trinke entweder Tee oder Wasser.",
+       "fr": "Je bois soit du thé, soit de l’eau.",
+       "en": "I drink either tea or water.",
+       "ar": "نشرب يا تاي يا ماء."
+      },
+      {
+       "de": "Sie ist nicht nur Krankenschwester, sondern auch Mutter von drei Kindern.",
+       "fr": "Elle n’est pas seulement infirmière, mais aussi mère de trois enfants.",
+       "en": "She’s not only a nurse but also a mother of three.",
+       "ar": "هي موش برك فرملية، أما زادة أم لثلاثة صغار."
+      },
+      {
+       "de": "Er spricht weder Englisch noch Französisch.",
+       "fr": "Il ne parle ni anglais ni français.",
+       "en": "He speaks neither English nor French.",
+       "ar": "ما يحكي لا إنقليزي لا فرنسي."
+      },
+      {
+       "de": "Die Arbeit ist zwar anstrengend, aber sie macht Spaß.",
+       "fr": "Le travail est certes fatigant, mais il est amusant.",
+       "en": "The work is tiring, but it’s fun.",
+       "ar": "الخدمة صحيح متعبة، أما تعجب."
+      },
+      {
+       "de": "Je früher du anfängst, desto schneller bist du fertig.",
+       "fr": "Plus tôt tu commences, plus vite tu as fini.",
+       "en": "The earlier you start, the sooner you finish.",
+       "ar": "ما تبدا بكري، ما تكمّل بالزربة."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "entweder … oder",
+       "pos": "PHRASE",
+       "fr": "soit … soit",
+       "en": "either … or",
+       "ar": "يا … يا"
+      },
+      {
+       "de": "sowohl … als auch",
+       "pos": "PHRASE",
+       "fr": "aussi bien … que",
+       "en": "both … and",
+       "ar": "كيف … كيف"
+      },
+      {
+       "de": "weder … noch",
+       "pos": "PHRASE",
+       "fr": "ni … ni",
+       "en": "neither … nor",
+       "ar": "لا … لا"
+      },
+      {
+       "de": "je … desto",
+       "pos": "PHRASE",
+       "fr": "plus … plus",
+       "en": "the more … the more",
+       "ar": "ما … ما"
+      },
+      {
+       "de": "anstrengend",
+       "pos": "ADJECTIVE",
+       "fr": "fatigant",
+       "en": "tiring",
+       "ar": "متعب"
+      },
+      {
+       "de": "gemütlich",
+       "pos": "ADJECTIVE",
+       "fr": "confortable, chaleureux",
+       "en": "cosy",
+       "ar": "مريح"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich habe ___ Zeit noch Lust.",
+        "en": "Complete: Ich habe ___ Zeit noch Lust.",
+        "ar": "كمّل: Ich habe ___ Zeit noch Lust."
+       },
+       "why": {
+        "fr": "weder … noch = ni … ni.",
+        "en": "weder … noch = neither … nor.",
+        "ar": "weder … noch = لا … لا."
+       },
+       "opts": [
+        "entweder",
+        "weder",
+        "sowohl"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Sie spricht sowohl Deutsch ___ auch Englisch.",
+        "en": "Complete: Sie spricht sowohl Deutsch ___ auch Englisch.",
+        "ar": "كمّل: Sie spricht sowohl Deutsch ___ auch Englisch."
+       },
+       "why": {
+        "fr": "sowohl … als auch.",
+        "en": "sowohl … als auch.",
+        "ar": "sowohl … als auch."
+       },
+       "ans": [
+        [
+         "als"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Wir fahren ___ heute oder morgen.",
+        "en": "Complete: Wir fahren ___ heute oder morgen.",
+        "ar": "كمّل: Wir fahren ___ heute oder morgen."
+       },
+       "why": {
+        "fr": "entweder … oder.",
+        "en": "entweder … oder.",
+        "ar": "entweder … oder."
+       },
+       "opts": [
+        "entweder",
+        "weder",
+        "zwar"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Je mehr ich lese, ___ verstehe ich.",
+        "en": "Complete: Je mehr ich lese, ___ verstehe ich.",
+        "ar": "كمّل: Je mehr ich lese, ___ verstehe ich."
+       },
+       "why": {
+        "fr": "desto + comparatif + verbe + sujet.",
+        "en": "desto + comparative + verb + subject.",
+        "ar": "desto + مقارنة + فعل + فاعل."
+       },
+       "tag": "word_order",
+       "opts": [
+        "desto besser",
+        "desto ich besser",
+        "besser desto"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das Hotel war ___ teuer, aber sehr schön.",
+        "en": "Complete: Das Hotel war ___ teuer, aber sehr schön.",
+        "ar": "كمّل: Das Hotel war ___ teuer, aber sehr schön."
+       },
+       "why": {
+        "fr": "zwar … aber = certes … mais.",
+        "en": "zwar … aber = admittedly … but.",
+        "ar": "zwar … aber = صحيح … أما."
+       },
+       "ans": [
+        [
+         "zwar"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Der Job ist nicht nur gut bezahlt, ___ auch interessant.",
+         "en": "Complete: Der Job ist nicht nur gut bezahlt, ___ auch interessant.",
+         "ar": "كمّل: Der Job ist nicht nur gut bezahlt, ___ auch interessant."
+        },
+        "why": {
+         "fr": "nicht nur … sondern auch.",
+         "en": "nicht nur … sondern auch.",
+         "ar": "nicht nur … sondern auch."
+        },
+        "ans": [
+         [
+          "sondern"
+         ]
+        ]
+       },
+       {
+        "t": "tf",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "« Ich habe weder kein Auto noch kein Fahrrad » est correct.",
+         "en": "\"Ich habe weder kein Auto noch kein Fahrrad\" is correct.",
+         "ar": "« Ich habe weder kein Auto noch kein Fahrrad » صحيحة."
+        },
+        "why": {
+         "fr": "weder … noch est déjà négatif : Ich habe weder ein Auto noch ein Fahrrad.",
+         "en": "weder … noch is already negative: Ich habe weder ein Auto noch ein Fahrrad.",
+         "ar": "weder … noch فيها النفي: Ich habe weder ein Auto noch ein Fahrrad."
+        },
+        "tag": "negation",
+        "ok": false
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "je + verbe à la fin ; desto + comparatif + verbe.",
+         "en": "je + verb at the end; desto + comparative + verb.",
+         "ar": "je + فعل في الآخر؛ desto + مقارنة + فعل."
+        },
+        "tag": "word_order",
+        "words": [
+         "Je",
+         "länger",
+         "ich",
+         "hier",
+         "wohne",
+         ",",
+         "desto",
+         "besser",
+         "gefällt",
+         "es",
+         "mir"
+        ]
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Décris ta ville en 2 ou 3 phrases avec au moins deux connecteurs doubles (zwar … aber, nicht nur … sondern auch, weder … noch…).",
+         "en": "Describe your town in 2 or 3 sentences with at least two two-part connectors (zwar … aber, nicht nur … sondern auch, weder … noch…).",
+         "ar": "وصف مدينتك في 2 ولا 3 جمل بزوز روابط مزدوجة على الأقل (zwar … aber، nicht nur … sondern auch، weder … noch…)."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Sfax ist zwar nicht sehr schön, aber die Menschen sind sehr freundlich. Die Stadt ist nicht nur ein wichtiger Hafen, sondern auch ein Zentrum für Industrie.",
+         "en": "Example of a good answer: Sfax ist zwar nicht sehr schön, aber die Menschen sind sehr freundlich. Die Stadt ist nicht nur ein wichtiger Hafen, sondern auch ein Zentrum für Industrie.",
+         "ar": "مثال على جواب باهي: Sfax ist zwar nicht sehr schön, aber die Menschen sind sehr freundlich. Die Stadt ist nicht nur ein wichtiger Hafen, sondern auch ein Zentrum für Industrie."
+        },
+        "pts": 3,
+        "sample": "Sfax ist zwar nicht sehr schön, aber die Menschen sind sehr freundlich. Die Stadt ist nicht nur ein wichtiger Hafen, sondern auch ein Zentrum für Industrie.",
+        "rubric": "B1 lesson check, writing. Full credit if the text describes a town in 2-3 sentences and correctly uses at least two two-part connectors (with correct partner word and no double negation with weder…noch). Partial credit for one correct connector. Ignore spelling."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

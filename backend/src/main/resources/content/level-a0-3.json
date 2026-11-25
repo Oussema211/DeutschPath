@@ -1,0 +1,1080 @@
+{
+ "cefr": "A0",
+ "modules": [
+  {
+   "slug": "premiers-mots-grammaire",
+   "title": {
+    "fr": "Premiers mots de grammaire",
+    "en": "First grammar words",
+    "ar": "أوّل قواعد"
+   },
+   "description": {
+    "fr": "Les articles, les pronoms, le verbe sein et les questions.",
+    "en": "Articles, pronouns, the verb sein and questions.",
+    "ar": "الأدوات، الضمائر، الفعل sein والأسئلة."
+   },
+   "lessons": [
+    {
+     "slug": "articles-der-die-das",
+     "title": {
+      "fr": "Les articles der, die, das",
+      "en": "The articles der, die, das",
+      "ar": "الأدوات der، die، das"
+     },
+     "summary": {
+      "fr": "Les trois genres et pourquoi apprendre chaque nom avec son article.",
+      "en": "The three genders and why you learn every noun with its article.",
+      "ar": "الأجناس الثلاثة وعلاش تحفظ كل إسم مع الأداة متاعو."
+     },
+     "min": 18,
+     "explain": {
+      "fr": "## Trois genres\n\n- **der** : masculin — *der Tisch* (la table)\n- **die** : féminin — *die Lampe*\n- **das** : neutre — *das Buch*\n\nLe genre allemand ne suit pas le français ni l’arabe : « la table » → **der** Tisch, « la fille » → **das** Mädchen.\n\n## La règle d’or\n\nApprends **toujours** un nom avec son article : pas *Tisch*, mais **der Tisch**. Dans DeutschPath, les couleurs t’aident : **bleu = der**, **rouge = die**, **vert = das**.\n\n## Quelques indices fiables\n\n- **-chen, -lein** → das : *das Mädchen, das Brötchen*\n- **-ung, -heit, -keit, -schaft** → die : *die Wohnung, die Freiheit*\n- jours, mois, saisons → der : *der Montag, der Juli*\n- personnes masculines/féminines → *der Vater, die Mutter*\n\n## Au pluriel\n\nL’article défini est **toujours die** : *die Tische, die Bücher*.\n\n## Les noms ont une majuscule\n\nTous les noms s’écrivent avec une majuscule : *das Haus, die Schule*.",
+      "en": "## Three genders\n\n- **der**: masculine — *der Tisch* (table)\n- **die**: feminine — *die Lampe*\n- **das**: neuter — *das Buch*\n\nGerman gender does not follow French or Arabic: « la table » → **der** Tisch, \"girl\" → **das** Mädchen.\n\n## The golden rule\n\n**Always** learn a noun with its article: not *Tisch* but **der Tisch**. In DeutschPath the colours help: **blue = der**, **red = die**, **green = das**.\n\n## Some reliable hints\n\n- **-chen, -lein** → das: *das Mädchen, das Brötchen*\n- **-ung, -heit, -keit, -schaft** → die: *die Wohnung, die Freiheit*\n- days, months, seasons → der: *der Montag, der Juli*\n- male/female people → *der Vater, die Mutter*\n\n## In the plural\n\nThe definite article is **always die**: *die Tische, die Bücher*.\n\n## Nouns have a capital letter\n\nAll nouns start with a capital: *das Haus, die Schule*.",
+      "ar": "## ثلاثة أجناس\n\n- **der**: مذكّر — *der Tisch* (الطاولة)\n- **die**: مؤنّث — *die Lampe*\n- **das**: محايد — *das Buch*\n\nالجنس في الألماني ما يتبّعش الفرنساوي ولا العربي: « الطاولة » ← **der** Tisch، « الطفلة » ← **das** Mädchen.\n\n## القاعدة الذهبية\n\nاحفظ **ديما** الإسم مع الأداة متاعو: موش *Tisch*، أما **der Tisch**. في DeutschPath الألوان تعاونك: **أزرق = der**، **أحمر = die**، **أخضر = das**.\n\n## شويّة علامات مضمونة\n\n- **-chen، -lein** ← das: *das Mädchen، das Brötchen*\n- **-ung، -heit، -keit، -schaft** ← die: *die Wohnung، die Freiheit*\n- الأيام، الشهور، الفصول ← der: *der Montag، der Juli*\n- الأشخاص رجال/نساء ← *der Vater، die Mutter*\n\n## في الجمع\n\nالأداة **ديما die**: *die Tische، die Bücher*.\n\n## الأسماء بحرف كبير\n\nالأسماء الكل تتكتب بحرف كبير: *das Haus، die Schule*."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Reconnaître der, die, das",
+        "en": "Recognise der, die, das",
+        "ar": "تعرف der، die، das"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser les indices de genre (-ung, -chen)",
+        "en": "Use gender hints (-ung, -chen)",
+        "ar": "تستعمل علامات الجنس (-ung، -chen)"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "gETouvs9mUk",
+       "by": "Learn German",
+       "title": {
+        "fr": "Les articles der, die, das (vidéo en anglais)",
+        "en": "Articles der, die, das",
+        "ar": "الأدوات der، die، das (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "der Tisch, die Lampe, das Buch",
+       "fr": "la table, la lampe, le livre",
+       "en": "the table, the lamp, the book",
+       "ar": "الطاولة، اللمبة، الكتاب"
+      },
+      {
+       "de": "das Mädchen",
+       "fr": "la fille",
+       "en": "the girl",
+       "ar": "الطفلة",
+       "note": {
+        "fr": "-chen = das",
+        "en": "-chen = das",
+        "ar": "-chen = das"
+       }
+      },
+      {
+       "de": "die Wohnung",
+       "fr": "l’appartement",
+       "en": "the flat",
+       "ar": "الشقّة",
+       "note": {
+        "fr": "-ung = die",
+        "en": "-ung = die",
+        "ar": "-ung = die"
+       }
+      },
+      {
+       "de": "der Vater und die Mutter",
+       "fr": "le père et la mère",
+       "en": "the father and the mother",
+       "ar": "الأب والأم"
+      },
+      {
+       "de": "die Bücher",
+       "fr": "les livres",
+       "en": "the books",
+       "ar": "الكتب",
+       "note": {
+        "fr": "pluriel = die",
+        "en": "plural = die",
+        "ar": "الجمع = die"
+       }
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Tisch",
+       "art": "der",
+       "pl": "Tische",
+       "pos": "NOUN",
+       "fr": "table",
+       "en": "table",
+       "ar": "طاولة"
+      },
+      {
+       "de": "Lampe",
+       "art": "die",
+       "pl": "Lampen",
+       "pos": "NOUN",
+       "fr": "lampe",
+       "en": "lamp",
+       "ar": "لمبة"
+      },
+      {
+       "de": "Haus",
+       "art": "das",
+       "pl": "Häuser",
+       "pos": "NOUN",
+       "fr": "maison",
+       "en": "house",
+       "ar": "دار"
+      },
+      {
+       "de": "Wohnung",
+       "art": "die",
+       "pl": "Wohnungen",
+       "pos": "NOUN",
+       "fr": "appartement",
+       "en": "flat",
+       "ar": "شقّة"
+      },
+      {
+       "de": "Stuhl",
+       "art": "der",
+       "pl": "Stühle",
+       "pos": "NOUN",
+       "fr": "chaise",
+       "en": "chair",
+       "ar": "كرسي"
+      },
+      {
+       "de": "Brötchen",
+       "art": "das",
+       "pl": "Brötchen",
+       "pos": "NOUN",
+       "fr": "petit pain",
+       "en": "bread roll",
+       "ar": "خبزة صغيرة"
+      },
+      {
+       "de": "Zeitung",
+       "art": "die",
+       "pl": "Zeitungen",
+       "pos": "NOUN",
+       "fr": "journal",
+       "en": "newspaper",
+       "ar": "جريدة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Quel est l’article de « Mädchen » ?",
+        "en": "What is the article of \"Mädchen\"?",
+        "ar": "شنيّة الأداة متاع « Mädchen »؟"
+       },
+       "opts": [
+        "das",
+        "die",
+        "der"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Les mots en -chen sont neutres : das Mädchen.",
+        "en": "Words ending in -chen are neuter: das Mädchen.",
+        "ar": "الكلمات اللي تكمل بـ -chen محايدة: das Mädchen."
+       },
+       "tag": "article_gender"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Quel est l’article de « Zeitung » ?",
+        "en": "What is the article of \"Zeitung\"?",
+        "ar": "شنيّة الأداة متاع « Zeitung »؟"
+       },
+       "opts": [
+        "die",
+        "der",
+        "das"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "-ung → die : die Zeitung.",
+        "en": "-ung → die: die Zeitung.",
+        "ar": "-ung ← die: die Zeitung."
+       },
+       "tag": "article_gender"
+      },
+      {
+       "t": "match",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque nom à son article.",
+        "en": "Match each noun with its article.",
+        "ar": "ربط كل إسم بالأداة متاعو."
+       },
+       "pairs": [
+        [
+         "Tisch",
+         "der"
+        ],
+        [
+         "Lampe",
+         "die"
+        ],
+        [
+         "Buch",
+         "das"
+        ]
+       ],
+       "why": {
+        "fr": "der Tisch, die Lampe, das Buch.",
+        "en": "der Tisch, die Lampe, das Buch.",
+        "ar": "der Tisch، die Lampe، das Buch."
+       },
+       "tag": "article_gender"
+      },
+      {
+       "t": "tf",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Au pluriel, l’article défini est toujours « die ».",
+        "en": "In the plural, the definite article is always \"die\".",
+        "ar": "في الجمع، الأداة ديما « die »."
+       },
+       "ok": true,
+       "why": {
+        "fr": "die Tische, die Lampen, die Bücher.",
+        "en": "die Tische, die Lampen, die Bücher.",
+        "ar": "die Tische، die Lampen، die Bücher."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète avec l’article : ___ Montag",
+        "en": "Complete with the article: ___ Montag",
+        "ar": "كمّل بالأداة: ___ Montag"
+       },
+       "ans": [
+        [
+         "der"
+        ]
+       ],
+       "why": {
+        "fr": "Les jours sont masculins : der Montag.",
+        "en": "Days are masculine: der Montag.",
+        "ar": "الأيام مذكّرة: der Montag."
+       },
+       "tag": "article_gender"
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Quel est l’article de « Haus » ?",
+         "en": "What is the article of \"Haus\"?",
+         "ar": "شنيّة الأداة متاع « Haus »؟"
+        },
+        "opts": [
+         "das",
+         "der",
+         "die"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "das Haus.",
+         "en": "das Haus.",
+         "ar": "das Haus."
+        },
+        "tag": "article_gender"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Quel article pour « Freiheit » (la liberté) ?",
+         "en": "Which article for \"Freiheit\" (freedom)?",
+         "ar": "أنا أداة لـ « Freiheit » (الحرية)؟"
+        },
+        "opts": [
+         "die",
+         "das",
+         "der"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "-heit → die.",
+         "en": "-heit → die.",
+         "ar": "-heit ← die."
+        },
+        "tag": "article_gender"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : ___ Bücher (pluriel)",
+         "en": "Complete: ___ Bücher (plural)",
+         "ar": "كمّل: ___ Bücher (جمع)"
+        },
+        "ans": [
+         [
+          "die"
+         ]
+        ],
+        "why": {
+         "fr": "Pluriel → die.",
+         "en": "Plural → die.",
+         "ar": "الجمع ← die."
+        }
+       },
+       {
+        "t": "tf",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "En allemand, les noms s’écrivent avec une majuscule.",
+         "en": "In German, nouns are written with a capital letter.",
+         "ar": "في الألماني، الأسماء تتكتب بحرف كبير."
+        },
+        "ok": true,
+        "why": {
+         "fr": "Toujours : das Haus, die Schule.",
+         "en": "Always: das Haus, die Schule.",
+         "ar": "ديما: das Haus، die Schule."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "pronoms-et-sein",
+     "title": {
+      "fr": "Les pronoms et le verbe sein",
+      "en": "Pronouns and the verb sein",
+      "ar": "الضمائر والفعل sein"
+     },
+     "summary": {
+      "fr": "ich, du, er, sie… et le verbe le plus important : sein (être).",
+      "en": "ich, du, er, sie… and the most important verb: sein (to be).",
+      "ar": "ich، du، er، sie… والفعل الأهمّ: sein (كان)."
+     },
+     "min": 16,
+     "explain": {
+      "fr": "## Les pronoms personnels\n\n| | singulier | pluriel |\n|---|---|---|\n| 1 | **ich** (je) | **wir** (nous) |\n| 2 | **du** (tu) | **ihr** (vous, plusieurs amis) |\n| 3 | **er / sie / es** (il / elle / neutre) | **sie** (ils, elles) |\n| poli | **Sie** (vous) | **Sie** |\n\n## Le verbe sein (être) — irrégulier\n\n| | sein |\n|---|---|\n| ich | **bin** |\n| du | **bist** |\n| er/sie/es | **ist** |\n| wir | **sind** |\n| ihr | **seid** |\n| sie/Sie | **sind** |\n\n## Exemples\n\n- *Ich **bin** Student.* (pas d’article pour un métier)\n- *Du **bist** nett.*\n- *Er **ist** aus Tunesien.*\n- *Wir **sind** müde.*\n\n## Attention : sie, sie, Sie\n\n- **sie ist** = elle est\n- **sie sind** = ils/elles sont\n- **Sie sind** = vous êtes (poli)\n\nLe verbe t’aide à savoir de qui on parle.",
+      "en": "## Personal pronouns\n\n| | singular | plural |\n|---|---|---|\n| 1 | **ich** (I) | **wir** (we) |\n| 2 | **du** (you) | **ihr** (you, several friends) |\n| 3 | **er / sie / es** (he / she / it) | **sie** (they) |\n| polite | **Sie** (you) | **Sie** |\n\n## The verb sein (to be) — irregular\n\n| | sein |\n|---|---|\n| ich | **bin** |\n| du | **bist** |\n| er/sie/es | **ist** |\n| wir | **sind** |\n| ihr | **seid** |\n| sie/Sie | **sind** |\n\n## Examples\n\n- *Ich **bin** Student.* (no article with a job)\n- *Du **bist** nett.*\n- *Er **ist** aus Tunesien.*\n- *Wir **sind** müde.*\n\n## Careful: sie, sie, Sie\n\n- **sie ist** = she is\n- **sie sind** = they are\n- **Sie sind** = you are (polite)\n\nThe verb tells you who is meant.",
+      "ar": "## الضمائر\n\n| | مفرد | جمع |\n|---|---|---|\n| 1 | **ich** (أنا) | **wir** (أحنا) |\n| 2 | **du** (إنت) | **ihr** (إنتوما، صحاب) |\n| 3 | **er / sie / es** (هو / هي / محايد) | **sie** (هوما) |\n| احترام | **Sie** (حضرتك) | **Sie** |\n\n## الفعل sein (كان/يكون) — شاذّ\n\n| | sein |\n|---|---|\n| ich | **bin** |\n| du | **bist** |\n| er/sie/es | **ist** |\n| wir | **sind** |\n| ihr | **seid** |\n| sie/Sie | **sind** |\n\n## أمثلة\n\n- *Ich **bin** Student.* (بلا أداة مع المهنة)\n- *Du **bist** nett.*\n- *Er **ist** aus Tunesien.*\n- *Wir **sind** müde.*\n\n## ردّ بالك: sie، sie، Sie\n\n- **sie ist** = هي\n- **sie sind** = هوما\n- **Sie sind** = حضرتك (احترام)\n\nالفعل يعاونك تعرف على شكون نحكيو."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Connaître les pronoms personnels",
+        "en": "Know the personal pronouns",
+        "ar": "تعرف الضمائر"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Conjuguer sein au présent",
+        "en": "Conjugate sein in the present",
+        "ar": "تصرّف sein في الحاضر"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "hY4lHC6YZuQ",
+       "by": "Learn German",
+       "title": {
+        "fr": "Les pronoms personnels (vidéo en anglais)",
+        "en": "Personal pronouns",
+        "ar": "الضمائر (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich bin Krankenpfleger.",
+       "fr": "Je suis infirmier.",
+       "en": "I am a nurse.",
+       "ar": "أنا فرملي."
+      },
+      {
+       "de": "Bist du müde?",
+       "fr": "Tu es fatigué ?",
+       "en": "Are you tired?",
+       "ar": "إنت فادد/عيّان؟"
+      },
+      {
+       "de": "Sie ist aus Sfax.",
+       "fr": "Elle est de Sfax.",
+       "en": "She is from Sfax.",
+       "ar": "هي من صفاقس."
+      },
+      {
+       "de": "Wir sind in Köln.",
+       "fr": "Nous sommes à Cologne.",
+       "en": "We are in Cologne.",
+       "ar": "أحنا في كولونيا."
+      },
+      {
+       "de": "Seid ihr bereit?",
+       "fr": "Vous êtes prêts ?",
+       "en": "Are you ready? (you all)",
+       "ar": "إنتوما حاضرين؟"
+      },
+      {
+       "de": "Sind Sie Frau Becker?",
+       "fr": "Êtes-vous Madame Becker ?",
+       "en": "Are you Mrs Becker?",
+       "ar": "حضرتك مدام Becker؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "sein",
+       "pos": "VERB",
+       "fr": "être",
+       "en": "to be",
+       "ar": "كان"
+      },
+      {
+       "de": "müde",
+       "pos": "ADJECTIVE",
+       "fr": "fatigué",
+       "en": "tired",
+       "ar": "عيّان"
+      },
+      {
+       "de": "nett",
+       "pos": "ADJECTIVE",
+       "fr": "gentil",
+       "en": "nice",
+       "ar": "ظريف"
+      },
+      {
+       "de": "Student",
+       "art": "der",
+       "pl": "Studenten",
+       "pos": "NOUN",
+       "fr": "étudiant",
+       "en": "student",
+       "ar": "طالب"
+      },
+      {
+       "de": "bereit",
+       "pos": "ADJECTIVE",
+       "fr": "prêt",
+       "en": "ready",
+       "ar": "حاضر"
+      },
+      {
+       "de": "hier",
+       "pos": "ADVERB",
+       "fr": "ici",
+       "en": "here",
+       "ar": "هوني"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich ___ aus Tunesien.",
+        "en": "Complete: Ich ___ aus Tunesien.",
+        "ar": "كمّل: Ich ___ aus Tunesien."
+       },
+       "ans": [
+        [
+         "bin"
+        ]
+       ],
+       "why": {
+        "fr": "ich bin.",
+        "en": "ich bin.",
+        "ar": "ich bin."
+       },
+       "tag": "verb_sein"
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Wir ___ müde.",
+        "en": "Complete: Wir ___ müde.",
+        "ar": "كمّل: Wir ___ müde."
+       },
+       "ans": [
+        [
+         "sind"
+        ]
+       ],
+       "why": {
+        "fr": "wir sind.",
+        "en": "wir sind.",
+        "ar": "wir sind."
+       },
+       "tag": "verb_sein"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Du ___ sehr nett.",
+        "en": "Complete: Du ___ sehr nett.",
+        "ar": "كمّل: Du ___ sehr nett."
+       },
+       "opts": [
+        "bist",
+        "ist",
+        "bin"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "du bist.",
+        "en": "du bist.",
+        "ar": "du bist."
+       },
+       "tag": "verb_sein"
+      },
+      {
+       "t": "match",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Associe le pronom et la forme de sein.",
+        "en": "Match the pronoun and the form of sein.",
+        "ar": "ربط الضمير بتصريف sein."
+       },
+       "pairs": [
+        [
+         "er",
+         "ist"
+        ],
+        [
+         "ihr",
+         "seid"
+        ],
+        [
+         "ich",
+         "bin"
+        ],
+        [
+         "du",
+         "bist"
+        ]
+       ],
+       "why": {
+        "fr": "er ist, ihr seid, ich bin, du bist.",
+        "en": "er ist, ihr seid, ich bin, du bist.",
+        "ar": "er ist، ihr seid، ich bin، du bist."
+       },
+       "tag": "verb_sein"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "« Sie sind aus Tunis. » (Sie avec majuscule, en début de phrase) peut vouloir dire…",
+        "en": "\"Sie sind aus Tunis.\" (at the start of a sentence) can mean…",
+        "ar": "« Sie sind aus Tunis. » (في أوّل الجملة) تنجم تعني…"
+       },
+       "opts": [
+        {
+         "fr": "ils sont / vous êtes de Tunis",
+         "en": "they are / you are from Tunis",
+         "ar": "هوما / حضرتك من تونس"
+        },
+        {
+         "fr": "elle est de Tunis",
+         "en": "she is from Tunis",
+         "ar": "هي من تونس"
+        },
+        {
+         "fr": "je suis de Tunis",
+         "en": "I am from Tunis",
+         "ar": "أنا من تونس"
+        }
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "sind = pluriel ou poli. Elle est = sie ist.",
+        "en": "sind = plural or polite. She is = sie ist.",
+        "ar": "sind = جمع ولا احترام. هي = sie ist."
+       }
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Er ___ Lehrer.",
+         "en": "Complete: Er ___ Lehrer.",
+         "ar": "كمّل: Er ___ Lehrer."
+        },
+        "ans": [
+         [
+          "ist"
+         ]
+        ],
+        "why": {
+         "fr": "er ist.",
+         "en": "er ist.",
+         "ar": "er ist."
+        },
+        "tag": "verb_sein"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ihr ___ hier.",
+         "en": "Complete: Ihr ___ hier.",
+         "ar": "كمّل: Ihr ___ hier."
+        },
+        "ans": [
+         [
+          "seid"
+         ]
+        ],
+        "why": {
+         "fr": "ihr seid.",
+         "en": "ihr seid.",
+         "ar": "ihr seid."
+        },
+        "tag": "verb_sein"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Quel pronom = « nous » ?",
+         "en": "Which pronoun = \"we\"?",
+         "ar": "أنا ضمير = « أحنا »؟"
+        },
+        "opts": [
+         "wir",
+         "ihr",
+         "sie"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "wir = nous.",
+         "en": "wir = we.",
+         "ar": "wir = أحنا."
+        }
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : « Je suis fatigué. »",
+         "en": "Translate: \"I am tired.\"",
+         "ar": "ترجم: « أنا عيّان. »"
+        },
+        "ans": [
+         "Ich bin müde.",
+         "Ich bin müde"
+        ],
+        "why": {
+         "fr": "Ich bin müde.",
+         "en": "Ich bin müde.",
+         "ar": "Ich bin müde."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "questions-w",
+     "title": {
+      "fr": "Poser des questions : wer, was, wo…",
+      "en": "Asking questions: wer, was, wo…",
+      "ar": "تسأل: wer، was، wo…"
+     },
+     "summary": {
+      "fr": "Les mots interrogatifs et l’ordre des mots dans une question.",
+      "en": "Question words and word order in questions.",
+      "ar": "كلمات السؤال وترتيب الكلمات في السؤال."
+     },
+     "min": 15,
+     "explain": {
+      "fr": "## Les mots en W\n\n| Allemand | Français |\n|---|---|\n| **wer?** | qui ? |\n| **was?** | quoi ? |\n| **wo?** | où ? |\n| **woher?** | d’où ? |\n| **wohin?** | où (direction) ? |\n| **wie?** | comment ? |\n| **wann?** | quand ? |\n| **warum?** | pourquoi ? |\n| **wie viel?** | combien ? |\n\nPiège : **wer** = qui (pas « où ») et **wo** = où.\n\n## L’ordre des mots\n\nMot en W en **1re position**, puis **le verbe** en 2e position, puis le sujet :\n\n- ***Wo wohnst** du?*\n- ***Was machst** du heute?*\n- ***Wann beginnt** der Kurs?*\n\n## Les questions oui/non\n\nSans mot en W, le **verbe vient en premier** :\n\n- ***Kommst** du aus Tunesien?* — *Ja.* / *Nein.*\n- ***Sprechen** Sie Deutsch?*",
+      "en": "## W-words\n\n| German | English |\n|---|---|\n| **wer?** | who? |\n| **was?** | what? |\n| **wo?** | where? |\n| **woher?** | where from? |\n| **wohin?** | where to? |\n| **wie?** | how? |\n| **wann?** | when? |\n| **warum?** | why? |\n| **wie viel?** | how much? |\n\nTrap: **wer** = who (not \"where\") and **wo** = where.\n\n## Word order\n\nW-word in **1st position**, then **the verb** in 2nd position, then the subject:\n\n- ***Wo wohnst** du?*\n- ***Was machst** du heute?*\n- ***Wann beginnt** der Kurs?*\n\n## Yes/no questions\n\nWithout a W-word, **the verb comes first**:\n\n- ***Kommst** du aus Tunesien?* — *Ja.* / *Nein.*\n- ***Sprechen** Sie Deutsch?*",
+      "ar": "## كلمات W\n\n| بالألماني | بالتونسي |\n|---|---|\n| **wer?** | شكون؟ |\n| **was?** | شنوّة؟ |\n| **wo?** | وين؟ |\n| **woher?** | منين؟ |\n| **wohin?** | لوين؟ |\n| **wie?** | كيفاش؟ |\n| **wann?** | وقتاش؟ |\n| **warum?** | علاش؟ |\n| **wie viel?** | قدّاش؟ |\n\nفخ: **wer** = شكون (موش « وين ») و **wo** = وين.\n\n## ترتيب الكلمات\n\nكلمة W في **البلاصة الأولى**، من بعد **الفعل** في الثانية، من بعد الفاعل:\n\n- ***Wo wohnst** du?*\n- ***Was machst** du heute?*\n- ***Wann beginnt** der Kurs?*\n\n## أسئلة إيه/لا\n\nبلا كلمة W، **الفعل يجي الأوّل**:\n\n- ***Kommst** du aus Tunesien?* — *Ja.* / *Nein.*\n- ***Sprechen** Sie Deutsch?*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre les mots interrogatifs",
+        "en": "Understand question words",
+        "ar": "تفهم كلمات السؤال"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Construire une question (W ou oui/non)",
+        "en": "Build a question (W or yes/no)",
+        "ar": "تبني سؤال (W ولا إيه/لا)"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "cCEnhEDLmIk",
+       "by": "Learn German with Anja",
+       "title": {
+        "fr": "Les 6 mots interrogatifs essentiels",
+        "en": "The 6 most important question words",
+        "ar": "أهمّ 6 كلمات سؤال"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Wer ist das?",
+       "fr": "Qui est-ce ?",
+       "en": "Who is that?",
+       "ar": "شكون هذا؟"
+      },
+      {
+       "de": "Was ist das?",
+       "fr": "Qu’est-ce que c’est ?",
+       "en": "What is that?",
+       "ar": "شنوّة هذا؟"
+      },
+      {
+       "de": "Wo ist der Bahnhof?",
+       "fr": "Où est la gare ?",
+       "en": "Where is the station?",
+       "ar": "وين الـ gare؟"
+      },
+      {
+       "de": "Wann beginnt der Kurs?",
+       "fr": "Quand commence le cours ?",
+       "en": "When does the course start?",
+       "ar": "وقتاش يبدا الكور؟"
+      },
+      {
+       "de": "Warum lernst du Deutsch?",
+       "fr": "Pourquoi apprends-tu l’allemand ?",
+       "en": "Why are you learning German?",
+       "ar": "علاش تقرا ألماني؟"
+      },
+      {
+       "de": "Sprechen Sie Arabisch?",
+       "fr": "Parlez-vous arabe ?",
+       "en": "Do you speak Arabic?",
+       "ar": "تحكي عربي؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "wer",
+       "pos": "PRONOUN",
+       "fr": "qui",
+       "en": "who",
+       "ar": "شكون"
+      },
+      {
+       "de": "was",
+       "pos": "PRONOUN",
+       "fr": "quoi, que",
+       "en": "what",
+       "ar": "شنوّة"
+      },
+      {
+       "de": "wo",
+       "pos": "ADVERB",
+       "fr": "où",
+       "en": "where",
+       "ar": "وين"
+      },
+      {
+       "de": "wann",
+       "pos": "ADVERB",
+       "fr": "quand",
+       "en": "when",
+       "ar": "وقتاش"
+      },
+      {
+       "de": "warum",
+       "pos": "ADVERB",
+       "fr": "pourquoi",
+       "en": "why",
+       "ar": "علاش"
+      },
+      {
+       "de": "Bahnhof",
+       "art": "der",
+       "pl": "Bahnhöfe",
+       "pos": "NOUN",
+       "fr": "gare",
+       "en": "station",
+       "ar": "محطّة القطار"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe.",
+        "en": "Match.",
+        "ar": "ربط."
+       },
+       "pairs": [
+        [
+         "wer",
+         {
+          "fr": "qui",
+          "en": "who",
+          "ar": "شكون"
+         }
+        ],
+        [
+         "wo",
+         {
+          "fr": "où",
+          "en": "where",
+          "ar": "وين"
+         }
+        ],
+        [
+         "wann",
+         {
+          "fr": "quand",
+          "en": "when",
+          "ar": "وقتاش"
+         }
+        ],
+        [
+         "warum",
+         {
+          "fr": "pourquoi",
+          "en": "why",
+          "ar": "علاش"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "wer = qui, wo = où, wann = quand, warum = pourquoi.",
+        "en": "wer = who, wo = where, wann = when, warum = why.",
+        "ar": "wer = شكون، wo = وين، wann = وقتاش، warum = علاش."
+       },
+       "tag": "question_word"
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Tu veux savoir où habite ton ami : ___ wohnst du?",
+        "en": "You want to know where your friend lives: ___ wohnst du?",
+        "ar": "تحب تعرف صاحبك وين يسكن: ___ wohnst du?"
+       },
+       "opts": [
+        "Wo",
+        "Wer",
+        "Wann"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "wo = où.",
+        "en": "wo = where.",
+        "ar": "wo = وين."
+       },
+       "tag": "question_word"
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets dans l’ordre : « Que fais-tu aujourd’hui ? »",
+        "en": "Put in order: \"What are you doing today?\"",
+        "ar": "رتّب: « شنوّة تعمل اليوم؟ »"
+       },
+       "words": [
+        "Was",
+        "machst",
+        "du",
+        "heute?"
+       ],
+       "why": {
+        "fr": "W + verbe + sujet : Was machst du heute?",
+        "en": "W + verb + subject: Was machst du heute?",
+        "ar": "W + فعل + فاعل: Was machst du heute?"
+       },
+       "tag": "word_order_question"
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets dans l’ordre (question oui/non) : « Tu parles allemand ? »",
+        "en": "Put in order (yes/no question): \"Do you speak German?\"",
+        "ar": "رتّب (سؤال إيه/لا): « تحكي ألماني؟ »"
+       },
+       "words": [
+        "Sprichst",
+        "du",
+        "Deutsch?"
+       ],
+       "why": {
+        "fr": "Question oui/non : le verbe en premier.",
+        "en": "Yes/no question: verb first.",
+        "ar": "سؤال إيه/لا: الفعل الأوّل."
+       },
+       "tag": "word_order_question"
+      },
+      {
+       "t": "tf",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "« wer » veut dire « où ».",
+        "en": "\"wer\" means \"where\".",
+        "ar": "« wer » معناها « وين »."
+       },
+       "ok": false,
+       "why": {
+        "fr": "wer = qui ; wo = où.",
+        "en": "wer = who; wo = where.",
+        "ar": "wer = شكون؛ wo = وين."
+       },
+       "tag": "question_word"
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "___ kommst du? — Aus Tunesien.",
+         "en": "___ kommst du? — Aus Tunesien.",
+         "ar": "___ kommst du? — Aus Tunesien."
+        },
+        "opts": [
+         "Woher",
+         "Wohin",
+         "Wer"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Woher = d’où.",
+         "en": "Woher = where from.",
+         "ar": "Woher = منين."
+        },
+        "tag": "question_word"
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "___ beginnt der Kurs? — Um 9 Uhr.",
+         "en": "___ beginnt der Kurs? — Um 9 Uhr.",
+         "ar": "___ beginnt der Kurs? — Um 9 Uhr."
+        },
+        "opts": [
+         "Wann",
+         "Wo",
+         "Was"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Wann = quand.",
+         "en": "Wann = when.",
+         "ar": "Wann = وقتاش."
+        },
+        "tag": "question_word"
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Remets dans l’ordre : « Où est la gare ? »",
+         "en": "Put in order: \"Where is the station?\"",
+         "ar": "رتّب: « وين المحطّة؟ »"
+        },
+        "words": [
+         "Wo",
+         "ist",
+         "der",
+         "Bahnhof?"
+        ],
+        "why": {
+         "fr": "Wo ist der Bahnhof?",
+         "en": "Wo ist der Bahnhof?",
+         "ar": "Wo ist der Bahnhof?"
+        },
+        "tag": "word_order_question"
+       },
+       {
+        "t": "tf",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Dans une question oui/non, le verbe est en première position.",
+         "en": "In a yes/no question, the verb is in first position.",
+         "ar": "في سؤال إيه/لا، الفعل في البلاصة الأولى."
+        },
+        "ok": true,
+        "why": {
+         "fr": "Kommst du…? Sprechen Sie…?",
+         "en": "Kommst du…? Sprechen Sie…?",
+         "ar": "Kommst du…? Sprechen Sie…?"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -35,11 +35,14 @@ public class StudentCurriculumService {
   private final CurriculumQueryService query;
   private final LessonStateProvider states;
   private final ObjectProvider<LessonActivityProvider> activities;
+  private final com.deutschpath.billing.BillingService billing;
 
   public StudentCurriculumService(
       CurriculumQueryService query,
       LessonStateProvider states,
-      ObjectProvider<LessonActivityProvider> activities) {
+      ObjectProvider<LessonActivityProvider> activities,
+      com.deutschpath.billing.BillingService billing) {
+    this.billing = billing;
     this.query = query;
     this.states = states;
     this.activities = activities;
@@ -76,7 +79,7 @@ public class StudentCurriculumService {
         c.lessonsOf(moduleId).stream()
             .map(l -> new LessonItem(
                 l.id(), l.slug(), l.title(), l.summary(), l.estimatedMinutes(), l.position(),
-                v.stateOf(l.id()), v.bestScores().get(l.id()), l.id().equals(v.nextLessonId()), l.sample()))
+                v.stateOf(l.id()), v.bestScores().get(l.id()), l.id().equals(v.nextLessonId()), l.sample(), l.kind()))
             .toList();
     return new ModuleLessons(c.id(), moduleItem(c, m, v), items);
   }
@@ -87,7 +90,8 @@ public class StudentCurriculumService {
     LessonNode l = c.lesson(lessonId);
     if (l == null) throw ApiException.notFound("Lesson");
     LessonState state = v.stateOf(lessonId);
-    boolean locked = state == LessonState.LOCKED;
+    boolean subscriptionRequired = !billing.hasAccess(userId);
+    boolean locked = state == LessonState.LOCKED || subscriptionRequired;
 
     List<PrerequisiteRef> prereqs =
         l.prerequisiteIds().stream()
@@ -111,7 +115,7 @@ public class StudentCurriculumService {
         content == null ? null : content.objectives(),
         content == null ? null : content.examples(),
         content == null ? null : content.resources(),
-        activity, prev, next);
+        activity, prev, next, subscriptionRequired, l.kind());
   }
 
   private static Neighbor neighbor(LessonNode n, StudentCourseView v) {

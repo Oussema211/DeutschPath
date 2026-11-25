@@ -57,7 +57,7 @@ export class ToastService {
           animate.enter="dp-enter-scale"
           animate.leave="dp-leave"
         >
-          <dp-icon [name]="icon[toast.tone]" [size]="20" />
+          <dp-icon [name]="icon[toast.tone]" [size]="20" class="dp-toast__icon" />
           <p>{{ toast.message }}</p>
           <button type="button" class="dp-toast__close" (click)="service.dismiss(toast.id)">
             <dp-icon name="x" [size]="16" [label]="i18n.t('common.close')" />
@@ -75,13 +75,13 @@ export class ToastService {
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
       pointer-events: none;
     }
     @media (min-width: 64rem) {
       .dp-toasts {
-        inset-inline: auto 24px;
-        bottom: 24px;
+        inset-inline: auto 28px;
+        bottom: 28px;
         align-items: flex-end;
       }
     }
@@ -89,27 +89,42 @@ export class ToastService {
       pointer-events: auto;
       display: flex;
       align-items: center;
-      gap: 12px;
-      width: min(420px, 100%);
+      gap: 14px;
+      width: min(440px, 100%);
       box-sizing: border-box;
-      padding: 12px 8px 12px 16px;
-      border-radius: var(--radius-md);
-      background: var(--ink);
+      padding: 14px 10px 14px 18px;
+      border-radius: var(--radius-lg);
+      background: color-mix(in srgb, var(--ink) 92%, #040816);
       color: var(--paper);
-      box-shadow: var(--shadow-3);
+      box-shadow: var(--shadow-3), 0 8px 32px -8px rgb(0 0 0 / 0.5);
+      border: 1px solid rgb(255 255 255 / 0.1);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
     }
     .dp-toast p {
       flex: 1;
       margin: 0;
       font-size: var(--text-small);
-      font-weight: 500;
+      font-weight: 550;
+      line-height: 1.4;
     }
-    .dp-toast--success dp-icon:first-child {
-      color: var(--olive-soft);
+    .dp-toast__icon {
+      flex-shrink: 0;
+    }
+    .dp-toast--info .dp-toast__icon {
+      color: var(--primary);
+    }
+    .dp-toast--success {
+      border-color: color-mix(in srgb, var(--olive) 40%, transparent);
+    }
+    .dp-toast--success .dp-toast__icon {
+      color: var(--olive);
     }
     .dp-toast--error {
-      background: var(--danger);
+      background: color-mix(in srgb, var(--danger) 90%, #1a0406);
       color: #fff;
+      border-color: color-mix(in srgb, var(--danger) 50%, transparent);
+      box-shadow: 0 12px 36px -8px color-mix(in srgb, var(--danger) 40%, transparent);
     }
     .dp-toast__close {
       display: grid;
@@ -121,11 +136,16 @@ export class ToastService {
       background: transparent;
       color: inherit;
       cursor: pointer;
-      opacity: 0.8;
+      opacity: 0.75;
+      transition:
+        opacity var(--dur-fast),
+        background-color var(--dur-fast),
+        transform var(--dur-fast) var(--ease-spring);
     }
     .dp-toast__close:hover {
       opacity: 1;
-      background: rgb(255 255 255 / 0.12);
+      background: rgb(255 255 255 / 0.15);
+      transform: scale(1.1);
     }
   `,
 })

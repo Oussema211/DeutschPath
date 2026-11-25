@@ -49,6 +49,64 @@ const runGuard = (guard: typeof authGuard, url = '/app') =>
 describe('AuthService', () => {
   afterEach(() => TestBed.inject(HttpTestingController).verify());
 
+  it('exchanges a Google credential for a session', () => {
+    const { auth, ctrl } = setup();
+    auth.loginWithGoogle('google-id-token').subscribe();
+    const req = ctrl.expectOne('/api/auth/google');
+    expect(req.request.withCredentials).toBe(true);
+    expect(req.request.body).toEqual({ credential: 'google-id-token' });
+    req.flush(session('g-access'));
+    expect(auth.accessToken()).toBe('g-access');
+    expect(auth.isAuthenticated()).toBe(true);
+  });
+
+  it('caches the public auth config', () => {
+    const { auth, ctrl } = setup();
+    let id: string | null | undefined;
+    auth.config().subscribe((c) => (id = c.googleClientId));
+    auth.config().subscribe();
+    ctrl.expectOne('/api/auth/config').flush({ googleClientId: 'cid', emailDelivery: true });
+    expect(id).toBe('cid');
+  });
+
+  it('falls back to no Google sign-in when the config cannot load', () => {
+    const { auth, ctrl } = setup();
+    let fallback: string | null | undefined = 'unset';
+    auth.config().subscribe((c) => (fallback = c.googleClientId));
+    ctrl.expectOne('/api/auth/config').flush('x', { status: 500, statusText: 'err' });
+    expect(fallback).toBeNull();
+  });
+
+  it('resets the password with the link token and starts a session', () => {
+    const { auth, ctrl } = setup();
+    auth.resetPassword('tok', 'NeuesPass456').subscribe();
+    const req = ctrl.expectOne('/api/auth/reset-password');
+    expect(req.request.body).toEqual({ token: 'tok', password: 'NeuesPass456' });
+    req.flush(session('r-access'));
+    expect(auth.accessToken()).toBe('r-access');
+  });
+
+  it('sends the access token when changing the password', () => {
+    const { auth, ctrl } = setup();
+    auth.login('a@b.tn', 'Passwort123').subscribe();
+    ctrl.expectOne('/api/auth/login').flush(session('access-1'));
+    auth.changePassword('NeuesPass456', 'Passwort123').subscribe();
+    const req = ctrl.expectOne('/api/auth/change-password');
+    expect(req.request.headers.get('Authorization')).toBe('Bearer access-1');
+    expect(req.request.body).toEqual({ newPassword: 'NeuesPass456', currentPassword: 'Passwort123' });
+    req.flush(session('access-2'));
+    expect(auth.accessToken()).toBe('access-2');
+  });
+
+  it('requests emails without starting a session', () => {
+    const { auth, ctrl } = setup();
+    auth.forgotPassword('a@b.tn').subscribe();
+    auth.requestLoginCode('a@b.tn').subscribe();
+    ctrl.expectOne('/api/auth/forgot-password').flush({ success: true });
+    ctrl.expectOne('/api/auth/request-login-code').flush({ success: true });
+    expect(auth.isAuthenticated()).toBe(false);
+  });
+
   it('logs in, keeps the token in memory only, and sends cookies', () => {
     const { auth, ctrl } = setup();
     let name = '';

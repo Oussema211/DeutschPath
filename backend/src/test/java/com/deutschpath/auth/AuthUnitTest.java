@@ -107,6 +107,7 @@ class AuthUnitTest {
         new AppProperties.Cors(List.of("http://localhost:4200")),
         new AppProperties.RefreshCookie("dp_refresh", "/api/auth", true, "Strict"),
         new AppProperties.Tutor("none", "", "m", "https://x", "low", 100, 1, 1, 1, 1, 100, Duration.ofSeconds(5)),
+        null,
         null);
   }
 }

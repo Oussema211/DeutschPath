@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
-import { I18nService } from '../../core/i18n/i18n.service';
+import { I18nService, LOCALES, type Locale } from '../../core/i18n/i18n.service';
+import { LanguageService } from '../../core/i18n/language.service';
 import type { MessageKey } from '../../core/i18n/messages.fr';
 import { ThemeService } from '../../core/theme/theme.service';
 import { Logo } from '../brand/logo';
@@ -34,6 +35,14 @@ export class AppShell {
 
   protected readonly i18n = inject(I18nService);
   protected readonly theme = inject(ThemeService);
+  private readonly language = inject(LanguageService);
+  protected readonly locales = LOCALES;
+  /** Short labels for the compact top-bar switcher. */
+  protected readonly short: Record<Locale, string> = { fr: 'FR', en: 'EN', ar: 'عربي' };
+
+  protected changeLocale(code: string): void {
+    void this.language.change(code as Locale);
+  }
   protected readonly themeIcon = computed<IconName>(() =>
     this.theme.resolved() === 'dark' ? 'sun' : 'moon',
   );

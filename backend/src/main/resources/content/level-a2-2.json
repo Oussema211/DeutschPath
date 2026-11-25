@@ -1,0 +1,1044 @@
+{
+ "cefr": "A2",
+ "position": 3,
+ "title": {
+  "fr": "A2 · Se débrouiller au quotidien",
+  "en": "A2 · Getting by in everyday life",
+  "ar": "A2 · تتصرّف في الحياة اليومية"
+ },
+ "description": {
+  "fr": "Raconter au passé, relier ses idées (weil, dass, wenn), décrire avec des adjectifs, comparer, parler de ses projets et être poli. Niveau souvent demandé pour une formation (Ausbildung) ou un premier emploi.",
+  "en": "Tell stories in the past, link ideas (weil, dass, wenn), describe with adjectives, compare, talk about plans and be polite. A level often required for vocational training (Ausbildung) or a first job.",
+  "ar": "تحكي على اللي فات، تربط أفكارك (weil، dass، wenn)، توصف بالصفات، تقارن، تحكي على مشاريعك وتكون مؤدّب. مستوى ياسر مرّات يطلبوه للـ Ausbildung ولا لأوّل خدمة."
+ },
+ "modules": [
+  {
+   "slug": "relier-ses-idees",
+   "title": {
+    "fr": "Relier ses idées",
+    "en": "Linking ideas",
+    "ar": "تربط أفكارك"
+   },
+   "description": {
+    "fr": "weil, dass, wenn, ob, deshalb, trotzdem : construire des phrases longues et justes.",
+    "en": "weil, dass, wenn, ob, deshalb, trotzdem: building longer, correct sentences.",
+    "ar": "weil، dass، wenn، ob، deshalb، trotzdem: تبني جمل طويلة وصحيحة."
+   },
+   "lessons": [
+    {
+     "slug": "weil-et-dass",
+     "title": {
+      "fr": "weil et dass : le verbe part à la fin",
+      "en": "weil and dass: the verb goes to the end",
+      "ar": "weil و dass: الفعل يمشي للآخر"
+     },
+     "summary": {
+      "fr": "Donner une raison et rapporter une opinion.",
+      "en": "Give a reason and report an opinion.",
+      "ar": "تعطي سبب وتقول رأي."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## La règle d’or des subordonnées\n\nAprès **weil** (parce que) et **dass** (que), le **verbe conjugué va à la toute fin** de la proposition, et on met une **virgule** avant.\n\n*Ich lerne Deutsch. Ich **will** in Deutschland **arbeiten**.*\n→ *Ich lerne Deutsch, **weil** ich in Deutschland arbeiten **will**.*\n\n## weil = parce que\n\n*Ich komme nicht, weil ich krank **bin**.*\n*Warum lernst du Deutsch?* — ***Weil** ich eine Ausbildung machen **möchte**.*\n\n## dass = que\n\nAprès *ich denke / ich glaube / ich finde / ich weiß / es ist wichtig* :\n*Ich glaube, **dass** Deutsch schwer **ist**.* · *Ich weiß, **dass** du recht **hast**.*\n\n## Avec un Perfekt ou un modal\n\nLe verbe conjugué est le **tout dernier** mot :\n*…, weil ich den Bus verpasst **habe**.* · *…, dass er morgen kommen **kann**.*\n\n## Verbe séparable\n\nIl se **recolle** à la fin : *…, weil ich früh **aufstehe**.*",
+      "en": "## The golden rule of subordinate clauses\n\nAfter **weil** (because) and **dass** (that), the **conjugated verb goes to the very end** of the clause, and there is a **comma** before.\n\n*Ich lerne Deutsch. Ich **will** in Deutschland **arbeiten**.*\n→ *Ich lerne Deutsch, **weil** ich in Deutschland arbeiten **will**.*\n\n## weil = because\n\n*Ich komme nicht, weil ich krank **bin**.*\n*Warum lernst du Deutsch?* — ***Weil** ich eine Ausbildung machen **möchte**.*\n\n## dass = that\n\nAfter *ich denke / ich glaube / ich finde / ich weiß / es ist wichtig*:\n*Ich glaube, **dass** Deutsch schwer **ist**.* · *Ich weiß, **dass** du recht **hast**.*\n\n## With a Perfekt or a modal\n\nThe conjugated verb is the **very last** word:\n*…, weil ich den Bus verpasst **habe**.* · *…, dass er morgen kommen **kann**.*\n\n## Separable verb\n\nIt **joins back together** at the end: *…, weil ich früh **aufstehe**.*",
+      "ar": "## القاعدة الذهبية متاع الجمل التابعة\n\nبعد **weil** (خاطر) و**dass** (اللي)، **الفعل المصرّف يمشي للآخر** متاع الجملة، ونحطّو **فاصلة** قبلها.\n\n*Ich lerne Deutsch. Ich **will** in Deutschland **arbeiten**.*\n← *Ich lerne Deutsch, **weil** ich in Deutschland arbeiten **will**.*\n\n## weil = خاطر\n\n*Ich komme nicht, weil ich krank **bin**.*\n*Warum lernst du Deutsch?* — ***Weil** ich eine Ausbildung machen **möchte**.*\n\n## dass = اللي\n\nبعد *ich denke / ich glaube / ich finde / ich weiß / es ist wichtig*:\n*Ich glaube, **dass** Deutsch schwer **ist**.* · *Ich weiß, **dass** du recht **hast**.*\n\n## مع Perfekt ولا فعل إمكانية\n\nالفعل المصرّف هو **آخر كلمة**:\n*…, weil ich den Bus verpasst **habe**.* · *…, dass er morgen kommen **kann**.*\n\n## فعل يتفرّق\n\n**يرجع يتلصق** في الآخر: *…, weil ich früh **aufstehe**.*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Placer le verbe à la fin après weil et dass",
+        "en": "Put the verb at the end after weil and dass",
+        "ar": "تحطّ الفعل في الآخر بعد weil و dass"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Justifier un choix avec weil",
+        "en": "Justify a choice with weil",
+        "ar": "تبرّر اختيار بـ weil"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Donner son opinion avec ich finde / ich glaube, dass…",
+        "en": "Give your opinion with ich finde / ich glaube, dass…",
+        "ar": "تعطي رأيك بـ ich finde / ich glaube, dass…"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich lerne Deutsch, weil ich in Deutschland studieren will.",
+       "fr": "J’apprends l’allemand parce que je veux étudier en Allemagne.",
+       "en": "I’m learning German because I want to study in Germany.",
+       "ar": "نقرا ألماني خاطر نحب نقرا في ألمانيا."
+      },
+      {
+       "de": "Ich komme heute nicht, weil ich krank bin.",
+       "fr": "Je ne viens pas aujourd’hui parce que je suis malade.",
+       "en": "I’m not coming today because I’m ill.",
+       "ar": "ما نجيش اليوم خاطرني مريض."
+      },
+      {
+       "de": "Ich glaube, dass der Kurs um neun beginnt.",
+       "fr": "Je crois que le cours commence à neuf heures.",
+       "en": "I think the course starts at nine.",
+       "ar": "نظنّ اللي الكور يبدا على التسعة."
+      },
+      {
+       "de": "Es ist wichtig, dass du jeden Tag übst.",
+       "fr": "C’est important que tu t’entraînes chaque jour.",
+       "en": "It’s important that you practise every day.",
+       "ar": "مهم اللي تتمرّن كل يوم."
+      },
+      {
+       "de": "Sie ist zu spät, weil sie den Bus verpasst hat.",
+       "fr": "Elle est en retard parce qu’elle a raté le bus.",
+       "en": "She is late because she missed the bus.",
+       "ar": "هي متأخّرة خاطرها فاتها الكار."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "weil",
+       "pos": "OTHER",
+       "fr": "parce que",
+       "en": "because",
+       "ar": "خاطر"
+      },
+      {
+       "de": "dass",
+       "pos": "OTHER",
+       "fr": "que",
+       "en": "that",
+       "ar": "اللي"
+      },
+      {
+       "de": "glauben",
+       "pos": "VERB",
+       "fr": "croire",
+       "en": "to believe",
+       "ar": "يظنّ"
+      },
+      {
+       "de": "finden",
+       "pos": "VERB",
+       "fr": "trouver (opinion)",
+       "en": "to find, to think",
+       "ar": "يلقى، يرى"
+      },
+      {
+       "de": "wichtig",
+       "pos": "ADJECTIVE",
+       "fr": "important",
+       "en": "important",
+       "ar": "مهم"
+      },
+      {
+       "de": "verpassen",
+       "pos": "VERB",
+       "fr": "rater (bus, train)",
+       "en": "to miss",
+       "ar": "يفوتو (الكار)"
+      },
+      {
+       "de": "Grund",
+       "art": "der",
+       "pl": "Gründe",
+       "pos": "NOUN",
+       "fr": "raison",
+       "en": "reason",
+       "ar": "سبب"
+      }
+     ],
+     "practice": [
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Après weil, le verbe conjugué (möchte) à la fin.",
+        "en": "After weil, the conjugated verb (möchte) at the end.",
+        "ar": "بعد weil، الفعل المصرّف (möchte) في الآخر."
+       },
+       "tag": "verb_position_subordinate",
+       "words": [
+        "Ich",
+        "lerne",
+        "Deutsch",
+        ",",
+        "weil",
+        "ich",
+        "in",
+        "Berlin",
+        "arbeiten",
+        "möchte"
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis la bonne fin : Ich bleibe zu Hause, weil…",
+        "en": "Choose the right ending: Ich bleibe zu Hause, weil…",
+        "ar": "اختار النهاية الصحيحة: Ich bleibe zu Hause, weil…"
+       },
+       "why": {
+        "fr": "Verbe à la fin : …, weil ich müde bin.",
+        "en": "Verb at the end: …, weil ich müde bin.",
+        "ar": "الفعل في الآخر: …, weil ich müde bin."
+       },
+       "tag": "verb_position_subordinate",
+       "opts": [
+        "ich bin müde.",
+        "ich müde bin.",
+        "bin ich müde."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Ich finde, ___ Deutsch eine schöne Sprache ist.",
+        "en": "Complete: Ich finde, ___ Deutsch eine schöne Sprache ist.",
+        "ar": "كمّل: Ich finde, ___ Deutsch eine schöne Sprache ist."
+       },
+       "why": {
+        "fr": "ich finde, dass… = je trouve que…",
+        "en": "ich finde, dass… = I think that…",
+        "ar": "ich finde, dass… = نرى اللي…"
+       },
+       "tag": "verb_position_subordinate",
+       "ans": [
+        [
+         "dass"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Er ist müde, weil er schlecht…",
+        "en": "Choose: Er ist müde, weil er schlecht…",
+        "ar": "اختار: Er ist müde, weil er schlecht…"
+       },
+       "why": {
+        "fr": "Perfekt en subordonnée : participe puis auxiliaire à la fin.",
+        "en": "Perfekt in a subordinate clause: participle, then auxiliary at the end.",
+        "ar": "Perfekt في جملة تابعة: الـ participe ومن بعد المساعد في الآخر."
+       },
+       "tag": "verb_position_subordinate",
+       "opts": [
+        "geschlafen hat.",
+        "hat geschlafen.",
+        "geschlafen haben."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich komme später, weil ich noch ___. (einkaufen — présent)",
+        "en": "Complete: Ich komme später, weil ich noch ___. (einkaufen — présent)",
+        "ar": "كمّل: Ich komme später, weil ich noch ___. (einkaufen — présent)"
+       },
+       "why": {
+        "fr": "Séparable recollé à la fin : einkaufe.",
+        "en": "Separable joined at the end: einkaufe.",
+        "ar": "يتلصق في الآخر: einkaufe."
+       },
+       "tag": "separable_verb",
+       "ans": [
+        [
+         "einkaufe"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "dass + sujet + … + verbe.",
+         "en": "dass + subject + … + verb.",
+         "ar": "dass + فاعل + … + فعل."
+        },
+        "tag": "verb_position_subordinate",
+        "words": [
+         "Ich",
+         "weiß",
+         ",",
+         "dass",
+         "du",
+         "recht",
+         "hast"
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Warum lernst du Deutsch? — Weil ich eine Ausbildung ___.",
+         "en": "Complete: Warum lernst du Deutsch? — Weil ich eine Ausbildung ___.",
+         "ar": "كمّل: Warum lernst du Deutsch? — Weil ich eine Ausbildung ___."
+        },
+        "why": {
+         "fr": "Infinitif puis modal conjugué à la fin.",
+         "en": "Infinitive, then the conjugated modal at the end.",
+         "ar": "المصدر ومن بعد فعل الإمكانية المصرّف في الآخر."
+        },
+        "tag": "verb_position_subordinate",
+        "opts": [
+         "machen möchte",
+         "möchte machen",
+         "mache möchte"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : Es ist wichtig, ___ du pünktlich bist.",
+         "en": "Complete: Es ist wichtig, ___ du pünktlich bist.",
+         "ar": "كمّل: Es ist wichtig, ___ du pünktlich bist."
+        },
+        "why": {
+         "fr": "es ist wichtig, dass…",
+         "en": "es ist wichtig, dass…",
+         "ar": "es ist wichtig, dass…"
+        },
+        "ans": [
+         [
+          "dass"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : Je reste à la maison parce que je suis malade.",
+         "en": "Translate: I’m staying at home because I’m ill.",
+         "ar": "ترجم: نقعد في الدار خاطرني مريض."
+        },
+        "why": {
+         "fr": "Ich bleibe zu Hause, weil ich krank bin.",
+         "en": "Ich bleibe zu Hause, weil ich krank bin.",
+         "ar": "Ich bleibe zu Hause, weil ich krank bin."
+        },
+        "tag": "verb_position_subordinate",
+        "ans": [
+         "Ich bleibe zu Hause, weil ich krank bin.",
+         "Ich bleibe zu Hause, weil ich krank bin",
+         "Ich bleibe daheim, weil ich krank bin."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "wenn-et-ob",
+     "title": {
+      "fr": "wenn et ob : conditions et questions indirectes",
+      "en": "wenn and ob: conditions and indirect questions",
+      "ar": "wenn و ob: الشروط والأسئلة غير المباشرة"
+     },
+     "summary": {
+      "fr": "« Si » se dit wenn… ou ob !",
+      "en": "\"If\" is wenn… or ob!",
+      "ar": "« إذا » نقولوها wenn… ولا ob!"
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## wenn = si / quand (condition, habitude)\n\n*Wenn das Wetter schön **ist**, gehen wir an den Strand.*\n*Ich trinke Tee, wenn ich müde **bin**.*\n\n## La subordonnée en premier → inversion\n\nQuand la phrase **commence** par la subordonnée, elle compte comme 1re place : la principale commence par le **verbe**.\n\n*Wenn ich Zeit habe, **komme** ich.* (verbe, virgule, verbe)\n\n## ob = si (question oui/non indirecte)\n\nOn utilise **ob** quand on rapporte une question à laquelle on répond par oui/non :\n\n*Kommst du morgen?* → *Ich weiß nicht, **ob** du morgen **kommst**.*\n*Können Sie mir sagen, **ob** der Zug pünktlich **ist**?*\n\n## Questions indirectes avec W-\n\nMême logique avec **wo, wann, wie, was, warum** : verbe à la fin.\n\n*Wo wohnt sie?* → *Weißt du, **wo** sie **wohnt**?*\n\n## Résumé\n\n| français | allemand |\n|---|---|\n| s’il fait beau (condition) | **wenn** |\n| je ne sais pas s’il vient (oui/non) | **ob** |",
+      "en": "## wenn = if / when (condition, habit)\n\n*Wenn das Wetter schön **ist**, gehen wir an den Strand.*\n*Ich trinke Tee, wenn ich müde **bin**.*\n\n## Subordinate clause first → inversion\n\nWhen the sentence **starts** with the subordinate clause, it counts as 1st place: the main clause starts with the **verb**.\n\n*Wenn ich Zeit habe, **komme** ich.* (verb, comma, verb)\n\n## ob = whether / if (indirect yes/no question)\n\nUse **ob** when you report a question answered with yes/no:\n\n*Kommst du morgen?* → *Ich weiß nicht, **ob** du morgen **kommst**.*\n*Können Sie mir sagen, **ob** der Zug pünktlich **ist**?*\n\n## Indirect questions with W-words\n\nSame logic with **wo, wann, wie, was, warum**: verb at the end.\n\n*Wo wohnt sie?* → *Weißt du, **wo** sie **wohnt**?*\n\n## Summary\n\n| English | German |\n|---|---|\n| if the weather is nice (condition) | **wenn** |\n| I don’t know if/whether he’s coming (yes/no) | **ob** |",
+      "ar": "## wenn = إذا / كي (شرط، عادة)\n\n*Wenn das Wetter schön **ist**, gehen wir an den Strand.*\n*Ich trinke Tee, wenn ich müde **bin**.*\n\n## الجملة التابعة في الأوّل ← قلبان\n\nكي الجملة **تبدا** بالجملة التابعة، تتحسب البلاصة الأولى: الجملة الرئيسية تبدا **بالفعل**.\n\n*Wenn ich Zeit habe, **komme** ich.* (فعل، فاصلة، فعل)\n\n## ob = إذا (سؤال إيه/لا غير مباشر)\n\nنستعملو **ob** كي نعاودو سؤال جوابو إيه ولا لا:\n\n*Kommst du morgen?* ← *Ich weiß nicht, **ob** du morgen **kommst**.*\n*Können Sie mir sagen, **ob** der Zug pünktlich **ist**?*\n\n## أسئلة غير مباشرة بـ W-\n\nنفس المنطق مع **wo، wann، wie، was، warum**: الفعل في الآخر.\n\n*Wo wohnt sie?* ← *Weißt du, **wo** sie **wohnt**?*\n\n## الخلاصة\n\n| بالعربي | بالألماني |\n|---|---|\n| إذا كان الطقس باهي (شرط) | **wenn** |\n| ما نعرفش إذا يجي (إيه/لا) | **ob** |"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Exprimer une condition avec wenn",
+        "en": "Express a condition with wenn",
+        "ar": "تعبّر على شرط بـ wenn"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Distinguer wenn et ob",
+        "en": "Tell wenn and ob apart",
+        "ar": "تفرّق بين wenn و ob"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Poser une question polie indirecte",
+        "en": "Ask a polite indirect question",
+        "ar": "تسأل سؤال مؤدّب غير مباشر"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Wenn ich Zeit habe, rufe ich dich an.",
+       "fr": "Si j’ai le temps, je t’appelle.",
+       "en": "If I have time, I’ll call you.",
+       "ar": "إذا عندي وقت، نكلّمك."
+      },
+      {
+       "de": "Wenn es regnet, bleiben wir zu Hause.",
+       "fr": "Quand il pleut, nous restons à la maison.",
+       "en": "When it rains, we stay at home.",
+       "ar": "كي تصبّ، نقعدو في الدار."
+      },
+      {
+       "de": "Ich weiß nicht, ob er heute kommt.",
+       "fr": "Je ne sais pas s’il vient aujourd’hui.",
+       "en": "I don’t know if he’s coming today.",
+       "ar": "ما نعرفش إذا يجي اليوم."
+      },
+      {
+       "de": "Können Sie mir sagen, wo der Bahnhof ist?",
+       "fr": "Pouvez-vous me dire où est la gare ?",
+       "en": "Can you tell me where the station is?",
+       "ar": "تنجم تقلّي وين الـ gare؟"
+      },
+      {
+       "de": "Weißt du, wann der Kurs beginnt?",
+       "fr": "Tu sais quand le cours commence ?",
+       "en": "Do you know when the course starts?",
+       "ar": "تعرف وقتاش يبدا الكور؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "wenn",
+       "pos": "OTHER",
+       "fr": "si, quand (condition)",
+       "en": "if, when",
+       "ar": "إذا، كي"
+      },
+      {
+       "de": "ob",
+       "pos": "OTHER",
+       "fr": "si (question oui/non)",
+       "en": "whether, if",
+       "ar": "إذا (إيه/لا)"
+      },
+      {
+       "de": "wissen",
+       "pos": "VERB",
+       "fr": "savoir",
+       "en": "to know",
+       "ar": "يعرف"
+      },
+      {
+       "de": "pünktlich",
+       "pos": "ADJECTIVE",
+       "fr": "à l’heure",
+       "en": "on time",
+       "ar": "في الوقت"
+      },
+      {
+       "de": "regnen",
+       "pos": "VERB",
+       "fr": "pleuvoir",
+       "en": "to rain",
+       "ar": "تصبّ"
+      },
+      {
+       "de": "Wetter",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "temps (météo)",
+       "en": "weather",
+       "ar": "الطقس"
+      },
+      {
+       "de": "sagen",
+       "pos": "VERB",
+       "fr": "dire",
+       "en": "to say",
+       "ar": "يقول"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich weiß nicht, ___ sie morgen Zeit hat.",
+        "en": "Complete: Ich weiß nicht, ___ sie morgen Zeit hat.",
+        "ar": "كمّل: Ich weiß nicht, ___ sie morgen Zeit hat."
+       },
+       "why": {
+        "fr": "Question oui/non rapportée → ob.",
+        "en": "Reported yes/no question → ob.",
+        "ar": "سؤال إيه/لا ← ob."
+       },
+       "opts": [
+        "wenn",
+        "ob",
+        "dass"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : ___ das Wetter schön ist, gehen wir schwimmen.",
+        "en": "Complete: ___ das Wetter schön ist, gehen wir schwimmen.",
+        "ar": "كمّل: ___ das Wetter schön ist, gehen wir schwimmen."
+       },
+       "why": {
+        "fr": "Condition → wenn.",
+        "en": "Condition → wenn.",
+        "ar": "شرط ← wenn."
+       },
+       "opts": [
+        "Ob",
+        "Wenn",
+        "Weil"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Subordonnée en 1er → la principale commence par le verbe.",
+        "en": "Subordinate first → the main clause starts with the verb.",
+        "ar": "التابعة في الأوّل ← الرئيسية تبدا بالفعل."
+       },
+       "tag": "verb_position_subordinate",
+       "words": [
+        "Wenn",
+        "ich",
+        "Zeit",
+        "habe",
+        ",",
+        "komme",
+        "ich"
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Können Sie mir sagen, wo der Bahnhof ___?",
+        "en": "Complete: Können Sie mir sagen, wo der Bahnhof ___?",
+        "ar": "كمّل: Können Sie mir sagen, wo der Bahnhof ___?"
+       },
+       "why": {
+        "fr": "Question indirecte : verbe à la fin.",
+        "en": "Indirect question: verb at the end.",
+        "ar": "سؤال غير مباشر: الفعل في الآخر."
+       },
+       "tag": "verb_position_subordinate",
+       "ans": [
+        [
+         "ist"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Wenn ich krank bin, …",
+        "en": "Choose: Wenn ich krank bin, …",
+        "ar": "اختار: Wenn ich krank bin, …"
+       },
+       "why": {
+        "fr": "Après la subordonnée : verbe + sujet.",
+        "en": "After the subordinate clause: verb + subject.",
+        "ar": "بعد التابعة: فعل + فاعل."
+       },
+       "tag": "verb_position_v2",
+       "opts": [
+        "ich gehe zum Arzt.",
+        "gehe ich zum Arzt.",
+        "zum Arzt ich gehe."
+       ],
+       "ok": 1
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich frage, ___ der Zug pünktlich ist.",
+         "en": "Complete: Ich frage, ___ der Zug pünktlich ist.",
+         "ar": "كمّل: Ich frage, ___ der Zug pünktlich ist."
+        },
+        "why": {
+         "fr": "Question oui/non → ob.",
+         "en": "Yes/no question → ob.",
+         "ar": "إيه/لا ← ob."
+        },
+        "ans": [
+         [
+          "ob"
+         ]
+        ]
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "wann + sujet + verbe à la fin.",
+         "en": "wann + subject + verb at the end.",
+         "ar": "wann + فاعل + فعل في الآخر."
+        },
+        "tag": "verb_position_subordinate",
+        "words": [
+         "Weißt",
+         "du",
+         ",",
+         "wann",
+         "der",
+         "Kurs",
+         "beginnt"
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wenn du müde ___, schlaf ein bisschen.",
+         "en": "Complete: Wenn du müde ___, schlaf ein bisschen.",
+         "ar": "كمّل: Wenn du müde ___, schlaf ein bisschen."
+        },
+        "why": {
+         "fr": "wenn + sujet + … + verbe : wenn du müde bist.",
+         "en": "wenn + subject + … + verb: wenn du müde bist.",
+         "ar": "wenn + فاعل + … + فعل: wenn du müde bist."
+        },
+        "tag": "verb_position_subordinate",
+        "opts": [
+         "bist",
+         "bist du",
+         "du bist"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tf",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "« Ich weiß nicht, wenn er kommt » est correct pour « je ne sais pas s’il vient ».",
+         "en": "\"Ich weiß nicht, wenn er kommt\" is correct for \"I don’t know if he’s coming\".",
+         "ar": "« Ich weiß nicht, wenn er kommt » صحيحة باش نقولو « ما نعرفش إذا يجي »."
+        },
+        "why": {
+         "fr": "Il faut ob : Ich weiß nicht, ob er kommt.",
+         "en": "It must be ob: Ich weiß nicht, ob er kommt.",
+         "ar": "لازم ob: Ich weiß nicht, ob er kommt."
+        },
+        "ok": false
+       }
+      ]
+     }
+    },
+    {
+     "slug": "deshalb-trotzdem-denn",
+     "title": {
+      "fr": "deshalb, trotzdem, denn, sondern",
+      "en": "deshalb, trotzdem, denn, sondern",
+      "ar": "deshalb، trotzdem، denn، sondern"
+     },
+     "summary": {
+      "fr": "Relier deux phrases principales : conséquence, opposition, cause.",
+      "en": "Link two main clauses: consequence, contrast, cause.",
+      "ar": "تربط جملتين رئيسيتين: نتيجة، تناقض، سبب."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Deux familles de connecteurs\n\n### 1. Position 0 : und, aber, oder, denn, sondern\nIls **ne comptent pas** : l’ordre normal reste (sujet + verbe).\n\n*Ich bleibe zu Hause, **denn** ich **bin** krank.* (denn = car)\n*Er kommt nicht aus Marokko, **sondern** aus Tunesien.* (sondern = mais, après une négation)\n\n### 2. Position 1 : deshalb, trotzdem, dann, danach…\nIls **prennent la 1re place** : le **verbe** vient juste après, puis le sujet.\n\n*Ich bin krank, **deshalb bleibe ich** zu Hause.* (deshalb = c’est pourquoi)\n*Es regnet, **trotzdem gehen wir** spazieren.* (trotzdem = quand même)\n\n## Comparer les trois causes\n\n| | ordre |\n|---|---|\n| …, **weil** ich krank **bin**. | verbe à la fin |\n| …, **denn** ich **bin** krank. | ordre normal |\n| Ich bin krank, **deshalb bleibe** ich… | verbe juste après |\n\n## aber ou sondern ?\n\n**sondern** corrige après une négation (*nicht… sondern*, *kein… sondern*). Sinon : **aber**.\n*Das ist nicht teuer, **sondern** billig.* · *Das ist teuer, **aber** gut.*",
+      "en": "## Two families of connectors\n\n### 1. Position 0: und, aber, oder, denn, sondern\nThey **don’t count**: normal order stays (subject + verb).\n\n*Ich bleibe zu Hause, **denn** ich **bin** krank.* (denn = for/because)\n*Er kommt nicht aus Marokko, **sondern** aus Tunesien.* (sondern = but rather, after a negation)\n\n### 2. Position 1: deshalb, trotzdem, dann, danach…\nThey **take 1st place**: the **verb** comes right after, then the subject.\n\n*Ich bin krank, **deshalb bleibe ich** zu Hause.* (deshalb = that’s why)\n*Es regnet, **trotzdem gehen wir** spazieren.* (trotzdem = anyway)\n\n## Comparing the three “because”\n\n| | order |\n|---|---|\n| …, **weil** ich krank **bin**. | verb at the end |\n| …, **denn** ich **bin** krank. | normal order |\n| Ich bin krank, **deshalb bleibe** ich… | verb right after |\n\n## aber or sondern?\n\n**sondern** corrects after a negation (*nicht… sondern*, *kein… sondern*). Otherwise: **aber**.\n*Das ist nicht teuer, **sondern** billig.* · *Das ist teuer, **aber** gut.*",
+      "ar": "## زوز عائلات متاع روابط\n\n### 1. البلاصة 0: und، aber، oder، denn، sondern\n**ما يتحسبوش**: الترتيب العادي يقعد (فاعل + فعل).\n\n*Ich bleibe zu Hause, **denn** ich **bin** krank.* (denn = خاطر)\n*Er kommt nicht aus Marokko, **sondern** aus Tunesien.* (sondern = أما، بعد نفي)\n\n### 2. البلاصة 1: deshalb، trotzdem، dann، danach…\n**ياخذو البلاصة الأولى**: **الفعل** يجي طول بعدهم، ومن بعد الفاعل.\n\n*Ich bin krank, **deshalb bleibe ich** zu Hause.* (deshalb = على هذاكة)\n*Es regnet, **trotzdem gehen wir** spazieren.* (trotzdem = مع هذا)\n\n## نقارنو الأسباب الثلاثة\n\n| | الترتيب |\n|---|---|\n| …, **weil** ich krank **bin**. | الفعل في الآخر |\n| …, **denn** ich **bin** krank. | ترتيب عادي |\n| Ich bin krank, **deshalb bleibe** ich… | الفعل طول بعدها |\n\n## aber ولا sondern؟\n\n**sondern** تصلّح بعد نفي (*nicht… sondern*، *kein… sondern*). غير هكّا: **aber**.\n*Das ist nicht teuer, **sondern** billig.* · *Das ist teuer, **aber** gut.*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser deshalb et trotzdem avec inversion",
+        "en": "Use deshalb and trotzdem with inversion",
+        "ar": "تستعمل deshalb و trotzdem مع القلبان"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser denn et sondern sans changer l’ordre",
+        "en": "Use denn and sondern without changing word order",
+        "ar": "تستعمل denn و sondern من غير ما تبدّل الترتيب"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich habe morgen eine Prüfung, deshalb lerne ich heute.",
+       "fr": "J’ai un examen demain, c’est pourquoi j’étudie aujourd’hui.",
+       "en": "I have an exam tomorrow, that’s why I’m studying today.",
+       "ar": "عندي امتحان غدوة، على هذاكة نقرا اليوم."
+      },
+      {
+       "de": "Das Wetter ist schlecht, trotzdem fahren wir ans Meer.",
+       "fr": "Il fait mauvais, nous allons quand même à la mer.",
+       "en": "The weather is bad, but we’re going to the sea anyway.",
+       "ar": "الطقس خايب، ومع هذا ماشين للبحر."
+      },
+      {
+       "de": "Ich trinke keinen Kaffee, denn ich schlafe sonst schlecht.",
+       "fr": "Je ne bois pas de café, car sinon je dors mal.",
+       "en": "I don’t drink coffee, because otherwise I sleep badly.",
+       "ar": "ما نشربش قهوة، خاطر غير هكّا نرقد خايب."
+      },
+      {
+       "de": "Das ist kein Tee, sondern Kaffee.",
+       "fr": "Ce n’est pas du thé, mais du café.",
+       "en": "That’s not tea, it’s coffee.",
+       "ar": "هذا موش تاي، هذا قهوة."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "deshalb",
+       "pos": "ADVERB",
+       "fr": "c’est pourquoi",
+       "en": "that’s why",
+       "ar": "على هذاكة"
+      },
+      {
+       "de": "trotzdem",
+       "pos": "ADVERB",
+       "fr": "quand même",
+       "en": "anyway, nevertheless",
+       "ar": "مع هذا"
+      },
+      {
+       "de": "denn",
+       "pos": "OTHER",
+       "fr": "car",
+       "en": "because, for",
+       "ar": "خاطر"
+      },
+      {
+       "de": "sondern",
+       "pos": "OTHER",
+       "fr": "mais (après négation)",
+       "en": "but rather",
+       "ar": "أما (بعد نفي)"
+      },
+      {
+       "de": "Prüfung",
+       "art": "die",
+       "pl": "Prüfungen",
+       "pos": "NOUN",
+       "fr": "examen",
+       "en": "exam",
+       "ar": "امتحان"
+      },
+      {
+       "de": "sonst",
+       "pos": "ADVERB",
+       "fr": "sinon",
+       "en": "otherwise",
+       "ar": "غير هكّا"
+      },
+      {
+       "de": "billig",
+       "pos": "ADJECTIVE",
+       "fr": "bon marché",
+       "en": "cheap",
+       "ar": "رخيص"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich bin müde, deshalb ___ früh ins Bett.",
+        "en": "Complete: Ich bin müde, deshalb ___ früh ins Bett.",
+        "ar": "كمّل: Ich bin müde, deshalb ___ früh ins Bett."
+       },
+       "why": {
+        "fr": "deshalb + verbe + sujet.",
+        "en": "deshalb + verb + subject.",
+        "ar": "deshalb + فعل + فاعل."
+       },
+       "tag": "verb_position_v2",
+       "opts": [
+        "ich gehe",
+        "gehe ich",
+        "ich gehen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich gehe nicht ins Kino, denn ich ___ kein Geld.",
+        "en": "Complete: Ich gehe nicht ins Kino, denn ich ___ kein Geld.",
+        "ar": "كمّل: Ich gehe nicht ins Kino, denn ich ___ kein Geld."
+       },
+       "why": {
+        "fr": "denn : ordre normal, ich habe.",
+        "en": "denn: normal order, ich habe.",
+        "ar": "denn: ترتيب عادي، ich habe."
+       },
+       "tag": "word_order",
+       "opts": [
+        "habe",
+        "hat",
+        "haben"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Er wohnt nicht in Hamburg, ___ in München.",
+        "en": "Complete: Er wohnt nicht in Hamburg, ___ in München.",
+        "ar": "كمّل: Er wohnt nicht in Hamburg, ___ in München."
+       },
+       "why": {
+        "fr": "Correction après nicht → sondern.",
+        "en": "Correction after nicht → sondern.",
+        "ar": "تصليح بعد nicht ← sondern."
+       },
+       "ans": [
+        [
+         "sondern"
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "trotzdem + verbe + sujet.",
+        "en": "trotzdem + verb + subject.",
+        "ar": "trotzdem + فعل + فاعل."
+       },
+       "tag": "verb_position_v2",
+       "words": [
+        "Es",
+        "regnet",
+        ",",
+        "trotzdem",
+        "gehen",
+        "wir",
+        "spazieren"
+       ]
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe le connecteur et son sens.",
+        "en": "Match the connector and its meaning.",
+        "ar": "ربط الرابط بمعناه."
+       },
+       "why": {
+        "fr": "Chaque connecteur a sa place et son sens.",
+        "en": "Each connector has its own place and meaning.",
+        "ar": "كل رابط عندو بلاصتو ومعناه."
+       },
+       "pairs": [
+        [
+         "deshalb",
+         {
+          "fr": "c’est pourquoi",
+          "en": "that’s why",
+          "ar": "على هذاكة"
+         }
+        ],
+        [
+         "trotzdem",
+         {
+          "fr": "quand même",
+          "en": "anyway",
+          "ar": "مع هذا"
+         }
+        ],
+        [
+         "denn",
+         {
+          "fr": "car",
+          "en": "because",
+          "ar": "خاطر"
+         }
+        ],
+        [
+         "sondern",
+         {
+          "fr": "mais plutôt",
+          "en": "but rather",
+          "ar": "أما"
+         }
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Der Bus kommt nicht, deshalb ___ ich zu Fuß. (gehen)",
+         "en": "Complete: Der Bus kommt nicht, deshalb ___ ich zu Fuß. (gehen)",
+         "ar": "كمّل: Der Bus kommt nicht, deshalb ___ ich zu Fuß. (gehen)"
+        },
+        "why": {
+         "fr": "deshalb + verbe (gehe) + ich.",
+         "en": "deshalb + verb (gehe) + ich.",
+         "ar": "deshalb + فعل (gehe) + ich."
+        },
+        "tag": "verb_position_v2",
+        "ans": [
+         [
+          "gehe"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Das Essen ist nicht schlecht, ___ sehr lecker.",
+         "en": "Complete: Das Essen ist nicht schlecht, ___ sehr lecker.",
+         "ar": "كمّل: Das Essen ist nicht schlecht, ___ sehr lecker."
+        },
+        "why": {
+         "fr": "Après une négation qu’on corrige : sondern.",
+         "en": "After a negation we correct: sondern.",
+         "ar": "بعد نفي نصلّحوه: sondern."
+        },
+        "opts": [
+         "aber",
+         "sondern",
+         "denn"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Quelle phrase est correcte ?",
+         "en": "Which sentence is correct?",
+         "ar": "أنهي جملة صحيحة؟"
+        },
+        "why": {
+         "fr": "trotzdem + verbe + sujet.",
+         "en": "trotzdem + verb + subject.",
+         "ar": "trotzdem + فعل + فاعل."
+        },
+        "tag": "verb_position_v2",
+        "opts": [
+         "Ich bin krank, trotzdem ich arbeite.",
+         "Ich bin krank, trotzdem arbeite ich.",
+         "Ich bin krank, trotzdem arbeiten ich."
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : Il pleut, c’est pourquoi je reste à la maison.",
+         "en": "Translate: It’s raining, that’s why I’m staying at home.",
+         "ar": "ترجم: تصبّ، على هذاكة نقعد في الدار."
+        },
+        "why": {
+         "fr": "Es regnet, deshalb bleibe ich zu Hause.",
+         "en": "Es regnet, deshalb bleibe ich zu Hause.",
+         "ar": "Es regnet, deshalb bleibe ich zu Hause."
+        },
+        "tag": "verb_position_v2",
+        "ans": [
+         "Es regnet, deshalb bleibe ich zu Hause.",
+         "Es regnet, deshalb bleibe ich daheim."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

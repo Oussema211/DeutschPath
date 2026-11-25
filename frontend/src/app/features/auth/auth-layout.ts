@@ -1,93 +1,86 @@
 import { ChangeDetectionStrategy, Component, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { I18nService } from '../../core/i18n/i18n.service';
+import { LevelBadge } from '../../design-system/badge/badge';
 import { Logo } from '../../design-system/brand/logo';
-import { IllusHeroJourney } from '../../design-system/illustrations/hero-journey';
+import { ChatMessage } from '../../design-system/chat-message/chat-message';
+import { Icon } from '../../design-system/icon/icon';
 
-/** Split layout for sign-in / sign-up: form on one side, brand illustration on the other. */
+/**
+ * Split layout for auth pages (sign-in, sign-up, codes, password reset).
+ * Form on one side; on large screens a photographic panel with a live-looking product preview.
+ */
 @Component({
   selector: 'dp-auth-layout',
-  imports: [RouterLink, Logo, IllusHeroJourney],
+  imports: [RouterLink, Logo, Icon, LevelBadge, ChatMessage],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="al">
-      <main class="al__form">
-        <a routerLink="/" class="al__logo" aria-label="DeutschPath"><dp-logo [height]="34" /></a>
-        <div class="al__card dp-enter">
-          <h1 class="dp-h1">{{ title() }}</h1>
+      <div class="dp-aurora al__aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+      <main class="al__form" id="main">
+        <div class="al__header">
+          <a routerLink="/" class="al__logo" aria-label="DeutschPath">
+            <dp-logo [height]="34" />
+          </a>
+          <a routerLink="/" class="al__home">
+            <dp-icon name="arrow-left" [size]="15" class="dp-icon--directional" />
+            <span>{{ i18n.t('common.back') }}</span>
+          </a>
+        </div>
+
+        <div class="al__card">
+          <h1 class="al__title">{{ title() }}</h1>
           @if (subtitle()) {
-            <p class="dp-muted al__sub">{{ subtitle() }}</p>
+            <p class="al__sub">{{ subtitle() }}</p>
           }
           <ng-content />
         </div>
+
+        <ul class="al__reassurance">
+          <li><dp-icon name="clock" [size]="14" />{{ i18n.t('landing.proof.short') }}</li>
+          <li><dp-icon name="languages" [size]="14" />{{ i18n.t('landing.proof.derja') }}</li>
+          <li><dp-icon name="circle-check" [size]="14" />{{ i18n.t('landing.badge.certified') }}</li>
+        </ul>
       </main>
-      <aside class="al__art" aria-hidden="true">
-        <div class="al__art-inner">
-          <dp-illus-hero-journey />
-          <p class="al__quote">{{ i18n.t('auth.sideQuote') }}</p>
+
+      <aside class="al__art dp-grain" aria-hidden="true">
+        <img
+          class="al__img"
+          src="images/rothenburg.webp"
+          srcset="images/rothenburg-sm.webp 800w, images/rothenburg.webp 1600w"
+          sizes="50vw"
+          alt=""
+          decoding="async"
+        />
+        <div class="al__shade"></div>
+
+        <div class="al__panel">
+          <span class="al__pill" lang="de" dir="ltr">
+            <dp-icon name="sparkles" [size]="14" />{{ i18n.t('auth.panel.eyebrow') }}
+          </span>
+          <p class="al__quote">“{{ i18n.t('auth.sideQuote') }}”</p>
+
+          <div class="al__preview">
+            <div class="al__preview-head">
+              <span class="al__avatar"><dp-icon name="sparkles" [size]="14" /></span>
+              <strong>{{ i18n.t('tutor.voice.title') }}</strong>
+              <dp-level-badge level="A1" size="sm" />
+            </div>
+            <dp-chat-message role="teacher" lang="ar" tone="dark" [text]="i18n.t('landing.bubble')" />
+          </div>
+
+          <div class="al__chips">
+            <span><dp-icon name="flame" [size]="15" />{{ i18n.t('landing.card.streakValue') }}</span>
+            <span lang="de" dir="ltr"><em>die</em> Wohnung</span>
+          </div>
         </div>
+
+        <span class="al__credit"><dp-icon name="map" [size]="13" />{{ i18n.t('auth.panel.photo') }}</span>
       </aside>
     </div>
   `,
-  styles: `
-    .al {
-      min-height: 100dvh;
-      display: grid;
-    }
-    @media (min-width: 64rem) {
-      .al {
-        grid-template-columns: minmax(420px, 1fr) 1fr;
-      }
-    }
-    .al__form {
-      display: flex;
-      flex-direction: column;
-      padding: 24px 16px 48px;
-    }
-    @media (min-width: 48rem) {
-      .al__form {
-        padding: 32px 48px 64px;
-      }
-    }
-    .al__logo {
-      display: inline-flex;
-      align-self: flex-start;
-    }
-    .al__card {
-      width: 100%;
-      max-width: 420px;
-      margin: auto;
-      padding-top: 40px;
-    }
-    .al__sub {
-      margin: 10px 0 28px;
-    }
-    .al__art {
-      display: none;
-      background: var(--surface-2);
-      border-inline-start: 1px solid var(--line);
-    }
-    @media (min-width: 64rem) {
-      .al__art {
-        display: grid;
-        place-items: center;
-        padding: 48px;
-      }
-    }
-    .al__art-inner {
-      max-width: 520px;
-      width: 100%;
-    }
-    .al__quote {
-      margin: 24px auto 0;
-      max-width: 36ch;
-      text-align: center;
-      font-family: var(--font-display);
-      font-size: 1.25rem;
-      line-height: 1.4;
-      color: var(--ink-soft);
-    }
-  `,
+  styleUrl: './auth.css',
 })
 export class AuthLayout {
   readonly title = input.required<string>();

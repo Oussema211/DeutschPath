@@ -1,0 +1,156 @@
+<div class="dp-container st-page pl-page">
+  <header class="st-head dp-enter">
+    <div>
+      <p class="dp-eyebrow"><a routerLink="/app/practice">{{ i18n.t('nav.practice') }}</a></p>
+      <h1 class="dp-h1">{{ i18n.t('placement.title') }}</h1>
+      @if (!question() && !result()) {
+        <p class="st-lede">{{ i18n.t('placement.lede') }}</p>
+      }
+    </div>
+  </header>
+
+  <!-- Running: one question per screen -->
+  @if (progress(); as p) {
+    @if (p.stage === 'QUESTIONS' && question(); as q) {
+      <section class="dp-card pr-panel" aria-live="polite" [attr.aria-busy]="busy()">
+        <div class="grid gap-2">
+          <div class="pr-row pr-row--between">
+            <span class="dp-eyebrow">{{ i18n.t('placement.question', { n: q.number }) }}</span>
+            <dp-badge tone="neutral">{{ i18n.t(skillKey(q.skill)) }}</dp-badge>
+          </div>
+          <dp-progress-bar [value]="q.number - 1" [max]="q.maxQuestions" [height]="6" [label]="i18n.t('progress.label')" />
+        </div>
+
+        @if (q.passage) {
+          <div class="pr-passage" dir="ltr" lang="de">{{ q.passage }}</div>
+        }
+        @if (q.audioText) {
+          <div class="pr-row">
+            <button dpButton variant="secondary" icon="volume" (click)="listen(q.audioText)">{{ i18n.t('placement.listen') }}</button>
+          </div>
+          @if (showTranscript()) {
+            <p class="pr-notice"><dp-icon name="info" [size]="16" />{{ i18n.t('placement.noVoice') }}</p>
+            <div class="pr-passage" dir="ltr" lang="de">{{ q.audioText }}</div>
+          }
+        }
+
+        <p class="pr-question__text" dir="ltr" lang="de">{{ q.question }}</p>
+        <div class="pr-options">
+          @for (o of q.options; track $index; let i = $index) {
+            <button type="button" class="pr-option" dir="ltr" lang="de" [disabled]="busy()" (click)="choose(i)">{{ o }}</button>
+          }
+        </div>
+        <div class="pr-row">
+          <button dpButton variant="ghost" icon="circle-alert" [disabled]="busy()" (click)="choose(null)">{{ i18n.t('placement.dontKnow') }}</button>
+        </div>
+      </section>
+    } @else if (p.stage === 'WRITING') {
+      <section class="dp-card pr-panel" aria-labelledby="pl-writing">
+        <h2 id="pl-writing" class="dp-h3">{{ i18n.t('placement.writingTitle') }}</h2>
+        @if (p.aiAvailable) {
+          <p class="dp-muted m-0">{{ i18n.t('placement.writingLede') }}</p>
+          <p class="pr-german m-0" dir="ltr" lang="de"><strong>{{ p.writingPrompt }}</strong></p>
+          <textarea class="dp-textarea pr-textarea" lang="de" dir="ltr" maxlength="2000" spellcheck="false"
+                    [attr.aria-label]="i18n.t('writing.text')" [ngModel]="writing()" (ngModelChange)="writing.set($event)"></textarea>
+          <div class="pr-row">
+            <button dpButton icon="sparkles" [loading]="busy()" [disabled]="!writing().trim()" (click)="submitWriting()">
+              {{ i18n.t('placement.writingSubmit') }}
+            </button>
+            <button dpButton variant="ghost" [disabled]="busy()" (click)="skipWriting()">{{ i18n.t('placement.skipWriting') }}</button>
+          </div>
+        } @else {
+          <p class="pr-notice"><dp-icon name="info" [size]="18" />{{ i18n.t('placement.writingUnavailable') }}</p>
+          <div class="pr-row">
+            <button dpButton [loading]="busy()" (click)="skipWriting()">{{ i18n.t('placement.skipWriting') }}</button>
+          </div>
+        }
+      </section>
+    }
+  } @else if (result(); as r) {
+    <!-- Result -->
+    <section id="pl-result" tabindex="-1" class="grid gap-6" aria-live="polite">
+      <div class="dp-card pr-panel">
+        <div class="pr-score">
+          <dp-level-badge [level]="badge(r.overall)" size="lg" />
+          <div class="grid gap-1">
+            <h2 class="dp-h2 m-0">{{ i18n.t('placement.resultTitle', { level: r.overall }) }}</h2>
+            <p class="dp-muted m-0">{{ i18n.t(levelDesc(r.overall)) }}</p>
+            <p class="pr-muted m-0">{{ i18n.t('placement.resultLede', { correct: r.correct, total: r.answered }) }}</p>
+          </div>
+        </div>
+        @if (r.applied) {
+          <p class="pr-notice"><dp-icon name="circle-check" [size]="18" />
+            {{ r.placedCefr !== r.overall && r.overall !== 'A0'
+                ? i18n.t('placement.courseLimit', { level: r.placedCefr ?? '' })
+                : i18n.t('placement.applied', { level: r.placedCefr ?? r.overall }) }}
+          </p>
+        } @else {
+          <p class="pr-notice"><dp-icon name="info" [size]="18" />{{ i18n.t('placement.notApplied') }}</p>
+        }
+      </div>
+
+      <div class="dp-card pr-panel">
+        <h2 class="dp-h3">{{ i18n.t('placement.skills') }}</h2>
+        <div class="pr-criteria">
+          @for (s of skills(); track s.skill) {
+            <div class="pr-criterion">
+              <span class="pr-muted">{{ s.skill === 'WRITING' ? i18n.t('placement.writing') : i18n.t(skillKey(s.skill)) }}</span>
+              <dp-level-badge [level]="badge(s.level)" size="sm" />
+            </div>
+          }
+        </div>
+        @if (r.writing; as w) {
+          <p class="m-0" dir="auto">{{ w.comment }}</p>
+          @if (w.strengths.length) {
+            <p class="m-0" dir="auto"><strong>{{ i18n.t('placement.strengths') }} :</strong> {{ w.strengths.join(' · ') }}</p>
+          }
+          @if (w.weaknesses.length) {
+            <p class="m-0" dir="auto"><strong>{{ i18n.t('placement.weaknesses') }} :</strong> {{ w.weaknesses.join(' · ') }}</p>
+          }
+          <p class="pr-muted m-0">{{ i18n.t('ai.estimate') }}</p>
+        }
+      </div>
+
+      @if (r.recommendedModules.length) {
+        <div class="dp-card pr-panel">
+          <h2 class="dp-h3">{{ i18n.t('placement.recommended') }}</h2>
+          <ul class="pr-list">
+            @for (m of r.recommendedModules; track m.id) {
+              <li><a [routerLink]="['/app/modules', m.id]"><dp-icon name="book-open" [size]="16" /> {{ m.title }}</a></li>
+            }
+          </ul>
+        </div>
+      }
+
+      <div class="pr-row">
+        <a dpButton routerLink="/app/path" icon="map">{{ i18n.t('placement.goPath') }}</a>
+        <button dpButton variant="ghost" icon="rotate-ccw" (click)="start()">{{ i18n.t('placement.restart') }}</button>
+      </div>
+    </section>
+  } @else {
+    <!-- Intro -->
+    @if (overview.data(); as o) {
+      <section class="dp-card pr-panel">
+        <ul class="pr-list">
+          <li><dp-icon name="clock" [size]="16" /> {{ i18n.t('practice.card.placement.body') }}</li>
+          <li><dp-icon name="ear" [size]="16" /> {{ i18n.t('skill.GRAMMAR') }} · {{ i18n.t('skill.VOCABULARY') }} · {{ i18n.t('skill.READING') }} · {{ i18n.t('skill.LISTENING') }}</li>
+        </ul>
+        <div class="pr-row">
+          @if (o.current; as c) {
+            <button dpButton icon="play" (click)="resume(c)">{{ i18n.t('placement.resume') }}</button>
+            <button dpButton variant="ghost" [loading]="busy()" (click)="start()">{{ i18n.t('placement.restart') }}</button>
+          } @else {
+            <button dpButton icon="play" [loading]="busy()" (click)="start()">
+              {{ o.latest ? i18n.t('placement.restart') : i18n.t('placement.start') }}
+            </button>
+          }
+          @if (o.latest; as l) {
+            <button type="button" class="pr-chip" (click)="result.set(l)">{{ i18n.t('placement.lastResult', { level: l.overall }) }}</button>
+          }
+        </div>
+      </section>
+    } @else if (overview.error()) {
+      <p class="pr-notice pr-notice--danger">{{ i18n.t('error.genericBody') }}</p>
+    }
+  }
+</div>

@@ -38,6 +38,11 @@ class LessonObjective {
   @Column(nullable = false, length = 500)
   String description;
 
+  /** {"en": {"field": "…"}, "ar": {…}}; French source text stays in the regular columns. */
+  @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.JSON)
+  @Column(nullable = false, columnDefinition = "jsonb")
+  java.util.Map<String, java.util.Map<String, String>> translations = new java.util.HashMap<>();
+
   @Enumerated(EnumType.STRING)
   @Column(nullable = false, length = 16)
   Skill skill;
@@ -94,6 +99,11 @@ class LessonResource {
   @Column(columnDefinition = "text")
   String transcript;
 
+  /** {"en": {"field": "…"}, "ar": {…}}; French source text stays in the regular columns. */
+  @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.JSON)
+  @Column(nullable = false, columnDefinition = "jsonb")
+  java.util.Map<String, java.util.Map<String, String>> translations = new java.util.HashMap<>();
+
   @Column(nullable = false)
   Short position;
 
@@ -136,8 +146,16 @@ class LessonExample {
   @Column(name = "translation_ar", length = 500)
   String translationAr;
 
+  @Column(name = "translation_en", length = 500)
+  String translationEn;
+
   @Column(length = 500)
   String note;
+
+  /** {"en": {"field": "…"}, "ar": {…}}; French source text stays in the regular columns. */
+  @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.JSON)
+  @Column(nullable = false, columnDefinition = "jsonb")
+  java.util.Map<String, java.util.Map<String, String>> translations = new java.util.HashMap<>();
 
   @Column(nullable = false)
   Short position;

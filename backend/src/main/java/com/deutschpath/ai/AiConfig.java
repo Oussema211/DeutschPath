@@ -1,0 +1,60 @@
+package com.deutschpath.ai;
+
+import com.deutschpath.common.config.AiProperties;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
+/**
+ * Provider selection for the AI features. With GEMINI_API_KEY set (and app.ai.enabled), Gemini
+ * serves the structured features and, unless TUTOR_PROVIDER=anthropic is configured, the tutor.
+ */
+@Configuration
+class AiConfig {
+  private static final Logger log = LoggerFactory.getLogger(AiConfig.class);
+
+  /** The shared Gemini adapter, or null-object behaviour via {@link GeminiHolder#client()} = null. */
+  @Bean
+  GeminiHolder geminiHolder(AiProperties props, ObjectMapper json) {
+    if (props.geminiConfigured()) {
+      log.info("Gemini enabled (model={}, light model={})", props.gemini().model(), props.gemini().lightModel());
+      return new GeminiHolder(new GeminiClient(props.gemini(), json));
+    }
+    log.info(props.enabled() ? "AI features disabled (no GEMINI_API_KEY)." : "AI features disabled (app.ai.enabled=false).");
+    return new GeminiHolder(null);
+  }
+
+  @Bean
+  @org.springframework.context.annotation.Primary
+  @ConditionalOnMissingBean(StructuredAi.class)
+  StructuredAi structuredAi(GeminiHolder gemini) {
+    GeminiClient c = gemini.client();
+    if (c == null) return new StructuredAi.Unavailable();
+    // A view that is ONLY a StructuredAi: the GeminiClient object itself also implements the tutor's
+    // LlmClient, and registering it here would make every LlmClient injection point ambiguous.
+    return new StructuredAi() {
+      @Override
+      public boolean available() {
+        return c.available();
+      }
+
+      @Override
+      public String provider() {
+        return c.provider();
+      }
+
+      @Override
+      public String model(Tier tier) {
+        return c.model(tier);
+      }
+
+      @Override
+      public Result generate(Request request) {
+        return c.generate(request);
+      }
+    };
+  }
+}

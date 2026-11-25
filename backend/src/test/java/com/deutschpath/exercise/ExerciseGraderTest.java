@@ -22,6 +22,66 @@ class ExerciseGraderTest {
 
   final ExerciseGrader grader = new ExerciseGrader(mapper, none);
 
+  /** Records what the grader asks the AI and answers with a fixed verdict. */
+  static final class FakeEvaluator implements AnswerEvaluator {
+    final java.util.List<Request> seen = new java.util.ArrayList<>();
+    java.util.Optional<Verdict> verdict = java.util.Optional.empty();
+
+    public java.util.Optional<Verdict> evaluate(Request r) {
+      seen.add(r);
+      return verdict;
+    }
+
+    public boolean available() {
+      return true;
+    }
+  }
+
+  Exercise textExercise(ExerciseType type, Map<String, Object> config) {
+    Exercise e = new Exercise(type, "Traduis : Je viens de Tunisie.", com.deutschpath.common.domain.Skill.WRITING, (short) 1);
+    e.id = UUID.randomUUID();
+    e.config = new java.util.HashMap<>(config);
+    return e;
+  }
+
+  @org.junit.jupiter.api.Test
+  void translationFallsBackToAiOnlyOnMismatchAndOnlyAgainstTheKey() {
+    FakeEvaluator ai = new FakeEvaluator();
+    ExerciseGrader g = new ExerciseGrader(mapper, ai);
+    Exercise e = textExercise(ExerciseType.TRANSLATION, Map.of("accepted", List.of("Ich komme aus Tunesien.")));
+    UUID user = UUID.randomUUID();
+
+    assertThat(g.grade(e, Map.of("text", "ich komme aus tunesien"), "A1", user).result()).isEqualTo(AnswerResult.CORRECT);
+    assertThat(ai.seen).isEmpty(); // exact match: no AI call
+
+    ai.verdict = java.util.Optional.of(new AnswerEvaluator.Verdict(true, 1, "Équivalent."));
+    var graded = g.grade(e, Map.of("text", "Aus Tunesien komme ich."), "A1", user);
+    assertThat(graded.result()).isEqualTo(AnswerResult.CORRECT);
+    assertThat(graded.feedback()).isEqualTo("Équivalent.");
+    assertThat(ai.seen.get(0).acceptedAnswers()).containsExactly("Ich komme aus Tunesien.");
+    assertThat(ai.seen.get(0).kind()).isEqualTo(AnswerEvaluator.Kind.TRANSLATION);
+
+    // No student id (e.g. legacy callers) → deterministic only.
+    assertThat(g.grade(e, Map.of("text", "Aus Tunesien komme ich."), "A1").result()).isEqualTo(AnswerResult.INCORRECT);
+  }
+
+  @org.junit.jupiter.api.Test
+  void shortAnswerWithoutAnyKeyWaitsForATeacher() {
+    FakeEvaluator ai = new FakeEvaluator();
+    ai.verdict = java.util.Optional.of(new AnswerEvaluator.Verdict(true, 1, "x"));
+    ExerciseGrader g = new ExerciseGrader(mapper, ai);
+    Exercise noKey = textExercise(ExerciseType.SHORT_ANSWER, Map.of());
+    assertThat(g.grade(noKey, Map.of("text", "Ich wohne in Tunis."), "A1", UUID.randomUUID()).result())
+        .isEqualTo(AnswerResult.PENDING_REVIEW);
+    assertThat(ai.seen).isEmpty();
+
+    Exercise withRubric = textExercise(ExerciseType.SHORT_ANSWER, Map.of("rubric", "Phrase complète", "sampleAnswer", "Ich wohne in Tunis."));
+    ai.verdict = java.util.Optional.of(new AnswerEvaluator.Verdict(false, 0.5, "Il manque la préposition."));
+    var graded = g.grade(withRubric, Map.of("text", "Ich wohne Tunis."), "A1", UUID.randomUUID());
+    assertThat(graded.result()).isEqualTo(AnswerResult.PARTIAL);
+    assertThat(graded.score()).isEqualTo(0.5);
+  }
+
   static Exercise exercise(ExerciseType type) {
     Exercise e = new Exercise(type, "prompt", Skill.GRAMMAR, (short) 1);
     e.id = UUID.randomUUID();

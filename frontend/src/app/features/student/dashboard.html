@@ -61,9 +61,18 @@
           </div>
         }
 
+        <a class="st-voice dp-enter" routerLink="/app/tutor" [queryParams]="{ voice: 1 }">
+          <span class="st-voice__orb" aria-hidden="true"><span></span><dp-icon name="mic" [size]="22" /></span>
+          <span class="st-voice__text">
+            <strong>{{ i18n.t('dash.voice.title') }}</strong>
+            <span>{{ i18n.t('dash.voice.body') }}</span>
+          </span>
+          <span class="st-voice__cta">{{ i18n.t('dash.voice.cta') }}<dp-icon name="arrow-right" [size]="16" class="dp-icon--directional" /></span>
+        </a>
+
         <div class="st-grid">
           <!-- Progress -->
-          <section class="dp-card st-card" aria-labelledby="dash-progress">
+          <section class="dp-card st-card st-tone-indigo" aria-labelledby="dash-progress">
             <h2 id="dash-progress" class="st-card__title">
               <dp-icon name="map" [size]="18" />{{ i18n.t('dash.progress.title') }}
             </h2>
@@ -105,7 +114,7 @@
           </section>
 
           <!-- Revision -->
-          <section class="dp-card st-card" aria-labelledby="dash-vocab">
+          <section class="dp-card st-card st-tone-violet" aria-labelledby="dash-vocab">
             <h2 id="dash-vocab" class="st-card__title">
               <dp-icon name="layers" [size]="18" />{{ i18n.t('dash.vocab.title') }}
             </h2>
@@ -147,7 +156,7 @@
           </section>
 
           <!-- Streak & goal -->
-          <section class="dp-card st-card" aria-labelledby="dash-streak">
+          <section class="dp-card st-card st-tone-amber" aria-labelledby="dash-streak">
             <h2 id="dash-streak" class="st-card__title">
               <dp-icon name="flame" [size]="18" />{{ i18n.t('dash.streak.title') }}
             </h2>
@@ -171,7 +180,7 @@
           </section>
 
           <!-- Weak areas -->
-          <section class="dp-card st-card st-card--wide" aria-labelledby="dash-weak">
+          <section class="dp-card st-card st-card--wide st-tone-coral" aria-labelledby="dash-weak">
             <h2 id="dash-weak" class="st-card__title">
               <dp-icon name="target" [size]="18" />{{ i18n.t('dash.weak.title') }}
             </h2>
@@ -205,7 +214,7 @@
           </section>
 
           <!-- Activity -->
-          <section class="dp-card st-card st-card--wide" aria-labelledby="dash-activity">
+          <section class="dp-card st-card st-card--wide st-tone-green" aria-labelledby="dash-activity">
             <h2 id="dash-activity" class="st-card__title">
               <dp-icon name="clock" [size]="18" />{{ i18n.t('dash.activity.title') }}
             </h2>
@@ -235,7 +244,7 @@
           </section>
 
           @if (d.achievements.length) {
-            <section class="dp-card st-card st-card--wide" aria-labelledby="dash-ach">
+            <section class="dp-card st-card st-card--wide st-tone-amber" aria-labelledby="dash-ach">
               <h2 id="dash-ach" class="st-card__title">
                 <dp-icon name="trophy" [size]="18" />{{ i18n.t('dash.achievements') }}
               </h2>

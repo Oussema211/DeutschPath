@@ -44,11 +44,59 @@ pnpm start                      # http://localhost:4200  (proxies /api → :8088
 **Teacher/admin account:** set `BOOTSTRAP_ADMIN_EMAIL` and `BOOTSTRAP_ADMIN_PASSWORD` (≥ 12 chars)
 in `.env`; the account is created once at startup. The staff area is at `/admin`.
 
-**Full stack in containers:** `docker compose --profile app up -d --build` (API + DB).
+**Full stack in containers:** `docker compose --profile app up -d --build` (DB + API + nginx web on
+http://localhost:8080, see [Production web container](#production-web-container)).
 
-### Enabling the AI teacher (optional)
+### Sign-in options: Google, email codes, password reset
 
-Without configuration the app works fully and the tutor says it is unavailable. To enable it:
+Students can sign up or in with **email + password**, **Sign in with Google**, or a **6-digit code
+sent by email** (passwordless). Forgotten passwords are reset through an emailed link.
+
+- **Google:** create an OAuth client ID (type *Web application*, authorized JavaScript origin
+  `http://localhost:4200` plus your production origin) and set `GOOGLE_CLIENT_ID`. No client secret
+  is needed: the API verifies Google's ID token (signature, issuer, audience, expiry, verified
+  email). The button stays hidden while the variable is empty.
+- **Email:** set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD` and a verified
+  `MAIL_FROM` (Brevo, Resend, SendGrid, Gmail app password…). Without SMTP the emails are printed in
+  the API log. In the `dev` profile the last code is also available at
+  `GET /api/auth/dev/latest-code?email=…`. That endpoint returns 404 outside `dev`/`test`.
+- Emails follow the student's interface language (fr / en / ar).
+
+Hardening: link tokens are 256-bit and stored hashed; a code is only accepted together with its
+email, and 5 wrong codes lock that address for 15 minutes; one email of each kind per minute per
+account, and 10 per client IP per 15 minutes; responses never reveal whether an address has an
+account; a password reset or change signs out every other session and sends a security notice. If
+Google sign-in claims an address that someone registered earlier but never verified, that unverified
+password and its sessions are revoked (prevents account pre-hijacking).
+
+### AI learning features (Google Gemini)
+
+Set `GEMINI_API_KEY` in `.env` (from [Google AI Studio](https://aistudio.google.com)) and restart
+the API. Everything else works without it; AI screens then say they are unavailable.
+
+| Feature | Where | AI call | Notes |
+|---|---|---|---|
+| AI teacher | `/app/tutor` | Gemini chat (streaming) | Uses the student's level, lesson, skill scores and repeated mistakes |
+| Writing coach | `/app/practice/writing` | 1 per text (cached) | Fixed 0–5 rubric (grammar, vocabulary, spelling, structure, task); the score is computed by the server; corrections whose "original" is not in the text are discarded |
+| Speaking coach | `/app/practice/speaking` | 1 per recording | The browser records and converts to 16 kHz mono WAV; Gemini listens to the real audio; the audio is never stored; unusable recordings get no score |
+| AI grading | lesson exercises | only for free answers / non-exact translations | Graded only against the teacher's rubric, sample or accepted answers; no key means teacher review; low confidence means no verdict; cached per answer |
+| Practice generator | `/app/practice/drill` | only when no unused stored set exists | Sets are validated, stored and **reused across students**; answer keys never reach the browser; grading is deterministic; 2 reports withdraw a set |
+| Placement test | `/app/placement` | 0 (optional writing sample: 1) | Adaptive item bank A1–B2 (grammar, vocabulary, reading, listening); the AI writing estimate is shown separately and never changes the overall level |
+
+**Cost controls:** per-student daily quotas per feature, a daily token cap per student, a
+platform-wide monthly token budget (tutor included), output-token limits on every call, bounded
+retries (2, only on 429/5xx/network errors), a response cache and shared practice sets. Teachers and
+admins see usage and estimated cost at `/admin/ai`. Admins can verify the key there with one ~100-token
+call ("Test connection").
+
+**Privacy:** every Gemini request is sent with `store: false`, prompts and student text are never
+logged, and recordings are discarded after analysis. Writing history, cached answers and tutor
+conversations are deleted after `AI_RETENTION_DAYS` (180). On Gemini's **free tier** Google may use
+requests to improve its products, so use a paid key in production.
+
+### Anthropic instead of Gemini for the tutor (optional)
+
+With `GEMINI_API_KEY` set, the tutor uses Gemini. To use Claude for the tutor chat instead:
 
 ```dotenv
 TUTOR_PROVIDER=anthropic
@@ -57,6 +105,26 @@ TUTOR_API_KEY=sk-ant-...
 # TUTOR_EFFORT=low                # conversational tutoring; raise only if quality needs it
 # TUTOR_DAILY_MESSAGE_LIMIT=30  TUTOR_DAILY_TOKEN_LIMIT=60000  TUTOR_MONTHLY_TOKEN_BUDGET=5000000
 ```
+
+### Talking to the AI teacher (voice)
+
+The tutor page has a **voice mode**: the student speaks (Derja, French or German), the reply is
+streamed token by token and each sentence is spoken as soon as it is complete, then the
+microphone reopens — a hands-free conversation. German (marked `⟦…⟧` by the model) is spoken with a
+German voice. Speech recognition uses the browser (Chrome, Edge, Safari; Firefox can still play
+replies). Every reply also has a *Listen* button.
+
+Without configuration replies use the browser's voices (free; Edge's neural `ar-TN` voices are the
+best). For a natural, consistent voice add one provider:
+
+```dotenv
+VOICE_PROVIDER=elevenlabs      # or openai
+VOICE_API_KEY=...
+# VOICE_ID=...                 # optional: ElevenLabs voice id / OpenAI voice name
+```
+
+Endpoints: `POST /api/tutor/conversations/{id}/messages/stream` (NDJSON: `delta`… then `done`),
+`POST /api/tutor/speech` (MP3, per-student daily character budget).
 
 ---
 
@@ -133,26 +201,103 @@ backend/src/main/java/com/deutschpath/
 
 `REFRESH_COOKIE_SECURE=true` (HTTPS), `SPRING_PROFILES_ACTIVE` **without** `dev` (no sample
 content), strong `JWT_SECRET`, `API_DOCS_ENABLED=false`, `CORS_ALLOWED_ORIGINS` = your domain,
-`FORWARD_HEADERS_STRATEGY=framework` only behind a trusted proxy, serve `frontend/dist` and `/api`
-from the same origin.
+`FORWARD_HEADERS_STRATEGY=native` behind the web proxy (Tomcat then trusts `X-Forwarded-For` only
+from private-network proxies, so per-IP rate limits see real clients; never expose the API port
+publicly in that mode), serve `frontend/dist` and `/api` from the same origin, terminate TLS in
+front of the `web` container and then enable the HSTS line in `frontend/nginx.conf`.
+
+### Production web container
+
+`docker compose --profile app up -d --build` starts PostgreSQL, the API and **`web`**: nginx serving
+the Angular build on `http://localhost:8080` (`WEB_PORT`) and proxying `/api` to the API. It sets:
+
+- **Security headers**: a strict Content-Security-Policy (self + Google Identity Services +
+  YouTube/Vimeo embeds; no inline scripts), `X-Frame-Options: DENY`, `nosniff`, `Referrer-Policy`,
+  `Permissions-Policy` (microphone for the speaking coach only).
+- **Caching**: hashed JS/CSS cached for a year, photos for a week, `index.html` never cached (so a
+  deploy never leaves users on stale chunk names).
+- gzip, SPA fallback, unbuffered `/api` (streamed tutor answers), a `/healthz` probe, non-root user.
+
+Because of the CSP, the theme bootstrap lives in `public/boot.js` (not inline) and Angular's
+critical-CSS inlining (which relies on an inline `onload` handler) is disabled in `angular.json`.
+
+### Design assets
+
+Photos in `frontend/public/images` are self-hosted WebP (Unsplash License, see `CREDITS.md`), each
+with an 800 px `-sm` variant used through `srcset`. Icons, the web manifest and the Open Graph cover
+are in `frontend/public`. Scroll animations use the `dpReveal` directive (`shared/reveal.ts`); all
+motion is disabled for users who ask for reduced motion.
 
 ---
 
 ## Content
 
-The dev profile loads a **sample** A0/A1 course (5 lessons, all exercise types, vocabulary). Every
-row is flagged `is_sample`, titles say "(exemple)", and the UI shows a "Contenu d'exemple" badge. It
-is **not teacher-approved** and never loads in production. Real lessons are created by teachers in
-`/admin` (draft → publish).
+The official course **"Allemand de A0 à B2"** is a versioned content pack in
+`backend/src/main/resources/content` (format: `content/README.md`), imported at every API start in
+all environments (`CONTENT_IMPORT_ENABLED`). Current pack: **A0 (11 lessons + exam) and A1 (19
+lessons + exam)**, every text in French, English and Tunisian Derja, 316 exercises, 204 vocabulary
+words, 33 embedded YouTube lessons (privacy-enhanced embeds, checked with YouTube oEmbed). A2, B1
+and B2 follow the same format.
+
+- Ids are derived from the slug path, so editing a lesson updates it in place and never loses
+  student progress. **Never rename a published slug.**
+- Lessons unlock strictly in order; the last lesson of each level is the level **exam** (`kind:
+  EXAM`, 70 % to pass).
+- `ContentPackTest` fails the build if a lesson misses a translation or an exercise is not
+  answerable (blank/answer mismatch, bad option index…).
+- The material was written to CEFR descriptors but has **not yet been reviewed by a certified
+  German teacher**; have it reviewed before marketing it as such. The YouTube videos belong to their
+  channels and can disappear; replace any of them from `/admin` or in the pack.
+
+Tests (and only tests) still load the small `db/seed-dev` sample course; `V8` removes it from
+existing dev databases.
+
+## Languages
+
+The student's language (French, English or Tunisian Derja) is chosen on the landing page or in the
+app top bar, stored on the account (`ui_locale`) at sign-up and on every change, and restored at
+every login on any device. The SPA sends it as `X-DP-Lang`; the API returns lesson content,
+exercises, corrections and notifications in it (French fallback), and the AI teacher and coaches
+explain in it.
+
+## Subscription (free trial + Flouci / D17)
+
+- Every account gets a **7-day free trial** (`BILLING_TRIAL_DAYS`), then **49 TND / month**
+  (`BILLING_PRICE_MILLIMES=49000`).
+- The student pays by Flouci or D17 to the accounts in `PAYMENT_FLOUCI_ACCOUNT` /
+  `PAYMENT_D17_ACCOUNT` (+ `_HOLDER` names), then uploads the screenshot on `/app/subscription`
+  (JPEG/PNG/WebP ≤ 5 MB, checked by content, stored in the database).
+- Admins get a notification (and an email when SMTP is configured) and review it on
+  `/admin/payments`: **approve** extends access by the paid months from the later of today / the
+  current end date (remaining trial days are kept); **reject** requires a note shown to the student.
+  `POST /api/admin/billing/students/{id}/grant` gives free days. Money decisions are ADMIN-only.
+- Without access, the server answers `402 SUBSCRIPTION_REQUIRED` for lessons, exercises, lesson
+  checks, exams and all AI features; the account, progress, revision of learned words and the
+  payment page stay available. Staff accounts always have access.
+
+## Certificates
+
+Passing a level exam issues a **DeutschPath certificate** for that level (`/app/certificates`,
+printable A4 / PDF) with a 10-character code. Anyone can check it at `/verify/CODE` (public
+`GET /api/public/certificates/{code}`). The certificate states that it is a school completion
+certificate aligned with the CEFR and **not** an official Goethe / telc / ÖSD certificate.
 
 ## Known limitations / next steps
 
-- No password reset / email verification yet (needs an email provider).
-- Placement is self-declared (A0/A1); an adaptive placement test is planned.
 - Admin UI creates multiple-choice, true/false and fill-blank exercises; sentence order, matching,
   translation and free answers are available through the admin API.
-- Free-text answers wait for review until an `AnswerEvaluator` is implemented.
+- AI pronunciation feedback is an estimate from Gemini's audio understanding, not a calibrated
+  phoneme-level scorer. Listening items in the placement test use the device's German voice, so
+  their text is visible in the network payload.
+- The placement item bank (32 items) and the generated practice sets are not yet teacher-reviewed.
+  Generated sets are labelled "AI-generated" and can be reported.
+- AI grading of lesson answers runs inside the answer's database transaction (bounded by the
+  provider timeout).
 - In-memory login rate limiter (fine for one API instance; move to DB/Redis to scale out).
-- Tutor replies are request/response (no token streaming yet).
 - Spring Boot 3.5's open-source support ended in June 2026; plan the upgrade to Boot 4.
 - Landing page is client-rendered (prerendering for SEO is planned).
+- Content pack covers A0 and A1; A2, B1 and B2 are still to be written.
+- Payments are verified manually from screenshots; automatic Flouci merchant API integration
+  (instant activation) needs a Flouci merchant account.
+- `gemini-2.5-*` models are closed to new API keys: the defaults are `gemini-3.5-flash-lite`
+  (main) and `gemini-3.1-flash-lite` (grading).

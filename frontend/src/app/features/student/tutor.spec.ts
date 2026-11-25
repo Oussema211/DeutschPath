@@ -2,6 +2,8 @@ import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
+import { of, throwError } from 'rxjs';
+import { TutorApi } from '../../core/api/apis';
 import { I18nService } from '../../core/i18n/i18n.service';
 import { TutorPage } from './tutor';
 
@@ -45,47 +47,44 @@ describe('TutorPage', () => {
     expect(el.querySelector<HTMLTextAreaElement>('#tu-input')!.disabled).toBe(true);
   });
 
-  it('sends a message and renders both turns with German highlighted', () => {
-    const { fixture, http, el } = setup(true);
+  it('streams the reply live, then renders both turns with German highlighted', () => {
+    const { fixture, el } = setup(true);
+    const exchange = {
+      student: { id: 'm1', role: 'STUDENT', content: 'Kifech nsallem?', createdAt: '2026-11-17T10:00:01Z' },
+      tutor: { id: 'm2', role: 'TUTOR', content: 'نقولو ⟦Guten Morgen⟧', createdAt: '2026-11-17T10:00:02Z' },
+      truncated: false,
+      remainingToday: 29,
+    } as const;
+    const spy = vi.spyOn(TestBed.inject(TutorApi), 'stream').mockReturnValue(
+      of(
+        { type: 'delta', text: 'نقولو ' } as const,
+        { type: 'delta', text: '⟦Guten Morgen⟧' } as const,
+        { type: 'done', exchange } as never,
+      ),
+    );
     const input = el.querySelector<HTMLTextAreaElement>('#tu-input')!;
     input.value = 'Kifech nsallem?';
     input.dispatchEvent(new Event('input'));
     fixture.detectChanges();
     el.querySelector<HTMLButtonElement>('button[type=submit]')!.click();
-    const req = http.expectOne('/api/tutor/conversations/c1/messages');
-    expect(req.request.body).toEqual({ content: 'Kifech nsallem?' });
-    req.flush({
-      student: {
-        id: 'm1',
-        role: 'STUDENT',
-        content: 'Kifech nsallem?',
-        createdAt: '2026-11-17T10:00:01Z',
-      },
-      tutor: {
-        id: 'm2',
-        role: 'TUTOR',
-        content: 'نقولو ⟦Guten Morgen⟧',
-        createdAt: '2026-11-17T10:00:02Z',
-      },
-      truncated: false,
-      remainingToday: 29,
-    });
     fixture.detectChanges();
+    expect(spy).toHaveBeenCalledWith('c1', 'Kifech nsallem?', false, null);
     expect(el.querySelectorAll('dp-chat-message').length).toBe(2);
-    expect(el.querySelector('.cm__de')!.textContent).toBe('Guten Morgen');
+    expect(el.querySelector('.cm__de')!.textContent!.trim()).toBe('Guten Morgen');
     expect(el.textContent).toContain('29 / 30 messages');
+    expect(el.querySelector('.tu-listen')).toBeTruthy();
   });
 
   it('keeps the draft when sending fails', () => {
-    const { fixture, http, el } = setup(true);
+    const { fixture, el } = setup(true);
+    vi.spyOn(TestBed.inject(TutorApi), 'stream').mockReturnValue(
+      throwError(() => ({ status: 503, code: 'TUTOR_FAILED' })),
+    );
     const input = el.querySelector<HTMLTextAreaElement>('#tu-input')!;
     input.value = 'Hallo';
     input.dispatchEvent(new Event('input'));
     fixture.detectChanges();
     el.querySelector<HTMLButtonElement>('button[type=submit]')!.click();
-    http
-      .expectOne('/api/tutor/conversations/c1/messages')
-      .flush({ code: 'TUTOR_FAILED' }, { status: 503, statusText: 'x' });
     fixture.detectChanges();
     expect(el.querySelector<HTMLTextAreaElement>('#tu-input')!.value).toBe('Hallo');
   });

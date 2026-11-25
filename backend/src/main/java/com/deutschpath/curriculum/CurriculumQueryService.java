@@ -1,6 +1,7 @@
 package com.deutschpath.curriculum;
 
 import com.deutschpath.common.error.ApiException;
+import com.deutschpath.common.i18n.ContentLang;
 import com.deutschpath.curriculum.CurriculumViews.CourseStructure;
 import com.deutschpath.curriculum.CurriculumViews.ExampleView;
 import com.deutschpath.curriculum.CurriculumViews.LessonContent;
@@ -50,8 +51,10 @@ public class CurriculumQueryService {
         .orElseThrow(() -> ApiException.notFound("Course"));
   }
 
+  /** The student's course, or the default (first published) course when none is set yet. */
   public Optional<CourseStructure> courseIfPublished(UUID courseId) {
-    return courseId == null ? Optional.empty() : courses.findPublished(courseId).map(this::structureOf);
+    if (courseId == null) return courses.findPublished().stream().findFirst().map(this::structureOf);
+    return courses.findPublished(courseId).map(this::structureOf);
   }
 
   /** Course structure containing the given published module. */
@@ -81,19 +84,24 @@ public class CurriculumQueryService {
             .findWithAncestors(lessonId)
             .filter(Lesson::isPubliclyVisible)
             .orElseThrow(() -> ApiException.notFound("Lesson"));
+    String lang = ContentLang.current();
     return new LessonContent(
-        l.getExplanation(),
+        ContentLang.pick(l.getExplanation(), l.getTranslations(), "explanation", lang),
         l.getObjectives().stream()
-            .map(o -> new ObjectiveView(o.id, o.code, o.description, o.skill))
+            .map(o -> new ObjectiveView(
+                o.id, o.code, ContentLang.pick(o.description, o.translations, "description", lang), o.skill))
             .toList(),
         l.getResources().stream()
             .map(
                 r ->
                     new ResourceView(
-                        r.id, r.type.name(), r.title, r.url, r.provider, r.durationSeconds, r.transcript))
+                        r.id, r.type.name(), ContentLang.pick(r.title, r.translations, "title", lang), r.url,
+                        r.provider, r.durationSeconds, ContentLang.pick(r.transcript, r.translations, "transcript", lang)))
             .toList(),
         l.getExamples().stream()
-            .map(e -> new ExampleView(e.german, e.translationFr, e.translationAr, e.note))
+            .map(e -> new ExampleView(
+                e.german, e.translationFr, e.translationAr, e.translationEn,
+                ContentLang.pick(e.note, e.translations, "note", lang)))
             .toList());
   }
 
@@ -121,10 +129,35 @@ public class CurriculumQueryService {
 
   public record Placement(UUID courseId, UUID levelId, String cefr) {}
 
+  static final List<String> CEFR_ORDER = List.of("A0", "A1", "A2", "B1", "B2", "C1", "C2");
+
+  /**
+   * Placement from a measured level: the highest published level of the first published course
+   * whose CEFR code is at or below {@code cefr} (a B1 result in a course that ends at A2 starts at
+   * A2), else the first level.
+   */
+  public Optional<Placement> placementAtOrBelow(String cefr) {
+    int target = CEFR_ORDER.indexOf(cefr);
+    return courses.findPublished().stream()
+        .findFirst()
+        .flatMap(
+            c -> {
+              List<CourseLevel> ls = levels.findPublishedByCourse(c.getId());
+              return ls.stream()
+                  .filter(l -> CEFR_ORDER.indexOf(l.getCefrCode()) <= target && CEFR_ORDER.indexOf(l.getCefrCode()) >= 0)
+                  .max(java.util.Comparator.comparingInt(l -> CEFR_ORDER.indexOf(l.getCefrCode())))
+                  .or(() -> ls.stream().findFirst())
+                  .map(l -> new Placement(c.getId(), l.getId(), l.getCefrCode()));
+            });
+  }
+
   private CourseStructure structureOf(Course c) {
+    String lang = ContentLang.current();
     List<LevelNode> levelNodes =
         levels.findPublishedByCourse(c.getId()).stream()
-            .map(l -> new LevelNode(l.getId(), l.getCefrCode(), l.getTitle(), l.getDescription(), l.getPosition()))
+            .map(l -> new LevelNode(l.getId(), l.getCefrCode(),
+                ContentLang.pick(l.getTitle(), l.getTranslations(), "title", lang),
+                ContentLang.pick(l.getDescription(), l.getTranslations(), "description", lang), l.getPosition()))
             .toList();
     Map<UUID, LevelNode> levelById = new HashMap<>();
     levelNodes.forEach(l -> levelById.put(l.id(), l));
@@ -137,8 +170,8 @@ public class CurriculumQueryService {
                     new ModuleNode(
                         m.getId(),
                         m.getSlug(),
-                        m.getTitle(),
-                        m.getDescription(),
+                        ContentLang.pick(m.getTitle(), m.getTranslations(), "title", lang),
+                        ContentLang.pick(m.getDescription(), m.getTranslations(), "description", lang),
                         m.getPosition(),
                         levelById.get(m.getLevel().getId())))
             .toList();
@@ -159,16 +192,19 @@ public class CurriculumQueryService {
                     new LessonNode(
                         l.getId(),
                         l.getSlug(),
-                        l.getTitle(),
-                        l.getSummary(),
+                        ContentLang.pick(l.getTitle(), l.getTranslations(), "title", lang),
+                        ContentLang.pick(l.getSummary(), l.getTranslations(), "summary", lang),
                         l.getEstimatedMinutes(),
                         l.getPosition(),
                         moduleById.get(l.getModule().getId()),
                         Set.copyOf(prereqs.getOrDefault(l.getId(), Set.of())),
                         l.getCompletionRule(),
-                        l.isSample()))
+                        l.isSample(),
+                        l.getKind()))
             .toList();
     return new CourseStructure(
-        c.getId(), c.getSlug(), c.getTitle(), c.getDescription(), c.isSample(), levelNodes, moduleNodes, lessonNodes);
+        c.getId(), c.getSlug(), ContentLang.pick(c.getTitle(), c.getTranslations(), "title", lang),
+        ContentLang.pick(c.getDescription(), c.getTranslations(), "description", lang), c.isSample(),
+        levelNodes, moduleNodes, lessonNodes);
   }
 }

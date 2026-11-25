@@ -129,6 +129,9 @@ export class RevisionPage {
   }
 
   protected translation(c: VocabCard): string {
-    return this.i18n.locale() === 'ar' && c.translationAr ? c.translationAr : c.translationFr;
+    const l = this.i18n.locale();
+    if (l === 'ar' && c.translationAr) return c.translationAr;
+    if (l === 'en' && c.translationEn) return c.translationEn;
+    return c.translationFr;
   }
 }

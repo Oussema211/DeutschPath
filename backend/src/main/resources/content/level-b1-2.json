@@ -1,0 +1,999 @@
+{
+ "cefr": "B1",
+ "position": 4,
+ "title": {
+  "fr": "B1 · L’autonomie",
+  "en": "B1 · Independence",
+  "ar": "B1 · الاستقلالية"
+ },
+ "description": {
+  "fr": "Raconter une histoire au passé, construire des phrases complexes (relatives, infinitives), utiliser le passif et le subjonctif II, travailler et défendre son opinion. Niveau demandé pour beaucoup d’emplois, de formations et pour la naturalisation.",
+  "en": "Tell a story in the past, build complex sentences (relative and infinitive clauses), use the passive and the Konjunktiv II, work and defend your opinion. The level required for many jobs, training programmes and for naturalisation.",
+  "ar": "تحكي حكاية في الماضي، تبني جمل معقّدة (relatives، infinitives)، تستعمل المبني للمجهول والـ Konjunktiv II، تخدم وتدافع على رأيك. المستوى اللي يطلبوه في برشا خدمات، تكوينات وللجنسية."
+ },
+ "modules": [
+  {
+   "slug": "phrases-complexes",
+   "title": {
+    "fr": "Phrases complexes",
+    "en": "Complex sentences",
+    "ar": "جمل معقّدة"
+   },
+   "description": {
+    "fr": "Propositions relatives, infinitives avec zu, but avec um…zu et damit.",
+    "en": "Relative clauses, infinitive clauses with zu, purpose with um…zu and damit.",
+    "ar": "الجمل الموصولة، الجمل المصدرية بـ zu، الهدف بـ um…zu و damit."
+   },
+   "lessons": [
+    {
+     "slug": "relatives-nominatif-accusatif",
+     "title": {
+      "fr": "Les propositions relatives (nominatif, accusatif)",
+      "en": "Relative clauses (nominative, accusative)",
+      "ar": "الجمل الموصولة (نوميناتيف، أكوزاتيف)"
+     },
+     "summary": {
+      "fr": "Der Mann, der… / den… : qui ou que ?",
+      "en": "Der Mann, der… / den…: who or whom?",
+      "ar": "Der Mann, der… / den…: اللي (فاعل ولا مفعول)؟"
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## À quoi ça sert ?\n\nUne relative donne une information sur un nom : *Das ist der Kollege, **der** aus Sfax **kommt**.*\n\n## Le pronom relatif ressemble à l’article\n\n| | masc. | fém. | neutre | pluriel |\n|---|---|---|---|---|\n| **nominatif** (qui) | **der** | **die** | **das** | **die** |\n| **accusatif** (que) | **den** | **die** | **das** | **die** |\n\n## Deux questions pour choisir\n\n1. **Genre et nombre** → ceux du nom qu’on décrit.\n2. **Cas** → la fonction du pronom **dans la relative**.\n\n*Der Mann, **der** dort steht, ist mein Chef.* → *der Mann steht* : sujet → **nominatif**.\n*Der Mann, **den** du siehst, ist mein Chef.* → *du siehst den Mann* : objet → **accusatif**.\n\n## Ordre des mots\n\n- Virgule(s) autour de la relative.\n- **Verbe conjugué à la fin** de la relative.\n- La relative suit directement le nom : *Die Wohnung, **die** wir gekauft **haben**, liegt im Zentrum.*\n\n## Comparer avec le français\n\n« qui » ≈ nominatif, « que » ≈ accusatif — mais en allemand le pronom change aussi selon le **genre** !",
+      "en": "## What is it for?\n\nA relative clause gives information about a noun: *Das ist der Kollege, **der** aus Sfax **kommt**.*\n\n## The relative pronoun looks like the article\n\n| | masc. | fem. | neuter | plural |\n|---|---|---|---|---|\n| **nominative** (who/that) | **der** | **die** | **das** | **die** |\n| **accusative** (whom/that) | **den** | **die** | **das** | **die** |\n\n## Two questions to choose\n\n1. **Gender and number** → those of the noun you describe.\n2. **Case** → the pronoun’s role **inside the relative clause**.\n\n*Der Mann, **der** dort steht, ist mein Chef.* → *der Mann steht*: subject → **nominative**.\n*Der Mann, **den** du siehst, ist mein Chef.* → *du siehst den Mann*: object → **accusative**.\n\n## Word order\n\n- Comma(s) around the relative clause.\n- **Conjugated verb at the end** of the relative clause.\n- The relative clause follows the noun directly: *Die Wohnung, **die** wir gekauft **haben**, liegt im Zentrum.*\n\n## Compared with English\n\nGerman never drops the relative pronoun (“the man **I** saw” ❌ → *der Mann, **den** ich gesehen habe*), and it changes with **gender**!",
+      "ar": "## شنوّة فايدتها؟\n\nالجملة الموصولة تعطي معلومة على اسم: *Das ist der Kollege, **der** aus Sfax **kommt**.*\n\n## الضمير الموصول يشبه للأداة\n\n| | مذكّر | مؤنّث | محايد | جمع |\n|---|---|---|---|---|\n| **نوميناتيف** (اللي، فاعل) | **der** | **die** | **das** | **die** |\n| **أكوزاتيف** (اللي، مفعول) | **den** | **die** | **das** | **die** |\n\n## زوز أسئلة باش تختار\n\n1. **الجنس والعدد** ← متاع الاسم اللي توصف فيه.\n2. **الحالة** ← دور الضمير **داخل الجملة الموصولة**.\n\n*Der Mann, **der** dort steht, ist mein Chef.* ← *der Mann steht*: فاعل ← **نوميناتيف**.\n*Der Mann, **den** du siehst, ist mein Chef.* ← *du siehst den Mann*: مفعول ← **أكوزاتيف**.\n\n## ترتيب الكلمات\n\n- فواصل دايرين بالجملة الموصولة.\n- **الفعل المصرّف في الآخر** متاع الجملة الموصولة.\n- الجملة الموصولة تجي طول بعد الاسم: *Die Wohnung, **die** wir gekauft **haben**, liegt im Zentrum.*\n\n## نقارنو بالعربي\n\nبالعربي « اللي » ما تتبدّلش، أما بالألماني الضمير يتبدّل حسب **الجنس** و**الحالة**!"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Choisir le pronom relatif au nominatif ou à l’accusatif",
+        "en": "Choose the relative pronoun in the nominative or accusative",
+        "ar": "تختار الضمير الموصول في النوميناتيف ولا الأكوزاتيف"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Placer le verbe à la fin de la relative",
+        "en": "Put the verb at the end of the relative clause",
+        "ar": "تحطّ الفعل في آخر الجملة الموصولة"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Das ist die Ärztin, die mir geholfen hat.",
+       "fr": "C’est la médecin qui m’a aidé(e).",
+       "en": "That’s the doctor who helped me.",
+       "ar": "هاذي الطبيبة اللي عاونتني."
+      },
+      {
+       "de": "Der Bus, den ich jeden Tag nehme, ist oft voll.",
+       "fr": "Le bus que je prends tous les jours est souvent plein.",
+       "en": "The bus I take every day is often full.",
+       "ar": "الكار اللي ناخذو كل يوم ديما معبّي."
+      },
+      {
+       "de": "Ich suche eine Wohnung, die nicht so teuer ist.",
+       "fr": "Je cherche un appartement qui ne soit pas si cher.",
+       "en": "I’m looking for a flat that isn’t so expensive.",
+       "ar": "نلوّج على دار موش غالية برشا."
+      },
+      {
+       "de": "Das Buch, das du mir empfohlen hast, ist super.",
+       "fr": "Le livre que tu m’as recommandé est super.",
+       "en": "The book you recommended to me is great.",
+       "ar": "الكتاب اللي نصحتني بيه يهبل."
+      },
+      {
+       "de": "Die Kollegen, die neu sind, haben morgen eine Schulung.",
+       "fr": "Les collègues qui sont nouveaux ont une formation demain.",
+       "en": "The colleagues who are new have training tomorrow.",
+       "ar": "الزملاء الجدد عندهم تكوين غدوة."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Relativsatz",
+       "art": "der",
+       "pl": "Relativsätze",
+       "pos": "NOUN",
+       "fr": "proposition relative",
+       "en": "relative clause",
+       "ar": "جملة موصولة"
+      },
+      {
+       "de": "empfehlen",
+       "pos": "VERB",
+       "fr": "recommander",
+       "en": "to recommend",
+       "ar": "ينصح بـ"
+      },
+      {
+       "de": "Schulung",
+       "art": "die",
+       "pl": "Schulungen",
+       "pos": "NOUN",
+       "fr": "formation (interne)",
+       "en": "training session",
+       "ar": "تكوين"
+      },
+      {
+       "de": "Chef",
+       "art": "der",
+       "pl": "Chefs",
+       "pos": "NOUN",
+       "fr": "chef",
+       "en": "boss",
+       "ar": "الشاف"
+      },
+      {
+       "de": "voll",
+       "pos": "ADJECTIVE",
+       "fr": "plein",
+       "en": "full",
+       "ar": "معبّي"
+      },
+      {
+       "de": "suchen",
+       "pos": "VERB",
+       "fr": "chercher",
+       "en": "to look for",
+       "ar": "يلوّج"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Der Mann, ___ dort wartet, ist mein Nachbar.",
+        "en": "Complete: Der Mann, ___ dort wartet, ist mein Nachbar.",
+        "ar": "كمّل: Der Mann, ___ dort wartet, ist mein Nachbar."
+       },
+       "why": {
+        "fr": "der Mann wartet : sujet → der.",
+        "en": "der Mann wartet: subject → der.",
+        "ar": "der Mann wartet: فاعل ← der."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "der",
+        "den",
+        "die"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Der Film, ___ wir gesehen haben, war langweilig.",
+        "en": "Complete: Der Film, ___ wir gesehen haben, war langweilig.",
+        "ar": "كمّل: Der Film, ___ wir gesehen haben, war langweilig."
+       },
+       "why": {
+        "fr": "wir haben den Film gesehen : objet → den.",
+        "en": "wir haben den Film gesehen: object → den.",
+        "ar": "wir haben den Film gesehen: مفعول ← den."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "der",
+        "den",
+        "das"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Die Frau, ___ neben mir wohnt, ist Lehrerin.",
+        "en": "Complete: Die Frau, ___ neben mir wohnt, ist Lehrerin.",
+        "ar": "كمّل: Die Frau, ___ neben mir wohnt, ist Lehrerin."
+       },
+       "why": {
+        "fr": "die Frau, sujet → die.",
+        "en": "die Frau, subject → die.",
+        "ar": "die Frau، فاعل ← die."
+       },
+       "tag": "pronoun",
+       "ans": [
+        [
+         "die"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das Auto, ___ ich gekauft habe, ist gebraucht.",
+        "en": "Complete: Das Auto, ___ ich gekauft habe, ist gebraucht.",
+        "ar": "كمّل: Das Auto, ___ ich gekauft habe, ist gebraucht."
+       },
+       "why": {
+        "fr": "das Auto, objet → das (neutre = nominatif = accusatif).",
+        "en": "das Auto, object → das (neuter nominative = accusative).",
+        "ar": "das Auto، مفعول ← das (المحايد نوم. = أكو.)."
+       },
+       "tag": "pronoun",
+       "ans": [
+        [
+         "das"
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Verbe à la fin de la relative.",
+        "en": "Verb at the end of the relative clause.",
+        "ar": "الفعل في آخر الجملة الموصولة."
+       },
+       "tag": "verb_position_subordinate",
+       "words": [
+        "Das",
+        "ist",
+        "der",
+        "Kollege",
+        ",",
+        "der",
+        "aus",
+        "Sfax",
+        "kommt"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Die Schuhe, ___ du trägst, sind schön.",
+         "en": "Complete: Die Schuhe, ___ du trägst, sind schön.",
+         "ar": "كمّل: Die Schuhe, ___ du trägst, sind schön."
+        },
+        "why": {
+         "fr": "Pluriel → die.",
+         "en": "Plural → die.",
+         "ar": "جمع ← die."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "die",
+         "den",
+         "der"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Kennst du den Lehrer, ___ heute neu angefangen hat?",
+         "en": "Complete: Kennst du den Lehrer, ___ heute neu angefangen hat?",
+         "ar": "كمّل: Kennst du den Lehrer, ___ heute neu angefangen hat?"
+        },
+        "why": {
+         "fr": "der Lehrer hat angefangen : sujet → der.",
+         "en": "der Lehrer hat angefangen: subject → der.",
+         "ar": "der Lehrer hat angefangen: فاعل ← der."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "den",
+         "der",
+         "dem"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Der Kuchen, ___ meine Mutter gebacken hat, ist lecker.",
+         "en": "Complete: Der Kuchen, ___ meine Mutter gebacken hat, ist lecker.",
+         "ar": "كمّل: Der Kuchen, ___ meine Mutter gebacken hat, ist lecker."
+        },
+        "why": {
+         "fr": "meine Mutter hat den Kuchen gebacken → den.",
+         "en": "meine Mutter hat den Kuchen gebacken → den.",
+         "ar": "meine Mutter hat den Kuchen gebacken ← den."
+        },
+        "tag": "pronoun",
+        "ans": [
+         [
+          "den"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : C’est la ville que j’aime.",
+         "en": "Translate: That’s the city I love.",
+         "ar": "ترجم: هاذي المدينة اللي نحبها."
+        },
+        "why": {
+         "fr": "Das ist die Stadt, die ich liebe.",
+         "en": "Das ist die Stadt, die ich liebe.",
+         "ar": "Das ist die Stadt, die ich liebe."
+        },
+        "tag": "pronoun",
+        "ans": [
+         "Das ist die Stadt, die ich liebe.",
+         "Das ist die Stadt, die ich mag."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "relatives-datif-prepositions",
+     "title": {
+      "fr": "Relatives au datif et avec préposition",
+      "en": "Relative clauses in the dative and with prepositions",
+      "ar": "الجمل الموصولة في الداتيف ومع حروف الجرّ"
+     },
+     "summary": {
+      "fr": "dem, der, denen ; mit dem, in der, über die…",
+      "en": "dem, der, denen; mit dem, in der, über die…",
+      "ar": "dem، der، denen؛ mit dem، in der، über die…"
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Le pronom relatif au datif\n\n| | masc. | fém. | neutre | pluriel |\n|---|---|---|---|---|\n| **datif** | **dem** | **der** | **dem** | **denen** ⚠️ |\n\n⚠️ Au pluriel : **denen** (pas *den*).\n\n*Das ist die Freundin, **der** ich geholfen habe.* (ich habe der Freundin geholfen)\n*Die Kinder, **denen** ich Deutsch beibringe, sind sehr motiviert.*\n\n## Avec une préposition\n\nLa préposition se place **devant** le pronom, et c’est elle qui donne le cas :\n\n*Der Kollege, **mit dem** ich arbeite, ist sehr nett.* (mit + datif)\n*Die Firma, **für die** ich arbeite, sucht Pflegekräfte.* (für + accusatif)\n*Das Thema, **über das** wir sprechen, ist wichtig.* (über + accusatif)\n\n## wo pour un lieu\n\nPour une ville, un pays ou un lieu, on peut utiliser **wo** :\n*Sousse ist die Stadt, **wo** (= in der) ich geboren bin.*\n\n## Résumé de la méthode\n\n1. Genre/nombre du nom. 2. Cas dans la relative (verbe ou préposition). 3. Verbe à la fin.",
+      "en": "## The relative pronoun in the dative\n\n| | masc. | fem. | neuter | plural |\n|---|---|---|---|---|\n| **dative** | **dem** | **der** | **dem** | **denen** ⚠️ |\n\n⚠️ In the plural: **denen** (not *den*).\n\n*Das ist die Freundin, **der** ich geholfen habe.* (ich habe der Freundin geholfen)\n*Die Kinder, **denen** ich Deutsch beibringe, sind sehr motiviert.*\n\n## With a preposition\n\nThe preposition goes **before** the pronoun, and it decides the case:\n\n*Der Kollege, **mit dem** ich arbeite, ist sehr nett.* (mit + dative)\n*Die Firma, **für die** ich arbeite, sucht Pflegekräfte.* (für + accusative)\n*Das Thema, **über das** wir sprechen, ist wichtig.* (über + accusative)\n\nNever leave the preposition at the end as in English (“the colleague I work **with**”).\n\n## wo for a place\n\nFor a city, country or place you can use **wo**:\n*Sousse ist die Stadt, **wo** (= in der) ich geboren bin.*\n\n## Method summary\n\n1. Gender/number of the noun. 2. Case in the relative clause (verb or preposition). 3. Verb at the end.",
+      "ar": "## الضمير الموصول في الداتيف\n\n| | مذكّر | مؤنّث | محايد | جمع |\n|---|---|---|---|---|\n| **داتيف** | **dem** | **der** | **dem** | **denen** ⚠️ |\n\n⚠️ في الجمع: **denen** (موش *den*).\n\n*Das ist die Freundin, **der** ich geholfen habe.* (ich habe der Freundin geholfen)\n*Die Kinder, **denen** ich Deutsch beibringe, sind sehr motiviert.*\n\n## مع حرف جرّ\n\nحرف الجرّ يتحطّ **قدّام** الضمير، وهو اللي يحدّد الحالة:\n\n*Der Kollege, **mit dem** ich arbeite, ist sehr nett.* (mit + داتيف)\n*Die Firma, **für die** ich arbeite, sucht Pflegekräfte.* (für + أكوزاتيف)\n*Das Thema, **über das** wir sprechen, ist wichtig.* (über + أكوزاتيف)\n\n## wo للبلاصة\n\nلمدينة، بلاد ولا بلاصة، تنجم تستعمل **wo**:\n*Sousse ist die Stadt, **wo** (= in der) ich geboren bin.*\n\n## خلاصة الطريقة\n\n1. جنس/عدد الاسم. 2. الحالة في الجملة الموصولة (الفعل ولا حرف الجرّ). 3. الفعل في الآخر."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser les pronoms relatifs au datif (dem, der, denen)",
+        "en": "Use dative relative pronouns (dem, der, denen)",
+        "ar": "تستعمل الضمائر الموصولة في الداتيف (dem، der، denen)"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Construire une relative avec préposition",
+        "en": "Build a relative clause with a preposition",
+        "ar": "تبني جملة موصولة مع حرف جرّ"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Das ist der Freund, dem ich das Geld geliehen habe.",
+       "fr": "C’est l’ami à qui j’ai prêté l’argent.",
+       "en": "That’s the friend I lent the money to.",
+       "ar": "هذا الصاحب اللي سلّفتو الفلوس."
+      },
+      {
+       "de": "Die Leute, denen das Haus gehört, wohnen in Spanien.",
+       "fr": "Les gens à qui appartient la maison habitent en Espagne.",
+       "en": "The people who own the house live in Spain.",
+       "ar": "الناس مولى الدار يسكنو في إسبانيا."
+      },
+      {
+       "de": "Die Kollegin, mit der ich arbeite, kommt aus Polen.",
+       "fr": "La collègue avec qui je travaille vient de Pologne.",
+       "en": "The colleague I work with is from Poland.",
+       "ar": "الزميلة اللي نخدم معاها من بولونيا."
+      },
+      {
+       "de": "Das Krankenhaus, in dem sie arbeitet, ist sehr modern.",
+       "fr": "L’hôpital où elle travaille est très moderne.",
+       "en": "The hospital where she works is very modern.",
+       "ar": "السبيطار اللي تخدم فيه عصري برشا."
+      },
+      {
+       "de": "Das ist ein Thema, über das man oft diskutiert.",
+       "fr": "C’est un sujet dont on discute souvent.",
+       "en": "That’s a topic people often discuss.",
+       "ar": "هذا موضوع ياسر ما يتناقشو فيه الناس."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "leihen",
+       "pos": "VERB",
+       "fr": "prêter",
+       "en": "to lend",
+       "ar": "يسلّف"
+      },
+      {
+       "de": "beibringen",
+       "pos": "VERB",
+       "fr": "enseigner (à qqn)",
+       "en": "to teach (sb)",
+       "ar": "يعلّم"
+      },
+      {
+       "de": "Firma",
+       "art": "die",
+       "pl": "Firmen",
+       "pos": "NOUN",
+       "fr": "entreprise",
+       "en": "company",
+       "ar": "شركة"
+      },
+      {
+       "de": "Thema",
+       "art": "das",
+       "pl": "Themen",
+       "pos": "NOUN",
+       "fr": "sujet, thème",
+       "en": "topic",
+       "ar": "موضوع"
+      },
+      {
+       "de": "diskutieren",
+       "pos": "VERB",
+       "fr": "discuter, débattre",
+       "en": "to discuss",
+       "ar": "يتناقش"
+      },
+      {
+       "de": "Pflegekraft",
+       "art": "die",
+       "pl": "Pflegekräfte",
+       "pos": "NOUN",
+       "fr": "personnel soignant",
+       "en": "care worker",
+       "ar": "عامل في التمريض"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das ist die Frau, ___ ich den Weg gezeigt habe.",
+        "en": "Complete: Das ist die Frau, ___ ich den Weg gezeigt habe.",
+        "ar": "كمّل: Das ist die Frau, ___ ich den Weg gezeigt habe."
+       },
+       "why": {
+        "fr": "ich habe der Frau den Weg gezeigt → datif féminin : der.",
+        "en": "ich habe der Frau den Weg gezeigt → feminine dative: der.",
+        "ar": "ich habe der Frau den Weg gezeigt ← داتيف مؤنّث: der."
+       },
+       "tag": "case_dative",
+       "opts": [
+        "die",
+        "der",
+        "denen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Die Kinder, ___ ich helfe, sind sehr nett.",
+        "en": "Complete: Die Kinder, ___ ich helfe, sind sehr nett.",
+        "ar": "كمّل: Die Kinder, ___ ich helfe, sind sehr nett."
+       },
+       "why": {
+        "fr": "helfen + datif ; pluriel → denen.",
+        "en": "helfen + dative; plural → denen.",
+        "ar": "helfen + داتيف؛ جمع ← denen."
+       },
+       "tag": "case_dative",
+       "opts": [
+        "den",
+        "denen",
+        "die"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Der Kollege, mit ___ ich arbeite, heißt Paul.",
+        "en": "Complete: Der Kollege, mit ___ ich arbeite, heißt Paul.",
+        "ar": "كمّل: Der Kollege, mit ___ ich arbeite, heißt Paul."
+       },
+       "why": {
+        "fr": "mit + datif, masculin → dem.",
+        "en": "mit + dative, masculine → dem.",
+        "ar": "mit + داتيف، مذكّر ← dem."
+       },
+       "tag": "case_dative",
+       "ans": [
+        [
+         "dem"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Die Firma, für ___ ich arbeite, ist international.",
+        "en": "Complete: Die Firma, für ___ ich arbeite, ist international.",
+        "ar": "كمّل: Die Firma, für ___ ich arbeite, ist international."
+       },
+       "why": {
+        "fr": "für + accusatif, féminin → die.",
+        "en": "für + accusative, feminine → die.",
+        "ar": "für + أكوزاتيف، مؤنّث ← die."
+       },
+       "tag": "case_accusative",
+       "ans": [
+        [
+         "die"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Das ist das Hotel, in ___ wir gewohnt haben.",
+        "en": "Complete: Das ist das Hotel, in ___ wir gewohnt haben.",
+        "ar": "كمّل: Das ist das Hotel, in ___ wir gewohnt haben."
+       },
+       "why": {
+        "fr": "in + datif (wo?), neutre → dem.",
+        "en": "in + dative (wo?), neuter → dem.",
+        "ar": "in + داتيف (wo?)، محايد ← dem."
+       },
+       "tag": "case_dative",
+       "opts": [
+        "das",
+        "dem",
+        "den"
+       ],
+       "ok": 1
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Die Leute, ___ ich geschrieben habe, haben nicht geantwortet.",
+         "en": "Complete: Die Leute, ___ ich geschrieben habe, haben nicht geantwortet.",
+         "ar": "كمّل: Die Leute, ___ ich geschrieben habe, haben nicht geantwortet."
+        },
+        "why": {
+         "fr": "schreiben + datif (à qui) ; pluriel → denen.",
+         "en": "schreiben + dative (to whom); plural → denen.",
+         "ar": "schreiben + داتيف؛ جمع ← denen."
+        },
+        "tag": "case_dative",
+        "ans": [
+         [
+          "denen"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Die Stadt, ___ ich geboren bin, liegt am Meer.",
+         "en": "Complete: Die Stadt, ___ ich geboren bin, liegt am Meer.",
+         "ar": "كمّل: Die Stadt, ___ ich geboren bin, liegt am Meer."
+        },
+        "why": {
+         "fr": "Lieu → wo (= in der).",
+         "en": "Place → wo (= in der).",
+         "ar": "بلاصة ← wo (= in der)."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "wo",
+         "wer",
+         "was"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Das Problem, über ___ wir gesprochen haben, ist gelöst.",
+         "en": "Complete: Das Problem, über ___ wir gesprochen haben, ist gelöst.",
+         "ar": "كمّل: Das Problem, über ___ wir gesprochen haben, ist gelöst."
+        },
+        "why": {
+         "fr": "über (sujet de conversation) + accusatif → das.",
+         "en": "über (topic) + accusative → das.",
+         "ar": "über (موضوع) + أكوزاتيف ← das."
+        },
+        "tag": "case_accusative",
+        "opts": [
+         "dem",
+         "das",
+         "den"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : C’est l’ami avec qui je vais à Berlin.",
+         "en": "Translate: That’s the friend I’m going to Berlin with.",
+         "ar": "ترجم: هذا الصاحب اللي ماشي معاه لبرلين."
+        },
+        "why": {
+         "fr": "Das ist der Freund, mit dem ich nach Berlin fahre.",
+         "en": "Das ist der Freund, mit dem ich nach Berlin fahre.",
+         "ar": "Das ist der Freund, mit dem ich nach Berlin fahre."
+        },
+        "tag": "case_dative",
+        "ans": [
+         "Das ist der Freund, mit dem ich nach Berlin fahre.",
+         "Das ist der Freund, mit dem ich nach Berlin gehe.",
+         "Das ist der Freund, mit dem ich nach Berlin reise."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "zu-infinitif-um-zu",
+     "title": {
+      "fr": "zu + infinitif, um … zu, damit",
+      "en": "zu + infinitive, um … zu, damit",
+      "ar": "zu + مصدر، um … zu، damit"
+     },
+     "summary": {
+      "fr": "Ich habe keine Zeit, Sport zu machen. Ich lerne, um in Deutschland zu arbeiten.",
+      "en": "Ich habe keine Zeit, Sport zu machen. Ich lerne, um in Deutschland zu arbeiten.",
+      "ar": "Ich habe keine Zeit, Sport zu machen. Ich lerne, um in Deutschland zu arbeiten."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## zu + infinitif\n\nAprès beaucoup d’expressions, le deuxième verbe est **à la fin avec zu** :\n\n*Ich habe keine Zeit, Sport **zu machen**.*\n*Es ist wichtig, pünktlich **zu sein**.*\n*Ich versuche, jeden Tag **zu üben**.* · *Ich habe vergessen, dich **anzurufen**.*\n\nExpressions fréquentes : **Lust haben, Zeit haben, versuchen, vergessen, anfangen, aufhören, hoffen, vorhaben, es ist wichtig/schwer/leicht**.\n\n⚠️ Verbe séparable : zu **au milieu** → an**zu**rufen, ein**zu**kaufen.\n⚠️ **Pas de zu** après les modaux et après *gehen, lernen, bleiben* : *Ich kann schwimmen.*\n\n## um … zu = pour (but, même sujet)\n\n*Ich lerne Deutsch, **um** in Deutschland **zu arbeiten**.* (moi qui apprends, moi qui travaillerai)\n\n## damit = pour que (but, sujets différents)\n\n*Ich spreche langsam, **damit** du mich **verstehst**.* (moi je parle, toi tu comprends)\nAvec le même sujet, *damit* est possible aussi, mais *um…zu* est plus élégant.\n\n## ohne … zu / statt … zu\n\n*Er ging, **ohne** sich **zu verabschieden**.* (sans dire au revoir)\n***Statt** zu lernen, spielt er am Handy.* (au lieu d’apprendre)",
+      "en": "## zu + infinitive\n\nAfter many expressions, the second verb goes **to the end with zu**:\n\n*Ich habe keine Zeit, Sport **zu machen**.*\n*Es ist wichtig, pünktlich **zu sein**.*\n*Ich versuche, jeden Tag **zu üben**.* · *Ich habe vergessen, dich **anzurufen**.*\n\nCommon expressions: **Lust haben, Zeit haben, versuchen, vergessen, anfangen, aufhören, hoffen, vorhaben, es ist wichtig/schwer/leicht**.\n\n⚠️ Separable verb: zu **in the middle** → an**zu**rufen, ein**zu**kaufen.\n⚠️ **No zu** after modals and after *gehen, lernen, bleiben*: *Ich kann schwimmen.*\n\n## um … zu = in order to (same subject)\n\n*Ich lerne Deutsch, **um** in Deutschland **zu arbeiten**.*\n\n## damit = so that (different subjects)\n\n*Ich spreche langsam, **damit** du mich **verstehst**.* (I speak, you understand)\nWith the same subject *damit* is possible too, but *um…zu* is more elegant.\n\n## ohne … zu / statt … zu\n\n*Er ging, **ohne** sich **zu verabschieden**.* (without saying goodbye)\n*Statt zu lernen, spielt er am Handy.* (instead of studying)",
+      "ar": "## zu + مصدر\n\nبعد برشا عبارات، الفعل الثاني يمشي **للآخر مع zu**:\n\n*Ich habe keine Zeit, Sport **zu machen**.*\n*Es ist wichtig, pünktlich **zu sein**.*\n*Ich versuche, jeden Tag **zu üben**.* · *Ich habe vergessen, dich **anzurufen**.*\n\nعبارات تتعاود: **Lust haben، Zeit haben، versuchen، vergessen، anfangen، aufhören، hoffen، vorhaben، es ist wichtig/schwer/leicht**.\n\n⚠️ فعل يتفرّق: zu **في الوسط** ← an**zu**rufen، ein**zu**kaufen.\n⚠️ **بلاش zu** بعد أفعال الإمكانية وبعد *gehen، lernen، bleiben*: *Ich kann schwimmen.*\n\n## um … zu = باش (هدف، نفس الفاعل)\n\n*Ich lerne Deutsch, **um** in Deutschland **zu arbeiten**.*\n\n## damit = باش (هدف، فاعلين مختلفين)\n\n*Ich spreche langsam, **damit** du mich **verstehst**.* (أنا نحكي، إنت تفهم)\n\n## ohne … zu / statt … zu\n\n*Er ging, **ohne** sich **zu verabschieden**.* (من غير ما يسلّم)\n*Statt zu lernen, spielt er am Handy.* (عوض ما يقرا)"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Construire une infinitive avec zu",
+        "en": "Build an infinitive clause with zu",
+        "ar": "تبني جملة مصدرية بـ zu"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Exprimer le but avec um…zu et damit",
+        "en": "Express purpose with um…zu and damit",
+        "ar": "تعبّر على الهدف بـ um…zu و damit"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich habe vergessen, Brot zu kaufen.",
+       "fr": "J’ai oublié d’acheter du pain.",
+       "en": "I forgot to buy bread.",
+       "ar": "نسيت نشري الخبز."
+      },
+      {
+       "de": "Es ist schwer, eine Wohnung in München zu finden.",
+       "fr": "C’est difficile de trouver un appartement à Munich.",
+       "en": "It’s hard to find a flat in Munich.",
+       "ar": "صعيب تلقى دار في ميونيخ."
+      },
+      {
+       "de": "Sie spart Geld, um ein Auto zu kaufen.",
+       "fr": "Elle économise pour acheter une voiture.",
+       "en": "She’s saving money to buy a car.",
+       "ar": "تلمّ في الفلوس باش تشري كرهبة."
+      },
+      {
+       "de": "Ich erkläre es noch einmal, damit alle es verstehen.",
+       "fr": "Je l’explique encore une fois pour que tout le monde comprenne.",
+       "en": "I’ll explain it again so that everyone understands.",
+       "ar": "نعاود نفسّرها باش الكل يفهمو."
+      },
+      {
+       "de": "Er hat angefangen, Gitarre zu spielen.",
+       "fr": "Il a commencé à jouer de la guitare.",
+       "en": "He has started playing the guitar.",
+       "ar": "بدا يلعب القيتارة."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "versuchen",
+       "pos": "VERB",
+       "fr": "essayer",
+       "en": "to try",
+       "ar": "يحاول"
+      },
+      {
+       "de": "anfangen",
+       "pos": "VERB",
+       "fr": "commencer",
+       "en": "to begin",
+       "ar": "يبدا"
+      },
+      {
+       "de": "aufhören",
+       "pos": "VERB",
+       "fr": "arrêter",
+       "en": "to stop",
+       "ar": "يحبس"
+      },
+      {
+       "de": "hoffen",
+       "pos": "VERB",
+       "fr": "espérer",
+       "en": "to hope",
+       "ar": "يتمنّى"
+      },
+      {
+       "de": "sparen",
+       "pos": "VERB",
+       "fr": "économiser",
+       "en": "to save",
+       "ar": "يلمّ (فلوس)"
+      },
+      {
+       "de": "damit",
+       "pos": "OTHER",
+       "fr": "pour que",
+       "en": "so that",
+       "ar": "باش"
+      },
+      {
+       "de": "sich verabschieden",
+       "pos": "VERB",
+       "fr": "dire au revoir",
+       "en": "to say goodbye",
+       "ar": "يسلّم (كي يمشي)"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich habe keine Lust, heute ___ ___. (kochen)",
+        "en": "Complete: Ich habe keine Lust, heute ___ ___. (kochen)",
+        "ar": "كمّل: Ich habe keine Lust, heute ___ ___. (kochen)"
+       },
+       "why": {
+        "fr": "Lust haben + zu + infinitif à la fin.",
+        "en": "Lust haben + zu + infinitive at the end.",
+        "ar": "Lust haben + zu + مصدر في الآخر."
+       },
+       "tag": "word_order",
+       "ans": [
+        [
+         "zu"
+        ],
+        [
+         "kochen"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Hast du vergessen, mich ___?",
+        "en": "Complete: Hast du vergessen, mich ___?",
+        "ar": "كمّل: Hast du vergessen, mich ___?"
+       },
+       "why": {
+        "fr": "Séparable : an-zu-rufen.",
+        "en": "Separable: an-zu-rufen.",
+        "ar": "يتفرّق: an-zu-rufen."
+       },
+       "tag": "separable_verb",
+       "opts": [
+        "anrufen",
+        "zu anrufen",
+        "anzurufen"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich lerne Deutsch, ___ in Deutschland zu studieren.",
+        "en": "Complete: Ich lerne Deutsch, ___ in Deutschland zu studieren.",
+        "ar": "كمّل: Ich lerne Deutsch, ___ in Deutschland zu studieren."
+       },
+       "why": {
+        "fr": "Même sujet + zu → um … zu.",
+        "en": "Same subject + zu → um … zu.",
+        "ar": "نفس الفاعل + zu ← um … zu."
+       },
+       "opts": [
+        "damit",
+        "um",
+        "für"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich spreche langsam, ___ du mich verstehst.",
+        "en": "Complete: Ich spreche langsam, ___ du mich verstehst.",
+        "ar": "كمّل: Ich spreche langsam, ___ du mich verstehst."
+       },
+       "why": {
+        "fr": "Sujets différents (ich / du) → damit.",
+        "en": "Different subjects (ich / du) → damit.",
+        "ar": "فاعلين مختلفين (ich / du) ← damit."
+       },
+       "opts": [
+        "um",
+        "damit",
+        "zu"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "« Ich kann gut zu schwimmen » est correct.",
+        "en": "\"Ich kann gut zu schwimmen\" is correct.",
+        "ar": "« Ich kann gut zu schwimmen » صحيحة."
+       },
+       "why": {
+        "fr": "Pas de zu après un modal : Ich kann gut schwimmen.",
+        "en": "No zu after a modal: Ich kann gut schwimmen.",
+        "ar": "بلاش zu بعد فعل إمكانية: Ich kann gut schwimmen."
+       },
+       "tag": "modal_verb",
+       "ok": false
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Es ist wichtig, jeden Tag ___ ___. (üben)",
+         "en": "Complete: Es ist wichtig, jeden Tag ___ ___. (üben)",
+         "ar": "كمّل: Es ist wichtig, jeden Tag ___ ___. (üben)"
+        },
+        "why": {
+         "fr": "es ist wichtig + zu + infinitif.",
+         "en": "es ist wichtig + zu + infinitive.",
+         "ar": "es ist wichtig + zu + مصدر."
+        },
+        "tag": "word_order",
+        "ans": [
+         [
+          "zu"
+         ],
+         [
+          "üben"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Er spart, ___ er ein Haus kaufen kann.",
+         "en": "Complete: Er spart, ___ er ein Haus kaufen kann.",
+         "ar": "كمّل: Er spart, ___ er ein Haus kaufen kann."
+        },
+        "why": {
+         "fr": "Phrase avec sujet et verbe conjugué → damit.",
+         "en": "Clause with subject and conjugated verb → damit.",
+         "ar": "جملة فيها فاعل وفعل مصرّف ← damit."
+        },
+        "opts": [
+         "um",
+         "damit",
+         "ohne"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "um … zu + infinitif à la fin.",
+         "en": "um … zu + infinitive at the end.",
+         "ar": "um … zu + مصدر في الآخر."
+        },
+        "tag": "word_order",
+        "words": [
+         "Ich",
+         "gehe",
+         "ins",
+         "Fitnessstudio",
+         ",",
+         "um",
+         "fit",
+         "zu",
+         "bleiben"
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : J’essaie de parler allemand tous les jours.",
+         "en": "Translate: I try to speak German every day.",
+         "ar": "ترجم: نحاول نحكي ألماني كل يوم."
+        },
+        "why": {
+         "fr": "Ich versuche, jeden Tag Deutsch zu sprechen.",
+         "en": "Ich versuche, jeden Tag Deutsch zu sprechen.",
+         "ar": "Ich versuche, jeden Tag Deutsch zu sprechen."
+        },
+        "tag": "word_order",
+        "ans": [
+         "Ich versuche, jeden Tag Deutsch zu sprechen.",
+         "Ich versuche jeden Tag, Deutsch zu sprechen."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

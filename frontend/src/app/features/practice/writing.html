@@ -1,0 +1,148 @@
+<div class="dp-container st-page">
+  <header class="st-head dp-enter">
+    <div>
+      <p class="dp-eyebrow"><a routerLink="/app/practice">{{ i18n.t('nav.practice') }}</a></p>
+      <h1 class="dp-h1">{{ i18n.t('writing.title') }}</h1>
+      <p class="st-lede">{{ i18n.t('writing.lede') }}</p>
+    </div>
+    @if (remaining() !== null && available()) {
+      <dp-badge tone="neutral">{{ i18n.t('practice.remaining', { n: remaining()! }) }}</dp-badge>
+    }
+  </header>
+
+  @if (!available()) {
+    <p class="pr-notice pr-notice--warn" role="status">
+      <dp-icon name="info" [size]="18" />{{ i18n.t('ai.error.unavailable') }}
+    </p>
+  }
+
+  <div class="pr-layout">
+    <div class="grid gap-6">
+      <form class="dp-card pr-panel" (ngSubmit)="submit()">
+        <label class="grid gap-2">
+          <span class="pr-label">{{ i18n.t('writing.task') }} <span class="pr-muted">({{ i18n.t('common.optional') }})</span></span>
+          <input class="dp-input" name="task" maxlength="600" [ngModel]="taskText()" (ngModelChange)="taskText.set($event)"
+                 [placeholder]="i18n.t('writing.taskHint')" />
+        </label>
+        <label class="grid gap-2">
+          <span class="pr-label">{{ i18n.t('writing.text') }}</span>
+          <textarea class="dp-textarea pr-textarea" name="text" lang="de" dir="ltr" spellcheck="false"
+                    [attr.maxlength]="maxChars()" [ngModel]="text()" (ngModelChange)="text.set($event)"
+                    [placeholder]="i18n.t('writing.placeholder')"></textarea>
+          <span class="pr-muted" aria-live="polite">{{ i18n.t('writing.chars', { n: text().length, max: maxChars() }) }}</span>
+        </label>
+        <div class="grid gap-2">
+          <span class="pr-label" id="wr-lang">{{ i18n.t('ai.explainIn') }}</span>
+          <div class="pr-chips" role="radiogroup" aria-labelledby="wr-lang">
+            @for (l of langs; track l) {
+              <button type="button" class="pr-chip" role="radio" [attr.aria-checked]="lang() === l"
+                      [class.is-active]="lang() === l" (click)="lang.set(l)">{{ i18n.t(langKey(l)) }}</button>
+            }
+          </div>
+        </div>
+        <div class="pr-row">
+          <button dpButton type="submit" icon="sparkles" [loading]="sending()" [disabled]="!canSend()">
+            {{ i18n.t('writing.submit') }}
+          </button>
+          @if (result()) {
+            <button dpButton type="button" variant="ghost" icon="plus" (click)="reset()">{{ i18n.t('writing.new') }}</button>
+          }
+        </div>
+      </form>
+
+      @if (result(); as r) {
+        <section id="wr-result" tabindex="-1" class="grid gap-6" aria-live="polite">
+          @if (!r.feedback.isGerman) {
+            <p class="pr-notice pr-notice--warn"><dp-icon name="triangle-alert" [size]="18" />{{ i18n.t('writing.notGerman') }}</p>
+            <p class="dp-muted">{{ r.feedback.overallComment }}</p>
+          } @else {
+            <div class="dp-card pr-panel">
+              <div class="pr-score">
+                <dp-progress-ring [value]="r.score" [size]="96" [label]="i18n.t('writing.score')">
+                  <strong class="dp-num text-xl">{{ r.score }}</strong>
+                </dp-progress-ring>
+                <div class="grid gap-2">
+                  <div class="pr-row">
+                    <span class="pr-muted">{{ i18n.t('writing.level', { level: r.feedback.estimatedLevel }) }}</span>
+                    <dp-level-badge [level]="level(r.feedback.estimatedLevel)" size="sm" />
+                  </div>
+                  <p class="m-0">{{ r.feedback.overallComment }}</p>
+                </div>
+              </div>
+              <div class="pr-criteria">
+                @for (c of criteria(); track c.label) {
+                  <div class="pr-criterion">
+                    <span class="pr-muted">{{ i18n.t(c.label) }}</span>
+                    <strong class="dp-num">{{ c.value }} / 5</strong>
+                  </div>
+                }
+              </div>
+            </div>
+
+            <div class="dp-card pr-panel">
+              <h2 class="dp-h3">{{ i18n.t('writing.errors') }}</h2>
+              @if (r.feedback.errors.length === 0) {
+                <p class="m-0">{{ i18n.t('writing.noErrors') }}</p>
+              } @else {
+                <ul class="pr-list">
+                  @for (e of r.feedback.errors; track $index) {
+                    <li class="pr-fix">
+                      <div class="pr-fix__pair" dir="ltr" lang="de">
+                        <span class="pr-del">{{ e.original }}</span>
+                        <dp-icon name="arrow-right" [size]="16" />
+                        <span class="pr-ins">{{ e.correction }}</span>
+                      </div>
+                      <dp-badge tone="neutral">{{ i18n.t(categoryKey(e.category)) }}</dp-badge>
+                      <p class="pr-feedback" dir="auto">{{ e.explanation }}</p>
+                    </li>
+                  }
+                </ul>
+              }
+            </div>
+
+            <div class="dp-card pr-panel">
+              <h2 class="dp-h3">{{ i18n.t('writing.corrected') }}</h2>
+              <p class="pr-german m-0" dir="ltr" lang="de">{{ r.feedback.correctedText }}</p>
+              <h2 class="dp-h3">{{ i18n.t('writing.improved') }}</h2>
+              <p class="pr-german m-0" dir="ltr" lang="de">{{ r.feedback.improvedVersion }}</p>
+            </div>
+
+            @if (r.feedback.suggestions.length) {
+              <div class="dp-card pr-panel">
+                <h2 class="dp-h3">{{ i18n.t('writing.suggestions') }}</h2>
+                <ul class="pr-list">
+                  @for (s of r.feedback.suggestions; track $index) {
+                    <li dir="auto"><dp-icon name="target" [size]="16" /> {{ s }}</li>
+                  }
+                </ul>
+              </div>
+            }
+            <p class="pr-notice"><dp-icon name="info" [size]="18" />{{ i18n.t('ai.estimate') }}</p>
+          }
+        </section>
+      }
+    </div>
+
+    <aside class="dp-card pr-panel" aria-labelledby="wr-history">
+      <h2 id="wr-history" class="dp-h3">{{ i18n.t('writing.history') }}</h2>
+      @if (history.data(); as items) {
+        @if (items.length === 0) {
+          <p class="pr-muted m-0">{{ i18n.t('writing.historyEmpty') }}</p>
+        } @else {
+          <ul class="pr-history">
+            @for (h of items; track h.id) {
+              <li>
+                <button type="button" class="pr-link" dir="ltr" lang="de" (click)="open(h)" [title]="h.excerpt">{{ h.excerpt }}</button>
+                <span class="dp-num pr-muted">{{ h.score }}</span>
+                <span class="pr-muted">{{ h.createdAt | relativeTime }}</span>
+                <button dpButton variant="ghost" size="sm" icon="trash" [iconOnly]="true" (click)="remove(h)">
+                  {{ i18n.t('writing.delete') }}
+                </button>
+              </li>
+            }
+          </ul>
+        }
+      }
+    </aside>
+  </div>
+</div>

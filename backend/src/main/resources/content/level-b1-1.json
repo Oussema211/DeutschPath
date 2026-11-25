@@ -1,0 +1,1048 @@
+{
+ "cefr": "B1",
+ "position": 4,
+ "title": {
+  "fr": "B1 · L’autonomie",
+  "en": "B1 · Independence",
+  "ar": "B1 · الاستقلالية"
+ },
+ "description": {
+  "fr": "Raconter une histoire au passé, construire des phrases complexes (relatives, infinitives), utiliser le passif et le subjonctif II, travailler et défendre son opinion. Niveau demandé pour beaucoup d’emplois, de formations et pour la naturalisation.",
+  "en": "Tell a story in the past, build complex sentences (relative and infinitive clauses), use the passive and the Konjunktiv II, work and defend your opinion. The level required for many jobs, training programmes and for naturalisation.",
+  "ar": "تحكي حكاية في الماضي، تبني جمل معقّدة (relatives، infinitives)، تستعمل المبني للمجهول والـ Konjunktiv II، تخدم وتدافع على رأيك. المستوى اللي يطلبوه في برشا خدمات، تكوينات وللجنسية."
+ },
+ "modules": [
+  {
+   "slug": "raconter-une-histoire",
+   "title": {
+    "fr": "Raconter une histoire",
+    "en": "Telling a story",
+    "ar": "تحكي حكاية"
+   },
+   "description": {
+    "fr": "Präteritum, Plusquamperfekt et subordonnées de temps (als, wenn, nachdem, während).",
+    "en": "Präteritum, Plusquamperfekt and time clauses (als, wenn, nachdem, während).",
+    "ar": "Präteritum، Plusquamperfekt وجمل الوقت (als، wenn، nachdem، während)."
+   },
+   "lessons": [
+    {
+     "slug": "praeteritum-complet",
+     "title": {
+      "fr": "Le Präteritum : raconter à l’écrit",
+      "en": "The Präteritum: narrating in writing",
+      "ar": "الـ Präteritum: تحكي بالكتيبة"
+     },
+     "summary": {
+      "fr": "ging, kam, sah, fand : le temps des récits, des journaux et des contes.",
+      "en": "ging, kam, sah, fand: the tense of stories, newspapers and fairy tales.",
+      "ar": "ging، kam، sah، fand: زمن الحكايات، الجرايد والخرافات."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Quand utiliser le Präteritum ?\n\nÀ l’**écrit** (récits, articles, rapports, CV narratif) on raconte au **Präteritum**. À l’oral on garde le Perfekt, sauf pour *sein, haben*, les modaux et quelques verbes (*es gab, ich wusste, ich dachte*).\n\n## Verbes réguliers : radical + -te\n\n| | machen | arbeiten |\n|---|---|---|\n| ich | mach**te** | arbeit**ete** |\n| du | mach**test** | arbeit**etest** |\n| er/sie/es | mach**te** | arbeit**ete** |\n| wir | mach**ten** | arbeit**eten** |\n| ihr | mach**tet** | arbeit**etet** |\n| sie/Sie | mach**ten** | arbeit**eten** |\n\n## Verbes irréguliers : nouveau radical, pas de -te\n\n**ich = er/sie/es, sans terminaison** : *ich ging, er ging, wir gingen*.\n\n| infinitif | Präteritum | | infinitif | Präteritum |\n|---|---|---|---|---|\n| gehen | **ging** | | sehen | **sah** |\n| kommen | **kam** | | geben | **gab** |\n| fahren | **fuhr** | | nehmen | **nahm** |\n| finden | **fand** | | sprechen | **sprach** |\n| bleiben | **blieb** | | schreiben | **schrieb** |\n| essen | **aß** | | trinken | **trank** |\n| beginnen | **begann** | | treffen | **traf** |\n\n## Verbes mixtes : nouveau radical + -te\n\n**denken → dachte**, **bringen → brachte**, **wissen → wusste**, **kennen → kannte**, **rennen → rannte**.\n\n*Als ich ankam, **regnete** es. Ich **nahm** ein Taxi und **fuhr** zum Hotel. Dort **wartete** schon meine Kollegin.*",
+      "en": "## When to use the Präteritum?\n\nIn **writing** (stories, articles, reports, narrative CVs) Germans tell events in the **Präteritum**. In speech they keep the Perfekt, except for *sein, haben*, modals and a few verbs (*es gab, ich wusste, ich dachte*).\n\n## Regular verbs: stem + -te\n\n| | machen | arbeiten |\n|---|---|---|\n| ich | mach**te** | arbeit**ete** |\n| du | mach**test** | arbeit**etest** |\n| er/sie/es | mach**te** | arbeit**ete** |\n| wir | mach**ten** | arbeit**eten** |\n| ihr | mach**tet** | arbeit**etet** |\n| sie/Sie | mach**ten** | arbeit**eten** |\n\n## Irregular verbs: new stem, no -te\n\n**ich = er/sie/es, no ending**: *ich ging, er ging, wir gingen*.\n\n| infinitive | Präteritum | | infinitive | Präteritum |\n|---|---|---|---|---|\n| gehen | **ging** | | sehen | **sah** |\n| kommen | **kam** | | geben | **gab** |\n| fahren | **fuhr** | | nehmen | **nahm** |\n| finden | **fand** | | sprechen | **sprach** |\n| bleiben | **blieb** | | schreiben | **schrieb** |\n| essen | **aß** | | trinken | **trank** |\n| beginnen | **begann** | | treffen | **traf** |\n\n## Mixed verbs: new stem + -te\n\n**denken → dachte**, **bringen → brachte**, **wissen → wusste**, **kennen → kannte**, **rennen → rannte**.\n\n*Als ich ankam, **regnete** es. Ich **nahm** ein Taxi und **fuhr** zum Hotel. Dort **wartete** schon meine Kollegin.*",
+      "ar": "## وقتاش نستعملو الـ Präteritum؟\n\nفي **الكتيبة** (حكايات، مقالات، تقارير) نحكيو بالـ **Präteritum**. في الحكي نقعدو بالـ Perfekt، إلّا مع *sein، haben*، أفعال الإمكانية وشويّة أفعال (*es gab، ich wusste، ich dachte*).\n\n## الأفعال العادية: الجذر + -te\n\n| | machen | arbeiten |\n|---|---|---|\n| ich | mach**te** | arbeit**ete** |\n| du | mach**test** | arbeit**etest** |\n| er/sie/es | mach**te** | arbeit**ete** |\n| wir | mach**ten** | arbeit**eten** |\n| ihr | mach**tet** | arbeit**etet** |\n| sie/Sie | mach**ten** | arbeit**eten** |\n\n## الأفعال الشاذّة: جذر جديد، بلاش -te\n\n**ich = er/sie/es، بلاش نهاية**: *ich ging، er ging، wir gingen*.\n\n| المصدر | Präteritum | | المصدر | Präteritum |\n|---|---|---|---|---|\n| gehen | **ging** | | sehen | **sah** |\n| kommen | **kam** | | geben | **gab** |\n| fahren | **fuhr** | | nehmen | **nahm** |\n| finden | **fand** | | sprechen | **sprach** |\n| bleiben | **blieb** | | schreiben | **schrieb** |\n| essen | **aß** | | trinken | **trank** |\n| beginnen | **begann** | | treffen | **traf** |\n\n## الأفعال المخلّطة: جذر جديد + -te\n\n**denken ← dachte**، **bringen ← brachte**، **wissen ← wusste**، **kennen ← kannte**، **rennen ← rannte**.\n\n*Als ich ankam, **regnete** es. Ich **nahm** ein Taxi und **fuhr** zum Hotel. Dort **wartete** schon meine Kollegin.*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Conjuguer les verbes réguliers au Präteritum",
+        "en": "Conjugate regular verbs in the Präteritum",
+        "ar": "تصرّف الأفعال العادية في الـ Präteritum"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Connaître les Präteritum irréguliers et mixtes les plus fréquents",
+        "en": "Know the most common irregular and mixed Präteritum forms",
+        "ar": "تعرف أشهر أشكال الـ Präteritum الشاذّة والمخلّطة"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre un récit écrit au Präteritum",
+        "en": "Understand a story written in the Präteritum",
+        "ar": "تفهم حكاية مكتوبة بالـ Präteritum"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Gestern arbeitete ich bis 20 Uhr.",
+       "fr": "Hier, j’ai travaillé jusqu’à 20 h.",
+       "en": "Yesterday I worked until 8 pm.",
+       "ar": "البارح خدمت حتى للثمنية متاع الليل."
+      },
+      {
+       "de": "Wir fuhren mit dem Zug nach Wien.",
+       "fr": "Nous sommes allés à Vienne en train.",
+       "en": "We went to Vienna by train.",
+       "ar": "مشينا لفيينا بالتران."
+      },
+      {
+       "de": "Sie fand schnell eine neue Wohnung.",
+       "fr": "Elle a vite trouvé un nouvel appartement.",
+       "en": "She quickly found a new flat.",
+       "ar": "لقات دار جديدة بالزربة."
+      },
+      {
+       "de": "Es gab viele Probleme am Anfang.",
+       "fr": "Il y avait beaucoup de problèmes au début.",
+       "en": "There were many problems at the beginning.",
+       "ar": "كانو فمّا برشا مشاكل في الأوّل."
+      },
+      {
+       "de": "Ich wusste nicht, was ich sagen sollte.",
+       "fr": "Je ne savais pas quoi dire.",
+       "en": "I didn’t know what to say.",
+       "ar": "ما كنتش نعرف شنوّة نقول."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "ging",
+       "pos": "VERB",
+       "fr": "allait / alla (gehen)",
+       "en": "went (gehen)",
+       "ar": "مشى (gehen)"
+      },
+      {
+       "de": "kam",
+       "pos": "VERB",
+       "fr": "venait / vint (kommen)",
+       "en": "came (kommen)",
+       "ar": "جا (kommen)"
+      },
+      {
+       "de": "fand",
+       "pos": "VERB",
+       "fr": "trouvait / trouva (finden)",
+       "en": "found (finden)",
+       "ar": "لقى (finden)"
+      },
+      {
+       "de": "dachte",
+       "pos": "VERB",
+       "fr": "pensait (denken)",
+       "en": "thought (denken)",
+       "ar": "خمّم (denken)"
+      },
+      {
+       "de": "es gab",
+       "pos": "PHRASE",
+       "fr": "il y avait",
+       "en": "there was/were",
+       "ar": "كان فمّا"
+      },
+      {
+       "de": "Anfang",
+       "art": "der",
+       "pl": "Anfänge",
+       "pos": "NOUN",
+       "fr": "début",
+       "en": "beginning",
+       "ar": "البداية"
+      },
+      {
+       "de": "Geschichte",
+       "art": "die",
+       "pl": "Geschichten",
+       "pos": "NOUN",
+       "fr": "histoire",
+       "en": "story, history",
+       "ar": "حكاية، تاريخ"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Letztes Jahr ___ ich in einer Bäckerei. (arbeiten)",
+        "en": "Complete: Letztes Jahr ___ ich in einer Bäckerei. (arbeiten)",
+        "ar": "كمّل: Letztes Jahr ___ ich in einer Bäckerei. (arbeiten)"
+       },
+       "why": {
+        "fr": "Radical en -t : arbeit + ete.",
+        "en": "Stem in -t: arbeit + ete.",
+        "ar": "جذر بـ -t: arbeit + ete."
+       },
+       "tag": "tense_praeteritum",
+       "ans": [
+        [
+         "arbeitete"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Gestern ___ er spät nach Hause.",
+        "en": "Complete: Gestern ___ er spät nach Hause.",
+        "ar": "كمّل: Gestern ___ er spät nach Hause."
+       },
+       "why": {
+        "fr": "kommen → kam (irrégulier, sans -te).",
+        "en": "kommen → kam (irregular, no -te).",
+        "ar": "kommen ← kam (شاذ، بلاش -te)."
+       },
+       "tag": "tense_praeteritum",
+       "opts": [
+        "kommte",
+        "kam",
+        "kamte"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "match",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Associe l’infinitif et le Präteritum.",
+        "en": "Match the infinitive and the Präteritum.",
+        "ar": "ربط المصدر بالـ Präteritum."
+       },
+       "why": {
+        "fr": "Formes à apprendre par cœur.",
+        "en": "Forms to learn by heart.",
+        "ar": "أشكال لازم تتحفظ."
+       },
+       "tag": "tense_praeteritum",
+       "pairs": [
+        [
+         "gehen",
+         "ging"
+        ],
+        [
+         "sehen",
+         "sah"
+        ],
+        [
+         "denken",
+         "dachte"
+        ],
+        [
+         "schreiben",
+         "schrieb"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Wir ___ den Zug um 8 Uhr. (nehmen)",
+        "en": "Complete: Wir ___ den Zug um 8 Uhr. (nehmen)",
+        "ar": "كمّل: Wir ___ den Zug um 8 Uhr. (nehmen)"
+       },
+       "why": {
+        "fr": "nehmen → nahm ; wir → nahmen.",
+        "en": "nehmen → nahm; wir → nahmen.",
+        "ar": "nehmen ← nahm؛ wir ← nahmen."
+       },
+       "tag": "tense_praeteritum",
+       "ans": [
+        [
+         "nahmen"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich ___ nicht, dass du heute Geburtstag hast.",
+        "en": "Complete: Ich ___ nicht, dass du heute Geburtstag hast.",
+        "ar": "كمّل: Ich ___ nicht, dass du heute Geburtstag hast."
+       },
+       "why": {
+        "fr": "wissen → wusste (mixte).",
+        "en": "wissen → wusste (mixed).",
+        "ar": "wissen ← wusste (مخلّط)."
+       },
+       "tag": "tense_praeteritum",
+       "opts": [
+        "wisste",
+        "wusste",
+        "weißte"
+       ],
+       "ok": 1
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Als Kind ___ ich oft am Strand. (spielen)",
+         "en": "Complete: Als Kind ___ ich oft am Strand. (spielen)",
+         "ar": "كمّل: Als Kind ___ ich oft am Strand. (spielen)"
+        },
+        "why": {
+         "fr": "Régulier : spiel + te.",
+         "en": "Regular: spiel + te.",
+         "ar": "عادي: spiel + te."
+        },
+        "tag": "tense_praeteritum",
+        "ans": [
+         [
+          "spielte"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Der Film ___ um 20 Uhr.",
+         "en": "Complete: Der Film ___ um 20 Uhr.",
+         "ar": "كمّل: Der Film ___ um 20 Uhr."
+        },
+        "why": {
+         "fr": "beginnen → begann.",
+         "en": "beginnen → begann.",
+         "ar": "beginnen ← begann."
+        },
+        "tag": "tense_praeteritum",
+        "opts": [
+         "beginnte",
+         "begann",
+         "begonnen"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 3,
+        "q": {
+         "fr": "Texte : « Nach dem Abitur zog Leila nach Leipzig. Dort fand sie schnell Freunde und begann eine Ausbildung. » Que fit Leila à Leipzig ?",
+         "en": "Text: \"Nach dem Abitur zog Leila nach Leipzig. Dort fand sie schnell Freunde und begann eine Ausbildung.\" What did Leila do in Leipzig?",
+         "ar": "نص: « Nach dem Abitur zog Leila nach Leipzig. Dort fand sie schnell Freunde und begann eine Ausbildung. » شنوّة عملت ليلى في لايبزيغ؟"
+        },
+        "why": {
+         "fr": "fand = trouva ; begann = commença.",
+         "en": "fand = found; begann = began.",
+         "ar": "fand = لقات؛ begann = بدات."
+        },
+        "opts": [
+         {
+          "fr": "Elle a trouvé des amis et commencé une formation.",
+          "en": "She made friends and started training.",
+          "ar": "لقات صحاب وبدات Ausbildung."
+         },
+         {
+          "fr": "Elle a passé le bac.",
+          "en": "She took the Abitur.",
+          "ar": "تعدّات الباك."
+         },
+         {
+          "fr": "Elle a quitté Leipzig.",
+          "en": "She left Leipzig.",
+          "ar": "خرجت من لايبزيغ."
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Er ___ mir Blumen. (bringen)",
+         "en": "Complete: Er ___ mir Blumen. (bringen)",
+         "ar": "كمّل: Er ___ mir Blumen. (bringen)"
+        },
+        "why": {
+         "fr": "bringen → brachte (mixte).",
+         "en": "bringen → brachte (mixed).",
+         "ar": "bringen ← brachte (مخلّط)."
+        },
+        "tag": "tense_praeteritum",
+        "ans": [
+         [
+          "brachte"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "plusquamperfekt-nachdem",
+     "title": {
+      "fr": "Le Plusquamperfekt et nachdem",
+      "en": "The Plusquamperfekt and nachdem",
+      "ar": "الـ Plusquamperfekt و nachdem"
+     },
+     "summary": {
+      "fr": "Ce qui s’était passé avant : Nachdem ich gegessen hatte, …",
+      "en": "What had happened before: Nachdem ich gegessen hatte, …",
+      "ar": "اللي صار قبل: Nachdem ich gegessen hatte, …"
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Le passé du passé\n\nLe **Plusquamperfekt** (plus-que-parfait) exprime une action **antérieure** à une autre action passée.\n\n**hatte / war** (Präteritum de haben/sein) + **participe**\n\n*Als ich am Bahnhof ankam, **war** der Zug schon **abgefahren**.* (le train était déjà parti)\n*Ich **hatte** meinen Pass **vergessen**, deshalb musste ich zurückfahren.*\n\nLe choix haben/sein est le même qu’au Perfekt.\n\n## nachdem = après que\n\n**nachdem** introduit l’action qui a eu lieu **avant**. Les temps se décalent :\n\n| subordonnée (avant) | principale (après) |\n|---|---|\n| nachdem + **Plusquamperfekt** | **Präteritum** (ou Perfekt) |\n| nachdem + **Perfekt** | **présent** |\n\n*Nachdem ich gegessen **hatte**, **ging** ich spazieren.*\n*Nachdem ich die Prüfung bestanden **habe**, **suche** ich eine Stelle.*\n\nVerbe à la fin dans la subordonnée, et si elle est en tête → inversion dans la principale.\n\n## bevor = avant que\n\n*Bevor ich nach Deutschland kam, **hatte** ich schon zwei Jahre Deutsch **gelernt**.*",
+      "en": "## The past of the past\n\nThe **Plusquamperfekt** (past perfect) expresses an action **before** another past action.\n\n**hatte / war** (Präteritum of haben/sein) + **participle**\n\n*Als ich am Bahnhof ankam, **war** der Zug schon **abgefahren**.* (the train had already left)\n*Ich **hatte** meinen Pass **vergessen**, deshalb musste ich zurückfahren.*\n\nhaben/sein is chosen as in the Perfekt.\n\n## nachdem = after\n\n**nachdem** introduces the action that happened **first**. The tenses shift:\n\n| subordinate (first) | main clause (after) |\n|---|---|\n| nachdem + **Plusquamperfekt** | **Präteritum** (or Perfekt) |\n| nachdem + **Perfekt** | **present** |\n\n*Nachdem ich gegessen **hatte**, **ging** ich spazieren.*\n*Nachdem ich die Prüfung bestanden **habe**, **suche** ich eine Stelle.*\n\nVerb at the end in the subordinate clause; if it comes first → inversion in the main clause.\n\n## bevor = before\n\n*Bevor ich nach Deutschland kam, **hatte** ich schon zwei Jahre Deutsch **gelernt**.*",
+      "ar": "## الماضي متاع الماضي\n\nالـ **Plusquamperfekt** يعبّر على حاجة صارت **قبل** حاجة أخرى في الماضي.\n\n**hatte / war** (Präteritum متاع haben/sein) + **participe**\n\n*Als ich am Bahnhof ankam, **war** der Zug schon **abgefahren**.* (التران كان مشى)\n*Ich **hatte** meinen Pass **vergessen**, deshalb musste ich zurückfahren.*\n\nنختارو haben/sein كيف في الـ Perfekt.\n\n## nachdem = بعد ما\n\n**nachdem** تجيب الحاجة اللي صارت **قبل**. الأزمنة تتأخّر بدرجة:\n\n| التابعة (قبل) | الرئيسية (بعد) |\n|---|---|\n| nachdem + **Plusquamperfekt** | **Präteritum** (ولا Perfekt) |\n| nachdem + **Perfekt** | **حاضر** |\n\n*Nachdem ich gegessen **hatte**, **ging** ich spazieren.*\n*Nachdem ich die Prüfung bestanden **habe**, **suche** ich eine Stelle.*\n\nالفعل في الآخر في التابعة، وكان جات في الأوّل ← قلبان في الرئيسية.\n\n## bevor = قبل ما\n\n*Bevor ich nach Deutschland kam, **hatte** ich schon zwei Jahre Deutsch **gelernt**.*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le Plusquamperfekt avec hatte/war",
+        "en": "Form the Plusquamperfekt with hatte/war",
+        "ar": "تكوّن الـ Plusquamperfekt بـ hatte/war"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Enchaîner les temps avec nachdem et bevor",
+        "en": "Sequence tenses with nachdem and bevor",
+        "ar": "تربط الأزمنة بـ nachdem و bevor"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Als wir ankamen, hatte der Film schon begonnen.",
+       "fr": "Quand nous sommes arrivés, le film avait déjà commencé.",
+       "en": "When we arrived, the film had already started.",
+       "ar": "كي وصلنا، الفيلم كان بدا."
+      },
+      {
+       "de": "Nachdem sie das Studium beendet hatte, zog sie nach Berlin.",
+       "fr": "Après avoir terminé ses études, elle a déménagé à Berlin.",
+       "en": "After she had finished her studies, she moved to Berlin.",
+       "ar": "بعد ما كمّلت القراية، سكنت في برلين."
+      },
+      {
+       "de": "Ich war noch nie im Ausland gewesen.",
+       "fr": "Je n’étais encore jamais allé(e) à l’étranger.",
+       "en": "I had never been abroad.",
+       "ar": "عمري ما كنت مشيت للخارج."
+      },
+      {
+       "de": "Bevor ich kündigte, hatte ich eine neue Stelle gefunden.",
+       "fr": "Avant de démissionner, j’avais trouvé un nouveau poste.",
+       "en": "Before I quit, I had found a new job.",
+       "ar": "قبل ما نستقال، كنت لقيت خدمة جديدة."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "nachdem",
+       "pos": "OTHER",
+       "fr": "après que",
+       "en": "after",
+       "ar": "بعد ما"
+      },
+      {
+       "de": "bevor",
+       "pos": "OTHER",
+       "fr": "avant que",
+       "en": "before",
+       "ar": "قبل ما"
+      },
+      {
+       "de": "schon",
+       "pos": "ADVERB",
+       "fr": "déjà",
+       "en": "already",
+       "ar": "ديجا"
+      },
+      {
+       "de": "beenden",
+       "pos": "VERB",
+       "fr": "terminer",
+       "en": "to finish",
+       "ar": "يكمّل"
+      },
+      {
+       "de": "kündigen",
+       "pos": "VERB",
+       "fr": "démissionner, résilier",
+       "en": "to quit, to cancel",
+       "ar": "يستقال، يفسخ"
+      },
+      {
+       "de": "bestehen",
+       "pos": "VERB",
+       "fr": "réussir (examen)",
+       "en": "to pass (exam)",
+       "ar": "ينجح (في امتحان)"
+      },
+      {
+       "de": "Ausland",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "étranger",
+       "en": "abroad",
+       "ar": "الخارج"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Als ich ankam, ___ der Bus schon abgefahren. (sein)",
+        "en": "Complete: Als ich ankam, ___ der Bus schon abgefahren. (sein)",
+        "ar": "كمّل: Als ich ankam, ___ der Bus schon abgefahren. (sein)"
+       },
+       "why": {
+        "fr": "abfahren → sein ; Plusquamperfekt : war … abgefahren.",
+        "en": "abfahren → sein; Plusquamperfekt: war … abgefahren.",
+        "ar": "abfahren ← sein؛ Plusquamperfekt: war … abgefahren."
+       },
+       "tag": "tense_perfekt",
+       "ans": [
+        [
+         "war"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Nachdem er gegessen ___, ging er schlafen.",
+        "en": "Complete: Nachdem er gegessen ___, ging er schlafen.",
+        "ar": "كمّل: Nachdem er gegessen ___, ging er schlafen."
+       },
+       "why": {
+        "fr": "nachdem + Plusquamperfekt + Präteritum.",
+        "en": "nachdem + Plusquamperfekt + Präteritum.",
+        "ar": "nachdem + Plusquamperfekt + Präteritum."
+       },
+       "tag": "tense_perfekt",
+       "opts": [
+        "hat",
+        "hatte",
+        "war"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich ___ meinen Schlüssel vergessen, deshalb kam ich nicht rein.",
+        "en": "Complete: Ich ___ meinen Schlüssel vergessen, deshalb kam ich nicht rein.",
+        "ar": "كمّل: Ich ___ meinen Schlüssel vergessen, deshalb kam ich nicht rein."
+       },
+       "why": {
+        "fr": "vergessen → haben ; antérieur → hatte.",
+        "en": "vergessen → haben; earlier → hatte.",
+        "ar": "vergessen ← haben؛ قبل ← hatte."
+       },
+       "tag": "tense_perfekt",
+       "opts": [
+        "hatte",
+        "war",
+        "habe"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Subordonnée en tête → verbe principal juste après la virgule.",
+        "en": "Subordinate first → main verb right after the comma.",
+        "ar": "التابعة في الأوّل ← الفعل الرئيسي طول بعد الفاصلة."
+       },
+       "tag": "verb_position_subordinate",
+       "words": [
+        "Nachdem",
+        "ich",
+        "die",
+        "Prüfung",
+        "bestanden",
+        "hatte",
+        ",",
+        "feierten",
+        "wir"
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : ___ ich nach Deutschland kam, hatte ich Deutsch gelernt. (avant que)",
+        "en": "Complete: ___ ich nach Deutschland kam, hatte ich Deutsch gelernt. (avant que)",
+        "ar": "كمّل: ___ ich nach Deutschland kam, hatte ich Deutsch gelernt. (avant que)"
+       },
+       "why": {
+        "fr": "bevor = avant que.",
+        "en": "bevor = before.",
+        "ar": "bevor = قبل ما."
+       },
+       "ans": [
+        [
+         "Bevor"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Sie ___ noch nie geflogen. (sein, Plusquamperfekt)",
+         "en": "Complete: Sie ___ noch nie geflogen. (sein, Plusquamperfekt)",
+         "ar": "كمّل: Sie ___ noch nie geflogen. (sein, Plusquamperfekt)"
+        },
+        "why": {
+         "fr": "fliegen → sein : war … geflogen.",
+         "en": "fliegen → sein: war … geflogen.",
+         "ar": "fliegen ← sein: war … geflogen."
+        },
+        "tag": "tense_perfekt",
+        "ans": [
+         [
+          "war"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Nachdem ich die Wohnung gefunden habe, ___ ich mich an.",
+         "en": "Complete: Nachdem ich die Wohnung gefunden habe, ___ ich mich an.",
+         "ar": "كمّل: Nachdem ich die Wohnung gefunden habe, ___ ich mich an."
+        },
+        "why": {
+         "fr": "nachdem + Perfekt → présent dans la principale.",
+         "en": "nachdem + Perfekt → present in the main clause.",
+         "ar": "nachdem + Perfekt ← حاضر في الرئيسية."
+        },
+        "tag": "tense_perfekt",
+        "opts": [
+         "melde",
+         "meldete",
+         "hatte gemeldet"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 1,
+        "q": {
+         "fr": "Quelle action a eu lieu en premier ? « Als ich anrief, war sie schon gegangen. »",
+         "en": "Which action happened first? \"Als ich anrief, war sie schon gegangen.\"",
+         "ar": "أنهي حاجة صارت الأولى؟ « Als ich anrief, war sie schon gegangen. »"
+        },
+        "why": {
+         "fr": "Plusquamperfekt (war gegangen) = avant.",
+         "en": "Plusquamperfekt (war gegangen) = earlier.",
+         "ar": "Plusquamperfekt (war gegangen) = قبل."
+        },
+        "tag": "tense_perfekt",
+        "opts": [
+         {
+          "fr": "J’ai appelé.",
+          "en": "I called.",
+          "ar": "كلّمتها."
+         },
+         {
+          "fr": "Elle est partie.",
+          "en": "She left.",
+          "ar": "هي خرجت."
+         },
+         {
+          "fr": "Les deux en même temps.",
+          "en": "Both at the same time.",
+          "ar": "الزوز في نفس الوقت."
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : Après avoir mangé, nous sommes allés au cinéma.",
+         "en": "Translate: After we had eaten, we went to the cinema.",
+         "ar": "ترجم: بعد ما كلينا، مشينا للسينما."
+        },
+        "why": {
+         "fr": "Nachdem wir gegessen hatten, gingen wir ins Kino.",
+         "en": "Nachdem wir gegessen hatten, gingen wir ins Kino.",
+         "ar": "Nachdem wir gegessen hatten, gingen wir ins Kino."
+        },
+        "tag": "tense_perfekt",
+        "ans": [
+         "Nachdem wir gegessen hatten, gingen wir ins Kino.",
+         "Nachdem wir gegessen hatten, sind wir ins Kino gegangen."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "als-wenn-waehrend",
+     "title": {
+      "fr": "als, wenn, während, seit : les subordonnées de temps",
+      "en": "als, wenn, während, seit: time clauses",
+      "ar": "als، wenn، während، seit: جمل الوقت"
+     },
+     "summary": {
+      "fr": "« Quand » au passé : als ou wenn ?",
+      "en": "\"When\" in the past: als or wenn?",
+      "ar": "« كي » في الماضي: als ولا wenn؟"
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## als ou wenn ?\n\n| | présent / futur | passé |\n|---|---|---|\n| **une seule fois** | wenn | **als** |\n| **plusieurs fois** (chaque fois que) | wenn | **wenn** (+ immer) |\n\n***Als** ich nach Deutschland kam, sprach ich kaum Deutsch.* (une fois, au passé)\n***Als** ich ein Kind war, wohnte ich in Bizerte.* (une période unique)\n*(Immer) **wenn** ich meine Oma besuchte, kochte sie Couscous.* (chaque fois)\n***Wenn** ich in Berlin bin, besuche ich dich.* (présent/futur)\n\n## während = pendant que\n\n*Während ich koche, hört mein Mann Musik.*\n(*während* + génitif = pendant : *während des Kurses* — voir module 4.)\n\n## seit / seitdem = depuis que\n\n*Seit ich in München wohne, fahre ich Fahrrad.* (au présent car ça dure encore)\n\n## bis = jusqu’à ce que\n\n*Warte hier, bis ich zurückkomme.*\n\n## Rappel\n\nToutes ces conjonctions envoient le **verbe à la fin**. En tête de phrase → **verbe, virgule, verbe**.",
+      "en": "## als or wenn?\n\n| | present / future | past |\n|---|---|---|\n| **once** | wenn | **als** |\n| **repeatedly** (whenever) | wenn | **wenn** (+ immer) |\n\n*Als ich nach Deutschland kam, sprach ich kaum Deutsch.* (once, past)\n*Als ich ein Kind war, wohnte ich in Bizerte.* (one period)\n*(Immer) wenn ich meine Oma besuchte, kochte sie Couscous.* (every time)\n*Wenn ich in Berlin bin, besuche ich dich.* (present/future)\n\n## während = while\n\n*Während ich koche, hört mein Mann Musik.*\n(*während* + genitive = during: *während des Kurses* — see module 4.)\n\n## seit / seitdem = since\n\n*Seit ich in München wohne, fahre ich Fahrrad.* (present because it’s still going on)\n\n## bis = until\n\n*Warte hier, bis ich zurückkomme.*\n\n## Reminder\n\nAll these conjunctions send the **verb to the end**. At the start of the sentence → **verb, comma, verb**.",
+      "ar": "## als ولا wenn؟\n\n| | حاضر / مستقبل | ماضي |\n|---|---|---|\n| **مرّة وحدة** | wenn | **als** |\n| **برشا مرّات** (كل ما) | wenn | **wenn** (+ immer) |\n\n*Als ich nach Deutschland kam, sprach ich kaum Deutsch.* (مرّة، في الماضي)\n*Als ich ein Kind war, wohnte ich in Bizerte.* (فترة وحدة)\n*(Immer) wenn ich meine Oma besuchte, kochte sie Couscous.* (كل مرّة)\n*Wenn ich in Berlin bin, besuche ich dich.* (حاضر/مستقبل)\n\n## während = وقتلّي\n\n*Während ich koche, hört mein Mann Musik.*\n(*während* + جينيتيف = في وسط: *während des Kurses* — شوف الموديل 4.)\n\n## seit / seitdem = من وقت اللي\n\n*Seit ich in München wohne, fahre ich Fahrrad.* (حاضر خاطر مازال)\n\n## bis = حتى\n\n*Warte hier, bis ich zurückkomme.*\n\n## نفكّرو\n\nالروابط هاذم الكل يبعثو **الفعل للآخر**. في أوّل الجملة ← **فعل، فاصلة، فعل**."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Choisir als ou wenn selon le sens",
+        "en": "Choose als or wenn by meaning",
+        "ar": "تختار als ولا wenn حسب المعنى"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser während, seit et bis",
+        "en": "Use während, seit and bis",
+        "ar": "تستعمل während، seit و bis"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Raconter un souvenir avec des subordonnées de temps",
+        "en": "Tell a memory using time clauses",
+        "ar": "تحكي ذكرى بجمل الوقت"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Als ich 18 war, habe ich meinen Führerschein gemacht.",
+       "fr": "Quand j’avais 18 ans, j’ai passé mon permis.",
+       "en": "When I was 18, I got my driving licence.",
+       "ar": "كي كان عندي 18 عام، عملت البرمي."
+      },
+      {
+       "de": "Wenn es regnete, spielten wir drinnen.",
+       "fr": "Quand il pleuvait, nous jouions à l’intérieur.",
+       "en": "Whenever it rained, we played inside.",
+       "ar": "كي كانت تصبّ، نلعبو داخل."
+      },
+      {
+       "de": "Während du telefonierst, mache ich Kaffee.",
+       "fr": "Pendant que tu téléphones, je fais du café.",
+       "en": "While you’re on the phone, I’ll make coffee.",
+       "ar": "وقتلّي تكلّم، نعمل قهوة."
+      },
+      {
+       "de": "Seit ich hier wohne, habe ich viele Freunde gefunden.",
+       "fr": "Depuis que j’habite ici, je me suis fait beaucoup d’amis.",
+       "en": "Since I’ve lived here, I’ve made lots of friends.",
+       "ar": "من وقت اللي سكنت هوني، لقيت برشا صحاب."
+      },
+      {
+       "de": "Ich warte, bis du fertig bist.",
+       "fr": "J’attends jusqu’à ce que tu aies fini.",
+       "en": "I’ll wait until you’re finished.",
+       "ar": "نستنّى حتى تكمّل."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "als",
+       "pos": "OTHER",
+       "fr": "quand (une fois, passé)",
+       "en": "when (once, past)",
+       "ar": "كي (مرّة، في الماضي)"
+      },
+      {
+       "de": "während",
+       "pos": "OTHER",
+       "fr": "pendant que",
+       "en": "while",
+       "ar": "وقتلّي"
+      },
+      {
+       "de": "seit",
+       "pos": "OTHER",
+       "fr": "depuis que",
+       "en": "since",
+       "ar": "من وقت اللي"
+      },
+      {
+       "de": "bis",
+       "pos": "OTHER",
+       "fr": "jusqu’à ce que",
+       "en": "until",
+       "ar": "حتى"
+      },
+      {
+       "de": "Führerschein",
+       "art": "der",
+       "pl": "Führerscheine",
+       "pos": "NOUN",
+       "fr": "permis de conduire",
+       "en": "driving licence",
+       "ar": "برمي"
+      },
+      {
+       "de": "kaum",
+       "pos": "ADVERB",
+       "fr": "à peine",
+       "en": "hardly",
+       "ar": "يكاد ما"
+      },
+      {
+       "de": "Erinnerung",
+       "art": "die",
+       "pl": "Erinnerungen",
+       "pos": "NOUN",
+       "fr": "souvenir",
+       "en": "memory",
+       "ar": "ذكرى"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : ___ ich ein Kind war, wohnte ich in Gabès.",
+        "en": "Complete: ___ ich ein Kind war, wohnte ich in Gabès.",
+        "ar": "كمّل: ___ ich ein Kind war, wohnte ich in Gabès."
+       },
+       "why": {
+        "fr": "Une période unique au passé → als.",
+        "en": "A single period in the past → als.",
+        "ar": "فترة وحدة في الماضي ← als."
+       },
+       "opts": [
+        "Wenn",
+        "Als",
+        "Ob"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Immer ___ ich Zeit hatte, las ich Bücher.",
+        "en": "Complete: Immer ___ ich Zeit hatte, las ich Bücher.",
+        "ar": "كمّل: Immer ___ ich Zeit hatte, las ich Bücher."
+       },
+       "why": {
+        "fr": "Répétition au passé → (immer) wenn.",
+        "en": "Repetition in the past → (immer) wenn.",
+        "ar": "تكرار في الماضي ← (immer) wenn."
+       },
+       "opts": [
+        "als",
+        "wenn",
+        "seit"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : ___ ich koche, räumst du auf. (pendant que)",
+        "en": "Complete: ___ ich koche, räumst du auf. (pendant que)",
+        "ar": "كمّل: ___ ich koche, räumst du auf. (pendant que)"
+       },
+       "why": {
+        "fr": "während = pendant que.",
+        "en": "während = while.",
+        "ar": "während = وقتلّي."
+       },
+       "ans": [
+        [
+         "Während"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Seit ich in Köln ___, arbeite ich als Pfleger.",
+        "en": "Complete: Seit ich in Köln ___, arbeite ich als Pfleger.",
+        "ar": "كمّل: Seit ich in Köln ___, arbeite ich als Pfleger."
+       },
+       "why": {
+        "fr": "Ça dure encore → présent.",
+        "en": "Still going on → present.",
+        "ar": "مازال ← حاضر."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "wohne",
+        "wohnte",
+        "gewohnt"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "als + … + verbe ; puis verbe principal.",
+        "en": "als + … + verb; then main verb.",
+        "ar": "als + … + فعل؛ ومن بعد الفعل الرئيسي."
+       },
+       "tag": "verb_position_subordinate",
+       "words": [
+        "Als",
+        "ich",
+        "ankam",
+        ",",
+        "war",
+        "es",
+        "schon",
+        "dunkel"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : ___ ich in Tunis bin, besuche ich meine Tante.",
+         "en": "Complete: ___ ich in Tunis bin, besuche ich meine Tante.",
+         "ar": "كمّل: ___ ich in Tunis bin, besuche ich meine Tante."
+        },
+        "why": {
+         "fr": "Présent/futur → wenn.",
+         "en": "Present/future → wenn.",
+         "ar": "حاضر/مستقبل ← wenn."
+        },
+        "opts": [
+         "Als",
+         "Wenn",
+         "Seit"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Bleib hier, ___ ich zurückkomme. (jusqu’à ce que)",
+         "en": "Complete: Bleib hier, ___ ich zurückkomme. (jusqu’à ce que)",
+         "ar": "كمّل: Bleib hier, ___ ich zurückkomme. (jusqu’à ce que)"
+        },
+        "why": {
+         "fr": "bis = jusqu’à ce que.",
+         "en": "bis = until.",
+         "ar": "bis = حتى."
+        },
+        "ans": [
+         [
+          "bis"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Als ich das Ergebnis ___, freute ich mich sehr.",
+         "en": "Complete: Als ich das Ergebnis ___, freute ich mich sehr.",
+         "ar": "كمّل: Als ich das Ergebnis ___, freute ich mich sehr."
+        },
+        "why": {
+         "fr": "Récit au passé : sah (Präteritum).",
+         "en": "Story in the past: sah (Präteritum).",
+         "ar": "حكاية في الماضي: sah (Präteritum)."
+        },
+        "tag": "tense_praeteritum",
+        "opts": [
+         "sah",
+         "sehe",
+         "sehen"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Raconte en 3 ou 4 phrases ton premier jour dans une nouvelle ville, une nouvelle école ou un nouveau travail. Utilise als et au moins un Präteritum.",
+         "en": "In 3 or 4 sentences, describe your first day in a new city, school or job. Use als and at least one Präteritum.",
+         "ar": "احكي في 3 ولا 4 جمل على أوّل نهار في مدينة، مدرسة ولا خدمة جديدة. استعمل als وعلى الأقل Präteritum واحد."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Als ich zum ersten Mal in Hamburg ankam, war ich sehr nervös. Es regnete und ich fand den Weg zur Sprachschule nicht. Eine nette Frau half mir. Am Abend war ich müde, aber glücklich.",
+         "en": "Example of a good answer: Als ich zum ersten Mal in Hamburg ankam, war ich sehr nervös. Es regnete und ich fand den Weg zur Sprachschule nicht. Eine nette Frau half mir. Am Abend war ich müde, aber glücklich.",
+         "ar": "مثال على جواب باهي: Als ich zum ersten Mal in Hamburg ankam, war ich sehr nervös. Es regnete und ich fand den Weg zur Sprachschule nicht. Eine nette Frau half mir. Am Abend war ich müde, aber glücklich."
+        },
+        "pts": 3,
+        "sample": "Als ich zum ersten Mal in Hamburg ankam, war ich sehr nervös. Es regnete und ich fand den Weg zur Sprachschule nicht. Eine nette Frau half mir. Am Abend war ich müde, aber glücklich.",
+        "rubric": "B1 lesson check, writing. Full credit for 3-4 coherent sentences narrating a past experience with a correct als-clause (verb at the end, inversion in the main clause) and at least one correct Präteritum form. Partial credit if als/wenn is confused or verb position is wrong. Ignore minor spelling errors."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1004 @@
+{
+ "cefr": "B1",
+ "position": 4,
+ "title": {
+  "fr": "B1 · L’autonomie",
+  "en": "B1 · Independence",
+  "ar": "B1 · الاستقلالية"
+ },
+ "description": {
+  "fr": "Raconter une histoire au passé, construire des phrases complexes (relatives, infinitives), utiliser le passif et le subjonctif II, travailler et défendre son opinion. Niveau demandé pour beaucoup d’emplois, de formations et pour la naturalisation.",
+  "en": "Tell a story in the past, build complex sentences (relative and infinitive clauses), use the passive and the Konjunktiv II, work and defend your opinion. The level required for many jobs, training programmes and for naturalisation.",
+  "ar": "تحكي حكاية في الماضي، تبني جمل معقّدة (relatives، infinitives)، تستعمل المبني للمجهول والـ Konjunktiv II، تخدم وتدافع على رأيك. المستوى اللي يطلبوه في برشا خدمات، تكوينات وللجنسية."
+ },
+ "modules": [
+  {
+   "slug": "verbes-et-prepositions",
+   "title": {
+    "fr": "Verbes et prépositions",
+    "en": "Verbs and prepositions",
+    "ar": "الأفعال وحروف الجرّ"
+   },
+   "description": {
+    "fr": "Verbes à préposition fixe, mots en da-/wo-, lassen et réfléchis au datif.",
+    "en": "Verbs with fixed prepositions, da-/wo- words, lassen and dative reflexives.",
+    "ar": "أفعال بحرف جرّ ثابت، كلمات da-/wo-، lassen والانعكاسي في الداتيف."
+   },
+   "lessons": [
+    {
+     "slug": "verbes-a-preposition",
+     "title": {
+      "fr": "Les verbes à préposition fixe",
+      "en": "Verbs with fixed prepositions",
+      "ar": "الأفعال اللي عندها حرف جرّ ثابت"
+     },
+     "summary": {
+      "fr": "warten auf, denken an, sich interessieren für : à apprendre avec leur préposition.",
+      "en": "warten auf, denken an, sich interessieren für: learn them with their preposition.",
+      "ar": "warten auf، denken an، sich interessieren für: احفظهم مع حرف الجرّ متاعهم."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Un verbe = une préposition = un cas\n\nBeaucoup de verbes vont avec une préposition **fixe**. Elle ne se traduit pas toujours mot à mot : il faut l’apprendre **avec** le verbe.\n\n### + accusatif\n\n| verbe | sens |\n|---|---|\n| warten **auf** + A | attendre |\n| sich freuen **auf** + A | se réjouir (futur) |\n| sich freuen **über** + A | être content de (présent/passé) |\n| denken **an** + A | penser à |\n| sich interessieren **für** + A | s’intéresser à |\n| sich kümmern **um** + A | s’occuper de |\n| sich bewerben **um** + A | postuler pour |\n| sprechen **über** + A | parler de |\n| sich ärgern **über** + A | s’énerver contre |\n\n### + datif\n\n| verbe | sens |\n|---|---|\n| träumen **von** + D | rêver de |\n| teilnehmen **an** + D | participer à |\n| Angst haben **vor** + D | avoir peur de |\n| sprechen **mit** + D | parler avec |\n| sich bewerben **bei** + D | postuler chez |\n| fragen **nach** + D | demander (des nouvelles de, le chemin) |\n\n*Ich **warte auf den** Bus.* · *Sie **träumt von einem** Haus am Meer.* · *Wir **nehmen an dem** Kurs teil.*\n\n## Astuce d’apprentissage\n\nApprends toujours en bloc : **warten auf + Akk.**, **Angst vor + Dat.** Fais tes propres phrases.",
+      "en": "## One verb = one preposition = one case\n\nMany verbs go with a **fixed** preposition. It doesn’t always translate word for word: learn it **with** the verb.\n\n### + accusative\n\n| verb | meaning |\n|---|---|\n| warten **auf** + A | to wait for |\n| sich freuen **auf** + A | to look forward to |\n| sich freuen **über** + A | to be happy about |\n| denken **an** + A | to think of |\n| sich interessieren **für** + A | to be interested in |\n| sich kümmern **um** + A | to take care of |\n| sich bewerben **um** + A | to apply for |\n| sprechen **über** + A | to talk about |\n| sich ärgern **über** + A | to be annoyed about |\n\n### + dative\n\n| verb | meaning |\n|---|---|\n| träumen **von** + D | to dream of |\n| teilnehmen **an** + D | to take part in |\n| Angst haben **vor** + D | to be afraid of |\n| sprechen **mit** + D | to talk to |\n| sich bewerben **bei** + D | to apply to (a company) |\n| fragen **nach** + D | to ask about/for |\n\n*Ich **warte auf den** Bus.* · *Sie **träumt von einem** Haus am Meer.* · *Wir **nehmen an dem** Kurs teil.*\n\n## Learning tip\n\nAlways learn as a block: **warten auf + Akk.**, **Angst vor + Dat.** Make your own sentences.",
+      "ar": "## فعل = حرف جرّ = حالة\n\nبرشا أفعال يمشيو مع حرف جرّ **ثابت**. ما يتترجمش ديما كلمة بكلمة: لازم تحفظو **مع** الفعل.\n\n### + أكوزاتيف\n\n| الفعل | المعنى |\n|---|---|\n| warten **auf** + A | يستنّى |\n| sich freuen **auf** + A | فرحان بحاجة جاية |\n| sich freuen **über** + A | فرحان بحاجة صارت |\n| denken **an** + A | يخمّم في |\n| sich interessieren **für** + A | يهتمّ بـ |\n| sich kümmern **um** + A | يتلهّى بـ |\n| sich bewerben **um** + A | يقدّم مطلب على |\n| sprechen **über** + A | يحكي على |\n| sich ärgern **über** + A | يتغشّش من |\n\n### + داتيف\n\n| الفعل | المعنى |\n|---|---|\n| träumen **von** + D | يحلم بـ |\n| teilnehmen **an** + D | يشارك في |\n| Angst haben **vor** + D | يخاف من |\n| sprechen **mit** + D | يحكي مع |\n| sich bewerben **bei** + D | يقدّم مطلب عند (شركة) |\n| fragen **nach** + D | يسأل على |\n\n*Ich **warte auf den** Bus.* · *Sie **träumt von einem** Haus am Meer.* · *Wir **nehmen an dem** Kurs teil.*\n\n## حيلة باش تحفظ\n\nديما احفظ بلوك كامل: **warten auf + Akk.**، **Angst vor + Dat.** واعمل جملك إنت."
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Connaître les verbes à préposition les plus fréquents",
+        "en": "Know the most common verbs with prepositions",
+        "ar": "تعرف أشهر الأفعال اللي عندها حرف جرّ"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser le bon cas après la préposition",
+        "en": "Use the right case after the preposition",
+        "ar": "تستعمل الحالة الصحيحة بعد حرف الجرّ"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich warte schon seit einer Stunde auf dich.",
+       "fr": "Je t’attends depuis une heure.",
+       "en": "I’ve been waiting for you for an hour.",
+       "ar": "نستنّى فيك من ساعة."
+      },
+      {
+       "de": "Sie interessiert sich sehr für Medizin.",
+       "fr": "Elle s’intéresse beaucoup à la médecine.",
+       "en": "She’s very interested in medicine.",
+       "ar": "تهتمّ برشا بالطب."
+      },
+      {
+       "de": "Wir freuen uns auf den Urlaub.",
+       "fr": "Nous nous réjouissons des vacances.",
+       "en": "We’re looking forward to the holiday.",
+       "ar": "فرحانين بالعطلة اللي جاية."
+      },
+      {
+       "de": "Er hat Angst vor der Prüfung.",
+       "fr": "Il a peur de l’examen.",
+       "en": "He’s afraid of the exam.",
+       "ar": "خايف من الامتحان."
+      },
+      {
+       "de": "Ich habe mich bei Siemens um eine Stelle beworben.",
+       "fr": "J’ai postulé chez Siemens pour un poste.",
+       "en": "I applied for a job at Siemens.",
+       "ar": "قدّمت مطلب خدمة عند سيمنس."
+      },
+      {
+       "de": "Kümmerst du dich um die Kinder?",
+       "fr": "Tu t’occupes des enfants ?",
+       "en": "Are you looking after the children?",
+       "ar": "تتلهّى إنت بالصغار؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "warten auf",
+       "pos": "VERB",
+       "fr": "attendre",
+       "en": "to wait for",
+       "ar": "يستنّى"
+      },
+      {
+       "de": "sich interessieren für",
+       "pos": "VERB",
+       "fr": "s’intéresser à",
+       "en": "to be interested in",
+       "ar": "يهتمّ بـ"
+      },
+      {
+       "de": "träumen von",
+       "pos": "VERB",
+       "fr": "rêver de",
+       "en": "to dream of",
+       "ar": "يحلم بـ"
+      },
+      {
+       "de": "teilnehmen an",
+       "pos": "VERB",
+       "fr": "participer à",
+       "en": "to take part in",
+       "ar": "يشارك في"
+      },
+      {
+       "de": "sich kümmern um",
+       "pos": "VERB",
+       "fr": "s’occuper de",
+       "en": "to take care of",
+       "ar": "يتلهّى بـ"
+      },
+      {
+       "de": "Angst haben vor",
+       "pos": "PHRASE",
+       "fr": "avoir peur de",
+       "en": "to be afraid of",
+       "ar": "يخاف من"
+      },
+      {
+       "de": "sich bewerben um",
+       "pos": "VERB",
+       "fr": "postuler pour",
+       "en": "to apply for",
+       "ar": "يقدّم مطلب على"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich warte ___ den Bus.",
+        "en": "Complete: Ich warte ___ den Bus.",
+        "ar": "كمّل: Ich warte ___ den Bus."
+       },
+       "why": {
+        "fr": "warten auf + accusatif.",
+        "en": "warten auf + accusative.",
+        "ar": "warten auf + أكوزاتيف."
+       },
+       "tag": "preposition_choice",
+       "opts": [
+        "für",
+        "auf",
+        "an"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Sie interessiert sich ___ Kunst.",
+        "en": "Complete: Sie interessiert sich ___ Kunst.",
+        "ar": "كمّل: Sie interessiert sich ___ Kunst."
+       },
+       "why": {
+        "fr": "sich interessieren für.",
+        "en": "sich interessieren für.",
+        "ar": "sich interessieren für."
+       },
+       "tag": "preposition_choice",
+       "opts": [
+        "für",
+        "über",
+        "an"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Er hat Angst ___ Hunden.",
+        "en": "Complete: Er hat Angst ___ Hunden.",
+        "ar": "كمّل: Er hat Angst ___ Hunden."
+       },
+       "why": {
+        "fr": "Angst haben vor + datif.",
+        "en": "Angst haben vor + dative.",
+        "ar": "Angst haben vor + داتيف."
+       },
+       "tag": "preposition_choice",
+       "ans": [
+        [
+         "vor"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich denke oft an ___ Familie in Tunesien.",
+        "en": "Complete: Ich denke oft an ___ Familie in Tunesien.",
+        "ar": "كمّل: Ich denke oft an ___ Familie in Tunesien."
+       },
+       "why": {
+        "fr": "denken an + accusatif : meine Familie.",
+        "en": "denken an + accusative: meine Familie.",
+        "ar": "denken an + أكوزاتيف: meine Familie."
+       },
+       "tag": "case_accusative",
+       "opts": [
+        "meine",
+        "meiner",
+        "meinem"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Wir nehmen an ___ Deutschkurs teil. (der → datif)",
+        "en": "Complete: Wir nehmen an ___ Deutschkurs teil. (der → datif)",
+        "ar": "كمّل: Wir nehmen an ___ Deutschkurs teil. (der → datif)"
+       },
+       "why": {
+        "fr": "teilnehmen an + datif : an dem (= am) Kurs.",
+        "en": "teilnehmen an + dative: an dem (= am) Kurs.",
+        "ar": "teilnehmen an + داتيف: an dem (= am) Kurs."
+       },
+       "tag": "case_dative",
+       "ans": [
+        [
+         "dem"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich freue mich ___ das Wochenende. (il arrive bientôt)",
+         "en": "Complete: Ich freue mich ___ das Wochenende. (il arrive bientôt)",
+         "ar": "كمّل: Ich freue mich ___ das Wochenende. (il arrive bientôt)"
+        },
+        "why": {
+         "fr": "Futur → sich freuen auf.",
+         "en": "Future → sich freuen auf.",
+         "ar": "مستقبل ← sich freuen auf."
+        },
+        "tag": "preposition_choice",
+        "opts": [
+         "über",
+         "auf",
+         "für"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Sie träumt ___ einer eigenen Wohnung.",
+         "en": "Complete: Sie träumt ___ einer eigenen Wohnung.",
+         "ar": "كمّل: Sie träumt ___ einer eigenen Wohnung."
+        },
+        "why": {
+         "fr": "träumen von + datif.",
+         "en": "träumen von + dative.",
+         "ar": "träumen von + داتيف."
+        },
+        "tag": "preposition_choice",
+        "ans": [
+         [
+          "von"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wer kümmert sich ___ deine Katze?",
+         "en": "Complete: Wer kümmert sich ___ deine Katze?",
+         "ar": "كمّل: Wer kümmert sich ___ deine Katze?"
+        },
+        "why": {
+         "fr": "sich kümmern um.",
+         "en": "sich kümmern um.",
+         "ar": "sich kümmern um."
+        },
+        "tag": "preposition_choice",
+        "opts": [
+         "für",
+         "um",
+         "auf"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : Je postule pour une place de formation.",
+         "en": "Translate: I’m applying for a training place.",
+         "ar": "ترجم: نقدّم مطلب على بلاصة Ausbildung."
+        },
+        "why": {
+         "fr": "Ich bewerbe mich um einen Ausbildungsplatz.",
+         "en": "Ich bewerbe mich um einen Ausbildungsplatz.",
+         "ar": "Ich bewerbe mich um einen Ausbildungsplatz."
+        },
+        "tag": "preposition_choice",
+        "ans": [
+         "Ich bewerbe mich um einen Ausbildungsplatz.",
+         "Ich bewerbe mich um eine Ausbildungsstelle."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "da-et-wo-composes",
+     "title": {
+      "fr": "darauf, daran, worauf ? Les mots en da- et wo-",
+      "en": "darauf, daran, worauf? da- and wo- words",
+      "ar": "darauf، daran، worauf؟ الكلمات بـ da- و wo-"
+     },
+     "summary": {
+      "fr": "Remplacer « à ça », « de quoi » sans répéter le nom.",
+      "en": "Replace \"about it\", \"what … for\" without repeating the noun.",
+      "ar": "تعوّض « بيها »، « على شنوّة » من غير ما تعاود الاسم."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Pour une chose : da + préposition\n\n*Ich warte auf den Brief.* → *Ich warte **darauf**.* (j’attends ça)\n*Denkst du an den Termin?* — *Ja, ich denke **daran**.*\n\nSi la préposition commence par une voyelle, on ajoute **-r-** : da**r**auf, da**r**an, da**r**über. Sinon : **da**mit, **da**von, **da**für, **da**bei.\n\n## Pour une question sur une chose : wo + préposition\n\n***Worauf** wartest du?* — *Auf das Paket.*\n***Wovon** träumst du?* — *Von einer Reise nach Japan.*\n***Wofür** interessierst du dich?* — *Für Fußball.*\n\n## Pour une personne : préposition + pronom\n\nPas de da-/wo- pour les personnes !\n*Ich warte auf **meinen Bruder**.* → *Ich warte **auf ihn**.*\n***Auf wen** wartest du?* — *Auf meinen Bruder.*\n***Mit wem** sprichst du?* — *Mit meiner Chefin.*\n\n## Annoncer une subordonnée\n\n*Ich freue mich **darauf**, dass du kommst.* · *Ich denke **daran**, dich anzurufen.*\n\n| | chose | personne |\n|---|---|---|\n| réponse | **darauf** | **auf ihn/sie** |\n| question | **worauf?** | **auf wen?** |",
+      "en": "## For a thing: da + preposition\n\n*Ich warte auf den Brief.* → *Ich warte **darauf**.* (I’m waiting for it)\n*Denkst du an den Termin?* — *Ja, ich denke **daran**.*\n\nIf the preposition starts with a vowel, add **-r-**: da**r**auf, da**r**an, da**r**über. Otherwise: **da**mit, **da**von, **da**für, **da**bei.\n\n## For a question about a thing: wo + preposition\n\n***Worauf** wartest du?* — *Auf das Paket.*\n***Wovon** träumst du?* — *Von einer Reise nach Japan.*\n***Wofür** interessierst du dich?* — *Für Fußball.*\n\n## For a person: preposition + pronoun\n\nNo da-/wo- for people!\n*Ich warte auf **meinen Bruder**.* → *Ich warte **auf ihn**.*\n***Auf wen** wartest du?* — *Auf meinen Bruder.*\n***Mit wem** sprichst du?* — *Mit meiner Chefin.*\n\n## Announcing a clause\n\n*Ich freue mich **darauf**, dass du kommst.* · *Ich denke **daran**, dich anzurufen.*\n\n| | thing | person |\n|---|---|---|\n| answer | **darauf** | **auf ihn/sie** |\n| question | **worauf?** | **auf wen?** |",
+      "ar": "## لحاجة: da + حرف جرّ\n\n*Ich warte auf den Brief.* ← *Ich warte **darauf**.* (نستنّى فيها)\n*Denkst du an den Termin?* — *Ja, ich denke **daran**.*\n\nكان حرف الجرّ يبدا بحرف علّة، نزيدو **-r-**: da**r**auf، da**r**an، da**r**über. غير هكّا: **da**mit، **da**von، **da**für، **da**bei.\n\n## لسؤال على حاجة: wo + حرف جرّ\n\n***Worauf** wartest du?* — *Auf das Paket.*\n***Wovon** träumst du?* — *Von einer Reise nach Japan.*\n***Wofür** interessierst du dich?* — *Für Fußball.*\n\n## لإنسان: حرف جرّ + ضمير\n\nما فماش da-/wo- للناس!\n*Ich warte auf **meinen Bruder**.* ← *Ich warte **auf ihn**.*\n***Auf wen** wartest du?* — *Auf meinen Bruder.*\n***Mit wem** sprichst du?* — *Mit meiner Chefin.*\n\n## تعلن على جملة تابعة\n\n*Ich freue mich **darauf**, dass du kommst.* · *Ich denke **daran**, dich anzurufen.*\n\n| | حاجة | إنسان |\n|---|---|---|\n| جواب | **darauf** | **auf ihn/sie** |\n| سؤال | **worauf?** | **auf wen?** |"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former les mots en da- pour remplacer une chose",
+        "en": "Form da- words to replace a thing",
+        "ar": "تكوّن الكلمات بـ da- باش تعوّض حاجة"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Poser des questions avec wo- (choses) et préposition + wen/wem (personnes)",
+        "en": "Ask questions with wo- (things) and preposition + wen/wem (people)",
+        "ar": "تسأل بـ wo- (حوايج) وحرف جرّ + wen/wem (ناس)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Worauf wartest du? — Auf meine Ergebnisse.",
+       "fr": "Qu’est-ce que tu attends ? — Mes résultats.",
+       "en": "What are you waiting for? — My results.",
+       "ar": "على شنوّة تستنّى؟ — على النتايج متاعي."
+      },
+      {
+       "de": "Ich habe nicht daran gedacht.",
+       "fr": "Je n’y ai pas pensé.",
+       "en": "I didn’t think of it.",
+       "ar": "ما خمّمتش فيها."
+      },
+      {
+       "de": "Wovon träumst du?",
+       "fr": "De quoi rêves-tu ?",
+       "en": "What do you dream of?",
+       "ar": "بشنوّة تحلم؟"
+      },
+      {
+       "de": "Mit wem hast du gesprochen?",
+       "fr": "Avec qui as-tu parlé ?",
+       "en": "Who did you talk to?",
+       "ar": "مع شكون حكيت؟"
+      },
+      {
+       "de": "Ich freue mich darauf, dich zu sehen.",
+       "fr": "Je me réjouis de te voir.",
+       "en": "I’m looking forward to seeing you.",
+       "ar": "فرحان باش نشوفك."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "darauf",
+       "pos": "ADVERB",
+       "fr": "à cela, sur cela",
+       "en": "on/for it",
+       "ar": "عليها"
+      },
+      {
+       "de": "daran",
+       "pos": "ADVERB",
+       "fr": "à cela",
+       "en": "of/about it",
+       "ar": "فيها"
+      },
+      {
+       "de": "worauf",
+       "pos": "ADVERB",
+       "fr": "à quoi, sur quoi",
+       "en": "what … for/on",
+       "ar": "على شنوّة"
+      },
+      {
+       "de": "wovon",
+       "pos": "ADVERB",
+       "fr": "de quoi",
+       "en": "what … of/about",
+       "ar": "بشنوّة، من شنوّة"
+      },
+      {
+       "de": "Ergebnis",
+       "art": "das",
+       "pl": "Ergebnisse",
+       "pos": "NOUN",
+       "fr": "résultat",
+       "en": "result",
+       "ar": "نتيجة"
+      },
+      {
+       "de": "Paket",
+       "art": "das",
+       "pl": "Pakete",
+       "pos": "NOUN",
+       "fr": "colis",
+       "en": "parcel",
+       "ar": "كوليّة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Wartest du auf den Bus? — Ja, ich warte ___.",
+        "en": "Complete: Wartest du auf den Bus? — Ja, ich warte ___.",
+        "ar": "كمّل: Wartest du auf den Bus? — Ja, ich warte ___."
+       },
+       "why": {
+        "fr": "Chose → darauf.",
+        "en": "Thing → darauf.",
+        "ar": "حاجة ← darauf."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "darauf",
+        "auf ihn",
+        "worauf"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Wartest du auf deine Schwester? — Ja, ich warte ___.",
+        "en": "Complete: Wartest du auf deine Schwester? — Ja, ich warte ___.",
+        "ar": "كمّل: Wartest du auf deine Schwester? — Ja, ich warte ___."
+       },
+       "why": {
+        "fr": "Personne → auf sie.",
+        "en": "Person → auf sie.",
+        "ar": "إنسان ← auf sie."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "darauf",
+        "auf sie",
+        "worauf"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : ___ interessierst du dich? — Für Musik. (wo + für)",
+        "en": "Complete: ___ interessierst du dich? — Für Musik. (wo + für)",
+        "ar": "كمّل: ___ interessierst du dich? — Für Musik. (wo + für)"
+       },
+       "why": {
+        "fr": "Question sur une chose : wofür.",
+        "en": "Question about a thing: wofür.",
+        "ar": "سؤال على حاجة: wofür."
+       },
+       "tag": "pronoun",
+       "ans": [
+        [
+         "Wofür"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : ___ hast du telefoniert? — Mit meinem Vater.",
+        "en": "Complete: ___ hast du telefoniert? — Mit meinem Vater.",
+        "ar": "كمّل: ___ hast du telefoniert? — Mit meinem Vater."
+       },
+       "why": {
+        "fr": "Personne → mit wem.",
+        "en": "Person → mit wem.",
+        "ar": "إنسان ← mit wem."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "Womit",
+        "Mit wem",
+        "Damit"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Denk bitte ___, die Tür abzuschließen! (da + an)",
+        "en": "Complete: Denk bitte ___, die Tür abzuschließen! (da + an)",
+        "ar": "كمّل: Denk bitte ___, die Tür abzuschließen! (da + an)"
+       },
+       "why": {
+        "fr": "da + r + an = daran.",
+        "en": "da + r + an = daran.",
+        "ar": "da + r + an = daran."
+       },
+       "tag": "pronoun",
+       "ans": [
+        [
+         "daran"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : ___ träumst du? — Von einem großen Haus. (wo + von)",
+         "en": "Complete: ___ träumst du? — Von einem großen Haus. (wo + von)",
+         "ar": "كمّل: ___ träumst du? — Von einem großen Haus. (wo + von)"
+        },
+        "why": {
+         "fr": "wo + von = wovon.",
+         "en": "wo + von = wovon.",
+         "ar": "wo + von = wovon."
+        },
+        "tag": "pronoun",
+        "ans": [
+         [
+          "Wovon"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Hast du mit Frau Klein gesprochen? — Ja, ich habe ___ gesprochen.",
+         "en": "Complete: Hast du mit Frau Klein gesprochen? — Ja, ich habe ___ gesprochen.",
+         "ar": "كمّل: Hast du mit Frau Klein gesprochen? — Ja, ich habe ___ gesprochen."
+        },
+        "why": {
+         "fr": "Personne → mit ihr.",
+         "en": "Person → mit ihr.",
+         "ar": "إنسان ← mit ihr."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "damit",
+         "mit ihr",
+         "mit es"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ärgerst du dich über den Lärm? — Ja, ich ärgere mich ___.",
+         "en": "Complete: Ärgerst du dich über den Lärm? — Ja, ich ärgere mich ___.",
+         "ar": "كمّل: Ärgerst du dich über den Lärm? — Ja, ich ärgere mich ___."
+        },
+        "why": {
+         "fr": "sich ärgern über → darüber.",
+         "en": "sich ärgern über → darüber.",
+         "ar": "sich ärgern über ← darüber."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "darüber",
+         "daran",
+         "worüber"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : À quoi penses-tu ?",
+         "en": "Translate: What are you thinking about?",
+         "ar": "ترجم: في شنوّة تخمّم؟"
+        },
+        "why": {
+         "fr": "denken an → woran.",
+         "en": "denken an → woran.",
+         "ar": "denken an ← woran."
+        },
+        "tag": "pronoun",
+        "ans": [
+         "Woran denkst du?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "lassen-et-datif-reflechi",
+     "title": {
+      "fr": "lassen et les réfléchis au datif",
+      "en": "lassen and dative reflexives",
+      "ar": "lassen والانعكاسي في الداتيف"
+     },
+     "summary": {
+      "fr": "Ich lasse mein Auto reparieren. Ich wünsche mir einen Job.",
+      "en": "Ich lasse mein Auto reparieren. Ich wünsche mir einen Job.",
+      "ar": "Ich lasse mein Auto reparieren. Ich wünsche mir einen Job."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## lassen = faire faire / laisser\n\n**lassen + infinitif** (sans zu) : on ne fait pas soi-même, quelqu’un le fait pour nous.\n\n*Ich **lasse** mein Auto **reparieren**.* (je fais réparer ma voiture)\n*Sie **lässt** sich die Haare **schneiden**.* (elle se fait couper les cheveux)\n\nConjugaison : ich lasse, du **lässt**, er **lässt**, wir lassen. Präteritum : **ließ**. Perfekt : *Ich habe mein Auto reparieren **lassen**.* (double infinitif !)\n\n**lassen** = laisser : *Lass mich in Ruhe!* · *Ich lasse die Tür offen.*\n\n## Les réfléchis au datif : mir, dir\n\nQuand le verbe a **déjà un complément à l’accusatif**, le pronom réfléchi passe au **datif** :\n\n| | accusatif | datif |\n|---|---|---|\n| ich | mich | **mir** |\n| du | dich | **dir** |\n| er/sie/es | sich | sich |\n| wir | uns | uns |\n| ihr | euch | euch |\n\n*Ich wasche **mich**.* → *Ich wasche **mir** die Hände.*\n*Ich wünsche **mir** einen neuen Job.* · *Kannst du **dir** das vorstellen?* · *Ich merke **mir** das Wort.* · *Ich kaufe **mir** ein Handy.*\n\nSeuls **ich** et **du** changent : le reste est identique.",
+      "en": "## lassen = to have something done / to let\n\n**lassen + infinitive** (no zu): you don’t do it yourself, someone does it for you.\n\n*Ich **lasse** mein Auto **reparieren**.* (I’m having my car repaired)\n*Sie **lässt** sich die Haare **schneiden**.* (she’s having her hair cut)\n\nConjugation: ich lasse, du **lässt**, er **lässt**, wir lassen. Präteritum: **ließ**. Perfekt: *Ich habe mein Auto reparieren **lassen**.* (double infinitive!)\n\n**lassen** = to let/leave: *Lass mich in Ruhe!* · *Ich lasse die Tür offen.*\n\n## Dative reflexives: mir, dir\n\nWhen the verb **already has an accusative object**, the reflexive pronoun becomes **dative**:\n\n| | accusative | dative |\n|---|---|---|\n| ich | mich | **mir** |\n| du | dich | **dir** |\n| er/sie/es | sich | sich |\n| wir | uns | uns |\n| ihr | euch | euch |\n\n*Ich wasche **mich**.* → *Ich wasche **mir** die Hände.*\n*Ich wünsche **mir** einen neuen Job.* · *Kannst du **dir** das vorstellen?* · *Ich merke **mir** das Wort.* · *Ich kaufe **mir** ein Handy.*\n\nOnly **ich** and **du** change: the rest is identical.",
+      "ar": "## lassen = يخلّي حدّ يعمل / يخلّي\n\n**lassen + مصدر** (بلاش zu): ما تعملهاش بروحك، حدّ آخر يعملها ليك.\n\n*Ich **lasse** mein Auto **reparieren**.* (نصلّح الكرهبة عند حدّ)\n*Sie **lässt** sich die Haare **schneiden**.* (تقصّ شعرها عند الحجّام)\n\nالتصريف: ich lasse، du **lässt**، er **lässt**، wir lassen. Präteritum: **ließ**. Perfekt: *Ich habe mein Auto reparieren **lassen**.* (زوز مصادر!)\n\n**lassen** = يخلّي: *Lass mich in Ruhe!* · *Ich lasse die Tür offen.*\n\n## الانعكاسي في الداتيف: mir، dir\n\nكي الفعل **عندو ديجا مفعول في الأكوزاتيف**، الضمير الانعكاسي يولّي **داتيف**:\n\n| | أكوزاتيف | داتيف |\n|---|---|---|\n| ich | mich | **mir** |\n| du | dich | **dir** |\n| er/sie/es | sich | sich |\n| wir | uns | uns |\n| ihr | euch | euch |\n\n*Ich wasche **mich**.* ← *Ich wasche **mir** die Hände.*\n*Ich wünsche **mir** einen neuen Job.* · *Kannst du **dir** das vorstellen?* · *Ich merke **mir** das Wort.* · *Ich kaufe **mir** ein Handy.*\n\n**ich** و**du** برك يتبدّلو: البقيّة كيف كيف."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser lassen + infinitif (faire faire)",
+        "en": "Use lassen + infinitive (have something done)",
+        "ar": "تستعمل lassen + مصدر (تخلّي حدّ يعمل)"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Choisir entre pronom réfléchi à l’accusatif et au datif",
+        "en": "Choose between accusative and dative reflexive pronouns",
+        "ar": "تختار بين الضمير الانعكاسي في الأكوزاتيف والداتيف"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich lasse meine Zeugnisse übersetzen.",
+       "fr": "Je fais traduire mes diplômes.",
+       "en": "I’m having my certificates translated.",
+       "ar": "نترجم الشهايد متاعي عند مترجم."
+      },
+      {
+       "de": "Er hat sein Handy reparieren lassen.",
+       "fr": "Il a fait réparer son portable.",
+       "en": "He had his phone repaired.",
+       "ar": "صلّح التليفون متاعو عند حدّ."
+      },
+      {
+       "de": "Lass mich bitte ausreden!",
+       "fr": "Laisse-moi finir de parler, s’il te plaît !",
+       "en": "Please let me finish!",
+       "ar": "خلّيني نكمّل كلامي يعيشك!"
+      },
+      {
+       "de": "Ich wünsche mir mehr Zeit für meine Familie.",
+       "fr": "Je souhaite avoir plus de temps pour ma famille.",
+       "en": "I wish I had more time for my family.",
+       "ar": "نتمنّى يكون عندي وقت أكثر لعايلتي."
+      },
+      {
+       "de": "Kannst du dir das vorstellen?",
+       "fr": "Tu peux t’imaginer ça ?",
+       "en": "Can you imagine that?",
+       "ar": "تنجم تتخيّلها؟"
+      },
+      {
+       "de": "Ich habe mir die Telefonnummer gemerkt.",
+       "fr": "J’ai retenu le numéro de téléphone.",
+       "en": "I memorised the phone number.",
+       "ar": "حفظت النومرو متاع التليفون."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "lassen",
+       "pos": "VERB",
+       "fr": "faire faire, laisser",
+       "en": "to have done, to let",
+       "ar": "يخلّي"
+      },
+      {
+       "de": "übersetzen",
+       "pos": "VERB",
+       "fr": "traduire",
+       "en": "to translate",
+       "ar": "يترجم"
+      },
+      {
+       "de": "sich etwas wünschen",
+       "pos": "VERB",
+       "fr": "souhaiter qqch",
+       "en": "to wish for sth",
+       "ar": "يتمنّى حاجة"
+      },
+      {
+       "de": "sich etwas vorstellen",
+       "pos": "VERB",
+       "fr": "s’imaginer qqch",
+       "en": "to imagine sth",
+       "ar": "يتخيّل حاجة"
+      },
+      {
+       "de": "sich etwas merken",
+       "pos": "VERB",
+       "fr": "retenir qqch",
+       "en": "to remember sth",
+       "ar": "يحفظ حاجة"
+      },
+      {
+       "de": "Zeugnis",
+       "art": "das",
+       "pl": "Zeugnisse",
+       "pos": "NOUN",
+       "fr": "certificat, bulletin",
+       "en": "certificate, report",
+       "ar": "شهادة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich ___ mein Fahrrad reparieren.",
+        "en": "Complete: Ich ___ mein Fahrrad reparieren.",
+        "ar": "كمّل: Ich ___ mein Fahrrad reparieren."
+       },
+       "why": {
+        "fr": "ich → lasse.",
+        "en": "ich → lasse.",
+        "ar": "ich ← lasse."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "lasse",
+        "lassen",
+        "lässt"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Sie ___ sich die Haare schneiden. (lassen)",
+        "en": "Complete: Sie ___ sich die Haare schneiden. (lassen)",
+        "ar": "كمّل: Sie ___ sich die Haare schneiden. (lassen)"
+       },
+       "why": {
+        "fr": "sie (elle) → lässt.",
+        "en": "sie (she) → lässt.",
+        "ar": "sie (هي) ← lässt."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "lässt"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich wasche ___ die Hände.",
+        "en": "Complete: Ich wasche ___ die Hände.",
+        "ar": "كمّل: Ich wasche ___ die Hände."
+       },
+       "why": {
+        "fr": "Il y a déjà un accusatif (die Hände) → datif mir.",
+        "en": "There’s already an accusative (die Hände) → dative mir.",
+        "ar": "فمّا ديجا أكوزاتيف (die Hände) ← داتيف mir."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "mich",
+        "mir",
+        "mein"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Was wünschst du ___ zum Geburtstag?",
+        "en": "Complete: Was wünschst du ___ zum Geburtstag?",
+        "ar": "كمّل: Was wünschst du ___ zum Geburtstag?"
+       },
+       "why": {
+        "fr": "sich etwas wünschen ; du → dir.",
+        "en": "sich etwas wünschen; du → dir.",
+        "ar": "sich etwas wünschen؛ du ← dir."
+       },
+       "tag": "pronoun",
+       "ans": [
+        [
+         "dir"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 1,
+       "q": {
+        "fr": "« Ich lasse meinen Lebenslauf korrigieren » veut dire…",
+        "en": "\"Ich lasse meinen Lebenslauf korrigieren\" means…",
+        "ar": "« Ich lasse meinen Lebenslauf korrigieren » معناها…"
+       },
+       "why": {
+        "fr": "lassen + infinitif = faire faire.",
+        "en": "lassen + infinitive = have something done.",
+        "ar": "lassen + مصدر = تخلّي حدّ يعمل."
+       },
+       "opts": [
+        {
+         "fr": "Je corrige mon CV moi-même.",
+         "en": "I correct my CV myself.",
+         "ar": "نصلّح السي في وحدي."
+        },
+        {
+         "fr": "Je fais corriger mon CV par quelqu’un.",
+         "en": "I have my CV corrected by someone.",
+         "ar": "نخلّي حدّ يصلّحلي السي في."
+        },
+        {
+         "fr": "J’oublie mon CV.",
+         "en": "I forget my CV.",
+         "ar": "ننسى السي في."
+        }
+       ],
+       "ok": 1
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich habe mein Auto waschen ___. (lassen, Perfekt)",
+         "en": "Complete: Ich habe mein Auto waschen ___. (lassen, Perfekt)",
+         "ar": "كمّل: Ich habe mein Auto waschen ___. (lassen, Perfekt)"
+        },
+        "why": {
+         "fr": "Double infinitif : waschen lassen.",
+         "en": "Double infinitive: waschen lassen.",
+         "ar": "زوز مصادر: waschen lassen."
+        },
+        "tag": "tense_perfekt",
+        "ans": [
+         [
+          "lassen"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich kann ___ den Namen nicht merken.",
+         "en": "Complete: Ich kann ___ den Namen nicht merken.",
+         "ar": "كمّل: Ich kann ___ den Namen nicht merken."
+        },
+        "why": {
+         "fr": "sich etwas merken ; ich → mir.",
+         "en": "sich etwas merken; ich → mir.",
+         "ar": "sich etwas merken؛ ich ← mir."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "mich",
+         "mir",
+         "sich"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Er stellt ___ vor: „Ich heiße Ali.“",
+         "en": "Complete: Er stellt ___ vor: „Ich heiße Ali.“",
+         "ar": "كمّل: Er stellt ___ vor: „Ich heiße Ali.“"
+        },
+        "why": {
+         "fr": "sich vorstellen (se présenter), er → sich.",
+         "en": "sich vorstellen (to introduce oneself), er → sich.",
+         "ar": "sich vorstellen (يعرّف بروحو)، er ← sich."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "sich",
+         "mir",
+         "ihm"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : Je fais traduire mes documents.",
+         "en": "Translate: I’m having my documents translated.",
+         "ar": "ترجم: نترجم الأوراق متاعي عند مترجم."
+        },
+        "why": {
+         "fr": "Ich lasse meine Dokumente übersetzen.",
+         "en": "Ich lasse meine Dokumente übersetzen.",
+         "ar": "Ich lasse meine Dokumente übersetzen."
+        },
+        "ans": [
+         "Ich lasse meine Dokumente übersetzen.",
+         "Ich lasse meine Unterlagen übersetzen."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

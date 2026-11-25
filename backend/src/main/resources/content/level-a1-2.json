@@ -1,0 +1,154 @@
+{
+  "cefr": "A1",
+  "modules": [
+    {
+      "slug": "noms-et-cas",
+      "title": { "fr": "Les noms et les cas", "en": "Nouns and cases", "ar": "الأسماء والحالات" },
+      "description": {
+        "fr": "ein/kein, l’accusatif et le pluriel.",
+        "en": "ein/kein, the accusative and the plural.",
+        "ar": "ein/kein، الأكوزاتيف والجمع."
+      },
+      "lessons": [
+        {
+          "slug": "ein-kein",
+          "title": { "fr": "ein, eine, kein, keine", "en": "ein, eine, kein, keine", "ar": "ein، eine، kein، keine" },
+          "summary": { "fr": "L’article indéfini et la négation d’un nom.", "en": "The indefinite article and negating a noun.", "ar": "الأداة النكرة ونفي الإسم." },
+          "min": 18,
+          "explain": {
+            "fr": "## L’article indéfini (un, une)\n\n| der → | die → | das → | pluriel |\n|---|---|---|---|\n| **ein** Tisch | **eine** Lampe | **ein** Buch | — (*Bücher*) |\n\nAu pluriel, pas d’article indéfini : *Ich habe Bücher.*\n\n## kein = « pas de »\n\n**kein** se construit comme **ein**, avec un k :\n\n| der | die | das | pluriel |\n|---|---|---|---|\n| **kein** Tisch | **keine** Lampe | **kein** Buch | **keine** Bücher |\n\n- *Das ist kein Hund, das ist eine Katze.*\n- *Ich habe keine Zeit.* (je n’ai pas le temps)\n- *Wir haben keine Kinder.*\n\n## kein ou nicht ?\n\n- **kein** nie un **nom** sans article défini : *Ich habe **kein** Auto.*\n- **nicht** nie un verbe, un adjectif ou un nom avec der/die/das : *Ich arbeite **nicht**. Das ist **nicht** mein Auto. Ich bin **nicht** müde.*",
+            "en": "## The indefinite article (a, an)\n\n| der → | die → | das → | plural |\n|---|---|---|---|\n| **ein** Tisch | **eine** Lampe | **ein** Buch | — (*Bücher*) |\n\nNo indefinite article in the plural: *Ich habe Bücher.*\n\n## kein = \"no / not a\"\n\n**kein** works like **ein**, with a k:\n\n| der | die | das | plural |\n|---|---|---|---|\n| **kein** Tisch | **keine** Lampe | **kein** Buch | **keine** Bücher |\n\n- *Das ist kein Hund, das ist eine Katze.*\n- *Ich habe keine Zeit.* (I have no time)\n- *Wir haben keine Kinder.*\n\n## kein or nicht?\n\n- **kein** negates a **noun** without a definite article: *Ich habe **kein** Auto.*\n- **nicht** negates a verb, an adjective or a noun with der/die/das: *Ich arbeite **nicht**. Das ist **nicht** mein Auto. Ich bin **nicht** müde.*",
+            "ar": "## الأداة النكرة (واحد، وحدة)\n\n| der ← | die ← | das ← | جمع |\n|---|---|---|---|\n| **ein** Tisch | **eine** Lampe | **ein** Buch | — (*Bücher*) |\n\nفي الجمع ما فمّاش أداة نكرة: *Ich habe Bücher.*\n\n## kein = « ما… حتى »\n\n**kein** كيف **ein** أما بـ k:\n\n| der | die | das | جمع |\n|---|---|---|---|\n| **kein** Tisch | **keine** Lampe | **kein** Buch | **keine** Bücher |\n\n- *Das ist kein Hund, das ist eine Katze.*\n- *Ich habe keine Zeit.* (ما عنديش وقت)\n- *Wir haben keine Kinder.*\n\n## kein ولا nicht؟\n\n- **kein** تنفي **إسم** بلا أداة معرفة: *Ich habe **kein** Auto.*\n- **nicht** تنفي فعل، صفة ولا إسم مع der/die/das: *Ich arbeite **nicht**. Das ist **nicht** mein Auto. Ich bin **nicht** müde.*"
+          },
+          "obj": [
+            { "skill": "GRAMMAR", "d": { "fr": "Utiliser ein / eine", "en": "Use ein / eine", "ar": "تستعمل ein / eine" } },
+            { "skill": "GRAMMAR", "d": { "fr": "Choisir entre kein et nicht", "en": "Choose between kein and nicht", "ar": "تختار بين kein و nicht" } }
+          ],
+          "video": [ { "yt": "Re-5t9qA-AU", "by": "Learn German with Anja", "title": { "fr": "ein, eine, kein, keine (vidéo en anglais)", "en": "ein, eine, kein, keine", "ar": "ein، eine، kein، keine (فيديو بالإنقليزي)" } } ],
+          "ex": [
+            { "de": "Das ist ein Kugelschreiber.", "fr": "C’est un stylo.", "en": "That is a pen.", "ar": "هذا ستيلو." },
+            { "de": "Ich habe eine Frage.", "fr": "J’ai une question.", "en": "I have a question.", "ar": "عندي سؤال." },
+            { "de": "Ich habe kein Auto.", "fr": "Je n’ai pas de voiture.", "en": "I don’t have a car.", "ar": "ما عنديش كرهبة." },
+            { "de": "Sie hat keine Zeit.", "fr": "Elle n’a pas le temps.", "en": "She has no time.", "ar": "ما عندهاش وقت." },
+            { "de": "Ich bin nicht müde.", "fr": "Je ne suis pas fatigué.", "en": "I am not tired.", "ar": "موش عيّان." }
+          ],
+          "vocab": [
+            { "de": "Frage", "art": "die", "pl": "Fragen", "pos": "NOUN", "fr": "question", "en": "question", "ar": "سؤال" },
+            { "de": "Auto", "art": "das", "pl": "Autos", "pos": "NOUN", "fr": "voiture", "en": "car", "ar": "كرهبة" },
+            { "de": "Zeit", "art": "die", "pos": "NOUN", "fr": "temps", "en": "time", "ar": "وقت" },
+            { "de": "Hund", "art": "der", "pl": "Hunde", "pos": "NOUN", "fr": "chien", "en": "dog", "ar": "كلب" },
+            { "de": "Katze", "art": "die", "pl": "Katzen", "pos": "NOUN", "fr": "chat", "en": "cat", "ar": "قطّوس" },
+            { "de": "Kugelschreiber", "art": "der", "pl": "Kugelschreiber", "pos": "NOUN", "fr": "stylo", "en": "pen", "ar": "ستيلو" },
+            { "de": "nicht", "pos": "ADVERB", "fr": "ne… pas", "en": "not", "ar": "موش / ما…ش" }
+          ],
+          "practice": [
+            { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Das ist ___ Lampe.", "en": "Complete: Das ist ___ Lampe.", "ar": "كمّل: Das ist ___ Lampe." }, "opts": ["eine", "ein", "einen"], "ok": 0, "why": { "fr": "die Lampe → eine Lampe.", "en": "die Lampe → eine Lampe.", "ar": "die Lampe ← eine Lampe." }, "tag": "article_indefinite" },
+            { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Das ist ___ Buch.", "en": "Complete: Das ist ___ Buch.", "ar": "كمّل: Das ist ___ Buch." }, "opts": ["ein", "eine", "einer"], "ok": 0, "why": { "fr": "das Buch → ein Buch.", "en": "das Buch → ein Buch.", "ar": "das Buch ← ein Buch." }, "tag": "article_indefinite" },
+            { "t": "fill", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : Ich habe ___ Zeit. (pas de temps)", "en": "Complete: Ich habe ___ Zeit. (no time)", "ar": "كمّل: Ich habe ___ Zeit. (ما عنديش وقت)" }, "ans": [["keine"]], "why": { "fr": "die Zeit → keine Zeit.", "en": "die Zeit → keine Zeit.", "ar": "die Zeit ← keine Zeit." }, "tag": "negation_kein_nicht" },
+            { "t": "mc", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : Ich arbeite heute ___.", "en": "Complete: Ich arbeite heute ___.", "ar": "كمّل: Ich arbeite heute ___." }, "opts": ["nicht", "kein", "keine"], "ok": 0, "why": { "fr": "On nie un verbe : nicht.", "en": "Negating a verb: nicht.", "ar": "نفي فعل: nicht." }, "tag": "negation_kein_nicht" },
+            { "t": "tf", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Au pluriel, on dit « eine Bücher ».", "en": "In the plural you say \"eine Bücher\".", "ar": "في الجمع نقولو « eine Bücher »." }, "ok": false, "why": { "fr": "Pas d’article indéfini au pluriel : Bücher. Négation : keine Bücher.", "en": "No indefinite article in the plural: Bücher. Negation: keine Bücher.", "ar": "ما فمّاش أداة نكرة في الجمع: Bücher. النفي: keine Bücher." } }
+          ],
+          "check": {
+            "q": [
+              { "t": "fill", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : Das ist ___ Hund, das ist eine Katze. (pas un)", "en": "Complete: Das ist ___ Hund, das ist eine Katze. (not a)", "ar": "كمّل: Das ist ___ Hund, das ist eine Katze. (موش)" }, "ans": [["kein"]], "why": { "fr": "der Hund → kein Hund.", "en": "der Hund → kein Hund.", "ar": "der Hund ← kein Hund." }, "tag": "negation_kein_nicht" },
+              { "t": "mc", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : Das ist ___ mein Auto.", "en": "Complete: Das ist ___ mein Auto.", "ar": "كمّل: Das ist ___ mein Auto." }, "opts": ["nicht", "kein", "keine"], "ok": 0, "why": { "fr": "Avec mein/der/die/das : nicht.", "en": "With mein/der/die/das: nicht.", "ar": "مع mein/der/die/das: nicht." }, "tag": "negation_kein_nicht" },
+              { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Ich habe ___ Frage.", "en": "Complete: Ich habe ___ Frage.", "ar": "كمّل: Ich habe ___ Frage." }, "opts": ["eine", "ein", "kein"], "ok": 0, "why": { "fr": "die Frage → eine Frage.", "en": "die Frage → eine Frage.", "ar": "die Frage ← eine Frage." }, "tag": "article_indefinite" },
+              { "t": "tr", "skill": "WRITING", "obj": 2, "q": { "fr": "Traduis : « Je n’ai pas de voiture. »", "en": "Translate: \"I don’t have a car.\"", "ar": "ترجم: « ما عنديش كرهبة. »" }, "ans": ["Ich habe kein Auto.", "Ich habe kein Auto"], "why": { "fr": "Ich habe kein Auto.", "en": "Ich habe kein Auto.", "ar": "Ich habe kein Auto." }, "tag": "negation_kein_nicht" }
+            ]
+          }
+        },
+        {
+          "slug": "accusatif",
+          "title": { "fr": "L’accusatif : den, einen, keinen", "en": "The accusative: den, einen, keinen", "ar": "الأكوزاتيف: den، einen، keinen" },
+          "summary": { "fr": "Le complément d’objet direct : seul le masculin change.", "en": "The direct object: only the masculine changes.", "ar": "المفعول به: المذكّر برك يتبدّل." },
+          "min": 22,
+          "explain": {
+            "fr": "## Sujet ou objet ?\n\n- **Le nominatif** : le sujet (qui fait l’action) — ***Der Mann** kauft ein Brot.*\n- **L’accusatif** : l’objet direct (ce qu’on achète, voit, a…) — *Ich sehe **den Mann**.*\n\n## La bonne nouvelle : seul le masculin change\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| nominatif | der / ein / kein | die / eine | das / ein | die |\n| **accusatif** | **den / einen / keinen** | die / eine | das / ein | die |\n\n- *Ich kaufe **einen** Tisch.* (der Tisch)\n- *Ich kaufe **eine** Lampe.* (pas de changement)\n- *Ich kaufe **ein** Buch.* (pas de changement)\n\n## Verbes suivis de l’accusatif\n\nhaben, brauchen, kaufen, sehen, suchen, essen, trinken, möchten, nehmen, besuchen, finden, es gibt…\n\n- *Ich **brauche einen** Termin.*\n- *Es gibt **keinen** Bus mehr.* (il n’y a plus de bus)\n- *Ich **habe einen** Bruder.*\n\n## Pronoms à l’accusatif\n\nich → **mich**, du → **dich**, er → **ihn**, sie → sie, es → es, wir → **uns**, ihr → **euch**, Sie → Sie.\n\n*Ich liebe **dich**. Ich sehe **ihn**.*",
+            "en": "## Subject or object?\n\n- **Nominative**: the subject (who does it) — ***Der Mann** kauft ein Brot.*\n- **Accusative**: the direct object (what you buy, see, have…) — *Ich sehe **den Mann**.*\n\n## Good news: only the masculine changes\n\n| | masculine | feminine | neuter | plural |\n|---|---|---|---|---|\n| nominative | der / ein / kein | die / eine | das / ein | die |\n| **accusative** | **den / einen / keinen** | die / eine | das / ein | die |\n\n- *Ich kaufe **einen** Tisch.* (der Tisch)\n- *Ich kaufe **eine** Lampe.* (no change)\n- *Ich kaufe **ein** Buch.* (no change)\n\n## Verbs followed by the accusative\n\nhaben, brauchen, kaufen, sehen, suchen, essen, trinken, möchten, nehmen, besuchen, finden, es gibt…\n\n- *Ich **brauche einen** Termin.*\n- *Es gibt **keinen** Bus mehr.* (there are no more buses)\n- *Ich **habe einen** Bruder.*\n\n## Accusative pronouns\n\nich → **mich**, du → **dich**, er → **ihn**, sie → sie, es → es, wir → **uns**, ihr → **euch**, Sie → Sie.\n\n*Ich liebe **dich**. Ich sehe **ihn**.*",
+            "ar": "## فاعل ولا مفعول؟\n\n- **النوميناتيف**: الفاعل (اللي يعمل) — ***Der Mann** kauft ein Brot.*\n- **الأكوزاتيف**: المفعول به (الحاجة اللي تشريها، تشوفها، عندك…) — *Ich sehe **den Mann**.*\n\n## الخبر الباهي: المذكّر برك يتبدّل\n\n| | مذكّر | مؤنّث | محايد | جمع |\n|---|---|---|---|---|\n| نوميناتيف | der / ein / kein | die / eine | das / ein | die |\n| **أكوزاتيف** | **den / einen / keinen** | die / eine | das / ein | die |\n\n- *Ich kaufe **einen** Tisch.* (der Tisch)\n- *Ich kaufe **eine** Lampe.* (ما يتبدّلش)\n- *Ich kaufe **ein** Buch.* (ما يتبدّلش)\n\n## أفعال يجي بعدهم أكوزاتيف\n\nhaben، brauchen، kaufen، sehen، suchen، essen، trinken، möchten، nehmen، besuchen، finden، es gibt…\n\n- *Ich **brauche einen** Termin.*\n- *Es gibt **keinen** Bus mehr.* (ما عادش فمّا كار)\n- *Ich **habe einen** Bruder.*\n\n## الضمائر في الأكوزاتيف\n\nich ← **mich**، du ← **dich**، er ← **ihn**، sie ← sie، es ← es، wir ← **uns**، ihr ← **euch**، Sie ← Sie.\n\n*Ich liebe **dich**. Ich sehe **ihn**.*"
+          },
+          "obj": [
+            { "skill": "GRAMMAR", "d": { "fr": "Mettre l’article masculin à l’accusatif", "en": "Put the masculine article in the accusative", "ar": "تحطّ الأداة المذكّرة في الأكوزاتيف" } },
+            { "skill": "GRAMMAR", "d": { "fr": "Utiliser les pronoms mich, dich, ihn", "en": "Use the pronouns mich, dich, ihn", "ar": "تستعمل mich، dich، ihn" } }
+          ],
+          "video": [ { "yt": "p4whuXE_f94", "by": "Learn German", "title": { "fr": "L’accusatif (vidéo en anglais)", "en": "The accusative case", "ar": "الأكوزاتيف (فيديو بالإنقليزي)" } } ],
+          "ex": [
+            { "de": "Ich brauche einen Termin.", "fr": "J’ai besoin d’un rendez-vous.", "en": "I need an appointment.", "ar": "يلزمني موعد." },
+            { "de": "Siehst du den Bus?", "fr": "Tu vois le bus ?", "en": "Do you see the bus?", "ar": "تشوف الكار؟" },
+            { "de": "Wir suchen eine Wohnung.", "fr": "Nous cherchons un appartement.", "en": "We are looking for a flat.", "ar": "نلوّجو على شقّة." },
+            { "de": "Er hat keinen Führerschein.", "fr": "Il n’a pas de permis de conduire.", "en": "He has no driving licence.", "ar": "ما عندوش permis." },
+            { "de": "Ich rufe dich morgen an.", "fr": "Je t’appelle demain.", "en": "I’ll call you tomorrow.", "ar": "نكلّمك غدوة." }
+          ],
+          "vocab": [
+            { "de": "Termin", "art": "der", "pl": "Termine", "pos": "NOUN", "fr": "rendez-vous", "en": "appointment", "ar": "موعد" },
+            { "de": "Führerschein", "art": "der", "pl": "Führerscheine", "pos": "NOUN", "fr": "permis de conduire", "en": "driving licence", "ar": "permis" },
+            { "de": "sehen", "pos": "VERB", "fr": "voir", "en": "to see", "ar": "شاف" },
+            { "de": "suchen", "pos": "VERB", "fr": "chercher", "en": "to look for", "ar": "لوّج" },
+            { "de": "finden", "pos": "VERB", "fr": "trouver", "en": "to find", "ar": "لقى" },
+            { "de": "es gibt", "pos": "PHRASE", "fr": "il y a", "en": "there is / there are", "ar": "فمّا" }
+          ],
+          "practice": [
+            { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Ich kaufe ___ Tisch. (der Tisch)", "en": "Complete: Ich kaufe ___ Tisch. (der Tisch)", "ar": "كمّل: Ich kaufe ___ Tisch. (der Tisch)" }, "opts": ["einen", "ein", "eine"], "ok": 0, "why": { "fr": "Masculin à l’accusatif : einen.", "en": "Masculine accusative: einen.", "ar": "مذكّر في الأكوزاتيف: einen." }, "tag": "accusative_masculine" },
+            { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Ich sehe ___ Frau. (die Frau)", "en": "Complete: Ich sehe ___ Frau. (die Frau)", "ar": "كمّل: Ich sehe ___ Frau. (die Frau)" }, "opts": ["die", "den", "der"], "ok": 0, "why": { "fr": "Le féminin ne change pas : die Frau.", "en": "Feminine doesn’t change: die Frau.", "ar": "المؤنّث ما يتبدّلش: die Frau." }, "tag": "accusative_masculine" },
+            { "t": "fill", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Ich brauche ___ Termin. (un)", "en": "Complete: Ich brauche ___ Termin. (an)", "ar": "كمّل: Ich brauche ___ Termin. (واحد)" }, "ans": [["einen"]], "why": { "fr": "der Termin → einen Termin.", "en": "der Termin → einen Termin.", "ar": "der Termin ← einen Termin." }, "tag": "accusative_masculine" },
+            { "t": "fill", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : Ich liebe ___. (toi)", "en": "Complete: Ich liebe ___. (you)", "ar": "كمّل: Ich liebe ___. (إنت)" }, "ans": [["dich"]], "why": { "fr": "du → dich.", "en": "du → dich.", "ar": "du ← dich." }, "tag": "accusative_pronoun" },
+            { "t": "mc", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Wo ist Ahmed? Ich sehe ___ nicht.", "en": "Wo ist Ahmed? Ich sehe ___ nicht.", "ar": "Wo ist Ahmed? Ich sehe ___ nicht." }, "opts": ["ihn", "er", "ihm"], "ok": 0, "why": { "fr": "er → ihn (accusatif).", "en": "er → ihn (accusative).", "ar": "er ← ihn (أكوزاتيف)." }, "tag": "accusative_pronoun" }
+          ],
+          "check": {
+            "q": [
+              { "t": "fill", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Siehst du ___ Bus? (der Bus)", "en": "Complete: Siehst du ___ Bus? (der Bus)", "ar": "كمّل: Siehst du ___ Bus? (der Bus)" }, "ans": [["den"]], "why": { "fr": "der → den.", "en": "der → den.", "ar": "der ← den." }, "tag": "accusative_masculine" },
+              { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Er hat ___ Führerschein. (pas de)", "en": "Complete: Er hat ___ Führerschein. (no)", "ar": "كمّل: Er hat ___ Führerschein. (ما عندوش)" }, "opts": ["keinen", "kein", "keine"], "ok": 0, "why": { "fr": "der Führerschein → keinen.", "en": "der Führerschein → keinen.", "ar": "der Führerschein ← keinen." }, "tag": "accusative_masculine" },
+              { "t": "mc", "skill": "GRAMMAR", "obj": 1, "q": { "fr": "Complète : Wir suchen ___ Wohnung.", "en": "Complete: Wir suchen ___ Wohnung.", "ar": "كمّل: Wir suchen ___ Wohnung." }, "opts": ["eine", "einen", "ein"], "ok": 0, "why": { "fr": "die Wohnung → eine (pas de changement).", "en": "die Wohnung → eine (no change).", "ar": "die Wohnung ← eine (ما يتبدّلش)." } },
+              { "t": "fill", "skill": "GRAMMAR", "obj": 2, "q": { "fr": "Complète : Besuchst du ___ morgen? (nous)", "en": "Complete: Besuchst du ___ morgen? (us)", "ar": "كمّل: Besuchst du ___ morgen? (أحنا)" }, "ans": [["uns"]], "why": { "fr": "wir → uns.", "en": "wir → uns.", "ar": "wir ← uns." }, "tag": "accusative_pronoun" }
+            ]
+          }
+        },
+        {
+          "slug": "pluriel",
+          "title": { "fr": "Le pluriel des noms", "en": "Plural nouns", "ar": "جمع الأسماء" },
+          "summary": { "fr": "Les cinq façons de former le pluriel et des indices pour deviner.", "en": "The five ways to form the plural and hints to guess it.", "ar": "الخمس طرق متاع الجمع وعلامات باش تخمّن." },
+          "min": 18,
+          "explain": {
+            "fr": "## Cinq terminaisons\n\n| Type | Exemple |\n|---|---|\n| **-e** (souvent avec umlaut) | der Tag → die Tag**e**, der Stuhl → die St**ü**hl**e** |\n| **-(e)n** | die Lampe → die Lampe**n**, die Frau → die Frau**en** |\n| **-er** (souvent avec umlaut) | das Kind → die Kind**er**, das Buch → die B**ü**ch**er** |\n| **-s** | das Auto → die Auto**s**, das Handy → die Handy**s** |\n| **rien** (parfois umlaut) | der Lehrer → die Lehrer, die Mutter → die M**ü**tter |\n\n## Indices utiles\n\n- Les noms féminins prennent presque toujours **-(e)n** : *die Wohnung → Wohnungen, die Schwester → Schwestern*.\n- Noms en **-er, -el, -en, -chen** : souvent **pas de terminaison** : *der Lehrer, das Mädchen*.\n- Mots étrangers et en **-a, -o, -i, -y** : **-s** : *das Foto → Fotos*.\n\n## L’article au pluriel\n\nToujours **die** : *die Tage, die Kinder*. Négation : **keine**.\n\n## Conseil\n\nApprends chaque nom avec article **et** pluriel : *der Tag, die Tage*. Les cartes de révision DeutschPath te les montrent toujours.",
+            "en": "## Five endings\n\n| Type | Example |\n|---|---|\n| **-e** (often with umlaut) | der Tag → die Tag**e**, der Stuhl → die St**ü**hl**e** |\n| **-(e)n** | die Lampe → die Lampe**n**, die Frau → die Frau**en** |\n| **-er** (often with umlaut) | das Kind → die Kind**er**, das Buch → die B**ü**ch**er** |\n| **-s** | das Auto → die Auto**s**, das Handy → die Handy**s** |\n| **nothing** (sometimes umlaut) | der Lehrer → die Lehrer, die Mutter → die M**ü**tter |\n\n## Useful hints\n\n- Feminine nouns almost always take **-(e)n**: *die Wohnung → Wohnungen, die Schwester → Schwestern*.\n- Nouns ending in **-er, -el, -en, -chen**: often **no ending**: *der Lehrer, das Mädchen*.\n- Foreign words and words in **-a, -o, -i, -y**: **-s**: *das Foto → Fotos*.\n\n## The plural article\n\nAlways **die**: *die Tage, die Kinder*. Negation: **keine**.\n\n## Tip\n\nLearn every noun with its article **and** plural: *der Tag, die Tage*. DeutschPath revision cards always show them.",
+            "ar": "## خمسة نهايات\n\n| النوع | مثال |\n|---|---|\n| **-e** (برشا مرّات مع umlaut) | der Tag ← die Tag**e**، der Stuhl ← die St**ü**hl**e** |\n| **-(e)n** | die Lampe ← die Lampe**n**، die Frau ← die Frau**en** |\n| **-er** (برشا مرّات مع umlaut) | das Kind ← die Kind**er**، das Buch ← die B**ü**ch**er** |\n| **-s** | das Auto ← die Auto**s**، das Handy ← die Handy**s** |\n| **شيء** (ساعات umlaut) | der Lehrer ← die Lehrer، die Mutter ← die M**ü**tter |\n\n## علامات مفيدة\n\n- الأسماء المؤنّثة تقريبًا ديما **-(e)n**: *die Wohnung ← Wohnungen، die Schwester ← Schwestern*.\n- الأسماء اللي تكمل بـ **-er، -el، -en، -chen**: برشا مرّات **بلا نهاية**: *der Lehrer، das Mädchen*.\n- الكلمات الأجنبية واللي تكمل بـ **-a، -o، -i، -y**: **-s**: *das Foto ← Fotos*.\n\n## الأداة في الجمع\n\nديما **die**: *die Tage، die Kinder*. النفي: **keine**.\n\n## نصيحة\n\nاحفظ كل إسم مع الأداة **والجمع**: *der Tag، die Tage*. كارتات المراجعة في DeutschPath ديما يورّيوهم."
+          },
+          "obj": [
+            { "skill": "GRAMMAR", "d": { "fr": "Former le pluriel des noms courants", "en": "Form the plural of common nouns", "ar": "تعمل جمع الأسماء المعروفة" } }
+          ],
+          "video": [ { "yt": "BgZ--QmPAIw", "by": "Learn German with Anja", "title": { "fr": "Les 5 règles du pluriel (vidéo en anglais)", "en": "The 5 rules of the German plural", "ar": "الخمس قواعد متاع الجمع (فيديو بالإنقليزي)" } } ],
+          "ex": [
+            { "de": "ein Kind — zwei Kinder", "fr": "un enfant — deux enfants", "en": "one child — two children", "ar": "صغير — زوز صغار" },
+            { "de": "eine Woche — drei Wochen", "fr": "une semaine — trois semaines", "en": "one week — three weeks", "ar": "جمعة — ثلاثة جماعات" },
+            { "de": "ein Foto — viele Fotos", "fr": "une photo — beaucoup de photos", "en": "one photo — many photos", "ar": "تصويرة — برشا تصاور" },
+            { "de": "ein Lehrer — zwei Lehrer", "fr": "un professeur — deux professeurs", "en": "one teacher — two teachers", "ar": "أستاذ — زوز أساتذة" },
+            { "de": "ein Stuhl — vier Stühle", "fr": "une chaise — quatre chaises", "en": "one chair — four chairs", "ar": "كرسي — أربعة كراسي" }
+          ],
+          "vocab": [
+            { "de": "Woche", "art": "die", "pl": "Wochen", "pos": "NOUN", "fr": "semaine", "en": "week", "ar": "جمعة (أسبوع)" },
+            { "de": "Tag", "art": "der", "pl": "Tage", "pos": "NOUN", "fr": "jour", "en": "day", "ar": "نهار" },
+            { "de": "Foto", "art": "das", "pl": "Fotos", "pos": "NOUN", "fr": "photo", "en": "photo", "ar": "تصويرة" },
+            { "de": "Lehrer", "art": "der", "pl": "Lehrer", "pos": "NOUN", "fr": "professeur", "en": "teacher", "ar": "أستاذ" },
+            { "de": "Handy", "art": "das", "pl": "Handys", "pos": "NOUN", "fr": "téléphone portable", "en": "mobile phone", "ar": "بورطابل" },
+            { "de": "viele", "pos": "OTHER", "fr": "beaucoup de", "en": "many", "ar": "برشا" }
+          ],
+          "practice": [
+            { "t": "mc", "skill": "GRAMMAR", "q": { "fr": "Pluriel de « das Kind » :", "en": "Plural of \"das Kind\":", "ar": "جمع « das Kind »:" }, "opts": ["die Kinder", "die Kinds", "die Kinden"], "ok": 0, "why": { "fr": "das Kind → die Kinder.", "en": "das Kind → die Kinder.", "ar": "das Kind ← die Kinder." }, "tag": "plural_form" },
+            { "t": "mc", "skill": "GRAMMAR", "q": { "fr": "Pluriel de « die Woche » :", "en": "Plural of \"die Woche\":", "ar": "جمع « die Woche »:" }, "opts": ["die Wochen", "die Woches", "die Wöche"], "ok": 0, "why": { "fr": "Féminin → -n : Wochen.", "en": "Feminine → -n: Wochen.", "ar": "مؤنّث ← -n: Wochen." }, "tag": "plural_form" },
+            { "t": "mc", "skill": "GRAMMAR", "q": { "fr": "Pluriel de « das Handy » :", "en": "Plural of \"das Handy\":", "ar": "جمع « das Handy »:" }, "opts": ["die Handys", "die Handyen", "die Handier"], "ok": 0, "why": { "fr": "Mot en -y → -s.", "en": "Word in -y → -s.", "ar": "كلمة بـ -y ← -s." }, "tag": "plural_form" },
+            { "t": "fill", "skill": "GRAMMAR", "q": { "fr": "Complète : zwei ___ (der Tag)", "en": "Complete: zwei ___ (der Tag)", "ar": "كمّل: zwei ___ (der Tag)" }, "ans": [["Tage"]], "why": { "fr": "der Tag → die Tage.", "en": "der Tag → die Tage.", "ar": "der Tag ← die Tage." }, "tag": "plural_form" },
+            { "t": "tf", "skill": "GRAMMAR", "q": { "fr": "« die Lehrer » peut être le pluriel de « der Lehrer ».", "en": "\"die Lehrer\" can be the plural of \"der Lehrer\".", "ar": "« die Lehrer » تنجم تكون جمع « der Lehrer »." }, "ok": true, "why": { "fr": "Noms en -er : pas de terminaison au pluriel ; l’article die montre le pluriel.", "en": "Nouns in -er: no plural ending; the article die shows the plural.", "ar": "الأسماء بـ -er: بلا نهاية في الجمع؛ الأداة die تورّي الجمع." } }
+          ],
+          "check": {
+            "q": [
+              { "t": "mc", "skill": "GRAMMAR", "q": { "fr": "Pluriel de « das Buch » :", "en": "Plural of \"das Buch\":", "ar": "جمع « das Buch »:" }, "opts": ["die Bücher", "die Buchs", "die Buchen"], "ok": 0, "why": { "fr": "-er + umlaut : Bücher.", "en": "-er + umlaut: Bücher.", "ar": "-er + umlaut: Bücher." }, "tag": "plural_form" },
+              { "t": "fill", "skill": "GRAMMAR", "q": { "fr": "Complète : drei ___ (die Schwester)", "en": "Complete: drei ___ (die Schwester)", "ar": "كمّل: drei ___ (die Schwester)" }, "ans": [["Schwestern"]], "why": { "fr": "Féminin → -n.", "en": "Feminine → -n.", "ar": "مؤنّث ← -n." }, "tag": "plural_form" },
+              { "t": "mc", "skill": "GRAMMAR", "q": { "fr": "L’article défini au pluriel est…", "en": "The definite article in the plural is…", "ar": "الأداة المعرفة في الجمع هي…" }, "opts": ["die", "der", "das"], "ok": 0, "why": { "fr": "Toujours die.", "en": "Always die.", "ar": "ديما die." } },
+              { "t": "mc", "skill": "GRAMMAR", "q": { "fr": "Pluriel de « das Auto » :", "en": "Plural of \"das Auto\":", "ar": "جمع « das Auto »:" }, "opts": ["die Autos", "die Auten", "die Autoer"], "ok": 0, "why": { "fr": "Mot en -o → -s.", "en": "Word in -o → -s.", "ar": "كلمة بـ -o ← -s." }, "tag": "plural_form" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

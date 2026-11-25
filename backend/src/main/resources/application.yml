@@ -4,6 +4,11 @@
 spring:
   application:
     name: deutschpath
+  mvc:
+    async:
+      # Streamed AI-teacher replies (StreamingResponseBody) run as async requests. Without this,
+      # Tomcat's 30 s default cut slow or long answers mid-stream.
+      request-timeout: ${MVC_ASYNC_TIMEOUT:PT3M}
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5433/deutschpath}
     username: ${DB_USER:deutschpath}
@@ -73,15 +78,103 @@ app:
     base-url: ${TUTOR_BASE_URL:https://api.anthropic.com}
     effort: ${TUTOR_EFFORT:low}
     max-output-tokens: ${TUTOR_MAX_OUTPUT_TOKENS:2000}
-    daily-message-limit: ${TUTOR_DAILY_MESSAGE_LIMIT:30}
-    daily-token-limit-per-student: ${TUTOR_DAILY_TOKEN_LIMIT:60000}
-    monthly-token-budget: ${TUTOR_MONTHLY_TOKEN_BUDGET:5000000}
-    history-messages: ${TUTOR_HISTORY_MESSAGES:10}
+    # Gemini model for the teacher (falls back to GEMINI_MODEL when busy). Blank = GEMINI_MODEL.
+    gemini-model: ${TUTOR_GEMINI_MODEL:gemini-3.8-flash}
+    # Long-term teacher's notes about each student, refreshed in the background.
+    memory-enabled: ${TUTOR_MEMORY_ENABLED:true}
+    daily-message-limit: ${TUTOR_DAILY_MESSAGE_LIMIT:150}
+    daily-token-limit-per-student: ${TUTOR_DAILY_TOKEN_LIMIT:400000}
+    monthly-token-budget: ${TUTOR_MONTHLY_TOKEN_BUDGET:30000000}
+    # Recent messages sent with each question (older ones are covered by the teacher's notes).
+    history-messages: ${TUTOR_HISTORY_MESSAGES:30}
     max-message-chars: ${TUTOR_MAX_MESSAGE_CHARS:1500}
     request-timeout: ${TUTOR_REQUEST_TIMEOUT:PT45S}
+  # Real-time voice conversation with the teacher (Gemini Live, uses GEMINI_API_KEY).
+  live:
+    enabled: ${LIVE_ENABLED:true}
+    model: ${LIVE_MODEL:gemini-3.8-live}
+    voice: ${LIVE_VOICE:Sulafat}
+    daily-seconds-per-student: ${LIVE_DAILY_SECONDS:1800}
+    max-session-seconds: ${LIVE_MAX_SESSION_SECONDS:600}
+    websocket-url: ${LIVE_WS_URL:wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContentConstrained}
+  voice:
+    provider: ${VOICE_PROVIDER:auto}
+    api-key: ${VOICE_API_KEY:}
+    voice-id: ${VOICE_ID:}
+    model: ${VOICE_MODEL:}
+    daily-char-limit: ${VOICE_DAILY_CHAR_LIMIT:20000}
+    max-chars-per-request: ${VOICE_MAX_CHARS_PER_REQUEST:600}
+  ai:
+    # Master switch for writing/speaking feedback, AI grading, practice generation, placement writing.
+    enabled: ${AI_ENABLED:true}
+    # Writing submissions and cached AI answers are deleted after this many days.
+    retention-days: ${AI_RETENTION_DAYS:180}
+    gemini:
+      # Google AI Studio key. Server-side only; never sent to the browser.
+      api-key: ${GEMINI_API_KEY:}
+      base-url: ${GEMINI_BASE_URL:https://generativelanguage.googleapis.com/v1beta}
+      api-revision: ${GEMINI_API_REVISION:2026-05-20}
+      # Tutor chat, writing/speaking feedback, practice generation, placement writing.
+      model: ${GEMINI_MODEL:gemini-3.5-flash-lite}
+      # Short-answer grading (simple, high volume).
+      light-model: ${GEMINI_LIGHT_MODEL:gemini-3.1-flash-lite}
+      # Blank = model default (minimal/no thinking: cheapest). Thinking tokens are billed as output.
+      thinking-level: ${GEMINI_THINKING_LEVEL:}
+      request-timeout: ${GEMINI_TIMEOUT:PT45S}
+      max-retries: ${GEMINI_MAX_RETRIES:2}
+    limits:
+      writing-per-day: ${AI_WRITING_PER_DAY:10}
+      speaking-per-day: ${AI_SPEAKING_PER_DAY:8}
+      grading-per-day: ${AI_GRADING_PER_DAY:60}
+      practice-per-day: ${AI_PRACTICE_PER_DAY:8}
+      placement-per-day: ${AI_PLACEMENT_PER_DAY:2}
+      speaking-seconds-per-day: ${AI_SPEAKING_SECONDS_PER_DAY:360}
+      max-recording-seconds: ${AI_MAX_RECORDING_SECONDS:60}
+      max-writing-chars: ${AI_MAX_WRITING_CHARS:2500}
+      daily-tokens-per-student: ${AI_DAILY_TOKENS_PER_STUDENT:120000}
+      # Platform-wide monthly ceiling (tutor included). Reaching it pauses AI until next month.
+      monthly-token-budget: ${AI_MONTHLY_TOKEN_BUDGET:30000000}
+    # USD per 1M tokens, only for the admin cost estimate. Defaults: gemini-3.5-flash-lite /
+    # light-model prices: set AI_PRICE_LIGHT_* to the current gemini-3.1-flash-lite rates. Update when you change models.
+    pricing:
+      input-per-million: ${AI_PRICE_INPUT:0.30}
+      output-per-million: ${AI_PRICE_OUTPUT:2.50}
+      light-input-per-million: ${AI_PRICE_LIGHT_INPUT:0.10}
+      light-output-per-million: ${AI_PRICE_LIGHT_OUTPUT:0.40}
+  # Official curriculum loaded at startup from classpath:content (see content/README.md).
+  content:
+    import-enabled: ${CONTENT_IMPORT_ENABLED:true}
+  # Subscription: free trial, then a monthly fee paid by Flouci or D17 (screenshot reviewed by an admin).
+  billing:
+    trial-days: ${BILLING_TRIAL_DAYS:7}
+    # 49 TND = 49000 millimes.
+    price-millimes: ${BILLING_PRICE_MILLIMES:49000}
+    # Where students send the money (phone number / account shown on the payment page). Blank hides it.
+    flouci-account: ${PAYMENT_FLOUCI_ACCOUNT:}
+    flouci-holder: ${PAYMENT_FLOUCI_HOLDER:}
+    d17-account: ${PAYMENT_D17_ACCOUNT:}
+    d17-holder: ${PAYMENT_D17_HOLDER:}
   bootstrap-admin:
     email: ${BOOTSTRAP_ADMIN_EMAIL:}
     password: ${BOOTSTRAP_ADMIN_PASSWORD:}
+  auth:
+    # Public URL of the web app, used in email links.
+    frontend-url: ${FRONTEND_URL:http://localhost:4200}
+    # Google OAuth 2.0 Web client id; blank disables "Sign in with Google".
+    google-client-id: ${GOOGLE_CLIENT_ID:}
+    # NEVER true in production: exposes login codes at /api/auth/dev/latest-code.
+    expose-dev-codes: false
+    email-resend-cooldown: ${EMAIL_RESEND_COOLDOWN:PT60S}
+    max-emails-per-ip: ${MAX_EMAILS_PER_IP:10}
+  mail:
+    from: ${MAIL_FROM:no-reply@deutschpath.local}
+    from-name: ${MAIL_FROM_NAME:DeutschPath}
+    smtp-host: ${SMTP_HOST:}
+    smtp-port: ${SMTP_PORT:587}
+    smtp-username: ${SMTP_USERNAME:}
+    smtp-password: ${SMTP_PASSWORD:}
+    smtp-security: ${SMTP_SECURITY:starttls}
+    log-content: false
 
 logging:
   level:
@@ -98,8 +191,14 @@ spring:
     import:
       - optional:file:.env[.properties]
       - optional:file:../.env[.properties]
+  # The official content pack (classpath:content) replaces the old sample course in dev; databases
+  # that already applied the old repeatable sample migration stay valid.
   flyway:
-    locations: classpath:db/migration,classpath:db/seed-dev
+    ignore-migration-patterns: "*:missing"
 app:
   refresh-cookie:
     secure: false
+  auth:
+    expose-dev-codes: true
+  mail:
+    log-content: true

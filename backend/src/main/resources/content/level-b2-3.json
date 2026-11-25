@@ -1,0 +1,1022 @@
+{
+ "cefr": "B2",
+ "position": 5,
+ "title": {
+  "fr": "B2 · Études et vie professionnelle",
+  "en": "B2 · Study and professional life",
+  "ar": "B2 · القراية والحياة المهنية"
+ },
+ "description": {
+  "fr": "Écrire dans un style soutenu, rapporter des propos (Konjunktiv I), nuancer avec les modaux, maîtriser le passif et ses alternatives, présenter, réclamer et argumenter. Niveau souvent exigé pour la reconnaissance des diplômes (santé), les études et les postes qualifiés.",
+  "en": "Write in a formal style, report speech (Konjunktiv I), add nuance with modal verbs, master the passive and its alternatives, present, complain and argue. Often required for recognition of qualifications (healthcare), university studies and skilled jobs.",
+  "ar": "تكتب بأسلوب راقي، تنقل الكلام (Konjunktiv I)، تفصّل بأفعال الإمكانية، تتحكّم في المجهول وبدائلو، تقدّم، تشكي وتقدّم حجج. ياسر مرّات يطلبوه لمعادلة الشهايد (الصحّة)، القراية والخدمات المؤهّلة."
+ },
+ "modules": [
+  {
+   "slug": "passif-avance-et-futur",
+   "title": {
+    "fr": "Passif avancé et futur",
+    "en": "Advanced passive and future",
+    "ar": "مجهول متقدّم ومستقبل"
+   },
+   "description": {
+    "fr": "Alternatives au passif, passif d’état, Futur I et II.",
+    "en": "Passive alternatives, state passive, Futur I and II.",
+    "ar": "بدائل المجهول، مجهول الحالة، Futur I و II."
+   },
+   "lessons": [
+    {
+     "slug": "alternatives-au-passif",
+     "title": {
+      "fr": "Les alternatives au passif : sich lassen, -bar, sein + zu",
+      "en": "Passive alternatives: sich lassen, -bar, sein + zu",
+      "ar": "بدائل المجهول: sich lassen، -bar، sein + zu"
+     },
+     "summary": {
+      "fr": "Das lässt sich machen. Das ist machbar. Das ist zu machen.",
+      "en": "Das lässt sich machen. Das ist machbar. Das ist zu machen.",
+      "ar": "Das lässt sich machen. Das ist machbar. Das ist zu machen."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Exprimer la possibilité (= kann … werden)\n\n| forme | exemple | = |\n|---|---|---|\n| **sich lassen + infinitif** | *Das Problem **lässt sich** leicht **lösen**.* | kann gelöst werden |\n| **adjectif en -bar** | *Das Problem ist **lösbar**.* | kann gelöst werden |\n| **sein + zu + infinitif** | *Das Problem ist leicht **zu lösen**.* | kann gelöst werden |\n\nAutres adjectifs en -bar : *machbar* (faisable), *lesbar* (lisible), *erreichbar* (joignable), *essbar* (comestible), *trinkbar*, *vermeidbar* (évitable), *unvorstellbar* (inimaginable).\nAvec -lich : *verständlich* (compréhensible), *unverzichtbar*.\n\n## Exprimer l’obligation (= muss … werden)\n\n**sein + zu + infinitif** peut aussi exprimer une obligation, typique des règlements :\n*Der Antrag **ist** bis zum 30. Juni **einzureichen**.* (doit être déposé)\n*Die Hausordnung **ist zu beachten**.*\n\nLe contexte décide : possibilité ou obligation.\n\n## Avec « man »\n\n*Man kann das Problem lösen.* → *Das Problem lässt sich lösen.*\n\n## Pourquoi c’est utile\n\nCes formes rendent un texte plus **varié** et plus **soutenu** : à l’examen B2, évite de répéter « werden » partout.",
+      "en": "## Expressing possibility (= kann … werden)\n\n| form | example | = |\n|---|---|---|\n| **sich lassen + infinitive** | *Das Problem **lässt sich** leicht **lösen**.* | kann gelöst werden |\n| **adjective in -bar** | *Das Problem ist **lösbar**.* | kann gelöst werden |\n| **sein + zu + infinitive** | *Das Problem ist leicht **zu lösen**.* | kann gelöst werden |\n\nOther -bar adjectives: *machbar* (feasible), *lesbar* (readable), *erreichbar* (reachable), *essbar* (edible), *trinkbar*, *vermeidbar* (avoidable), *unvorstellbar* (unimaginable).\nWith -lich: *verständlich* (understandable), *unverzichtbar*.\n\n## Expressing obligation (= muss … werden)\n\n**sein + zu + infinitive** can also express obligation, typical in regulations:\n*Der Antrag **ist** bis zum 30. Juni **einzureichen**.* (must be submitted)\n*Die Hausordnung **ist zu beachten**.*\n\nContext decides: possibility or obligation.\n\n## With “man”\n\n*Man kann das Problem lösen.* → *Das Problem lässt sich lösen.*\n\n## Why it’s useful\n\nThese forms make a text more **varied** and **formal**: in the B2 exam, avoid repeating “werden” everywhere.",
+      "ar": "## تعبّر على الإمكانية (= kann … werden)\n\n| الشكل | مثال | = |\n|---|---|---|\n| **sich lassen + مصدر** | *Das Problem **lässt sich** leicht **lösen**.* | kann gelöst werden |\n| **صفة بـ -bar** | *Das Problem ist **lösbar**.* | kann gelöst werden |\n| **sein + zu + مصدر** | *Das Problem ist leicht **zu lösen**.* | kann gelöst werden |\n\nصفات أخرى بـ -bar: *machbar* (ينجم يتعمل)، *lesbar* (يتقرا)، *erreichbar* (تنجم توصلو)، *essbar* (يتاكل)، *trinkbar*، *vermeidbar* (تنجم تتفاداه)، *unvorstellbar* (ما يتخيّلش).\nبـ -lich: *verständlich* (مفهوم)، *unverzichtbar*.\n\n## تعبّر على الإلزام (= muss … werden)\n\n**sein + zu + مصدر** تنجم زادة تعبّر على إلزام، موجودة برشا في القوانين:\n*Der Antrag **ist** bis zum 30. Juni **einzureichen**.* (لازم يتقدّم)\n*Die Hausordnung **ist zu beachten**.*\n\nالسياق هو اللي يحدّد: إمكانية ولا إلزام.\n\n## مع « man »\n\n*Man kann das Problem lösen.* ← *Das Problem lässt sich lösen.*\n\n## علاش مفيدة\n\nالأشكال هاذي يخلّيو النص **متنوّع** و**راقي**: في امتحان B2، ما تعاودش « werden » في كل بلاصة."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Exprimer la possibilité avec sich lassen, -bar et sein + zu",
+        "en": "Express possibility with sich lassen, -bar and sein + zu",
+        "ar": "تعبّر على الإمكانية بـ sich lassen، -bar و sein + zu"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre sein + zu comme obligation dans un règlement",
+        "en": "Understand sein + zu as obligation in regulations",
+        "ar": "تفهم sein + zu كإلزام في قانون"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Das lässt sich leider nicht ändern.",
+       "fr": "Cela ne peut malheureusement pas être changé.",
+       "en": "Unfortunately that can’t be changed.",
+       "ar": "هذا للأسف ما يتبدّلش."
+      },
+      {
+       "de": "Der Plan ist durchaus machbar.",
+       "fr": "Le plan est tout à fait faisable.",
+       "en": "The plan is entirely feasible.",
+       "ar": "البلان ينجم يتعمل بالكل."
+      },
+      {
+       "de": "Die Schrift ist kaum lesbar.",
+       "fr": "L’écriture est à peine lisible.",
+       "en": "The handwriting is barely readable.",
+       "ar": "الكتيبة يكاد ما تتقراش."
+      },
+      {
+       "de": "Die Unterlagen sind bis Freitag einzureichen.",
+       "fr": "Les documents doivent être remis avant vendredi.",
+       "en": "The documents must be submitted by Friday.",
+       "ar": "الأوراق لازم يتقدّمو قبل الجمعة."
+      },
+      {
+       "de": "Diese Fehler wären leicht zu vermeiden gewesen.",
+       "fr": "Ces erreurs auraient été faciles à éviter.",
+       "en": "These mistakes would have been easy to avoid.",
+       "ar": "الغلطات هاذي كانو ساهلين باش تتفاداهم."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "machbar",
+       "pos": "ADJECTIVE",
+       "fr": "faisable",
+       "en": "feasible",
+       "ar": "ينجم يتعمل"
+      },
+      {
+       "de": "erreichbar",
+       "pos": "ADJECTIVE",
+       "fr": "joignable, accessible",
+       "en": "reachable",
+       "ar": "تنجم توصلو"
+      },
+      {
+       "de": "vermeiden",
+       "pos": "VERB",
+       "fr": "éviter",
+       "en": "to avoid",
+       "ar": "يتفادى"
+      },
+      {
+       "de": "einreichen",
+       "pos": "VERB",
+       "fr": "remettre, déposer",
+       "en": "to submit",
+       "ar": "يقدّم"
+      },
+      {
+       "de": "beachten",
+       "pos": "VERB",
+       "fr": "respecter, tenir compte de",
+       "en": "to observe",
+       "ar": "يحترم"
+      },
+      {
+       "de": "Hausordnung",
+       "art": "die",
+       "pl": "Hausordnungen",
+       "pos": "NOUN",
+       "fr": "règlement intérieur",
+       "en": "house rules",
+       "ar": "قانون العمارة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "« Das Problem kann gelöst werden » =",
+        "en": "\"Das Problem kann gelöst werden\" =",
+        "ar": "« Das Problem kann gelöst werden » ="
+       },
+       "why": {
+        "fr": "sich lassen + infinitif.",
+        "en": "sich lassen + infinitive.",
+        "ar": "sich lassen + مصدر."
+       },
+       "opts": [
+        "Das Problem lässt sich lösen.",
+        "Das Problem lässt lösen.",
+        "Das Problem ist gelöst."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das Wasser ist nicht ___. (on ne peut pas le boire → -bar)",
+        "en": "Complete: Das Wasser ist nicht ___. (on ne peut pas le boire → -bar)",
+        "ar": "كمّل: Das Wasser ist nicht ___. (on ne peut pas le boire → -bar)"
+       },
+       "why": {
+        "fr": "trinken → trinkbar.",
+        "en": "trinken → trinkbar.",
+        "ar": "trinken ← trinkbar."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "trinkbar"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Die Aufgabe ist leicht zu ___. (lösen)",
+        "en": "Complete: Die Aufgabe ist leicht zu ___. (lösen)",
+        "ar": "كمّل: Die Aufgabe ist leicht zu ___. (lösen)"
+       },
+       "why": {
+        "fr": "sein + zu + infinitif.",
+        "en": "sein + zu + infinitive.",
+        "ar": "sein + zu + مصدر."
+       },
+       "ans": [
+        [
+         "lösen"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "« Der Antrag ist bis Montag abzugeben » signifie…",
+        "en": "\"Der Antrag ist bis Montag abzugeben\" means…",
+        "ar": "« Der Antrag ist bis Montag abzugeben » معناها…"
+       },
+       "why": {
+        "fr": "Règlement : sein + zu = obligation.",
+        "en": "Regulation: sein + zu = obligation.",
+        "ar": "قانون: sein + zu = إلزام."
+       },
+       "opts": [
+        {
+         "fr": "La demande peut être remise lundi.",
+         "en": "The application can be submitted on Monday.",
+         "ar": "المطلب ينجم يتقدّم الاثنين."
+        },
+        {
+         "fr": "La demande doit être remise avant lundi.",
+         "en": "The application must be submitted by Monday.",
+         "ar": "المطلب لازم يتقدّم قبل الاثنين."
+        },
+        {
+         "fr": "La demande a été remise lundi.",
+         "en": "The application was submitted on Monday.",
+         "ar": "المطلب تقدّم الاثنين."
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe l’adjectif et son sens.",
+        "en": "Match the adjective and its meaning.",
+        "ar": "ربط الصفة بمعناها."
+       },
+       "why": {
+        "fr": "-bar = qui peut être …",
+        "en": "-bar = which can be …",
+        "ar": "-bar = اللي ينجم…"
+       },
+       "pairs": [
+        [
+         "machbar",
+         {
+          "fr": "faisable",
+          "en": "feasible",
+          "ar": "ينجم يتعمل"
+         }
+        ],
+        [
+         "lesbar",
+         {
+          "fr": "lisible",
+          "en": "readable",
+          "ar": "يتقرا"
+         }
+        ],
+        [
+         "erreichbar",
+         {
+          "fr": "joignable",
+          "en": "reachable",
+          "ar": "تنجم توصلو"
+         }
+        ],
+        [
+         "vermeidbar",
+         {
+          "fr": "évitable",
+          "en": "avoidable",
+          "ar": "تنجم تتفاداه"
+         }
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Die Tür lässt ___ nicht öffnen.",
+         "en": "Complete: Die Tür lässt ___ nicht öffnen.",
+         "ar": "كمّل: Die Tür lässt ___ nicht öffnen."
+        },
+        "why": {
+         "fr": "sich lassen.",
+         "en": "sich lassen.",
+         "ar": "sich lassen."
+        },
+        "opts": [
+         "sich",
+         "man",
+         "es"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Une autre façon de dire « Das kann man nicht verstehen » :",
+         "en": "Another way to say \"Das kann man nicht verstehen\":",
+         "ar": "طريقة أخرى باش تقول « Das kann man nicht verstehen »:"
+        },
+        "why": {
+         "fr": "un-…-lich = qui ne peut pas être…",
+         "en": "un-…-lich = which cannot be…",
+         "ar": "un-…-lich = اللي ما ينجمش…"
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "Das ist unverständlich.",
+         "Das ist verstanden.",
+         "Das versteht."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Die Hausordnung ist zu ___. (respecter)",
+         "en": "Complete: Die Hausordnung ist zu ___. (respecter)",
+         "ar": "كمّل: Die Hausordnung ist zu ___. (respecter)"
+        },
+        "why": {
+         "fr": "ist zu beachten = doit être respecté.",
+         "en": "ist zu beachten = must be observed.",
+         "ar": "ist zu beachten = لازم يتحترم."
+        },
+        "tag": "vocabulary_choice",
+        "ans": [
+         [
+          "beachten"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Reformule avec sich lassen : « Man kann den Fehler leicht korrigieren. »",
+         "en": "Rephrase with sich lassen: \"Man kann den Fehler leicht korrigieren.\"",
+         "ar": "عاود الصياغة بـ sich lassen: « Man kann den Fehler leicht korrigieren. »"
+        },
+        "why": {
+         "fr": "Der Fehler lässt sich leicht korrigieren.",
+         "en": "Der Fehler lässt sich leicht korrigieren.",
+         "ar": "Der Fehler lässt sich leicht korrigieren."
+        },
+        "ans": [
+         "Der Fehler lässt sich leicht korrigieren."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "passif-d-etat",
+     "title": {
+      "fr": "Le passif d’état : ist geöffnet / wird geöffnet",
+      "en": "The state passive: ist geöffnet / wird geöffnet",
+      "ar": "مجهول الحالة: ist geöffnet / wird geöffnet"
+     },
+     "summary": {
+      "fr": "Le processus ou le résultat ?",
+      "en": "The process or the result?",
+      "ar": "العملية ولا النتيجة؟"
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Deux passifs\n\n| | forme | sens |\n|---|---|---|\n| **Vorgangspassiv** (processus) | **werden** + participe | l’action est en cours |\n| **Zustandspassiv** (état) | **sein** + participe | le résultat de l’action |\n\n*Die Tür **wird** um 8 Uhr **geöffnet**.* (on l’ouvre à 8 h — action)\n*Die Tür **ist** von 8 bis 18 Uhr **geöffnet**.* (elle est ouverte — état)\n\n*Das Essen **wird** gerade **gekocht**.* → *Das Essen **ist** fertig **gekocht**.*\n\n## Au passé\n\n| | Präteritum |\n|---|---|\n| processus | *Das Geschäft **wurde** geschlossen.* (on l’a fermé) |\n| état | *Das Geschäft **war** geschlossen.* (il était fermé) |\n\n## Expressions fréquentes à l’état\n\n*Das Büro ist **geschlossen**.* · *Der Platz ist **besetzt**.* (occupé) · *Das Zimmer ist **reserviert**.* · *Ich bin **verheiratet**.* · *Die Stelle ist schon **vergeben**.* · *Die Wohnung ist **möbliert**.* · *Alles ist **erledigt**.*\n\n## Le piège\n\n⚠️ *Ich bin verletzt* (je suis blessé) = état. *Ich wurde verletzt* (j’ai été blessé) = événement.",
+      "en": "## Two passives\n\n| | form | meaning |\n|---|---|---|\n| **Vorgangspassiv** (process) | **werden** + participle | the action is happening |\n| **Zustandspassiv** (state) | **sein** + participle | the result of the action |\n\n*Die Tür **wird** um 8 Uhr **geöffnet**.* (it is opened at 8 — action)\n*Die Tür **ist** von 8 bis 18 Uhr **geöffnet**.* (it is open — state)\n\n*Das Essen **wird** gerade **gekocht**.* → *Das Essen **ist** fertig **gekocht**.*\n\n## In the past\n\n| | Präteritum |\n|---|---|\n| process | *Das Geschäft **wurde** geschlossen.* (it was closed down) |\n| state | *Das Geschäft **war** geschlossen.* (it was closed) |\n\n## Common state expressions\n\n*Das Büro ist **geschlossen**.* · *Der Platz ist **besetzt**.* (taken) · *Das Zimmer ist **reserviert**.* · *Ich bin **verheiratet**.* · *Die Stelle ist schon **vergeben**.* · *Die Wohnung ist **möbliert**.* · *Alles ist **erledigt**.*\n\n## The trap\n\n⚠️ *Ich bin verletzt* (I am injured) = state. *Ich wurde verletzt* (I was injured) = event.",
+      "ar": "## زوز مجهولات\n\n| | الشكل | المعنى |\n|---|---|---|\n| **Vorgangspassiv** (عملية) | **werden** + participe | الفعل قاعد يصير |\n| **Zustandspassiv** (حالة) | **sein** + participe | النتيجة متاع الفعل |\n\n*Die Tür **wird** um 8 Uhr **geöffnet**.* (يحلّوها على الثمنية — فعل)\n*Die Tür **ist** von 8 bis 18 Uhr **geöffnet**.* (محلولة — حالة)\n\n*Das Essen **wird** gerade **gekocht**.* ← *Das Essen **ist** fertig **gekocht**.*\n\n## في الماضي\n\n| | Präteritum |\n|---|---|\n| عملية | *Das Geschäft **wurde** geschlossen.* (سكّروه) |\n| حالة | *Das Geschäft **war** geschlossen.* (كان مسكّر) |\n\n## عبارات حالة تتعاود\n\n*Das Büro ist **geschlossen**.* · *Der Platz ist **besetzt**.* (مشغول) · *Das Zimmer ist **reserviert**.* · *Ich bin **verheiratet**.* · *Die Stelle ist schon **vergeben**.* · *Die Wohnung ist **möbliert**.* · *Alles ist **erledigt**.*\n\n## الفخّ\n\n⚠️ *Ich bin verletzt* (أنا مجروح) = حالة. *Ich wurde verletzt* (تجرحت) = حدث."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Distinguer passif de processus (werden) et d’état (sein)",
+        "en": "Distinguish process passive (werden) and state passive (sein)",
+        "ar": "تفرّق بين مجهول العملية (werden) ومجهول الحالة (sein)"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Utiliser les participes d’état courants (geschlossen, besetzt…)",
+        "en": "Use common state participles (geschlossen, besetzt…)",
+        "ar": "تستعمل participes الحالة المعروفة (geschlossen، besetzt…)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Die Apotheke ist sonntags geschlossen.",
+       "fr": "La pharmacie est fermée le dimanche.",
+       "en": "The pharmacy is closed on Sundays.",
+       "ar": "الفرمسية مسكّرة نهار الأحد."
+      },
+      {
+       "de": "Die Straße wird gerade repariert.",
+       "fr": "La rue est en train d’être réparée.",
+       "en": "The road is being repaired.",
+       "ar": "الكيّاس قاعدين يصلّحو فيه."
+      },
+      {
+       "de": "Ist dieser Platz noch frei? — Nein, er ist besetzt.",
+       "fr": "Cette place est-elle libre ? — Non, elle est occupée.",
+       "en": "Is this seat free? — No, it’s taken.",
+       "ar": "البلاصة هاذي فارغة؟ — لا، مشغولة."
+      },
+      {
+       "de": "Die Wohnung ist komplett möbliert.",
+       "fr": "L’appartement est entièrement meublé.",
+       "en": "The flat is fully furnished.",
+       "ar": "الدار مفروشة بالكل."
+      },
+      {
+       "de": "Als wir ankamen, war alles schon vorbereitet.",
+       "fr": "Quand nous sommes arrivés, tout était déjà préparé.",
+       "en": "When we arrived, everything was already prepared.",
+       "ar": "كي وصلنا، كل شي كان محضّر."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "geschlossen",
+       "pos": "ADJECTIVE",
+       "fr": "fermé",
+       "en": "closed",
+       "ar": "مسكّر"
+      },
+      {
+       "de": "geöffnet",
+       "pos": "ADJECTIVE",
+       "fr": "ouvert",
+       "en": "open",
+       "ar": "محلول"
+      },
+      {
+       "de": "besetzt",
+       "pos": "ADJECTIVE",
+       "fr": "occupé",
+       "en": "occupied, taken",
+       "ar": "مشغول"
+      },
+      {
+       "de": "möbliert",
+       "pos": "ADJECTIVE",
+       "fr": "meublé",
+       "en": "furnished",
+       "ar": "مفروش"
+      },
+      {
+       "de": "vergeben",
+       "pos": "ADJECTIVE",
+       "fr": "attribué (poste)",
+       "en": "taken, filled (job)",
+       "ar": "معطى، مشغول"
+      },
+      {
+       "de": "verletzt",
+       "pos": "ADJECTIVE",
+       "fr": "blessé",
+       "en": "injured",
+       "ar": "مجروح"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das Museum ___ montags geschlossen. (état)",
+        "en": "Complete: Das Museum ___ montags geschlossen. (état)",
+        "ar": "كمّل: Das Museum ___ montags geschlossen. (état)"
+       },
+       "why": {
+        "fr": "État → sein : ist geschlossen.",
+        "en": "State → sein: ist geschlossen.",
+        "ar": "حالة ← sein: ist geschlossen."
+       },
+       "opts": [
+        "wird",
+        "ist",
+        "wurde"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Die Briefe ___ gerade verschickt. (action en cours)",
+        "en": "Complete: Die Briefe ___ gerade verschickt. (action en cours)",
+        "ar": "كمّل: Die Briefe ___ gerade verschickt. (action en cours)"
+       },
+       "why": {
+        "fr": "Processus → werden.",
+        "en": "Process → werden.",
+        "ar": "عملية ← werden."
+       },
+       "opts": [
+        "sind",
+        "werden",
+        "waren"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Leider ist die Stelle schon ___. (attribuée)",
+        "en": "Complete: Leider ist die Stelle schon ___. (attribuée)",
+        "ar": "كمّل: Leider ist die Stelle schon ___. (attribuée)"
+       },
+       "why": {
+        "fr": "vergeben = déjà attribuée.",
+        "en": "vergeben = already filled.",
+        "ar": "vergeben = معطاة ديجا."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "vergeben"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "« Ich wurde beim Fußball verletzt » décrit…",
+        "en": "\"Ich wurde beim Fußball verletzt\" describes…",
+        "ar": "« Ich wurde beim Fußball verletzt » توصف…"
+       },
+       "why": {
+        "fr": "werden/wurde = processus.",
+        "en": "werden/wurde = process.",
+        "ar": "werden/wurde = عملية."
+       },
+       "opts": [
+        {
+         "fr": "un événement (je me suis blessé)",
+         "en": "an event (I got injured)",
+         "ar": "حدث (تجرحت)"
+        },
+        {
+         "fr": "un état actuel",
+         "en": "a current state",
+         "ar": "حالة توا"
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Der Platz ist ___. (occupé)",
+        "en": "Complete: Der Platz ist ___. (occupé)",
+        "ar": "كمّل: Der Platz ist ___. (occupé)"
+       },
+       "why": {
+        "fr": "besetzt = occupé.",
+        "en": "besetzt = taken.",
+        "ar": "besetzt = مشغول."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "besetzt"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Als ich kam, ___ das Geschäft schon geschlossen. (état passé)",
+         "en": "Complete: Als ich kam, ___ das Geschäft schon geschlossen. (état passé)",
+         "ar": "كمّل: Als ich kam, ___ das Geschäft schon geschlossen. (état passé)"
+        },
+        "why": {
+         "fr": "État au passé : war.",
+         "en": "State in the past: war.",
+         "ar": "حالة في الماضي: war."
+        },
+        "opts": [
+         "wurde",
+         "war",
+         "ist"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Die Fenster ___ jeden Morgen geöffnet. (action répétée)",
+         "en": "Complete: Die Fenster ___ jeden Morgen geöffnet. (action répétée)",
+         "ar": "كمّل: Die Fenster ___ jeden Morgen geöffnet. (action répétée)"
+        },
+        "why": {
+         "fr": "Action → werden.",
+         "en": "Action → werden.",
+         "ar": "فعل ← werden."
+        },
+        "opts": [
+         "sind",
+         "werden",
+         "haben"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tf",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "« Das Zimmer ist reserviert » signifie qu’on est en train de réserver la chambre.",
+         "en": "\"Das Zimmer ist reserviert\" means someone is booking the room right now.",
+         "ar": "« Das Zimmer ist reserviert » معناها قاعدين يحجزو البيت توا."
+        },
+        "why": {
+         "fr": "C’est l’état : la chambre est réservée.",
+         "en": "It’s a state: the room is booked.",
+         "ar": "هاذي حالة: البيت محجوز."
+        },
+        "ok": false
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : La pharmacie est fermée.",
+         "en": "Translate: The pharmacy is closed.",
+         "ar": "ترجم: الفرمسية مسكّرة."
+        },
+        "why": {
+         "fr": "Die Apotheke ist geschlossen.",
+         "en": "Die Apotheke ist geschlossen.",
+         "ar": "Die Apotheke ist geschlossen."
+        },
+        "ans": [
+         "Die Apotheke ist geschlossen.",
+         "Die Apotheke hat geschlossen.",
+         "Die Apotheke ist zu."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "futur-2-et-suppositions",
+     "title": {
+      "fr": "Futur I et II : prévoir et supposer",
+      "en": "Futur I and II: predicting and assuming",
+      "ar": "Futur I و II: تتوقّع وتخمّن"
+     },
+     "summary": {
+      "fr": "Bis morgen werde ich es erledigt haben. Er wird wohl im Stau stehen.",
+      "en": "Bis morgen werde ich es erledigt haben. Er wird wohl im Stau stehen.",
+      "ar": "Bis morgen werde ich es erledigt haben. Er wird wohl im Stau stehen."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Futur I : werden + infinitif\n\n1. **Prévision / intention** : *Die Preise **werden** weiter **steigen**.*\n2. **Supposition sur le présent** (avec *wohl, wahrscheinlich, sicher*) : *Er ist nicht da. Er **wird wohl** im Stau **stehen**.* (il doit être dans les bouchons)\n\n## Futur II : werden + participe + haben/sein\n\n1. **Action terminée dans le futur** : *Bis Freitag **werde** ich den Bericht **geschrieben haben**.* (j’aurai écrit)\n   *Im Juli **werden** wir die Prüfung **bestanden haben**.*\n2. **Supposition sur le passé** : *Sie ist nicht gekommen. Sie **wird** den Termin **vergessen haben**.* (elle a dû oublier)\n   *Er **wird** schon **angekommen sein**.* (il est sûrement déjà arrivé)\n\n## Résumé\n\n| | sur le présent/futur | sur le passé |\n|---|---|---|\n| supposition | *Er **wird** krank **sein**.* | *Er **wird** krank **gewesen sein**.* |\n| = modal | *Er dürfte krank sein.* | *Er dürfte krank gewesen sein.* |\n\n## Dans une subordonnée\n\n*Ich glaube, dass er den Zug verpasst haben **wird**.* (werden à la toute fin)",
+      "en": "## Futur I: werden + infinitive\n\n1. **Prediction / intention**: *Die Preise **werden** weiter **steigen**.*\n2. **Assumption about the present** (with *wohl, wahrscheinlich, sicher*): *Er ist nicht da. Er **wird wohl** im Stau **stehen**.* (he’ll be stuck in traffic)\n\n## Futur II: werden + participle + haben/sein\n\n1. **Action completed in the future**: *Bis Freitag **werde** ich den Bericht **geschrieben haben**.* (I will have written)\n   *Im Juli **werden** wir die Prüfung **bestanden haben**.*\n2. **Assumption about the past**: *Sie ist nicht gekommen. Sie **wird** den Termin **vergessen haben**.* (she’ll have forgotten)\n   *Er **wird** schon **angekommen sein**.* (he’ll have arrived by now)\n\n## Summary\n\n| | about present/future | about the past |\n|---|---|---|\n| assumption | *Er **wird** krank **sein**.* | *Er **wird** krank **gewesen sein**.* |\n| = modal | *Er dürfte krank sein.* | *Er dürfte krank gewesen sein.* |\n\n## In a subordinate clause\n\n*Ich glaube, dass er den Zug verpasst haben **wird**.* (werden at the very end)",
+      "ar": "## Futur I: werden + مصدر\n\n1. **توقّع / نيّة**: *Die Preise **werden** weiter **steigen**.*\n2. **تخمين على الحاضر** (مع *wohl، wahrscheinlich، sicher*): *Er ist nicht da. Er **wird wohl** im Stau **stehen**.* (يظهرلي في الزحمة)\n\n## Futur II: werden + participe + haben/sein\n\n1. **حاجة باش تكمل في المستقبل**: *Bis Freitag **werde** ich den Bericht **geschrieben haben**.* (باش نكون كتبت)\n   *Im Juli **werden** wir die Prüfung **bestanden haben**.*\n2. **تخمين على الماضي**: *Sie ist nicht gekommen. Sie **wird** den Termin **vergessen haben**.* (يظهرلي نسات)\n   *Er **wird** schon **angekommen sein**.* (أكيد وصل)\n\n## الخلاصة\n\n| | على الحاضر/المستقبل | على الماضي |\n|---|---|---|\n| تخمين | *Er **wird** krank **sein**.* | *Er **wird** krank **gewesen sein**.* |\n| = فعل إمكانية | *Er dürfte krank sein.* | *Er dürfte krank gewesen sein.* |\n\n## في جملة تابعة\n\n*Ich glaube, dass er den Zug verpasst haben **wird**.* (werden في الآخر بالكل)"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le Futur II avec werden + participe + haben/sein",
+        "en": "Form the Futur II with werden + participle + haben/sein",
+        "ar": "تكوّن الـ Futur II بـ werden + participe + haben/sein"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Exprimer une supposition sur le présent ou le passé avec werden",
+        "en": "Express an assumption about the present or the past with werden",
+        "ar": "تعبّر على تخمين على الحاضر ولا الماضي بـ werden"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Bis Ende des Jahres werde ich mein B2-Zertifikat bekommen haben.",
+       "fr": "D’ici la fin de l’année, j’aurai obtenu mon certificat B2.",
+       "en": "By the end of the year I will have got my B2 certificate.",
+       "ar": "قبل آخر العام باش نكون خذيت شهادة B2."
+      },
+      {
+       "de": "Er geht nicht ans Telefon. Er wird wohl schlafen.",
+       "fr": "Il ne répond pas. Il doit dormir.",
+       "en": "He isn’t answering. He’s probably asleep.",
+       "ar": "ما يجاوبش. يظهرلي راقد."
+      },
+      {
+       "de": "Sie wird den Zug verpasst haben.",
+       "fr": "Elle a dû rater le train.",
+       "en": "She’ll have missed the train.",
+       "ar": "يظهرلي فاتها التران."
+      },
+      {
+       "de": "Die Digitalisierung wird viele Berufe verändern.",
+       "fr": "La numérisation va transformer beaucoup de métiers.",
+       "en": "Digitalisation will change many professions.",
+       "ar": "الرقمنة باش تبدّل برشا مهن."
+      },
+      {
+       "de": "In zwei Stunden werden wir in München angekommen sein.",
+       "fr": "Dans deux heures, nous serons arrivés à Munich.",
+       "en": "In two hours we will have arrived in Munich.",
+       "ar": "بعد ساعتين باش نكونو وصلنا لميونيخ."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Stau",
+       "art": "der",
+       "pl": "Staus",
+       "pos": "NOUN",
+       "fr": "embouteillage",
+       "en": "traffic jam",
+       "ar": "زحمة"
+      },
+      {
+       "de": "Digitalisierung",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "numérisation",
+       "en": "digitalisation",
+       "ar": "الرقمنة"
+      },
+      {
+       "de": "Bericht",
+       "art": "der",
+       "pl": "Berichte",
+       "pos": "NOUN",
+       "fr": "rapport",
+       "en": "report",
+       "ar": "تقرير"
+      },
+      {
+       "de": "verändern",
+       "pos": "VERB",
+       "fr": "transformer, changer",
+       "en": "to change",
+       "ar": "يبدّل"
+      },
+      {
+       "de": "wohl",
+       "pos": "ADVERB",
+       "fr": "sans doute (supposition)",
+       "en": "probably (assumption)",
+       "ar": "يظهرلي"
+      },
+      {
+       "de": "Prognose",
+       "art": "die",
+       "pl": "Prognosen",
+       "pos": "NOUN",
+       "fr": "prévision",
+       "en": "forecast",
+       "ar": "توقّع"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Bis morgen ___ ich die Aufgabe erledigt haben. (werden)",
+        "en": "Complete: Bis morgen ___ ich die Aufgabe erledigt haben. (werden)",
+        "ar": "كمّل: Bis morgen ___ ich die Aufgabe erledigt haben. (werden)"
+       },
+       "why": {
+        "fr": "Futur II : werde … erledigt haben.",
+        "en": "Futur II: werde … erledigt haben.",
+        "ar": "Futur II: werde … erledigt haben."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "werde"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Er ist noch nicht da. Er ___ wohl im Stau stehen.",
+        "en": "Complete: Er ist noch nicht da. Er ___ wohl im Stau stehen.",
+        "ar": "كمّل: Er ist noch nicht da. Er ___ wohl im Stau stehen."
+       },
+       "why": {
+        "fr": "Supposition présente : wird wohl + infinitif.",
+        "en": "Present assumption: wird wohl + infinitive.",
+        "ar": "تخمين في الحاضر: wird wohl + مصدر."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "wird",
+        "würde",
+        "wurde"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Sie wird den Termin vergessen ___.",
+        "en": "Complete: Sie wird den Termin vergessen ___.",
+        "ar": "كمّل: Sie wird den Termin vergessen ___."
+       },
+       "why": {
+        "fr": "vergessen → haben : vergessen haben.",
+        "en": "vergessen → haben: vergessen haben.",
+        "ar": "vergessen ← haben: vergessen haben."
+       },
+       "tag": "tense_perfekt",
+       "opts": [
+        "haben",
+        "sein",
+        "werden"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Bis 20 Uhr werden die Gäste angekommen ___.",
+        "en": "Complete: Bis 20 Uhr werden die Gäste angekommen ___.",
+        "ar": "كمّل: Bis 20 Uhr werden die Gäste angekommen ___."
+       },
+       "why": {
+        "fr": "ankommen → sein : angekommen sein.",
+        "en": "ankommen → sein: angekommen sein.",
+        "ar": "ankommen ← sein: angekommen sein."
+       },
+       "tag": "tense_perfekt",
+       "opts": [
+        "haben",
+        "sein",
+        "werden"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "« Er wird krank gewesen sein » est…",
+        "en": "\"Er wird krank gewesen sein\" is…",
+        "ar": "« Er wird krank gewesen sein » هي…"
+       },
+       "why": {
+        "fr": "Futur II = supposition sur le passé.",
+        "en": "Futur II = assumption about the past.",
+        "ar": "Futur II = تخمين على الماضي."
+       },
+       "opts": [
+        {
+         "fr": "une supposition sur le passé",
+         "en": "an assumption about the past",
+         "ar": "تخمين على الماضي"
+        },
+        {
+         "fr": "une prévision pour demain",
+         "en": "a forecast for tomorrow",
+         "ar": "توقّع لغدوة"
+        },
+        {
+         "fr": "un ordre",
+         "en": "an order",
+         "ar": "أمر"
+        }
+       ],
+       "ok": 0
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Im Juni ___ wir den Kurs abgeschlossen haben. (werden)",
+         "en": "Complete: Im Juni ___ wir den Kurs abgeschlossen haben. (werden)",
+         "ar": "كمّل: Im Juni ___ wir den Kurs abgeschlossen haben. (werden)"
+        },
+        "why": {
+         "fr": "wir werden … abgeschlossen haben.",
+         "en": "wir werden … abgeschlossen haben.",
+         "ar": "wir werden … abgeschlossen haben."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "werden"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich glaube, dass sie schon gegangen sein ___.",
+         "en": "Complete: Ich glaube, dass sie schon gegangen sein ___.",
+         "ar": "كمّل: Ich glaube, dass sie schon gegangen sein ___."
+        },
+        "why": {
+         "fr": "Subordonnée : werden à la toute fin.",
+         "en": "Subordinate clause: werden at the very end.",
+         "ar": "جملة تابعة: werden في الآخر بالكل."
+        },
+        "tag": "verb_position_subordinate",
+        "opts": [
+         "wird",
+         "werden",
+         "würde"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Une autre façon de dire « Er dürfte schlafen » :",
+         "en": "Another way of saying \"Er dürfte schlafen\":",
+         "ar": "طريقة أخرى باش تقول « Er dürfte schlafen »:"
+        },
+        "why": {
+         "fr": "werden + wohl = supposition.",
+         "en": "werden + wohl = assumption.",
+         "ar": "werden + wohl = تخمين."
+        },
+        "opts": [
+         "Er wird wohl schlafen.",
+         "Er hat geschlafen.",
+         "Er soll schlafen!"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : D’ici vendredi, j’aurai fini le rapport.",
+         "en": "Translate: By Friday I will have finished the report.",
+         "ar": "ترجم: قبل الجمعة باش نكون كمّلت التقرير."
+        },
+        "why": {
+         "fr": "Bis Freitag werde ich den Bericht beendet haben.",
+         "en": "Bis Freitag werde ich den Bericht beendet haben.",
+         "ar": "Bis Freitag werde ich den Bericht beendet haben."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         "Bis Freitag werde ich den Bericht beendet haben.",
+         "Bis Freitag werde ich den Bericht fertig geschrieben haben.",
+         "Bis Freitag werde ich den Bericht abgeschlossen haben.",
+         "Bis Freitag werde ich den Bericht geschrieben haben."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

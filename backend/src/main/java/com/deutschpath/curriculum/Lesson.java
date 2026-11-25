@@ -46,6 +46,20 @@ public class Lesson extends AuditedEntity {
   @Column(columnDefinition = "text")
   private String explanation;
 
+  @Column(nullable = false, length = 16)
+  private String kind = "LESSON";
+
+  @Column(name = "content_source", length = 40)
+  private String contentSource;
+
+  @Column(name = "content_checksum", length = 64)
+  private String contentChecksum;
+
+  /** {"en": {"field": "…"}, "ar": {…}}; French source text stays in the regular columns. */
+  @org.hibernate.annotations.JdbcTypeCode(org.hibernate.type.SqlTypes.JSON)
+  @Column(nullable = false, columnDefinition = "jsonb")
+  private java.util.Map<String, java.util.Map<String, String>> translations = new java.util.HashMap<>();
+
   @Column(name = "estimated_minutes", nullable = false)
   private Short estimatedMinutes;
 
@@ -123,5 +137,37 @@ public class Lesson extends AuditedEntity {
         && module.getStatus() == ContentStatus.PUBLISHED
         && module.getLevel().getStatus() == ContentStatus.PUBLISHED
         && module.getLevel().getCourse().getStatus() == ContentStatus.PUBLISHED;
+  }
+
+  public java.util.Map<String, java.util.Map<String, String>> getTranslations() {
+    return translations;
+  }
+
+  public void setTranslations(java.util.Map<String, java.util.Map<String, String>> translations) {
+    this.translations = translations == null ? new java.util.HashMap<>() : translations;
+  }
+
+  public String getKind() {
+    return kind;
+  }
+
+  public void setKind(String kind) {
+    this.kind = kind;
+  }
+
+  public String getContentSource() {
+    return contentSource;
+  }
+
+  public void setContentSource(String contentSource) {
+    this.contentSource = contentSource;
+  }
+
+  public String getContentChecksum() {
+    return contentChecksum;
+  }
+
+  public void setContentChecksum(String contentChecksum) {
+    this.contentChecksum = contentChecksum;
   }
 }

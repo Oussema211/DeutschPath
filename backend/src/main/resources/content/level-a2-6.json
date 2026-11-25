@@ -1,0 +1,1734 @@
+{
+ "cefr": "A2",
+ "position": 3,
+ "title": {
+  "fr": "A2 · Se débrouiller au quotidien",
+  "en": "A2 · Getting by in everyday life",
+  "ar": "A2 · تتصرّف في الحياة اليومية"
+ },
+ "description": {
+  "fr": "Raconter au passé, relier ses idées (weil, dass, wenn), décrire avec des adjectifs, comparer, parler de ses projets et être poli. Niveau souvent demandé pour une formation (Ausbildung) ou un premier emploi.",
+  "en": "Tell stories in the past, link ideas (weil, dass, wenn), describe with adjectives, compare, talk about plans and be polite. A level often required for vocational training (Ausbildung) or a first job.",
+  "ar": "تحكي على اللي فات، تربط أفكارك (weil، dass، wenn)، توصف بالصفات، تقارن، تحكي على مشاريعك وتكون مؤدّب. مستوى ياسر مرّات يطلبوه للـ Ausbildung ولا لأوّل خدمة."
+ },
+ "modules": [
+  {
+   "slug": "avenir-et-demarches",
+   "title": {
+    "fr": "Avenir, politesse et démarches",
+    "en": "Future, politeness and formalities",
+    "ar": "المستقبل، الأدب والإجراءات"
+   },
+   "description": {
+    "fr": "Parler de ses projets, demander poliment et se débrouiller à l’administration.",
+    "en": "Talk about plans, ask politely and manage at public offices.",
+    "ar": "تحكي على مشاريعك، تطلب بأدب وتتصرّف في الإدارة."
+   },
+   "lessons": [
+    {
+     "slug": "futur-et-projets",
+     "title": {
+      "fr": "Parler de ses projets : werden et le présent",
+      "en": "Talking about plans: werden and the present",
+      "ar": "تحكي على مشاريعك: werden والحاضر"
+     },
+     "summary": {
+      "fr": "Ich werde in Deutschland arbeiten. Nächstes Jahr mache ich eine Ausbildung.",
+      "en": "Ich werde in Deutschland arbeiten. Nächstes Jahr mache ich eine Ausbildung.",
+      "ar": "Ich werde in Deutschland arbeiten. Nächstes Jahr mache ich eine Ausbildung."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Le futur le plus courant : présent + indication de temps\n\n*Morgen **fahre** ich nach Tunis.* · *Nächste Woche **beginnt** der Kurs.*\nTrès naturel en allemand : pas besoin d’un temps spécial.\n\n## Le Futur I : werden + infinitif\n\nPour les **projets**, **promesses** et **prévisions** :\n\n| | werden |\n|---|---|\n| ich | **werde** |\n| du | **wirst** |\n| er/sie/es | **wird** |\n| wir | werden |\n| ihr | werdet |\n| sie/Sie | werden |\n\n*Ich **werde** nächstes Jahr in Deutschland **arbeiten**.* (infinitif à la fin)\n*Es **wird** morgen **regnen**.* · *Ich **werde** dich **anrufen**, versprochen!*\n\n## werden = devenir\n\nSeul, *werden* veut dire **devenir** : *Ich möchte Krankenpfleger **werden**.* · *Es **wird** dunkel.*\n\n## Expressions pour l’avenir\n\n**bald** (bientôt), **später** (plus tard), **nächstes Jahr**, **in zwei Jahren** (dans deux ans), **nach dem Kurs** (après le cours), **irgendwann** (un jour).\n\n## Parler de ses projets\n\n*Ich habe vor, eine Ausbildung zu machen.* (j’ai l’intention de…) · *Mein Ziel ist es, B2 zu erreichen.* · *Ich plane, im Herbst umzuziehen.*",
+      "en": "## The most common future: present + time expression\n\n*Morgen **fahre** ich nach Tunis.* · *Nächste Woche **beginnt** der Kurs.*\nVery natural in German: no special tense needed.\n\n## Futur I: werden + infinitive\n\nFor **plans**, **promises** and **predictions**:\n\n| | werden |\n|---|---|\n| ich | **werde** |\n| du | **wirst** |\n| er/sie/es | **wird** |\n| wir | werden |\n| ihr | werdet |\n| sie/Sie | werden |\n\n*Ich **werde** nächstes Jahr in Deutschland **arbeiten**.* (infinitive at the end)\n*Es **wird** morgen **regnen**.* · *Ich **werde** dich **anrufen**, versprochen!*\n\n## werden = to become\n\nOn its own, *werden* means **to become**: *Ich möchte Krankenpfleger **werden**.* · *Es **wird** dunkel.*\n\n## Future expressions\n\n**bald** (soon), **später** (later), **nächstes Jahr**, **in zwei Jahren** (in two years), **nach dem Kurs** (after the course), **irgendwann** (some day).\n\n## Talking about plans\n\n*Ich habe vor, eine Ausbildung zu machen.* (I intend to…) · *Mein Ziel ist es, B2 zu erreichen.* · *Ich plane, im Herbst umzuziehen.*",
+      "ar": "## المستقبل اللي يتستعمل أكثر: حاضر + وقت\n\n*Morgen **fahre** ich nach Tunis.* · *Nächste Woche **beginnt** der Kurs.*\nطبيعي برشا بالألماني: ما يلزمكش زمن خاص.\n\n## الـ Futur I: werden + مصدر\n\nللـ **مشاريع**، **الوعود** و**التوقّعات**:\n\n| | werden |\n|---|---|\n| ich | **werde** |\n| du | **wirst** |\n| er/sie/es | **wird** |\n| wir | werden |\n| ihr | werdet |\n| sie/Sie | werden |\n\n*Ich **werde** nächstes Jahr in Deutschland **arbeiten**.* (المصدر في الآخر)\n*Es **wird** morgen **regnen**.* · *Ich **werde** dich **anrufen**, versprochen!*\n\n## werden = يولّي\n\nوحدها، *werden* معناها **يولّي**: *Ich möchte Krankenpfleger **werden**.* · *Es **wird** dunkel.*\n\n## عبارات للمستقبل\n\n**bald** (قريب)، **später** (بعد)، **nächstes Jahr**، **in zwei Jahren** (بعد عامين)، **nach dem Kurs** (بعد الكور)، **irgendwann** (نهار من النهارات).\n\n## تحكي على مشاريعك\n\n*Ich habe vor, eine Ausbildung zu machen.* (ناوي…) · *Mein Ziel ist es, B2 zu erreichen.* · *Ich plane, im Herbst umzuziehen.*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Conjuguer werden et former le Futur I",
+        "en": "Conjugate werden and form the Futur I",
+        "ar": "تصرّف werden وتكوّن الـ Futur I"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Parler de ses projets d’avenir",
+        "en": "Talk about future plans",
+        "ar": "تحكي على مشاريعك في المستقبل"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich werde nächstes Jahr eine Ausbildung machen.",
+       "fr": "L’année prochaine, je ferai une formation.",
+       "en": "Next year I will do vocational training.",
+       "ar": "العام الجاي باش نعمل Ausbildung."
+      },
+      {
+       "de": "Morgen fahre ich zu meinen Eltern.",
+       "fr": "Demain, je vais chez mes parents.",
+       "en": "Tomorrow I’m going to my parents’.",
+       "ar": "غدوة ماشي لوالديّا."
+      },
+      {
+       "de": "Es wird heute Abend regnen.",
+       "fr": "Il va pleuvoir ce soir.",
+       "en": "It will rain this evening.",
+       "ar": "باش تصبّ الليلة."
+      },
+      {
+       "de": "Sie möchte Ärztin werden.",
+       "fr": "Elle veut devenir médecin.",
+       "en": "She wants to become a doctor.",
+       "ar": "تحب تولّي طبيبة."
+      },
+      {
+       "de": "Ich habe vor, in Stuttgart zu wohnen.",
+       "fr": "J’ai l’intention d’habiter à Stuttgart.",
+       "en": "I intend to live in Stuttgart.",
+       "ar": "ناوي نسكن في شتوتغارت."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "werden",
+       "pos": "VERB",
+       "fr": "devenir / (futur)",
+       "en": "to become / (future)",
+       "ar": "يولّي / (مستقبل)"
+      },
+      {
+       "de": "bald",
+       "pos": "ADVERB",
+       "fr": "bientôt",
+       "en": "soon",
+       "ar": "قريب"
+      },
+      {
+       "de": "nächstes Jahr",
+       "pos": "PHRASE",
+       "fr": "l’année prochaine",
+       "en": "next year",
+       "ar": "العام الجاي"
+      },
+      {
+       "de": "vorhaben",
+       "pos": "VERB",
+       "fr": "avoir l’intention",
+       "en": "to plan, intend",
+       "ar": "ناوي"
+      },
+      {
+       "de": "Ziel",
+       "art": "das",
+       "pl": "Ziele",
+       "pos": "NOUN",
+       "fr": "but, objectif",
+       "en": "goal",
+       "ar": "هدف"
+      },
+      {
+       "de": "Ausbildung",
+       "art": "die",
+       "pl": "Ausbildungen",
+       "pos": "NOUN",
+       "fr": "formation professionnelle",
+       "en": "vocational training",
+       "ar": "تكوين مهني"
+      },
+      {
+       "de": "umziehen",
+       "pos": "VERB",
+       "fr": "déménager",
+       "en": "to move (house)",
+       "ar": "يبدّل الدار"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich ___ dich morgen anrufen. (werden)",
+        "en": "Complete: Ich ___ dich morgen anrufen. (werden)",
+        "ar": "كمّل: Ich ___ dich morgen anrufen. (werden)"
+       },
+       "why": {
+        "fr": "ich → werde.",
+        "en": "ich → werde.",
+        "ar": "ich ← werde."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "werde"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Du ___ bestimmt eine gute Krankenschwester.",
+        "en": "Complete: Du ___ bestimmt eine gute Krankenschwester.",
+        "ar": "كمّل: Du ___ bestimmt eine gute Krankenschwester."
+       },
+       "why": {
+        "fr": "du → wirst.",
+        "en": "du → wirst.",
+        "ar": "du ← wirst."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "wirst",
+        "wird",
+        "werdest"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "werden en 2e position, infinitif à la fin.",
+        "en": "werden in 2nd position, infinitive at the end.",
+        "ar": "werden في البلاصة الثانية، المصدر في الآخر."
+       },
+       "tag": "word_order",
+       "words": [
+        "Wir",
+        "werden",
+        "nächstes",
+        "Jahr",
+        "nach",
+        "Deutschland",
+        "fliegen"
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "« Ich möchte Ingenieur werden » veut dire…",
+        "en": "\"Ich möchte Ingenieur werden\" means…",
+        "ar": "« Ich möchte Ingenieur werden » معناها…"
+       },
+       "why": {
+        "fr": "werden seul = devenir.",
+        "en": "werden alone = to become.",
+        "ar": "werden وحدها = يولّي."
+       },
+       "opts": [
+        {
+         "fr": "Je veux devenir ingénieur.",
+         "en": "I want to become an engineer.",
+         "ar": "نحب نولّي مهندس."
+        },
+        {
+         "fr": "Je serai ingénieur demain.",
+         "en": "I will be an engineer tomorrow.",
+         "ar": "باش نكون مهندس غدوة."
+        },
+        {
+         "fr": "J’étais ingénieur.",
+         "en": "I was an engineer.",
+         "ar": "كنت مهندس."
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Es ___ morgen sonnig. (werden)",
+        "en": "Complete: Es ___ morgen sonnig. (werden)",
+        "ar": "كمّل: Es ___ morgen sonnig. (werden)"
+       },
+       "why": {
+        "fr": "es → wird.",
+        "en": "es → wird.",
+        "ar": "es ← wird."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "wird"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Was ___ ihr nach dem Kurs machen? (werden)",
+         "en": "Complete: Was ___ ihr nach dem Kurs machen? (werden)",
+         "ar": "كمّل: Was ___ ihr nach dem Kurs machen? (werden)"
+        },
+        "why": {
+         "fr": "ihr → werdet.",
+         "en": "ihr → werdet.",
+         "ar": "ihr ← werdet."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "werdet"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Quelle phrase parle de l’avenir sans werden ?",
+         "en": "Which sentence talks about the future without werden?",
+         "ar": "أنهي جملة تحكي على المستقبل من غير werden؟"
+        },
+        "why": {
+         "fr": "Présent + nächste Woche = futur.",
+         "en": "Present + nächste Woche = future.",
+         "ar": "حاضر + nächste Woche = مستقبل."
+        },
+        "opts": [
+         "Nächste Woche beginne ich einen neuen Job.",
+         "Letzte Woche habe ich einen Job gefunden.",
+         "Ich hatte einen Job."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich habe ___, im Sommer umzuziehen.",
+         "en": "Complete: Ich habe ___, im Sommer umzuziehen.",
+         "ar": "كمّل: Ich habe ___, im Sommer umzuziehen."
+        },
+        "why": {
+         "fr": "vorhaben = avoir l’intention : ich habe vor, … zu …",
+         "en": "vorhaben = to intend: ich habe vor, … zu …",
+         "ar": "vorhaben = ناوي: ich habe vor, … zu …"
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "vor",
+         "Ziel",
+         "bald"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Écris 3 phrases sur tes projets pour les deux prochaines années (avec werden et une expression de temps).",
+         "en": "Write 3 sentences about your plans for the next two years (with werden and a time expression).",
+         "ar": "اكتب 3 جمل على مشاريعك للعامين الجايين (بـ werden وعبارة وقت)."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Nächstes Jahr werde ich mein B1-Zertifikat machen. Danach werde ich eine Ausbildung als Pflegefachmann beginnen. In zwei Jahren möchte ich in Deutschland arbeiten.",
+         "en": "Example of a good answer: Nächstes Jahr werde ich mein B1-Zertifikat machen. Danach werde ich eine Ausbildung als Pflegefachmann beginnen. In zwei Jahren möchte ich in Deutschland arbeiten.",
+         "ar": "مثال على جواب باهي: Nächstes Jahr werde ich mein B1-Zertifikat machen. Danach werde ich eine Ausbildung als Pflegefachmann beginnen. In zwei Jahren möchte ich in Deutschland arbeiten."
+        },
+        "pts": 3,
+        "sample": "Nächstes Jahr werde ich mein B1-Zertifikat machen. Danach werde ich eine Ausbildung als Pflegefachmann beginnen. In zwei Jahren möchte ich in Deutschland arbeiten.",
+        "rubric": "A2 lesson check, writing. Full credit for 3 sentences about future plans with at least one correct werden + infinitive (infinitive at the end) and time expressions. Partial credit if werden is used but word order is wrong. Ignore spelling."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "politesse-konjunktiv",
+     "title": {
+      "fr": "Être poli : würde, könnte, hätte gern",
+      "en": "Being polite: würde, könnte, hätte gern",
+      "ar": "تكون مؤدّب: würde، könnte، hätte gern"
+     },
+     "summary": {
+      "fr": "Le Konjunktiv II de politesse au quotidien.",
+      "en": "The polite Konjunktiv II in everyday life.",
+      "ar": "الـ Konjunktiv II متاع الأدب في الحياة اليومية."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Pourquoi ?\n\n*Gib mir das Salz!* est très direct. Avec le **Konjunktiv II**, on adoucit : c’est le conditionnel français (je voudrais, pourriez-vous…).\n\n## Les formes à connaître\n\n| | haben | sein | können | werden |\n|---|---|---|---|---|\n| ich | **hätte** | **wäre** | **könnte** | **würde** |\n| du | hättest | wärst | könntest | würdest |\n| er/sie/es | **hätte** | **wäre** | **könnte** | **würde** |\n| wir | hätten | wären | könnten | würden |\n| Sie | hätten | wären | könnten | würden |\n\n## Demander poliment\n\n| direct | poli |\n|---|---|\n| Ich will einen Kaffee. | Ich **hätte gern** einen Kaffee. / Ich **möchte** einen Kaffee. |\n| Helfen Sie mir! | **Könnten** Sie mir bitte helfen? |\n| Machen Sie das Fenster zu! | **Würden** Sie bitte das Fenster zumachen? |\n| Ist es möglich…? | **Wäre** es möglich, den Termin zu verschieben? |\n\n## würde + infinitif : le conditionnel\n\n*Ich **würde** gern in Hamburg **wohnen**.* (j’aimerais habiter…) · *Was **würdest** du **machen**?*\n\n## Donner un conseil\n\n*An deiner Stelle **würde** ich mehr **üben**.* · *Du **solltest** zum Arzt gehen.* (tu devrais)",
+      "en": "## Why?\n\n*Gib mir das Salz!* is very direct. The **Konjunktiv II** softens it: it’s like English “would / could”.\n\n## The forms to know\n\n| | haben | sein | können | werden |\n|---|---|---|---|---|\n| ich | **hätte** | **wäre** | **könnte** | **würde** |\n| du | hättest | wärst | könntest | würdest |\n| er/sie/es | **hätte** | **wäre** | **könnte** | **würde** |\n| wir | hätten | wären | könnten | würden |\n| Sie | hätten | wären | könnten | würden |\n\n## Asking politely\n\n| direct | polite |\n|---|---|\n| Ich will einen Kaffee. | Ich **hätte gern** einen Kaffee. / Ich **möchte** einen Kaffee. |\n| Helfen Sie mir! | **Könnten** Sie mir bitte helfen? |\n| Machen Sie das Fenster zu! | **Würden** Sie bitte das Fenster zumachen? |\n| Ist es möglich…? | **Wäre** es möglich, den Termin zu verschieben? |\n\n## würde + infinitive: the conditional\n\n*Ich **würde** gern in Hamburg **wohnen**.* (I’d like to live…) · *Was **würdest** du **machen**?*\n\n## Giving advice\n\n*An deiner Stelle **würde** ich mehr **üben**.* · *Du **solltest** zum Arzt gehen.* (you should)",
+      "ar": "## علاش؟\n\n*Gib mir das Salz!* مباشرة برشا. بالـ **Konjunktiv II** نليّنو الكلام: كيف « لو سمحت / تنجّم… ».\n\n## الأشكال اللي لازم تعرفها\n\n| | haben | sein | können | werden |\n|---|---|---|---|---|\n| ich | **hätte** | **wäre** | **könnte** | **würde** |\n| du | hättest | wärst | könntest | würdest |\n| er/sie/es | **hätte** | **wäre** | **könnte** | **würde** |\n| wir | hätten | wären | könnten | würden |\n| Sie | hätten | wären | könnten | würden |\n\n## تطلب بأدب\n\n| مباشر | مؤدّب |\n|---|---|\n| Ich will einen Kaffee. | Ich **hätte gern** einen Kaffee. / Ich **möchte** einen Kaffee. |\n| Helfen Sie mir! | **Könnten** Sie mir bitte helfen? |\n| Machen Sie das Fenster zu! | **Würden** Sie bitte das Fenster zumachen? |\n| Ist es möglich…? | **Wäre** es möglich, den Termin zu verschieben? |\n\n## würde + مصدر: الشرطي\n\n*Ich **würde** gern in Hamburg **wohnen**.* (نحب نسكن…) · *Was **würdest** du **machen**?*\n\n## تعطي نصيحة\n\n*An deiner Stelle **würde** ich mehr **üben**.* · *Du **solltest** zum Arzt gehen.* (لازمك / خير لك)"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former hätte, wäre, könnte, würde",
+        "en": "Form hätte, wäre, könnte, würde",
+        "ar": "تكوّن hätte، wäre، könnte، würde"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Formuler une demande polie",
+        "en": "Make a polite request",
+        "ar": "تطلب طلب مؤدّب"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Donner un conseil avec würde ou sollte",
+        "en": "Give advice with würde or sollte",
+        "ar": "تعطي نصيحة بـ würde ولا sollte"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich hätte gern ein Glas Wasser.",
+       "fr": "Je voudrais un verre d’eau.",
+       "en": "I’d like a glass of water.",
+       "ar": "نحب كاس ماء."
+      },
+      {
+       "de": "Könnten Sie das bitte wiederholen?",
+       "fr": "Pourriez-vous répéter, s’il vous plaît ?",
+       "en": "Could you repeat that, please?",
+       "ar": "تنجّم تعاود يعيشك؟"
+      },
+      {
+       "de": "Würden Sie mir bitte das Formular geben?",
+       "fr": "Pourriez-vous me donner le formulaire ?",
+       "en": "Would you give me the form, please?",
+       "ar": "تنجّم تعطيني الفورميلار يعيشك؟"
+      },
+      {
+       "de": "Wäre es möglich, früher zu kommen?",
+       "fr": "Serait-il possible de venir plus tôt ?",
+       "en": "Would it be possible to come earlier?",
+       "ar": "ممكن نجي قبل؟"
+      },
+      {
+       "de": "An deiner Stelle würde ich mehr schlafen.",
+       "fr": "À ta place, je dormirais plus.",
+       "en": "If I were you, I’d sleep more.",
+       "ar": "لو كنت في بلاصتك، نرقد أكثر."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "hätte gern",
+       "pos": "PHRASE",
+       "fr": "je voudrais (avoir)",
+       "en": "I’d like (to have)",
+       "ar": "نحب (يكون عندي)"
+      },
+      {
+       "de": "könnten",
+       "pos": "VERB",
+       "fr": "pourriez",
+       "en": "could",
+       "ar": "تنجّم"
+      },
+      {
+       "de": "würden",
+       "pos": "VERB",
+       "fr": "(conditionnel) -riez",
+       "en": "would",
+       "ar": "(الشرطي)"
+      },
+      {
+       "de": "möglich",
+       "pos": "ADJECTIVE",
+       "fr": "possible",
+       "en": "possible",
+       "ar": "ممكن"
+      },
+      {
+       "de": "wiederholen",
+       "pos": "VERB",
+       "fr": "répéter",
+       "en": "to repeat",
+       "ar": "يعاود"
+      },
+      {
+       "de": "sollten",
+       "pos": "VERB",
+       "fr": "devriez",
+       "en": "should",
+       "ar": "خير لك"
+      },
+      {
+       "de": "Stelle",
+       "art": "die",
+       "pl": "Stellen",
+       "pos": "NOUN",
+       "fr": "place, poste",
+       "en": "place, position",
+       "ar": "بلاصة، خدمة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "La forme la plus polie au café :",
+        "en": "The most polite way at the café:",
+        "ar": "أكثر طريقة مؤدّبة في القهوة:"
+       },
+       "why": {
+        "fr": "Ich hätte gern… = je voudrais…",
+        "en": "Ich hätte gern… = I’d like…",
+        "ar": "Ich hätte gern… = نحب…"
+       },
+       "tag": "register",
+       "opts": [
+        "Ich will einen Tee.",
+        "Ich hätte gern einen Tee.",
+        "Gib mir einen Tee!"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : ___ Sie mir bitte helfen? (können, poli)",
+        "en": "Complete: ___ Sie mir bitte helfen? (können, poli)",
+        "ar": "كمّل: ___ Sie mir bitte helfen? (können, poli)"
+       },
+       "why": {
+        "fr": "Konjunktiv II : könnten.",
+        "en": "Konjunktiv II: könnten.",
+        "ar": "Konjunktiv II: könnten."
+       },
+       "tag": "modal_verb",
+       "ans": [
+        [
+         "Könnten"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich ___ gern in Berlin wohnen. (werden → conditionnel)",
+        "en": "Complete: Ich ___ gern in Berlin wohnen. (werden → conditionnel)",
+        "ar": "كمّل: Ich ___ gern in Berlin wohnen. (werden → conditionnel)"
+       },
+       "why": {
+        "fr": "würde + infinitif.",
+        "en": "würde + infinitive.",
+        "ar": "würde + مصدر."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "würde"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : ___ es möglich, morgen zu kommen?",
+        "en": "Complete: ___ es möglich, morgen zu kommen?",
+        "ar": "كمّل: ___ es möglich, morgen zu kommen?"
+       },
+       "why": {
+        "fr": "sein → wäre : Wäre es möglich…?",
+        "en": "sein → wäre: Wäre es möglich…?",
+        "ar": "sein ← wäre: Wäre es möglich…؟"
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "Wäre",
+        "Würde",
+        "Hätte"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Du ___ mehr Wasser trinken. (sollen → conseil)",
+        "en": "Complete: Du ___ mehr Wasser trinken. (sollen → conseil)",
+        "ar": "كمّل: Du ___ mehr Wasser trinken. (sollen → conseil)"
+       },
+       "why": {
+        "fr": "du → solltest = tu devrais.",
+        "en": "du → solltest = you should.",
+        "ar": "du ← solltest = خير لك."
+       },
+       "tag": "modal_verb",
+       "ans": [
+        [
+         "solltest"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : An deiner Stelle ___ ich zum Arzt gehen. (werden → conditionnel)",
+         "en": "Complete: An deiner Stelle ___ ich zum Arzt gehen. (werden → conditionnel)",
+         "ar": "كمّل: An deiner Stelle ___ ich zum Arzt gehen. (werden → conditionnel)"
+        },
+        "why": {
+         "fr": "ich würde + infinitif.",
+         "en": "ich würde + infinitive.",
+         "ar": "ich würde + مصدر."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "würde"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : ___ Sie das bitte noch einmal erklären?",
+         "en": "Complete: ___ Sie das bitte noch einmal erklären?",
+         "ar": "كمّل: ___ Sie das bitte noch einmal erklären?"
+        },
+        "why": {
+         "fr": "Demande polie : Könnten Sie…?",
+         "en": "Polite request: Könnten Sie…?",
+         "ar": "طلب مؤدّب: Könnten Sie…؟"
+        },
+        "tag": "modal_verb",
+        "opts": [
+         "Könnten",
+         "Konnten",
+         "Können du"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : Je voudrais un rendez-vous.",
+         "en": "Translate: I’d like an appointment.",
+         "ar": "ترجم: نحب موعد."
+        },
+        "why": {
+         "fr": "Ich hätte gern einen Termin. / Ich möchte einen Termin.",
+         "en": "Ich hätte gern einen Termin. / Ich möchte einen Termin.",
+         "ar": "Ich hätte gern einen Termin. / Ich möchte einen Termin."
+        },
+        "ans": [
+         "Ich hätte gern einen Termin.",
+         "Ich möchte einen Termin.",
+         "Ich hätte gerne einen Termin."
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "« Würden Sie bitte leiser sprechen? » est…",
+         "en": "\"Würden Sie bitte leiser sprechen?\" is…",
+         "ar": "« Würden Sie bitte leiser sprechen? » هي…"
+        },
+        "why": {
+         "fr": "Würden Sie bitte… = demande polie.",
+         "en": "Würden Sie bitte… = polite request.",
+         "ar": "Würden Sie bitte… = طلب مؤدّب."
+        },
+        "tag": "register",
+        "opts": [
+         {
+          "fr": "une demande polie",
+          "en": "a polite request",
+          "ar": "طلب مؤدّب"
+         },
+         {
+          "fr": "un ordre impoli",
+          "en": "a rude order",
+          "ar": "أمر قليل أدب"
+         },
+         {
+          "fr": "une question sur le passé",
+          "en": "a question about the past",
+          "ar": "سؤال على الماضي"
+         }
+        ],
+        "ok": 0
+       }
+      ]
+     }
+    },
+    {
+     "slug": "administration-et-formulaires",
+     "title": {
+      "fr": "À l’administration : formulaires et rendez-vous",
+      "en": "At public offices: forms and appointments",
+      "ar": "في الإدارة: الفورميلارات والمواعيد"
+     },
+     "summary": {
+      "fr": "Anmeldung, Formular ausfüllen, Unterlagen mitbringen.",
+      "en": "Anmeldung, filling in forms, bringing documents.",
+      "ar": "Anmeldung، تعمّر فورميلار، تجيب الأوراق."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Les démarches en arrivant en Allemagne\n\n- **die Anmeldung** (déclaration de domicile) au **Bürgeramt**, dans les 2 semaines après l’emménagement.\n- **die Ausländerbehörde** : titre de séjour (Aufenthaltstitel).\n- **die Krankenversicherung** (assurance maladie) et **das Bankkonto**.\n\n## Prendre rendez-vous\n\n*Ich möchte einen **Termin** für die Anmeldung **vereinbaren**.*\n*Welche **Unterlagen** muss ich **mitbringen**?* — *Ihren Reisepass und die **Wohnungsgeberbestätigung**.*\n\n## Remplir un formulaire (ein Formular ausfüllen)\n\n| champ | sens |\n|---|---|\n| **Vorname / Nachname** | prénom / nom |\n| **Geburtsdatum / Geburtsort** | date / lieu de naissance |\n| **Staatsangehörigkeit** | nationalité |\n| **Familienstand** (ledig, verheiratet) | situation familiale |\n| **Anschrift / Adresse** | adresse |\n| **Unterschrift** | signature |\n\n## Phrases de survie\n\n*Entschuldigung, ich habe das nicht verstanden. Könnten Sie langsamer sprechen?*\n*Wo muss ich **unterschreiben**?* · *Wie lange dauert das?* · *Brauche ich eine **Kopie**?*",
+      "en": "## Formalities when arriving in Germany\n\n- **die Anmeldung** (registering your address) at the **Bürgeramt**, within 2 weeks of moving in.\n- **die Ausländerbehörde**: residence permit (Aufenthaltstitel).\n- **die Krankenversicherung** (health insurance) and **das Bankkonto**.\n\n## Making an appointment\n\n*Ich möchte einen **Termin** für die Anmeldung **vereinbaren**.*\n*Welche **Unterlagen** muss ich **mitbringen**?* — *Ihren Reisepass und die **Wohnungsgeberbestätigung**.*\n\n## Filling in a form (ein Formular ausfüllen)\n\n| field | meaning |\n|---|---|\n| **Vorname / Nachname** | first name / surname |\n| **Geburtsdatum / Geburtsort** | date / place of birth |\n| **Staatsangehörigkeit** | nationality |\n| **Familienstand** (ledig, verheiratet) | marital status |\n| **Anschrift / Adresse** | address |\n| **Unterschrift** | signature |\n\n## Survival phrases\n\n*Entschuldigung, ich habe das nicht verstanden. Könnten Sie langsamer sprechen?*\n*Wo muss ich **unterschreiben**?* · *Wie lange dauert das?* · *Brauche ich eine **Kopie**?*",
+      "ar": "## الإجراءات كي توصل لألمانيا\n\n- **die Anmeldung** (تصريح بالسكنى) في الـ **Bürgeramt**، في ظرف جمعتين من نهار ما سكنت.\n- **die Ausländerbehörde**: بطاقة الإقامة (Aufenthaltstitel).\n- **die Krankenversicherung** (التأمين على المرض) و**das Bankkonto**.\n\n## تاخذ موعد\n\n*Ich möchte einen **Termin** für die Anmeldung **vereinbaren**.*\n*Welche **Unterlagen** muss ich **mitbringen**?* — *Ihren Reisepass und die **Wohnungsgeberbestätigung**.*\n\n## تعمّر فورميلار (ein Formular ausfüllen)\n\n| الخانة | المعنى |\n|---|---|\n| **Vorname / Nachname** | الاسم / اللقب |\n| **Geburtsdatum / Geburtsort** | تاريخ / بلاصة الولادة |\n| **Staatsangehörigkeit** | الجنسية |\n| **Familienstand** (ledig، verheiratet) | الحالة المدنية |\n| **Anschrift / Adresse** | العنوان |\n| **Unterschrift** | الإمضاء |\n\n## جمل باش تتصرّف\n\n*Entschuldigung, ich habe das nicht verstanden. Könnten Sie langsamer sprechen?*\n*Wo muss ich **unterschreiben**?* · *Wie lange dauert das?* · *Brauche ich eine **Kopie**?*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre les champs d’un formulaire",
+        "en": "Understand the fields of a form",
+        "ar": "تفهم خانات فورميلار"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Prendre rendez-vous et demander les documents nécessaires",
+        "en": "Make an appointment and ask which documents are needed",
+        "ar": "تاخذ موعد وتسأل على الأوراق اللازمة"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre une courte lettre administrative",
+        "en": "Understand a short official letter",
+        "ar": "تفهم جواب إداري قصير"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich möchte einen Termin für die Anmeldung vereinbaren.",
+       "fr": "Je voudrais prendre rendez-vous pour la déclaration de domicile.",
+       "en": "I’d like to make an appointment to register my address.",
+       "ar": "نحب ناخذ موعد للـ Anmeldung."
+      },
+      {
+       "de": "Welche Unterlagen muss ich mitbringen?",
+       "fr": "Quels documents dois-je apporter ?",
+       "en": "Which documents do I need to bring?",
+       "ar": "شنوّة الأوراق اللي لازم نجيبهم؟"
+      },
+      {
+       "de": "Bitte füllen Sie dieses Formular aus.",
+       "fr": "Veuillez remplir ce formulaire.",
+       "en": "Please fill in this form.",
+       "ar": "عمّر الفورميلار هذا يعيشك."
+      },
+      {
+       "de": "Unterschreiben Sie bitte hier unten.",
+       "fr": "Signez ici en bas, s’il vous plaît.",
+       "en": "Please sign down here.",
+       "ar": "امضي هوني لوطة يعيشك."
+      },
+      {
+       "de": "Ich bin ledig und habe die tunesische Staatsangehörigkeit.",
+       "fr": "Je suis célibataire et j’ai la nationalité tunisienne.",
+       "en": "I’m single and have Tunisian nationality.",
+       "ar": "أنا عازب وعندي الجنسية التونسية."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Termin",
+       "art": "der",
+       "pl": "Termine",
+       "pos": "NOUN",
+       "fr": "rendez-vous",
+       "en": "appointment",
+       "ar": "موعد"
+      },
+      {
+       "de": "Formular",
+       "art": "das",
+       "pl": "Formulare",
+       "pos": "NOUN",
+       "fr": "formulaire",
+       "en": "form",
+       "ar": "فورميلار"
+      },
+      {
+       "de": "ausfüllen",
+       "pos": "VERB",
+       "fr": "remplir",
+       "en": "to fill in",
+       "ar": "يعمّر"
+      },
+      {
+       "de": "Unterlagen",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "documents (pl.)",
+       "en": "documents",
+       "ar": "أوراق"
+      },
+      {
+       "de": "unterschreiben",
+       "pos": "VERB",
+       "fr": "signer",
+       "en": "to sign",
+       "ar": "يمضي"
+      },
+      {
+       "de": "Staatsangehörigkeit",
+       "art": "die",
+       "pl": "Staatsangehörigkeiten",
+       "pos": "NOUN",
+       "fr": "nationalité",
+       "en": "nationality",
+       "ar": "جنسية"
+      },
+      {
+       "de": "ledig",
+       "pos": "ADJECTIVE",
+       "fr": "célibataire",
+       "en": "single",
+       "ar": "عازب"
+      },
+      {
+       "de": "vereinbaren",
+       "pos": "VERB",
+       "fr": "convenir, fixer (rdv)",
+       "en": "to arrange",
+       "ar": "يتّفق على"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe le champ du formulaire et sa traduction.",
+        "en": "Match the form field and its translation.",
+        "ar": "ربط الخانة بالترجمة متاعها."
+       },
+       "why": {
+        "fr": "Champs les plus fréquents.",
+        "en": "Most common fields.",
+        "ar": "الخانات اللي تتعاود."
+       },
+       "pairs": [
+        [
+         "Nachname",
+         {
+          "fr": "nom de famille",
+          "en": "surname",
+          "ar": "اللقب"
+         }
+        ],
+        [
+         "Geburtsort",
+         {
+          "fr": "lieu de naissance",
+          "en": "place of birth",
+          "ar": "بلاصة الولادة"
+         }
+        ],
+        [
+         "Unterschrift",
+         {
+          "fr": "signature",
+          "en": "signature",
+          "ar": "الإمضاء"
+         }
+        ],
+        [
+         "Familienstand",
+         {
+          "fr": "situation familiale",
+          "en": "marital status",
+          "ar": "الحالة المدنية"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Bitte ___ Sie das Formular ___. (ausfüllen)",
+        "en": "Complete: Bitte ___ Sie das Formular ___. (ausfüllen)",
+        "ar": "كمّل: Bitte ___ Sie das Formular ___. (ausfüllen)"
+       },
+       "why": {
+        "fr": "Séparable à l’impératif : füllen Sie … aus.",
+        "en": "Separable in the imperative: füllen Sie … aus.",
+        "ar": "يتفرّق في الأمر: füllen Sie … aus."
+       },
+       "tag": "separable_verb",
+       "ans": [
+        [
+         "füllen"
+        ],
+        [
+         "aus"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "« Ich bin ledig » veut dire…",
+        "en": "\"Ich bin ledig\" means…",
+        "ar": "« Ich bin ledig » معناها…"
+       },
+       "why": {
+        "fr": "ledig = célibataire.",
+        "en": "ledig = single.",
+        "ar": "ledig = عازب."
+       },
+       "opts": [
+        {
+         "fr": "Je suis marié(e).",
+         "en": "I’m married.",
+         "ar": "أنا متزوّج."
+        },
+        {
+         "fr": "Je suis célibataire.",
+         "en": "I’m single.",
+         "ar": "أنا عازب."
+        },
+        {
+         "fr": "Je suis divorcé(e).",
+         "en": "I’m divorced.",
+         "ar": "أنا مطلّق."
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Welche ___ muss ich mitbringen? (documents)",
+        "en": "Complete: Welche ___ muss ich mitbringen? (documents)",
+        "ar": "كمّل: Welche ___ muss ich mitbringen? (documents)"
+       },
+       "why": {
+        "fr": "die Unterlagen = les documents.",
+        "en": "die Unterlagen = documents.",
+        "ar": "die Unterlagen = الأوراق."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "Unterlagen"
+        ]
+       ]
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "Lettre : « Bitte bringen Sie zu Ihrem Termin am 12.03. Ihren Reisepass mit. » → Il faut apporter son passeport.",
+        "en": "Letter: \"Bitte bringen Sie zu Ihrem Termin am 12.03. Ihren Reisepass mit.\" → You must bring your passport.",
+        "ar": "جواب: « Bitte bringen Sie zu Ihrem Termin am 12.03. Ihren Reisepass mit. » ← لازم تجيب الباسبور."
+       },
+       "why": {
+        "fr": "mitbringen = apporter ; Reisepass = passeport.",
+        "en": "mitbringen = to bring; Reisepass = passport.",
+        "ar": "mitbringen = يجيب معاه؛ Reisepass = باسبور."
+       },
+       "ok": true
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Pour demander un rendez-vous, on dit…",
+         "en": "To ask for an appointment you say…",
+         "ar": "باش تطلب موعد تقول…"
+        },
+        "why": {
+         "fr": "einen Termin vereinbaren = prendre rendez-vous.",
+         "en": "einen Termin vereinbaren = to make an appointment.",
+         "ar": "einen Termin vereinbaren = تاخذ موعد."
+        },
+        "opts": [
+         "Ich möchte einen Termin vereinbaren.",
+         "Ich möchte ein Formular unterschreiben.",
+         "Ich bin ledig."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wo muss ich ___? (signer)",
+         "en": "Complete: Wo muss ich ___? (signer)",
+         "ar": "كمّل: Wo muss ich ___? (signer)"
+        },
+        "why": {
+         "fr": "unterschreiben = signer (inséparable).",
+         "en": "unterschreiben = to sign (inseparable).",
+         "ar": "unterschreiben = يمضي (ما يتفرّقش)."
+        },
+        "tag": "vocabulary_choice",
+        "ans": [
+         [
+          "unterschreiben"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 3,
+        "q": {
+         "fr": "Lettre : « Ihr Termin bei der Ausländerbehörde wurde auf Montag, 9 Uhr, verschoben. » Que s’est-il passé ?",
+         "en": "Letter: \"Ihr Termin bei der Ausländerbehörde wurde auf Montag, 9 Uhr, verschoben.\" What happened?",
+         "ar": "جواب: « Ihr Termin bei der Ausländerbehörde wurde auf Montag, 9 Uhr, verschoben. » شنوّة صار؟"
+        },
+        "why": {
+         "fr": "verschieben = déplacer, reporter.",
+         "en": "verschieben = to move, postpone.",
+         "ar": "verschieben = يأجّل."
+        },
+        "opts": [
+         {
+          "fr": "Le rendez-vous est annulé.",
+          "en": "The appointment is cancelled.",
+          "ar": "الموعد تبطّل."
+         },
+         {
+          "fr": "Le rendez-vous est déplacé à lundi 9 h.",
+          "en": "The appointment was moved to Monday at 9.",
+          "ar": "الموعد تأجّل للاثنين على التسعة."
+         },
+         {
+          "fr": "Il faut appeler lundi.",
+          "en": "You must call on Monday.",
+          "ar": "لازم تكلّمهم الاثنين."
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Tu n’as pas compris l’employé. Que dis-tu ?",
+         "en": "You didn’t understand the clerk. What do you say?",
+         "ar": "ما فهمتش الموظّف. شنوّة تقول؟"
+        },
+        "why": {
+         "fr": "Demande polie au Konjunktiv II.",
+         "en": "Polite request in Konjunktiv II.",
+         "ar": "طلب مؤدّب بالـ Konjunktiv II."
+        },
+        "tag": "register",
+        "opts": [
+         "Könnten Sie bitte langsamer sprechen?",
+         "Sprechen Sie!",
+         "Ich habe einen Termin."
+        ],
+        "ok": 0
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "examen-a2",
+   "title": {
+    "fr": "Examen A2",
+    "en": "A2 exam",
+    "ar": "امتحان A2"
+   },
+   "description": {
+    "fr": "L’examen final du niveau A2 et ton certificat.",
+    "en": "The A2 final exam and your certificate.",
+    "ar": "الامتحان النهائي متاع A2 والشهادة متاعك."
+   },
+   "lessons": [
+    {
+     "slug": "examen-final-a2",
+     "kind": "EXAM",
+     "title": {
+      "fr": "Examen final A2",
+      "en": "A2 final exam",
+      "ar": "الامتحان النهائي A2"
+     },
+     "summary": {
+      "fr": "25 questions sur le niveau A2 : grammaire, vocabulaire, lecture, écriture. 70 % pour réussir.",
+      "en": "25 questions on level A2: grammar, vocabulary, reading, writing. 70% to pass.",
+      "ar": "25 سؤال على مستوى A2: قواعد، كلمات، قراية، كتيبة. 70% باش تنجح."
+     },
+     "min": 40,
+     "explain": {
+      "fr": "## Comment se passe l’examen\n\n- **25 questions** couvrant tout le niveau A2 : Präteritum et Perfekt, weil/dass/wenn/ob, deshalb/trotzdem/denn, adjectifs, comparaison, datif, prépositions wo/wohin, verbes pronominaux, futur, politesse, voyages, achats, invitations et administration.\n- Des petits textes à lire et deux messages à écrire, corrigés selon une grille.\n- Il faut **70 %** pour réussir. Tu peux le repasser après révision.\n\n## Quand tu réussis\n\nTu obtiens ton **certificat DeutschPath A2**, vérifiable en ligne, et ton niveau passe automatiquement à **B1**.\n\n⚠️ Pour un visa ou un employeur, il faut un certificat **officiel** (Goethe, telc, ÖSD). Ce niveau t’y prépare : les épreuves officielles testent les mêmes compétences.\n\n**Viel Erfolg!**",
+      "en": "## How the exam works\n\n- **25 questions** covering all of A2: Präteritum and Perfekt, weil/dass/wenn/ob, deshalb/trotzdem/denn, adjectives, comparison, dative, wo/wohin prepositions, reflexive verbs, future, politeness, travel, shopping, invitations and public offices.\n- Short texts to read and two messages to write, marked with a rubric.\n- You need **70%** to pass. You can retake it after revising.\n\n## When you pass\n\nYou get your **DeutschPath A2 certificate**, verifiable online, and your level automatically moves up to **B1**.\n\n⚠️ For a visa or an employer you need an **official** certificate (Goethe, telc, ÖSD). This level prepares you: official exams test the same skills.\n\n**Viel Erfolg!**",
+      "ar": "## كيفاش يتعدّى الامتحان\n\n- **25 سؤال** على مستوى A2 الكل: Präteritum و Perfekt، weil/dass/wenn/ob، deshalb/trotzdem/denn، الصفات، المقارنة، الداتيف، حروف wo/wohin، الأفعال الانعكاسية، المستقبل، الأدب، السفر، الشراء، العرضات والإدارة.\n- نصوص صغار تقراهم وزوز ميساجات تكتبهم، يتصلّحو حسب شبكة.\n- لازمك **70%** باش تنجح. تنجم تعاودو بعد ما تراجع.\n\n## كي تنجح\n\nتاخذ **شهادة DeutschPath A2**، تتثبّت منها على الإنترنت، والمستوى متاعك يطلع وحدو لـ **B1**.\n\n⚠️ للفيزا ولا للخدمة، يلزمك شهادة **رسمية** (Goethe، telc، ÖSD). المستوى هذا يحضّرك ليها: الامتحانات الرسمية تقيس نفس المهارات.\n\n**Viel Erfolg!**"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Maîtriser la grammaire du niveau A2",
+        "en": "Master A2 grammar",
+        "ar": "تتحكّم في قواعد مستوى A2"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre des textes courts de la vie quotidienne",
+        "en": "Understand short everyday texts",
+        "ar": "تفهم نصوص قصيرة من الحياة اليومية"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire des messages simples et cohérents",
+        "en": "Write simple, coherent messages",
+        "ar": "تكتب ميساجات بسيطة ومترابطة"
+       }
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "title": {
+       "fr": "Examen final A2",
+       "en": "A2 final exam",
+       "ar": "الامتحان النهائي A2"
+      },
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Letztes Jahr ___ ich noch keine Arbeit. (haben)",
+         "en": "Complete: Letztes Jahr ___ ich noch keine Arbeit. (haben)",
+         "ar": "كمّل: Letztes Jahr ___ ich noch keine Arbeit. (haben)"
+        },
+        "why": {
+         "fr": "haben au prétérit : ich hatte.",
+         "en": "haben in the Präteritum: ich hatte.",
+         "ar": "haben في الـ Präteritum: ich hatte."
+        },
+        "tag": "tense_praeteritum",
+        "ans": [
+         [
+          "hatte"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Als Kind ___ ich nicht schwimmen.",
+         "en": "Complete: Als Kind ___ ich nicht schwimmen.",
+         "ar": "كمّل: Als Kind ___ ich nicht schwimmen."
+        },
+        "why": {
+         "fr": "Passé de können : konnte.",
+         "en": "Past of können: konnte.",
+         "ar": "ماضي können: konnte."
+        },
+        "tag": "modal_verb",
+        "opts": [
+         "konnte",
+         "kann",
+         "könnte"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Hast du deine Großeltern ___?",
+         "en": "Complete: Hast du deine Großeltern ___?",
+         "ar": "كمّل: Hast du deine Großeltern ___?"
+        },
+        "why": {
+         "fr": "be- inséparable : besucht.",
+         "en": "be- inseparable: besucht.",
+         "ar": "be- ما تتفرّقش: besucht."
+        },
+        "tag": "tense_perfekt",
+        "opts": [
+         "gebesucht",
+         "besucht",
+         "besuchen"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wir sind um sechs Uhr ___. (aufstehen)",
+         "en": "Complete: Wir sind um sechs Uhr ___. (aufstehen)",
+         "ar": "كمّل: Wir sind um sechs Uhr ___. (aufstehen)"
+        },
+        "why": {
+         "fr": "Séparable : auf-ge-standen.",
+         "en": "Separable: auf-ge-standen.",
+         "ar": "يتفرّق: auf-ge-standen."
+        },
+        "tag": "tense_perfekt",
+        "ans": [
+         [
+          "aufgestanden"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : Ich lerne Deutsch, weil ich in Deutschland…",
+         "en": "Choose: Ich lerne Deutsch, weil ich in Deutschland…",
+         "ar": "اختار: Ich lerne Deutsch, weil ich in Deutschland…"
+        },
+        "why": {
+         "fr": "weil → verbe conjugué à la fin.",
+         "en": "weil → conjugated verb at the end.",
+         "ar": "weil ← الفعل المصرّف في الآخر."
+        },
+        "tag": "verb_position_subordinate",
+        "opts": [
+         "studieren will.",
+         "will studieren.",
+         "studiere will."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich weiß nicht, ___ der Laden heute geöffnet ist.",
+         "en": "Complete: Ich weiß nicht, ___ der Laden heute geöffnet ist.",
+         "ar": "كمّل: Ich weiß nicht, ___ der Laden heute geöffnet ist."
+        },
+        "why": {
+         "fr": "Question oui/non → ob.",
+         "en": "Yes/no question → ob.",
+         "ar": "إيه/لا ← ob."
+        },
+        "opts": [
+         "wenn",
+         "ob",
+         "dass"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Es ist kalt, trotzdem ___ ohne Jacke.",
+         "en": "Complete: Es ist kalt, trotzdem ___ ohne Jacke.",
+         "ar": "كمّل: Es ist kalt, trotzdem ___ ohne Jacke."
+        },
+        "why": {
+         "fr": "trotzdem + verbe + sujet.",
+         "en": "trotzdem + verb + subject.",
+         "ar": "trotzdem + فعل + فاعل."
+        },
+        "tag": "verb_position_v2",
+        "opts": [
+         "er geht",
+         "geht er",
+         "er gehen"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "Subordonnée en 1er → verbe puis sujet.",
+         "en": "Subordinate first → verb, then subject.",
+         "ar": "التابعة في الأوّل ← فعل ومن بعد فاعل."
+        },
+        "tag": "verb_position_subordinate",
+        "words": [
+         "Wenn",
+         "ich",
+         "Zeit",
+         "habe",
+         ",",
+         "besuche",
+         "ich",
+         "dich"
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich suche einen ___ Job.",
+         "en": "Complete: Ich suche einen ___ Job.",
+         "ar": "كمّل: Ich suche einen ___ Job."
+        },
+        "why": {
+         "fr": "Accusatif masculin : einen guten.",
+         "en": "Masculine accusative: einen guten.",
+         "ar": "أكوزاتيف مذكّر: einen guten."
+        },
+        "tag": "adjective_ending",
+        "opts": [
+         "guter",
+         "guten",
+         "gute"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Die ___ Wohnung ist leider zu teuer. (schön)",
+         "en": "Complete: Die ___ Wohnung ist leider zu teuer. (schön)",
+         "ar": "كمّل: Die ___ Wohnung ist leider zu teuer. (schön)"
+        },
+        "why": {
+         "fr": "Nominatif féminin après die → -e.",
+         "en": "Feminine nominative after die → -e.",
+         "ar": "نوميناتيف مؤنّث بعد die ← -e."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         [
+          "schöne"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Mein Bruder ist ___ als ich.",
+         "en": "Complete: Mein Bruder ist ___ als ich.",
+         "ar": "كمّل: Mein Bruder ist ___ als ich."
+        },
+        "why": {
+         "fr": "jung → jünger.",
+         "en": "jung → jünger.",
+         "ar": "jung ← jünger."
+        },
+        "opts": [
+         "junger",
+         "jünger",
+         "am jüngsten"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich trinke ___ Tee als Kaffee. (gern → comparatif)",
+         "en": "Complete: Ich trinke ___ Tee als Kaffee. (gern → comparatif)",
+         "ar": "كمّل: Ich trinke ___ Tee als Kaffee. (gern → comparatif)"
+        },
+        "why": {
+         "fr": "gern → lieber.",
+         "en": "gern → lieber.",
+         "ar": "gern ← lieber."
+        },
+        "ans": [
+         [
+          "lieber"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Kannst du ___ bitte helfen?",
+         "en": "Complete: Kannst du ___ bitte helfen?",
+         "ar": "كمّل: Kannst du ___ bitte helfen?"
+        },
+        "why": {
+         "fr": "helfen + datif : mir.",
+         "en": "helfen + dative: mir.",
+         "ar": "helfen + داتيف: mir."
+        },
+        "tag": "case_dative",
+        "opts": [
+         "mich",
+         "mir",
+         "ich"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich hänge das Bild an ___ Wand.",
+         "en": "Complete: Ich hänge das Bild an ___ Wand.",
+         "ar": "كمّل: Ich hänge das Bild an ___ Wand."
+        },
+        "why": {
+         "fr": "hängen (action, wohin?) → accusatif : die Wand.",
+         "en": "hängen (action, wohin?) → accusative: die Wand.",
+         "ar": "hängen (فعل، wohin?) ← أكوزاتيف: die Wand."
+        },
+        "tag": "case_accusative",
+        "opts": [
+         "der",
+         "die",
+         "den"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wir treffen ___ morgen vor dem Bahnhof.",
+         "en": "Complete: Wir treffen ___ morgen vor dem Bahnhof.",
+         "ar": "كمّل: Wir treffen ___ morgen vor dem Bahnhof."
+        },
+        "why": {
+         "fr": "wir → uns.",
+         "en": "wir → uns.",
+         "ar": "wir ← uns."
+        },
+        "tag": "pronoun",
+        "ans": [
+         [
+          "uns"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Nächstes Jahr ___ ich eine Ausbildung machen.",
+         "en": "Complete: Nächstes Jahr ___ ich eine Ausbildung machen.",
+         "ar": "كمّل: Nächstes Jahr ___ ich eine Ausbildung machen."
+        },
+        "why": {
+         "fr": "Futur : ich werde + infinitif.",
+         "en": "Future: ich werde + infinitive.",
+         "ar": "مستقبل: ich werde + مصدر."
+        },
+        "tag": "verb_conjugation",
+        "opts": [
+         "werde",
+         "wird",
+         "würde"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "La demande la plus polie :",
+         "en": "The most polite request:",
+         "ar": "أكثر طلب مؤدّب:"
+        },
+        "why": {
+         "fr": "Konjunktiv II : Könnten Sie bitte…?",
+         "en": "Konjunktiv II: Könnten Sie bitte…?",
+         "ar": "Konjunktiv II: Könnten Sie bitte…؟"
+        },
+        "tag": "register",
+        "opts": [
+         "Geben Sie mir das Formular!",
+         "Könnten Sie mir bitte das Formular geben?",
+         "Ich will das Formular."
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "LISTENING",
+        "obj": 2,
+        "q": {
+         "fr": "Annonce : « Wegen einer Störung fällt der RE 5 heute aus. » Que se passe-t-il ?",
+         "en": "Announcement: \"Wegen einer Störung fällt der RE 5 heute aus.\" What is happening?",
+         "ar": "إعلان: « Wegen einer Störung fällt der RE 5 heute aus. » شنوّة صاير؟"
+        },
+        "why": {
+         "fr": "ausfallen = être supprimé.",
+         "en": "ausfallen = to be cancelled.",
+         "ar": "ausfallen = يتنحّى."
+        },
+        "opts": [
+         {
+          "fr": "Le train RE 5 a du retard.",
+          "en": "The RE 5 train is late.",
+          "ar": "التران RE 5 متأخّر."
+         },
+         {
+          "fr": "Le train RE 5 est supprimé aujourd’hui.",
+          "en": "The RE 5 train is cancelled today.",
+          "ar": "التران RE 5 تنحّى اليوم."
+         },
+         {
+          "fr": "Le train RE 5 change de voie.",
+          "en": "The RE 5 train changes platform.",
+          "ar": "التران RE 5 بدّل الرصيف."
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Die Jacke ist zu klein, sie ___ mir nicht.",
+         "en": "Complete: Die Jacke ist zu klein, sie ___ mir nicht.",
+         "ar": "كمّل: Die Jacke ist zu klein, sie ___ mir nicht."
+        },
+        "why": {
+         "fr": "Taille → passen.",
+         "en": "Size → passen.",
+         "ar": "القدّ ← passen."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "passt",
+         "steht",
+         "gefällt"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "« Ich sage für Samstag ab » veut dire…",
+         "en": "\"Ich sage für Samstag ab\" means…",
+         "ar": "« Ich sage für Samstag ab » معناها…"
+        },
+        "why": {
+         "fr": "absagen = annuler, refuser.",
+         "en": "absagen = to cancel, decline.",
+         "ar": "absagen = يبطّل، يرفض."
+        },
+        "opts": [
+         {
+          "fr": "J’accepte pour samedi.",
+          "en": "I accept for Saturday.",
+          "ar": "نقبل السبت."
+         },
+         {
+          "fr": "J’annule / je refuse pour samedi.",
+          "en": "I’m cancelling / declining for Saturday.",
+          "ar": "نبطّل / نرفض السبت."
+         },
+         {
+          "fr": "J’invite samedi.",
+          "en": "I’m inviting on Saturday.",
+          "ar": "نعرض السبت."
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tf",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Texte : « Liebe Mieter, ab Montag wird der Aufzug repariert. Bitte benutzen Sie bis Freitag die Treppe. » → L’ascenseur ne marchera pas jusqu’à vendredi.",
+         "en": "Text: \"Liebe Mieter, ab Montag wird der Aufzug repariert. Bitte benutzen Sie bis Freitag die Treppe.\" → The lift won’t work until Friday.",
+         "ar": "نص: « Liebe Mieter, ab Montag wird der Aufzug repariert. Bitte benutzen Sie bis Freitag die Treppe. » ← الأسنسور ما يخدمش حتى للجمعة."
+        },
+        "why": {
+         "fr": "Le lift est réparé à partir de lundi ; il faut prendre l’escalier jusqu’à vendredi.",
+         "en": "The lift is being repaired from Monday; use the stairs until Friday.",
+         "ar": "الأسنسور يتصلّح من الاثنين؛ لازم تطلع في الدروج حتى للجمعة."
+        },
+        "ok": true
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Texte : « Sehr geehrte Frau Haddad, bitte bringen Sie zur Anmeldung Ihren Pass und den Mietvertrag mit. » Qu’est-ce que Mme Haddad doit apporter ?",
+         "en": "Text: \"Sehr geehrte Frau Haddad, bitte bringen Sie zur Anmeldung Ihren Pass und den Mietvertrag mit.\" What must Ms Haddad bring?",
+         "ar": "نص: « Sehr geehrte Frau Haddad, bitte bringen Sie zur Anmeldung Ihren Pass und den Mietvertrag mit. » شنوّة لازم تجيب مدام حدّاد؟"
+        },
+        "why": {
+         "fr": "Pass = passeport ; Mietvertrag = contrat de location.",
+         "en": "Pass = passport; Mietvertrag = rental contract.",
+         "ar": "Pass = باسبور؛ Mietvertrag = عقد الكراء."
+        },
+        "opts": [
+         {
+          "fr": "Son passeport et son contrat de location.",
+          "en": "Her passport and her rental contract.",
+          "ar": "الباسبور وعقد الكراء."
+         },
+         {
+          "fr": "Une photo et un formulaire.",
+          "en": "A photo and a form.",
+          "ar": "تصويرة وفورميلار."
+         },
+         {
+          "fr": "Son contrat de travail.",
+          "en": "Her employment contract.",
+          "ar": "عقد الخدمة."
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "Pronom réfléchi juste après le verbe.",
+         "en": "Reflexive pronoun right after the verb.",
+         "ar": "الضمير الانعكاسي طول بعد الفعل."
+        },
+        "tag": "word_order",
+        "words": [
+         "Ich",
+         "freue",
+         "mich",
+         "auf",
+         "die",
+         "Ferien"
+        ]
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Écris un message (4 à 5 phrases) à un ami : raconte ton dernier week-end (au passé) et dis pourquoi c’était bien ou pas (weil).",
+         "en": "Write a message (4 to 5 sentences) to a friend: tell them about your last weekend (in the past) and say why it was good or not (weil).",
+         "ar": "اكتب ميساج (4 لـ 5 جمل) لصاحبك: احكيلو على الويكاند اللي فات (في الماضي) وقلّو علاش كان باهي ولا لا (weil)."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Hallo Jonas, mein Wochenende war super! Am Samstag habe ich zuerst eingekauft, dann bin ich mit meiner Schwester ans Meer gefahren. Am Sonntag haben wir bei meinen Eltern gegessen. Es war schön, weil die ganze Familie da war. Und du? Viele Grüße, Mehdi",
+         "en": "Example of a good answer: Hallo Jonas, mein Wochenende war super! Am Samstag habe ich zuerst eingekauft, dann bin ich mit meiner Schwester ans Meer gefahren. Am Sonntag haben wir bei meinen Eltern gegessen. Es war schön, weil die ganze Familie da war. Und du? Viele Grüße, Mehdi",
+         "ar": "مثال على جواب باهي: Hallo Jonas, mein Wochenende war super! Am Samstag habe ich zuerst eingekauft, dann bin ich mit meiner Schwester ans Meer gefahren. Am Sonntag haben wir bei meinen Eltern gegessen. Es war schön, weil die ganze Familie da war. Und du? Viele Grüße, Mehdi"
+        },
+        "pts": 3,
+        "sample": "Hallo Jonas, mein Wochenende war super! Am Samstag habe ich zuerst eingekauft, dann bin ich mit meiner Schwester ans Meer gefahren. Am Sonntag haben wir bei meinen Eltern gegessen. Es war schön, weil die ganze Familie da war. Und du? Viele Grüße, Mehdi",
+        "rubric": "A2 final exam, writing. Full credit if the message has a greeting and closing, tells at least three past activities with correct Perfekt (haben/sein + participle) or Präteritum of sein/haben, uses sequencing words (zuerst, dann, danach) with verb-second word order, and gives a reason with weil (verb at the end). Partial credit if one or two of these elements are missing or there are frequent errors. Ignore minor spelling mistakes."
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Écris un e-mail formel court (3 à 4 phrases) au Bürgeramt : tu veux un rendez-vous pour la déclaration de domicile et tu demandes quels documents apporter.",
+         "en": "Write a short formal email (3 to 4 sentences) to the Bürgeramt: you want an appointment to register your address and you ask which documents to bring.",
+         "ar": "اكتب إيميل رسمي قصير (3 لـ 4 جمل) للـ Bürgeramt: تحب موعد للـ Anmeldung وتسأل شنوّة الأوراق اللي لازم تجيبهم."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Sehr geehrte Damen und Herren, ich bin neu in Köln und möchte einen Termin für die Anmeldung vereinbaren. Könnten Sie mir bitte sagen, welche Unterlagen ich mitbringen muss? Vielen Dank im Voraus. Mit freundlichen Grüßen, Sarra Mansour",
+         "en": "Example of a good answer: Sehr geehrte Damen und Herren, ich bin neu in Köln und möchte einen Termin für die Anmeldung vereinbaren. Könnten Sie mir bitte sagen, welche Unterlagen ich mitbringen muss? Vielen Dank im Voraus. Mit freundlichen Grüßen, Sarra Mansour",
+         "ar": "مثال على جواب باهي: Sehr geehrte Damen und Herren, ich bin neu in Köln und möchte einen Termin für die Anmeldung vereinbaren. Könnten Sie mir bitte sagen, welche Unterlagen ich mitbringen muss? Vielen Dank im Voraus. Mit freundlichen Grüßen, Sarra Mansour"
+        },
+        "pts": 3,
+        "sample": "Sehr geehrte Damen und Herren, ich bin neu in Köln und möchte einen Termin für die Anmeldung vereinbaren. Könnten Sie mir bitte sagen, welche Unterlagen ich mitbringen muss? Vielen Dank im Voraus. Mit freundlichen Grüßen, Sarra Mansour",
+        "rubric": "A2 final exam, formal writing. Full credit if the email uses a formal greeting and closing (Sehr geehrte Damen und Herren / Mit freundlichen Grüßen), uses Sie, asks for an appointment for the Anmeldung, and politely asks which documents are needed (ideally with könnten and an indirect question with the verb at the end). Partial credit if the register is informal or one request is missing. Ignore minor spelling mistakes."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2065 @@
+{
+ "cefr": "A1",
+ "modules": [
+  {
+   "slug": "passe-sante-travail",
+   "title": {
+    "fr": "Le passé, la santé et le travail",
+    "en": "The past, health and work",
+    "ar": "الماضي، الصحّة والخدمة"
+   },
+   "description": {
+    "fr": "Raconter au passé composé, aller chez le médecin, parler de son métier.",
+    "en": "Tell what happened in the perfect tense, see a doctor, talk about your job.",
+    "ar": "تحكي في الماضي، تمشي للطبيب، تحكي على خدمتك."
+   },
+   "lessons": [
+    {
+     "slug": "perfekt-haben",
+     "title": {
+      "fr": "Le passé composé avec haben",
+      "en": "The perfect tense with haben",
+      "ar": "الماضي مع haben"
+     },
+     "summary": {
+      "fr": "haben + participe II (gemacht, gekauft…) à la fin de la phrase.",
+      "en": "haben + past participle (gemacht, gekauft…) at the end of the sentence.",
+      "ar": "haben + Partizip II (gemacht، gekauft…) في آخر الجملة."
+     },
+     "min": 24,
+     "explain": {
+      "fr": "## Le passé de l’oral\n\nPour raconter au passé, les Allemands utilisent surtout le **Perfekt** : **haben (conjugué) + participe II à la fin**.\n\n*Ich **habe** gestern Deutsch **gelernt**.* — J’ai appris l’allemand hier.\n\n## Former le participe II\n\n**Verbes réguliers : ge- + radical + -t**\n\n- machen → **gemacht**, kaufen → **gekauft**, lernen → **gelernt**, arbeiten → **gearbeitet**\n\n**Verbes irréguliers : ge- + radical (souvent changé) + -en**\n\n- essen → **gegessen**, trinken → **getrunken**, sehen → **gesehen**, schreiben → **geschrieben**, nehmen → **genommen**, sprechen → **gesprochen**\n\n## Cas particuliers\n\n- **Verbes séparables** : ge- au milieu — einkaufen → **eingekauft**, anrufen → **angerufen**\n- **Verbes en -ieren** : pas de ge- — studieren → **studiert**, telefonieren → **telefoniert**\n- **Préfixes inséparables** (be-, ver-, er-, ent-…) : pas de ge- — bezahlen → **bezahlt**, verstehen → **verstanden**\n\n## La phrase\n\n*Am Wochenende **habe** ich meine Familie **besucht**.* — haben en position 2, participe à la fin, comme les verbes de modalité.",
+      "en": "## The spoken past\n\nTo talk about the past, Germans mostly use the **Perfekt**: **haben (conjugated) + past participle at the end**.\n\n*Ich **habe** gestern Deutsch **gelernt**.* — I learned German yesterday.\n\n## Forming the past participle\n\n**Regular verbs: ge- + stem + -t**\n\n- machen → **gemacht**, kaufen → **gekauft**, lernen → **gelernt**, arbeiten → **gearbeitet**\n\n**Irregular verbs: ge- + stem (often changed) + -en**\n\n- essen → **gegessen**, trinken → **getrunken**, sehen → **gesehen**, schreiben → **geschrieben**, nehmen → **genommen**, sprechen → **gesprochen**\n\n## Special cases\n\n- **Separable verbs**: ge- in the middle — einkaufen → **eingekauft**, anrufen → **angerufen**\n- **Verbs in -ieren**: no ge- — studieren → **studiert**, telefonieren → **telefoniert**\n- **Inseparable prefixes** (be-, ver-, er-, ent-…): no ge- — bezahlen → **bezahlt**, verstehen → **verstanden**\n\n## The sentence\n\n*Am Wochenende **habe** ich meine Familie **besucht**.* — haben in position 2, participle at the end, like modal verbs.",
+      "ar": "## الماضي متاع الحكي\n\nباش يحكيو على الماضي، الألمان أكثر شي يستعملو الـ **Perfekt**: **haben (مصرّف) + Partizip II في الآخر**.\n\n*Ich **habe** gestern Deutsch **gelernt**.* — البارح قريت ألماني.\n\n## كيفاش نعملو الـ Partizip II\n\n**الأفعال العاديّة: ge- + الجذر + -t**\n\n- machen ← **gemacht**، kaufen ← **gekauft**، lernen ← **gelernt**، arbeiten ← **gearbeitet**\n\n**الأفعال الشاذّة: ge- + الجذر (برشا مرّات يتبدّل) + -en**\n\n- essen ← **gegessen**، trinken ← **getrunken**، sehen ← **gesehen**، schreiben ← **geschrieben**، nehmen ← **genommen**، sprechen ← **gesprochen**\n\n## حالات خاصّة\n\n- **الأفعال المنفصلة**: ge- في الوسط — einkaufen ← **eingekauft**، anrufen ← **angerufen**\n- **الأفعال بـ -ieren**: بلا ge- — studieren ← **studiert**، telefonieren ← **telefoniert**\n- **البادئات اللي ما تنفصلش** (be-، ver-، er-، ent-…): بلا ge- — bezahlen ← **bezahlt**، verstehen ← **verstanden**\n\n## الجملة\n\n*Am Wochenende **habe** ich meine Familie **besucht**.* — haben في البلاصة 2، الـ Partizip في الآخر، كيف أفعال الإمكانية."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le participe II",
+        "en": "Form the past participle",
+        "ar": "تعمل الـ Partizip II"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Construire une phrase au Perfekt avec haben",
+        "en": "Build a Perfekt sentence with haben",
+        "ar": "تبني جملة Perfekt بـ haben"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "gKLK6gBM_qI",
+       "by": "Learn German",
+       "title": {
+        "fr": "Le Perfekt, partie 1 (vidéo en anglais)",
+        "en": "Perfekt, part 1",
+        "ar": "الـ Perfekt، الجزء 1 (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich habe gestern viel gearbeitet.",
+       "fr": "J’ai beaucoup travaillé hier.",
+       "en": "I worked a lot yesterday.",
+       "ar": "البارح خدمت برشا."
+      },
+      {
+       "de": "Hast du schon gegessen?",
+       "fr": "Tu as déjà mangé ?",
+       "en": "Have you eaten yet?",
+       "ar": "كليت؟"
+      },
+      {
+       "de": "Wir haben eine Wohnung gefunden.",
+       "fr": "Nous avons trouvé un appartement.",
+       "en": "We found a flat.",
+       "ar": "لقينا شقّة."
+      },
+      {
+       "de": "Sie hat ihre Mutter angerufen.",
+       "fr": "Elle a appelé sa mère.",
+       "en": "She called her mother.",
+       "ar": "كلّمت أمّها."
+      },
+      {
+       "de": "Er hat in Tunis Informatik studiert.",
+       "fr": "Il a étudié l’informatique à Tunis.",
+       "en": "He studied computer science in Tunis.",
+       "ar": "قرا إعلامية في تونس."
+      },
+      {
+       "de": "Ich habe das nicht verstanden.",
+       "fr": "Je n’ai pas compris.",
+       "en": "I didn’t understand that.",
+       "ar": "ما فهمتش."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "gestern",
+       "pos": "ADVERB",
+       "fr": "hier",
+       "en": "yesterday",
+       "ar": "البارح"
+      },
+      {
+       "de": "schon",
+       "pos": "ADVERB",
+       "fr": "déjà",
+       "en": "already",
+       "ar": "ديجا / من قبل"
+      },
+      {
+       "de": "noch nicht",
+       "pos": "PHRASE",
+       "fr": "pas encore",
+       "en": "not yet",
+       "ar": "مازال لا"
+      },
+      {
+       "de": "verstehen",
+       "pos": "VERB",
+       "fr": "comprendre",
+       "en": "to understand",
+       "ar": "فهم"
+      },
+      {
+       "de": "bezahlen",
+       "pos": "VERB",
+       "fr": "payer",
+       "en": "to pay",
+       "ar": "خلص"
+      },
+      {
+       "de": "schreiben",
+       "pos": "VERB",
+       "fr": "écrire",
+       "en": "to write",
+       "ar": "كتب"
+      },
+      {
+       "de": "trinken",
+       "pos": "VERB",
+       "fr": "boire",
+       "en": "to drink",
+       "ar": "شرب"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Participe II de « kaufen » :",
+        "en": "Past participle of \"kaufen\":",
+        "ar": "Partizip II متاع « kaufen »:"
+       },
+       "opts": [
+        "gekauft",
+        "gekaufen",
+        "kaufte"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Régulier : ge-kauf-t.",
+        "en": "Regular: ge-kauf-t.",
+        "ar": "عادي: ge-kauf-t."
+       },
+       "tag": "participle_form"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Participe II de « essen » :",
+        "en": "Past participle of \"essen\":",
+        "ar": "Partizip II متاع « essen »:"
+       },
+       "opts": [
+        "gegessen",
+        "geesst",
+        "gegesst"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Irrégulier : gegessen.",
+        "en": "Irregular: gegessen.",
+        "ar": "شاذّ: gegessen."
+       },
+       "tag": "participle_form"
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich habe gestern ___. (einkaufen)",
+        "en": "Complete: Ich habe gestern ___. (einkaufen)",
+        "ar": "كمّل: Ich habe gestern ___. (einkaufen)"
+       },
+       "ans": [
+        [
+         "eingekauft"
+        ]
+       ],
+       "why": {
+        "fr": "Séparable : ein-ge-kauft.",
+        "en": "Separable: ein-ge-kauft.",
+        "ar": "منفصل: ein-ge-kauft."
+       },
+       "tag": "participle_form"
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Er hat Medizin ___. (studieren)",
+        "en": "Complete: Er hat Medizin ___. (studieren)",
+        "ar": "كمّل: Er hat Medizin ___. (studieren)"
+       },
+       "ans": [
+        [
+         "studiert"
+        ]
+       ],
+       "why": {
+        "fr": "-ieren : pas de ge- → studiert.",
+        "en": "-ieren: no ge- → studiert.",
+        "ar": "-ieren: بلا ge- ← studiert."
+       },
+       "tag": "participle_form"
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets dans l’ordre : « J’ai appris l’allemand hier. »",
+        "en": "Put in order: \"I learned German yesterday.\"",
+        "ar": "رتّب: « البارح قريت ألماني. »"
+       },
+       "words": [
+        "Ich",
+        "habe",
+        "gestern",
+        "Deutsch",
+        "gelernt."
+       ],
+       "why": {
+        "fr": "haben en 2, participe à la fin.",
+        "en": "haben 2nd, participle last.",
+        "ar": "haben في 2، الـ Partizip في الآخر."
+       },
+       "tag": "perfekt_word_order"
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wir haben einen Film ___. (sehen)",
+         "en": "Complete: Wir haben einen Film ___. (sehen)",
+         "ar": "كمّل: Wir haben einen Film ___. (sehen)"
+        },
+        "ans": [
+         [
+          "gesehen"
+         ]
+        ],
+        "why": {
+         "fr": "sehen → gesehen.",
+         "en": "sehen → gesehen.",
+         "ar": "sehen ← gesehen."
+        },
+        "tag": "participle_form"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Participe II de « bezahlen » :",
+         "en": "Past participle of \"bezahlen\":",
+         "ar": "Partizip II متاع « bezahlen »:"
+        },
+        "opts": [
+         "bezahlt",
+         "gebezahlt",
+         "bezahlen"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Préfixe be- : pas de ge-.",
+         "en": "Prefix be-: no ge-.",
+         "ar": "بادئة be-: بلا ge-."
+        },
+        "tag": "participle_form"
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Remets dans l’ordre : « As-tu déjà mangé ? »",
+         "en": "Put in order: \"Have you eaten yet?\"",
+         "ar": "رتّب: « كليت؟ »"
+        },
+        "words": [
+         "Hast",
+         "du",
+         "schon",
+         "gegessen?"
+        ],
+        "why": {
+         "fr": "Question oui/non : Hast du schon gegessen?",
+         "en": "Yes/no question: Hast du schon gegessen?",
+         "ar": "سؤال إيه/لا: Hast du schon gegessen?"
+        },
+        "tag": "perfekt_word_order"
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : « J’ai travaillé hier. »",
+         "en": "Translate: \"I worked yesterday.\"",
+         "ar": "ترجم: « البارح خدمت. »"
+        },
+        "ans": [
+         "Ich habe gestern gearbeitet.",
+         "Gestern habe ich gearbeitet.",
+         "Ich habe gestern gearbeitet"
+        ],
+        "why": {
+         "fr": "Ich habe gestern gearbeitet.",
+         "en": "Ich habe gestern gearbeitet.",
+         "ar": "Ich habe gestern gearbeitet."
+        },
+        "tag": "perfekt_word_order"
+       }
+      ]
+     }
+    },
+    {
+     "slug": "perfekt-sein",
+     "title": {
+      "fr": "Le passé composé avec sein",
+      "en": "The perfect tense with sein",
+      "ar": "الماضي مع sein"
+     },
+     "summary": {
+      "fr": "Les verbes de mouvement et de changement d’état prennent sein.",
+      "en": "Verbs of movement and change of state take sein.",
+      "ar": "أفعال الحركة وتبديل الحالة ياخذو sein."
+     },
+     "min": 20,
+     "explain": {
+      "fr": "## haben ou sein ?\n\nLa plupart des verbes prennent **haben**. Mais on utilise **sein** avec :\n\n1. **les verbes de déplacement** (d’un point A à un point B) : gehen, fahren, kommen, fliegen, laufen, reisen, umziehen\n2. **les changements d’état** : aufstehen, einschlafen, werden, sterben, wachsen\n3. **sein** et **bleiben** eux-mêmes\n\n## Les participes à connaître\n\n| Infinitif | Perfekt |\n|---|---|\n| gehen | **ist gegangen** |\n| fahren | **ist gefahren** |\n| kommen | **ist gekommen** |\n| fliegen | **ist geflogen** |\n| aufstehen | **ist aufgestanden** |\n| bleiben | **ist geblieben** |\n| sein | **ist gewesen** |\n| werden | **ist geworden** |\n| umziehen | **ist umgezogen** |\n\n## Exemples\n\n- *Ich **bin** 2025 nach Deutschland **gekommen**.*\n- *Wir **sind** mit dem Zug nach Berlin **gefahren**.*\n- *Er **ist** um 6 Uhr **aufgestanden**.*\n- *Wo **bist** du gestern **gewesen**?*\n\n## Astuce\n\nPose-toi la question : « est-ce que je change de place ou d’état ? » Si oui → **sein**.",
+      "en": "## haben or sein?\n\nMost verbs take **haben**. But **sein** is used with:\n\n1. **verbs of movement** (from A to B): gehen, fahren, kommen, fliegen, laufen, reisen, umziehen\n2. **changes of state**: aufstehen, einschlafen, werden, sterben, wachsen\n3. **sein** and **bleiben** themselves\n\n## Participles to know\n\n| Infinitive | Perfekt |\n|---|---|\n| gehen | **ist gegangen** |\n| fahren | **ist gefahren** |\n| kommen | **ist gekommen** |\n| fliegen | **ist geflogen** |\n| aufstehen | **ist aufgestanden** |\n| bleiben | **ist geblieben** |\n| sein | **ist gewesen** |\n| werden | **ist geworden** |\n| umziehen | **ist umgezogen** |\n\n## Examples\n\n- *Ich **bin** 2025 nach Deutschland **gekommen**.*\n- *Wir **sind** mit dem Zug nach Berlin **gefahren**.*\n- *Er **ist** um 6 Uhr **aufgestanden**.*\n- *Wo **bist** du gestern **gewesen**?*\n\n## Tip\n\nAsk yourself: \"am I changing place or state?\" If yes → **sein**.",
+      "ar": "## haben ولا sein؟\n\nأغلب الأفعال ياخذو **haben**. أما نستعملو **sein** مع:\n\n1. **أفعال الحركة** (من بلاصة لبلاصة): gehen، fahren، kommen، fliegen، laufen، reisen، umziehen\n2. **تبديل الحالة**: aufstehen، einschlafen، werden، sterben، wachsen\n3. **sein** و **bleiben** بذاتهم\n\n## الـ Partizip اللي لازمك تعرفهم\n\n| المصدر | Perfekt |\n|---|---|\n| gehen | **ist gegangen** |\n| fahren | **ist gefahren** |\n| kommen | **ist gekommen** |\n| fliegen | **ist geflogen** |\n| aufstehen | **ist aufgestanden** |\n| bleiben | **ist geblieben** |\n| sein | **ist gewesen** |\n| werden | **ist geworden** |\n| umziehen | **ist umgezogen** |\n\n## أمثلة\n\n- *Ich **bin** 2025 nach Deutschland **gekommen**.*\n- *Wir **sind** mit dem Zug nach Berlin **gefahren**.*\n- *Er **ist** um 6 Uhr **aufgestanden**.*\n- *Wo **bist** du gestern **gewesen**?*\n\n## نصيحة\n\nاسأل روحك: « بدّلت بلاصة ولا حالة؟ » كان إيه ← **sein**."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Choisir entre haben et sein",
+        "en": "Choose between haben and sein",
+        "ar": "تختار بين haben و sein"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Connaître les participes des verbes avec sein",
+        "en": "Know the participles of sein verbs",
+        "ar": "تعرف الـ Partizip متاع الأفعال مع sein"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "5vG9ofF0EHk",
+       "by": "YourGermanTeacher",
+       "title": {
+        "fr": "Perfekt : sein ou haben ?",
+        "en": "Perfect tense: sein or haben?",
+        "ar": "الـ Perfekt: sein ولا haben؟"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich bin 2025 nach Deutschland gekommen.",
+       "fr": "Je suis venu en Allemagne en 2025.",
+       "en": "I came to Germany in 2025.",
+       "ar": "جيت لألمانيا في 2025."
+      },
+      {
+       "de": "Wir sind mit dem Flugzeug nach Frankfurt geflogen.",
+       "fr": "Nous avons pris l’avion pour Francfort.",
+       "en": "We flew to Frankfurt.",
+       "ar": "مشينا لفرانكفورت بالطيّارة."
+      },
+      {
+       "de": "Bist du gestern zu Hause geblieben?",
+       "fr": "Tu es resté à la maison hier ?",
+       "en": "Did you stay at home yesterday?",
+       "ar": "البارح قعدت في الدار؟"
+      },
+      {
+       "de": "Sie ist im Mai nach Köln umgezogen.",
+       "fr": "Elle a déménagé à Cologne en mai.",
+       "en": "She moved to Cologne in May.",
+       "ar": "حوّلت لكولونيا في ماي."
+      },
+      {
+       "de": "Mein Bruder ist Ingenieur geworden.",
+       "fr": "Mon frère est devenu ingénieur.",
+       "en": "My brother became an engineer.",
+       "ar": "خويا ولّى مهندس."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "fliegen",
+       "pos": "VERB",
+       "fr": "voler, prendre l’avion",
+       "en": "to fly",
+       "ar": "طار، ركب الطيّارة"
+      },
+      {
+       "de": "bleiben",
+       "pos": "VERB",
+       "fr": "rester",
+       "en": "to stay",
+       "ar": "قعد / بقى"
+      },
+      {
+       "de": "umziehen",
+       "pos": "VERB",
+       "fr": "déménager",
+       "en": "to move (house)",
+       "ar": "حوّل (الدار)"
+      },
+      {
+       "de": "reisen",
+       "pos": "VERB",
+       "fr": "voyager",
+       "en": "to travel",
+       "ar": "سافر"
+      },
+      {
+       "de": "Flugzeug",
+       "art": "das",
+       "pl": "Flugzeuge",
+       "pos": "NOUN",
+       "fr": "avion",
+       "en": "plane",
+       "ar": "طيّارة"
+      },
+      {
+       "de": "zu Hause",
+       "pos": "PHRASE",
+       "fr": "à la maison",
+       "en": "at home",
+       "ar": "في الدار"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich ___ nach Hause gegangen.",
+        "en": "Complete: Ich ___ nach Hause gegangen.",
+        "ar": "كمّل: Ich ___ nach Hause gegangen."
+       },
+       "opts": [
+        "bin",
+        "habe",
+        "hat"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "gehen (déplacement) → sein.",
+        "en": "gehen (movement) → sein.",
+        "ar": "gehen (حركة) ← sein."
+       },
+       "tag": "perfekt_auxiliary"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Wir ___ Pizza gegessen.",
+        "en": "Complete: Wir ___ Pizza gegessen.",
+        "ar": "كمّل: Wir ___ Pizza gegessen."
+       },
+       "opts": [
+        "haben",
+        "sind",
+        "seid"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "essen : pas de déplacement → haben.",
+        "en": "essen: no movement → haben.",
+        "ar": "essen: ما فمّاش حركة ← haben."
+       },
+       "tag": "perfekt_auxiliary"
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Er ist um 7 Uhr ___. (aufstehen)",
+        "en": "Complete: Er ist um 7 Uhr ___. (aufstehen)",
+        "ar": "كمّل: Er ist um 7 Uhr ___. (aufstehen)"
+       },
+       "ans": [
+        [
+         "aufgestanden"
+        ]
+       ],
+       "why": {
+        "fr": "auf-ge-standen.",
+        "en": "auf-ge-standen.",
+        "ar": "auf-ge-standen."
+       },
+       "tag": "participle_form"
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Wo bist du gestern ___? (sein)",
+        "en": "Complete: Wo bist du gestern ___? (sein)",
+        "ar": "كمّل: Wo bist du gestern ___? (sein)"
+       },
+       "ans": [
+        [
+         "gewesen"
+        ]
+       ],
+       "why": {
+        "fr": "sein → gewesen.",
+        "en": "sein → gewesen.",
+        "ar": "sein ← gewesen."
+       },
+       "tag": "participle_form"
+      },
+      {
+       "t": "tf",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "« bleiben » prend « sein » au Perfekt, même s’il n’y a pas de mouvement.",
+        "en": "\"bleiben\" takes \"sein\" in the Perfekt, even though there is no movement.",
+        "ar": "« bleiben » ياخو « sein » في الـ Perfekt، حتى من غير حركة."
+       },
+       "ok": true,
+       "why": {
+        "fr": "ich bin geblieben — exception à retenir.",
+        "en": "ich bin geblieben — an exception to remember.",
+        "ar": "ich bin geblieben — استثناء لازم تحفظو."
+       },
+       "tag": "perfekt_auxiliary"
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Sie ___ nach Hamburg gefahren.",
+         "en": "Complete: Sie ___ nach Hamburg gefahren.",
+         "ar": "كمّل: Sie ___ nach Hamburg gefahren."
+        },
+        "opts": [
+         "ist",
+         "hat",
+         "haben"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "fahren → sein.",
+         "en": "fahren → sein.",
+         "ar": "fahren ← sein."
+        },
+        "tag": "perfekt_auxiliary"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich ___ einen Brief geschrieben.",
+         "en": "Complete: Ich ___ einen Brief geschrieben.",
+         "ar": "كمّل: Ich ___ einen Brief geschrieben."
+        },
+        "opts": [
+         "habe",
+         "bin",
+         "ist"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "schreiben → haben.",
+         "en": "schreiben → haben.",
+         "ar": "schreiben ← haben."
+        },
+        "tag": "perfekt_auxiliary"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Wir sind 2024 nach Deutschland ___. (kommen)",
+         "en": "Complete: Wir sind 2024 nach Deutschland ___. (kommen)",
+         "ar": "كمّل: Wir sind 2024 nach Deutschland ___. (kommen)"
+        },
+        "ans": [
+         [
+          "gekommen"
+         ]
+        ],
+        "why": {
+         "fr": "kommen → gekommen.",
+         "en": "kommen → gekommen.",
+         "ar": "kommen ← gekommen."
+        },
+        "tag": "participle_form"
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : « Je suis resté à la maison. »",
+         "en": "Translate: \"I stayed at home.\"",
+         "ar": "ترجم: « قعدت في الدار. »"
+        },
+        "ans": [
+         "Ich bin zu Hause geblieben.",
+         "Ich bin zuhause geblieben.",
+         "Ich bin zu Hause geblieben"
+        ],
+        "why": {
+         "fr": "Ich bin zu Hause geblieben.",
+         "en": "Ich bin zu Hause geblieben.",
+         "ar": "Ich bin zu Hause geblieben."
+        },
+        "tag": "perfekt_auxiliary"
+       }
+      ]
+     }
+    },
+    {
+     "slug": "chez-le-medecin",
+     "title": {
+      "fr": "Chez le médecin : le corps et la santé",
+      "en": "At the doctor’s: body and health",
+      "ar": "عند الطبيب: البدن والصحّة"
+     },
+     "summary": {
+      "fr": "Dire où on a mal, prendre rendez-vous, comprendre le médecin.",
+      "en": "Say where it hurts, make an appointment, understand the doctor.",
+      "ar": "تقول وين يوجعك، تاخو موعد، تفهم الطبيب."
+     },
+     "min": 22,
+     "explain": {
+      "fr": "## Le corps\n\n**der Kopf** (tête), **der Hals** (gorge, cou), **der Rücken** (dos), **der Bauch** (ventre), **der Arm**, **die Hand**, **das Bein** (jambe), **der Fuß**, **das Auge**, **das Ohr**, **der Zahn** (dent).\n\n## Dire ce qui ne va pas\n\n- **Ich habe Kopfschmerzen / Bauchschmerzen / Rückenschmerzen.** (mal à…)\n- **Mein Hals tut weh.** / **Mir tut der Hals weh.** (j’ai mal à la gorge)\n- **Ich habe Fieber / Husten / Schnupfen.** (fièvre / toux / rhume)\n- **Mir ist schlecht.** (j’ai la nausée)\n- **Seit wann?** — **Seit zwei Tagen.**\n\n## Ce que dit le médecin\n\n- *Was fehlt Ihnen?* — qu’est-ce qui ne va pas ?\n- *Machen Sie bitte den Mund auf.* — ouvrez la bouche\n- *Nehmen Sie die Tabletten dreimal täglich.* — 3 fois par jour\n- *Ich schreibe Sie krank.* — je vous donne un arrêt maladie (**Krankmeldung**)\n- *Hier ist das Rezept.* — voici l’ordonnance\n\n## En Allemagne\n\n- Va d’abord chez le **Hausarzt** (médecin généraliste) avec ta **Krankenversicherungskarte** (carte d’assurance maladie).\n- Urgence vitale : **112**. Médecin de garde la nuit / le week-end : **116 117**.\n- Si tu es malade, préviens ton employeur **le jour même** et envoie l’arrêt maladie.",
+      "en": "## The body\n\n**der Kopf** (head), **der Hals** (throat, neck), **der Rücken** (back), **der Bauch** (belly), **der Arm**, **die Hand**, **das Bein** (leg), **der Fuß** (foot), **das Auge** (eye), **das Ohr** (ear), **der Zahn** (tooth).\n\n## Saying what is wrong\n\n- **Ich habe Kopfschmerzen / Bauchschmerzen / Rückenschmerzen.** (headache / stomach ache / back pain)\n- **Mein Hals tut weh.** / **Mir tut der Hals weh.** (my throat hurts)\n- **Ich habe Fieber / Husten / Schnupfen.** (fever / cough / cold)\n- **Mir ist schlecht.** (I feel sick)\n- **Seit wann?** — **Seit zwei Tagen.**\n\n## What the doctor says\n\n- *Was fehlt Ihnen?* — what’s wrong?\n- *Machen Sie bitte den Mund auf.* — open your mouth\n- *Nehmen Sie die Tabletten dreimal täglich.* — 3 times a day\n- *Ich schreibe Sie krank.* — I’ll give you a sick note (**Krankmeldung**)\n- *Hier ist das Rezept.* — here is the prescription\n\n## In Germany\n\n- First see your **Hausarzt** (GP) with your **Krankenversicherungskarte** (health insurance card).\n- Life-threatening emergency: **112**. On-call doctor at night / weekends: **116 117**.\n- If you are ill, tell your employer **the same day** and send the sick note.",
+      "ar": "## البدن\n\n**der Kopf** (راس)، **der Hals** (حلق، رقبة)، **der Rücken** (ظهر)، **der Bauch** (كرش)، **der Arm** (ذراع)، **die Hand** (يد)، **das Bein** (ساق)، **der Fuß** (رجل)، **das Auge** (عين)، **das Ohr** (ودن)، **der Zahn** (سنّة).\n\n## تقول شنوّة عندك\n\n- **Ich habe Kopfschmerzen / Bauchschmerzen / Rückenschmerzen.** (راسي / كرشي / ظهري يوجعني)\n- **Mein Hals tut weh.** / **Mir tut der Hals weh.** (حلقي يوجعني)\n- **Ich habe Fieber / Husten / Schnupfen.** (سخانة / كحّة / رواح)\n- **Mir ist schlecht.** (قلبي يقلب)\n- **Seit wann?** — **Seit zwei Tagen.**\n\n## شنوّة يقول الطبيب\n\n- *Was fehlt Ihnen?* — شنوّة بيك؟\n- *Machen Sie bitte den Mund auf.* — حلّ فمّك\n- *Nehmen Sie die Tabletten dreimal täglich.* — ثلاثة مرّات في النهار\n- *Ich schreibe Sie krank.* — نعطيك شهادة طبيّة (**Krankmeldung**)\n- *Hier ist das Rezept.* — هاي الورقة متاع الدوا (ordonnance)\n\n## في ألمانيا\n\n- امشي الأوّل للـ **Hausarzt** (طبيب عام) مع **Krankenversicherungskarte** (كارطة التأمين على المرض).\n- حالة خطيرة: **112**. طبيب الحراسة في الليل / الويكاند: **116 117**.\n- كان مريض، علّم الخدّام متاعك **في نفس النهار** وابعثلو الشهادة الطبيّة."
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Nommer les parties du corps",
+        "en": "Name body parts",
+        "ar": "تسمّي أعضاء البدن"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Décrire ses symptômes au médecin",
+        "en": "Describe your symptoms to the doctor",
+        "ar": "توصف للطبيب شنوّة عندك"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "JybuldB6q5M",
+       "by": "Learn German",
+       "title": {
+        "fr": "Chez le médecin (vidéo en anglais)",
+        "en": "At the doctor’s",
+        "ar": "عند الطبيب (فيديو بالإنقليزي)"
+       }
+      },
+      {
+       "yt": "cTJ1KFzmhbc",
+       "by": "DW Deutsch lernen",
+       "title": {
+        "fr": "Nicos Weg : chez le médecin (en allemand)",
+        "en": "Nicos Weg: at the doctor’s (in German)",
+        "ar": "Nicos Weg: عند الطبيب (بالألماني)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich habe seit gestern Kopfschmerzen.",
+       "fr": "J’ai mal à la tête depuis hier.",
+       "en": "I have had a headache since yesterday.",
+       "ar": "راسي يوجعني من البارح."
+      },
+      {
+       "de": "Mein Rücken tut weh.",
+       "fr": "J’ai mal au dos.",
+       "en": "My back hurts.",
+       "ar": "ظهري يوجعني."
+      },
+      {
+       "de": "Ich habe Fieber und Husten.",
+       "fr": "J’ai de la fièvre et je tousse.",
+       "en": "I have a fever and a cough.",
+       "ar": "عندي سخانة وكحّة."
+      },
+      {
+       "de": "Ich brauche eine Krankmeldung für meinen Arbeitgeber.",
+       "fr": "J’ai besoin d’un arrêt maladie pour mon employeur.",
+       "en": "I need a sick note for my employer.",
+       "ar": "يلزمني شهادة طبيّة للخدّام متاعي."
+      },
+      {
+       "de": "Nehmen Sie die Tabletten zweimal täglich.",
+       "fr": "Prenez les comprimés deux fois par jour.",
+       "en": "Take the tablets twice a day.",
+       "ar": "خوذ الحبوب مرّتين في النهار."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Kopf",
+       "art": "der",
+       "pl": "Köpfe",
+       "pos": "NOUN",
+       "fr": "tête",
+       "en": "head",
+       "ar": "راس"
+      },
+      {
+       "de": "Bauch",
+       "art": "der",
+       "pl": "Bäuche",
+       "pos": "NOUN",
+       "fr": "ventre",
+       "en": "belly",
+       "ar": "كرش"
+      },
+      {
+       "de": "Rücken",
+       "art": "der",
+       "pl": "Rücken",
+       "pos": "NOUN",
+       "fr": "dos",
+       "en": "back",
+       "ar": "ظهر"
+      },
+      {
+       "de": "Schmerzen",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "douleurs",
+       "en": "pain",
+       "ar": "وجيعة"
+      },
+      {
+       "de": "Fieber",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "fièvre",
+       "en": "fever",
+       "ar": "سخانة"
+      },
+      {
+       "de": "Rezept",
+       "art": "das",
+       "pl": "Rezepte",
+       "pos": "NOUN",
+       "fr": "ordonnance",
+       "en": "prescription",
+       "ar": "ordonnance"
+      },
+      {
+       "de": "krank",
+       "pos": "ADJECTIVE",
+       "fr": "malade",
+       "en": "ill, sick",
+       "ar": "مريض"
+      },
+      {
+       "de": "wehtun",
+       "pos": "VERB",
+       "fr": "faire mal",
+       "en": "to hurt",
+       "ar": "وجع"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe.",
+        "en": "Match.",
+        "ar": "ربط."
+       },
+       "pairs": [
+        [
+         "der Kopf",
+         {
+          "fr": "la tête",
+          "en": "head",
+          "ar": "الراس"
+         }
+        ],
+        [
+         "der Bauch",
+         {
+          "fr": "le ventre",
+          "en": "belly",
+          "ar": "الكرش"
+         }
+        ],
+        [
+         "das Bein",
+         {
+          "fr": "la jambe",
+          "en": "leg",
+          "ar": "الساق"
+         }
+        ],
+        [
+         "der Zahn",
+         {
+          "fr": "la dent",
+          "en": "tooth",
+          "ar": "السنّة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Kopf = tête, Bauch = ventre, Bein = jambe, Zahn = dent.",
+        "en": "Kopf = head, Bauch = belly, Bein = leg, Zahn = tooth.",
+        "ar": "Kopf = راس، Bauch = كرش، Bein = ساق، Zahn = سنّة."
+       }
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Tu as mal à la gorge. Tu dis :",
+        "en": "You have a sore throat. You say:",
+        "ar": "حلقك يوجعك. تقول:"
+       },
+       "opts": [
+        "Mein Hals tut weh.",
+        "Mein Hals ist krank.",
+        "Ich habe Hals."
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "… tut weh = … me fait mal.",
+        "en": "… tut weh = … hurts.",
+        "ar": "… tut weh = … يوجعني."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich habe ___. (mal à la tête, un seul mot)",
+        "en": "Complete: Ich habe ___. (headache, one word)",
+        "ar": "كمّل: Ich habe ___. (وجيعة راس، كلمة وحدة)"
+       },
+       "ans": [
+        [
+         "Kopfschmerzen"
+        ]
+       ],
+       "why": {
+        "fr": "Kopf + Schmerzen.",
+        "en": "Kopf + Schmerzen.",
+        "ar": "Kopf + Schmerzen."
+       }
+      },
+      {
+       "t": "mc",
+       "skill": "LISTENING",
+       "obj": 2,
+       "q": {
+        "fr": "« dreimal täglich » =",
+        "en": "\"dreimal täglich\" =",
+        "ar": "« dreimal täglich » ="
+       },
+       "opts": [
+        {
+         "fr": "trois fois par jour",
+         "en": "three times a day",
+         "ar": "ثلاثة مرّات في النهار"
+        },
+        {
+         "fr": "pendant trois jours",
+         "en": "for three days",
+         "ar": "ثلاثة أيّام"
+        },
+        {
+         "fr": "trois comprimés",
+         "en": "three tablets",
+         "ar": "ثلاثة حبوب"
+        }
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "dreimal = trois fois, täglich = par jour.",
+        "en": "dreimal = three times, täglich = daily.",
+        "ar": "dreimal = ثلاثة مرّات، täglich = في النهار."
+       }
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "En Allemagne, le numéro d’urgence est le 112.",
+        "en": "In Germany the emergency number is 112.",
+        "ar": "في ألمانيا نمرة الاستعجالي هي 112."
+       },
+       "ok": true,
+       "why": {
+        "fr": "112 pour les urgences ; 116 117 pour le médecin de garde.",
+        "en": "112 for emergencies; 116 117 for the on-call doctor.",
+        "ar": "112 للاستعجالي؛ 116 117 لطبيب الحراسة."
+       }
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "« der Rücken » =",
+         "en": "\"der Rücken\" =",
+         "ar": "« der Rücken » ="
+        },
+        "opts": [
+         {
+          "fr": "le dos",
+          "en": "the back",
+          "ar": "الظهر"
+         },
+         {
+          "fr": "le genou",
+          "en": "the knee",
+          "ar": "الركبة"
+         },
+         {
+          "fr": "l’épaule",
+          "en": "the shoulder",
+          "ar": "الكتف"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Rücken = dos.",
+         "en": "Rücken = back.",
+         "ar": "Rücken = ظهر."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "LISTENING",
+        "obj": 2,
+        "q": {
+         "fr": "Le médecin demande « Seit wann? ». Il veut savoir…",
+         "en": "The doctor asks \"Seit wann?\". He wants to know…",
+         "ar": "الطبيب يسأل « Seit wann? ». يحب يعرف…"
+        },
+        "opts": [
+         {
+          "fr": "depuis quand tu as mal",
+          "en": "since when you have been ill",
+          "ar": "من وقتاش عندك الوجيعة"
+         },
+         {
+          "fr": "où tu as mal",
+          "en": "where it hurts",
+          "ar": "وين يوجعك"
+         },
+         {
+          "fr": "ton âge",
+          "en": "your age",
+          "ar": "عمرك"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "seit wann = depuis quand.",
+         "en": "seit wann = since when.",
+         "ar": "seit wann = من وقتاش."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich habe Fieber ___ zwei Tagen. (depuis)",
+         "en": "Complete: Ich habe Fieber ___ zwei Tagen. (for)",
+         "ar": "كمّل: Ich habe Fieber ___ zwei Tagen. (من)"
+        },
+        "ans": [
+         [
+          "seit"
+         ]
+        ],
+        "why": {
+         "fr": "seit + datif.",
+         "en": "seit + dative.",
+         "ar": "seit + داتيف."
+        }
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Tu appelles le cabinet médical. Écris 2 ou 3 phrases : ton problème, depuis quand, et demande un rendez-vous.",
+         "en": "You call the doctor’s practice. Write 2 or 3 sentences: your problem, since when, and ask for an appointment.",
+         "ar": "تكلّم العيادة. اكتب جملتين ولا ثلاثة: المشكلة، من وقتاش، واطلب موعد."
+        },
+        "sample": "Guten Tag, ich habe seit drei Tagen Halsschmerzen und Fieber. Ich möchte bitte einen Termin machen.",
+        "rubric": "A1 level. Expect a symptom (Ich habe ...schmerzen / Fieber / ... tut weh), a time expression (seit + time) and a polite appointment request (Ich möchte einen Termin ...). Check basic verb conjugation and word order; tolerate small spelling errors.",
+        "why": {
+         "fr": "Exemple de bonne réponse : Guten Tag, ich habe seit drei Tagen Halsschmerzen und Fieber. Ich möchte bitte einen Termin machen.",
+         "en": "Example of a good answer: Guten Tag, ich habe seit drei Tagen Halsschmerzen und Fieber. Ich möchte bitte einen Termin machen.",
+         "ar": "مثال على جواب باهي: Guten Tag, ich habe seit drei Tagen Halsschmerzen und Fieber. Ich möchte bitte einen Termin machen."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "travail-et-metiers",
+     "title": {
+      "fr": "Le travail et les métiers",
+      "en": "Work and jobs",
+      "ar": "الخدمة والمهن"
+     },
+     "summary": {
+      "fr": "Dire son métier, où on travaille, ses horaires — et l’Ausbildung.",
+      "en": "Say your job, where you work, your hours — and the Ausbildung.",
+      "ar": "تقول مهنتك، وين تخدم، أوقاتك — والـ Ausbildung."
+     },
+     "min": 20,
+     "explain": {
+      "fr": "## Les métiers : masculin et féminin\n\nLa plupart des métiers ont une forme féminine en **-in** :\n\n| Masculin | Féminin | |\n|---|---|---|\n| der Lehrer | die Lehrer**in** | professeur |\n| der Arzt | die **Ä**rzt**in** | médecin |\n| der Ingenieur | die Ingenieur**in** | ingénieur |\n| der Pfleger | die Pfleger**in** | soignant(e) |\n| der Koch | die K**ö**ch**in** | cuisinier |\n| der Verkäufer | die Verkäufer**in** | vendeur |\n| der Elektriker | die Elektriker**in** | électricien |\n\n## Parler de son travail\n\n- **Was sind Sie von Beruf?** / **Was machst du beruflich?** — quel est votre métier ?\n- **Ich bin Krankenpfleger.** (sans article !)\n- **Ich arbeite als Mechatroniker bei BMW.** (comme… chez…)\n- **Ich arbeite Vollzeit / Teilzeit.** (temps plein / partiel)\n- **Ich habe Schichtdienst.** (travail en équipes)\n- **Ich mache eine Ausbildung zur Pflegefachfrau.**\n- **Ich suche Arbeit.** / **Ich bin arbeitslos.**\n\n## L’Ausbildung\n\nC’est une formation professionnelle en alternance (2 à 3,5 ans) : école professionnelle (**Berufsschule**) + entreprise, **avec un salaire** (**Ausbildungsvergütung**) dès le début. Pour beaucoup de métiers, le niveau **B1 ou B2** est demandé.",
+      "en": "## Jobs: masculine and feminine\n\nMost jobs have a feminine form in **-in**:\n\n| Masculine | Feminine | |\n|---|---|---|\n| der Lehrer | die Lehrer**in** | teacher |\n| der Arzt | die **Ä**rzt**in** | doctor |\n| der Ingenieur | die Ingenieur**in** | engineer |\n| der Pfleger | die Pfleger**in** | carer |\n| der Koch | die K**ö**ch**in** | cook |\n| der Verkäufer | die Verkäufer**in** | sales assistant |\n| der Elektriker | die Elektriker**in** | electrician |\n\n## Talking about work\n\n- **Was sind Sie von Beruf?** / **Was machst du beruflich?** — what do you do?\n- **Ich bin Krankenpfleger.** (no article!)\n- **Ich arbeite als Mechatroniker bei BMW.** (as… at…)\n- **Ich arbeite Vollzeit / Teilzeit.** (full-time / part-time)\n- **Ich habe Schichtdienst.** (shift work)\n- **Ich mache eine Ausbildung zur Pflegefachfrau.**\n- **Ich suche Arbeit.** / **Ich bin arbeitslos.**\n\n## The Ausbildung\n\nA dual vocational training (2 to 3.5 years): vocational school (**Berufsschule**) + company, **paid** (**Ausbildungsvergütung**) from day one. Many jobs require **B1 or B2** German.",
+      "ar": "## المهن: مذكّر ومؤنّث\n\nأغلب المهن عندهم صيغة مؤنّثة بـ **-in**:\n\n| مذكّر | مؤنّث | |\n|---|---|---|\n| der Lehrer | die Lehrer**in** | أستاذ |\n| der Arzt | die **Ä**rzt**in** | طبيب |\n| der Ingenieur | die Ingenieur**in** | مهندس |\n| der Pfleger | die Pfleger**in** | ممرّض |\n| der Koch | die K**ö**ch**in** | طبّاخ |\n| der Verkäufer | die Verkäufer**in** | بيّاع |\n| der Elektriker | die Elektriker**in** | تريسيان |\n\n## تحكي على خدمتك\n\n- **Was sind Sie von Beruf?** / **Was machst du beruflich?** — شنوّة تخدم؟\n- **Ich bin Krankenpfleger.** (بلا أداة!)\n- **Ich arbeite als Mechatroniker bei BMW.** (كـ… عند…)\n- **Ich arbeite Vollzeit / Teilzeit.** (وقت كامل / نص وقت)\n- **Ich habe Schichtdienst.** (خدمة بالفرق)\n- **Ich mache eine Ausbildung zur Pflegefachfrau.**\n- **Ich suche Arbeit.** / **Ich bin arbeitslos.**\n\n## الـ Ausbildung\n\nتكوين مهني بالتداول (من 2 لـ 3 سنين ونص): مدرسة مهنية (**Berufsschule**) + شركة، **بشهريّة** (**Ausbildungsvergütung**) من الأوّل. برشا مهن يطلبو مستوى **B1 ولا B2**."
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Nommer les métiers au masculin et au féminin",
+        "en": "Name jobs in masculine and feminine",
+        "ar": "تسمّي المهن بالمذكّر والمؤنّث"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Présenter son travail ou sa formation",
+        "en": "Present your job or training",
+        "ar": "تعرّف بخدمتك ولا تكوينك"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "XTrsVMe6_mI",
+       "by": "Learn German with Anja",
+       "title": {
+        "fr": "Les métiers en allemand (vidéo en anglais)",
+        "en": "German professions",
+        "ar": "المهن بالألماني (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Was sind Sie von Beruf? — Ich bin Ingenieurin.",
+       "fr": "Quel est votre métier ? — Je suis ingénieure.",
+       "en": "What do you do? — I am an engineer.",
+       "ar": "شنوّة مهنتك؟ — أنا مهندسة."
+      },
+      {
+       "de": "Ich arbeite als Koch in einem Restaurant.",
+       "fr": "Je travaille comme cuisinier dans un restaurant.",
+       "en": "I work as a cook in a restaurant.",
+       "ar": "نخدم طبّاخ في ريستورون."
+      },
+      {
+       "de": "Meine Schwester macht eine Ausbildung zur Pflegefachfrau.",
+       "fr": "Ma sœur fait une formation d’infirmière.",
+       "en": "My sister is training to be a nurse.",
+       "ar": "أختي تعمل Ausbildung في التمريض."
+      },
+      {
+       "de": "Ich arbeite Teilzeit, 20 Stunden pro Woche.",
+       "fr": "Je travaille à temps partiel, 20 heures par semaine.",
+       "en": "I work part-time, 20 hours a week.",
+       "ar": "نخدم نص وقت، 20 ساعة في الجمعة."
+      },
+      {
+       "de": "Im Krankenhaus habe ich Schichtdienst.",
+       "fr": "À l’hôpital, je travaille en équipes.",
+       "en": "At the hospital I do shift work.",
+       "ar": "في السبيطار نخدم بالفرق."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Beruf",
+       "art": "der",
+       "pl": "Berufe",
+       "pos": "NOUN",
+       "fr": "métier",
+       "en": "job, profession",
+       "ar": "مهنة"
+      },
+      {
+       "de": "Arbeitgeber",
+       "art": "der",
+       "pl": "Arbeitgeber",
+       "pos": "NOUN",
+       "fr": "employeur",
+       "en": "employer",
+       "ar": "الخدّام / المؤجّر"
+      },
+      {
+       "de": "Ausbildung",
+       "art": "die",
+       "pl": "Ausbildungen",
+       "pos": "NOUN",
+       "fr": "formation professionnelle",
+       "en": "vocational training",
+       "ar": "تكوين مهني"
+      },
+      {
+       "de": "Stelle",
+       "art": "die",
+       "pl": "Stellen",
+       "pos": "NOUN",
+       "fr": "poste, emploi",
+       "en": "job, position",
+       "ar": "بلاصة خدمة"
+      },
+      {
+       "de": "Vollzeit",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "temps plein",
+       "en": "full-time",
+       "ar": "وقت كامل"
+      },
+      {
+       "de": "Pfleger",
+       "art": "der",
+       "pl": "Pfleger",
+       "pos": "NOUN",
+       "fr": "soignant, aide-soignant",
+       "en": "carer",
+       "ar": "ممرّض"
+      },
+      {
+       "de": "arbeitslos",
+       "pos": "ADJECTIVE",
+       "fr": "au chômage",
+       "en": "unemployed",
+       "ar": "بطّال"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Féminin de « der Arzt » :",
+        "en": "Feminine of \"der Arzt\":",
+        "ar": "مؤنّث « der Arzt »:"
+       },
+       "opts": [
+        "die Ärztin",
+        "die Arztin",
+        "die Ärzte"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Arzt → Ärztin (avec umlaut).",
+        "en": "Arzt → Ärztin (with umlaut).",
+        "ar": "Arzt ← Ärztin (مع umlaut)."
+       },
+       "tag": "job_feminine"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Quelle phrase est correcte ?",
+        "en": "Which sentence is correct?",
+        "ar": "أنا جملة صحيحة؟"
+       },
+       "opts": [
+        "Ich bin Lehrer.",
+        "Ich bin ein Lehrer von Beruf ist.",
+        "Ich Lehrer bin."
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Métier sans article : Ich bin Lehrer.",
+        "en": "Job without article: Ich bin Lehrer.",
+        "ar": "المهنة بلا أداة: Ich bin Lehrer."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich arbeite ___ Verkäuferin. (comme)",
+        "en": "Complete: Ich arbeite ___ Verkäuferin. (as)",
+        "ar": "كمّل: Ich arbeite ___ Verkäuferin. (كـ)"
+       },
+       "ans": [
+        [
+         "als"
+        ]
+       ],
+       "why": {
+        "fr": "arbeiten als = travailler comme.",
+        "en": "arbeiten als = work as.",
+        "ar": "arbeiten als = تخدم كـ."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe.",
+        "en": "Match.",
+        "ar": "ربط."
+       },
+       "pairs": [
+        [
+         "Vollzeit",
+         {
+          "fr": "temps plein",
+          "en": "full-time",
+          "ar": "وقت كامل"
+         }
+        ],
+        [
+         "Teilzeit",
+         {
+          "fr": "temps partiel",
+          "en": "part-time",
+          "ar": "نص وقت"
+         }
+        ],
+        [
+         "arbeitslos",
+         {
+          "fr": "au chômage",
+          "en": "unemployed",
+          "ar": "بطّال"
+         }
+        ],
+        [
+         "Schichtdienst",
+         {
+          "fr": "travail en équipes",
+          "en": "shift work",
+          "ar": "خدمة بالفرق"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Vollzeit / Teilzeit / arbeitslos / Schichtdienst.",
+        "en": "Vollzeit / Teilzeit / arbeitslos / Schichtdienst.",
+        "ar": "Vollzeit / Teilzeit / arbeitslos / Schichtdienst."
+       }
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "Pendant une Ausbildung, on reçoit un salaire.",
+        "en": "During an Ausbildung you get paid.",
+        "ar": "في الـ Ausbildung تاخو شهريّة."
+       },
+       "ok": true,
+       "why": {
+        "fr": "Oui : l’Ausbildungsvergütung.",
+        "en": "Yes: the Ausbildungsvergütung.",
+        "ar": "إيه: الـ Ausbildungsvergütung."
+       }
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Féminin de « der Koch » :",
+         "en": "Feminine of \"der Koch\":",
+         "ar": "مؤنّث « der Koch »:"
+        },
+        "opts": [
+         "die Köchin",
+         "die Kochin",
+         "die Köche"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Koch → Köchin.",
+         "en": "Koch → Köchin.",
+         "ar": "Koch ← Köchin."
+        },
+        "tag": "job_feminine"
+       },
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "On te demande « Was machst du beruflich? ». On veut savoir…",
+         "en": "You are asked \"Was machst du beruflich?\". They want to know…",
+         "ar": "سألوك « Was machst du beruflich? ». يحبّو يعرفو…"
+        },
+        "opts": [
+         {
+          "fr": "ton métier",
+          "en": "your job",
+          "ar": "مهنتك"
+         },
+         {
+          "fr": "tes loisirs",
+          "en": "your hobbies",
+          "ar": "الهوايات متاعك"
+         },
+         {
+          "fr": "ton adresse",
+          "en": "your address",
+          "ar": "عنوانك"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "beruflich = professionnellement.",
+         "en": "beruflich = professionally.",
+         "ar": "beruflich = في الخدمة."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich mache eine ___ zum Elektriker. (formation professionnelle)",
+         "en": "Complete: Ich mache eine ___ zum Elektriker. (vocational training)",
+         "ar": "كمّل: Ich mache eine ___ zum Elektriker. (تكوين مهني)"
+        },
+        "ans": [
+         [
+          "Ausbildung"
+         ]
+        ],
+        "why": {
+         "fr": "eine Ausbildung machen.",
+         "en": "eine Ausbildung machen.",
+         "ar": "eine Ausbildung machen."
+        }
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Écris 2 ou 3 phrases sur ton métier (ou le métier que tu veux faire en Allemagne).",
+         "en": "Write 2 or 3 sentences about your job (or the job you want in Germany).",
+         "ar": "اكتب جملتين ولا ثلاثة على مهنتك (ولا المهنة اللي تحب تخدمها في ألمانيا)."
+        },
+        "sample": "Ich bin Elektriker. Ich arbeite Vollzeit bei einer Firma in Tunis. In Deutschland möchte ich eine Ausbildung machen.",
+        "rubric": "A1 level. Accept correct simple sentences about a job: Ich bin + job (no article), Ich arbeite als/bei ..., Vollzeit/Teilzeit, or a wish with möchten + infinitive at the end. Check verb position and conjugation; tolerate minor spelling slips.",
+        "why": {
+         "fr": "Exemple de bonne réponse : Ich bin Elektriker. Ich arbeite Vollzeit bei einer Firma in Tunis. In Deutschland möchte ich eine Ausbildung machen.",
+         "en": "Example of a good answer: Ich bin Elektriker. Ich arbeite Vollzeit bei einer Firma in Tunis. In Deutschland möchte ich eine Ausbildung machen.",
+         "ar": "مثال على جواب باهي: Ich bin Elektriker. Ich arbeite Vollzeit bei einer Firma in Tunis. In Deutschland möchte ich eine Ausbildung machen."
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "slug": "examen-a1",
+   "title": {
+    "fr": "Examen A1",
+    "en": "A1 exam",
+    "ar": "امتحان A1"
+   },
+   "description": {
+    "fr": "Valide le niveau A1 et obtiens ton certificat.",
+    "en": "Validate level A1 and earn your certificate.",
+    "ar": "ثبّت مستوى A1 وخوذ الشهادة."
+   },
+   "lessons": [
+    {
+     "slug": "examen-final-a1",
+     "kind": "EXAM",
+     "title": {
+      "fr": "Examen final A1",
+      "en": "A1 final exam",
+      "ar": "الامتحان النهائي A1"
+     },
+     "summary": {
+      "fr": "25 questions sur le niveau A1 : grammaire, vocabulaire, lecture, écriture. 70 % pour réussir.",
+      "en": "25 questions on level A1: grammar, vocabulary, reading, writing. 70% to pass.",
+      "ar": "25 سؤال على مستوى A1: قواعد، كلمات، قراية، كتيبة. 70% باش تنجح."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Comment se passe l’examen\n\n- **25 questions** couvrant tout le niveau A1 : présent, verbes irréguliers et séparables, accusatif, datif, verbes de modalité, possessifs, Perfekt, l’heure, les rendez-vous, les courses, la ville, le logement, la santé et le travail.\n- Deux petits textes à écrire, corrigés selon une grille.\n- Il faut **70 %** pour réussir. Tu peux le repasser après révision.\n\n## Quand tu réussis\n\nTu obtiens ton **certificat DeutschPath A1**, vérifiable en ligne avec son code.\n\n⚠️ Pour un visa (regroupement familial, travail), il faut un certificat **officiel** (Goethe, telc, ÖSD). Ce niveau A1 t’y prépare : les épreuves officielles testent les mêmes compétences.\n\n**Viel Erfolg!**",
+      "en": "## How the exam works\n\n- **25 questions** covering all of A1: present tense, irregular and separable verbs, accusative, dative, modal verbs, possessives, Perfekt, telling the time, appointments, shopping, the city, housing, health and work.\n- Two short texts to write, marked with a rubric.\n- You need **70%** to pass. You can retake it after revising.\n\n## When you pass\n\nYou earn your **DeutschPath A1 certificate**, verifiable online with its code.\n\n⚠️ For a visa (family reunion, work) you need an **official** certificate (Goethe, telc, ÖSD). This A1 level prepares you for it: the official exams test the same skills.\n\n**Viel Erfolg!**",
+      "ar": "## كيفاش يتعدّى الامتحان\n\n- **25 سؤال** على مستوى A1 الكل: الحاضر، الأفعال الشاذّة والمنفصلة، الأكوزاتيف، الداتيف، أفعال الإمكانية، الملكيّة، الـ Perfekt، الوقت، المواعيد، القضيان، المدينة، السكنى، الصحّة والخدمة.\n- زوز نصوص صغار تكتبهم، يتصلّحو حسب شبكة.\n- لازمك **70%** باش تنجح. تنجم تعاودو بعد المراجعة.\n\n## كي تنجح\n\nتاخو **شهادة DeutschPath A1**، تتثبّت على الإنترنت بالكود متاعها.\n\n⚠️ للفيزا (لمّ الشمل، الخدمة) لازمك شهادة **رسمية** (Goethe، telc، ÖSD). مستوى A1 هذا يحضّرك ليها: الامتحانات الرسمية تخدم على نفس المهارات.\n\n**Viel Erfolg!**"
+     },
+     "obj": [
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Valider l’ensemble du niveau A1",
+        "en": "Validate the whole A1 level",
+        "ar": "تثبّت مستوى A1 الكل"
+       }
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "title": {
+       "fr": "Examen final A1",
+       "en": "A1 final exam",
+       "ar": "الامتحان النهائي A1"
+      },
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Du ___ in einem Krankenhaus. (arbeiten)",
+         "en": "Complete: Du ___ in einem Krankenhaus. (arbeiten)",
+         "ar": "كمّل: Du ___ in einem Krankenhaus. (arbeiten)"
+        },
+        "ans": [
+         [
+          "arbeitest"
+         ]
+        ],
+        "why": {
+         "fr": "du arbeitest.",
+         "en": "du arbeitest.",
+         "ar": "du arbeitest."
+        },
+        "tag": "verb_ending"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Er ___ jeden Tag die Zeitung. (lesen)",
+         "en": "Complete: Er ___ jeden Tag die Zeitung. (lesen)",
+         "ar": "كمّل: Er ___ jeden Tag die Zeitung. (lesen)"
+        },
+        "opts": [
+         "liest",
+         "lest",
+         "lesst"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "e → ie : er liest.",
+         "en": "e → ie: er liest.",
+         "ar": "e ← ie: er liest."
+        },
+        "tag": "verb_stem_change"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Quelle phrase est correcte ?",
+         "en": "Which sentence is correct?",
+         "ar": "أنا جملة صحيحة؟"
+        },
+        "opts": [
+         "Am Wochenende besuche ich meine Eltern.",
+         "Am Wochenende ich besuche meine Eltern.",
+         "Am Wochenende besuche meine Eltern ich."
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Verbe en position 2, puis le sujet.",
+         "en": "Verb in position 2, then the subject.",
+         "ar": "الفعل في البلاصة 2، من بعد الفاعل."
+        },
+        "tag": "verb_position_v2"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Ich habe ___ Bruder und zwei Schwestern.",
+         "en": "Complete: Ich habe ___ Bruder und zwei Schwestern.",
+         "ar": "كمّل: Ich habe ___ Bruder und zwei Schwestern."
+        },
+        "opts": [
+         "einen",
+         "ein",
+         "eine"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Accusatif masculin : einen.",
+         "en": "Masculine accusative: einen.",
+         "ar": "أكوزاتيف مذكّر: einen."
+        },
+        "tag": "accusative_masculine"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Ich habe heute ___ Zeit. (pas de)",
+         "en": "Complete: Ich habe heute ___ Zeit. (no)",
+         "ar": "كمّل: Ich habe heute ___ Zeit. (ما عنديش)"
+        },
+        "ans": [
+         [
+          "keine"
+         ]
+        ],
+        "why": {
+         "fr": "die Zeit → keine.",
+         "en": "die Zeit → keine.",
+         "ar": "die Zeit ← keine."
+        },
+        "tag": "negation_kein_nicht"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Pluriel de « die Wohnung » :",
+         "en": "Plural of \"die Wohnung\":",
+         "ar": "جمع « die Wohnung »:"
+        },
+        "opts": [
+         "die Wohnungen",
+         "die Wohnunge",
+         "die Wohnungs"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Féminin → -en.",
+         "en": "Feminine → -en.",
+         "ar": "مؤنّث ← -en."
+        },
+        "tag": "plural_form"
+       },
+       {
+        "t": "mc",
+        "skill": "LISTENING",
+        "q": {
+         "fr": "« halb sieben » =",
+         "en": "\"halb sieben\" =",
+         "ar": "« halb sieben » ="
+        },
+        "opts": [
+         "6:30",
+         "7:30",
+         "7:00"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "halb sieben = 6 h 30.",
+         "en": "halb sieben = 6:30.",
+         "ar": "halb sieben = 6:30."
+        },
+        "tag": "time_halb"
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Remets dans l’ordre : « Je me lève à 6 heures. »",
+         "en": "Put in order: \"I get up at 6.\"",
+         "ar": "رتّب: « نقوم مع الستّة. »"
+        },
+        "words": [
+         "Ich",
+         "stehe",
+         "um",
+         "6 Uhr",
+         "auf."
+        ],
+        "why": {
+         "fr": "Ich stehe um 6 Uhr auf.",
+         "en": "Ich stehe um 6 Uhr auf.",
+         "ar": "Ich stehe um 6 Uhr auf."
+        },
+        "tag": "separable_verb"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Der Termin ist ___ Dienstag ___ 15 Uhr.",
+         "en": "Complete: Der Termin ist ___ Dienstag ___ 15 Uhr.",
+         "ar": "كمّل: Der Termin ist ___ Dienstag ___ 15 Uhr."
+        },
+        "ans": [
+         [
+          "am"
+         ],
+         [
+          "um"
+         ]
+        ],
+        "why": {
+         "fr": "am + jour, um + heure.",
+         "en": "am + day, um + time.",
+         "ar": "am + نهار، um + ساعة."
+        },
+        "tag": "time_preposition"
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "q": {
+         "fr": "Au supermarché : « Bar oder mit Karte? » concerne…",
+         "en": "At the supermarket: \"Bar oder mit Karte?\" is about…",
+         "ar": "في السوبرماركت: « Bar oder mit Karte? » على…"
+        },
+        "opts": [
+         {
+          "fr": "le paiement",
+          "en": "payment",
+          "ar": "الخلاص"
+         },
+         {
+          "fr": "les sacs",
+          "en": "bags",
+          "ar": "السوايك"
+         },
+         {
+          "fr": "la consigne",
+          "en": "the deposit",
+          "ar": "الكفالة"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Payer en espèces ou par carte.",
+         "en": "Paying cash or by card.",
+         "ar": "تخلص كاش ولا بالكارطة."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Ich ___ heute Abend arbeiten. (müssen)",
+         "en": "Complete: Ich ___ heute Abend arbeiten. (müssen)",
+         "ar": "كمّل: Ich ___ heute Abend arbeiten. (müssen)"
+        },
+        "ans": [
+         [
+          "muss"
+         ]
+        ],
+        "why": {
+         "fr": "ich muss.",
+         "en": "ich muss.",
+         "ar": "ich muss."
+        },
+        "tag": "modal_conjugation"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Panneau à l’hôpital : « Hier darf man nicht rauchen. »",
+         "en": "Hospital sign: \"Hier darf man nicht rauchen.\"",
+         "ar": "لافتة في السبيطار: « Hier darf man nicht rauchen. »"
+        },
+        "opts": [
+         {
+          "fr": "Il est interdit de fumer ici.",
+          "en": "Smoking is not allowed here.",
+          "ar": "ممنوع التدخين هوني."
+         },
+         {
+          "fr": "On n’est pas obligé de fumer ici.",
+          "en": "You don’t have to smoke here.",
+          "ar": "موش لازم تدخّن هوني."
+         },
+         {
+          "fr": "On peut fumer ici.",
+          "en": "You can smoke here.",
+          "ar": "تنجم تدخّن هوني."
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "nicht dürfen = interdiction.",
+         "en": "nicht dürfen = prohibition.",
+         "ar": "nicht dürfen = منع."
+        },
+        "tag": "modal_meaning"
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Remets dans l’ordre : « Peux-tu m’aider ? »",
+         "en": "Put in order: \"Can you help me?\"",
+         "ar": "رتّب: « تنجم تعاوني؟ »"
+        },
+        "words": [
+         "Kannst",
+         "du",
+         "mir",
+         "helfen?"
+        ],
+        "why": {
+         "fr": "Kannst du mir helfen?",
+         "en": "Kannst du mir helfen?",
+         "ar": "Kannst du mir helfen?"
+        },
+        "tag": "modal_word_order"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Nadia und ___ Mann wohnen in Bremen.",
+         "en": "Nadia und ___ Mann wohnen in Bremen.",
+         "ar": "Nadia und ___ Mann wohnen in Bremen."
+        },
+        "opts": [
+         "ihr",
+         "sein",
+         "ihre"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Possesseur féminin, der Mann → ihr.",
+         "en": "Female owner, der Mann → ihr.",
+         "ar": "المالكة مؤنّثة، der Mann ← ihr."
+        },
+        "tag": "possessive"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Ich fahre mit ___ U-Bahn. (die U-Bahn)",
+         "en": "Complete: Ich fahre mit ___ U-Bahn. (die U-Bahn)",
+         "ar": "كمّل: Ich fahre mit ___ U-Bahn. (die U-Bahn)"
+        },
+        "opts": [
+         "der",
+         "die",
+         "den"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "mit + datif, féminin → der.",
+         "en": "mit + dative, feminine → der.",
+         "ar": "mit + داتيف، مؤنّث ← der."
+        },
+        "tag": "dative_article"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Morgen gehe ich ___ Arzt. (zu + dem)",
+         "en": "Complete: Morgen gehe ich ___ Arzt. (zu + dem)",
+         "ar": "كمّل: Morgen gehe ich ___ Arzt. (zu + dem)"
+        },
+        "ans": [
+         [
+          "zum"
+         ]
+        ],
+        "why": {
+         "fr": "zu dem = zum.",
+         "en": "zu dem = zum.",
+         "ar": "zu dem = zum."
+        },
+        "tag": "dative_contraction"
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "q": {
+         "fr": "Annonce : « 2-Zi.-Whg., 55 m², KM 480 €, NK 120 € ». Le loyer charges comprises est de…",
+         "en": "Ad: \"2-Zi.-Whg., 55 m², KM 480 €, NK 120 €\". The rent including charges is…",
+         "ar": "إعلان: « 2-Zi.-Whg., 55 m², KM 480 €, NK 120 € ». الكراء بالمصاريف…"
+        },
+        "opts": [
+         "600 €",
+         "480 €",
+         "360 €"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Warmmiete = 480 + 120 = 600 €.",
+         "en": "Warmmiete = 480 + 120 = €600.",
+         "ar": "Warmmiete = 480 + 120 = 600 أورو."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "LISTENING",
+        "q": {
+         "fr": "« Gehen Sie geradeaus und dann die erste Straße links. » →",
+         "en": "\"Gehen Sie geradeaus und dann die erste Straße links.\" →",
+         "ar": "« Gehen Sie geradeaus und dann die erste Straße links. » ←"
+        },
+        "opts": [
+         {
+          "fr": "tout droit, puis 1re rue à gauche",
+          "en": "straight on, then 1st street left",
+          "ar": "دغري، من بعد أوّل شارع على اليسار"
+         },
+         {
+          "fr": "à gauche, puis tout droit",
+          "en": "left, then straight on",
+          "ar": "يسار، من بعد دغري"
+         },
+         {
+          "fr": "1re rue à droite",
+          "en": "1st street right",
+          "ar": "أوّل شارع على اليمين"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "geradeaus = tout droit, links = gauche.",
+         "en": "geradeaus = straight on, links = left.",
+         "ar": "geradeaus = دغري، links = يسار."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Ich habe gestern Brot ___. (kaufen)",
+         "en": "Complete: Ich habe gestern Brot ___. (kaufen)",
+         "ar": "كمّل: Ich habe gestern Brot ___. (kaufen)"
+        },
+        "ans": [
+         [
+          "gekauft"
+         ]
+        ],
+        "why": {
+         "fr": "kaufen → gekauft.",
+         "en": "kaufen → gekauft.",
+         "ar": "kaufen ← gekauft."
+        },
+        "tag": "participle_form"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Wir ___ letztes Jahr nach Deutschland gekommen.",
+         "en": "Complete: Wir ___ letztes Jahr nach Deutschland gekommen.",
+         "ar": "كمّل: Wir ___ letztes Jahr nach Deutschland gekommen."
+        },
+        "opts": [
+         "sind",
+         "haben",
+         "hat"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "kommen (déplacement) → sein.",
+         "en": "kommen (movement) → sein.",
+         "ar": "kommen (حركة) ← sein."
+        },
+        "tag": "perfekt_auxiliary"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Er hat seine Mutter ___. (anrufen)",
+         "en": "Complete: Er hat seine Mutter ___. (anrufen)",
+         "ar": "كمّل: Er hat seine Mutter ___. (anrufen)"
+        },
+        "ans": [
+         [
+          "angerufen"
+         ]
+        ],
+        "why": {
+         "fr": "an-ge-rufen.",
+         "en": "an-ge-rufen.",
+         "ar": "an-ge-rufen."
+        },
+        "tag": "participle_form"
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "q": {
+         "fr": "« Ich habe Bauchschmerzen » veut dire…",
+         "en": "\"Ich habe Bauchschmerzen\" means…",
+         "ar": "« Ich habe Bauchschmerzen » معناها…"
+        },
+        "opts": [
+         {
+          "fr": "j’ai mal au ventre",
+          "en": "I have a stomach ache",
+          "ar": "كرشي توجعني"
+         },
+         {
+          "fr": "j’ai mal au dos",
+          "en": "I have back pain",
+          "ar": "ظهري يوجعني"
+         },
+         {
+          "fr": "j’ai de la fièvre",
+          "en": "I have a fever",
+          "ar": "عندي سخانة"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Bauch = ventre.",
+         "en": "Bauch = belly.",
+         "ar": "Bauch = كرش."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "q": {
+         "fr": "Féminin de « der Lehrer » :",
+         "en": "Feminine of \"der Lehrer\":",
+         "ar": "مؤنّث « der Lehrer »:"
+        },
+        "opts": [
+         "die Lehrerin",
+         "die Lehrin",
+         "die Lehrer"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Lehrer + in.",
+         "en": "Lehrer + in.",
+         "ar": "Lehrer + in."
+        },
+        "tag": "job_feminine"
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "q": {
+         "fr": "Écris un message (3 à 5 phrases) à ton professeur : tu es malade, tu ne peux pas venir au cours demain, et tu demandes les devoirs.",
+         "en": "Write a message (3 to 5 sentences) to your teacher: you are ill, you can’t come to class tomorrow, and you ask for the homework.",
+         "ar": "اكتب ميساج (3 لـ 5 جمل) للأستاذ متاعك: إنت مريض، ما تنجمش تجي للكور غدوة، وتطلب الواجبات."
+        },
+        "sample": "Liebe Frau Schmidt, ich bin leider krank. Ich habe Fieber und Kopfschmerzen. Morgen kann ich nicht zum Kurs kommen. Können Sie mir bitte die Hausaufgaben schicken? Viele Grüße, Amira",
+        "rubric": "A1 final exam, writing. Full credit if the message has a greeting and closing, says the person is ill (with a symptom), says they cannot come tomorrow (modal verb können + infinitive at the end) and politely asks for the homework. Partial credit if one point is missing or there are several verb-position errors. Ignore minor spelling mistakes.",
+        "pts": 3,
+        "why": {
+         "fr": "Exemple de bonne réponse : Liebe Frau Schmidt, ich bin leider krank. Ich habe Fieber und Kopfschmerzen. Morgen kann ich nicht zum Kurs kommen. Können Sie mir bitte die Hausaufgaben schicken? Viele Grüße, Amira",
+         "en": "Example of a good answer: Liebe Frau Schmidt, ich bin leider krank. Ich habe Fieber und Kopfschmerzen. Morgen kann ich nicht zum Kurs kommen. Können Sie mir bitte die Hausaufgaben schicken? Viele Grüße, Amira",
+         "ar": "مثال على جواب باهي: Liebe Frau Schmidt, ich bin leider krank. Ich habe Fieber und Kopfschmerzen. Morgen kann ich nicht zum Kurs kommen. Können Sie mir bitte die Hausaufgaben schicken? Viele Grüße, Amira"
+        }
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "q": {
+         "fr": "Raconte ton dernier week-end en 3 phrases au Perfekt.",
+         "en": "Describe your last weekend in 3 sentences in the Perfekt.",
+         "ar": "احكي على الويكاند اللي فات في 3 جمل بالـ Perfekt."
+        },
+        "sample": "Am Samstag habe ich eingekauft. Am Nachmittag bin ich zu meinem Bruder gefahren. Am Sonntag habe ich Deutsch gelernt.",
+        "rubric": "A1 final exam, writing. Full credit for three understandable sentences in the Perfekt with correct auxiliary (haben/sein) and participle at the end. Partial credit if the auxiliary choice or participle form is wrong in one sentence. Ignore minor spelling slips.",
+        "pts": 3,
+        "why": {
+         "fr": "Exemple de bonne réponse : Am Samstag habe ich eingekauft. Am Nachmittag bin ich zu meinem Bruder gefahren. Am Sonntag habe ich Deutsch gelernt.",
+         "en": "Example of a good answer: Am Samstag habe ich eingekauft. Am Nachmittag bin ich zu meinem Bruder gefahren. Am Sonntag habe ich Deutsch gelernt.",
+         "ar": "مثال على جواب باهي: Am Samstag habe ich eingekauft. Am Nachmittag bin ich zu meinem Bruder gefahren. Am Sonntag habe ich Deutsch gelernt."
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1038 @@
+{
+ "cefr": "B2",
+ "position": 5,
+ "title": {
+  "fr": "B2 · Études et vie professionnelle",
+  "en": "B2 · Study and professional life",
+  "ar": "B2 · القراية والحياة المهنية"
+ },
+ "description": {
+  "fr": "Écrire dans un style soutenu, rapporter des propos (Konjunktiv I), nuancer avec les modaux, maîtriser le passif et ses alternatives, présenter, réclamer et argumenter. Niveau souvent exigé pour la reconnaissance des diplômes (santé), les études et les postes qualifiés.",
+  "en": "Write in a formal style, report speech (Konjunktiv I), add nuance with modal verbs, master the passive and its alternatives, present, complain and argue. Often required for recognition of qualifications (healthcare), university studies and skilled jobs.",
+  "ar": "تكتب بأسلوب راقي، تنقل الكلام (Konjunktiv I)، تفصّل بأفعال الإمكانية، تتحكّم في المجهول وبدائلو، تقدّم، تشكي وتقدّم حجج. ياسر مرّات يطلبوه لمعادلة الشهايد (الصحّة)، القراية والخدمات المؤهّلة."
+ },
+ "modules": [
+  {
+   "slug": "grammaire-fine",
+   "title": {
+    "fr": "La grammaire fine du B2",
+    "en": "Fine-tuning B2 grammar",
+    "ar": "القواعد الدقيقة متاع B2"
+   },
+   "description": {
+    "fr": "n-déclinaison, adjectifs substantivés et sans article, prépositions soutenues.",
+    "en": "n-declension, adjectival nouns and articleless adjectives, formal prepositions.",
+    "ar": "تصريف الـ n، الصفات كأسماء ومن غير أداة، حروف الجرّ الراقية."
+   },
+   "lessons": [
+    {
+     "slug": "n-declinaison",
+     "title": {
+      "fr": "La n-déclinaison : den Kollegen, dem Kunden",
+      "en": "The n-declension: den Kollegen, dem Kunden",
+      "ar": "تصريف الـ n: den Kollegen، dem Kunden"
+     },
+     "summary": {
+      "fr": "Les noms masculins qui prennent -n ou -en partout sauf au nominatif.",
+      "en": "Masculine nouns that take -n or -en everywhere except the nominative.",
+      "ar": "الأسماء المذكّرة اللي ياخذو -n ولا -en في كل بلاصة إلّا النوميناتيف."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Le principe\n\nUn petit groupe de noms **masculins** prend **-(e)n** à **tous les cas sauf le nominatif singulier**.\n\n| | singulier | pluriel |\n|---|---|---|\n| nominatif | der Kunde | die Kunde**n** |\n| accusatif | den Kunde**n** | die Kunde**n** |\n| datif | dem Kunde**n** | den Kunde**n** |\n| génitif | des Kunde**n** | der Kunde**n** |\n\n*Ich habe **den Kunden** angerufen.* · *Ich spreche mit **dem Kollegen**.* · *das Büro **des Präsidenten***\n\n## Comment les reconnaître\n\n1. Masculins en **-e** (personnes, animaux) : der Kolleg**e**, der Kund**e**, der Jung**e**, der Neff**e**, der Löw**e**, der Deutsch**e**…\n2. Masculins en **-ent, -ant, -ist, -at, -oge, -soph** (souvent d’origine étrangère) : der Stud**ent**, der Präsid**ent**, der Prakti**kant**, der Journal**ist**, der Kandid**at**, der Biol**oge**, der Philo**soph**.\n3. Quelques autres : **der Mensch, der Herr** (→ dem Herr**n**, mais pluriel die Herr**en**), **der Nachbar, der Bauer, der Held**.\n\n## Cas spéciaux (génitif -ns)\n\n**der Name → des Namens**, der Gedanke → des Gedankens, der Buchstabe, der Glaube.\n\n## Pourquoi c’est important\n\nDans une lettre : *Sehr geehrter Herr Müller* (nominatif) mais *Ich schreibe **Herrn** Müller* (datif). Les examinateurs B2 vérifient ces formes !",
+      "en": "## The principle\n\nA small group of **masculine** nouns takes **-(e)n** in **every case except nominative singular**.\n\n| | singular | plural |\n|---|---|---|\n| nominative | der Kunde | die Kunde**n** |\n| accusative | den Kunde**n** | die Kunde**n** |\n| dative | dem Kunde**n** | den Kunde**n** |\n| genitive | des Kunde**n** | der Kunde**n** |\n\n*Ich habe **den Kunden** angerufen.* · *Ich spreche mit **dem Kollegen**.* · *das Büro **des Präsidenten***\n\n## How to recognise them\n\n1. Masculines in **-e** (people, animals): der Kolleg**e**, der Kund**e**, der Jung**e**, der Neff**e**, der Löw**e**, der Deutsch**e**…\n2. Masculines in **-ent, -ant, -ist, -at, -oge, -soph** (often foreign words): der Stud**ent**, der Präsid**ent**, der Prakti**kant**, der Journal**ist**, der Kandid**at**, der Biol**oge**, der Philo**soph**.\n3. A few others: **der Mensch, der Herr** (→ dem Herr**n**, plural die Herr**en**), **der Nachbar, der Bauer, der Held**.\n\n## Special cases (genitive -ns)\n\n**der Name → des Namens**, der Gedanke → des Gedankens, der Buchstabe, der Glaube.\n\n## Why it matters\n\nIn a letter: *Sehr geehrter Herr Müller* (nominative) but *Ich schreibe **Herrn** Müller* (dative). B2 examiners check these forms!",
+      "ar": "## المبدأ\n\nمجموعة صغيرة من الأسماء **المذكّرة** تاخذ **-(e)n** في **الحالات الكل إلّا النوميناتيف المفرد**.\n\n| | مفرد | جمع |\n|---|---|---|\n| نوميناتيف | der Kunde | die Kunde**n** |\n| أكوزاتيف | den Kunde**n** | die Kunde**n** |\n| داتيف | dem Kunde**n** | den Kunde**n** |\n| جينيتيف | des Kunde**n** | der Kunde**n** |\n\n*Ich habe **den Kunden** angerufen.* · *Ich spreche mit **dem Kollegen**.* · *das Büro **des Präsidenten***\n\n## كيفاش تعرفهم\n\n1. مذكّر يكمل بـ **-e** (ناس، حيوانات): der Kolleg**e**، der Kund**e**، der Jung**e**، der Neff**e**، der Löw**e**، der Deutsch**e**…\n2. مذكّر يكمل بـ **-ent، -ant، -ist، -at، -oge، -soph** (ياسر مرّات كلمات أجنبية): der Stud**ent**، der Präsid**ent**، der Prakti**kant**، der Journal**ist**، der Kandid**at**، der Biol**oge**، der Philo**soph**.\n3. شويّة أخرين: **der Mensch، der Herr** (← dem Herr**n**، الجمع die Herr**en**)، **der Nachbar، der Bauer، der Held**.\n\n## حالات خاصّة (جينيتيف -ns)\n\n**der Name ← des Namens**، der Gedanke ← des Gedankens، der Buchstabe، der Glaube.\n\n## علاش مهم\n\nفي جواب: *Sehr geehrter Herr Müller* (نوميناتيف) أما *Ich schreibe **Herrn** Müller* (داتيف). الممتحنين في B2 يثبّتو في الأشكال هاذي!"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Reconnaître les noms de la n-déclinaison",
+        "en": "Recognise n-declension nouns",
+        "ar": "تعرف أسماء تصريف الـ n"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Décliner ces noms à l’accusatif, au datif et au génitif",
+        "en": "Decline these nouns in the accusative, dative and genitive",
+        "ar": "تصرّف الأسماء هاذي في الأكوزاتيف، الداتيف والجينيتيف"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich habe gestern mit dem neuen Kollegen gesprochen.",
+       "fr": "J’ai parlé hier avec le nouveau collègue.",
+       "en": "I spoke to the new colleague yesterday.",
+       "ar": "حكيت البارح مع الزميل الجديد."
+      },
+      {
+       "de": "Die Firma sucht einen Praktikanten.",
+       "fr": "L’entreprise cherche un stagiaire.",
+       "en": "The company is looking for an intern.",
+       "ar": "الشركة تلوّج على متربّص."
+      },
+      {
+       "de": "Kennen Sie Herrn Schneider?",
+       "fr": "Connaissez-vous M. Schneider ?",
+       "en": "Do you know Mr Schneider?",
+       "ar": "تعرف السيّد شنايدر؟"
+      },
+      {
+       "de": "Der Journalist interviewte den Präsidenten.",
+       "fr": "Le journaliste a interviewé le président.",
+       "en": "The journalist interviewed the president.",
+       "ar": "الصحفي عمل حوار مع الرئيس."
+      },
+      {
+       "de": "Wie ist die Adresse des Kunden?",
+       "fr": "Quelle est l’adresse du client ?",
+       "en": "What is the customer’s address?",
+       "ar": "شنوّة العنوان متاع الحريف؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Kunde",
+       "art": "der",
+       "pl": "Kunden",
+       "pos": "NOUN",
+       "fr": "client",
+       "en": "customer",
+       "ar": "حريف"
+      },
+      {
+       "de": "Praktikant",
+       "art": "der",
+       "pl": "Praktikanten",
+       "pos": "NOUN",
+       "fr": "stagiaire",
+       "en": "intern",
+       "ar": "متربّص"
+      },
+      {
+       "de": "Student",
+       "art": "der",
+       "pl": "Studenten",
+       "pos": "NOUN",
+       "fr": "étudiant",
+       "en": "student",
+       "ar": "طالب"
+      },
+      {
+       "de": "Nachbar",
+       "art": "der",
+       "pl": "Nachbarn",
+       "pos": "NOUN",
+       "fr": "voisin",
+       "en": "neighbour",
+       "ar": "جار"
+      },
+      {
+       "de": "Mensch",
+       "art": "der",
+       "pl": "Menschen",
+       "pos": "NOUN",
+       "fr": "être humain",
+       "en": "human being",
+       "ar": "إنسان"
+      },
+      {
+       "de": "Name",
+       "art": "der",
+       "pl": "Namen",
+       "pos": "NOUN",
+       "fr": "nom",
+       "en": "name",
+       "ar": "اسم"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich frage ___.",
+        "en": "Complete: Ich frage ___.",
+        "ar": "كمّل: Ich frage ___."
+       },
+       "why": {
+        "fr": "n-déclinaison : den Kollegen.",
+        "en": "n-declension: den Kollegen.",
+        "ar": "تصريف الـ n: den Kollegen."
+       },
+       "tag": "noun_plural",
+       "opts": [
+        "den Kollege",
+        "den Kollegen",
+        "dem Kollege"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Die Firma hat einen neuen ___ eingestellt. (Praktikant)",
+        "en": "Complete: Die Firma hat einen neuen ___ eingestellt. (Praktikant)",
+        "ar": "كمّل: Die Firma hat einen neuen ___ eingestellt. (Praktikant)"
+       },
+       "why": {
+        "fr": "Accusatif → -en.",
+        "en": "Accusative → -en.",
+        "ar": "أكوزاتيف ← -en."
+       },
+       "tag": "case_accusative",
+       "ans": [
+        [
+         "Praktikanten"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Quel nom suit la n-déclinaison ?",
+        "en": "Which noun follows the n-declension?",
+        "ar": "أنهو اسم يتبع تصريف الـ n؟"
+       },
+       "why": {
+        "fr": "-ent → n-déclinaison.",
+        "en": "-ent → n-declension.",
+        "ar": "-ent ← تصريف الـ n."
+       },
+       "opts": [
+        "der Lehrer",
+        "der Student",
+        "der Tisch"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich gebe ___ Nachbarn den Schlüssel. (der → datif)",
+        "en": "Complete: Ich gebe ___ Nachbarn den Schlüssel. (der → datif)",
+        "ar": "كمّل: Ich gebe ___ Nachbarn den Schlüssel. (der → datif)"
+       },
+       "why": {
+        "fr": "dem Nachbarn.",
+        "en": "dem Nachbarn.",
+        "ar": "dem Nachbarn."
+       },
+       "tag": "case_dative",
+       "ans": [
+        [
+         "dem"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Wie ist der Name ___?",
+        "en": "Complete: Wie ist der Name ___?",
+        "ar": "كمّل: Wie ist der Name ___?"
+       },
+       "why": {
+        "fr": "Génitif : des Kunden.",
+        "en": "Genitive: des Kunden.",
+        "ar": "جينيتيف: des Kunden."
+       },
+       "tag": "case_genitive",
+       "opts": [
+        "des Kunde",
+        "des Kunden",
+        "dem Kunden"
+       ],
+       "ok": 1
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich schreibe ___ Weber eine E-Mail.",
+         "en": "Complete: Ich schreibe ___ Weber eine E-Mail.",
+         "ar": "كمّل: Ich schreibe ___ Weber eine E-Mail."
+        },
+        "why": {
+         "fr": "Datif singulier : Herrn.",
+         "en": "Dative singular: Herrn.",
+         "ar": "داتيف مفرد: Herrn."
+        },
+        "tag": "case_dative",
+        "opts": [
+         "Herr",
+         "Herrn",
+         "Herren"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Wir haben den ___ zum Essen eingeladen. (Nachbar)",
+         "en": "Complete: Wir haben den ___ zum Essen eingeladen. (Nachbar)",
+         "ar": "كمّل: Wir haben den ___ zum Essen eingeladen. (Nachbar)"
+        },
+        "why": {
+         "fr": "Accusatif : den Nachbarn.",
+         "en": "Accusative: den Nachbarn.",
+         "ar": "أكوزاتيف: den Nachbarn."
+        },
+        "tag": "case_accusative",
+        "ans": [
+         [
+          "Nachbarn"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich kenne ihn nur dem ___ nach.",
+         "en": "Complete: Ich kenne ihn nur dem ___ nach.",
+         "ar": "كمّل: Ich kenne ihn nur dem ___ nach."
+        },
+        "why": {
+         "fr": "Datif : dem Namen (génitif : des Namens).",
+         "en": "Dative: dem Namen (genitive: des Namens).",
+         "ar": "داتيف: dem Namen (جينيتيف: des Namens)."
+        },
+        "tag": "case_dative",
+        "opts": [
+         "Name",
+         "Namen",
+         "Namens"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : J’ai aidé le client.",
+         "en": "Translate: I helped the customer.",
+         "ar": "ترجم: عاونت الحريف."
+        },
+        "why": {
+         "fr": "helfen + datif : dem Kunden.",
+         "en": "helfen + dative: dem Kunden.",
+         "ar": "helfen + داتيف: dem Kunden."
+        },
+        "tag": "case_dative",
+        "ans": [
+         "Ich habe dem Kunden geholfen."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "adjectifs-substantives-sans-article",
+     "title": {
+      "fr": "Adjectifs substantivés et adjectifs sans article",
+      "en": "Adjectives as nouns and adjectives without an article",
+      "ar": "الصفات كأسماء والصفات من غير أداة"
+     },
+     "summary": {
+      "fr": "der Deutsche, ein Bekannter, mit frischem Brot.",
+      "en": "der Deutsche, ein Bekannter, mit frischem Brot.",
+      "ar": "der Deutsche، ein Bekannter، mit frischem Brot."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Adjectifs substantivés\n\nUn adjectif peut devenir un **nom** (majuscule) mais **garde ses terminaisons d’adjectif** :\n\n| | après der/die | après ein/eine |\n|---|---|---|\n| homme | **der** Deutsch**e**, **den** Deutsch**en** | **ein** Deutsch**er**, **einen** Deutsch**en** |\n| femme | **die** Deutsch**e** | **eine** Deutsch**e** |\n| pluriel | **die** Deutsch**en** | Deutsch**e** (sans article) |\n\nFréquents : *der/die Bekannte* (connaissance), *Verwandte* (parent), *Angestellte* (employé·e), *Erwachsene* (adulte), *Kranke*, *Arbeitslose*, *Jugendliche*, *Vorgesetzte* (supérieur hiérarchique), *Reisende*, *Beamte* (fonctionnaire, sauf *die Beamtin*).\n\nNeutre abstrait : *das Gute, etwas Neues* (quelque chose de nouveau), *nichts Besonderes*, *alles Gute!*\n\n## Adjectifs sans article : l’adjectif fait le travail de l’article\n\n| | masc. | fém. | neutre | pluriel |\n|---|---|---|---|---|\n| nom. | frisch**er** Kaffee | frisch**e** Milch | frisch**es** Brot | frisch**e** Eier |\n| acc. | frisch**en** Kaffee | frisch**e** Milch | frisch**es** Brot | frisch**e** Eier |\n| dat. | frisch**em** Kaffee | frisch**er** Milch | frisch**em** Brot | frisch**en** Eiern |\n| gén. | frisch**en** Kaffees | frisch**er** Milch | frisch**en** Brotes | frisch**er** Eier |\n\nRègle : mêmes terminaisons que **der/die/das** (*dem → -em, der → -er*), sauf génitif masculin/neutre : **-en**.\n\n*Mit **freundlichem** Gruß* · *bei **gutem** Wetter* · ***Liebe** Grüße* · *Wir suchen **erfahrene** Pflegekräfte.*",
+      "en": "## Adjectives used as nouns\n\nAn adjective can become a **noun** (capital letter) but **keeps its adjective endings**:\n\n| | after der/die | after ein/eine |\n|---|---|---|\n| man | **der** Deutsch**e**, **den** Deutsch**en** | **ein** Deutsch**er**, **einen** Deutsch**en** |\n| woman | **die** Deutsch**e** | **eine** Deutsch**e** |\n| plural | **die** Deutsch**en** | Deutsch**e** (no article) |\n\nCommon: *der/die Bekannte* (acquaintance), *Verwandte* (relative), *Angestellte* (employee), *Erwachsene* (adult), *Kranke*, *Arbeitslose*, *Jugendliche*, *Vorgesetzte* (superior), *Reisende*, *Beamte* (civil servant, except *die Beamtin*).\n\nAbstract neuter: *das Gute, etwas Neues* (something new), *nichts Besonderes*, *alles Gute!*\n\n## Adjectives without an article: the adjective does the article’s job\n\n| | masc. | fem. | neuter | plural |\n|---|---|---|---|---|\n| nom. | frisch**er** Kaffee | frisch**e** Milch | frisch**es** Brot | frisch**e** Eier |\n| acc. | frisch**en** Kaffee | frisch**e** Milch | frisch**es** Brot | frisch**e** Eier |\n| dat. | frisch**em** Kaffee | frisch**er** Milch | frisch**em** Brot | frisch**en** Eiern |\n| gen. | frisch**en** Kaffees | frisch**er** Milch | frisch**en** Brotes | frisch**er** Eier |\n\nRule: same endings as **der/die/das** (*dem → -em, der → -er*), except masculine/neuter genitive: **-en**.\n\n*Mit **freundlichem** Gruß* · *bei **gutem** Wetter* · ***Liebe** Grüße* · *Wir suchen **erfahrene** Pflegekräfte.*",
+      "ar": "## الصفات كأسماء\n\nالصفة تنجم تولّي **اسم** (حرف كبير) أما **تقعد بنهايات الصفة**:\n\n| | بعد der/die | بعد ein/eine |\n|---|---|---|\n| راجل | **der** Deutsch**e**، **den** Deutsch**en** | **ein** Deutsch**er**، **einen** Deutsch**en** |\n| مرا | **die** Deutsch**e** | **eine** Deutsch**e** |\n| جمع | **die** Deutsch**en** | Deutsch**e** (من غير أداة) |\n\nيتعاودو: *der/die Bekannte* (معرفة)، *Verwandte* (قريب)، *Angestellte* (موظّف)، *Erwachsene* (كبير)، *Kranke*، *Arbeitslose*، *Jugendliche*، *Vorgesetzte* (الرئيس في الخدمة)، *Reisende*، *Beamte* (موظّف دولة، إلّا *die Beamtin*).\n\nمحايد مجرّد: *das Gute، etwas Neues* (حاجة جديدة)، *nichts Besonderes*، *alles Gute!*\n\n## صفات من غير أداة: الصفة تعمل خدمة الأداة\n\n| | مذكّر | مؤنّث | محايد | جمع |\n|---|---|---|---|---|\n| نوم. | frisch**er** Kaffee | frisch**e** Milch | frisch**es** Brot | frisch**e** Eier |\n| أكو. | frisch**en** Kaffee | frisch**e** Milch | frisch**es** Brot | frisch**e** Eier |\n| دات. | frisch**em** Kaffee | frisch**er** Milch | frisch**em** Brot | frisch**en** Eiern |\n| جين. | frisch**en** Kaffees | frisch**er** Milch | frisch**en** Brotes | frisch**er** Eier |\n\nالقاعدة: نفس نهايات **der/die/das** (*dem ← -em، der ← -er*)، إلّا الجينيتيف المذكّر/المحايد: **-en**.\n\n*Mit **freundlichem** Gruß* · *bei **gutem** Wetter* · ***Liebe** Grüße* · *Wir suchen **erfahrene** Pflegekräfte.*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Décliner un adjectif substantivé (der Bekannte, ein Bekannter)",
+        "en": "Decline an adjective used as a noun (der Bekannte, ein Bekannter)",
+        "ar": "تصرّف صفة ولّات اسم (der Bekannte، ein Bekannter)"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Accorder un adjectif sans article",
+        "en": "Add the right ending to an adjective without an article",
+        "ar": "تعطي النهاية الصحيحة لصفة من غير أداة"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ein Bekannter hat mir die Wohnung empfohlen.",
+       "fr": "Une connaissance m’a recommandé l’appartement.",
+       "en": "An acquaintance recommended the flat to me.",
+       "ar": "واحد نعرفو نصحني بالدار."
+      },
+      {
+       "de": "Die Angestellten bekommen 30 Tage Urlaub.",
+       "fr": "Les employés ont 30 jours de congé.",
+       "en": "The employees get 30 days’ holiday.",
+       "ar": "الموظّفين عندهم 30 يوم كونجي."
+      },
+      {
+       "de": "Gibt es etwas Neues?",
+       "fr": "Il y a du nouveau ?",
+       "en": "Is there anything new?",
+       "ar": "فمّا جديد؟"
+      },
+      {
+       "de": "Wir suchen erfahrene Mitarbeiter mit guten Deutschkenntnissen.",
+       "fr": "Nous cherchons des collaborateurs expérimentés avec de bonnes connaissances d’allemand.",
+       "en": "We are looking for experienced staff with good German.",
+       "ar": "نلوّجو على خدّامة عندهم خبرة ويعرفو الألماني مليح."
+      },
+      {
+       "de": "Bei schlechtem Wetter bleiben wir drinnen.",
+       "fr": "Par mauvais temps, nous restons à l’intérieur.",
+       "en": "In bad weather we stay inside.",
+       "ar": "كي يكون الطقس خايب نقعدو داخل."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "der/die Bekannte",
+       "pl": "Bekannten",
+       "pos": "NOUN",
+       "fr": "connaissance",
+       "en": "acquaintance",
+       "ar": "معرفة"
+      },
+      {
+       "de": "der/die Verwandte",
+       "pl": "Verwandten",
+       "pos": "NOUN",
+       "fr": "parent (famille)",
+       "en": "relative",
+       "ar": "قريب"
+      },
+      {
+       "de": "der/die Angestellte",
+       "pl": "Angestellten",
+       "pos": "NOUN",
+       "fr": "employé(e)",
+       "en": "employee",
+       "ar": "موظّف"
+      },
+      {
+       "de": "der/die Erwachsene",
+       "pl": "Erwachsenen",
+       "pos": "NOUN",
+       "fr": "adulte",
+       "en": "adult",
+       "ar": "كبير، بالغ"
+      },
+      {
+       "de": "der/die Vorgesetzte",
+       "pl": "Vorgesetzten",
+       "pos": "NOUN",
+       "fr": "supérieur(e)",
+       "en": "superior, boss",
+       "ar": "الرئيس في الخدمة"
+      },
+      {
+       "de": "erfahren",
+       "pos": "ADJECTIVE",
+       "fr": "expérimenté",
+       "en": "experienced",
+       "ar": "عندو خبرة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Mein Freund ist ___. (allemand, nominatif après ein → sans article)",
+        "en": "Complete: Mein Freund ist ___. (allemand, nominatif après ein → sans article)",
+        "ar": "كمّل: Mein Freund ist ___. (allemand, nominatif après ein → sans article)"
+       },
+       "why": {
+        "fr": "Homme, sans article/après ein : Deutscher.",
+        "en": "Man, without article/after ein: Deutscher.",
+        "ar": "راجل، من غير أداة/بعد ein: Deutscher."
+       },
+       "tag": "adjective_ending",
+       "opts": [
+        "Deutsche",
+        "Deutscher",
+        "Deutschen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Die ___ verdienen hier gut. (angestellt, pluriel)",
+        "en": "Complete: Die ___ verdienen hier gut. (angestellt, pluriel)",
+        "ar": "كمّل: Die ___ verdienen hier gut. (angestellt, pluriel)"
+       },
+       "why": {
+        "fr": "die + pluriel → -en.",
+        "en": "die + plural → -en.",
+        "ar": "die + جمع ← -en."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "Angestellten"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich trinke gern ___ Tee. (grün, accusatif masc. sans article)",
+        "en": "Complete: Ich trinke gern ___ Tee. (grün, accusatif masc. sans article)",
+        "ar": "كمّل: Ich trinke gern ___ Tee. (grün, accusatif masc. sans article)"
+       },
+       "why": {
+        "fr": "Accusatif masculin : -en.",
+        "en": "Masculine accusative: -en.",
+        "ar": "أكوزاتيف مذكّر: -en."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "grünen"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Mit ___ Grüßen",
+        "en": "Complete: Mit ___ Grüßen",
+        "ar": "كمّل: Mit ___ Grüßen"
+       },
+       "why": {
+        "fr": "Datif pluriel sans article : -en.",
+        "en": "Dative plural without article: -en.",
+        "ar": "داتيف جمع من غير أداة: -en."
+       },
+       "tag": "adjective_ending",
+       "opts": [
+        "freundliche",
+        "freundlichen",
+        "freundlichem"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Hast du heute etwas ___ erlebt?",
+        "en": "Complete: Hast du heute etwas ___ erlebt?",
+        "ar": "كمّل: Hast du heute etwas ___ erlebt?"
+       },
+       "why": {
+        "fr": "etwas + adjectif neutre substantivé : etwas Interessantes.",
+        "en": "etwas + neuter adjective noun: etwas Interessantes.",
+        "ar": "etwas + صفة محايدة ولّات اسم: etwas Interessantes."
+       },
+       "tag": "adjective_ending",
+       "opts": [
+        "Interessantes",
+        "interessant",
+        "Interessante"
+       ],
+       "ok": 0
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Bei ___ Wetter gehen wir wandern. (gut, datif neutre sans article)",
+         "en": "Complete: Bei ___ Wetter gehen wir wandern. (gut, datif neutre sans article)",
+         "ar": "كمّل: Bei ___ Wetter gehen wir wandern. (gut, datif neutre sans article)"
+        },
+        "why": {
+         "fr": "dem → -em : gutem Wetter.",
+         "en": "dem → -em: gutem Wetter.",
+         "ar": "dem ← -em: gutem Wetter."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         [
+          "gutem"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich habe einen ___ getroffen. (bekannt)",
+         "en": "Complete: Ich habe einen ___ getroffen. (bekannt)",
+         "ar": "كمّل: Ich habe einen ___ getroffen. (bekannt)"
+        },
+        "why": {
+         "fr": "Accusatif masculin après einen : -en.",
+         "en": "Masculine accusative after einen: -en.",
+         "ar": "أكوزاتيف مذكّر بعد einen: -en."
+        },
+        "tag": "adjective_ending",
+        "opts": [
+         "Bekannte",
+         "Bekannten",
+         "Bekannter"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Wir suchen ___ Pflegekräfte.",
+         "en": "Complete: Wir suchen ___ Pflegekräfte.",
+         "ar": "كمّل: Wir suchen ___ Pflegekräfte."
+        },
+        "why": {
+         "fr": "Pluriel accusatif sans article : -e.",
+         "en": "Plural accusative without article: -e.",
+         "ar": "جمع أكوزاتيف من غير أداة: -e."
+        },
+        "tag": "adjective_ending",
+        "opts": [
+         "qualifizierte",
+         "qualifizierten",
+         "qualifiziertes"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : Rien de spécial.",
+         "en": "Translate: Nothing special.",
+         "ar": "ترجم: حتى شي خاص."
+        },
+        "why": {
+         "fr": "nichts + adjectif substantivé neutre.",
+         "en": "nichts + neuter adjective noun.",
+         "ar": "nichts + صفة محايدة ولّات اسم."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         "Nichts Besonderes."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "prepositions-genitif-b2",
+     "title": {
+      "fr": "Les prépositions du registre soutenu (+ génitif)",
+      "en": "Formal-register prepositions (+ genitive)",
+      "ar": "حروف الجرّ متاع الأسلوب الراقي (+ جينيتيف)"
+     },
+     "summary": {
+      "fr": "aufgrund, innerhalb, außerhalb, angesichts, bezüglich, mithilfe…",
+      "en": "aufgrund, innerhalb, außerhalb, angesichts, bezüglich, mithilfe…",
+      "ar": "aufgrund، innerhalb، außerhalb، angesichts، bezüglich، mithilfe…"
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Les prépositions du génitif au B2\n\n| préposition | sens | exemple |\n|---|---|---|\n| **aufgrund** | en raison de | *aufgrund **der** hohen Kosten* |\n| **innerhalb** | à l’intérieur de, dans un délai de | *innerhalb **einer** Woche* |\n| **außerhalb** | en dehors de | *außerhalb **der** Öffnungszeiten* |\n| **angesichts** | face à, vu | *angesichts **der** aktuellen Lage* |\n| **bezüglich** | concernant | *bezüglich **Ihrer** Anfrage* |\n| **hinsichtlich** | en ce qui concerne | *hinsichtlich **des** Vertrags* |\n| **mithilfe** | à l’aide de | *mithilfe **eines** Wörterbuchs* |\n| **anstelle** | à la place de | *anstelle **des** Chefs* |\n| **infolge** | à la suite de | *infolge **des** Unfalls* |\n| **zugunsten** | en faveur de | *zugunsten **der** Kinder* |\n\n## laut et dank (génitif ou datif)\n\n*laut **dem** Bericht / laut **des** Berichts* (selon) · *dank **deiner** Hilfe* (grâce à)\n\n## Où les trouve-t-on ?\n\nDans les **e-mails formels**, les **lettres administratives**, les **contrats** et les **articles**. Exemple :\n*Bezüglich Ihrer Anfrage vom 3. März teilen wir Ihnen mit, dass die Unterlagen innerhalb von zwei Wochen bearbeitet werden.*\n\n⚠️ *innerhalb **von** zwei Wochen* (avec un nombre sans article, on utilise souvent **von** + datif).",
+      "en": "## Genitive prepositions at B2\n\n| preposition | meaning | example |\n|---|---|---|\n| **aufgrund** | due to | *aufgrund **der** hohen Kosten* |\n| **innerhalb** | within | *innerhalb **einer** Woche* |\n| **außerhalb** | outside | *außerhalb **der** Öffnungszeiten* |\n| **angesichts** | in view of | *angesichts **der** aktuellen Lage* |\n| **bezüglich** | regarding | *bezüglich **Ihrer** Anfrage* |\n| **hinsichtlich** | with regard to | *hinsichtlich **des** Vertrags* |\n| **mithilfe** | with the help of | *mithilfe **eines** Wörterbuchs* |\n| **anstelle** | instead of | *anstelle **des** Chefs* |\n| **infolge** | as a result of | *infolge **des** Unfalls* |\n| **zugunsten** | in favour of | *zugunsten **der** Kinder* |\n\n## laut and dank (genitive or dative)\n\n*laut **dem** Bericht / laut **des** Berichts* (according to) · *dank **deiner** Hilfe* (thanks to)\n\n## Where do you find them?\n\nIn **formal emails**, **official letters**, **contracts** and **articles**. Example:\n*Bezüglich Ihrer Anfrage vom 3. März teilen wir Ihnen mit, dass die Unterlagen innerhalb von zwei Wochen bearbeitet werden.*\n\n⚠️ *innerhalb **von** zwei Wochen* (with a number and no article, **von** + dative is common).",
+      "ar": "## حروف الجرّ متاع الجينيتيف في B2\n\n| الحرف | المعنى | مثال |\n|---|---|---|\n| **aufgrund** | بسبب | *aufgrund **der** hohen Kosten* |\n| **innerhalb** | داخل، في ظرف | *innerhalb **einer** Woche* |\n| **außerhalb** | برّا | *außerhalb **der** Öffnungszeiten* |\n| **angesichts** | أمام، نظراً لـ | *angesichts **der** aktuellen Lage* |\n| **bezüglich** | فيما يخصّ | *bezüglich **Ihrer** Anfrage* |\n| **hinsichtlich** | بالنسبة لـ | *hinsichtlich **des** Vertrags* |\n| **mithilfe** | بمساعدة | *mithilfe **eines** Wörterbuchs* |\n| **anstelle** | عوض | *anstelle **des** Chefs* |\n| **infolge** | إثر | *infolge **des** Unfalls* |\n| **zugunsten** | لفائدة | *zugunsten **der** Kinder* |\n\n## laut و dank (جينيتيف ولا داتيف)\n\n*laut **dem** Bericht / laut **des** Berichts* (حسب) · *dank **deiner** Hilfe* (بفضل)\n\n## وين تلقاهم؟\n\nفي **الإيميلات الرسمية**، **الجوابات الإدارية**، **العقود** و**المقالات**. مثال:\n*Bezüglich Ihrer Anfrage vom 3. März teilen wir Ihnen mit, dass die Unterlagen innerhalb von zwei Wochen bearbeitet werden.*\n\n⚠️ *innerhalb **von** zwei Wochen* (مع عدد من غير أداة، ياسر مرّات نستعملو **von** + داتيف)."
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et employer les prépositions soutenues",
+        "en": "Understand and use formal prepositions",
+        "ar": "تفهم وتستعمل حروف الجرّ الراقية"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser le génitif après ces prépositions",
+        "en": "Use the genitive after these prepositions",
+        "ar": "تستعمل الجينيتيف بعد الحروف هاذي"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre une lettre administrative formelle",
+        "en": "Understand a formal official letter",
+        "ar": "تفهم جواب إداري رسمي"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Aufgrund der hohen Nachfrage ist das Produkt ausverkauft.",
+       "fr": "En raison de la forte demande, le produit est épuisé.",
+       "en": "Due to high demand, the product is sold out.",
+       "ar": "بسبب الطلب الكبير، المنتوج تباع الكل."
+      },
+      {
+       "de": "Bitte antworten Sie innerhalb einer Woche.",
+       "fr": "Veuillez répondre dans un délai d’une semaine.",
+       "en": "Please reply within one week.",
+       "ar": "جاوب في ظرف جمعة يعيشك."
+      },
+      {
+       "de": "Außerhalb der Öffnungszeiten ist das Büro nicht besetzt.",
+       "fr": "En dehors des heures d’ouverture, le bureau est inoccupé.",
+       "en": "Outside opening hours the office is unstaffed.",
+       "ar": "برّا أوقات الخدمة، البيرو فارغ."
+      },
+      {
+       "de": "Bezüglich Ihrer Bewerbung möchten wir Sie zu einem Gespräch einladen.",
+       "fr": "Concernant votre candidature, nous souhaitons vous inviter à un entretien.",
+       "en": "Regarding your application, we would like to invite you to an interview.",
+       "ar": "فيما يخصّ المطلب متاعك، نحبّو نعرضوك لمقابلة."
+      },
+      {
+       "de": "Dank deiner Hilfe habe ich die Prüfung bestanden.",
+       "fr": "Grâce à ton aide, j’ai réussi l’examen.",
+       "en": "Thanks to your help, I passed the exam.",
+       "ar": "بفضل معاونتك نجحت في الامتحان."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "aufgrund",
+       "pos": "PREPOSITION",
+       "fr": "en raison de",
+       "en": "due to",
+       "ar": "بسبب"
+      },
+      {
+       "de": "innerhalb",
+       "pos": "PREPOSITION",
+       "fr": "dans un délai de, à l’intérieur de",
+       "en": "within",
+       "ar": "في ظرف، داخل"
+      },
+      {
+       "de": "außerhalb",
+       "pos": "PREPOSITION",
+       "fr": "en dehors de",
+       "en": "outside",
+       "ar": "برّا"
+      },
+      {
+       "de": "bezüglich",
+       "pos": "PREPOSITION",
+       "fr": "concernant",
+       "en": "regarding",
+       "ar": "فيما يخصّ"
+      },
+      {
+       "de": "angesichts",
+       "pos": "PREPOSITION",
+       "fr": "face à, vu",
+       "en": "in view of",
+       "ar": "نظراً لـ"
+      },
+      {
+       "de": "mithilfe",
+       "pos": "PREPOSITION",
+       "fr": "à l’aide de",
+       "en": "with the help of",
+       "ar": "بمساعدة"
+      },
+      {
+       "de": "Anfrage",
+       "art": "die",
+       "pl": "Anfragen",
+       "pos": "NOUN",
+       "fr": "demande (d’info)",
+       "en": "enquiry",
+       "ar": "طلب معلومة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : ___ des Streiks fallen viele Flüge aus.",
+        "en": "Complete: ___ des Streiks fallen viele Flüge aus.",
+        "ar": "كمّل: ___ des Streiks fallen viele Flüge aus."
+       },
+       "why": {
+        "fr": "Cause → aufgrund.",
+        "en": "Cause → aufgrund.",
+        "ar": "سبب ← aufgrund."
+       },
+       "tag": "preposition_choice",
+       "opts": [
+        "Aufgrund",
+        "Außerhalb",
+        "Bezüglich"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Bitte bezahlen Sie die Rechnung innerhalb ___ Monats. (ein → génitif)",
+        "en": "Complete: Bitte bezahlen Sie die Rechnung innerhalb ___ Monats. (ein → génitif)",
+        "ar": "كمّل: Bitte bezahlen Sie die Rechnung innerhalb ___ Monats. (ein → génitif)"
+       },
+       "why": {
+        "fr": "innerhalb + génitif : eines Monats.",
+        "en": "innerhalb + genitive: eines Monats.",
+        "ar": "innerhalb + جينيتيف: eines Monats."
+       },
+       "tag": "case_genitive",
+       "ans": [
+        [
+         "eines"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : ___ Ihrer Anfrage teilen wir Ihnen mit, …",
+        "en": "Complete: ___ Ihrer Anfrage teilen wir Ihnen mit, …",
+        "ar": "كمّل: ___ Ihrer Anfrage teilen wir Ihnen mit, …"
+       },
+       "why": {
+        "fr": "bezüglich = concernant.",
+        "en": "bezüglich = regarding.",
+        "ar": "bezüglich = فيما يخصّ."
+       },
+       "tag": "preposition_choice",
+       "opts": [
+        "Bezüglich",
+        "Infolge",
+        "Zugunsten"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Außerhalb ___ Stadt ist es ruhiger. (die → génitif)",
+        "en": "Complete: Außerhalb ___ Stadt ist es ruhiger. (die → génitif)",
+        "ar": "كمّل: Außerhalb ___ Stadt ist es ruhiger. (die → génitif)"
+       },
+       "why": {
+        "fr": "Féminin génitif : der.",
+        "en": "Feminine genitive: der.",
+        "ar": "مؤنّث جينيتيف: der."
+       },
+       "tag": "case_genitive",
+       "ans": [
+        [
+         "der"
+        ]
+       ]
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe.",
+        "en": "Match.",
+        "ar": "ربط."
+       },
+       "why": {
+        "fr": "Prépositions du registre soutenu.",
+        "en": "Formal prepositions.",
+        "ar": "حروف جرّ راقية."
+       },
+       "pairs": [
+        [
+         "aufgrund",
+         {
+          "fr": "en raison de",
+          "en": "due to",
+          "ar": "بسبب"
+         }
+        ],
+        [
+         "innerhalb",
+         {
+          "fr": "dans un délai de",
+          "en": "within",
+          "ar": "في ظرف"
+         }
+        ],
+        [
+         "mithilfe",
+         {
+          "fr": "à l’aide de",
+          "en": "with the help of",
+          "ar": "بمساعدة"
+         }
+        ],
+        [
+         "angesichts",
+         {
+          "fr": "face à",
+          "en": "in view of",
+          "ar": "نظراً لـ"
+         }
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : ___ eines Wörterbuchs habe ich den Text übersetzt.",
+         "en": "Complete: ___ eines Wörterbuchs habe ich den Text übersetzt.",
+         "ar": "كمّل: ___ eines Wörterbuchs habe ich den Text übersetzt."
+        },
+        "why": {
+         "fr": "mithilfe = à l’aide de.",
+         "en": "mithilfe = with the help of.",
+         "ar": "mithilfe = بمساعدة."
+        },
+        "tag": "preposition_choice",
+        "opts": [
+         "Mithilfe",
+         "Anstelle",
+         "Infolge"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 3,
+        "q": {
+         "fr": "Lettre : « Aufgrund technischer Probleme kann Ihr Antrag erst innerhalb von vier Wochen bearbeitet werden. » Que comprend-on ?",
+         "en": "Letter: \"Aufgrund technischer Probleme kann Ihr Antrag erst innerhalb von vier Wochen bearbeitet werden.\" What do you understand?",
+         "ar": "جواب: « Aufgrund technischer Probleme kann Ihr Antrag erst innerhalb von vier Wochen bearbeitet werden. » شنوّة فهمت؟"
+        },
+        "why": {
+         "fr": "aufgrund = en raison de ; innerhalb von = dans un délai de.",
+         "en": "aufgrund = due to; innerhalb von = within.",
+         "ar": "aufgrund = بسبب؛ innerhalb von = في ظرف."
+        },
+        "opts": [
+         {
+          "fr": "La demande sera traitée d’ici quatre semaines à cause de problèmes techniques.",
+          "en": "The application will be processed within four weeks due to technical problems.",
+          "ar": "المطلب باش يتدرس في ظرف أربعة جمعات بسبب مشاكل تقنية."
+         },
+         {
+          "fr": "La demande est refusée.",
+          "en": "The application is rejected.",
+          "ar": "المطلب ترفض."
+         },
+         {
+          "fr": "Il faut renvoyer la demande dans quatre semaines.",
+          "en": "You must resend the application in four weeks.",
+          "ar": "لازم تعاود تبعث المطلب بعد أربعة جمعات."
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : ___ deiner Hilfe habe ich es geschafft. (grâce à)",
+         "en": "Complete: ___ deiner Hilfe habe ich es geschafft. (grâce à)",
+         "ar": "كمّل: ___ deiner Hilfe habe ich es geschafft. (grâce à)"
+        },
+        "why": {
+         "fr": "dank = grâce à.",
+         "en": "dank = thanks to.",
+         "ar": "dank = بفضل."
+        },
+        "tag": "preposition_choice",
+        "ans": [
+         [
+          "Dank"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : en dehors des heures d’ouverture",
+         "en": "Translate: outside opening hours",
+         "ar": "ترجم: برّا أوقات الخدمة"
+        },
+        "why": {
+         "fr": "außerhalb der Öffnungszeiten.",
+         "en": "außerhalb der Öffnungszeiten.",
+         "ar": "außerhalb der Öffnungszeiten."
+        },
+        "tag": "case_genitive",
+        "ans": [
+         "außerhalb der Öffnungszeiten"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

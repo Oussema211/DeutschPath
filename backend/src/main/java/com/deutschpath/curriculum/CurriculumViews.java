@@ -25,7 +25,20 @@ public final class CurriculumViews {
       ModuleNode module,
       Set<UUID> prerequisiteIds,
       CompletionRule completionRule,
-      boolean sample) {}
+      boolean sample,
+      /* LESSON or EXAM (level exam that issues a certificate). */
+      String kind) {
+
+    public LessonNode(
+        UUID id, String slug, String title, String summary, int estimatedMinutes, int position,
+        ModuleNode module, Set<UUID> prerequisiteIds, CompletionRule completionRule, boolean sample) {
+      this(id, slug, title, summary, estimatedMinutes, position, module, prerequisiteIds, completionRule, sample, "LESSON");
+    }
+
+    public boolean exam() {
+      return "EXAM".equals(kind);
+    }
+  }
 
   /** A published course with its published levels/modules/lessons in curriculum order. */
   public record CourseStructure(
@@ -52,7 +65,8 @@ public final class CurriculumViews {
   public record ResourceView(
       UUID id, String type, String title, String url, String provider, Integer durationSeconds, String transcript) {}
 
-  public record ExampleView(String german, String translationFr, String translationAr, String note) {}
+  public record ExampleView(
+      String german, String translationFr, String translationAr, String translationEn, String note) {}
 
   public record LessonContent(
       String explanation,

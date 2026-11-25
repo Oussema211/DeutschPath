@@ -1,0 +1,174 @@
+<div class="dp-container st-page">
+  <header class="st-head dp-enter">
+    <div>
+      <p class="dp-eyebrow"><a routerLink="/app/practice">{{ i18n.t('nav.practice') }}</a></p>
+      <h1 class="dp-h1">{{ i18n.t('speaking.title') }}</h1>
+      <p class="st-lede">{{ i18n.t('speaking.lede') }}</p>
+    </div>
+    @if (secondsLeft() !== null && available()) {
+      <dp-badge tone="neutral">{{ i18n.t('speaking.secondsLeft', { n: secondsLeft()! }) }}</dp-badge>
+    }
+  </header>
+
+  @if (!available()) {
+    <p class="pr-notice pr-notice--warn" role="status"><dp-icon name="info" [size]="18" />{{ i18n.t('ai.error.unavailable') }}</p>
+  }
+  @if (!supported) {
+    <p class="pr-notice pr-notice--warn" role="status"><dp-icon name="mic-off" [size]="18" />{{ i18n.t('speaking.unsupported') }}</p>
+  }
+
+  <div class="pr-layout">
+    <div class="grid gap-6">
+      @if (task(); as t) {
+        <section class="dp-card pr-panel" aria-labelledby="sp-task">
+          <div class="pr-row pr-row--between">
+            <h2 id="sp-task" class="dp-h3">{{ i18n.t(modeKey(t)) }}</h2>
+            <dp-level-badge [level]="badge(t.level)" size="sm" />
+          </div>
+          <p class="pr-german m-0" dir="ltr" lang="de"><strong>{{ t.prompt }}</strong></p>
+          <p class="pr-muted m-0" dir="auto">{{ hint(t) }}</p>
+          @if (t.targetText) {
+            <div class="pr-passage" dir="ltr" lang="de">
+              <span class="pr-muted">{{ i18n.t('speaking.readThis') }}</span><br />{{ t.targetText }}
+            </div>
+          }
+
+          @if (recorder.recording()) {
+            <div class="grid gap-2" aria-live="polite">
+              <span>{{ i18n.t('speaking.recording', { s: recorder.seconds(), max: maxSeconds() }) }}</span>
+              <div class="pr-meter" aria-hidden="true"><span [style.width.%]="recorder.level() * 100"></span></div>
+            </div>
+            <div class="pr-row">
+              <button dpButton variant="danger" icon="square" (click)="stop()">{{ i18n.t('speaking.stop') }}</button>
+            </div>
+          } @else if (wav()) {
+            @if (playbackUrl(); as url) {
+              <label class="grid gap-2">
+                <span class="pr-muted">{{ i18n.t('speaking.listenBack') }}</span>
+                <audio controls [src]="url"></audio>
+              </label>
+            }
+            <div class="grid gap-2">
+              <span class="pr-label" id="sp-lang">{{ i18n.t('ai.explainIn') }}</span>
+              <div class="pr-chips" role="radiogroup" aria-labelledby="sp-lang">
+                @for (l of langs; track l) {
+                  <button type="button" class="pr-chip" role="radio" [attr.aria-checked]="lang() === l"
+                          [class.is-active]="lang() === l" (click)="lang.set(l)">{{ i18n.t(langKey(l)) }}</button>
+                }
+              </div>
+            </div>
+            <div class="pr-row">
+              <button dpButton icon="sparkles" [loading]="sending()" [disabled]="!available()" (click)="send()">
+                {{ i18n.t('speaking.analyse') }}
+              </button>
+              <button dpButton variant="ghost" icon="rotate-ccw" [disabled]="sending()" (click)="record()">
+                {{ i18n.t('speaking.retry') }}
+              </button>
+            </div>
+          } @else {
+            <div class="pr-row">
+              <button dpButton icon="mic" [loading]="preparing()" [disabled]="!supported || !available()" (click)="record()">
+                {{ i18n.t('speaking.record') }}
+              </button>
+            </div>
+          }
+          <p class="pr-muted m-0"><dp-icon name="lock" [size]="14" /> {{ i18n.t('speaking.privacy') }}</p>
+        </section>
+      }
+
+      @if (feedback(); as f) {
+        <section id="sp-result" tabindex="-1" class="grid gap-6" aria-live="polite">
+          @if (f.audioQuality !== 'GOOD') {
+            <p class="pr-notice pr-notice--warn"><dp-icon name="triangle-alert" [size]="18" />{{ i18n.t(qualityKey(f)) }}</p>
+            <p class="dp-muted" dir="auto">{{ f.overallComment }}</p>
+          } @else {
+            <div class="dp-card pr-panel">
+              <div class="pr-score">
+                @if (f.score !== null) {
+                  <dp-progress-ring [value]="f.score" [size]="96" [label]="i18n.t('writing.score')">
+                    <strong class="dp-num text-xl">{{ f.score }}</strong>
+                  </dp-progress-ring>
+                }
+                <p class="m-0" dir="auto">{{ f.overallComment }}</p>
+              </div>
+              <div class="pr-criteria">
+                <div class="pr-criterion">
+                  <span class="pr-muted">{{ i18n.t('speaking.pronunciation') }}</span>
+                  <strong class="dp-num">{{ f.pronunciationScore === null ? i18n.t('speaking.notAssessed') : f.pronunciationScore + ' / 5' }}</strong>
+                </div>
+                <div class="pr-criterion">
+                  <span class="pr-muted">{{ i18n.t('speaking.fluency') }}</span>
+                  <strong class="dp-num">{{ f.fluencyScore === null ? i18n.t('speaking.notAssessed') : f.fluencyScore + ' / 5' }}</strong>
+                </div>
+                <div class="pr-criterion">
+                  <span class="pr-muted">{{ i18n.t('speaking.grammar') }}</span>
+                  <strong class="dp-num">{{ f.grammarScore === null ? i18n.t('speaking.notAssessed') : f.grammarScore + ' / 5' }}</strong>
+                </div>
+                @if (f.taskCompletion !== null) {
+                  <div class="pr-criterion">
+                    <span class="pr-muted">{{ i18n.t('speaking.task') }}</span>
+                    <strong class="dp-num">{{ f.taskCompletion }} / 5</strong>
+                  </div>
+                }
+              </div>
+            </div>
+
+            <div class="dp-card pr-panel">
+              <h2 class="dp-h3">{{ i18n.t('speaking.transcript') }}</h2>
+              <p class="pr-german m-0" dir="ltr" lang="de">{{ f.transcript }}</p>
+              @if (f.pronunciationIssues.length) {
+                <h2 class="dp-h3">{{ i18n.t('speaking.pronunciation') }}</h2>
+                <ul class="pr-list">
+                  @for (i of f.pronunciationIssues; track $index) {
+                    <li class="pr-fix">
+                      <strong dir="ltr" lang="de">{{ i.word }}</strong>
+                      <p class="pr-feedback" dir="auto">{{ i.problem }}</p>
+                      <p class="pr-feedback" dir="auto"><dp-icon name="sparkles" [size]="14" /> {{ i.tip }}</p>
+                    </li>
+                  }
+                </ul>
+              }
+              @if (f.grammarErrors.length) {
+                <h2 class="dp-h3">{{ i18n.t('speaking.grammar') }}</h2>
+                <ul class="pr-list">
+                  @for (e of f.grammarErrors; track $index) {
+                    <li class="pr-fix">
+                      <div class="pr-fix__pair" dir="ltr" lang="de">
+                        <span class="pr-del">{{ e.original }}</span><dp-icon name="arrow-right" [size]="16" /><span class="pr-ins">{{ e.correction }}</span>
+                      </div>
+                      <p class="pr-feedback" dir="auto">{{ e.explanation }}</p>
+                    </li>
+                  }
+                </ul>
+              }
+              <p class="m-0" dir="auto"><strong>{{ i18n.t('speaking.nextStep') }} :</strong> {{ f.nextStep }}</p>
+              <p class="dp-muted m-0" dir="auto">{{ f.fluencyComment }}</p>
+            </div>
+          }
+          <p class="pr-notice"><dp-icon name="info" [size]="18" />{{ i18n.t('speaking.disclaimer') }}</p>
+        </section>
+      }
+    </div>
+
+    <aside class="dp-card pr-panel" aria-labelledby="sp-choose">
+      <h2 id="sp-choose" class="dp-h3">{{ i18n.t('speaking.chooseTask') }}</h2>
+      <div class="pr-chips" role="tablist">
+        @for (l of levels; track l) {
+          <button type="button" class="pr-chip" role="tab" [attr.aria-selected]="levelFilter() === l"
+                  [class.is-active]="levelFilter() === l" (click)="levelFilter.set(l)">{{ l }}</button>
+        }
+      </div>
+      <div class="pr-options">
+        @for (t of visibleTasks(); track t.id) {
+          <button type="button" class="pr-option" [class.is-selected]="task()?.id === t.id" (click)="choose(t)">
+            <dp-icon [name]="t.mode === 'READ' ? 'book-open' : 'message-circle'" [size]="18" />
+            <span class="grid gap-1">
+              <span dir="ltr" lang="de">{{ t.prompt }}</span>
+              <span class="pr-muted">{{ i18n.t(modeKey(t)) }}</span>
+            </span>
+          </button>
+        }
+      </div>
+    </aside>
+  </div>
+</div>

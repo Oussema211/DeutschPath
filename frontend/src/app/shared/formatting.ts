@@ -32,3 +32,21 @@ export class ShortDatePipe implements PipeTransform {
     );
   }
 }
+
+/**
+ * Localized date (Intl, no Angular locale data needed): `{{ iso | dpDate }}` long date,
+ * `{{ iso | dpDate: 'medium' }}`, `{{ iso | dpDate: 'datetime' }}`. Arabic keeps Western digits.
+ */
+@Pipe({ name: 'dpDate', pure: false })
+export class DpDatePipe implements PipeTransform {
+  private readonly i18n = inject(I18nService);
+  transform(iso: string | null | undefined, style: 'long' | 'medium' | 'datetime' = 'long'): string {
+    if (!iso) return '';
+    const tag = this.i18n.locale() === 'ar' ? 'ar-TN-u-nu-latn' : this.i18n.locale();
+    const opts: Intl.DateTimeFormatOptions =
+      style === 'datetime'
+        ? { dateStyle: 'medium', timeStyle: 'short' }
+        : { dateStyle: style };
+    return new Intl.DateTimeFormat(tag, opts).format(new Date(iso));
+  }
+}

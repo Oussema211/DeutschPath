@@ -1,0 +1,1118 @@
+{
+ "cefr": "A2",
+ "position": 3,
+ "title": {
+  "fr": "A2 · Se débrouiller au quotidien",
+  "en": "A2 · Getting by in everyday life",
+  "ar": "A2 · تتصرّف في الحياة اليومية"
+ },
+ "description": {
+  "fr": "Raconter au passé, relier ses idées (weil, dass, wenn), décrire avec des adjectifs, comparer, parler de ses projets et être poli. Niveau souvent demandé pour une formation (Ausbildung) ou un premier emploi.",
+  "en": "Tell stories in the past, link ideas (weil, dass, wenn), describe with adjectives, compare, talk about plans and be polite. A level often required for vocational training (Ausbildung) or a first job.",
+  "ar": "تحكي على اللي فات، تربط أفكارك (weil، dass، wenn)، توصف بالصفات، تقارن، تحكي على مشاريعك وتكون مؤدّب. مستوى ياسر مرّات يطلبوه للـ Ausbildung ولا لأوّل خدمة."
+ },
+ "modules": [
+  {
+   "slug": "voyages-et-loisirs",
+   "title": {
+    "fr": "Voyages, achats et loisirs",
+    "en": "Travel, shopping and free time",
+    "ar": "السفر، الشراء والوقت الحرّ"
+   },
+   "description": {
+    "fr": "Se débrouiller en voyage, acheter des vêtements, organiser une sortie.",
+    "en": "Getting around when travelling, buying clothes, organising an outing.",
+    "ar": "تتصرّف في السفر، تشري حوايج، تنظّم خرجة."
+   },
+   "lessons": [
+    {
+     "slug": "voyager-et-reserver",
+     "title": {
+      "fr": "Voyager : billets, retards, hôtel",
+      "en": "Travelling: tickets, delays, hotels",
+      "ar": "السفر: التذاكر، التأخير، الأوتيل"
+     },
+     "summary": {
+      "fr": "Acheter un billet, changer de train, réserver une chambre.",
+      "en": "Buy a ticket, change trains, book a room.",
+      "ar": "تشري تذكرة، تبدّل التران، تحجز بيت."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## À la gare (am Bahnhof)\n\n*Eine Fahrkarte nach München, bitte. **Einfach** oder **hin und zurück**?*\n*Von welchem **Gleis** fährt der Zug?* — *Von Gleis 7.*\n*Muss ich **umsteigen**?* — *Ja, in Frankfurt.*\n\n## Problèmes de voyage\n\n*Der Zug hat 20 Minuten **Verspätung**.* · *Der Zug fällt **aus**.* (est supprimé) · *Ich habe den Anschluss **verpasst**.* (correspondance)\n\n## À l’hôtel\n\n*Ich möchte ein **Einzelzimmer** / **Doppelzimmer** für zwei Nächte **reservieren**.*\n*Ist das Frühstück **inklusive**?* · *Wann muss ich **auschecken**?*\n*Ich habe eine **Reservierung** auf den Namen Ben Ali.*\n\n## Rappel grammatical\n\n- **nach** + ville/pays sans article : *nach Berlin, nach Tunesien* ; **in die / in den** pour les pays avec article : *in die Türkei, in die Schweiz*.\n- Le verbe séparable *umsteigen*, *abfahren*, *ankommen* : *Der Zug **fährt** um 9 Uhr **ab** und **kommt** um 13 Uhr **an**.*\n- Questions polies : *Könnten Sie mir sagen, wann der nächste Zug fährt?*",
+      "en": "## At the station (am Bahnhof)\n\n*Eine Fahrkarte nach München, bitte. **Einfach** oder **hin und zurück**?*\n*Von welchem **Gleis** fährt der Zug?* — *Von Gleis 7.*\n*Muss ich **umsteigen**?* — *Ja, in Frankfurt.*\n\n## Travel problems\n\n*Der Zug hat 20 Minuten **Verspätung**.* · *Der Zug fällt **aus**.* (is cancelled) · *Ich habe den Anschluss **verpasst**.* (connection)\n\n## At the hotel\n\n*Ich möchte ein **Einzelzimmer** / **Doppelzimmer** für zwei Nächte **reservieren**.*\n*Ist das Frühstück **inklusive**?* · *Wann muss ich **auschecken**?*\n*Ich habe eine **Reservierung** auf den Namen Ben Ali.*\n\n## Grammar reminder\n\n- **nach** + city/country without article: *nach Berlin, nach Tunesien*; **in die / in den** for countries with an article: *in die Türkei, in die Schweiz*.\n- Separable verbs *umsteigen*, *abfahren*, *ankommen*: *Der Zug **fährt** um 9 Uhr **ab** und **kommt** um 13 Uhr **an**.*\n- Polite questions: *Könnten Sie mir sagen, wann der nächste Zug fährt?*",
+      "ar": "## في الـ gare (am Bahnhof)\n\n*Eine Fahrkarte nach München, bitte. **Einfach** oder **hin und zurück**?*\n*Von welchem **Gleis** fährt der Zug?* — *Von Gleis 7.*\n*Muss ich **umsteigen**?* — *Ja, in Frankfurt.*\n\n## مشاكل السفر\n\n*Der Zug hat 20 Minuten **Verspätung**.* · *Der Zug fällt **aus**.* (تنحّى) · *Ich habe den Anschluss **verpasst**.* (فاتني التران اللي بعدو)\n\n## في الأوتيل\n\n*Ich möchte ein **Einzelzimmer** / **Doppelzimmer** für zwei Nächte **reservieren**.*\n*Ist das Frühstück **inklusive**?* · *Wann muss ich **auschecken**?*\n*Ich habe eine **Reservierung** auf den Namen Ben Ali.*\n\n## نفكّرو في القواعد\n\n- **nach** + مدينة/بلاد من غير أداة: *nach Berlin، nach Tunesien*؛ **in die / in den** للبلدان اللي عندهم أداة: *in die Türkei، in die Schweiz*.\n- الأفعال اللي تتفرّق *umsteigen*، *abfahren*، *ankommen*: *Der Zug **fährt** um 9 Uhr **ab** und **kommt** um 13 Uhr **an**.*\n- أسئلة مؤدّبة: *Könnten Sie mir sagen, wann der nächste Zug fährt?*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Utiliser le vocabulaire de la gare et de l’hôtel",
+        "en": "Use station and hotel vocabulary",
+        "ar": "تستعمل كلمات الـ gare والأوتيل"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Acheter un billet et réserver une chambre",
+        "en": "Buy a ticket and book a room",
+        "ar": "تشري تذكرة وتحجز بيت"
+       }
+      },
+      {
+       "skill": "LISTENING",
+       "d": {
+        "fr": "Comprendre une annonce de retard",
+        "en": "Understand a delay announcement",
+        "ar": "تفهم إعلان تأخير"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Einmal nach Hamburg, hin und zurück, bitte.",
+       "fr": "Un aller-retour pour Hambourg, s’il vous plaît.",
+       "en": "A return ticket to Hamburg, please.",
+       "ar": "تذكرة لهامبورغ ذهاب وإياب يعيشك."
+      },
+      {
+       "de": "Der Zug nach Köln hat zehn Minuten Verspätung.",
+       "fr": "Le train pour Cologne a dix minutes de retard.",
+       "en": "The train to Cologne is ten minutes late.",
+       "ar": "التران لكولن متأخّر عشرة دقايق."
+      },
+      {
+       "de": "Sie müssen in Mannheim umsteigen.",
+       "fr": "Vous devez changer à Mannheim.",
+       "en": "You have to change in Mannheim.",
+       "ar": "لازمك تبدّل التران في مانهايم."
+      },
+      {
+       "de": "Ich möchte ein Doppelzimmer für drei Nächte reservieren.",
+       "fr": "Je voudrais réserver une chambre double pour trois nuits.",
+       "en": "I’d like to book a double room for three nights.",
+       "ar": "نحب نحجز بيت لزوز لثلاثة ليالي."
+      },
+      {
+       "de": "Ist das Frühstück im Preis inklusive?",
+       "fr": "Le petit-déjeuner est-il compris dans le prix ?",
+       "en": "Is breakfast included in the price?",
+       "ar": "الفطور داخل في السوم؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Fahrkarte",
+       "art": "die",
+       "pl": "Fahrkarten",
+       "pos": "NOUN",
+       "fr": "billet",
+       "en": "ticket",
+       "ar": "تذكرة"
+      },
+      {
+       "de": "Gleis",
+       "art": "das",
+       "pl": "Gleise",
+       "pos": "NOUN",
+       "fr": "voie, quai",
+       "en": "platform, track",
+       "ar": "الرصيف (متاع التران)"
+      },
+      {
+       "de": "Verspätung",
+       "art": "die",
+       "pl": "Verspätungen",
+       "pos": "NOUN",
+       "fr": "retard",
+       "en": "delay",
+       "ar": "تأخير"
+      },
+      {
+       "de": "umsteigen",
+       "pos": "VERB",
+       "fr": "changer (de train)",
+       "en": "to change (trains)",
+       "ar": "يبدّل (التران)"
+      },
+      {
+       "de": "abfahren",
+       "pos": "VERB",
+       "fr": "partir (véhicule)",
+       "en": "to depart",
+       "ar": "يخرج (التران)"
+      },
+      {
+       "de": "ankommen",
+       "pos": "VERB",
+       "fr": "arriver",
+       "en": "to arrive",
+       "ar": "يوصل"
+      },
+      {
+       "de": "Doppelzimmer",
+       "art": "das",
+       "pl": "Doppelzimmer",
+       "pos": "NOUN",
+       "fr": "chambre double",
+       "en": "double room",
+       "ar": "بيت لزوز"
+      },
+      {
+       "de": "reservieren",
+       "pos": "VERB",
+       "fr": "réserver",
+       "en": "to book",
+       "ar": "يحجز"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "« Aller-retour » se dit…",
+        "en": "\"Return ticket\" is…",
+        "ar": "« ذهاب وإياب » نقولوها…"
+       },
+       "why": {
+        "fr": "hin und zurück = aller et retour.",
+        "en": "hin und zurück = there and back.",
+        "ar": "hin und zurück = ذهاب وإياب."
+       },
+       "opts": [
+        "einfach",
+        "hin und zurück",
+        "umsteigen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Der Zug ___ um 9 Uhr ___. (abfahren)",
+        "en": "Complete: Der Zug ___ um 9 Uhr ___. (abfahren)",
+        "ar": "كمّل: Der Zug ___ um 9 Uhr ___. (abfahren)"
+       },
+       "why": {
+        "fr": "Verbe séparable : fährt … ab.",
+        "en": "Separable verb: fährt … ab.",
+        "ar": "فعل يتفرّق: fährt … ab."
+       },
+       "tag": "separable_verb",
+       "ans": [
+        [
+         "fährt"
+        ],
+        [
+         "ab"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Wir fliegen im Sommer ___ Türkei.",
+        "en": "Complete: Wir fliegen im Sommer ___ Türkei.",
+        "ar": "كمّل: Wir fliegen im Sommer ___ Türkei."
+       },
+       "why": {
+        "fr": "Pays avec article (die Türkei) → in die.",
+        "en": "Country with an article (die Türkei) → in die.",
+        "ar": "بلاد عندها أداة (die Türkei) ← in die."
+       },
+       "tag": "preposition_choice",
+       "opts": [
+        "nach",
+        "in die",
+        "zu"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "skill": "LISTENING",
+       "obj": 3,
+       "q": {
+        "fr": "« Der Zug fällt aus » veut dire que le train est supprimé.",
+        "en": "\"Der Zug fällt aus\" means the train is cancelled.",
+        "ar": "« Der Zug fällt aus » معناها التران تنحّى."
+       },
+       "why": {
+        "fr": "ausfallen = être annulé.",
+        "en": "ausfallen = to be cancelled.",
+        "ar": "ausfallen = يتنحّى."
+       },
+       "ok": true
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe.",
+        "en": "Match.",
+        "ar": "ربط."
+       },
+       "why": {
+        "fr": "Vocabulaire du voyage.",
+        "en": "Travel vocabulary.",
+        "ar": "كلمات السفر."
+       },
+       "pairs": [
+        [
+         "Einzelzimmer",
+         {
+          "fr": "chambre simple",
+          "en": "single room",
+          "ar": "بيت لواحد"
+         }
+        ],
+        [
+         "Gleis",
+         {
+          "fr": "voie",
+          "en": "platform",
+          "ar": "الرصيف"
+         }
+        ],
+        [
+         "Verspätung",
+         {
+          "fr": "retard",
+          "en": "delay",
+          "ar": "تأخير"
+         }
+        ],
+        [
+         "Fahrkarte",
+         {
+          "fr": "billet",
+          "en": "ticket",
+          "ar": "تذكرة"
+         }
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Muss ich in Frankfurt ___? (changer de train)",
+         "en": "Complete: Muss ich in Frankfurt ___? (changer de train)",
+         "ar": "كمّل: Muss ich in Frankfurt ___? (changer de train)"
+        },
+        "why": {
+         "fr": "umsteigen = changer de train.",
+         "en": "umsteigen = to change trains.",
+         "ar": "umsteigen = تبدّل التران."
+        },
+        "tag": "vocabulary_choice",
+        "ans": [
+         [
+          "umsteigen"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "LISTENING",
+        "obj": 3,
+        "q": {
+         "fr": "Annonce : « Der ICE nach Berlin hat circa 15 Minuten Verspätung. » Que se passe-t-il ?",
+         "en": "Announcement: \"Der ICE nach Berlin hat circa 15 Minuten Verspätung.\" What is happening?",
+         "ar": "إعلان: « Der ICE nach Berlin hat circa 15 Minuten Verspätung. » شنوّة صاير؟"
+        },
+        "why": {
+         "fr": "Verspätung = retard ; circa = environ.",
+         "en": "Verspätung = delay; circa = about.",
+         "ar": "Verspätung = تأخير؛ circa = تقريب."
+        },
+        "opts": [
+         {
+          "fr": "Le train part 15 minutes plus tôt.",
+          "en": "The train leaves 15 minutes early.",
+          "ar": "التران يخرج 15 دقيقة قبل."
+         },
+         {
+          "fr": "Le train a environ 15 minutes de retard.",
+          "en": "The train is about 15 minutes late.",
+          "ar": "التران متأخّر 15 دقيقة تقريب."
+         },
+         {
+          "fr": "Le train est supprimé.",
+          "en": "The train is cancelled.",
+          "ar": "التران تنحّى."
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich möchte ein Zimmer für zwei Nächte ___. (réserver)",
+         "en": "Complete: Ich möchte ein Zimmer für zwei Nächte ___. (réserver)",
+         "ar": "كمّل: Ich möchte ein Zimmer für zwei Nächte ___. (réserver)"
+        },
+        "why": {
+         "fr": "reservieren, à l’infinitif après möchte.",
+         "en": "reservieren, infinitive after möchte.",
+         "ar": "reservieren، في المصدر بعد möchte."
+        },
+        "tag": "vocabulary_choice",
+        "ans": [
+         [
+          "reservieren"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wann ___ der Zug in Wien ___?",
+         "en": "Complete: Wann ___ der Zug in Wien ___?",
+         "ar": "كمّل: Wann ___ der Zug in Wien ___?"
+        },
+        "why": {
+         "fr": "Question : kommt … an.",
+         "en": "Question: kommt … an.",
+         "ar": "سؤال: kommt … an."
+        },
+        "tag": "separable_verb",
+        "opts": [
+         "kommt … an",
+         "an … kommt",
+         "ankommt … —"
+        ],
+        "ok": 0
+       }
+      ]
+     }
+    },
+    {
+     "slug": "vetements-et-opinion",
+     "title": {
+      "fr": "Les vêtements : essayer, choisir, donner son avis",
+      "en": "Clothes: trying on, choosing, giving your opinion",
+      "ar": "الحوايج: تقيس، تختار، تعطي رأيك"
+     },
+     "summary": {
+      "fr": "Passt mir das? Steht mir das? Welcher oder dieser ?",
+      "en": "Does it fit? Does it suit me? Welcher or dieser?",
+      "ar": "يجيني؟ لابق عليّ؟ welcher ولا dieser؟"
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Dans le magasin\n\n*Kann ich die Hose **anprobieren**?* — *Ja, die **Umkleidekabine** ist dort hinten.*\n*Welche **Größe** haben Sie?* — *Größe M / 38.*\n*Haben Sie das auch in Blau / eine Nummer größer?*\n\n## passen ou stehen ? (+ datif)\n\n- **passen** = la taille va : *Die Jacke **passt** mir nicht, sie ist zu klein.*\n- **stehen** = ça va bien (style, couleur) : *Die Farbe **steht** dir gut!*\n- **gefallen** = ça plaît : *Das Kleid **gefällt** mir.*\n\n## welcher? dieser! (comme der/die/das)\n\n| | masc. | fém. | neutre | pluriel |\n|---|---|---|---|---|\n| nominatif | welch**er** / dies**er** | welch**e** / dies**e** | welch**es** / dies**es** | welch**e** / dies**e** |\n| accusatif | welch**en** / dies**en** | welch**e** / dies**e** | welch**es** / dies**es** | welch**e** / dies**e** |\n\n*Welchen Pullover nimmst du?* — ***Diesen** hier.*\n\n## Donner son avis\n\n*Ich finde die Schuhe zu teuer.* · *Die sieht super aus!* (aussehen) · *Das ist nicht mein Stil.*",
+      "en": "## In the shop\n\n*Kann ich die Hose **anprobieren**?* — *Ja, die **Umkleidekabine** ist dort hinten.*\n*Welche **Größe** haben Sie?* — *Größe M / 38.*\n*Haben Sie das auch in Blau / eine Nummer größer?*\n\n## passen or stehen? (+ dative)\n\n- **passen** = the size fits: *Die Jacke **passt** mir nicht, sie ist zu klein.*\n- **stehen** = it suits you (style, colour): *Die Farbe **steht** dir gut!*\n- **gefallen** = you like it: *Das Kleid **gefällt** mir.*\n\n## welcher? dieser! (like der/die/das)\n\n| | masc. | fem. | neuter | plural |\n|---|---|---|---|---|\n| nominative | welch**er** / dies**er** | welch**e** / dies**e** | welch**es** / dies**es** | welch**e** / dies**e** |\n| accusative | welch**en** / dies**en** | welch**e** / dies**e** | welch**es** / dies**es** | welch**e** / dies**e** |\n\n*Welchen Pullover nimmst du?* — ***Diesen** hier.*\n\n## Giving your opinion\n\n*Ich finde die Schuhe zu teuer.* · *Die sieht super aus!* (aussehen) · *Das ist nicht mein Stil.*",
+      "ar": "## في الحانوت\n\n*Kann ich die Hose **anprobieren**?* — *Ja, die **Umkleidekabine** ist dort hinten.*\n*Welche **Größe** haben Sie?* — *Größe M / 38.*\n*Haben Sie das auch in Blau / eine Nummer größer?*\n\n## passen ولا stehen؟ (+ داتيف)\n\n- **passen** = القدّ يجيك: *Die Jacke **passt** mir nicht, sie ist zu klein.*\n- **stehen** = لابق عليك (ستيل، لون): *Die Farbe **steht** dir gut!*\n- **gefallen** = يعجبك: *Das Kleid **gefällt** mir.*\n\n## welcher؟ dieser! (كيف der/die/das)\n\n| | مذكّر | مؤنّث | محايد | جمع |\n|---|---|---|---|---|\n| نوميناتيف | welch**er** / dies**er** | welch**e** / dies**e** | welch**es** / dies**es** | welch**e** / dies**e** |\n| أكوزاتيف | welch**en** / dies**en** | welch**e** / dies**e** | welch**es** / dies**es** | welch**e** / dies**e** |\n\n*Welchen Pullover nimmst du?* — ***Diesen** hier.*\n\n## تعطي رأيك\n\n*Ich finde die Schuhe zu teuer.* · *Die sieht super aus!* (aussehen) · *Das ist nicht mein Stil.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Nommer les vêtements et les tailles",
+        "en": "Name clothes and sizes",
+        "ar": "تسمّي الحوايج والقدود"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser passen, stehen, gefallen avec le datif",
+        "en": "Use passen, stehen, gefallen with the dative",
+        "ar": "تستعمل passen، stehen، gefallen مع الداتيف"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser welcher et dieser",
+        "en": "Use welcher and dieser",
+        "ar": "تستعمل welcher و dieser"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Kann ich das Hemd anprobieren?",
+       "fr": "Je peux essayer la chemise ?",
+       "en": "Can I try on the shirt?",
+       "ar": "نجم نقيس السوري؟"
+      },
+      {
+       "de": "Die Hose passt mir nicht, sie ist zu lang.",
+       "fr": "Le pantalon ne me va pas, il est trop long.",
+       "en": "The trousers don’t fit, they’re too long.",
+       "ar": "السروال ما يجينيش، طويل برشا."
+      },
+      {
+       "de": "Die Farbe steht dir sehr gut.",
+       "fr": "Cette couleur te va très bien.",
+       "en": "That colour really suits you.",
+       "ar": "اللون لابق عليك برشا."
+      },
+      {
+       "de": "Welche Größe brauchen Sie?",
+       "fr": "Quelle taille vous faut-il ?",
+       "en": "What size do you need?",
+       "ar": "أنهو قدّ يلزمك؟"
+      },
+      {
+       "de": "Ich nehme diesen Mantel.",
+       "fr": "Je prends ce manteau.",
+       "en": "I’ll take this coat.",
+       "ar": "ناخو المانطو هذا."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "anprobieren",
+       "pos": "VERB",
+       "fr": "essayer (vêtement)",
+       "en": "to try on",
+       "ar": "يقيس"
+      },
+      {
+       "de": "Größe",
+       "art": "die",
+       "pl": "Größen",
+       "pos": "NOUN",
+       "fr": "taille",
+       "en": "size",
+       "ar": "قدّ"
+      },
+      {
+       "de": "Hose",
+       "art": "die",
+       "pl": "Hosen",
+       "pos": "NOUN",
+       "fr": "pantalon",
+       "en": "trousers",
+       "ar": "سروال"
+      },
+      {
+       "de": "Hemd",
+       "art": "das",
+       "pl": "Hemden",
+       "pos": "NOUN",
+       "fr": "chemise",
+       "en": "shirt",
+       "ar": "سوري"
+      },
+      {
+       "de": "Kleid",
+       "art": "das",
+       "pl": "Kleider",
+       "pos": "NOUN",
+       "fr": "robe",
+       "en": "dress",
+       "ar": "روبة"
+      },
+      {
+       "de": "Mantel",
+       "art": "der",
+       "pl": "Mäntel",
+       "pos": "NOUN",
+       "fr": "manteau",
+       "en": "coat",
+       "ar": "مانطو"
+      },
+      {
+       "de": "aussehen",
+       "pos": "VERB",
+       "fr": "avoir l’air",
+       "en": "to look",
+       "ar": "يبان"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Die Schuhe sind zu klein, sie ___ mir nicht.",
+        "en": "Complete: Die Schuhe sind zu klein, sie ___ mir nicht.",
+        "ar": "كمّل: Die Schuhe sind zu klein, sie ___ mir nicht."
+       },
+       "why": {
+        "fr": "Taille → passen.",
+        "en": "Size → passen.",
+        "ar": "القدّ ← passen."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "passen",
+        "stehen",
+        "gefallen"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Rot ___ dir wirklich gut!",
+        "en": "Complete: Rot ___ dir wirklich gut!",
+        "ar": "كمّل: Rot ___ dir wirklich gut!"
+       },
+       "why": {
+        "fr": "Style/couleur → stehen.",
+        "en": "Style/colour → stehen.",
+        "ar": "ستيل/لون ← stehen."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "passt",
+        "steht",
+        "gehört"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : ___ Pullover gefällt dir? (welcher, nominatif masculin)",
+        "en": "Complete: ___ Pullover gefällt dir? (welcher, nominatif masculin)",
+        "ar": "كمّل: ___ Pullover gefällt dir? (welcher, nominatif masculin)"
+       },
+       "why": {
+        "fr": "der Pullover → welcher.",
+        "en": "der Pullover → welcher.",
+        "ar": "der Pullover ← welcher."
+       },
+       "tag": "pronoun",
+       "ans": [
+        [
+         "Welcher"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Ich nehme ___ Jacke hier. (diese/dieser)",
+        "en": "Complete: Ich nehme ___ Jacke hier. (diese/dieser)",
+        "ar": "كمّل: Ich nehme ___ Jacke hier. (diese/dieser)"
+       },
+       "why": {
+        "fr": "die Jacke, accusatif féminin → diese.",
+        "en": "die Jacke, feminine accusative → diese.",
+        "ar": "die Jacke، أكوزاتيف مؤنّث ← diese."
+       },
+       "tag": "pronoun",
+       "ans": [
+        [
+         "diese"
+        ]
+       ]
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe.",
+        "en": "Match.",
+        "ar": "ربط."
+       },
+       "why": {
+        "fr": "Les vêtements de base.",
+        "en": "Basic clothes.",
+        "ar": "الحوايج الأساسية."
+       },
+       "pairs": [
+        [
+         "die Hose",
+         {
+          "fr": "le pantalon",
+          "en": "trousers",
+          "ar": "السروال"
+         }
+        ],
+        [
+         "das Hemd",
+         {
+          "fr": "la chemise",
+          "en": "shirt",
+          "ar": "السوري"
+         }
+        ],
+        [
+         "der Mantel",
+         {
+          "fr": "le manteau",
+          "en": "coat",
+          "ar": "المانطو"
+         }
+        ],
+        [
+         "das Kleid",
+         {
+          "fr": "la robe",
+          "en": "dress",
+          "ar": "الروبة"
+         }
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : ___ Mantel kaufst du?",
+         "en": "Complete: ___ Mantel kaufst du?",
+         "ar": "كمّل: ___ Mantel kaufst du?"
+        },
+        "why": {
+         "fr": "Accusatif masculin → welchen.",
+         "en": "Masculine accusative → welchen.",
+         "ar": "أكوزاتيف مذكّر ← welchen."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "Welcher",
+         "Welchen",
+         "Welches"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Kann ich das Kleid ___? (essayer)",
+         "en": "Complete: Kann ich das Kleid ___? (essayer)",
+         "ar": "كمّل: Kann ich das Kleid ___? (essayer)"
+        },
+        "why": {
+         "fr": "anprobieren = essayer.",
+         "en": "anprobieren = to try on.",
+         "ar": "anprobieren = يقيس."
+        },
+        "tag": "vocabulary_choice",
+        "ans": [
+         [
+          "anprobieren"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Das Hemd gefällt ___ nicht. (à lui)",
+         "en": "Complete: Das Hemd gefällt ___ nicht. (à lui)",
+         "ar": "كمّل: Das Hemd gefällt ___ nicht. (à lui)"
+        },
+        "why": {
+         "fr": "gefallen + datif ; er → ihm.",
+         "en": "gefallen + dative; er → ihm.",
+         "ar": "gefallen + داتيف؛ er ← ihm."
+        },
+        "tag": "case_dative",
+        "opts": [
+         "ihn",
+         "ihm",
+         "er"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : Ce pantalon me va bien.",
+         "en": "Translate: These trousers fit me well.",
+         "ar": "ترجم: السروال هذا يجيني باهي."
+        },
+        "why": {
+         "fr": "Diese Hose passt mir gut.",
+         "en": "Diese Hose passt mir gut.",
+         "ar": "Diese Hose passt mir gut."
+        },
+        "tag": "case_dative",
+        "ans": [
+         "Diese Hose passt mir gut.",
+         "Die Hose passt mir gut."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "inviter-proposer-refuser",
+     "title": {
+      "fr": "Inviter, proposer, accepter ou refuser",
+      "en": "Inviting, suggesting, accepting or declining",
+      "ar": "تعرض، تقترح، تقبل ولا ترفض"
+     },
+     "summary": {
+      "fr": "Wollen wir…? Lass uns… Leider kann ich nicht.",
+      "en": "Wollen wir…? Lass uns… Leider kann ich nicht.",
+      "ar": "Wollen wir…? Lass uns… Leider kann ich nicht."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Proposer\n\n| | |\n|---|---|\n| ***Wollen wir** ins Kino gehen?* | On va au cinéma ? |\n| ***Lass uns** einen Kaffee trinken!* | Allons boire un café ! |\n| ***Hast du Lust**, am Samstag mitzukommen?* | Tu as envie de venir samedi ? |\n| ***Wie wäre es mit** Freitag?* | Et si on disait vendredi ? |\n\n## Accepter\n\n*Gern! / Gute Idee! / Ja, das passt mir. / Ich komme gern mit.*\n\n## Refuser poliment (toujours avec une raison)\n\n*Tut mir leid, ich kann leider nicht. Ich muss arbeiten.*\n*Am Samstag geht es leider nicht. Vielleicht nächste Woche?*\n\n## L’invitation écrite\n\n*Liebe Sara, ich habe am Samstag Geburtstag und möchte dich zu meiner Party **einladen**. Sie beginnt um 19 Uhr. Kannst du mir bis Donnerstag **Bescheid geben**? Liebe Grüße, Yassine*\n\n## Répondre (zusagen / absagen)\n\n*Vielen Dank für die Einladung! Ich komme sehr gern.* (zusagen)\n*Vielen Dank für die Einladung, aber leider kann ich nicht kommen, weil…* (absagen)\n\n## Déplacer un rendez-vous\n\n*Können wir den Termin **verschieben**?* · *Passt es Ihnen auch am Dienstag?*",
+      "en": "## Suggesting\n\n| | |\n|---|---|\n| ***Wollen wir** ins Kino gehen?* | Shall we go to the cinema? |\n| ***Lass uns** einen Kaffee trinken!* | Let’s have a coffee! |\n| ***Hast du Lust**, am Samstag mitzukommen?* | Do you feel like coming on Saturday? |\n| ***Wie wäre es mit** Freitag?* | How about Friday? |\n\n## Accepting\n\n*Gern! / Gute Idee! / Ja, das passt mir. / Ich komme gern mit.*\n\n## Declining politely (always with a reason)\n\n*Tut mir leid, ich kann leider nicht. Ich muss arbeiten.*\n*Am Samstag geht es leider nicht. Vielleicht nächste Woche?*\n\n## The written invitation\n\n*Liebe Sara, ich habe am Samstag Geburtstag und möchte dich zu meiner Party **einladen**. Sie beginnt um 19 Uhr. Kannst du mir bis Donnerstag **Bescheid geben**? Liebe Grüße, Yassine*\n\n## Replying (zusagen / absagen)\n\n*Vielen Dank für die Einladung! Ich komme sehr gern.* (accept)\n*Vielen Dank für die Einladung, aber leider kann ich nicht kommen, weil…* (decline)\n\n## Moving an appointment\n\n*Können wir den Termin **verschieben**?* · *Passt es Ihnen auch am Dienstag?*",
+      "ar": "## تقترح\n\n| | |\n|---|---|\n| ***Wollen wir** ins Kino gehen?* | نمشيو للسينما؟ |\n| ***Lass uns** einen Kaffee trinken!* | أيّا نشربو قهوة! |\n| ***Hast du Lust**, am Samstag mitzukommen?* | تحب تجي معانا السبت؟ |\n| ***Wie wäre es mit** Freitag?* | شنوّة رأيك في الجمعة؟ |\n\n## تقبل\n\n*Gern! / Gute Idee! / Ja, das passt mir. / Ich komme gern mit.*\n\n## ترفض بأدب (ديما مع سبب)\n\n*Tut mir leid, ich kann leider nicht. Ich muss arbeiten.*\n*Am Samstag geht es leider nicht. Vielleicht nächste Woche?*\n\n## العرضة بالكتيبة\n\n*Liebe Sara, ich habe am Samstag Geburtstag und möchte dich zu meiner Party **einladen**. Sie beginnt um 19 Uhr. Kannst du mir bis Donnerstag **Bescheid geben**? Liebe Grüße, Yassine*\n\n## تجاوب (zusagen / absagen)\n\n*Vielen Dank für die Einladung! Ich komme sehr gern.* (تقبل)\n*Vielen Dank für die Einladung, aber leider kann ich nicht kommen, weil…* (ترفض)\n\n## تأجّل موعد\n\n*Können wir den Termin **verschieben**?* · *Passt es Ihnen auch am Dienstag?*"
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Proposer une activité et réagir",
+        "en": "Suggest an activity and react",
+        "ar": "تقترح نشاط وتتفاعل"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Accepter ou refuser une invitation par écrit",
+        "en": "Accept or decline an invitation in writing",
+        "ar": "تقبل ولا ترفض عرضة بالكتيبة"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Wollen wir am Sonntag zusammen kochen?",
+       "fr": "On cuisine ensemble dimanche ?",
+       "en": "Shall we cook together on Sunday?",
+       "ar": "نطيّبو مع بعضنا الأحد؟"
+      },
+      {
+       "de": "Hast du Lust, mit ins Schwimmbad zu kommen?",
+       "fr": "Tu as envie de venir à la piscine ?",
+       "en": "Do you feel like coming to the pool?",
+       "ar": "تحب تجي معانا للبيسين؟"
+      },
+      {
+       "de": "Tut mir leid, am Freitag kann ich leider nicht.",
+       "fr": "Désolé, vendredi je ne peux malheureusement pas.",
+       "en": "Sorry, I can’t make it on Friday.",
+       "ar": "سامحني، الجمعة ما نجمش."
+      },
+      {
+       "de": "Danke für die Einladung, ich komme gern!",
+       "fr": "Merci pour l’invitation, je viens avec plaisir !",
+       "en": "Thanks for the invitation, I’d love to come!",
+       "ar": "يعيشك على العرضة، نجي بكل فرحة!"
+      },
+      {
+       "de": "Können wir den Termin auf Dienstag verschieben?",
+       "fr": "Pouvons-nous déplacer le rendez-vous à mardi ?",
+       "en": "Can we move the appointment to Tuesday?",
+       "ar": "نجمو نأجّلو الموعد للثلاثاء؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Einladung",
+       "art": "die",
+       "pl": "Einladungen",
+       "pos": "NOUN",
+       "fr": "invitation",
+       "en": "invitation",
+       "ar": "عرضة"
+      },
+      {
+       "de": "einladen",
+       "pos": "VERB",
+       "fr": "inviter",
+       "en": "to invite",
+       "ar": "يعرض"
+      },
+      {
+       "de": "zusagen",
+       "pos": "VERB",
+       "fr": "accepter (une invitation)",
+       "en": "to accept",
+       "ar": "يقبل"
+      },
+      {
+       "de": "absagen",
+       "pos": "VERB",
+       "fr": "annuler, refuser",
+       "en": "to decline, cancel",
+       "ar": "يرفض، يبطّل"
+      },
+      {
+       "de": "verschieben",
+       "pos": "VERB",
+       "fr": "reporter, déplacer",
+       "en": "to postpone",
+       "ar": "يأجّل"
+      },
+      {
+       "de": "Lust",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "envie",
+       "en": "desire (feel like)",
+       "ar": "خاطر، رغبة"
+      },
+      {
+       "de": "Bescheid geben",
+       "pos": "PHRASE",
+       "fr": "prévenir, donner une réponse",
+       "en": "to let sb know",
+       "ar": "يعلم، يعطي خبر"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Pour proposer : « On va au café ? »",
+        "en": "To suggest: \"Shall we go to the café?\"",
+        "ar": "باش تقترح: « نمشيو للقهوة؟ »"
+       },
+       "why": {
+        "fr": "Wollen wir…? = On… ?",
+        "en": "Wollen wir…? = Shall we…?",
+        "ar": "Wollen wir…؟ = نمشيو…؟"
+       },
+       "opts": [
+        "Wollen wir ins Café gehen?",
+        "Wir wollen ins Café gehen.",
+        "Willst du ins Café?"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Tut mir leid, ich kann ___ nicht. (malheureusement)",
+        "en": "Complete: Tut mir leid, ich kann ___ nicht. (malheureusement)",
+        "ar": "كمّل: Tut mir leid, ich kann ___ nicht. (malheureusement)"
+       },
+       "why": {
+        "fr": "leider = malheureusement.",
+        "en": "leider = unfortunately.",
+        "ar": "leider = للأسف."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "leider"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "« Absagen » veut dire…",
+        "en": "\"Absagen\" means…",
+        "ar": "« Absagen » معناها…"
+       },
+       "why": {
+        "fr": "absagen ≠ zusagen.",
+        "en": "absagen ≠ zusagen.",
+        "ar": "absagen ≠ zusagen."
+       },
+       "opts": [
+        {
+         "fr": "accepter",
+         "en": "to accept",
+         "ar": "يقبل"
+        },
+        {
+         "fr": "refuser / annuler",
+         "en": "to decline / cancel",
+         "ar": "يرفض / يبطّل"
+        },
+        {
+         "fr": "inviter",
+         "en": "to invite",
+         "ar": "يعرض"
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Hast du ___, am Samstag mitzukommen?",
+        "en": "Complete: Hast du ___, am Samstag mitzukommen?",
+        "ar": "كمّل: Hast du ___, am Samstag mitzukommen?"
+       },
+       "why": {
+        "fr": "Lust haben = avoir envie.",
+        "en": "Lust haben = to feel like.",
+        "ar": "Lust haben = عندك خاطر."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "Lust"
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Modal en tête de question, infinitif à la fin.",
+        "en": "Modal first in the question, infinitive at the end.",
+        "ar": "فعل الإمكانية في أوّل السؤال، والمصدر في الآخر."
+       },
+       "tag": "word_order",
+       "words": [
+        "Können",
+        "wir",
+        "den",
+        "Termin",
+        "verschieben"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Quelle réponse est un refus poli ?",
+         "en": "Which reply is a polite refusal?",
+         "ar": "أنهو جواب رفض مؤدّب؟"
+        },
+        "why": {
+         "fr": "Refus poli = regret + raison.",
+         "en": "Polite refusal = regret + reason.",
+         "ar": "رفض مؤدّب = أسف + سبب."
+        },
+        "tag": "register",
+        "opts": [
+         "Gute Idee, ich komme!",
+         "Nein.",
+         "Schade, am Samstag muss ich leider arbeiten."
+        ],
+        "ok": 2
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich möchte dich zu meiner Party ___. (inviter)",
+         "en": "Complete: Ich möchte dich zu meiner Party ___. (inviter)",
+         "ar": "كمّل: Ich möchte dich zu meiner Party ___. (inviter)"
+        },
+        "why": {
+         "fr": "einladen, à l’infinitif à la fin.",
+         "en": "einladen, infinitive at the end.",
+         "ar": "einladen، في المصدر في الآخر."
+        },
+        "tag": "vocabulary_choice",
+        "ans": [
+         [
+          "einladen"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "« Wie wäre es mit Montag? » sert à…",
+         "en": "\"Wie wäre es mit Montag?\" is used to…",
+         "ar": "« Wie wäre es mit Montag? » تستعملها باش…"
+        },
+        "why": {
+         "fr": "= Et si on disait lundi ?",
+         "en": "= How about Monday?",
+         "ar": "= شنوّة رأيك في الاثنين؟"
+        },
+        "opts": [
+         {
+          "fr": "proposer une date",
+          "en": "suggest a date",
+          "ar": "تقترح نهار"
+         },
+         {
+          "fr": "refuser",
+          "en": "refuse",
+          "ar": "ترفض"
+         },
+         {
+          "fr": "demander l’heure",
+          "en": "ask the time",
+          "ar": "تسأل على الوقت"
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Ton amie Lena t’invite à son anniversaire samedi. Refuse poliment par écrit (3 à 4 phrases) : remercie, explique pourquoi, propose autre chose.",
+         "en": "Your friend Lena invites you to her birthday on Saturday. Decline politely in writing (3 to 4 sentences): thank her, explain why, suggest something else.",
+         "ar": "صاحبتك Lena عرضتك لعيد ميلادها نهار السبت. ارفض بأدب بالكتيبة (3 لـ 4 جمل): اشكرها، فسّر علاش، واقترح حاجة أخرى."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Liebe Lena, vielen Dank für deine Einladung! Leider kann ich am Samstag nicht kommen, weil ich arbeiten muss. Wollen wir nächste Woche zusammen essen gehen? Liebe Grüße, Amal",
+         "en": "Example of a good answer: Liebe Lena, vielen Dank für deine Einladung! Leider kann ich am Samstag nicht kommen, weil ich arbeiten muss. Wollen wir nächste Woche zusammen essen gehen? Liebe Grüße, Amal",
+         "ar": "مثال على جواب باهي: Liebe Lena, vielen Dank für deine Einladung! Leider kann ich am Samstag nicht kommen, weil ich arbeiten muss. Wollen wir nächste Woche zusammen essen gehen? Liebe Grüße, Amal"
+        },
+        "pts": 3,
+        "sample": "Liebe Lena, vielen Dank für deine Einladung! Leider kann ich am Samstag nicht kommen, weil ich arbeiten muss. Wollen wir nächste Woche zusammen essen gehen? Liebe Grüße, Amal",
+        "rubric": "A2 lesson check, writing. Full credit if the message thanks for the invitation, declines with a reason (ideally with weil or denn), suggests an alternative (Wollen wir...? / Hast du Lust...?) and has a greeting and closing. Partial credit if one element is missing. Ignore minor spelling mistakes."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

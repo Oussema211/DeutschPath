@@ -2,6 +2,8 @@ import { HttpClient } from '@angular/common/http';
 import { Injectable, inject } from '@angular/core';
 import { Observable } from 'rxjs';
 import { environment } from '../../../environments/environment';
+import { AuthService } from '../auth/auth.service';
+import type { LiveSession, LiveTurn } from '../voice/live-call';
 import type {
   AnswerPayload,
   AssessmentResult,
@@ -25,6 +27,8 @@ import type {
   TutorExchange,
   TutorMessage,
   TutorStatus,
+  LiveEnded,
+  TutorStreamEvent,
   VocabStats,
 } from './models';
 
@@ -178,8 +182,93 @@ export class NotificationApi {
 @Injectable({ providedIn: 'root' })
 export class TutorApi {
   private readonly http = inject(HttpClient);
+  private readonly auth = inject(AuthService);
+
+  /**
+   * Streams the teacher's reply (NDJSON over fetch, since HttpClient buffers). Emits text deltas,
+   * then the saved exchange. Non-2xx responses error with `{ status, code }` like ApiError; a 401
+   * refreshes the session once. Unsubscribing aborts the request.
+   */
+  stream(
+    id: string,
+    content: string,
+    voice = false,
+    voiceLang: 'ar-TN' | 'fr-FR' | 'de-DE' | null = null,
+  ): Observable<TutorStreamEvent> {
+    return new Observable<TutorStreamEvent>((sub) => {
+      const ctrl = new AbortController();
+      const url = `${API}/tutor/conversations/${encodeURIComponent(id)}/messages/stream`;
+      const call = (token: string | null) =>
+        fetch(url, {
+          method: 'POST',
+          signal: ctrl.signal,
+          credentials: 'same-origin',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/x-ndjson',
+            ...(token ? { Authorization: `Bearer ${token}` } : {}),
+          },
+          body: JSON.stringify({ content, voice, voiceLang: voice ? voiceLang : null }),
+        });
+      (async () => {
+        let res = await call(this.auth.accessToken());
+        if (res.status === 401) {
+          const token = await new Promise<string | null>((resolve) =>
+            this.auth.refresh().subscribe({ next: resolve, error: () => resolve(null) }),
+          );
+          if (!token) throw { status: 401, code: 'UNAUTHORIZED' };
+          res = await call(token);
+        }
+        if (!res.ok || !res.body) {
+          const problem = await res.json().catch(() => ({}));
+          throw { status: res.status, code: problem?.code ?? 'HTTP_' + res.status, error: problem };
+        }
+        const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
+        let buffer = '';
+        for (;;) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buffer += value;
+          let nl: number;
+          while ((nl = buffer.indexOf('\n')) >= 0) {
+            const line = buffer.slice(0, nl).trim();
+            buffer = buffer.slice(nl + 1);
+            if (line) sub.next(JSON.parse(line) as TutorStreamEvent);
+          }
+        }
+        if (buffer.trim()) sub.next(JSON.parse(buffer) as TutorStreamEvent);
+        sub.complete();
+      })().catch((e: unknown) => {
+        if (!ctrl.signal.aborted) sub.error(e instanceof TypeError ? { status: 0, code: 'NETWORK' } : e);
+      });
+      return () => ctrl.abort();
+    });
+  }
+
+  /** MP3 of a teacher sentence spoken by the server voice (only when status.voice is a provider). */
+  speech(text: string): Observable<Blob> {
+    return this.http.post(`${API}/tutor/speech`, { text }, { responseType: 'blob' });
+  }
+
   status(): Observable<TutorStatus> {
     return this.http.get<TutorStatus>(`${API}/tutor/status`);
+  }
+
+  /** Starts a real-time voice call: a single-use token for the Gemini Live WebSocket. */
+  startLive(body: {
+    conversationId?: string | null;
+    lessonId?: string | null;
+    voiceLang?: string | null;
+  }): Observable<LiveSession> {
+    return this.http.post<LiveSession>(`${API}/tutor/live/sessions`, body);
+  }
+
+  /** Ends a call: settles the time used and saves the transcript into the conversation. */
+  endLive(sessionId: string, body: { seconds: number; turns: LiveTurn[] }): Observable<LiveEnded> {
+    return this.http.post<LiveEnded>(
+      `${API}/tutor/live/sessions/${encodeURIComponent(sessionId)}/end`,
+      body,
+    );
   }
   conversations(): Observable<TutorConversation[]> {
     return this.http.get<TutorConversation[]>(`${API}/tutor/conversations`);

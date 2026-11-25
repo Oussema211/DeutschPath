@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@a
 import { Router } from '@angular/router';
 import { ProfileApi } from '../../core/api/apis';
 import { toApiError } from '../../core/api/api-error';
+import { PlanService } from '../../core/api/billing-api';
 import { AuthService } from '../../core/auth/auth.service';
 import { I18nService } from '../../core/i18n/i18n.service';
 import type { MessageKey } from '../../core/i18n/messages.fr';
@@ -28,12 +29,16 @@ interface Choice<T> {
 })
 export class Onboarding {
   protected readonly i18n = inject(I18nService);
+  protected readonly plan = inject(PlanService);
   private readonly api = inject(ProfileApi);
   private readonly auth = inject(AuthService);
   private readonly router = inject(Router);
   private readonly toast = inject(ToastService);
 
   protected readonly step = signal(0);
+  /** Decorative photo per step (large screens only). */
+  protected readonly visuals = ['study-group', 'berlin-day', 'brandenburger-tor'] as const;
+  protected readonly captions = ['Los geht’s!', 'Schritt für Schritt.', 'Willkommen in Deutschland.'];
   protected readonly goal = signal<string | null>(null);
   protected readonly minutes = signal<number | null>(null);
   protected readonly startLevel = signal<'A0' | 'A1' | null>(null);

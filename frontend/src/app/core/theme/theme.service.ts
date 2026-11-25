@@ -34,7 +34,7 @@ export class ThemeService {
       root.dataset['theme'] = this.resolved();
       this.document
         .querySelector('meta[name="theme-color"]')
-        ?.setAttribute('content', this.resolved() === 'dark' ? '#0b1024' : '#fbf8f2');
+        ?.setAttribute('content', this.resolved() === 'dark' ? '#070917' : '#f6f7fc');
     });
   }
 

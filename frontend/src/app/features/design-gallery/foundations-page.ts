@@ -54,7 +54,7 @@ interface Swatch {
       <section class="g-section" aria-labelledby="type">
         <h2 id="type" class="dp-h2">Typographie</h2>
         <p class="dp-muted g-note">
-          Fraunces (titres éditoriaux) · Inter (interface) · IBM Plex Sans Arabic (derja). Toutes
+          Bricolage Grotesque (titres) · Inter (interface) · IBM Plex Sans Arabic (derja). Toutes
           sous licence OFL, auto-hébergées.
         </p>
         <div class="g-type dp-card">

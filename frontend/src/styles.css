@@ -1,5 +1,5 @@
 /* Fonts — self-hosted, OFL licensed (fontsource). Unicode-range subsets load on demand. */
-@import '@fontsource-variable/fraunces/opsz.css';
+@import '@fontsource-variable/bricolage-grotesque/index.css';
 @import '@fontsource-variable/inter/wght.css';
 @import '@fontsource/ibm-plex-sans-arabic/400.css';
 @import '@fontsource/ibm-plex-sans-arabic/500.css';
@@ -50,6 +50,8 @@
   --shadow-1: var(--shadow-1);
   --shadow-2: var(--shadow-2);
   --shadow-3: var(--shadow-3);
+  --shadow-glow: var(--shadow-glow);
+  --shadow-accent-glow: var(--shadow-accent-glow);
 
   --breakpoint-sm: 40rem;
   --breakpoint-md: 48rem;

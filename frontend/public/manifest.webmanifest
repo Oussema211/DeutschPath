@@ -1,0 +1,17 @@
+{
+  "name": "DeutschPath — Allemand de A0 à B2",
+  "short_name": "DeutschPath",
+  "description": "École d’allemand guidée, de A0 à B2, avec un professeur IA qui explique en derja tunisienne.",
+  "lang": "fr",
+  "dir": "auto",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f7fc",
+  "theme_color": "#4f46e5",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -6,17 +6,42 @@
     (retry)="boot.reload()"
   >
     @if (boot.data()) {
-      <header class="st-head dp-enter">
-        <div>
-          <p class="dp-eyebrow">{{ i18n.t('nav.tutor') }}</p>
-          <h1 class="dp-h1">{{ i18n.t('tutor.title') }}</h1>
-          <p class="st-lede">{{ i18n.t('tutor.lede') }}</p>
+      <header class="tu-hero dp-enter">
+        <div class="tu-hero__id">
+          <span class="tu-avatar" aria-hidden="true">
+            <dp-icon name="graduation-cap" [size]="26" />
+            <span class="tu-avatar__dot" [class.is-on]="available()"></span>
+          </span>
+          <div>
+            <p class="dp-eyebrow">{{ i18n.t('nav.tutor') }}</p>
+            <h1 class="dp-h1">{{ i18n.t('tutor.title') }}</h1>
+            <p class="st-lede">{{ i18n.t('tutor.lede') }}</p>
+          </div>
         </div>
-        @if (available() && status(); as s) {
-          <span class="tu-quota dp-num">{{
-            i18n.t('tutor.remaining', { n: s.remainingToday, total: s.dailyMessageLimit })
-          }}</span>
-        }
+        <div class="tu-hero__actions">
+          @if (available() && status(); as s) {
+            <span class="tu-quota dp-num">
+              <span class="tu-quota__bar"
+                ><span [style.width.%]="(s.remainingToday / s.dailyMessageLimit) * 100"></span
+              ></span>
+              {{ i18n.t('tutor.remaining', { n: s.remainingToday, total: s.dailyMessageLimit }) }}
+            </span>
+            <button
+              type="button"
+              class="tu-voice-btn"
+              (click)="startVoice()"
+              [disabled]="voiceOpen() || !canVoice()"
+            >
+              <span class="tu-voice-btn__icon"><dp-icon name="audio-lines" [size]="20" /></span>
+              {{ i18n.t('tutor.voice.start') }}
+              @if (liveAvailable()) {
+                <span class="tu-hd">{{ i18n.t('tutor.live.badge') }}</span>
+              } @else if (hdVoice()) {
+                <span class="tu-hd">{{ i18n.t('tutor.voice.hd') }}</span>
+              }
+            </button>
+          }
+        </div>
       </header>
 
       @if (!available()) {
@@ -35,6 +60,7 @@
           <button dpButton [block]="true" icon="plus" (click)="newConversation()">
             {{ i18n.t('tutor.new') }}
           </button>
+          <p class="tu-list__label">{{ i18n.t('tutor.conversations') }}</p>
           @if (conversations().length === 0) {
             <p class="dp-muted m-0 text-sm">{{ i18n.t('tutor.noConversations') }}</p>
           } @else {
@@ -48,12 +74,12 @@
                     [attr.aria-current]="conv.id === c() ? 'true' : null"
                     (click)="open(conv.id)"
                   >
-                    <span class="tu-conv__title" dir="auto">{{ conv.title }}</span>
-                    <span class="tu-conv__meta">
-                      @if (conv.lessonId) {
-                        <dp-icon name="book-open" [size]="12" />
-                      }
-                      {{ conv.updatedAt | relativeTime }}
+                    <span class="tu-conv__icon">
+                      <dp-icon [name]="conv.lessonId ? 'book-open' : 'message-circle'" [size]="16" />
+                    </span>
+                    <span class="tu-conv__body">
+                      <span class="tu-conv__title" dir="auto">{{ conv.title }}</span>
+                      <span class="tu-conv__meta">{{ conv.updatedAt | relativeTime }}</span>
                     </span>
                   </button>
                 </li>
@@ -65,16 +91,30 @@
         <!-- Chat -->
         <section
           class="dp-card tu-chat"
+          [class.tu-chat--voice]="voiceOpen()"
           [attr.aria-label]="current()?.title ?? i18n.t('tutor.title')"
         >
-          @if (!c()) {
-            <dp-empty-state
-              [title]="i18n.t('tutor.pick.title')"
-              [message]="i18n.t('tutor.pick.body')"
-            >
-              <span dpEmptyArt class="tu-art"><dp-icon name="bot" [size]="56" /></span>
-            </dp-empty-state>
-          } @else {
+          @if (!c() && !voiceOpen()) {
+            <div class="tu-empty">
+              <dp-empty-state
+                [title]="i18n.t('tutor.pick.title')"
+                [message]="i18n.t('tutor.pick.body')"
+              >
+                <span dpEmptyArt class="tu-art"><dp-icon name="bot" [size]="56" /></span>
+                @if (available()) {
+                  <button
+                    dpButton
+                    dpEmptyAction
+                    variant="secondary"
+                    icon="mic"
+                    (click)="startVoice()"
+                  >
+                    {{ i18n.t('dash.voice.title') }}
+                  </button>
+                }
+              </dp-empty-state>
+            </div>
+          } @else if (c()) {
             <div class="tu-chat__head">
               <button
                 type="button"
@@ -82,8 +122,11 @@
                 (click)="backToList()"
                 [attr.aria-label]="i18n.t('common.back')"
               >
-                <dp-icon name="arrow-left" [size]="18" />
+                <dp-icon name="arrow-left" [size]="18" class="dp-icon--directional" />
               </button>
+              <span class="tu-chat__avatar" aria-hidden="true"
+                ><dp-icon name="graduation-cap" [size]="18"
+              /></span>
               <strong class="tu-chat__title" dir="auto">{{ current()?.title }}</strong>
               @if (confirmDelete()) {
                 <button dpButton variant="danger" size="sm" (click)="deleteCurrent()">
@@ -111,6 +154,7 @@
                 <p class="dp-muted text-sm">{{ i18n.t('common.loading') }}</p>
               } @else if (messages().length === 0 && !pending()) {
                 <div class="tu-hello">
+                  <span class="tu-hello__wave" aria-hidden="true">👋</span>
                   <p class="m-0 font-semibold">{{ i18n.t('tutor.hello') }}</p>
                   <p class="dp-muted m-0 text-sm">
                     {{
@@ -122,48 +166,234 @@
                 </div>
               }
               @for (m of messages(); track m.id) {
-                <dp-chat-message
-                  [role]="m.role === 'TUTOR' ? 'teacher' : 'student'"
-                  [text]="m.content"
-                  [lang]="m.role === 'TUTOR' ? tutorLang() : 'fr'"
-                />
+                <div class="tu-msg" [class.tu-msg--teacher]="m.role === 'TUTOR'">
+                  <dp-chat-message
+                    [role]="m.role === 'TUTOR' ? 'teacher' : 'student'"
+                    [text]="m.content"
+                    [lang]="langOf(m, m.role)"
+                  />
+                  @if (m.role === 'TUTOR') {
+                    <button
+                      type="button"
+                      class="tu-listen"
+                      [class.is-playing]="replayId() === m.id"
+                      (click)="toggleReplay(m)"
+                      [attr.aria-label]="
+                        replayId() === m.id ? i18n.t('tutor.stopListen') : i18n.t('tutor.listen')
+                      "
+                    >
+                      <dp-icon [name]="replayId() === m.id ? 'square' : 'volume'" [size]="14" />
+                      {{ replayId() === m.id ? i18n.t('tutor.stopListen') : i18n.t('tutor.listen') }}
+                    </button>
+                  }
+                </div>
               }
               @if (pending(); as p) {
-                <dp-chat-message role="student" [text]="p" lang="fr" />
-                <div class="tu-typing" role="status" [attr.aria-label]="i18n.t('tutor.thinking')">
-                  <span></span><span></span><span></span>
-                </div>
+                <dp-chat-message role="student" [text]="p" [lang]="langOf(p, 'STUDENT')" />
+                @if (streamText()) {
+                  <dp-chat-message
+                    class="tu-streaming"
+                    role="teacher"
+                    [text]="streamText()!"
+                    [lang]="langOf(streamText()!)"
+                  />
+                } @else {
+                  <div class="tu-typing" role="status" [attr.aria-label]="i18n.t('tutor.thinking')">
+                    <span></span><span></span><span></span>
+                  </div>
+                }
               }
             </div>
 
             <form class="tu-composer" (submit)="$event.preventDefault(); send()">
               <label class="dp-sr-only" for="tu-input">{{ i18n.t('tutor.placeholder') }}</label>
-              <textarea
-                id="tu-input"
-                class="dp-textarea tu-input"
-                rows="2"
-                [attr.maxlength]="maxChars"
-                [value]="draft()"
-                [disabled]="!available() || (status()?.remainingToday ?? 0) === 0"
-                [placeholder]="
-                  available() ? i18n.t('tutor.placeholder') : i18n.t('tutor.unavailable.title')
-                "
-                (input)="draft.set($any($event.target).value)"
-                (keydown)="onKeydown($event)"
-              ></textarea>
-              <div class="tu-composer__foot">
-                <span class="dp-muted text-xs">{{ i18n.t('tutor.hint') }}</span>
+              <div class="tu-composer__box" [class.is-dictating]="dictating()">
+                <textarea
+                  id="tu-input"
+                  class="tu-input"
+                  rows="1"
+                  [attr.maxlength]="maxChars"
+                  [value]="draft()"
+                  [disabled]="!available() || remaining() === 0"
+                  [placeholder]="
+                    available() ? i18n.t('tutor.placeholder') : i18n.t('tutor.unavailable.title')
+                  "
+                  (input)="draft.set($any($event.target).value)"
+                  (keydown)="onKeydown($event)"
+                ></textarea>
+                <div class="tu-composer__tools">
+                  @if (recognitionSupported) {
+                    <button
+                      type="button"
+                      class="tu-tool"
+                      [class.is-active]="dictating()"
+                      [disabled]="!available() || remaining() === 0"
+                      (click)="toggleDictation()"
+                      [attr.aria-label]="i18n.t('tutor.dictate')"
+                      [attr.aria-pressed]="dictating()"
+                    >
+                      <dp-icon [name]="dictating() ? 'square' : 'mic'" [size]="18" />
+                    </button>
+                  }
+                  <button
+                    type="submit"
+                    class="tu-send"
+                    [disabled]="!canSend()"
+                    [attr.aria-busy]="sending()"
+                    [attr.aria-label]="i18n.t('tutor.send')"
+                  >
+                    <dp-icon name="send" [size]="18" class="dp-icon--directional" />
+                  </button>
+                </div>
+              </div>
+              <span class="tu-composer__hint dp-muted text-xs">{{ i18n.t('tutor.hint') }}</span>
+            </form>
+          }
+
+          <!-- Live voice conversation -->
+          @if (voiceOpen()) {
+            <div
+              class="tv"
+              [attr.data-state]="voiceState()"
+              role="dialog"
+              [attr.aria-label]="i18n.t('tutor.voice.title')"
+            >
+              <div class="tv__top">
+                <span class="tv__badge">
+                  <span class="tv__live"></span>{{ i18n.t('tutor.voice.title') }}
+                  @if (liveCall()) {
+                    <span class="tu-hd">{{ i18n.t('tutor.live.badge') }}</span>
+                    @if (liveCall()!.state() !== 'connecting') {
+                      <span class="tv__time" aria-live="off">{{
+                        i18n.t('tutor.live.timeLeft', { time: liveTimeLeft() })
+                      }}</span>
+                    }
+                  } @else if (hdVoice()) {
+                    <span class="tu-hd">{{ i18n.t('tutor.voice.hd') }}</span>
+                  }
+                </span>
+                <div class="tv__langs" role="radiogroup" [attr.aria-label]="i18n.t('tutor.voice.lang')">
+                  @for (l of voiceLangs; track l.id) {
+                    <button
+                      type="button"
+                      role="radio"
+                      [attr.aria-checked]="voiceLang() === l.id"
+                      [class.is-on]="voiceLang() === l.id"
+                      (click)="setVoiceLang(l.id)"
+                    >
+                      {{ i18n.t(l.key) }}
+                    </button>
+                  }
+                </div>
+              </div>
+
+              <div class="tv__stage">
                 <button
-                  dpButton
-                  type="submit"
-                  icon="send"
-                  [disabled]="!canSend()"
-                  [loading]="sending()"
+                  type="button"
+                  class="tv-orb"
+                  [style.--lvl]="orbLevel()"
+                  (click)="tapOrb()"
+                  [attr.aria-label]="
+                    voiceState() === 'speaking'
+                      ? i18n.t('tutor.voice.interrupt')
+                      : i18n.t(voiceStatusKey())
+                  "
                 >
-                  {{ i18n.t('tutor.send') }}
+                  <span class="tv-orb__halo"></span>
+                  <span class="tv-orb__ring"></span>
+                  <span class="tv-orb__ring tv-orb__ring--2"></span>
+                  <span class="tv-orb__core">
+                    <span class="tv-orb__swirl"></span>
+                    <span class="tv-orb__glint"></span>
+                  </span>
+                  <span class="tv-orb__icon">
+                    @switch (voiceState()) {
+                      @case ('listening') {
+                        <span class="tv-bars"><i></i><i></i><i></i><i></i><i></i></span>
+                      }
+                      @case ('thinking') {
+                        <span class="tv-dots"><i></i><i></i><i></i></span>
+                      }
+                      @case ('speaking') {
+                        <dp-icon name="audio-lines" [size]="34" />
+                      }
+                      @default {
+                        <dp-icon name="mic" [size]="34" />
+                      }
+                    }
+                  </span>
+                </button>
+                <p class="tv__status" aria-live="polite">{{ i18n.t(voiceStatusKey()) }}</p>
+
+                <div class="tv__caption" aria-live="polite">
+                  @if (voiceError(); as err) {
+                    <p class="tv__error"><dp-icon name="circle-alert" [size]="18" />{{ i18n.t(err) }}</p>
+                  } @else if (liveCall(); as call) {
+                    @if (call.tutorCaption()) {
+                      <dp-chat-message
+                        class="tv__subtitle"
+                        tone="dark"
+                        role="teacher"
+                        [text]="call.tutorCaption()"
+                        [lang]="langOf(call.tutorCaption())"
+                      />
+                    } @else if (call.studentCaption()) {
+                      <p class="tv__you">
+                        <span class="tv__who">{{ i18n.t('tutor.voice.you') }}</span>
+                        <span dir="auto">{{ call.studentCaption() }}</span>
+                      </p>
+                    } @else if (call.state() !== 'connecting') {
+                      <p class="tv__hint">{{ i18n.t('tutor.live.hint') }}</p>
+                    }
+                  } @else if (voiceState() === 'listening' || voiceState() === 'thinking') {
+                    @if (transcript()) {
+                      <p class="tv__you">
+                        <span class="tv__who">{{ i18n.t('tutor.voice.you') }}</span>
+                        <span dir="auto">{{ transcript() }}</span>
+                      </p>
+                    } @else {
+                      <p class="tv__hint">{{ i18n.t('tutor.voice.hint') }}</p>
+                    }
+                  } @else if (voiceState() === 'speaking' && speaker.current()) {
+                    <dp-chat-message
+                      class="tv__subtitle"
+                      tone="dark"
+                      role="teacher"
+                      [text]="speaker.current()"
+                      [lang]="langOf(speaker.current())"
+                    />
+                  }
+                </div>
+              </div>
+
+              <div class="tv__controls">
+                @if (voiceState() === 'speaking') {
+                  <button type="button" class="tv-ctl" (click)="interrupt()">
+                    <span class="tv-ctl__btn"><dp-icon name="square" [size]="20" /></span>
+                    {{ i18n.t('tutor.voice.interrupt') }}
+                  </button>
+                } @else if (voiceState() === 'paused') {
+                  <button
+                    type="button"
+                    class="tv-ctl"
+                    (click)="tapOrb()"
+                    [disabled]="!recognitionSupported && !liveCall()"
+                  >
+                    <span class="tv-ctl__btn"><dp-icon name="mic" [size]="20" /></span>
+                    {{ i18n.t('tutor.voice.talk') }}
+                  </button>
+                } @else {
+                  <button type="button" class="tv-ctl" (click)="pauseVoice()">
+                    <span class="tv-ctl__btn"><dp-icon name="mic-off" [size]="20" /></span>
+                    {{ i18n.t('tutor.voice.mute') }}
+                  </button>
+                }
+                <button type="button" class="tv-ctl tv-ctl--end" (click)="endVoice()">
+                  <span class="tv-ctl__btn"><dp-icon name="phone-off" [size]="22" /></span>
+                  {{ i18n.t('tutor.voice.end') }}
                 </button>
               </div>
-            </form>
+            </div>
           }
         </section>
       </div>

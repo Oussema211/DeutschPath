@@ -1,0 +1,1024 @@
+{
+ "cefr": "A2",
+ "position": 3,
+ "title": {
+  "fr": "A2 · Se débrouiller au quotidien",
+  "en": "A2 · Getting by in everyday life",
+  "ar": "A2 · تتصرّف في الحياة اليومية"
+ },
+ "description": {
+  "fr": "Raconter au passé, relier ses idées (weil, dass, wenn), décrire avec des adjectifs, comparer, parler de ses projets et être poli. Niveau souvent demandé pour une formation (Ausbildung) ou un premier emploi.",
+  "en": "Tell stories in the past, link ideas (weil, dass, wenn), describe with adjectives, compare, talk about plans and be polite. A level often required for vocational training (Ausbildung) or a first job.",
+  "ar": "تحكي على اللي فات، تربط أفكارك (weil، dass، wenn)، توصف بالصفات، تقارن، تحكي على مشاريعك وتكون مؤدّب. مستوى ياسر مرّات يطلبوه للـ Ausbildung ولا لأوّل خدمة."
+ },
+ "modules": [
+  {
+   "slug": "decrire-et-comparer",
+   "title": {
+    "fr": "Décrire et comparer",
+    "en": "Describing and comparing",
+    "ar": "توصف وتقارن"
+   },
+   "description": {
+    "fr": "Les terminaisons des adjectifs et le comparatif/superlatif.",
+    "en": "Adjective endings and comparative/superlative.",
+    "ar": "نهايات الصفات والمقارنة والتفضيل."
+   },
+   "lessons": [
+    {
+     "slug": "adjectifs-apres-der",
+     "title": {
+      "fr": "Les adjectifs après der, die, das",
+      "en": "Adjectives after der, die, das",
+      "ar": "الصفات بعد der، die، das"
+     },
+     "summary": {
+      "fr": "der neue Job, die kleine Wohnung : -e ou -en ?",
+      "en": "der neue Job, die kleine Wohnung: -e or -en?",
+      "ar": "der neue Job، die kleine Wohnung: -e ولا -en؟"
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Adjectif seul ou devant un nom ?\n\nAprès le verbe, l’adjectif ne change pas : *Die Wohnung ist **klein**.*\nDevant un nom, il prend une **terminaison** : *die **kleine** Wohnung*.\n\n## Après l’article défini (der, die, das, dieser…) : seulement -e ou -en\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| **nominatif** | der neu**e** Job | die klein**e** Wohnung | das alt**e** Auto | die neu**en** Schuhe |\n| **accusatif** | den neu**en** Job | die klein**e** Wohnung | das alt**e** Auto | die neu**en** Schuhe |\n| **datif** | dem neu**en** Job | der klein**en** Wohnung | dem alt**en** Auto | den neu**en** Schuhen |\n\n## Le truc à retenir\n\n**-e** seulement dans les 5 cases « faciles » : les trois nominatifs singuliers + l’accusatif féminin et neutre. **Partout ailleurs : -en.**\n\nL’article a déjà montré le cas, donc l’adjectif se repose avec -e/-en.\n\n## Adjectifs fréquents\n\nneu / alt · groß / klein · gut / schlecht · teuer / billig · schön · lang / kurz · warm / kalt\n\n⚠️ *teuer* perd son e : *das teu**re** Handy*. *hoch* → *der ho**he** Berg*.",
+      "en": "## Adjective alone or before a noun?\n\nAfter the verb, the adjective doesn’t change: *Die Wohnung ist **klein**.*\nBefore a noun, it takes an **ending**: *die **kleine** Wohnung*.\n\n## After the definite article (der, die, das, dieser…): only -e or -en\n\n| | masculine | feminine | neuter | plural |\n|---|---|---|---|---|\n| **nominative** | der neu**e** Job | die klein**e** Wohnung | das alt**e** Auto | die neu**en** Schuhe |\n| **accusative** | den neu**en** Job | die klein**e** Wohnung | das alt**e** Auto | die neu**en** Schuhe |\n| **dative** | dem neu**en** Job | der klein**en** Wohnung | dem alt**en** Auto | den neu**en** Schuhen |\n\n## The trick\n\n**-e** only in the 5 “easy” boxes: the three singular nominatives + feminine and neuter accusative. **Everywhere else: -en.**\n\nThe article has already shown the case, so the adjective relaxes with -e/-en.\n\n## Common adjectives\n\nneu / alt · groß / klein · gut / schlecht · teuer / billig · schön · lang / kurz · warm / kalt\n\n⚠️ *teuer* drops its e: *das teu**re** Handy*. *hoch* → *der ho**he** Berg*.",
+      "ar": "## صفة وحدها ولا قدّام اسم؟\n\nبعد الفعل، الصفة ما تتبدّلش: *Die Wohnung ist **klein**.*\nقدّام اسم، تاخذ **نهاية**: *die **kleine** Wohnung*.\n\n## بعد أداة التعريف (der، die، das، dieser…): -e ولا -en برك\n\n| | مذكّر | مؤنّث | محايد | جمع |\n|---|---|---|---|---|\n| **نوميناتيف** | der neu**e** Job | die klein**e** Wohnung | das alt**e** Auto | die neu**en** Schuhe |\n| **أكوزاتيف** | den neu**en** Job | die klein**e** Wohnung | das alt**e** Auto | die neu**en** Schuhe |\n| **داتيف** | dem neu**en** Job | der klein**en** Wohnung | dem alt**en** Auto | den neu**en** Schuhen |\n\n## الحيلة\n\n**-e** برك في الخمسة خانات « الساهلين »: الثلاثة نوميناتيف مفرد + الأكوزاتيف المؤنّث والمحايد. **في البقيّة الكل: -en.**\n\nالأداة ورّات الحالة، إذاً الصفة ترتاح بـ -e/-en.\n\n## صفات تتعاود برشا\n\nneu / alt · groß / klein · gut / schlecht · teuer / billig · schön · lang / kurz · warm / kalt\n\n⚠️ *teuer* تطيح منها e: *das teu**re** Handy*. *hoch* ← *der ho**he** Berg*."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Accorder l’adjectif après l’article défini",
+        "en": "Add the right ending after the definite article",
+        "ar": "تعطي النهاية الصحيحة للصفة بعد أداة التعريف"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Utiliser des adjectifs courants pour décrire",
+        "en": "Use common adjectives to describe things",
+        "ar": "تستعمل صفات معروفة باش توصف"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Der neue Kollege ist sehr nett.",
+       "fr": "Le nouveau collègue est très sympa.",
+       "en": "The new colleague is very nice.",
+       "ar": "الزميل الجديد لطيف برشا."
+      },
+      {
+       "de": "Ich nehme die rote Jacke.",
+       "fr": "Je prends la veste rouge.",
+       "en": "I’ll take the red jacket.",
+       "ar": "ناخو الجاكيتة الحمراء."
+      },
+      {
+       "de": "Wir suchen den richtigen Weg.",
+       "fr": "Nous cherchons le bon chemin.",
+       "en": "We’re looking for the right way.",
+       "ar": "نلوّجو على الثنيّة الصحيحة."
+      },
+      {
+       "de": "Das alte Haus gehört meiner Familie.",
+       "fr": "La vieille maison appartient à ma famille.",
+       "en": "The old house belongs to my family.",
+       "ar": "الدار القديمة متاع عايلتي."
+      },
+      {
+       "de": "Mit dem neuen Handy mache ich schöne Fotos.",
+       "fr": "Avec le nouveau portable, je fais de belles photos.",
+       "en": "With the new phone I take nice photos.",
+       "ar": "بالتليفون الجديد نصوّر تصاور مزيانة."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "neu",
+       "pos": "ADJECTIVE",
+       "fr": "nouveau, neuf",
+       "en": "new",
+       "ar": "جديد"
+      },
+      {
+       "de": "alt",
+       "pos": "ADJECTIVE",
+       "fr": "vieux, ancien",
+       "en": "old",
+       "ar": "قديم"
+      },
+      {
+       "de": "teuer",
+       "pos": "ADJECTIVE",
+       "fr": "cher",
+       "en": "expensive",
+       "ar": "غالي"
+      },
+      {
+       "de": "nett",
+       "pos": "ADJECTIVE",
+       "fr": "sympa, gentil",
+       "en": "nice, kind",
+       "ar": "لطيف"
+      },
+      {
+       "de": "richtig",
+       "pos": "ADJECTIVE",
+       "fr": "juste, bon",
+       "en": "right, correct",
+       "ar": "صحيح"
+      },
+      {
+       "de": "Jacke",
+       "art": "die",
+       "pl": "Jacken",
+       "pos": "NOUN",
+       "fr": "veste",
+       "en": "jacket",
+       "ar": "جاكيتة"
+      },
+      {
+       "de": "Kollege",
+       "art": "der",
+       "pl": "Kollegen",
+       "pos": "NOUN",
+       "fr": "collègue",
+       "en": "colleague",
+       "ar": "زميل"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Die ___ Wohnung ist im dritten Stock. (klein)",
+        "en": "Complete: Die ___ Wohnung ist im dritten Stock. (klein)",
+        "ar": "كمّل: Die ___ Wohnung ist im dritten Stock. (klein)"
+       },
+       "why": {
+        "fr": "Nominatif féminin après die → -e.",
+        "en": "Feminine nominative after die → -e.",
+        "ar": "نوميناتيف مؤنّث بعد die ← -e."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "kleine"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich kaufe den ___ Computer.",
+        "en": "Complete: Ich kaufe den ___ Computer.",
+        "ar": "كمّل: Ich kaufe den ___ Computer."
+       },
+       "why": {
+        "fr": "Accusatif masculin (den) → -en.",
+        "en": "Masculine accusative (den) → -en.",
+        "ar": "أكوزاتيف مذكّر (den) ← -en."
+       },
+       "tag": "adjective_ending",
+       "opts": [
+        "neue",
+        "neuen",
+        "neuer"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das ___ Auto ist kaputt.",
+        "en": "Complete: Das ___ Auto ist kaputt.",
+        "ar": "كمّل: Das ___ Auto ist kaputt."
+       },
+       "why": {
+        "fr": "Nominatif neutre après das → -e.",
+        "en": "Neuter nominative after das → -e.",
+        "ar": "نوميناتيف محايد بعد das ← -e."
+       },
+       "tag": "adjective_ending",
+       "opts": [
+        "alte",
+        "alten",
+        "altes"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Wir wohnen in der ___ Straße. (lang)",
+        "en": "Complete: Wir wohnen in der ___ Straße. (lang)",
+        "ar": "كمّل: Wir wohnen in der ___ Straße. (lang)"
+       },
+       "why": {
+        "fr": "Datif (in der) → -en.",
+        "en": "Dative (in der) → -en.",
+        "ar": "داتيف (in der) ← -en."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "langen"
+        ]
+       ]
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Associe les contraires.",
+        "en": "Match the opposites.",
+        "ar": "ربط الأضداد."
+       },
+       "why": {
+        "fr": "Adjectifs de base pour décrire.",
+        "en": "Basic adjectives for describing.",
+        "ar": "صفات أساسية باش توصف."
+       },
+       "pairs": [
+        [
+         "neu",
+         "alt"
+        ],
+        [
+         "teuer",
+         "billig"
+        ],
+        [
+         "groß",
+         "klein"
+        ],
+        [
+         "warm",
+         "kalt"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Die ___ Schuhe sind zu teuer. (schwarz)",
+         "en": "Complete: Die ___ Schuhe sind zu teuer. (schwarz)",
+         "ar": "كمّل: Die ___ Schuhe sind zu teuer. (schwarz)"
+        },
+        "why": {
+         "fr": "Pluriel → -en.",
+         "en": "Plural → -en.",
+         "ar": "جمع ← -en."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         [
+          "schwarzen"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Kennst du den ___ Lehrer?",
+         "en": "Complete: Kennst du den ___ Lehrer?",
+         "ar": "كمّل: Kennst du den ___ Lehrer?"
+        },
+        "why": {
+         "fr": "Accusatif masculin → -en.",
+         "en": "Masculine accusative → -en.",
+         "ar": "أكوزاتيف مذكّر ← -en."
+        },
+        "tag": "adjective_ending",
+        "opts": [
+         "neue",
+         "neuen",
+         "neues"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Das ist das ___ Handy von Sami.",
+         "en": "Complete: Das ist das ___ Handy von Sami.",
+         "ar": "كمّل: Das ist das ___ Handy von Sami."
+        },
+        "why": {
+         "fr": "teuer perd son e : teure ; nominatif neutre → -e.",
+         "en": "teuer drops its e: teure; neuter nominative → -e.",
+         "ar": "teuer تطيح منها e: teure؛ نوميناتيف محايد ← -e."
+        },
+        "tag": "adjective_ending",
+        "opts": [
+         "teuere",
+         "teure",
+         "teuren"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich nehme die ___ Jacke. (blau)",
+         "en": "Complete: Ich nehme die ___ Jacke. (blau)",
+         "ar": "كمّل: Ich nehme die ___ Jacke. (blau)"
+        },
+        "why": {
+         "fr": "Accusatif féminin = comme le nominatif → -e.",
+         "en": "Feminine accusative = like nominative → -e.",
+         "ar": "أكوزاتيف مؤنّث = كيف النوميناتيف ← -e."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         [
+          "blaue"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "adjectifs-apres-ein",
+     "title": {
+      "fr": "Les adjectifs après ein, kein, mein",
+      "en": "Adjectives after ein, kein, mein",
+      "ar": "الصفات بعد ein، kein، mein"
+     },
+     "summary": {
+      "fr": "ein neuer Job, ein großes Problem : l’adjectif montre le genre.",
+      "en": "ein neuer Job, ein großes Problem: the adjective shows the gender.",
+      "ar": "ein neuer Job، ein großes Problem: الصفة تورّي الجنس."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Pourquoi c’est différent\n\n*ein* ne montre pas toujours le genre : *ein Job* (masculin) et *ein Auto* (neutre) se ressemblent. Alors **l’adjectif prend le relais** et montre le genre.\n\n| | masculin | féminin | neutre | pluriel (keine/meine) |\n|---|---|---|---|---|\n| **nominatif** | ein neu**er** Job | eine klein**e** Wohnung | ein groß**es** Auto | meine neu**en** Schuhe |\n| **accusatif** | einen neu**en** Job | eine klein**e** Wohnung | ein groß**es** Auto | meine neu**en** Schuhe |\n| **datif** | einem neu**en** Job | einer klein**en** Wohnung | einem groß**en** Auto | meinen neu**en** Schuhen |\n\n## Le truc\n\n- Là où *ein* n’a **pas de terminaison** (masc. nominatif, neutre nom./acc.), l’adjectif prend la marque de l’article défini : **der → -er**, **das → -es**.\n- Féminin nom./acc. : **-e**.\n- Partout ailleurs : **-en**.\n\n## Même chose avec kein et les possessifs\n\n*Ich habe **keinen** neu**en** Job.* · *Das ist **mein** neu**es** Fahrrad.* · *Sie hat **ihre** alt**e** Tasche vergessen.*\n\n## Sans article (pluriel)\n\n*neu**e** Schuhe*, *frisch**es** Brot* — l’adjectif prend la terminaison de l’article absent (à approfondir en B2).",
+      "en": "## Why it’s different\n\n*ein* doesn’t always show the gender: *ein Job* (masculine) and *ein Auto* (neuter) look the same. So **the adjective takes over** and shows the gender.\n\n| | masculine | feminine | neuter | plural (keine/meine) |\n|---|---|---|---|---|\n| **nominative** | ein neu**er** Job | eine klein**e** Wohnung | ein groß**es** Auto | meine neu**en** Schuhe |\n| **accusative** | einen neu**en** Job | eine klein**e** Wohnung | ein groß**es** Auto | meine neu**en** Schuhe |\n| **dative** | einem neu**en** Job | einer klein**en** Wohnung | einem groß**en** Auto | meinen neu**en** Schuhen |\n\n## The trick\n\n- Where *ein* has **no ending** (masc. nominative, neuter nom./acc.), the adjective takes the definite article’s mark: **der → -er**, **das → -es**.\n- Feminine nom./acc.: **-e**.\n- Everywhere else: **-en**.\n\n## Same with kein and possessives\n\n*Ich habe **keinen** neu**en** Job.* · *Das ist **mein** neu**es** Fahrrad.* · *Sie hat **ihre** alt**e** Tasche vergessen.*\n\n## Without an article (plural)\n\n*neu**e** Schuhe*, *frisch**es** Brot* — the adjective takes the ending of the missing article (more in B2).",
+      "ar": "## علاش مختلفة\n\n*ein* ما تورّيش ديما الجنس: *ein Job* (مذكّر) و*ein Auto* (محايد) كيف كيف. إذاً **الصفة تاخذ البلاصة** وتورّي الجنس.\n\n| | مذكّر | مؤنّث | محايد | جمع (keine/meine) |\n|---|---|---|---|---|\n| **نوميناتيف** | ein neu**er** Job | eine klein**e** Wohnung | ein groß**es** Auto | meine neu**en** Schuhe |\n| **أكوزاتيف** | einen neu**en** Job | eine klein**e** Wohnung | ein groß**es** Auto | meine neu**en** Schuhe |\n| **داتيف** | einem neu**en** Job | einer klein**en** Wohnung | einem groß**en** Auto | meinen neu**en** Schuhen |\n\n## الحيلة\n\n- وين *ein* **ما عندهاش نهاية** (نوميناتيف مذكّر، محايد نوم./أكو.)، الصفة تاخذ علامة أداة التعريف: **der ← -er**، **das ← -es**.\n- مؤنّث نوم./أكو.: **-e**.\n- في البقيّة الكل: **-en**.\n\n## نفس الحاجة مع kein والملكية\n\n*Ich habe **keinen** neu**en** Job.* · *Das ist **mein** neu**es** Fahrrad.* · *Sie hat **ihre** alt**e** Tasche vergessen.*\n\n## من غير أداة (جمع)\n\n*neu**e** Schuhe*، *frisch**es** Brot* — الصفة تاخذ نهاية الأداة اللي ما هيش موجودة (نزيدو فيها في B2)."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Accorder l’adjectif après ein, kein et les possessifs",
+        "en": "Add the right ending after ein, kein and possessives",
+        "ar": "تعطي النهاية الصحيحة بعد ein، kein والملكية"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Décrire une personne, un objet, un logement",
+        "en": "Describe a person, an object, a home",
+        "ar": "توصف إنسان، حاجة، دار"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich habe einen neuen Job gefunden.",
+       "fr": "J’ai trouvé un nouveau travail.",
+       "en": "I found a new job.",
+       "ar": "لقيت خدمة جديدة."
+      },
+      {
+       "de": "Das ist ein großes Problem.",
+       "fr": "C’est un gros problème.",
+       "en": "That’s a big problem.",
+       "ar": "هاذي مشكلة كبيرة."
+      },
+      {
+       "de": "Wir suchen eine helle Wohnung mit Balkon.",
+       "fr": "Nous cherchons un appartement lumineux avec balcon.",
+       "en": "We’re looking for a bright flat with a balcony.",
+       "ar": "نلوّجو على دار فيها ضوء وبالكون."
+      },
+      {
+       "de": "Er hat keinen guten Tag.",
+       "fr": "Il ne passe pas une bonne journée.",
+       "en": "He isn’t having a good day.",
+       "ar": "نهارو موش باهي."
+      },
+      {
+       "de": "Mein neues Fahrrad war nicht teuer.",
+       "fr": "Mon nouveau vélo n’était pas cher.",
+       "en": "My new bike wasn’t expensive.",
+       "ar": "البيسكلات الجديدة متاعي ما كانتش غالية."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "hell",
+       "pos": "ADJECTIVE",
+       "fr": "clair, lumineux",
+       "en": "bright",
+       "ar": "فيه ضوء"
+      },
+      {
+       "de": "dunkel",
+       "pos": "ADJECTIVE",
+       "fr": "sombre",
+       "en": "dark",
+       "ar": "مظلم"
+      },
+      {
+       "de": "ruhig",
+       "pos": "ADJECTIVE",
+       "fr": "calme",
+       "en": "quiet",
+       "ar": "هادي"
+      },
+      {
+       "de": "laut",
+       "pos": "ADJECTIVE",
+       "fr": "bruyant",
+       "en": "loud, noisy",
+       "ar": "فيه حس"
+      },
+      {
+       "de": "Fahrrad",
+       "art": "das",
+       "pl": "Fahrräder",
+       "pos": "NOUN",
+       "fr": "vélo",
+       "en": "bicycle",
+       "ar": "بيسكلات"
+      },
+      {
+       "de": "Problem",
+       "art": "das",
+       "pl": "Probleme",
+       "pos": "NOUN",
+       "fr": "problème",
+       "en": "problem",
+       "ar": "مشكلة"
+      },
+      {
+       "de": "Tasche",
+       "art": "die",
+       "pl": "Taschen",
+       "pos": "NOUN",
+       "fr": "sac",
+       "en": "bag",
+       "ar": "صاك"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das ist ein ___ Film.",
+        "en": "Complete: Das ist ein ___ Film.",
+        "ar": "كمّل: Das ist ein ___ Film."
+       },
+       "why": {
+        "fr": "Film = der ; nominatif après ein → -er.",
+        "en": "Film = der; nominative after ein → -er.",
+        "ar": "Film = der؛ نوميناتيف بعد ein ← -er."
+       },
+       "tag": "adjective_ending",
+       "opts": [
+        "guter",
+        "gute",
+        "guten"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Wir haben ein ___ Haus gekauft. (groß)",
+        "en": "Complete: Wir haben ein ___ Haus gekauft. (groß)",
+        "ar": "كمّل: Wir haben ein ___ Haus gekauft. (groß)"
+       },
+       "why": {
+        "fr": "Haus = das ; accusatif après ein → -es.",
+        "en": "Haus = das; accusative after ein → -es.",
+        "ar": "Haus = das؛ أكوزاتيف بعد ein ← -es."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "großes"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich suche einen ___ Job.",
+        "en": "Complete: Ich suche einen ___ Job.",
+        "ar": "كمّل: Ich suche einen ___ Job."
+       },
+       "why": {
+        "fr": "Accusatif masculin : einen → -en.",
+        "en": "Masculine accusative: einen → -en.",
+        "ar": "أكوزاتيف مذكّر: einen ← -en."
+       },
+       "tag": "adjective_ending",
+       "opts": [
+        "neuer",
+        "neuen",
+        "neues"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Sie wohnt in einer ___ Wohnung. (ruhig)",
+        "en": "Complete: Sie wohnt in einer ___ Wohnung. (ruhig)",
+        "ar": "كمّل: Sie wohnt in einer ___ Wohnung. (ruhig)"
+       },
+       "why": {
+        "fr": "Datif → -en.",
+        "en": "Dative → -en.",
+        "ar": "داتيف ← -en."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "ruhigen"
+        ]
+       ]
+      },
+      {
+       "t": "tr",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Traduis : C’est un appartement calme.",
+        "en": "Translate: It’s a quiet flat.",
+        "ar": "ترجم: هاذي دار هادية."
+       },
+       "why": {
+        "fr": "Wohnung = die → eine ruhige Wohnung.",
+        "en": "Wohnung = die → eine ruhige Wohnung.",
+        "ar": "Wohnung = die ← eine ruhige Wohnung."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        "Das ist eine ruhige Wohnung.",
+        "Es ist eine ruhige Wohnung."
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Mein ___ Kollege heißt Jonas. (neu)",
+         "en": "Complete: Mein ___ Kollege heißt Jonas. (neu)",
+         "ar": "كمّل: Mein ___ Kollege heißt Jonas. (neu)"
+        },
+        "why": {
+         "fr": "Masculin nominatif après mein → -er.",
+         "en": "Masculine nominative after mein → -er.",
+         "ar": "مذكّر نوميناتيف بعد mein ← -er."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         [
+          "neuer"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Er hat kein ___ Auto.",
+         "en": "Complete: Er hat kein ___ Auto.",
+         "ar": "كمّل: Er hat kein ___ Auto."
+        },
+        "why": {
+         "fr": "Neutre accusatif après kein → -es.",
+         "en": "Neuter accusative after kein → -es.",
+         "ar": "محايد أكوزاتيف بعد kein ← -es."
+        },
+        "tag": "adjective_ending",
+        "opts": [
+         "neue",
+         "neuen",
+         "neues"
+        ],
+        "ok": 2
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich habe meine ___ Tasche vergessen.",
+         "en": "Complete: Ich habe meine ___ Tasche vergessen.",
+         "ar": "كمّل: Ich habe meine ___ Tasche vergessen."
+        },
+        "why": {
+         "fr": "Féminin accusatif → -e.",
+         "en": "Feminine accusative → -e.",
+         "ar": "مؤنّث أكوزاتيف ← -e."
+        },
+        "tag": "adjective_ending",
+        "opts": [
+         "schwarze",
+         "schwarzen",
+         "schwarzes"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Décris ton logement idéal en 2 ou 3 phrases avec au moins trois adjectifs.",
+         "en": "Describe your ideal home in 2 or 3 sentences with at least three adjectives.",
+         "ar": "وصف الدار اللي تحلم بيها في 2 ولا 3 جمل بثلاثة صفات على الأقل."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Ich möchte eine helle Wohnung mit einem großen Balkon. Sie hat eine moderne Küche und liegt in einer ruhigen Straße.",
+         "en": "Example of a good answer: Ich möchte eine helle Wohnung mit einem großen Balkon. Sie hat eine moderne Küche und liegt in einer ruhigen Straße.",
+         "ar": "مثال على جواب باهي: Ich möchte eine helle Wohnung mit einem großen Balkon. Sie hat eine moderne Küche und liegt in einer ruhigen Straße."
+        },
+        "pts": 3,
+        "sample": "Ich möchte eine helle Wohnung mit einem großen Balkon. Sie hat eine moderne Küche und liegt in einer ruhigen Straße.",
+        "rubric": "A2 lesson check. Full credit if there are 2-3 sentences describing a home with at least three attributive adjectives with correct endings after ein/eine/einem etc. Partial credit if adjectives are present but several endings are wrong. Ignore spelling."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "comparatif-superlatif",
+     "title": {
+      "fr": "Comparer : besser, am besten",
+      "en": "Comparing: besser, am besten",
+      "ar": "نقارنو: besser، am besten"
+     },
+     "summary": {
+      "fr": "schneller als, so groß wie, am schönsten.",
+      "en": "schneller als, so groß wie, am schönsten.",
+      "ar": "schneller als، so groß wie، am schönsten."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Le comparatif : adjectif + -er + als\n\n*Der Zug ist schnell**er** **als** der Bus.* · *Berlin ist groß**er**…* ❌ → *größer* ✅\n\n## L’égalité : so … wie\n\n*Sousse ist nicht **so** groß **wie** Tunis.* (pas aussi grand que)\n\n## Le superlatif : am + adjectif + -sten\n\n*Das Flugzeug ist **am schnellsten**.* · *Im Sommer ist es hier **am schönsten**.*\nDevant un nom : *der schnell**ste** Zug, die schön**ste** Stadt.*\n\n## Les petits mots d’une syllabe prennent souvent un tréma\n\n| | comparatif | superlatif |\n|---|---|---|\n| alt | **ä**lter | am **ä**ltesten |\n| jung | j**ü**nger | am j**ü**ngsten |\n| groß | gr**ö**ßer | am gr**ö**ßten |\n| warm | w**ä**rmer | am w**ä**rmsten |\n\n## Les irréguliers à connaître par cœur\n\n| | comparatif | superlatif |\n|---|---|---|\n| **gut** | **besser** | am **besten** |\n| **viel** | **mehr** | am **meisten** |\n| **gern** | **lieber** | am **liebsten** |\n| hoch | höher | am höchsten |\n| nah | näher | am nächsten |\n\n*Ich trinke **lieber** Tee **als** Kaffee. Am **liebsten** trinke ich Pfefferminztee.*",
+      "en": "## Comparative: adjective + -er + als\n\n*Der Zug ist schnell**er** **als** der Bus.* · *Berlin ist groß**er**…* ❌ → *größer* ✅\n\n## Equality: so … wie\n\n*Sousse ist nicht **so** groß **wie** Tunis.* (not as big as)\n\n## Superlative: am + adjective + -sten\n\n*Das Flugzeug ist **am schnellsten**.* · *Im Sommer ist es hier **am schönsten**.*\nBefore a noun: *der schnell**ste** Zug, die schön**ste** Stadt.*\n\n## Short one-syllable words often take an umlaut\n\n| | comparative | superlative |\n|---|---|---|\n| alt | **ä**lter | am **ä**ltesten |\n| jung | j**ü**nger | am j**ü**ngsten |\n| groß | gr**ö**ßer | am gr**ö**ßten |\n| warm | w**ä**rmer | am w**ä**rmsten |\n\n## Irregulars to learn by heart\n\n| | comparative | superlative |\n|---|---|---|\n| **gut** | **besser** | am **besten** |\n| **viel** | **mehr** | am **meisten** |\n| **gern** | **lieber** | am **liebsten** |\n| hoch | höher | am höchsten |\n| nah | näher | am nächsten |\n\n*Ich trinke **lieber** Tee **als** Kaffee. Am **liebsten** trinke ich Pfefferminztee.*",
+      "ar": "## المقارنة: صفة + -er + als\n\n*Der Zug ist schnell**er** **als** der Bus.* · *Berlin ist groß**er**…* ❌ ← *größer* ✅\n\n## المساواة: so … wie\n\n*Sousse ist nicht **so** groß **wie** Tunis.* (موش كبيرة قد)\n\n## التفضيل: am + صفة + -sten\n\n*Das Flugzeug ist **am schnellsten**.* · *Im Sommer ist es hier **am schönsten**.*\nقدّام اسم: *der schnell**ste** Zug، die schön**ste** Stadt.*\n\n## الكلمات القصيرة متاع مقطع واحد ياسر مرّات ياخذو نقطتين\n\n| | مقارنة | تفضيل |\n|---|---|---|\n| alt | **ä**lter | am **ä**ltesten |\n| jung | j**ü**nger | am j**ü**ngsten |\n| groß | gr**ö**ßer | am gr**ö**ßten |\n| warm | w**ä**rmer | am w**ä**rmsten |\n\n## الشواذ لازم تحفظهم\n\n| | مقارنة | تفضيل |\n|---|---|---|\n| **gut** | **besser** | am **besten** |\n| **viel** | **mehr** | am **meisten** |\n| **gern** | **lieber** | am **liebsten** |\n| hoch | höher | am höchsten |\n| nah | näher | am nächsten |\n\n*Ich trinke **lieber** Tee **als** Kaffee. Am **liebsten** trinke ich Pfefferminztee.*"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le comparatif avec als et so … wie",
+        "en": "Form the comparative with als and so … wie",
+        "ar": "تكوّن المقارنة بـ als و so … wie"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le superlatif, y compris les irréguliers",
+        "en": "Form the superlative, including irregular ones",
+        "ar": "تكوّن التفضيل، والشواذ زادة"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Exprimer ses préférences avec lieber et am liebsten",
+        "en": "Express preferences with lieber and am liebsten",
+        "ar": "تعبّر على اللي تفضّلو بـ lieber و am liebsten"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Der Zug ist schneller als das Auto.",
+       "fr": "Le train est plus rapide que la voiture.",
+       "en": "The train is faster than the car.",
+       "ar": "التران أسرع من الكرهبة."
+      },
+      {
+       "de": "Mein Bruder ist älter als ich.",
+       "fr": "Mon frère est plus âgé que moi.",
+       "en": "My brother is older than me.",
+       "ar": "خويا أكبر منّي."
+      },
+      {
+       "de": "Hamburg ist nicht so groß wie Berlin.",
+       "fr": "Hambourg n’est pas aussi grande que Berlin.",
+       "en": "Hamburg isn’t as big as Berlin.",
+       "ar": "هامبورغ موش كبيرة قد برلين."
+      },
+      {
+       "de": "Ich esse lieber Fisch als Fleisch.",
+       "fr": "Je préfère le poisson à la viande.",
+       "en": "I prefer fish to meat.",
+       "ar": "نحب الحوت أكثر من اللحم."
+      },
+      {
+       "de": "Im Frühling ist Tunesien am schönsten.",
+       "fr": "C’est au printemps que la Tunisie est la plus belle.",
+       "en": "Tunisia is most beautiful in spring.",
+       "ar": "تونس أمزيانة حاجة في الربيع."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "als",
+       "pos": "OTHER",
+       "fr": "que (comparaison)",
+       "en": "than",
+       "ar": "من (مقارنة)"
+      },
+      {
+       "de": "besser",
+       "pos": "ADJECTIVE",
+       "fr": "meilleur, mieux",
+       "en": "better",
+       "ar": "أحسن"
+      },
+      {
+       "de": "lieber",
+       "pos": "ADVERB",
+       "fr": "plutôt, de préférence",
+       "en": "rather, preferably",
+       "ar": "نفضّل"
+      },
+      {
+       "de": "schnell",
+       "pos": "ADJECTIVE",
+       "fr": "rapide",
+       "en": "fast",
+       "ar": "سريع"
+      },
+      {
+       "de": "jung",
+       "pos": "ADJECTIVE",
+       "fr": "jeune",
+       "en": "young",
+       "ar": "صغير (في العمر)"
+      },
+      {
+       "de": "mehr",
+       "pos": "ADVERB",
+       "fr": "plus",
+       "en": "more",
+       "ar": "أكثر"
+      },
+      {
+       "de": "Fleisch",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "viande",
+       "en": "meat",
+       "ar": "لحم"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Der Bus ist langsam, aber das Fahrrad ist noch ___. (langsam)",
+        "en": "Complete: Der Bus ist langsam, aber das Fahrrad ist noch ___. (langsam)",
+        "ar": "كمّل: Der Bus ist langsam, aber das Fahrrad ist noch ___. (langsam)"
+       },
+       "why": {
+        "fr": "Comparatif : langsam + er.",
+        "en": "Comparative: langsam + er.",
+        "ar": "مقارنة: langsam + er."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "langsamer"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Meine Schwester ist ___ als ich.",
+        "en": "Complete: Meine Schwester ist ___ als ich.",
+        "ar": "كمّل: Meine Schwester ist ___ als ich."
+       },
+       "why": {
+        "fr": "alt → älter (tréma).",
+        "en": "alt → älter (umlaut).",
+        "ar": "alt ← älter (نقطتين)."
+       },
+       "opts": [
+        "alter",
+        "älter",
+        "mehr alt"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Ich trinke ___ Tee als Kaffee.",
+        "en": "Complete: Ich trinke ___ Tee als Kaffee.",
+        "ar": "كمّل: Ich trinke ___ Tee als Kaffee."
+       },
+       "why": {
+        "fr": "gern → lieber.",
+        "en": "gern → lieber.",
+        "ar": "gern ← lieber."
+       },
+       "opts": [
+        "gerner",
+        "lieber",
+        "besser"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Das ist der ___ Tag des Jahres! (schön, superlatif)",
+        "en": "Complete: Das ist der ___ Tag des Jahres! (schön, superlatif)",
+        "ar": "كمّل: Das ist der ___ Tag des Jahres! (schön, superlatif)"
+       },
+       "why": {
+        "fr": "Superlatif devant un nom : der schönste Tag.",
+        "en": "Superlative before a noun: der schönste Tag.",
+        "ar": "تفضيل قدّام اسم: der schönste Tag."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "schönste"
+        ]
+       ]
+      },
+      {
+       "t": "match",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Associe la base et le superlatif.",
+        "en": "Match the base form and the superlative.",
+        "ar": "ربط الأصل بالتفضيل."
+       },
+       "why": {
+        "fr": "Les irréguliers à apprendre par cœur.",
+        "en": "Irregulars to learn by heart.",
+        "ar": "الشواذ اللي لازم تتحفظ."
+       },
+       "pairs": [
+        [
+         "gut",
+         "am besten"
+        ],
+        [
+         "viel",
+         "am meisten"
+        ],
+        [
+         "gern",
+         "am liebsten"
+        ],
+        [
+         "hoch",
+         "am höchsten"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Tunis ist größer ___ Sfax.",
+         "en": "Complete: Tunis ist größer ___ Sfax.",
+         "ar": "كمّل: Tunis ist größer ___ Sfax."
+        },
+        "why": {
+         "fr": "Comparatif + als.",
+         "en": "Comparative + als.",
+         "ar": "مقارنة + als."
+        },
+        "opts": [
+         "wie",
+         "als",
+         "dann"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Mein Deutsch ist nicht so gut ___ dein Deutsch.",
+         "en": "Complete: Mein Deutsch ist nicht so gut ___ dein Deutsch.",
+         "ar": "كمّل: Mein Deutsch ist nicht so gut ___ dein Deutsch."
+        },
+        "why": {
+         "fr": "so … wie.",
+         "en": "so … wie.",
+         "ar": "so … wie."
+        },
+        "opts": [
+         "als",
+         "wie",
+         "so"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Wer spricht am ___ Deutsch? (gut)",
+         "en": "Complete: Wer spricht am ___ Deutsch? (gut)",
+         "ar": "كمّل: Wer spricht am ___ Deutsch? (gut)"
+        },
+        "why": {
+         "fr": "gut → am besten.",
+         "en": "gut → am besten.",
+         "ar": "gut ← am besten."
+        },
+        "ans": [
+         [
+          "besten"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Traduis : Je préfère le train à l’avion.",
+         "en": "Translate: I prefer the train to the plane.",
+         "ar": "ترجم: نفضّل التران على الطيّارة."
+        },
+        "why": {
+         "fr": "Avec lieber … als : Ich fahre lieber mit dem Zug als mit dem Flugzeug.",
+         "en": "With lieber … als: Ich fahre lieber mit dem Zug als mit dem Flugzeug.",
+         "ar": "بـ lieber … als: Ich fahre lieber mit dem Zug als mit dem Flugzeug."
+        },
+        "ans": [
+         "Ich fahre lieber mit dem Zug als mit dem Flugzeug.",
+         "Ich nehme lieber den Zug als das Flugzeug.",
+         "Ich mag den Zug lieber als das Flugzeug."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

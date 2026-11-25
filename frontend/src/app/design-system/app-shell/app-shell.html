@@ -2,9 +2,15 @@
 
 <div class="dp-shell">
   <aside class="dp-sidebar">
-    <a class="dp-sidebar__brand" [routerLink]="homeRoute()" aria-label="DeutschPath">
-      <dp-logo [height]="34" />
-    </a>
+    <div class="dp-sidebar__header">
+      <a class="dp-sidebar__brand" [routerLink]="homeRoute()" aria-label="DeutschPath">
+        <dp-logo [height]="34" />
+      </a>
+      <div class="dp-sidebar__hud">
+        <span class="dp-sidebar__hud-dot"></span>
+        <span class="dp-sidebar__hud-text">DEUTSCH HUD</span>
+      </div>
+    </div>
 
     <nav class="dp-sidebar__nav" [attr.aria-label]="i18n.t('nav.main')">
       @for (item of navItems(); track item.route) {
@@ -14,9 +20,20 @@
           routerLinkActive="dp-navlink--active"
           [routerLinkActiveOptions]="{ exact: !!item.exact }"
           ariaCurrentWhenActive="page"
+          [attr.data-route]="item.route"
         >
-          <dp-icon [name]="item.icon" [size]="20" />
-          <span>{{ i18n.t(item.labelKey) }}</span>
+          <span class="dp-navlink__icon-box">
+            <dp-icon [name]="item.icon" [size]="19" />
+          </span>
+          <span class="dp-navlink__label">{{ i18n.t(item.labelKey) }}</span>
+          @if (item.route === '/app/games') {
+            <span class="dp-navlink__arcade-pill">
+              <span class="dp-pulse-dot"></span>ARCADE
+            </span>
+          }
+          @if (item.route === '/app/tutor') {
+            <span class="dp-navlink__ai-pill">AI 24/7</span>
+          }
         </a>
       }
     </nav>
@@ -34,6 +51,17 @@
       <div class="dp-topbar__spacer"></div>
       <div class="dp-topbar__actions">
         <ng-content select="[dpShellActions]" />
+        <label class="dp-sr-only" for="dp-shell-locale">{{ i18n.t('locale.label') }}</label>
+        <select
+          id="dp-shell-locale"
+          class="dp-langselect"
+          [value]="i18n.locale()"
+          (change)="changeLocale($any($event.target).value)"
+        >
+          @for (l of locales; track l.code) {
+            <option [value]="l.code" [selected]="l.code === i18n.locale()">{{ short[l.code] }}</option>
+          }
+        </select>
         <button
           type="button"
           class="dp-iconbtn"
@@ -52,17 +80,25 @@
   </div>
 
   <nav class="dp-tabbar" [attr.aria-label]="i18n.t('nav.main')">
-    @for (item of navItems(); track item.route) {
-      <a
-        class="dp-tab"
-        [routerLink]="item.route"
-        routerLinkActive="dp-tab--active"
-        [routerLinkActiveOptions]="{ exact: !!item.exact }"
-        ariaCurrentWhenActive="page"
-      >
-        <span class="dp-tab__icon"><dp-icon [name]="item.icon" [size]="22" /></span>
-        <span class="dp-tab__label">{{ i18n.t(item.labelKey) }}</span>
-      </a>
-    }
+    <div class="dp-tabbar__island">
+      @for (item of navItems(); track item.route) {
+        <a
+          class="dp-tab"
+          [routerLink]="item.route"
+          routerLinkActive="dp-tab--active"
+          [routerLinkActiveOptions]="{ exact: !!item.exact }"
+          ariaCurrentWhenActive="page"
+          [attr.data-route]="item.route"
+        >
+          <span class="dp-tab__icon">
+            <dp-icon [name]="item.icon" [size]="22" />
+            @if (item.route === '/app/games') {
+              <span class="dp-tab__beacon" aria-hidden="true"></span>
+            }
+          </span>
+          <span class="dp-tab__label">{{ i18n.t(item.labelKey) }}</span>
+        </a>
+      }
+    </div>
   </nav>
 </div>

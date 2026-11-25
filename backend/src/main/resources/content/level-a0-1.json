@@ -1,0 +1,1110 @@
+{
+ "cefr": "A0",
+ "position": 1,
+ "title": {
+  "fr": "A0 · Premiers pas",
+  "en": "A0 · First steps",
+  "ar": "A0 · الخطوات الأولى"
+ },
+ "description": {
+  "fr": "Les sons de l’allemand, saluer, se présenter, compter, poser des questions simples.",
+  "en": "German sounds, greetings, introducing yourself, numbers and simple questions.",
+  "ar": "أصوات الألماني، التحيّة، تعرّف بروحك، الأرقام والأسئلة البسيطة."
+ },
+ "modules": [
+  {
+   "slug": "sons-et-salutations",
+   "title": {
+    "fr": "Sons et salutations",
+    "en": "Sounds and greetings",
+    "ar": "الأصوات والتحيّات"
+   },
+   "description": {
+    "fr": "Lire l’allemand à voix haute, saluer et se présenter.",
+    "en": "Read German aloud, greet people and introduce yourself.",
+    "ar": "تقرا الألماني بصوت عالي، تسلّم وتعرّف بروحك."
+   },
+   "lessons": [
+    {
+     "slug": "alphabet-et-sons",
+     "title": {
+      "fr": "L’alphabet et les sons",
+      "en": "The alphabet and sounds",
+      "ar": "الحروف والأصوات"
+     },
+     "summary": {
+      "fr": "Prononcer les lettres, ä ö ü ß et les groupes ei, ie, sch, ch.",
+      "en": "Pronounce the letters, ä ö ü ß and the groups ei, ie, sch, ch.",
+      "ar": "تنطق الحروف، ä ö ü ß والمجموعات ei، ie، sch، ch."
+     },
+     "min": 15,
+     "explain": {
+      "fr": "## Bonne nouvelle : l’allemand se lit comme il s’écrit\n\nUne fois les règles connues, tu peux lire presque tous les mots. Les lettres se prononcent toujours, même à la fin : **Name** se dit « naa-me ».\n\n## Les voyelles spéciales\n\n| Lettre | Comment la dire | Exemple |\n|---|---|---|\n| **ä** | comme « è » | **Mädchen** |\n| **ö** | comme « eu » dans « peur » | **schön** |\n| **ü** | comme le « u » français | **Tür** |\n| **ß** | un « s » dur | **Straße** |\n\n## Les groupes à connaître\n\n- **ei** se dit « aï » : **mein**, **drei**\n- **ie** se dit « i » long : **die**, **vier**\n- **sch** se dit « ch » : **Schule**\n- **ch** après a, o, u : son raclé, comme le « kh » arabe : **acht**, **Buch**\n- **ch** après e, i : son doux, comme un chuchotement : **ich**, **nicht**\n- **w** se dit « v » : **Wasser** ; **v** se dit souvent « f » : **Vater**\n- **z** se dit « ts » : **zehn**\n\n## Astuce\n\nLe « kh » de « خبز » existe en allemand : tu le connais déjà ! C’est le **ch** de **Buch**.",
+      "en": "## Good news: German is read the way it is written\n\nOnce you know the rules, you can read almost every word. Letters are always pronounced, even at the end: **Name** sounds like \"naa-meh\".\n\n## Special vowels\n\n| Letter | How to say it | Example |\n|---|---|---|\n| **ä** | like the \"e\" in \"bed\" | **Mädchen** |\n| **ö** | like \"ur\" in \"fur\", lips rounded | **schön** |\n| **ü** | say \"ee\" with rounded lips | **Tür** |\n| **ß** | a sharp \"s\" | **Straße** |\n\n## Letter groups to know\n\n- **ei** sounds like \"eye\": **mein**, **drei**\n- **ie** sounds like a long \"ee\": **die**, **vier**\n- **sch** sounds like \"sh\": **Schule**\n- **ch** after a, o, u: a throaty sound, like Arabic \"kh\": **acht**, **Buch**\n- **ch** after e, i: a soft hiss: **ich**, **nicht**\n- **w** sounds like \"v\": **Wasser**; **v** often sounds like \"f\": **Vater**\n- **z** sounds like \"ts\": **zehn**\n\n## Tip\n\nThe \"kh\" sound of Arabic « خبز » exists in German: it is the **ch** of **Buch**.",
+      "ar": "## خبر باهي: الألماني يتقرا كيما يتكتب\n\nكي تعرف القواعد، تنجم تقرا تقريبًا كل كلمة. الحروف ديما تتنطق، حتى في آخر الكلمة: **Name** تتقال « نا-مه ».\n\n## الحروف الخاصّة\n\n| الحرف | كيفاش تنطقو | مثال |\n|---|---|---|\n| **ä** | كيف « è » بالفرنساوي | **Mädchen** |\n| **ö** | كيف « eu » في « peur » | **schön** |\n| **ü** | كيف « u » الفرنساوي | **Tür** |\n| **ß** | « س » قويّة | **Straße** |\n\n## مجموعات لازم تعرفها\n\n- **ei** تتقال « آي »: **mein**، **drei**\n- **ie** تتقال « إي » طويلة: **die**، **vier**\n- **sch** تتقال « ش »: **Schule**\n- **ch** بعد a، o، u: صوت « خ »: **acht**، **Buch**\n- **ch** بعد e، i: صوت خفيف كيف الوشوشة: **ich**، **nicht**\n- **w** تتقال « v »: **Wasser**؛ و **v** برشا مرّات تتقال « f »: **Vater**\n- **z** تتقال « تس »: **zehn**\n\n## نصيحة\n\nحرف « خ » متاع « خبز » موجود في الألماني: تعرفو من قبل! هو الـ **ch** متاع **Buch**."
+     },
+     "obj": [
+      {
+       "skill": "LISTENING",
+       "d": {
+        "fr": "Prononcer les voyelles ä, ö, ü et la lettre ß",
+        "en": "Pronounce the vowels ä, ö, ü and the letter ß",
+        "ar": "تنطق ä، ö، ü والحرف ß"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Lire les groupes ei, ie, sch et ch",
+        "en": "Read the groups ei, ie, sch and ch",
+        "ar": "تقرا ei، ie، sch و ch"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "s-e4cXgmEy4",
+       "by": "Learn German with Anja",
+       "title": {
+        "fr": "L’alphabet allemand (vidéo en anglais)",
+        "en": "The German alphabet",
+        "ar": "الحروف الألمانية (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "mein Name",
+       "fr": "mon nom",
+       "en": "my name",
+       "ar": "إسمي",
+       "note": {
+        "fr": "ei = « aï »",
+        "en": "ei = \"eye\"",
+        "ar": "ei = « آي »"
+       }
+      },
+      {
+       "de": "vier",
+       "fr": "quatre",
+       "en": "four",
+       "ar": "أربعة",
+       "note": {
+        "fr": "ie = « i » long",
+        "en": "ie = long \"ee\"",
+        "ar": "ie = « إي » طويلة"
+       }
+      },
+      {
+       "de": "die Schule",
+       "fr": "l’école",
+       "en": "the school",
+       "ar": "المدرسة",
+       "note": {
+        "fr": "sch = « ch »",
+        "en": "sch = \"sh\"",
+        "ar": "sch = « ش »"
+       }
+      },
+      {
+       "de": "das Buch",
+       "fr": "le livre",
+       "en": "the book",
+       "ar": "الكتاب",
+       "note": {
+        "fr": "ch après u = « kh »",
+        "en": "ch after u = \"kh\"",
+        "ar": "ch بعد u = « خ »"
+       }
+      },
+      {
+       "de": "ich",
+       "fr": "je",
+       "en": "I",
+       "ar": "أنا",
+       "note": {
+        "fr": "ch après i = son doux",
+        "en": "ch after i = soft sound",
+        "ar": "ch بعد i = صوت خفيف"
+       }
+      },
+      {
+       "de": "die Straße",
+       "fr": "la rue",
+       "en": "the street",
+       "ar": "الشارع",
+       "note": {
+        "fr": "ß = « ss »",
+        "en": "ß = \"ss\"",
+        "ar": "ß = « س »"
+       }
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Schule",
+       "art": "die",
+       "pl": "Schulen",
+       "pos": "NOUN",
+       "fr": "école",
+       "en": "school",
+       "ar": "مدرسة"
+      },
+      {
+       "de": "Buch",
+       "art": "das",
+       "pl": "Bücher",
+       "pos": "NOUN",
+       "fr": "livre",
+       "en": "book",
+       "ar": "كتاب"
+      },
+      {
+       "de": "Straße",
+       "art": "die",
+       "pl": "Straßen",
+       "pos": "NOUN",
+       "fr": "rue",
+       "en": "street",
+       "ar": "شارع"
+      },
+      {
+       "de": "Wasser",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "eau",
+       "en": "water",
+       "ar": "ماء"
+      },
+      {
+       "de": "Mädchen",
+       "art": "das",
+       "pl": "Mädchen",
+       "pos": "NOUN",
+       "fr": "fille",
+       "en": "girl",
+       "ar": "طفلة"
+      },
+      {
+       "de": "schön",
+       "pos": "ADJECTIVE",
+       "fr": "beau, belle",
+       "en": "beautiful",
+       "ar": "مزيان"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "Comment se prononce « ei » dans « mein » ?",
+        "en": "How do you pronounce \"ei\" in « mein »?",
+        "ar": "كيفاش تتنطق « ei » في « mein »؟"
+       },
+       "opts": [
+        "« aï »",
+        "« è »",
+        "« i »"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "« ei » se dit toujours « aï » : mein, drei, nein.",
+        "en": "\"ei\" always sounds like \"eye\": mein, drei, nein.",
+        "ar": "« ei » ديما تتقال « آي »: mein، drei، nein."
+       }
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "Dans quel mot entends-tu un « i » long ?",
+        "en": "In which word do you hear a long \"ee\"?",
+        "ar": "في أنا كلمة تسمع « إي » طويلة؟"
+       },
+       "opts": [
+        "vier",
+        "drei",
+        "mein"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "« ie » se dit « i » long : vier, die, Bier.",
+        "en": "\"ie\" is a long \"ee\": vier, die, Bier.",
+        "ar": "« ie » تتقال « إي » طويلة: vier، die، Bier."
+       }
+      },
+      {
+       "t": "tf",
+       "skill": "LISTENING",
+       "obj": 1,
+       "q": {
+        "fr": "La lettre « ß » se prononce comme un « s » dur.",
+        "en": "The letter « ß » sounds like a sharp \"s\".",
+        "ar": "الحرف « ß » يتنطق كيف « س » قويّة."
+       },
+       "ok": true,
+       "why": {
+        "fr": "Oui : Straße se dit « chtraa-sse ».",
+        "en": "Yes: Straße sounds like \"shtraa-sseh\".",
+        "ar": "إيه: Straße تتقال « شترا-سه »."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "Associe chaque groupe de lettres à son son.",
+        "en": "Match each letter group with its sound.",
+        "ar": "ربط كل مجموعة حروف بالصوت متاعها."
+       },
+       "pairs": [
+        [
+         "sch",
+         {
+          "fr": "« ch »",
+          "en": "\"sh\"",
+          "ar": "« ش »"
+         }
+        ],
+        [
+         "ei",
+         {
+          "fr": "« aï »",
+          "en": "\"eye\"",
+          "ar": "« آي »"
+         }
+        ],
+        [
+         "ie",
+         {
+          "fr": "« i » long",
+          "en": "long \"ee\"",
+          "ar": "« إي » طويلة"
+         }
+        ],
+        [
+         "z",
+         {
+          "fr": "« ts »",
+          "en": "\"ts\"",
+          "ar": "« تس »"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "sch = ch, ei = aï, ie = i long, z = ts.",
+        "en": "sch = sh, ei = eye, ie = long ee, z = ts.",
+        "ar": "sch = ش، ei = آي، ie = إي طويلة، z = تس."
+       }
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "Dans « Wasser », le « w » se prononce comme un « v ».",
+        "en": "In « Wasser », the \"w\" sounds like a \"v\".",
+        "ar": "في « Wasser »، الـ « w » تتنطق كيف « v »."
+       },
+       "ok": true,
+       "why": {
+        "fr": "En allemand, w = « v » : Wasser, wie, wo.",
+        "en": "In German, w = \"v\": Wasser, wie, wo.",
+        "ar": "في الألماني، w = « v »: Wasser، wie، wo."
+       }
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Quel mot contient le son « ch » doux (comme dans « ich ») ?",
+         "en": "Which word has the soft \"ch\" sound (as in « ich »)?",
+         "ar": "أنا كلمة فيها « ch » الخفيفة (كيف « ich »)؟"
+        },
+        "opts": [
+         "nicht",
+         "Buch",
+         "acht"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Après e ou i, ch est doux : ich, nicht. Après a, o, u il est raclé : Buch, acht.",
+         "en": "After e or i, ch is soft: ich, nicht. After a, o, u it is throaty: Buch, acht.",
+         "ar": "بعد e ولا i، ch خفيفة: ich، nicht. بعد a، o، u تولّي « خ »: Buch، acht."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "LISTENING",
+        "obj": 1,
+        "q": {
+         "fr": "« ü » se prononce comme…",
+         "en": "\"ü\" sounds like…",
+         "ar": "« ü » تتنطق كيف…"
+        },
+        "opts": [
+         {
+          "fr": "le « u » français",
+          "en": "\"ee\" with rounded lips",
+          "ar": "« u » الفرنساوي"
+         },
+         {
+          "fr": "« ou »",
+          "en": "\"oo\"",
+          "ar": "« و »"
+         },
+         {
+          "fr": "« a »",
+          "en": "\"a\"",
+          "ar": "« ا »"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "ü = « u » français : Tür, über, fünf.",
+         "en": "ü = \"ee\" with rounded lips: Tür, über, fünf.",
+         "ar": "ü = « u » الفرنساوي: Tür، über، fünf."
+        }
+       },
+       {
+        "t": "tf",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "« zehn » commence par le son « ts ».",
+         "en": "« zehn » starts with the sound \"ts\".",
+         "ar": "« zehn » تبدا بصوت « تس »."
+        },
+        "ok": true,
+        "why": {
+         "fr": "z = « ts » : zehn, Zimmer, zwei.",
+         "en": "z = \"ts\": zehn, Zimmer, zwei.",
+         "ar": "z = « تس »: zehn، Zimmer، zwei."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Comment lit-on « Schule » ?",
+         "en": "How do you read « Schule »?",
+         "ar": "كيفاش تقرا « Schule »؟"
+        },
+        "opts": [
+         "« chou-le »",
+         "« skou-le »",
+         "« sou-le »"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "sch = « ch », et le e final se prononce : « chou-le ».",
+         "en": "sch = \"sh\", and the final e is pronounced: \"shoo-leh\".",
+         "ar": "sch = « ش »، والـ e اللي في الآخر تتنطق: « شو-له »."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "saluer",
+     "title": {
+      "fr": "Saluer et prendre congé",
+      "en": "Greetings and goodbyes",
+      "ar": "التحيّة والوداع"
+     },
+     "summary": {
+      "fr": "Dire bonjour et au revoir selon l’heure et la personne.",
+      "en": "Say hello and goodbye depending on the time and the person.",
+      "ar": "تقول صباح الخير وبالسلامة حسب الوقت والشخص."
+     },
+     "min": 12,
+     "explain": {
+      "fr": "## Bonjour selon l’heure\n\n- **Guten Morgen** : le matin, jusqu’à environ 11 h\n- **Guten Tag** : dans la journée\n- **Guten Abend** : le soir, en arrivant\n- **Gute Nacht** : seulement pour se quitter avant de dormir\n\n## Formel ou informel ?\n\nAvec les amis, la famille, les enfants : **Hallo** et **Tschüss**.\nAvec un professeur, au travail, à l’administration (Ausländerbehörde, Jobcenter) : **Guten Tag** et **Auf Wiedersehen**.\n\n## Demander comment ça va\n\n- **Wie geht’s?** (familier) / **Wie geht es Ihnen?** (poli)\n- Réponses : **Gut, danke!** · **Sehr gut!** · **Es geht.** (bof) · **Nicht so gut.**\n- Et toi ? **Und dir?** / Et vous ? **Und Ihnen?**\n\n## En Allemagne\n\nAu travail, on se serre la main et on dit **Guten Morgen** à ses collègues. Dans le sud, tu entendras aussi **Grüß Gott** ou **Servus**.",
+      "en": "## Hello depending on the time\n\n- **Guten Morgen**: in the morning, until about 11 am\n- **Guten Tag**: during the day\n- **Guten Abend**: in the evening, when arriving\n- **Gute Nacht**: only when leaving before going to bed\n\n## Formal or informal?\n\nWith friends, family, children: **Hallo** and **Tschüss**.\nWith a teacher, at work, at public offices (Ausländerbehörde, Jobcenter): **Guten Tag** and **Auf Wiedersehen**.\n\n## Asking how someone is\n\n- **Wie geht’s?** (casual) / **Wie geht es Ihnen?** (polite)\n- Answers: **Gut, danke!** · **Sehr gut!** · **Es geht.** (so-so) · **Nicht so gut.**\n- And you? **Und dir?** (casual) / **Und Ihnen?** (polite)\n\n## In Germany\n\nAt work people shake hands and say **Guten Morgen** to colleagues. In the south you will also hear **Grüß Gott** or **Servus**.",
+      "ar": "## التحيّة حسب الوقت\n\n- **Guten Morgen**: الصباح، حتى للحداش تقريبًا\n- **Guten Tag**: في النهار\n- **Guten Abend**: في العشيّة، كي توصل\n- **Gute Nacht**: كي تتفارقو قبل الرقاد برك\n\n## رسمي ولا عادي؟\n\nمع الصحاب، العايلة والصغار: **Hallo** و **Tschüss**.\nمع أستاذ، في الخدمة، في الإدارة (Ausländerbehörde، Jobcenter): **Guten Tag** و **Auf Wiedersehen**.\n\n## تسأل على الحال\n\n- **Wie geht’s?** (عادي) / **Wie geht es Ihnen?** (بالاحترام)\n- الأجوبة: **Gut, danke!** · **Sehr gut!** · **Es geht.** (ماشية) · **Nicht so gut.**\n- وإنت؟ **Und dir?** / وإنتوما؟ **Und Ihnen?**\n\n## في ألمانيا\n\nفي الخدمة يسلّمو باليد ويقولو **Guten Morgen** للزملاء. في الجنوب تسمع زادة **Grüß Gott** ولا **Servus**."
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Saluer selon le moment de la journée",
+        "en": "Greet people depending on the time of day",
+        "ar": "تسلّم حسب وقت النهار"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Choisir entre formule formelle et informelle",
+        "en": "Choose between formal and informal phrases",
+        "ar": "تختار بين الرسمي والعادي"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "RuGmc662HDg",
+       "by": "Learn German",
+       "title": {
+        "fr": "Les salutations (vidéo en anglais)",
+        "en": "Greetings",
+        "ar": "التحيّات (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Guten Morgen, Frau Weber!",
+       "fr": "Bonjour, Madame Weber ! (le matin)",
+       "en": "Good morning, Mrs Weber!",
+       "ar": "صباح الخير مدام Weber!"
+      },
+      {
+       "de": "Hallo, Sami! Wie geht’s?",
+       "fr": "Salut Sami ! Ça va ?",
+       "en": "Hi Sami! How are you?",
+       "ar": "أهلا سامي! لاباس؟"
+      },
+      {
+       "de": "Gut, danke. Und dir?",
+       "fr": "Bien, merci. Et toi ?",
+       "en": "Fine, thanks. And you?",
+       "ar": "لاباس، يعيشك. وإنت؟"
+      },
+      {
+       "de": "Guten Tag! Wie geht es Ihnen?",
+       "fr": "Bonjour ! Comment allez-vous ?",
+       "en": "Good afternoon! How are you?",
+       "ar": "نهارك سعيد! شنوّة أحوالك؟",
+       "note": {
+        "fr": "poli",
+        "en": "polite",
+        "ar": "بالاحترام"
+       }
+      },
+      {
+       "de": "Tschüss, bis morgen!",
+       "fr": "Salut, à demain !",
+       "en": "Bye, see you tomorrow!",
+       "ar": "بالسلامة، نتلاقاو غدوة!"
+      },
+      {
+       "de": "Auf Wiedersehen!",
+       "fr": "Au revoir !",
+       "en": "Goodbye!",
+       "ar": "بالسلامة!",
+       "note": {
+        "fr": "formel",
+        "en": "formal",
+        "ar": "رسمي"
+       }
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Guten Morgen",
+       "pos": "PHRASE",
+       "fr": "bonjour (le matin)",
+       "en": "good morning",
+       "ar": "صباح الخير"
+      },
+      {
+       "de": "Guten Tag",
+       "pos": "PHRASE",
+       "fr": "bonjour",
+       "en": "good day / hello",
+       "ar": "نهارك سعيد"
+      },
+      {
+       "de": "Guten Abend",
+       "pos": "PHRASE",
+       "fr": "bonsoir",
+       "en": "good evening",
+       "ar": "مساء الخير"
+      },
+      {
+       "de": "Gute Nacht",
+       "pos": "PHRASE",
+       "fr": "bonne nuit",
+       "en": "good night",
+       "ar": "تصبح على خير"
+      },
+      {
+       "de": "Tschüss",
+       "pos": "PHRASE",
+       "fr": "salut (au revoir)",
+       "en": "bye",
+       "ar": "بالسلامة"
+      },
+      {
+       "de": "Auf Wiedersehen",
+       "pos": "PHRASE",
+       "fr": "au revoir",
+       "en": "goodbye",
+       "ar": "بالسلامة (رسمي)"
+      },
+      {
+       "de": "danke",
+       "pos": "PHRASE",
+       "fr": "merci",
+       "en": "thank you",
+       "ar": "يعيشك"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Il est 8 h du matin. Tu salues ta voisine :",
+        "en": "It is 8 am. You greet your neighbour:",
+        "ar": "الساعة 8 الصباح. تسلّم على جارتك:"
+       },
+       "opts": [
+        "Guten Morgen!",
+        "Guten Abend!",
+        "Gute Nacht!"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Le matin, on dit Guten Morgen.",
+        "en": "In the morning, you say Guten Morgen.",
+        "ar": "الصباح نقولو Guten Morgen."
+       },
+       "tag": "greeting_time"
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Tu quittes l’Ausländerbehörde. Tu dis :",
+        "en": "You leave the immigration office. You say:",
+        "ar": "خارج من الـ Ausländerbehörde. تقول:"
+       },
+       "opts": [
+        "Auf Wiedersehen!",
+        "Tschüss!",
+        "Hallo!"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "À l’administration, on reste formel : Auf Wiedersehen.",
+        "en": "At public offices, stay formal: Auf Wiedersehen.",
+        "ar": "في الإدارة نبقاو رسميين: Auf Wiedersehen."
+       },
+       "tag": "register_formal"
+      },
+      {
+       "t": "tf",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "On dit « Gute Nacht » en arrivant chez quelqu’un le soir.",
+        "en": "You say « Gute Nacht » when arriving at someone’s place in the evening.",
+        "ar": "نقولو « Gute Nacht » كي نوصلو لدار واحد في العشيّة."
+       },
+       "ok": false,
+       "why": {
+        "fr": "En arrivant le soir : Guten Abend. Gute Nacht, c’est pour partir dormir.",
+        "en": "When arriving in the evening: Guten Abend. Gute Nacht is for going to bed.",
+        "ar": "كي توصل في العشيّة: Guten Abend. Gute Nacht هي للرقاد."
+       },
+       "tag": "greeting_time"
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Gut, danke. Und ___? (tu parles à un ami)",
+        "en": "Complete: Gut, danke. Und ___? (talking to a friend)",
+        "ar": "كمّل: Gut, danke. Und ___? (تحكي مع صاحبك)"
+       },
+       "ans": [
+        [
+         "dir"
+        ]
+       ],
+       "why": {
+        "fr": "Avec un ami : Und dir? Poliment : Und Ihnen?",
+        "en": "With a friend: Und dir? Politely: Und Ihnen?",
+        "ar": "مع صاحبك: Und dir? بالاحترام: Und Ihnen?"
+       }
+      },
+      {
+       "t": "order",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Remets dans l’ordre : « Comment allez-vous ? »",
+        "en": "Put in order: \"How are you?\" (polite)",
+        "ar": "رتّب: « شنوّة أحوالك؟ » (بالاحترام)"
+       },
+       "words": [
+        "Wie",
+        "geht",
+        "es",
+        "Ihnen?"
+       ],
+       "why": {
+        "fr": "Wie geht es Ihnen? est la forme polie.",
+        "en": "Wie geht es Ihnen? is the polite form.",
+        "ar": "Wie geht es Ihnen? هي الصيغة بالاحترام."
+       }
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Il est 14 h. Complète : « Guten ___, Frau Weber! »",
+         "en": "It is 2 pm. Complete: \"Guten ___, Frau Weber!\"",
+         "ar": "الساعة 2 العشيّة. كمّل: « Guten ___, Frau Weber! »"
+        },
+        "opts": [
+         "Tag",
+         "Morgen",
+         "Nacht"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Dans la journée : Guten Tag.",
+         "en": "During the day: Guten Tag.",
+         "ar": "في النهار: Guten Tag."
+        },
+        "tag": "greeting_time"
+       },
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Quelle salutation est informelle ?",
+         "en": "Which greeting is informal?",
+         "ar": "أنا تحيّة عاديّة (موش رسمية)؟"
+        },
+        "opts": [
+         "Hallo",
+         "Guten Tag",
+         "Auf Wiedersehen"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Hallo et Tschüss sont familiers.",
+         "en": "Hallo and Tschüss are casual.",
+         "ar": "Hallo و Tschüss عاديين."
+        },
+        "tag": "register_formal"
+       },
+       {
+        "t": "tf",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "« Wie geht es Ihnen? » est la forme polie.",
+         "en": "« Wie geht es Ihnen? » is the polite form.",
+         "ar": "« Wie geht es Ihnen? » هي الصيغة بالاحترام."
+        },
+        "ok": true,
+        "why": {
+         "fr": "Ihnen = vous (poli). Familier : Wie geht’s?",
+         "en": "Ihnen = you (polite). Casual: Wie geht’s?",
+         "ar": "Ihnen = إنتوما (احترام). عادي: Wie geht’s?"
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Tu vas te coucher. Tu dis à ta famille :",
+         "en": "You are going to bed. You tell your family:",
+         "ar": "باش ترقد. تقول لعايلتك:"
+        },
+        "opts": [
+         "Gute Nacht!",
+         "Guten Abend!",
+         "Guten Morgen!"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Avant de dormir : Gute Nacht.",
+         "en": "Before sleeping: Gute Nacht.",
+         "ar": "قبل الرقاد: Gute Nacht."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "se-presenter",
+     "title": {
+      "fr": "Se présenter",
+      "en": "Introducing yourself",
+      "ar": "تعرّف بروحك"
+     },
+     "summary": {
+      "fr": "Dire son nom, d’où l’on vient, où l’on habite et quelles langues on parle.",
+      "en": "Say your name, where you come from, where you live and which languages you speak.",
+      "ar": "تقول إسمك، منين جاي، وين تسكن وأنا لغات تحكي."
+     },
+     "min": 15,
+     "explain": {
+      "fr": "## Les phrases clés\n\n- **Ich heiße …** / **Ich bin …** : je m’appelle… / je suis…\n- **Ich komme aus Tunesien.** : je viens de Tunisie.\n- **Ich wohne in Sfax.** : j’habite à Sfax.\n- **Ich spreche Arabisch und Französisch.** : je parle arabe et français.\n\n## Poser les questions\n\n| Familier (du) | Poli (Sie) |\n|---|---|\n| Wie heißt du? | Wie heißen Sie? |\n| Woher kommst du? | Woher kommen Sie? |\n| Wo wohnst du? | Wo wohnen Sie? |\n\n**Sie** (vous de politesse) s’écrit toujours avec une majuscule.\n\n## Attention\n\n- **aus** pour le pays d’origine : *Ich komme **aus** Tunesien.*\n- **in** pour la ville où l’on vit : *Ich wohne **in** Berlin.*\n- Quelques pays ont un article : *Ich komme aus **der** Türkei*, *aus **dem** Irak*.\n\n## Exemple complet\n\n*Hallo! Ich heiße Amira. Ich komme aus Tunesien, aus Sousse. Jetzt wohne ich in München. Ich spreche Arabisch, Französisch und ein bisschen Deutsch.*",
+      "en": "## Key sentences\n\n- **Ich heiße …** / **Ich bin …**: my name is… / I am…\n- **Ich komme aus Tunesien.**: I come from Tunisia.\n- **Ich wohne in Sfax.**: I live in Sfax.\n- **Ich spreche Arabisch und Französisch.**: I speak Arabic and French.\n\n## Asking the questions\n\n| Casual (du) | Polite (Sie) |\n|---|---|\n| Wie heißt du? | Wie heißen Sie? |\n| Woher kommst du? | Woher kommen Sie? |\n| Wo wohnst du? | Wo wohnen Sie? |\n\n**Sie** (polite \"you\") is always written with a capital letter.\n\n## Watch out\n\n- **aus** for the country you come from: *Ich komme **aus** Tunesien.*\n- **in** for the city where you live: *Ich wohne **in** Berlin.*\n- A few countries take an article: *Ich komme aus **der** Türkei*, *aus **dem** Irak*.\n\n## Full example\n\n*Hallo! Ich heiße Amira. Ich komme aus Tunesien, aus Sousse. Jetzt wohne ich in München. Ich spreche Arabisch, Französisch und ein bisschen Deutsch.*",
+      "ar": "## الجمل المهمّة\n\n- **Ich heiße …** / **Ich bin …**: إسمي… / أنا…\n- **Ich komme aus Tunesien.**: أنا من تونس.\n- **Ich wohne in Sfax.**: نسكن في صفاقس.\n- **Ich spreche Arabisch und Französisch.**: نحكي عربي وفرنساوي.\n\n## تسأل\n\n| عادي (du) | بالاحترام (Sie) |\n|---|---|\n| Wie heißt du? | Wie heißen Sie? |\n| Woher kommst du? | Woher kommen Sie? |\n| Wo wohnst du? | Wo wohnen Sie? |\n\n**Sie** (إنتوما للاحترام) ديما تتكتب بحرف كبير.\n\n## ردّ بالك\n\n- **aus** للبلاد اللي جاي منها: *Ich komme **aus** Tunesien.*\n- **in** للمدينة اللي تسكن فيها: *Ich wohne **in** Berlin.*\n- شويّة بلدان عندهم أداة: *Ich komme aus **der** Türkei*، *aus **dem** Irak*.\n\n## مثال كامل\n\n*Hallo! Ich heiße Amira. Ich komme aus Tunesien, aus Sousse. Jetzt wohne ich in München. Ich spreche Arabisch, Französisch und ein bisschen Deutsch.*"
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Dire son nom, son origine et sa ville",
+        "en": "Say your name, origin and city",
+        "ar": "تقول إسمك، منين جاي ومدينتك"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Poser les questions avec du et Sie",
+        "en": "Ask the questions with du and Sie",
+        "ar": "تسأل بـ du و Sie"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "Yaelm87PTvg",
+       "by": "Easy German",
+       "title": {
+        "fr": "Se présenter en allemand (débutants)",
+        "en": "Introduce yourself in German",
+        "ar": "تعرّف بروحك بالألماني"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich heiße Yassine.",
+       "fr": "Je m’appelle Yassine.",
+       "en": "My name is Yassine.",
+       "ar": "إسمي ياسين."
+      },
+      {
+       "de": "Ich komme aus Tunesien.",
+       "fr": "Je viens de Tunisie.",
+       "en": "I come from Tunisia.",
+       "ar": "أنا من تونس."
+      },
+      {
+       "de": "Ich wohne in Nabeul.",
+       "fr": "J’habite à Nabeul.",
+       "en": "I live in Nabeul.",
+       "ar": "نسكن في نابل."
+      },
+      {
+       "de": "Wie heißen Sie?",
+       "fr": "Comment vous appelez-vous ?",
+       "en": "What is your name? (polite)",
+       "ar": "شنوّة إسمك؟ (بالاحترام)"
+      },
+      {
+       "de": "Woher kommst du?",
+       "fr": "D’où viens-tu ?",
+       "en": "Where do you come from?",
+       "ar": "منين إنت؟"
+      },
+      {
+       "de": "Ich spreche ein bisschen Deutsch.",
+       "fr": "Je parle un peu allemand.",
+       "en": "I speak a little German.",
+       "ar": "نحكي شويّة ألماني."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "heißen",
+       "pos": "VERB",
+       "fr": "s’appeler",
+       "en": "to be called",
+       "ar": "إسمو",
+       "exDe": "Ich heiße Amira.",
+       "exTr": {
+        "fr": "Je m’appelle Amira.",
+        "en": "My name is Amira.",
+        "ar": "إسمي أميرة."
+       }
+      },
+      {
+       "de": "kommen",
+       "pos": "VERB",
+       "fr": "venir",
+       "en": "to come",
+       "ar": "جاء"
+      },
+      {
+       "de": "wohnen",
+       "pos": "VERB",
+       "fr": "habiter",
+       "en": "to live",
+       "ar": "سكن"
+      },
+      {
+       "de": "sprechen",
+       "pos": "VERB",
+       "fr": "parler",
+       "en": "to speak",
+       "ar": "حكى"
+      },
+      {
+       "de": "Tunesien",
+       "pos": "NOUN",
+       "fr": "Tunisie",
+       "en": "Tunisia",
+       "ar": "تونس"
+      },
+      {
+       "de": "Deutschland",
+       "pos": "NOUN",
+       "fr": "Allemagne",
+       "en": "Germany",
+       "ar": "ألمانيا"
+      },
+      {
+       "de": "ein bisschen",
+       "pos": "PHRASE",
+       "fr": "un peu",
+       "en": "a little",
+       "ar": "شويّة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich komme ___ Tunesien.",
+        "en": "Complete: Ich komme ___ Tunesien.",
+        "ar": "كمّل: Ich komme ___ Tunesien."
+       },
+       "ans": [
+        [
+         "aus"
+        ]
+       ],
+       "why": {
+        "fr": "L’origine se dit avec aus.",
+        "en": "Origin is expressed with aus.",
+        "ar": "البلاد اللي جاي منها نقولوها بـ aus."
+       },
+       "tag": "preposition_aus_in"
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich wohne ___ Berlin.",
+        "en": "Complete: Ich wohne ___ Berlin.",
+        "ar": "كمّل: Ich wohne ___ Berlin."
+       },
+       "ans": [
+        [
+         "in"
+        ]
+       ],
+       "why": {
+        "fr": "La ville où l’on habite : in.",
+        "en": "The city where you live: in.",
+        "ar": "المدينة اللي تسكن فيها: in."
+       },
+       "tag": "preposition_aus_in"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Tu parles à ton futur chef. Tu demandes son nom :",
+        "en": "You are talking to your future boss. You ask his name:",
+        "ar": "تحكي مع الشاف متاعك الجديد. تسألو على إسمو:"
+       },
+       "opts": [
+        "Wie heißen Sie?",
+        "Wie heißt du?",
+        "Wer bist du?"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Avec un supérieur : Sie (poli).",
+        "en": "With a superior: Sie (polite).",
+        "ar": "مع واحد أكبر منك في الخدمة: Sie (احترام)."
+       },
+       "tag": "register_formal"
+      },
+      {
+       "t": "order",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Remets dans l’ordre : « Je parle arabe et français. »",
+        "en": "Put in order: \"I speak Arabic and French.\"",
+        "ar": "رتّب: « نحكي عربي وفرنساوي. »"
+       },
+       "words": [
+        "Ich",
+        "spreche",
+        "Arabisch",
+        "und",
+        "Französisch."
+       ],
+       "why": {
+        "fr": "Sujet + verbe + compléments : Ich spreche Arabisch und Französisch.",
+        "en": "Subject + verb + rest: Ich spreche Arabisch und Französisch.",
+        "ar": "الفاعل + الفعل + الباقي: Ich spreche Arabisch und Französisch."
+       }
+      },
+      {
+       "t": "tr",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "Traduis en allemand : « Je viens de Tunisie. »",
+        "en": "Translate into German: \"I come from Tunisia.\"",
+        "ar": "ترجم للألماني: « أنا من تونس. »"
+       },
+       "ans": [
+        "Ich komme aus Tunesien.",
+        "Ich komme aus Tunesien"
+       ],
+       "why": {
+        "fr": "Ich komme aus Tunesien.",
+        "en": "Ich komme aus Tunesien.",
+        "ar": "Ich komme aus Tunesien."
+       }
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Quelle question demande l’origine ?",
+         "en": "Which question asks for someone’s origin?",
+         "ar": "أنا سؤال يسأل منين الواحد؟"
+        },
+        "opts": [
+         "Woher kommst du?",
+         "Wo wohnst du?",
+         "Wie heißt du?"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Woher = d’où.",
+         "en": "Woher = where from.",
+         "ar": "Woher = منين."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich ___ Amira. (s’appeler)",
+         "en": "Complete: Ich ___ Amira. (to be called)",
+         "ar": "كمّل: Ich ___ Amira. (إسمو)"
+        },
+        "ans": [
+         [
+          "heiße",
+          "heisse"
+         ]
+        ],
+        "why": {
+         "fr": "ich heiße : je m’appelle.",
+         "en": "ich heiße: my name is.",
+         "ar": "ich heiße: إسمي."
+        }
+       },
+       {
+        "t": "tf",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Le « Sie » de politesse s’écrit avec une majuscule.",
+         "en": "Polite « Sie » is written with a capital letter.",
+         "ar": "« Sie » متاع الاحترام تتكتب بحرف كبير."
+        },
+        "ok": true,
+        "why": {
+         "fr": "Toujours : Sie, Ihnen.",
+         "en": "Always: Sie, Ihnen.",
+         "ar": "ديما: Sie، Ihnen."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich wohne ___ München.",
+         "en": "Complete: Ich wohne ___ München.",
+         "ar": "كمّل: Ich wohne ___ München."
+        },
+        "opts": [
+         "in",
+         "aus",
+         "von"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "wohnen in + ville.",
+         "en": "wohnen in + city.",
+         "ar": "wohnen in + مدينة."
+        },
+        "tag": "preposition_aus_in"
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Présente-toi en 2 ou 3 phrases allemandes (nom, origine, ville).",
+         "en": "Introduce yourself in 2 or 3 German sentences (name, origin, city).",
+         "ar": "عرّف بروحك في جملتين ولا ثلاثة بالألماني (الإسم، منين، المدينة)."
+        },
+        "sample": "Ich heiße Amira. Ich komme aus Tunesien. Ich wohne in Sousse.",
+        "rubric": "A0 level. Accept any correct self-introduction with name (Ich heiße/Ich bin), origin (Ich komme aus ...) and city (Ich wohne in ...). Minor spelling mistakes are acceptable if the structure is right; the verb must be correctly conjugated for ich.",
+        "why": {
+         "fr": "Exemple de bonne réponse : Ich heiße Amira. Ich komme aus Tunesien. Ich wohne in Sousse.",
+         "en": "Example of a good answer: Ich heiße Amira. Ich komme aus Tunesien. Ich wohne in Sousse.",
+         "ar": "مثال على جواب باهي: Ich heiße Amira. Ich komme aus Tunesien. Ich wohne in Sousse."
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

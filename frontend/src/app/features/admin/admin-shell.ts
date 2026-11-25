@@ -41,15 +41,15 @@ import { Icon } from '../../design-system/icon/icon';
       border: none;
       border-radius: var(--radius-md);
       background: none;
-      color: var(--muted);
+      color: var(--sb-muted, var(--muted));
       font: inherit;
       font-weight: 600;
       text-decoration: none;
       cursor: pointer;
     }
     .as-row:hover {
-      background: var(--surface-2);
-      color: var(--ink);
+      background: var(--sb-hover, var(--surface-2));
+      color: var(--logo-word, var(--ink));
     }
   `,
 })
@@ -59,6 +59,8 @@ export class AdminShell {
   protected readonly nav: NavItem[] = [
     { route: '/admin', labelKey: 'admin.nav.students', icon: 'users', exact: true },
     { route: '/admin/curriculum', labelKey: 'admin.nav.curriculum', icon: 'layers' },
+    { route: '/admin/payments', labelKey: 'admin.nav.payments', icon: 'key' },
+    { route: '/admin/ai', labelKey: 'admin.nav.ai', icon: 'sparkles' },
     { route: '/app', labelKey: 'admin.nav.studentApp', icon: 'graduation-cap', exact: true },
   ];
 

@@ -48,6 +48,7 @@ public class VocabularyService {
       String partOfSpeech,
       String translationFr,
       String translationAr,
+      String translationEn,
       String exampleDe,
       String exampleTranslation,
       String audioUrl,
@@ -146,7 +147,8 @@ public class VocabularyService {
         .map(r -> {
           VocabularyItem i = byId.get(r.itemId);
           return new Card(i.id, i.german, i.article, i.plural, i.partOfSpeech, i.translationFr, i.translationAr,
-              i.exampleDe, i.exampleTranslation, i.audioUrl, i.cefrLevel, i.sample, r.dueAt, r.intervalDays,
+              i.translationEn, i.exampleDe,
+              com.deutschpath.common.i18n.ContentLang.pick(i.exampleTranslation, i.translations, "exampleTranslation"), i.audioUrl, i.cefrLevel, i.sample, r.dueAt, r.intervalDays,
               r.reviewCount, r.intervalDays >= Sm2Scheduler.LEARNED_INTERVAL_DAYS);
         })
         .toList();

@@ -1,0 +1,151 @@
+<div class="dp-container st-page">
+  <header class="st-head dp-enter">
+    <div>
+      <p class="dp-eyebrow"><a routerLink="/app/practice">{{ i18n.t('nav.practice') }}</a></p>
+      <h1 class="dp-h1">{{ i18n.t('drill.title') }}</h1>
+      <p class="st-lede">{{ i18n.t('drill.lede') }}</p>
+    </div>
+    @if (topics.data(); as t) {
+      <dp-level-badge [level]="badge(t.cefr)" />
+    }
+  </header>
+
+  <section class="dp-card pr-panel" aria-labelledby="dr-setup">
+    <h2 id="dr-setup" class="dp-sr-only">{{ i18n.t('drill.title') }}</h2>
+    <div class="pr-chips" role="radiogroup" [attr.aria-label]="i18n.t('drill.title')">
+      @for (s of skills; track s) {
+        <button type="button" class="pr-chip" role="radio" [attr.aria-checked]="chosenSkill() === s"
+                [class.is-active]="chosenSkill() === s" (click)="pickSkill(s)">{{ i18n.t(skillKey(s)) }}</button>
+      }
+    </div>
+    <div class="grid gap-2">
+      <span class="pr-label" id="dr-topic">{{ i18n.t('drill.topic') }}</span>
+      <div class="pr-chips" role="radiogroup" aria-labelledby="dr-topic">
+        <button type="button" class="pr-chip" role="radio" [attr.aria-checked]="chosenTopic() === null"
+                [class.is-active]="chosenTopic() === null" (click)="chosenTopic.set(null)">{{ i18n.t('drill.topicAuto') }}</button>
+        @for (t of topicList(); track t) {
+          <button type="button" class="pr-chip" role="radio" [attr.aria-checked]="chosenTopic() === t"
+                  [class.is-active]="chosenTopic() === t" (click)="chosenTopic.set(t)">{{ topicName(t) }}</button>
+        }
+      </div>
+      @if (chosenSkill() === 'GRAMMAR' && topics.data()?.recommendedGrammarTopic; as rec) {
+        <span class="pr-muted"><dp-icon name="target" [size]="14" /> {{ i18n.t('drill.recommended', { topic: topicName(rec) }) }}</span>
+      }
+    </div>
+    <div class="grid gap-2">
+      <span class="pr-label" id="dr-lang">{{ i18n.t('ai.explainIn') }}</span>
+      <div class="pr-chips" role="radiogroup" aria-labelledby="dr-lang">
+        @for (l of langs; track l) {
+          <button type="button" class="pr-chip" role="radio" [attr.aria-checked]="lang() === l"
+                  [class.is-active]="lang() === l" (click)="lang.set(l)">{{ i18n.t(langKey(l)) }}</button>
+        }
+      </div>
+    </div>
+    <div class="pr-row">
+      <button dpButton icon="sparkles" [loading]="loading()" (click)="start()">
+        {{ set() ? i18n.t('drill.again') : i18n.t('drill.start') }}
+      </button>
+    </div>
+  </section>
+
+  @if (set(); as s) {
+    <section id="dr-set" tabindex="-1" class="grid gap-4" aria-labelledby="dr-title">
+      <div class="pr-row pr-row--between">
+        <h2 id="dr-title" class="dp-h2 m-0" dir="ltr" lang="de">{{ s.title }}</h2>
+        <div class="pr-row">
+          <dp-badge tone="neutral">{{ topicName(s.topic) }}</dp-badge>
+          <dp-badge tone="primary">{{ i18n.t('drill.difficulty', { n: s.difficulty }) }}</dp-badge>
+          <dp-badge tone="violet" icon="sparkles">{{ i18n.t('drill.aiGenerated') }}</dp-badge>
+        </div>
+      </div>
+
+      @if (result(); as r) {
+        @if (r.graded > 0) {
+          <div id="dr-score" tabindex="-1" class="dp-card pr-panel">
+            <div class="pr-score">
+              <dp-progress-ring [value]="r.scorePercent" [size]="88" [label]="i18n.t('writing.score')">
+                <strong class="dp-num text-lg">{{ r.scorePercent }}%</strong>
+              </dp-progress-ring>
+              <strong>{{ i18n.t('drill.result', { correct: r.correct, total: r.graded }) }}</strong>
+            </div>
+          </div>
+        }
+      }
+
+      @if (s.passage) {
+        <div class="pr-passage" dir="ltr" lang="de">
+          <span class="pr-muted">{{ i18n.t('drill.passage') }}</span>
+          <p class="m-0">{{ s.passage }}</p>
+        </div>
+      }
+
+      @for (it of s.items; track it.index; let i = $index) {
+        @let res = itemResult(i);
+        <article class="pr-question" [class.is-correct]="res?.graded && res?.correct" [class.is-wrong]="res?.graded && !res?.correct">
+          @switch (it.type) {
+            @case ('MULTIPLE_CHOICE') {
+              <p class="pr-question__text" dir="ltr" lang="de">{{ i + 1 }}. {{ it.question }}</p>
+              <div class="pr-options" role="radiogroup">
+                @for (o of it.options; track $index; let oi = $index) {
+                  <button type="button" class="pr-option" role="radio" dir="ltr" lang="de"
+                          [attr.aria-checked]="answers()[i]?.choice === oi" [class.is-selected]="answers()[i]?.choice === oi"
+                          [disabled]="!!result()" (click)="answer(i, { choice: oi })">{{ o }}</button>
+                }
+              </div>
+            }
+            @case ('FILL_BLANK') {
+              @let parts = gapParts(it.question);
+              <p class="pr-question__text" dir="ltr" lang="de">
+                {{ i + 1 }}. {{ parts[0] }}
+                <input class="dp-input dr-gap" [attr.aria-label]="i18n.t('drill.fillPlaceholder')" autocomplete="off" spellcheck="false"
+                       [disabled]="!!result()" [ngModel]="answers()[i]?.text ?? ''" (ngModelChange)="answer(i, { text: $event })" />
+                {{ parts[1] }}
+              </p>
+            }
+            @case ('TRUE_FALSE') {
+              <p class="pr-question__text" dir="ltr" lang="de">{{ i + 1 }}. {{ it.question }}</p>
+              <div class="pr-row" role="radiogroup">
+                <button type="button" class="pr-option" role="radio" [attr.aria-checked]="answers()[i]?.value === true"
+                        [class.is-selected]="answers()[i]?.value === true" [disabled]="!!result()"
+                        (click)="answer(i, { value: true })">{{ i18n.t('drill.true') }}</button>
+                <button type="button" class="pr-option" role="radio" [attr.aria-checked]="answers()[i]?.value === false"
+                        [class.is-selected]="answers()[i]?.value === false" [disabled]="!!result()"
+                        (click)="answer(i, { value: false })">{{ i18n.t('drill.false') }}</button>
+              </div>
+            }
+            @default {
+              <p class="pr-question__text" dir="ltr" lang="de">{{ it.question }}</p>
+              @if (it.guidance) {
+                <p class="pr-feedback" dir="auto">{{ it.guidance }}</p>
+              }
+              @if (it.minWords && it.maxWords) {
+                <span class="pr-muted">{{ i18n.t('drill.words', { min: it.minWords, max: it.maxWords }) }}</span>
+              }
+              <div class="pr-row">
+                <a dpButton variant="secondary" icon="pen-line" routerLink="/app/practice/writing" [queryParams]="{ task: it.question }">
+                  {{ i18n.t('drill.writeInCoach') }}
+                </a>
+              </div>
+            }
+          }
+          @if (res?.graded) {
+            @if (!res!.correct) {
+              <p class="m-0" dir="ltr" lang="de"><strong>{{ i18n.t('drill.correctAnswer', { answer: displayAnswer(res!.correctAnswer) }) }}</strong></p>
+            }
+            <p class="pr-feedback" dir="auto">{{ res!.explanation }}</p>
+          }
+        </article>
+      }
+
+      <div class="pr-row">
+        @if (!result() && gradable() > 0) {
+          <button dpButton icon="check" [loading]="submitting()" [disabled]="!complete()" (click)="submit()">{{ i18n.t('drill.submit') }}</button>
+          @if (!complete()) {
+            <span class="pr-muted">{{ i18n.t('drill.answerAll') }}</span>
+          }
+        }
+        <button dpButton variant="ghost" size="sm" icon="flag" [disabled]="reported()" (click)="report()">{{ i18n.t('drill.report') }}</button>
+      </div>
+    </section>
+  }
+</div>

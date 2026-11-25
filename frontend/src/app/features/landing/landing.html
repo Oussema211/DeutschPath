@@ -1,13 +1,23 @@
 <a class="dp-skip-link" href="#main">{{ i18n.t('common.skipToContent') }}</a>
 
-<header class="lp-nav">
+<!-- ============================== Navigation ============================== -->
+<header class="lp-nav" [class.is-scrolled]="scrolled() || menuOpen()">
   <div class="dp-container lp-nav__inner">
-    <a routerLink="/" aria-label="DeutschPath"><dp-logo [height]="34" /></a>
+    <a routerLink="/" aria-label="DeutschPath" class="lp-nav__brand">
+      <dp-logo [height]="34" />
+    </a>
+
+    <nav class="lp-nav__links" [attr.aria-label]="i18n.t('nav.main')">
+      @for (n of nav; track n.href) {
+        <a [href]="n.href">{{ i18n.t(n.label) }}</a>
+      }
+    </nav>
+
     <div class="lp-nav__actions">
       <label class="dp-sr-only" for="lp-locale">{{ i18n.t('locale.label') }}</label>
       <select
         id="lp-locale"
-        class="dp-select lp-locale"
+        class="lp-locale"
         [value]="i18n.locale()"
         (change)="setLocale($any($event.target).value)"
       >
@@ -15,138 +25,510 @@
           <option [value]="l.code" [selected]="l.code === i18n.locale()">{{ l.label }}</option>
         }
       </select>
+
       <button
         type="button"
         class="lp-iconbtn"
         (click)="theme.toggle()"
         [attr.aria-label]="i18n.t('theme.toggle')"
       >
-        <dp-icon [name]="theme.resolved() === 'dark' ? 'sun' : 'moon'" />
+        <dp-icon [name]="theme.resolved() === 'dark' ? 'sun' : 'moon'" [size]="18" />
       </button>
+
       @if (signedIn()) {
-        <a dpButton routerLink="/app" size="sm" trailingIcon="arrow-right">{{
-          i18n.t('landing.openApp')
-        }}</a>
+        <a dpButton routerLink="/app" size="sm" variant="accent" trailingIcon="arrow-right">
+          {{ i18n.t('landing.openApp') }}
+        </a>
       } @else {
-        <a dpButton variant="ghost" size="sm" routerLink="/login" class="max-sm:hidden">{{
-          i18n.t('auth.login')
-        }}</a>
-        <a dpButton size="sm" routerLink="/register">{{ i18n.t('auth.register') }}</a>
+        <a routerLink="/login" class="lp-nav__login">{{ i18n.t('auth.login') }}</a>
+        <a dpButton size="sm" variant="accent" routerLink="/register" class="lp-nav__register">
+          {{ i18n.t('auth.register') }}
+        </a>
       }
+
+      <button
+        type="button"
+        class="lp-iconbtn lp-nav__burger"
+        [attr.aria-expanded]="menuOpen()"
+        aria-controls="lp-mobile-menu"
+        [attr.aria-label]="i18n.t('nav.main')"
+        (click)="menuOpen.set(!menuOpen())"
+      >
+        <dp-icon [name]="menuOpen() ? 'x' : 'menu'" [size]="20" />
+      </button>
     </div>
   </div>
+
+  @if (menuOpen()) {
+    <nav id="lp-mobile-menu" class="lp-mobile dp-enter" [attr.aria-label]="i18n.t('nav.main')">
+      @for (n of nav; track n.href) {
+        <a [href]="n.href" (click)="menuOpen.set(false)">{{ i18n.t(n.label) }}</a>
+      }
+      @if (!signedIn()) {
+        <a routerLink="/login" (click)="menuOpen.set(false)">{{ i18n.t('auth.login') }}</a>
+        <a dpButton variant="accent" routerLink="/register" class="lp-mobile__cta" (click)="menuOpen.set(false)">
+          {{ i18n.t('auth.register') }}
+        </a>
+      }
+      <select
+        class="lp-locale"
+        [attr.aria-label]="i18n.t('locale.label')"
+        (change)="setLocale($any($event.target).value)"
+      >
+        @for (l of locales; track l.code) {
+          <option [value]="l.code" [selected]="l.code === i18n.locale()">{{ l.label }}</option>
+        }
+      </select>
+    </nav>
+  }
 </header>
 
 <main id="main">
-  <!-- Hero -->
-  <section class="lp-hero">
+  <!-- ================================ Hero ================================ -->
+  <section class="lp-hero dp-grain" aria-labelledby="hero-title">
+    <div class="lp-hero__media" aria-hidden="true">
+      <img
+        class="lp-hero__img"
+        src="images/brandenburger-tor.webp"
+        srcset="images/brandenburger-tor-sm.webp 800w, images/brandenburger-tor.webp 2000w"
+        sizes="100vw"
+        alt=""
+        fetchpriority="high"
+        decoding="async"
+      />
+      <div class="lp-hero__shade"></div>
+      <div class="dp-aurora lp-hero__aurora"><i></i><i></i><i></i></div>
+    </div>
+
     <div class="dp-container lp-hero__grid">
-      <div class="lp-hero__copy dp-enter">
-        <p class="dp-eyebrow lp-eyebrow">{{ i18n.t('landing.eyebrow') }}</p>
-        <h1 class="dp-display-xl lp-title">
-          {{ i18n.t('landing.title.a') }}<br />
-          <span class="lp-title__accent" lang="de">Willkommen.</span>
+      <div class="lp-hero__copy">
+        <a class="lp-pill lp-in" style="--i: 0" href="#tutor">
+          <span class="lp-pill__new">{{ i18n.t('landing.voice.new') }}</span>
+          <span class="lp-pill__text">{{ i18n.t('landing.voice.pill') }}</span>
+          <dp-icon name="arrow-right" [size]="14" class="dp-icon--directional" />
+        </a>
+
+        <h1 id="hero-title" class="lp-title lp-in" style="--i: 1">
+          <span class="lp-title__line">{{ i18n.t('landing.title.a') }}</span>
+          <span class="lp-title__accent dp-gradient-anim" lang="de" dir="ltr">Willkommen.</span>
         </h1>
-        <p class="lp-lede">{{ i18n.t('landing.lede') }}</p>
-        <div class="lp-cta">
+
+        <p class="lp-lede lp-in" style="--i: 2">{{ i18n.t('landing.lede') }}</p>
+
+        <div class="lp-cta lp-in" style="--i: 3">
           @if (signedIn()) {
-            <a dpButton size="lg" routerLink="/app" trailingIcon="arrow-right">{{
-              i18n.t('landing.openApp')
-            }}</a>
+            <a dpButton size="lg" variant="accent" routerLink="/app" trailingIcon="arrow-right">
+              {{ i18n.t('landing.openApp') }}
+            </a>
           } @else {
-            <a dpButton size="lg" routerLink="/register" trailingIcon="arrow-right">{{
-              i18n.t('landing.cta')
-            }}</a>
-            <a dpButton size="lg" variant="secondary" routerLink="/login">{{
-              i18n.t('landing.ctaSecondary')
-            }}</a>
+            <button dpButton size="lg" variant="accent" trailingIcon="arrow-right" (click)="offer.open()">
+              {{ i18n.t('landing.cta', plan.params()) }}
+            </button>
+            <a routerLink="/login" class="lp-ghost-cta">{{ i18n.t('landing.ctaSecondary') }}</a>
           }
         </div>
-        <ul class="lp-proof">
-          <li><dp-icon name="clock" [size]="18" />{{ i18n.t('landing.proof.short') }}</li>
-          <li><dp-icon name="languages" [size]="18" />{{ i18n.t('landing.proof.derja') }}</li>
-          <li><dp-icon name="lock" [size]="18" />{{ i18n.t('landing.proof.path') }}</li>
+
+        <ul class="lp-proof lp-in" style="--i: 4">
+          <li><dp-icon name="clock" [size]="16" />{{ i18n.t('landing.proof.short') }}</li>
+          <li><dp-icon name="languages" [size]="16" />{{ i18n.t('landing.proof.derja') }}</li>
+          <li><dp-icon name="circle-check" [size]="16" />{{ i18n.t('landing.badge.free', plan.params()) }}</li>
         </ul>
       </div>
-      <div class="lp-hero__art">
-        <dp-illus-hero-journey />
-        <div class="lp-hero__bubble dp-card">
-          <dp-chat-message role="teacher" lang="ar" [text]="i18n.t('landing.bubble')" />
+
+      <!-- Live product preview (decorative) -->
+      <div class="lp-stage" aria-hidden="true">
+        <div class="lp-float lp-float--chat">
+          <div class="lp-glass lp-chat">
+            <div class="lp-chat__head">
+              <span class="lp-chat__avatar"><dp-icon name="sparkles" [size]="16" /></span>
+              <div>
+                <strong>{{ i18n.t('tutor.voice.title') }}</strong>
+                <span class="lp-chat__status"><i></i>{{ i18n.t('tutor.voice.speaking') }}</span>
+              </div>
+              <span class="lp-chat__wave"><i></i><i></i><i></i><i></i><i></i></span>
+            </div>
+            <dp-chat-message role="student" lang="fr" [text]="i18n.t('landing.mock.student')" />
+            <dp-chat-message role="teacher" lang="ar" tone="dark" [text]="i18n.t('landing.mock.teacher')" />
+          </div>
         </div>
+
+        <div class="lp-float lp-float--vocab">
+          <div class="lp-flip">
+            <div class="lp-flip__inner">
+              <div class="lp-glass lp-flip__face">
+                <span class="lp-mini-label">{{ i18n.t('landing.card.vocab') }}</span>
+                <span class="lp-vocab" lang="de" dir="ltr"><em class="g-die">die</em> Wohnung</span>
+                <dp-icon name="volume" [size]="16" class="lp-vocab__audio" />
+              </div>
+              <div class="lp-glass lp-flip__face lp-flip__back">
+                <span class="lp-mini-label">{{ i18n.t('landing.card.vocab') }}</span>
+                <span class="lp-vocab lp-vocab--meaning">{{ i18n.t('landing.card.vocabMeaning') }}</span>
+                <span class="lp-vocab__plural" lang="de" dir="ltr">Pl. die Wohnungen</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lp-float lp-float--streak">
+          <div class="lp-glass lp-streak">
+            <span class="lp-streak__flame"><dp-icon name="flame" [size]="20" /></span>
+            <div>
+              <span class="lp-mini-label">{{ i18n.t('landing.card.streak') }}</span>
+              <strong>{{ i18n.t('landing.card.streakValue') }}</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="lp-float lp-float--lesson">
+          <div class="lp-glass lp-lesson">
+            <div class="lp-lesson__top">
+              <dp-level-badge level="A1" size="sm" />
+              <span class="lp-mini-label">{{ i18n.t('landing.card.lesson') }}</span>
+            </div>
+            <strong lang="de" dir="ltr">Trennbare Verben</strong>
+            <div class="lp-lesson__bar"><i></i></div>
+            <span class="lp-lesson__ok"><dp-icon name="circle-check" [size]="14" />{{ i18n.t('landing.card.correct') }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#facts" class="lp-scroll" [attr.aria-label]="i18n.t('landing.hero.scroll')">
+      <span>{{ i18n.t('landing.hero.scroll') }}</span>
+      <i aria-hidden="true"></i>
+    </a>
+  </section>
+
+  <!-- ================================ Facts ================================ -->
+  <section id="facts" class="lp-facts" [attr.aria-label]="i18n.t('landing.facts.label')">
+    <div class="dp-container">
+      <ul class="lp-facts__grid">
+        @for (f of facts; track f.label; let i = $index) {
+          <li class="lp-fact" dpReveal [dpRevealDelay]="i * 90">
+            <span class="lp-fact__icon"><dp-icon [name]="f.icon" [size]="20" /></span>
+            <strong class="lp-fact__value dp-num" dir="ltr">{{ f.value }}</strong>
+            <span class="lp-fact__label">{{ i18n.t(f.label) }}</span>
+          </li>
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- =============================== Marquee =============================== -->
+  <section class="lp-marquee" [attr.aria-label]="i18n.t('landing.marquee.label')">
+    <div class="lp-marquee__track" lang="de" dir="ltr">
+      @for (pass of [0, 1]; track pass) {
+        <ul class="lp-marquee__list" [attr.aria-hidden]="pass === 1 ? 'true' : null">
+          @for (w of words; track w.de) {
+            <li><em [class]="'g-' + w.g">{{ w.g }}</em> {{ w.de }}</li>
+          }
+        </ul>
+      }
+    </div>
+  </section>
+
+  <!-- ================================ Method ================================ -->
+  <section id="method" class="lp-section" aria-labelledby="method-title">
+    <div class="dp-container lp-method">
+      <div class="lp-method__visual" dpReveal="left">
+        <figure class="lp-photo">
+          <img
+            src="images/study-group.webp"
+            srcset="images/study-group-sm.webp 800w, images/study-group.webp 1400w"
+            sizes="(min-width: 64rem) 560px, 100vw"
+            [alt]="i18n.t('landing.method.imageAlt')"
+            loading="lazy"
+            decoding="async"
+            width="1400"
+            height="933"
+          />
+        </figure>
+        <div class="lp-method__note lp-glass-light">
+          <dp-icon name="sparkles" [size]="16" />
+          <span>{{ i18n.t('landing.method.note') }}</span>
+        </div>
+      </div>
+
+      <div class="lp-method__copy">
+        <div dpReveal>
+          <p class="dp-eyebrow">{{ i18n.t('landing.method.eyebrow') }}</p>
+          <h2 id="method-title" class="lp-h2">{{ i18n.t('landing.method.title') }}</h2>
+          <p class="lp-section-lede">{{ i18n.t('landing.method.lede') }}</p>
+        </div>
+        <ol class="lp-steps">
+          @for (s of steps; track s.title; let i = $index) {
+            <li class="lp-step" dpReveal [dpRevealDelay]="i * 110">
+              <span class="lp-step__num dp-num">{{ i + 1 }}</span>
+              <div>
+                <h3 class="lp-step__title">
+                  <dp-icon [name]="s.icon" [size]="18" />{{ i18n.t(s.title) }}
+                </h3>
+                <p>{{ i18n.t(s.body) }}</p>
+              </div>
+            </li>
+          }
+        </ol>
       </div>
     </div>
   </section>
 
-  <!-- Method -->
-  <section class="lp-section" aria-labelledby="method">
+  <!-- =============================== Features =============================== -->
+  <section class="lp-section lp-section--tint" aria-labelledby="features-title">
     <div class="dp-container">
-      <p class="dp-eyebrow">{{ i18n.t('landing.method.eyebrow') }}</p>
-      <h2 id="method" class="dp-display lp-h2">{{ i18n.t('landing.method.title') }}</h2>
-      <ol class="lp-steps">
-        @for (s of steps; track s.title; let i = $index) {
-          <li class="lp-step">
-            <span class="lp-step__num">{{ i + 1 }}</span>
-            <dp-icon [name]="s.icon" [size]="26" class="lp-step__icon" />
-            <h3 class="dp-h3">{{ i18n.t(s.title) }}</h3>
-            <p class="dp-muted m-0">{{ i18n.t(s.body) }}</p>
+      <div class="lp-head" dpReveal>
+        <p class="dp-eyebrow">{{ i18n.t('landing.features.eyebrow') }}</p>
+        <h2 id="features-title" class="lp-h2">{{ i18n.t('landing.features.title') }}</h2>
+      </div>
+
+      <div class="lp-bento">
+        <article class="lp-tile lp-tile--lessons" dpReveal [dpRevealDelay]="0">
+          <div class="lp-tile__art" aria-hidden="true">
+            <div class="lp-mock-lessons">
+              <span class="is-done"><dp-icon name="check" [size]="14" /> Begrüßung</span>
+              <span class="is-done"><dp-icon name="check" [size]="14" /> Zahlen 1–20</span>
+              <span class="is-current"><dp-icon name="play" [size]="14" /> Trennbare Verben</span>
+              <span class="is-locked"><dp-icon name="lock" [size]="14" /> Modalverben</span>
+            </div>
+          </div>
+          <span class="lp-tile__icon"><dp-icon name="target" [size]="20" /></span>
+          <h3>{{ i18n.t('landing.f.lessons.title') }}</h3>
+          <p>{{ i18n.t('landing.f.lessons.body') }}</p>
+        </article>
+
+        <article class="lp-tile lp-tile--feedback" dpReveal [dpRevealDelay]="90">
+          <div class="lp-tile__art" aria-hidden="true">
+            <div class="lp-mock-answer" lang="de" dir="ltr">
+              <span>Ich <b>stehe</b> um 7 Uhr <b class="lp-mock-answer__gap">auf</b>.</span>
+              <i class="lp-mock-answer__check"><dp-icon name="check" [size]="16" /></i>
+            </div>
+          </div>
+          <span class="lp-tile__icon"><dp-icon name="circle-check" [size]="20" /></span>
+          <h3>{{ i18n.t('landing.f.feedback.title') }}</h3>
+          <p>{{ i18n.t('landing.f.feedback.body') }}</p>
+        </article>
+
+        <article class="lp-tile lp-tile--srs" dpReveal [dpRevealDelay]="180">
+          <div class="lp-tile__art" aria-hidden="true">
+            <div class="lp-mock-cards" lang="de" dir="ltr">
+              <span><em class="g-der">der</em> Termin</span>
+              <span><em class="g-das">das</em> Visum</span>
+              <span><em class="g-die">die</em> Bewerbung</span>
+            </div>
+          </div>
+          <span class="lp-tile__icon"><dp-icon name="layers" [size]="20" /></span>
+          <h3>{{ i18n.t('landing.f.srs.title') }}</h3>
+          <p>{{ i18n.t('landing.f.srs.body') }}</p>
+        </article>
+
+        <article class="lp-tile lp-tile--tutor" dpReveal [dpRevealDelay]="270">
+          <div class="lp-tile__art" aria-hidden="true">
+            <span class="lp-orb"><span class="lp-orb__swirl"></span><span class="lp-orb__glint"></span></span>
+          </div>
+          <span class="lp-tile__icon"><dp-icon name="bot" [size]="20" /></span>
+          <h3>{{ i18n.t('landing.f.tutor.title') }}</h3>
+          <p>{{ i18n.t('landing.f.tutor.body') }}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================= Path ================================= -->
+  <section id="path" class="lp-section" aria-labelledby="path-title">
+    <div class="dp-container">
+      <div class="lp-head" dpReveal>
+        <p class="dp-eyebrow">{{ i18n.t('landing.path.eyebrow') }}</p>
+        <h2 id="path-title" class="lp-h2">{{ i18n.t('landing.path.title') }}</h2>
+        <p class="lp-section-lede">{{ i18n.t('landing.path.lede') }}</p>
+      </div>
+
+      <ol class="lp-road" dpReveal>
+        @for (l of levels; track l; let i = $index) {
+          <li class="lp-road__stop" [style.--i]="i">
+            <span class="lp-road__node"><dp-level-badge [level]="l" size="md" /></span>
+            <h3>{{ i18n.t(levelTitle(l)) }}</h3>
+            <p>{{ i18n.t(levelBody(l)) }}</p>
           </li>
         }
       </ol>
     </div>
   </section>
 
-  <!-- Features -->
-  <section class="lp-section lp-section--alt" aria-labelledby="features">
+  <!-- ============================== AI tutor =============================== -->
+  <section id="tutor" class="lp-tutor dp-grain" aria-labelledby="tutor-title">
+    <div class="dp-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="dp-container lp-tutor__grid">
+      <div class="lp-tutor__copy" dpReveal>
+        <p class="dp-eyebrow lp-eyebrow-light">{{ i18n.t('landing.voice.eyebrow') }}</p>
+        <h2 id="tutor-title" class="lp-h2">{{ i18n.t('landing.voice.title') }}</h2>
+        <p class="lp-section-lede">{{ i18n.t('landing.voice.body') }}</p>
+        <ul class="lp-checks">
+          <li><dp-icon name="check" [size]="16" />{{ i18n.t('landing.voice.p1') }}</li>
+          <li><dp-icon name="check" [size]="16" />{{ i18n.t('landing.voice.p2') }}</li>
+          <li><dp-icon name="check" [size]="16" />{{ i18n.t('landing.voice.p3') }}</li>
+        </ul>
+      </div>
+
+      <div class="lp-call" dpReveal="scale" aria-hidden="true">
+        <div class="lp-call__top">
+          <span class="lp-call__live"><i></i>{{ i18n.t('tutor.voice.title') }}</span>
+          <dp-level-badge level="A1" size="sm" />
+        </div>
+        <div class="lp-call__orb">
+          <span class="lp-orb lp-orb--lg">
+            <span class="lp-orb__swirl"></span>
+            <span class="lp-orb__glint"></span>
+            <span class="lp-orb__bars"><i></i><i></i><i></i><i></i><i></i></span>
+          </span>
+        </div>
+        <div class="lp-call__thread">
+          <dp-chat-message role="student" lang="fr" [text]="i18n.t('landing.mock.student')" />
+          <dp-chat-message role="teacher" lang="ar" tone="dark" [text]="i18n.t('landing.mock.teacher')" />
+        </div>
+        <div class="lp-call__controls">
+          <span class="lp-call__btn"><dp-icon name="mic" [size]="18" /></span>
+          <span class="lp-call__btn lp-call__btn--end"><dp-icon name="phone-off" [size]="18" /></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================ Goals ================================ -->
+  <section class="lp-section" aria-labelledby="goals-title">
     <div class="dp-container">
-      <h2 id="features" class="dp-display lp-h2">{{ i18n.t('landing.features.title') }}</h2>
-      <div class="lp-features">
-        @for (f of features; track f.title) {
-          <article class="dp-card lp-feature">
-            <span class="lp-feature__icon"><dp-icon [name]="f.icon" [size]="22" /></span>
-            <h3 class="dp-title">{{ i18n.t(f.title) }}</h3>
-            <p class="dp-muted m-0">{{ i18n.t(f.body) }}</p>
-          </article>
+      <div class="lp-goals dp-grain" dpReveal="scale">
+        <img
+          class="lp-goals__img"
+          src="images/rothenburg.webp"
+          srcset="images/rothenburg-sm.webp 800w, images/rothenburg.webp 1600w"
+          sizes="(min-width: 80rem) 1120px, 100vw"
+          alt=""
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="lp-goals__shade" aria-hidden="true"></div>
+        <div class="lp-goals__content">
+          <div>
+            <p class="dp-eyebrow lp-eyebrow-light">{{ i18n.t('landing.goals.eyebrow') }}</p>
+            <h2 id="goals-title" class="lp-h2">{{ i18n.t('landing.goals.title') }}</h2>
+            <p class="lp-section-lede">{{ i18n.t('landing.goals.body') }}</p>
+            @if (!signedIn()) {
+              <a dpButton size="lg" variant="accent" routerLink="/register" trailingIcon="arrow-right">
+                {{ i18n.t('landing.goals.cta') }}
+              </a>
+            }
+          </div>
+          <ul class="lp-goal-grid">
+            @for (g of goals; track g.key; let i = $index) {
+              <li dpReveal [dpRevealDelay]="i * 70">
+                <span class="lp-goal-grid__icon"><dp-icon [name]="g.icon" [size]="18" /></span>
+                <span>
+                  <strong>{{ i18n.t(g.key) }}</strong>
+                  <small>{{ i18n.t(g.hint) }}</small>
+                </span>
+              </li>
+            }
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================= FAQ ================================= -->
+  <section id="faq" class="lp-section lp-section--tint" aria-labelledby="faq-title">
+    <div class="dp-container lp-faq">
+      <div class="lp-faq__head" dpReveal>
+        <p class="dp-eyebrow">{{ i18n.t('landing.faq.eyebrow') }}</p>
+        <h2 id="faq-title" class="lp-h2">{{ i18n.t('landing.faq.title') }}</h2>
+      </div>
+      <div class="lp-faq__list">
+        @for (f of faqs; track f.q; let i = $index) {
+          <div class="lp-faq__item" [class.is-open]="openFaq() === i" dpReveal [dpRevealDelay]="i * 60">
+            <h3>
+              <button
+                type="button"
+                [id]="'faq-q-' + i"
+                [attr.aria-expanded]="openFaq() === i"
+                [attr.aria-controls]="'faq-a-' + i"
+                (click)="toggleFaq(i)"
+              >
+                <span>{{ i18n.t(f.q) }}</span>
+                <i class="lp-faq__plus" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div
+              class="lp-faq__answer"
+              [id]="'faq-a-' + i"
+              role="region"
+              [attr.aria-labelledby]="'faq-q-' + i"
+              [attr.inert]="openFaq() === i ? null : ''"
+            >
+              <div><p>{{ i18n.t(f.a, plan.params()) }}</p></div>
+            </div>
+          </div>
         }
       </div>
     </div>
   </section>
 
-  <!-- Goals -->
-  <section class="lp-section" aria-labelledby="goals">
-    <div class="dp-container lp-goals">
-      <div>
-        <h2 id="goals" class="dp-display lp-h2">{{ i18n.t('landing.goals.title') }}</h2>
-        <p class="lp-lede">{{ i18n.t('landing.goals.body') }}</p>
-      </div>
-      <ul class="lp-goal-list">
-        @for (g of goals; track g) {
-          <li>{{ i18n.t(g) }}</li>
-        }
-      </ul>
-    </div>
-  </section>
-
-  <!-- Final CTA -->
-  <section class="lp-final">
-    <div class="dp-container lp-final__inner">
-      <h2 class="dp-display">{{ i18n.t('landing.final.title') }}</h2>
-      <p>{{ i18n.t('landing.final.body') }}</p>
+  <!-- ============================== Final CTA ============================== -->
+  <section class="lp-final dp-grain" aria-labelledby="final-title">
+    <img
+      class="lp-final__img"
+      src="images/berlin-night.webp"
+      srcset="images/berlin-night-sm.webp 800w, images/berlin-night.webp 2000w"
+      sizes="100vw"
+      alt=""
+      loading="lazy"
+      decoding="async"
+    />
+    <div class="lp-final__shade" aria-hidden="true"></div>
+    <div class="dp-container lp-final__content" dpReveal>
+      <h2 id="final-title" class="lp-final__title">{{ i18n.t('landing.final.title') }}</h2>
+      <p>{{ i18n.t('landing.final.body', plan.params()) }}</p>
       @if (signedIn()) {
-        <a dpButton size="lg" variant="accent" routerLink="/app" trailingIcon="arrow-right">{{
-          i18n.t('landing.openApp')
-        }}</a>
+        <a dpButton size="lg" variant="accent" routerLink="/app" trailingIcon="arrow-right">
+          {{ i18n.t('landing.openApp') }}
+        </a>
       } @else {
-        <a dpButton size="lg" variant="accent" routerLink="/register" trailingIcon="arrow-right">{{
-          i18n.t('landing.cta')
-        }}</a>
+        <button dpButton size="lg" variant="accent" trailingIcon="arrow-right" (click)="offer.open()">
+          {{ i18n.t('landing.cta', plan.params()) }}
+        </button>
       }
     </div>
   </section>
 </main>
 
+<dp-trial-offer #offer />
+
+<!-- ================================ Footer ================================ -->
 <footer class="lp-footer">
-  <div class="dp-container lp-footer__inner">
-    <dp-logo [height]="26" />
-    <p class="dp-muted m-0 text-sm">© {{ year }} DeutschPath · {{ i18n.t('app.tagline') }}</p>
+  <div class="dp-container lp-footer__grid">
+    <div class="lp-footer__brand">
+      <dp-logo [height]="30" />
+      <p>{{ i18n.t('app.tagline') }}</p>
+    </div>
+    <nav class="lp-footer__col" [attr.aria-label]="i18n.t('landing.footer.product')">
+      <strong>{{ i18n.t('landing.footer.product') }}</strong>
+      @for (n of nav; track n.href) {
+        <a [href]="n.href">{{ i18n.t(n.label) }}</a>
+      }
+    </nav>
+    <nav class="lp-footer__col" [attr.aria-label]="i18n.t('landing.footer.account')">
+      <strong>{{ i18n.t('landing.footer.account') }}</strong>
+      @if (signedIn()) {
+        <a routerLink="/app">{{ i18n.t('landing.openApp') }}</a>
+      } @else {
+        <a routerLink="/register">{{ i18n.t('auth.register') }}</a>
+        <a routerLink="/login">{{ i18n.t('auth.login') }}</a>
+        <a routerLink="/forgot-password">{{ i18n.t('auth.forgot.title') }}</a>
+      }
+    </nav>
+  </div>
+  <div class="dp-container lp-footer__bottom">
+    <p>© {{ year }} DeutschPath · {{ i18n.t('landing.footer.made') }}</p>
+    <p>
+      <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">{{ i18n.t('landing.footer.photos') }}</a>
+      · <a href="#main">{{ i18n.t('landing.backToTop') }}</a>
+    </p>
   </div>
 </footer>

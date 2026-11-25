@@ -41,6 +41,17 @@ public class ProfileController {
     return profiles.update(currentUser.id(), req);
   }
 
+  @PutMapping("/profile/locale")
+  @Operation(summary = "Change my language (interface, lessons, AI teacher and emails)")
+  public ProfileResponse locale(@Valid @RequestBody LocaleRequest req) {
+    return profiles.updateLocale(currentUser.id(), req.uiLocale());
+  }
+
+  public record LocaleRequest(
+      @jakarta.validation.constraints.NotNull
+          @jakarta.validation.constraints.Pattern(regexp = "fr|ar|en", message = "Unsupported language.")
+          String uiLocale) {}
+
   @PostMapping("/onboarding")
   @Operation(summary = "Save onboarding answers and place me in the curriculum")
   public ProfileResponse onboarding(@Valid @RequestBody OnboardingRequest req) {

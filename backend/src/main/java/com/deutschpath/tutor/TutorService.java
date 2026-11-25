@@ -39,6 +39,8 @@ public class TutorService {
   private final AppProperties.Tutor cfg;
   private final TransactionTemplate tx;
   private final Clock clock;
+  private final com.deutschpath.billing.BillingService billing;
+  private final TutorMemoryService memory;
 
   public TutorService(
       TutorConversationRepository conversations,
@@ -49,7 +51,11 @@ public class TutorService {
       LlmClient llm,
       AppProperties props,
       PlatformTransactionManager txManager,
-      Clock clock) {
+      Clock clock,
+      com.deutschpath.billing.BillingService billing,
+      TutorMemoryService memory) {
+    this.billing = billing;
+    this.memory = memory;
     this.conversations = conversations;
     this.messages = messages;
     this.usage = usage;
@@ -104,7 +110,23 @@ public class TutorService {
     tx.executeWithoutResult(s -> conversations.delete(owned(userId, conversationId)));
   }
 
+  /** A validated, quota-reserved request, ready to be sent to the provider. */
+  public record Prepared(UUID userId, UUID conversationId, String content, LocalDate day, int used, LlmClient.Request request) {}
+
+  /** Blocking variant: prepare + execute without streaming. */
   public Exchange send(UUID userId, UUID conversationId, String rawContent) {
+    return execute(prepare(userId, conversationId, rawContent, false, null), null);
+  }
+
+  /**
+   * Validates the message, checks ownership and budgets and reserves one message of today's quota.
+   * Runs before any streaming starts, so every rejection is still a normal HTTP error response.
+   *
+   * @param voice the reply will be read aloud: ask for a short, speakable answer
+   * @param voiceLang language the student speaks in voice mode (ar-TN, fr-FR, de-DE), or null
+   */
+  public Prepared prepare(UUID userId, UUID conversationId, String rawContent, boolean voice, String voiceLang) {
+    billing.requireAccess(userId);
     String content = rawContent == null ? "" : rawContent.strip();
     if (content.isEmpty()) throw ApiException.badRequest("EMPTY_MESSAGE", "Write a message first.");
     if (content.length() > cfg.maxMessageChars()) {
@@ -133,6 +155,7 @@ public class TutorService {
 
     // 2. Context from the database + bounded history (no DB transaction held during the call).
     String context = contextBuilder.build(userId, conversation.lessonId);
+    if (voice) context = context + "\n\n" + TutorPrompt.VOICE_MODE + TutorPrompt.spokenLanguage(voiceLang);
     List<TutorMessage> recent =
         new ArrayList<>(messages.findByConversationIdOrderByCreatedAtDesc(conversationId, PageRequest.of(0, cfg.historyMessages())));
     Collections.reverse(recent);
@@ -144,11 +167,24 @@ public class TutorService {
     // The API expects alternating turns starting with the user: drop a leading assistant turn.
     while (!turns.isEmpty() && turns.get(0).role() == LlmClient.Role.ASSISTANT) turns.remove(0);
     turns.add(new Turn(LlmClient.Role.USER, content));
+    int maxTokens = voice ? Math.min(cfg.maxOutputTokens(), 600) : cfg.maxOutputTokens();
+    return new Prepared(userId, conversationId, content, day, used,
+        new LlmClient.Request(TutorPrompt.INSTRUCTIONS, context, turns, maxTokens));
+  }
 
+  /**
+   * Calls the provider (streaming text to {@code onText} when given) and persists both turns with
+   * token usage. On provider failure the reserved message is released.
+   */
+  public Exchange execute(Prepared p, java.util.function.Consumer<String> onText) {
+    UUID userId = p.userId();
+    UUID conversationId = p.conversationId();
+    String content = p.content();
+    LocalDate day = p.day();
     long started = System.nanoTime();
     LlmClient.Result result;
     try {
-      result = llm.complete(new LlmClient.Request(TutorPrompt.INSTRUCTIONS, context, turns, cfg.maxOutputTokens()));
+      result = onText == null ? llm.complete(p.request()) : llm.stream(p.request(), onText);
     } catch (LlmClient.LlmException e) {
       tx.executeWithoutResult(s -> usage.releaseMessage(userId, day));
       log.warn("Tutor call failed: {}", e.getMessage());
@@ -156,36 +192,43 @@ public class TutorService {
           e.retryable() ? HttpStatus.SERVICE_UNAVAILABLE : HttpStatus.BAD_GATEWAY,
           "TUTOR_FAILED",
           "The AI teacher could not answer. Please try again.");
+    } catch (RuntimeException e) {
+      // e.g. the client disconnected mid-stream: give the reserved message back.
+      tx.executeWithoutResult(s -> usage.releaseMessage(userId, day));
+      throw e;
     }
     int latency = (int) ((System.nanoTime() - started) / 1_000_000);
 
     String reply = result.text();
     if (result.finish() == Finish.REFUSED || reply.isBlank()) {
-      reply = "سامحني، ما نجمش نجاوب على السؤال هذا. خلّينا نرجعو للألماني: شنوّة تحب تفهم في الدرس؟";
+      reply = REFUSAL_REPLY;
     }
     String finalReply = reply;
 
-    // 3. Persist both turns and the usage in one transaction.
-    Exchange exchange =
-        tx.execute(s -> {
-          Instant now = Instant.now(clock);
-          TutorMessage student = messages.save(new TutorMessage(conversationId, "STUDENT", content, now));
-          TutorMessage tutor = new TutorMessage(conversationId, "TUTOR", truncate(finalReply, 20000), now.plusMillis(1));
-          tutor.provider = result.provider();
-          tutor.model = truncate(result.model(), 64);
-          tutor.inputTokens = (int) Math.min(Integer.MAX_VALUE, result.inputTokens() + result.cacheReadTokens() + result.cacheWriteTokens());
-          tutor.outputTokens = (int) Math.min(Integer.MAX_VALUE, result.outputTokens());
-          tutor.latencyMs = latency;
-          messages.save(tutor);
-          usage.addTokens(userId, day, result.inputTokens() + result.cacheReadTokens() + result.cacheWriteTokens(), result.outputTokens());
-          TutorConversation c = conversations.findById(conversationId).orElseThrow();
-          c.updatedAt = now;
-          if ("Nouvelle conversation".equals(c.title)) c.title = truncate(content, 60);
-          return new Exchange(view(student), view(tutor), result.finish() == Finish.TRUNCATED,
-              Math.max(0, cfg.dailyMessageLimit() - used));
-        });
-    return exchange;
+    // 3. Persist both turns and the usage in one transaction, then let the teacher update its notes.
+    Exchange saved = tx.execute(s -> {
+      Instant now = Instant.now(clock);
+      TutorMessage student = messages.save(new TutorMessage(conversationId, "STUDENT", content, now));
+      TutorMessage tutor = new TutorMessage(conversationId, "TUTOR", truncate(finalReply, 20000), now.plusMillis(1));
+      tutor.provider = result.provider();
+      tutor.model = truncate(result.model(), 64);
+      tutor.inputTokens = (int) Math.min(Integer.MAX_VALUE, result.inputTokens() + result.cacheReadTokens() + result.cacheWriteTokens());
+      tutor.outputTokens = (int) Math.min(Integer.MAX_VALUE, result.outputTokens());
+      tutor.latencyMs = latency;
+      messages.save(tutor);
+      usage.addTokens(userId, day, result.inputTokens() + result.cacheReadTokens() + result.cacheWriteTokens(), result.outputTokens());
+      TutorConversation c = conversations.findById(conversationId).orElseThrow();
+      c.updatedAt = now;
+      if ("Nouvelle conversation".equals(c.title)) c.title = truncate(content, 60);
+      return new Exchange(view(student), view(tutor), result.finish() == Finish.TRUNCATED,
+          Math.max(0, cfg.dailyMessageLimit() - p.used()));
+    });
+    memory.refreshSoon(userId, false);
+    return saved;
   }
+
+  static final String REFUSAL_REPLY =
+      "سامحني، ما نجمش نجاوب على السؤال هذا. خلّينا نرجعو للألماني: شنوّة تحب تفهم في الدرس؟";
 
   // ------------------------------------------------------------------ helpers ----------
 

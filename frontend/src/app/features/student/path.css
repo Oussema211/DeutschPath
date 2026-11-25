@@ -1,63 +1,464 @@
+/* ==========================================================================
+   DEUTSCHPATH QUEST TRAIL (Interactive Adventure Roadmap - Not Just Cards!)
+   ========================================================================== */
+
+/* ---------- Hero & Overall Telemetry ---------- */
+.path-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 28px;
+  border-radius: 24px;
+  background:
+    radial-gradient(120% 120% at 0% 0%, rgba(99, 102, 241, 0.12), transparent 60%),
+    radial-gradient(100% 100% at 100% 100%, rgba(245, 158, 11, 0.08), transparent 60%),
+    var(--surface);
+  border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.06);
+  margin-bottom: 32px;
+}
+.path-hero__content {
+  flex: 1 1 20rem;
+  display: grid;
+  gap: 8px;
+}
+.path-hero__badges {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.path-badge-quest {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.18), rgba(139, 92, 246, 0.12));
+  border: 1px solid rgba(99, 102, 241, 0.35);
+  color: var(--primary);
+  font-size: 0.6875rem;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.path-pulse-gem {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary);
+  box-shadow: 0 0 8px var(--primary);
+  animation: dp-hud-pulse 2s infinite ease-in-out;
+}
+.path-hero__title {
+  margin: 0;
+  font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+  font-weight: 850;
+  letter-spacing: -0.02em;
+}
+.path-hero__lede {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+.path-hero__right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.path-meter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.path-meter__dial {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--surface), var(--surface-2));
+  border: 2px solid rgba(99, 102, 241, 0.35);
+  box-shadow:
+    inset 0 2px 6px rgba(0, 0, 0, 0.06),
+    0 8px 20px -6px rgba(99, 102, 241, 0.25);
+}
+.path-meter__num {
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: var(--primary);
+  line-height: 1;
+}
+.path-meter__sub {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.path-hero__cta {
+  box-shadow:
+    0 6px 0 #b45309,
+    0 12px 24px -4px rgba(245, 158, 11, 0.45) !important;
+  transition: transform var(--dur-fast) var(--ease-spring), box-shadow var(--dur-fast) var(--ease-out) !important;
+}
+.path-hero__cta:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 8px 0 #b45309,
+    0 16px 28px -4px rgba(245, 158, 11, 0.55) !important;
+}
+.path-hero__cta:active {
+  transform: translateY(4px) !important;
+  box-shadow: 0 2px 0 #b45309 !important;
+}
+
+/* ---------- CEFR Region Banner (Level Chapter) ---------- */
 .path-level {
   display: grid;
-  gap: 16px;
-  margin-top: 16px;
+  gap: 22px;
+  margin-top: 36px;
+  animation: dp-fade-up var(--dur-slow) var(--ease-luxury) both;
 }
 .path-level__head {
   display: flex;
   align-items: center;
   gap: 16px;
+  padding: 14px 20px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), transparent), var(--surface);
+  border: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
+  box-shadow: var(--shadow-1);
+}
+.path-level__badge-box {
+  display: grid;
+  place-items: center;
+  filter: drop-shadow(0 4px 10px rgba(99, 102, 241, 0.25));
+}
+.path-level__info {
+  display: grid;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+.path-level__title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.path-level__desc {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.path-level__stats {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
 }
 .path-level__count {
-  margin-inline-start: auto;
-  font-weight: 700;
+  font-weight: 850;
+  font-size: 0.9375rem;
+  color: var(--ink);
+  letter-spacing: 0.02em;
 }
-.path-modules {
+.path-level__count-label {
+  font-size: 0.6875rem;
+  font-weight: 650;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+/* ---------- Winding Quest Trail Spine ---------- */
+.path-trail {
   position: relative;
   display: grid;
-  gap: 12px;
+  gap: 14px;
   margin: 0;
-  padding: 0 0 0 0;
+  padding: 0;
   list-style: none;
 }
-.path-modules::before {
+.path-trail::before {
   content: '';
   position: absolute;
-  inset-block: 24px;
-  inset-inline-start: 39px;
-  width: 2px;
-  background: repeating-linear-gradient(to bottom, var(--line-strong) 0 6px, transparent 6px 12px);
+  inset-block: 36px;
+  inset-inline-start: 36px;
+  width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #6366f1 0%, #8b5cf6 45%, #10b981 90%, #f59e0b 100%);
+  opacity: 0.55;
   z-index: 0;
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.4);
 }
-.path-module {
+[dir='rtl'] .path-trail::before {
+  inset-inline-start: auto;
+  inset-inline-end: 36px;
+}
+
+.path-step {
   position: relative;
   z-index: 1;
+}
+
+/* ---------- Quest Node (Sculpted Capsule - Not a Card!) ---------- */
+.path-node {
+  position: relative;
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 18px 20px;
+  gap: 18px;
+  padding: 16px 20px;
+  border-radius: 20px;
   color: inherit;
   text-decoration: none;
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+  box-shadow:
+    0 4px 0 color-mix(in srgb, var(--line-strong) 40%, transparent),
+    0 10px 24px -6px rgba(0, 0, 0, 0.07);
+  transition:
+    transform var(--dur-base) var(--ease-luxury),
+    box-shadow var(--dur-base) var(--ease-luxury),
+    border-color var(--dur-base) var(--ease-luxury),
+    background-color var(--dur-fast) var(--ease-out);
 }
-.path-module--locked {
-  opacity: 0.65;
+a.path-node:hover {
+  transform: translateY(-3px) translateX(3px);
+  box-shadow:
+    0 7px 0 color-mix(in srgb, var(--line-strong) 60%, transparent),
+    0 16px 32px -8px rgba(0, 0, 0, 0.12);
+  border-color: color-mix(in srgb, var(--primary) 40%, var(--line));
+}
+[dir='rtl'] a.path-node:hover {
+  transform: translateY(-3px) translateX(-3px);
+}
+a.path-node:active {
+  transform: translateY(2px);
+  box-shadow:
+    0 2px 0 color-mix(in srgb, var(--line-strong) 40%, transparent),
+    0 6px 14px -4px rgba(0, 0, 0, 0.1);
+}
+
+/* Pedestal for the state icon */
+.path-node__pedestal {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--surface), var(--surface-2));
+  border: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
+  box-shadow:
+    inset 0 1px 3px rgba(255, 255, 255, 0.4),
+    0 4px 10px rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+}
+
+/* Active State: The Player's Current Quest Objective */
+.path-node--active {
+  border-color: rgba(99, 102, 241, 0.5);
+  background:
+    radial-gradient(100% 120% at 0% 0%, rgba(99, 102, 241, 0.08), transparent 70%),
+    var(--surface);
+  box-shadow:
+    0 5px 0 #4f46e5,
+    0 14px 34px -8px rgba(99, 102, 241, 0.35);
+}
+.path-node--active .path-node__pedestal {
+  border-color: #6366f1;
+  box-shadow:
+    0 0 0 4px rgba(99, 102, 241, 0.2),
+    0 4px 12px rgba(99, 102, 241, 0.3);
+}
+.path-node__beacon-ring {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 2px solid #6366f1;
+  opacity: 0.6;
+  animation: dp-beacon-pulse 2s infinite ease-out;
+}
+@keyframes dp-beacon-pulse {
+  0% { transform: scale(0.9); opacity: 0.8; }
+  100% { transform: scale(1.35); opacity: 0; }
+}
+
+/* Completed State: Mastered Medal */
+.path-node--completed {
+  border-color: rgba(16, 185, 129, 0.35);
+  box-shadow:
+    0 4px 0 #059669,
+    0 10px 24px -8px rgba(16, 185, 129, 0.25);
+}
+.path-node--completed .path-node__pedestal {
+  border-color: rgba(16, 185, 129, 0.4);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+/* Locked State: Uncharted Territory */
+.path-node--locked {
+  opacity: 0.62;
   cursor: not-allowed;
+  background: color-mix(in srgb, var(--surface) 60%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-style: dashed;
+  box-shadow: none;
 }
-.path-module__body {
+.path-node--locked .path-node__pedestal {
+  opacity: 0.7;
+  border-style: dashed;
+  box-shadow: none;
+}
+
+/* Node Contents */
+.path-node__body {
   display: grid;
   gap: 6px;
   flex: 1;
   min-width: 0;
 }
-.path-module__meta {
+.path-node__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.path-node__title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.path-node__desc {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.path-node__hint {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.path-node__meta {
   display: flex;
   flex-wrap: wrap;
   gap: 4px 16px;
-  font-size: var(--text-small);
+  font-size: 0.8125rem;
   color: var(--muted);
+  margin-top: 2px;
 }
-.path-module__meta span {
+.path-node__meta-item {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  font-weight: 600;
+}
+.path-node__progress {
+  margin-top: 4px;
+}
+
+/* Status Pills */
+.path-node__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.6875rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.path-node__pill--active {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(139, 92, 246, 0.15));
+  border: 1px solid rgba(99, 102, 241, 0.45);
+  color: var(--primary);
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.25);
+}
+.path-node__pill--completed {
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  color: #059669;
+}
+:host-context([data-theme='dark']) .path-node__pill--completed {
+  color: #34d399;
+}
+.path-node__pill--locked {
+  background: rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--line);
+  color: var(--muted);
+}
+.path-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 6px #10b981;
+  animation: dp-hud-pulse 1.8s infinite ease-in-out;
+}
+
+/* Trailing Action Icon */
+.path-node__action {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.path-node__btn {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  color: var(--muted);
+  transition: all var(--dur-fast) var(--ease-spring);
+}
+.path-node:hover .path-node__btn {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+  transform: translateX(4px) scale(1.08);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+}
+[dir='rtl'] .path-node:hover .path-node__btn {
+  transform: translateX(-4px) scale(1.08);
+}
+.path-node--active .path-node__btn {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* ---------- Responsive Adjustments ---------- */
+@media (max-width: 48rem) {
+  .path-hero {
+    padding: 20px 18px;
+    gap: 18px;
+  }
+  .path-hero__right {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .path-trail::before {
+    inset-inline-start: 32px;
+  }
+  [dir='rtl'] .path-trail::before {
+    inset-inline-end: 32px;
+  }
+  .path-node {
+    padding: 14px 16px;
+    gap: 14px;
+  }
+  .path-node__pedestal {
+    width: 44px;
+    height: 44px;
+  }
 }

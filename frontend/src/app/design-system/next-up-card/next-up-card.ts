@@ -6,16 +6,20 @@ import { Button } from '../button/button';
 import { Icon } from '../icon/icon';
 import { ProgressBar } from '../progress/progress';
 
-/**
- * The single most important element of the student app: the next recommended activity.
- * Exactly one per screen. Data comes from the server's Next-Best-Activity engine.
- */
 @Component({
   selector: 'dp-next-up-card',
   imports: [RouterLink, LevelBadge, Button, Icon, ProgressBar],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <article class="nu" [attr.aria-labelledby]="'nu-title'">
+      <img
+        class="nu__photo"
+        src="images/berlin-night-sm.webp"
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+        decoding="async"
+      />
       <div class="nu__pattern" aria-hidden="true"></div>
       <div class="nu__body">
         <div class="nu__meta">
@@ -66,45 +70,72 @@ import { ProgressBar } from '../progress/progress';
       position: relative;
       overflow: hidden;
       border-radius: var(--radius-xl);
-      background: #14205a;
+      background: radial-gradient(ellipse at 20% 110%, #1a3080 0%, #0d1848 55%, #080d2e 100%);
       color: #f4f1ea;
-      box-shadow: var(--shadow-3);
+      box-shadow: var(--shadow-3), var(--shadow-glow);
       isolation: isolate;
+      transition: transform var(--dur-base) var(--ease-luxury), box-shadow var(--dur-base) var(--ease-luxury);
+    }
+    .nu:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-3), 0 0 60px -12px color-mix(in srgb, var(--primary) 36%, transparent);
     }
     :host-context([data-theme='dark']) .nu {
-      background: #1a2766;
+      background: radial-gradient(ellipse at 20% 110%, #1e2e70 0%, #121b4a 55%, #0a0f28 100%);
     }
-    /* Quiet zellige-inspired geometry instead of a loud gradient */
+    /* Photographic depth: Berlin skyline fading into the card. */
+    .nu__photo {
+      position: absolute;
+      inset-block: 0;
+      inset-inline-end: 0;
+      z-index: -2;
+      width: 64%;
+      height: 100%;
+      max-width: none;
+      object-fit: cover;
+      opacity: 0.5;
+      mask-image: linear-gradient(to left, #000 25%, transparent 95%);
+      -webkit-mask-image: linear-gradient(to left, #000 25%, transparent 95%);
+      transition: transform 1.6s var(--ease-luxury), opacity var(--dur-slow) var(--ease-out);
+    }
+    :host-context([dir='rtl']) .nu__photo {
+      mask-image: linear-gradient(to right, #000 25%, transparent 95%);
+      -webkit-mask-image: linear-gradient(to right, #000 25%, transparent 95%);
+    }
+    .nu:hover .nu__photo {
+      transform: scale(1.06);
+      opacity: 0.62;
+    }
+    @media (max-width: 47.99rem) {
+      .nu__photo {
+        width: 100%;
+        opacity: 0.28;
+      }
+    }
+    /* Rich layered geometric pattern + gold radial glow */
     .nu__pattern {
       position: absolute;
       inset: 0;
       z-index: -1;
       background:
-        radial-gradient(circle at 100% 0%, rgb(242 169 59 / 0.28), transparent 42%),
+        radial-gradient(circle at 90% -10%, rgb(242 169 59 / 0.35), transparent 44%),
+        radial-gradient(circle at 10% 100%, rgb(102 56 192 / 0.2), transparent 42%),
         repeating-conic-gradient(
             from 45deg at 50% 50%,
-            rgb(255 255 255 / 0.035) 0 25%,
+            rgb(255 255 255 / 0.028) 0 25%,
             transparent 0 50%
           )
-          0 0 / 28px 28px;
-      mask-image: linear-gradient(to left, #000 10%, transparent 75%);
+          0 0 / 24px 24px;
+      mask-image: linear-gradient(to left, #000 15%, transparent 80%);
     }
     :host-context([dir='rtl']) .nu__pattern {
-      mask-image: linear-gradient(to right, #000 10%, transparent 75%);
-      background:
-        radial-gradient(circle at 0% 0%, rgb(242 169 59 / 0.28), transparent 42%),
-        repeating-conic-gradient(
-            from 45deg at 50% 50%,
-            rgb(255 255 255 / 0.035) 0 25%,
-            transparent 0 50%
-          )
-          0 0 / 28px 28px;
+      mask-image: linear-gradient(to right, #000 15%, transparent 80%);
     }
     .nu__body {
       display: grid;
-      gap: 12px;
+      gap: 14px;
       justify-items: start;
-      padding: clamp(24px, 4vw, 40px);
+      padding: clamp(28px, 4vw, 48px);
     }
     .nu__meta {
       display: flex;
@@ -113,32 +144,33 @@ import { ProgressBar } from '../progress/progress';
     }
     .nu__eyebrow {
       font-size: var(--text-caption);
-      font-weight: 700;
-      letter-spacing: 0.14em;
+      font-weight: 800;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
       color: #ffc163;
     }
     .nu__title {
       margin: 0;
       font-family: var(--font-display);
-      font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.625rem);
+      font-size: clamp(1.875rem, 1.3rem + 2vw, 2.875rem);
       font-weight: 600;
-      line-height: 1.1;
-      letter-spacing: -0.02em;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
       max-width: 22ch;
       text-wrap: balance;
     }
     .nu__objective {
       margin: 0;
-      max-width: 52ch;
-      color: rgb(244 241 234 / 0.82);
+      max-width: 54ch;
+      color: rgb(244 241 234 / 0.78);
+      line-height: 1.6;
     }
     .nu__facts {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 20px;
+      gap: 8px 22px;
       font-size: var(--text-small);
-      color: rgb(244 241 234 / 0.78);
+      color: rgb(244 241 234 / 0.72);
     }
     .nu__facts span {
       display: inline-flex;
@@ -146,11 +178,12 @@ import { ProgressBar } from '../progress/progress';
       gap: 6px;
     }
     .nu__progress {
-      width: min(320px, 100%);
-      --surface-3: rgb(255 255 255 / 0.16);
+      width: min(340px, 100%);
+      --surface-3: rgb(255 255 255 / 0.14);
     }
     .nu__cta {
-      margin-top: 8px;
+      margin-top: 10px;
+      box-shadow: 0 4px 20px -6px color-mix(in srgb, var(--accent) 60%, transparent);
     }
   `,
 })
@@ -160,9 +193,7 @@ export class NextUpCard {
   readonly objective = input<string>('');
   readonly level = input<CefrLevel | null>(null);
   readonly durationMin = input<number | null>(null);
-  /** Why this is recommended — shown to build trust in the recommendation. */
   readonly reason = input<string>('');
-  /** 0–100 when resuming an activity; null when starting fresh. */
   readonly progress = input<number | null>(null);
   readonly actionLabel = input.required<string>();
   readonly route = input.required<string | readonly unknown[]>();

@@ -1,0 +1,1075 @@
+{
+ "cefr": "A1",
+ "modules": [
+  {
+   "slug": "modaux-et-possessifs",
+   "title": {
+    "fr": "Verbes de modalité et possessifs",
+    "en": "Modal verbs and possessives",
+    "ar": "أفعال الإمكانية والملكيّة"
+   },
+   "description": {
+    "fr": "pouvoir, devoir, vouloir, avoir le droit… et mon, ton, son.",
+    "en": "can, must, want, may… and my, your, his.",
+    "ar": "ينجم، لازم، يحب، مسموحلو… ومتاعي، متاعك، متاعو."
+   },
+   "lessons": [
+    {
+     "slug": "koennen-muessen-wollen",
+     "title": {
+      "fr": "können, müssen, wollen",
+      "en": "können, müssen, wollen",
+      "ar": "können، müssen، wollen"
+     },
+     "summary": {
+      "fr": "Pouvoir, devoir, vouloir : conjugaison et infinitif à la fin.",
+      "en": "Can, must, want: conjugation and the infinitive at the end.",
+      "ar": "ينجم، لازم، يحب: التصريف والمصدر في الآخر."
+     },
+     "min": 22,
+     "explain": {
+      "fr": "## Trois verbes très utiles\n\n| | können (pouvoir, savoir faire) | müssen (devoir) | wollen (vouloir) |\n|---|---|---|---|\n| ich | **kann** | **muss** | **will** |\n| du | **kannst** | **musst** | **willst** |\n| er/sie/es | **kann** | **muss** | **will** |\n| wir | können | müssen | wollen |\n| ihr | könnt | müsst | wollt |\n| sie/Sie | können | müssen | wollen |\n\nAttention : **ich** et **er** ont la même forme, **sans -t** : *ich kann, er kann*.\n\n## La phrase : verbe modal en 2, infinitif à la fin\n\n- *Ich **kann** gut **kochen**.*\n- *Du **musst** heute **arbeiten**.*\n- *Wir **wollen** in Deutschland **studieren**.*\n- *Am Montag **muss** ich zum Arzt **gehen**.*\n\nC’est une « parenthèse » : le verbe modal ouvre, l’infinitif ferme.\n\n## Nuances\n\n- **können** : capacité ou possibilité — *Ich kann schwimmen. Kannst du mir helfen?*\n- **müssen** : obligation — *Ich muss Deutsch lernen.*\n- **nicht müssen** = ne pas être obligé : *Du musst nicht kommen.* (tu n’es pas obligé)\n- **wollen** : volonté forte — *Ich will eine Ausbildung machen.* Pour demander poliment, on préfère **möchten**.",
+      "en": "## Three very useful verbs\n\n| | können (can, be able) | müssen (must, have to) | wollen (want) |\n|---|---|---|---|\n| ich | **kann** | **muss** | **will** |\n| du | **kannst** | **musst** | **willst** |\n| er/sie/es | **kann** | **muss** | **will** |\n| wir | können | müssen | wollen |\n| ihr | könnt | müsst | wollt |\n| sie/Sie | können | müssen | wollen |\n\nNote: **ich** and **er** have the same form, **without -t**: *ich kann, er kann*.\n\n## The sentence: modal in 2nd position, infinitive at the end\n\n- *Ich **kann** gut **kochen**.*\n- *Du **musst** heute **arbeiten**.*\n- *Wir **wollen** in Deutschland **studieren**.*\n- *Am Montag **muss** ich zum Arzt **gehen**.*\n\nIt’s a \"bracket\": the modal opens it, the infinitive closes it.\n\n## Nuances\n\n- **können**: ability or possibility — *Ich kann schwimmen. Kannst du mir helfen?*\n- **müssen**: obligation — *Ich muss Deutsch lernen.*\n- **nicht müssen** = don’t have to: *Du musst nicht kommen.*\n- **wollen**: strong will — *Ich will eine Ausbildung machen.* For polite requests use **möchten** instead.",
+      "ar": "## ثلاثة أفعال مفيدة برشا\n\n| | können (ينجم، يعرف يعمل) | müssen (لازمو) | wollen (يحب، يريد) |\n|---|---|---|---|\n| ich | **kann** | **muss** | **will** |\n| du | **kannst** | **musst** | **willst** |\n| er/sie/es | **kann** | **muss** | **will** |\n| wir | können | müssen | wollen |\n| ihr | könnt | müsst | wollt |\n| sie/Sie | können | müssen | wollen |\n\nردّ بالك: **ich** و **er** نفس الصيغة **بلا -t**: *ich kann، er kann*.\n\n## الجملة: الفعل المساعد في البلاصة 2، المصدر في الآخر\n\n- *Ich **kann** gut **kochen**.*\n- *Du **musst** heute **arbeiten**.*\n- *Wir **wollen** in Deutschland **studieren**.*\n- *Am Montag **muss** ich zum Arzt **gehen**.*\n\nكيف « قوسين »: الفعل المساعد يحلّ، والمصدر يسكّر.\n\n## الفرق\n\n- **können**: القدرة ولا الإمكانية — *Ich kann schwimmen. Kannst du mir helfen?*\n- **müssen**: الواجب — *Ich muss Deutsch lernen.*\n- **nicht müssen** = موش لازم: *Du musst nicht kommen.* (موش مجبور)\n- **wollen**: إرادة قويّة — *Ich will eine Ausbildung machen.* باش تطلب بالذوق، خيرلك **möchten**."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Conjuguer können, müssen, wollen",
+        "en": "Conjugate können, müssen, wollen",
+        "ar": "تصرّف können، müssen، wollen"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Placer l’infinitif à la fin de la phrase",
+        "en": "Put the infinitive at the end of the sentence",
+        "ar": "تحطّ المصدر في آخر الجملة"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "RrfgbBp6ScI",
+       "by": "Learn German with Anja",
+       "title": {
+        "fr": "Introduction aux verbes de modalité (vidéo en anglais)",
+        "en": "Introduction to German modal verbs",
+        "ar": "مقدّمة للأفعال المساعدة (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich kann ein bisschen Deutsch sprechen.",
+       "fr": "Je sais parler un peu allemand.",
+       "en": "I can speak a little German.",
+       "ar": "نعرف نحكي شويّة ألماني."
+      },
+      {
+       "de": "Kannst du mir bitte helfen?",
+       "fr": "Tu peux m’aider, s’il te plaît ?",
+       "en": "Can you help me, please?",
+       "ar": "تنجم تعاوني من فضلك؟"
+      },
+      {
+       "de": "Ich muss morgen früh aufstehen.",
+       "fr": "Je dois me lever tôt demain.",
+       "en": "I have to get up early tomorrow.",
+       "ar": "لازمني نقوم بكري غدوة."
+      },
+      {
+       "de": "Sie will Krankenschwester werden.",
+       "fr": "Elle veut devenir infirmière.",
+       "en": "She wants to become a nurse.",
+       "ar": "تحب تولّي فرملية."
+      },
+      {
+       "de": "Du musst nicht warten.",
+       "fr": "Tu n’es pas obligé d’attendre.",
+       "en": "You don’t have to wait.",
+       "ar": "موش لازم تستنّى."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "können",
+       "pos": "VERB",
+       "fr": "pouvoir, savoir (faire)",
+       "en": "can, to be able to",
+       "ar": "نجم، عرف يعمل"
+      },
+      {
+       "de": "müssen",
+       "pos": "VERB",
+       "fr": "devoir",
+       "en": "must, to have to",
+       "ar": "لازم"
+      },
+      {
+       "de": "wollen",
+       "pos": "VERB",
+       "fr": "vouloir",
+       "en": "to want",
+       "ar": "حبّ، أراد"
+      },
+      {
+       "de": "helfen",
+       "pos": "VERB",
+       "fr": "aider",
+       "en": "to help",
+       "ar": "عاون"
+      },
+      {
+       "de": "warten",
+       "pos": "VERB",
+       "fr": "attendre",
+       "en": "to wait",
+       "ar": "استنّى"
+      },
+      {
+       "de": "früh",
+       "pos": "ADJECTIVE",
+       "fr": "tôt",
+       "en": "early",
+       "ar": "بكري"
+      },
+      {
+       "de": "studieren",
+       "pos": "VERB",
+       "fr": "faire des études",
+       "en": "to study (at university)",
+       "ar": "قرا في الجامعة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich ___ gut kochen. (können)",
+        "en": "Complete: Ich ___ gut kochen. (können)",
+        "ar": "كمّل: Ich ___ gut kochen. (können)"
+       },
+       "ans": [
+        [
+         "kann"
+        ]
+       ],
+       "why": {
+        "fr": "ich kann (sans -t).",
+        "en": "ich kann (no -t).",
+        "ar": "ich kann (بلا -t)."
+       },
+       "tag": "modal_conjugation"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Er ___ heute arbeiten. (müssen)",
+        "en": "Complete: Er ___ heute arbeiten. (müssen)",
+        "ar": "كمّل: Er ___ heute arbeiten. (müssen)"
+       },
+       "opts": [
+        "muss",
+        "musst",
+        "müsst"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "er muss.",
+        "en": "er muss.",
+        "ar": "er muss."
+       },
+       "tag": "modal_conjugation"
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets dans l’ordre : « Nous voulons étudier en Allemagne. »",
+        "en": "Put in order: \"We want to study in Germany.\"",
+        "ar": "رتّب: « نحبّو نقراو في ألمانيا. »"
+       },
+       "words": [
+        "Wir",
+        "wollen",
+        "in",
+        "Deutschland",
+        "studieren."
+       ],
+       "why": {
+        "fr": "Modal en 2, infinitif à la fin.",
+        "en": "Modal 2nd, infinitive last.",
+        "ar": "المساعد في 2، المصدر في الآخر."
+       },
+       "tag": "modal_word_order"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Quelle phrase est correcte ?",
+        "en": "Which sentence is correct?",
+        "ar": "أنا جملة صحيحة؟"
+       },
+       "opts": [
+        "Kannst du mir helfen?",
+        "Kannst du helfen mir?",
+        "Du kannst helfen mir?"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "L’infinitif helfen va à la fin.",
+        "en": "The infinitive helfen goes last.",
+        "ar": "المصدر helfen في الآخر."
+       },
+       "tag": "modal_word_order"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "« Du musst nicht kommen » veut dire…",
+        "en": "\"Du musst nicht kommen\" means…",
+        "ar": "« Du musst nicht kommen » معناها…"
+       },
+       "opts": [
+        {
+         "fr": "tu n’es pas obligé de venir",
+         "en": "you don’t have to come",
+         "ar": "موش لازم تجي"
+        },
+        {
+         "fr": "tu ne dois surtout pas venir",
+         "en": "you must not come",
+         "ar": "ممنوع تجي"
+        },
+        {
+         "fr": "tu ne peux pas venir",
+         "en": "you can’t come",
+         "ar": "ما تنجمش تجي"
+        }
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "nicht müssen = pas obligé.",
+        "en": "nicht müssen = not have to.",
+        "ar": "nicht müssen = موش مجبور."
+       }
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Du ___ Deutsch lernen. (müssen)",
+         "en": "Complete: Du ___ Deutsch lernen. (müssen)",
+         "ar": "كمّل: Du ___ Deutsch lernen. (müssen)"
+        },
+        "ans": [
+         [
+          "musst"
+         ]
+        ],
+        "why": {
+         "fr": "du musst.",
+         "en": "du musst.",
+         "ar": "du musst."
+        },
+        "tag": "modal_conjugation"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Sie ___ Ärztin werden. (wollen, elle)",
+         "en": "Complete: Sie ___ Ärztin werden. (wollen, she)",
+         "ar": "كمّل: Sie ___ Ärztin werden. (wollen، هي)"
+        },
+        "opts": [
+         "will",
+         "willst",
+         "wollt"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "sie will.",
+         "en": "sie will.",
+         "ar": "sie will."
+        },
+        "tag": "modal_conjugation"
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Remets dans l’ordre : « Lundi, je dois aller chez le médecin. »",
+         "en": "Put in order: \"On Monday I have to go to the doctor.\"",
+         "ar": "رتّب: « الاثنين لازمني نمشي للطبيب. »"
+        },
+        "words": [
+         "Am Montag",
+         "muss",
+         "ich",
+         "zum Arzt",
+         "gehen."
+        ],
+        "why": {
+         "fr": "Am Montag muss ich zum Arzt gehen.",
+         "en": "Am Montag muss ich zum Arzt gehen.",
+         "ar": "Am Montag muss ich zum Arzt gehen."
+        },
+        "tag": "modal_word_order"
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : « Je peux parler allemand. »",
+         "en": "Translate: \"I can speak German.\"",
+         "ar": "ترجم: « نعرف نحكي ألماني. »"
+        },
+        "ans": [
+         "Ich kann Deutsch sprechen.",
+         "Ich kann Deutsch sprechen"
+        ],
+        "why": {
+         "fr": "Ich kann Deutsch sprechen.",
+         "en": "Ich kann Deutsch sprechen.",
+         "ar": "Ich kann Deutsch sprechen."
+        },
+        "tag": "modal_word_order"
+       }
+      ]
+     }
+    },
+    {
+     "slug": "moechten-duerfen-sollen",
+     "title": {
+      "fr": "möchten, dürfen, sollen",
+      "en": "möchten, dürfen, sollen",
+      "ar": "möchten، dürfen، sollen"
+     },
+     "summary": {
+      "fr": "Demander poliment, permission et interdiction, conseils.",
+      "en": "Polite requests, permission and prohibition, advice.",
+      "ar": "تطلب بالذوق، السماح والمنع، النصيحة."
+     },
+     "min": 20,
+     "explain": {
+      "fr": "## möchten : vouloir poliment\n\nich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten\n\n*Ich **möchte** einen Termin **machen**.* — plus poli que *ich will*.\n\n## dürfen : avoir le droit\n\nich darf, du darfst, er darf, wir dürfen, ihr dürft, sie dürfen\n\n- *Darf ich hier **parken**?* — puis-je stationner ici ?\n- *Hier **darf** man nicht **rauchen**.* — il est interdit de fumer ici\n\n⚠️ **nicht dürfen** = interdiction (≠ *nicht müssen* = pas obligé).\n\n## sollen : on attend de moi\n\nich soll, du sollst, er soll, wir sollen, ihr sollt, sie sollen\n\n- *Der Arzt sagt, ich **soll** mehr Wasser **trinken**.* — conseil / consigne d’une autre personne\n- *Was **soll** ich **machen**?* — que dois-je faire ?\n\n## man = « on »\n\n**man** + verbe à la 3e personne : *Hier **darf man** nicht laut sprechen.* C’est très fréquent sur les panneaux et dans les règlements.",
+      "en": "## möchten: polite wanting\n\nich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten\n\n*Ich **möchte** einen Termin **machen**.* — more polite than *ich will*.\n\n## dürfen: may, be allowed\n\nich darf, du darfst, er darf, wir dürfen, ihr dürft, sie dürfen\n\n- *Darf ich hier **parken**?* — may I park here?\n- *Hier **darf** man nicht **rauchen**.* — smoking is not allowed here\n\n⚠️ **nicht dürfen** = prohibition (≠ *nicht müssen* = not have to).\n\n## sollen: someone expects it\n\nich soll, du sollst, er soll, wir sollen, ihr sollt, sie sollen\n\n- *Der Arzt sagt, ich **soll** mehr Wasser **trinken**.* — advice / instruction from someone else\n- *Was **soll** ich **machen**?* — what should I do?\n\n## man = \"one / you\"\n\n**man** + 3rd-person verb: *Hier **darf man** nicht laut sprechen.* Very common on signs and in rules.",
+      "ar": "## möchten: تحب بالذوق\n\nich möchte، du möchtest، er möchte، wir möchten، ihr möchtet، sie möchten\n\n*Ich **möchte** einen Termin **machen**.* — أذوق من *ich will*.\n\n## dürfen: مسموحلو\n\nich darf، du darfst، er darf، wir dürfen، ihr dürft، sie dürfen\n\n- *Darf ich hier **parken**?* — نجّم نحطّ الكرهبة هوني؟\n- *Hier **darf** man nicht **rauchen**.* — ممنوع التدخين هوني\n\n⚠️ **nicht dürfen** = ممنوع (≠ *nicht müssen* = موش لازم).\n\n## sollen: واحد آخر يستنّى منّي\n\nich soll، du sollst، er soll، wir sollen، ihr sollt، sie sollen\n\n- *Der Arzt sagt, ich **soll** mehr Wasser **trinken**.* — نصيحة / تعليمة من واحد آخر\n- *Was **soll** ich **machen**?* — شنوّة لازمني نعمل؟\n\n## man = « الواحد »\n\n**man** + فعل مع الغائب: *Hier **darf man** nicht laut sprechen.* برشا تلقاها في اللافتات والقوانين."
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Demander poliment avec möchten et dürfen",
+        "en": "Ask politely with möchten and dürfen",
+        "ar": "تطلب بالذوق بـ möchten و dürfen"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Distinguer nicht dürfen et nicht müssen",
+        "en": "Distinguish nicht dürfen and nicht müssen",
+        "ar": "تفرّق بين nicht dürfen و nicht müssen"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "aS5ZdypKsZE",
+       "by": "Learn German",
+       "title": {
+        "fr": "möchten (vidéo en anglais)",
+        "en": "möchten",
+        "ar": "möchten (فيديو بالإنقليزي)"
+       }
+      },
+      {
+       "yt": "YqDCHriUgdA",
+       "by": "Learn German",
+       "title": {
+        "fr": "dürfen (vidéo en anglais)",
+        "en": "dürfen",
+        "ar": "dürfen (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich möchte bitte zahlen.",
+       "fr": "Je voudrais payer, s’il vous plaît.",
+       "en": "I would like to pay, please.",
+       "ar": "نحب نخلص من فضلك."
+      },
+      {
+       "de": "Darf ich das Fenster öffnen?",
+       "fr": "Puis-je ouvrir la fenêtre ?",
+       "en": "May I open the window?",
+       "ar": "نجّم نحلّ الشبّاك؟"
+      },
+      {
+       "de": "Im Krankenhaus darf man nicht rauchen.",
+       "fr": "À l’hôpital, il est interdit de fumer.",
+       "en": "Smoking is not allowed in the hospital.",
+       "ar": "في السبيطار ممنوع التدخين."
+      },
+      {
+       "de": "Die Ärztin sagt, ich soll im Bett bleiben.",
+       "fr": "La médecin dit que je dois rester au lit.",
+       "en": "The doctor says I should stay in bed.",
+       "ar": "الطبيبة قالت لازمني نقعد في الفرش."
+      },
+      {
+       "de": "Was soll ich mitbringen?",
+       "fr": "Que dois-je apporter ?",
+       "en": "What should I bring?",
+       "ar": "شنوّة لازمني نجيب معايا؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "möchten",
+       "pos": "VERB",
+       "fr": "voudrais",
+       "en": "would like",
+       "ar": "نحب (بالذوق)"
+      },
+      {
+       "de": "dürfen",
+       "pos": "VERB",
+       "fr": "avoir le droit",
+       "en": "may, to be allowed",
+       "ar": "مسموحلو"
+      },
+      {
+       "de": "sollen",
+       "pos": "VERB",
+       "fr": "devoir (consigne, conseil)",
+       "en": "should, to be supposed to",
+       "ar": "لازمو (نصيحة)"
+      },
+      {
+       "de": "rauchen",
+       "pos": "VERB",
+       "fr": "fumer",
+       "en": "to smoke",
+       "ar": "تكيّف / دخّن"
+      },
+      {
+       "de": "parken",
+       "pos": "VERB",
+       "fr": "se garer",
+       "en": "to park",
+       "ar": "حطّ الكرهبة"
+      },
+      {
+       "de": "Fenster",
+       "art": "das",
+       "pl": "Fenster",
+       "pos": "NOUN",
+       "fr": "fenêtre",
+       "en": "window",
+       "ar": "شبّاك"
+      },
+      {
+       "de": "man",
+       "pos": "PRONOUN",
+       "fr": "on",
+       "en": "one, you (general)",
+       "ar": "الواحد"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Tu demandes la permission de t’asseoir :",
+        "en": "You ask permission to sit down:",
+        "ar": "تطلب تسمحلك تقعد:"
+       },
+       "opts": [
+        "Darf ich mich setzen?",
+        "Muss ich mich setzen?",
+        "Will ich mich setzen?"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Permission : dürfen.",
+        "en": "Permission: dürfen.",
+        "ar": "السماح: dürfen."
+       },
+       "tag": "modal_meaning"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Panneau : « Hier darf man nicht parken. » Cela veut dire…",
+        "en": "Sign: \"Hier darf man nicht parken.\" It means…",
+        "ar": "لافتة: « Hier darf man nicht parken. » معناها…"
+       },
+       "opts": [
+        {
+         "fr": "il est interdit de se garer ici",
+         "en": "parking is not allowed here",
+         "ar": "ممنوع تحطّ الكرهبة هوني"
+        },
+        {
+         "fr": "on n’est pas obligé de se garer ici",
+         "en": "you don’t have to park here",
+         "ar": "موش لازم تحطّ الكرهبة هوني"
+        },
+        {
+         "fr": "on peut se garer ici",
+         "en": "you can park here",
+         "ar": "تنجم تحطّ الكرهبة هوني"
+        }
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "nicht dürfen = interdiction.",
+        "en": "nicht dürfen = prohibition.",
+        "ar": "nicht dürfen = منع."
+       },
+       "tag": "modal_meaning"
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : ___ ich hier rauchen? (dürfen)",
+        "en": "Complete: ___ ich hier rauchen? (dürfen)",
+        "ar": "كمّل: ___ ich hier rauchen? (dürfen)"
+       },
+       "ans": [
+        [
+         "Darf",
+         "darf"
+        ]
+       ],
+       "why": {
+        "fr": "ich darf → Darf ich…?",
+        "en": "ich darf → Darf ich…?",
+        "ar": "ich darf ← Darf ich…?"
+       },
+       "tag": "modal_conjugation"
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Du ___ mehr schlafen, sagt der Arzt. (sollen)",
+        "en": "Complete: Du ___ mehr schlafen, sagt der Arzt. (sollen)",
+        "ar": "كمّل: Du ___ mehr schlafen, sagt der Arzt. (sollen)"
+       },
+       "ans": [
+        [
+         "sollst"
+        ]
+       ],
+       "why": {
+        "fr": "du sollst.",
+        "en": "du sollst.",
+        "ar": "du sollst."
+       },
+       "tag": "modal_conjugation"
+      },
+      {
+       "t": "tf",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "« Ich möchte » est plus poli que « Ich will ».",
+        "en": "\"Ich möchte\" is more polite than \"Ich will\".",
+        "ar": "« Ich möchte » أذوق من « Ich will »."
+       },
+       "ok": true,
+       "why": {
+        "fr": "Oui, utilise möchten pour demander.",
+        "en": "Yes, use möchten for requests.",
+        "ar": "إيه، استعمل möchten باش تطلب."
+       }
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Im Bus ___ man nicht essen. (interdit)",
+         "en": "Complete: Im Bus ___ man nicht essen. (not allowed)",
+         "ar": "كمّل: Im Bus ___ man nicht essen. (ممنوع)"
+        },
+        "opts": [
+         "darf",
+         "muss",
+         "will"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Interdiction : nicht dürfen.",
+         "en": "Prohibition: nicht dürfen.",
+         "ar": "منع: nicht dürfen."
+        },
+        "tag": "modal_meaning"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wir ___ einen Tisch für vier Personen. (möchten)",
+         "en": "Complete: Wir ___ einen Tisch für vier Personen. (möchten)",
+         "ar": "كمّل: Wir ___ einen Tisch für vier Personen. (möchten)"
+        },
+        "ans": [
+         [
+          "möchten",
+          "moechten"
+         ]
+        ],
+        "why": {
+         "fr": "wir möchten.",
+         "en": "wir möchten.",
+         "ar": "wir möchten."
+        },
+        "tag": "modal_conjugation"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "« Was soll ich machen? » veut dire…",
+         "en": "\"Was soll ich machen?\" means…",
+         "ar": "« Was soll ich machen? » معناها…"
+        },
+        "opts": [
+         {
+          "fr": "Que dois-je faire ?",
+          "en": "What should I do?",
+          "ar": "شنوّة لازمني نعمل؟"
+         },
+         {
+          "fr": "Que veux-je faire ?",
+          "en": "What do I want to do?",
+          "ar": "شنوّة نحب نعمل؟"
+         },
+         {
+          "fr": "Que sais-je faire ?",
+          "en": "What can I do?",
+          "ar": "شنوّة نعرف نعمل؟"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "sollen = ce qu’on attend de moi.",
+         "en": "sollen = what is expected of me.",
+         "ar": "sollen = اللي يستنّاو منّي."
+        }
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : « Puis-je ouvrir la fenêtre ? »",
+         "en": "Translate: \"May I open the window?\"",
+         "ar": "ترجم: « نجّم نحلّ الشبّاك؟ »"
+        },
+        "ans": [
+         "Darf ich das Fenster öffnen?",
+         "Darf ich das Fenster aufmachen?",
+         "Kann ich das Fenster öffnen?"
+        ],
+        "why": {
+         "fr": "Darf ich das Fenster öffnen?",
+         "en": "Darf ich das Fenster öffnen?",
+         "ar": "Darf ich das Fenster öffnen?"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "possessifs",
+     "title": {
+      "fr": "Les possessifs : mein, dein, sein, ihr…",
+      "en": "Possessives: mein, dein, sein, ihr…",
+      "ar": "الملكيّة: mein، dein، sein، ihr…"
+     },
+     "summary": {
+      "fr": "Mon, ton, son, notre, votre, leur — et la terminaison selon le nom.",
+      "en": "My, your, his, her, our, their — and the ending that depends on the noun.",
+      "ar": "متاعي، متاعك، متاعو، متاعها، متاعنا، متاعهم — والنهاية حسب الإسم."
+     },
+     "min": 20,
+     "explain": {
+      "fr": "## Qui possède ?\n\n| Possesseur | Possessif |\n|---|---|\n| ich | **mein** |\n| du | **dein** |\n| er / es | **sein** |\n| sie (elle) | **ihr** |\n| wir | **unser** |\n| ihr (vous) | **euer** |\n| sie (ils) | **ihr** |\n| Sie (poli) | **Ihr** |\n\nPiège pour les francophones : **sein** = son (à lui), **ihr** = son (à elle). *Amira und **ihr** Bruder*, *Sami und **seine** Schwester*.\n\n## La terminaison dépend de l’objet possédé (comme ein)\n\n| | masc. | fém. | neutre | pluriel |\n|---|---|---|---|---|\n| nominatif | mein | mein**e** | mein | mein**e** |\n| accusatif | mein**en** | mein**e** | mein | mein**e** |\n\n- *Das ist **mein** Pass.* (der Pass)\n- *Das ist **meine** Tasche.* (die Tasche)\n- *Ich suche **meinen** Schlüssel.* (accusatif masculin)\n- *Wo sind **unsere** Kinder?*\n\n**euer** perd son e devant une terminaison : *eure Wohnung*.",
+      "en": "## Who owns it?\n\n| Owner | Possessive |\n|---|---|\n| ich | **mein** |\n| du | **dein** |\n| er / es | **sein** |\n| sie (she) | **ihr** |\n| wir | **unser** |\n| ihr (you all) | **euer** |\n| sie (they) | **ihr** |\n| Sie (polite) | **Ihr** |\n\n**sein** = his, **ihr** = her / their. *Amira und **ihr** Bruder*, *Sami und **seine** Schwester*.\n\n## The ending depends on the owned noun (like ein)\n\n| | masc. | fem. | neuter | plural |\n|---|---|---|---|---|\n| nominative | mein | mein**e** | mein | mein**e** |\n| accusative | mein**en** | mein**e** | mein | mein**e** |\n\n- *Das ist **mein** Pass.* (der Pass)\n- *Das ist **meine** Tasche.* (die Tasche)\n- *Ich suche **meinen** Schlüssel.* (masculine accusative)\n- *Wo sind **unsere** Kinder?*\n\n**euer** drops its e before an ending: *eure Wohnung*.",
+      "ar": "## شكون مولاها؟\n\n| المالك | الملكيّة |\n|---|---|\n| ich | **mein** |\n| du | **dein** |\n| er / es | **sein** |\n| sie (هي) | **ihr** |\n| wir | **unser** |\n| ihr (إنتوما) | **euer** |\n| sie (هوما) | **ihr** |\n| Sie (احترام) | **Ihr** |\n\nكيف العربي: **sein** = متاعو، **ihr** = متاعها. *Amira und **ihr** Bruder* (أميرة وخوها)، *Sami und **seine** Schwester* (سامي وأختو).\n\n## النهاية حسب الحاجة المملوكة (كيف ein)\n\n| | مذكّر | مؤنّث | محايد | جمع |\n|---|---|---|---|---|\n| نوميناتيف | mein | mein**e** | mein | mein**e** |\n| أكوزاتيف | mein**en** | mein**e** | mein | mein**e** |\n\n- *Das ist **mein** Pass.* (der Pass)\n- *Das ist **meine** Tasche.* (die Tasche)\n- *Ich suche **meinen** Schlüssel.* (أكوزاتيف مذكّر)\n- *Wo sind **unsere** Kinder?*\n\n**euer** تطيّح الـ e قدّام نهاية: *eure Wohnung*."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Choisir le bon possessif (sein / ihr)",
+        "en": "Choose the right possessive (sein / ihr)",
+        "ar": "تختار الملكيّة الصحيحة (sein / ihr)"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Accorder le possessif (meine, meinen)",
+        "en": "Give the possessive the right ending (meine, meinen)",
+        "ar": "تعطي الملكيّة النهاية الصحيحة (meine، meinen)"
+       }
+      }
+     ],
+     "video": [
+      {
+       "yt": "sBUR0Q9ZTN4",
+       "by": "Learn German",
+       "title": {
+        "fr": "Les articles possessifs (vidéo en anglais)",
+        "en": "Possessive articles",
+        "ar": "أدوات الملكيّة (فيديو بالإنقليزي)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Das ist mein Pass.",
+       "fr": "C’est mon passeport.",
+       "en": "That is my passport.",
+       "ar": "هذا الباسبور متاعي."
+      },
+      {
+       "de": "Ist das deine Tasche?",
+       "fr": "C’est ton sac ?",
+       "en": "Is that your bag?",
+       "ar": "هذي الشكارة متاعك؟"
+      },
+      {
+       "de": "Sami besucht seine Mutter.",
+       "fr": "Sami rend visite à sa mère.",
+       "en": "Sami visits his mother.",
+       "ar": "سامي يزور أمّو."
+      },
+      {
+       "de": "Amira ruft ihren Vater an.",
+       "fr": "Amira appelle son père.",
+       "en": "Amira calls her father.",
+       "ar": "أميرة تكلّم بوها."
+      },
+      {
+       "de": "Ich suche meinen Schlüssel.",
+       "fr": "Je cherche ma clé.",
+       "en": "I am looking for my key.",
+       "ar": "نلوّج على المفتاح متاعي."
+      },
+      {
+       "de": "Wie ist Ihr Name?",
+       "fr": "Quel est votre nom ?",
+       "en": "What is your name? (polite)",
+       "ar": "شنوّة إسمك؟ (احترام)"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Pass",
+       "art": "der",
+       "pl": "Pässe",
+       "pos": "NOUN",
+       "fr": "passeport",
+       "en": "passport",
+       "ar": "باسبور"
+      },
+      {
+       "de": "Tasche",
+       "art": "die",
+       "pl": "Taschen",
+       "pos": "NOUN",
+       "fr": "sac",
+       "en": "bag",
+       "ar": "شكارة / ساك"
+      },
+      {
+       "de": "Schlüssel",
+       "art": "der",
+       "pl": "Schlüssel",
+       "pos": "NOUN",
+       "fr": "clé",
+       "en": "key",
+       "ar": "مفتاح"
+      },
+      {
+       "de": "Name",
+       "art": "der",
+       "pl": "Namen",
+       "pos": "NOUN",
+       "fr": "nom",
+       "en": "name",
+       "ar": "إسم"
+      },
+      {
+       "de": "Ausweis",
+       "art": "der",
+       "pl": "Ausweise",
+       "pos": "NOUN",
+       "fr": "carte d’identité",
+       "en": "ID card",
+       "ar": "بطاقة تعريف"
+      },
+      {
+       "de": "unser",
+       "pos": "PRONOUN",
+       "fr": "notre",
+       "en": "our",
+       "ar": "متاعنا"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Leila und ___ Bruder. (son frère à elle)",
+        "en": "Leila und ___ Bruder. (her brother)",
+        "ar": "Leila und ___ Bruder. (خوها)"
+       },
+       "opts": [
+        "ihr",
+        "sein",
+        "seine"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Possesseur féminin → ihr.",
+        "en": "Female owner → ihr.",
+        "ar": "المالكة مؤنّثة ← ihr."
+       },
+       "tag": "possessive"
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Karim und ___ Schwester. (sa sœur à lui)",
+        "en": "Karim und ___ Schwester. (his sister)",
+        "ar": "Karim und ___ Schwester. (أختو)"
+       },
+       "opts": [
+        "seine",
+        "ihre",
+        "sein"
+       ],
+       "ok": 0,
+       "why": {
+        "fr": "Possesseur masculin → sein, die Schwester → seine.",
+        "en": "Male owner → sein, die Schwester → seine.",
+        "ar": "المالك مذكّر ← sein، die Schwester ← seine."
+       },
+       "tag": "possessive"
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich suche ___ Schlüssel. (mon, der Schlüssel)",
+        "en": "Complete: Ich suche ___ Schlüssel. (my, der Schlüssel)",
+        "ar": "كمّل: Ich suche ___ Schlüssel. (متاعي، der Schlüssel)"
+       },
+       "ans": [
+        [
+         "meinen"
+        ]
+       ],
+       "why": {
+        "fr": "Accusatif masculin : meinen.",
+        "en": "Masculine accusative: meinen.",
+        "ar": "أكوزاتيف مذكّر: meinen."
+       },
+       "tag": "possessive"
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Das ist ___ Wohnung. (notre)",
+        "en": "Complete: Das ist ___ Wohnung. (our)",
+        "ar": "كمّل: Das ist ___ Wohnung. (متاعنا)"
+       },
+       "ans": [
+        [
+         "unsere"
+        ]
+       ],
+       "why": {
+        "fr": "die Wohnung → unsere.",
+        "en": "die Wohnung → unsere.",
+        "ar": "die Wohnung ← unsere."
+       },
+       "tag": "possessive"
+      },
+      {
+       "t": "match",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Associe le pronom au possessif.",
+        "en": "Match the pronoun with the possessive.",
+        "ar": "ربط الضمير بالملكيّة."
+       },
+       "pairs": [
+        [
+         "ich",
+         "mein"
+        ],
+        [
+         "du",
+         "dein"
+        ],
+        [
+         "wir",
+         "unser"
+        ],
+        [
+         "Sie (poli)",
+         "Ihr"
+        ]
+       ],
+       "why": {
+        "fr": "ich → mein, du → dein, wir → unser, Sie → Ihr.",
+        "en": "ich → mein, du → dein, wir → unser, Sie → Ihr.",
+        "ar": "ich ← mein، du ← dein، wir ← unser، Sie ← Ihr."
+       },
+       "tag": "possessive"
+      }
+     ],
+     "check": {
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète poliment : Wie ist ___ Telefonnummer?",
+         "en": "Complete politely: Wie ist ___ Telefonnummer?",
+         "ar": "كمّل بالاحترام: Wie ist ___ Telefonnummer?"
+        },
+        "opts": [
+         "Ihre",
+         "deine",
+         "ihr"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Poli : Ihr, die Telefonnummer → Ihre.",
+         "en": "Polite: Ihr, die Telefonnummer → Ihre.",
+         "ar": "احترام: Ihr، die Telefonnummer ← Ihre."
+        },
+        "tag": "possessive"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Hast du ___ Pass? (ton, der Pass, accusatif)",
+         "en": "Complete: Hast du ___ Pass? (your, der Pass, accusative)",
+         "ar": "كمّل: Hast du ___ Pass? (متاعك، der Pass، أكوزاتيف)"
+        },
+        "ans": [
+         [
+          "deinen"
+         ]
+        ],
+        "why": {
+         "fr": "deinen (accusatif masculin).",
+         "en": "deinen (masculine accusative).",
+         "ar": "deinen (أكوزاتيف مذكّر)."
+        },
+        "tag": "possessive"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Die Kinder spielen mit dem Ball. Das ist ___ Ball. (leur ballon)",
+         "en": "Die Kinder spielen mit dem Ball. Das ist ___ Ball. (their ball)",
+         "ar": "Die Kinder spielen mit dem Ball. Das ist ___ Ball. (الكورة متاعهم)"
+        },
+        "opts": [
+         "ihr",
+         "sein",
+         "euer"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "leur = ihr ; der Ball (nominatif) → ihr Ball.",
+         "en": "their = ihr; der Ball (nominative) → ihr Ball.",
+         "ar": "متاعهم = ihr؛ der Ball (نوميناتيف) ← ihr Ball."
+        },
+        "tag": "possessive"
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : « C’est mon sac. » (die Tasche)",
+         "en": "Translate: \"That is my bag.\" (die Tasche)",
+         "ar": "ترجم: « هذي الشكارة متاعي. » (die Tasche)"
+        },
+        "ans": [
+         "Das ist meine Tasche.",
+         "Das ist meine Tasche"
+        ],
+        "why": {
+         "fr": "Das ist meine Tasche.",
+         "en": "Das ist meine Tasche.",
+         "ar": "Das ist meine Tasche."
+        },
+        "tag": "possessive"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
