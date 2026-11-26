@@ -1,0 +1,1352 @@
+{
+ "cefr": "B1",
+ "modules": [
+  {
+   "slug": "etudes-et-societe",
+   "title": {
+    "fr": "Études, société et environnement",
+    "en": "Study, society and the environment",
+    "ar": "القراية، المجتمع والبيئة"
+   },
+   "description": {
+    "fr": "Étudier en Allemagne, comparer des évolutions (je … desto), parler de l’environnement avec ohne/statt … zu.",
+    "en": "Studying in Germany, comparing change (je … desto), talking about the environment with ohne/statt … zu.",
+    "ar": "تقرا في ألمانيا، تقارن التطوّرات (je … desto)، تحكي على البيئة بـ ohne/statt … zu."
+   },
+   "lessons": [
+    {
+     "slug": "etudier-en-allemagne",
+     "title": {
+      "fr": "Étudier en Allemagne : du bac tunisien à l’inscription",
+      "en": "Studying in Germany: from the Tunisian bac to enrolment",
+      "ar": "تقرا في ألمانيا: من الباك التونسي حتى التسجيل"
+     },
+     "summary": {
+      "fr": "Le vocabulaire et les étapes : reconnaissance du diplôme, Studienkolleg, visa, Sperrkonto, inscription.",
+      "en": "The vocabulary and the steps: recognition of diplomas, Studienkolleg, visa, blocked account, enrolment.",
+      "ar": "الكلمات والمراحل: معادلة الشهادة، Studienkolleg، الفيزا، Sperrkonto، التسجيل."
+     },
+     "min": 40,
+     "explain": {
+      "fr": "## Les étapes typiques pour un bachelier tunisien\n\n1. **Anerkennung** (reconnaissance) : le bac tunisien donne en général un accès **indirect** (*indirekte Hochschulzugangsberechtigung*). On vérifie sur la base de données **anabin** ou via **uni-assist**.\n2. Souvent : **Studienkolleg** (année préparatoire d’un an) terminée par la **Feststellungsprüfung** — ou une ou deux années réussies dans une université tunisienne selon la filière.\n3. **Sprachnachweis** (preuve de langue) : en général **B2/C1** — *TestDaF*, *DSH* ou *Goethe-Zertifikat C1*. Le Studienkolleg demande souvent **B1/B2**.\n4. **Bewerbung** (candidature) via **uni-assist** ou directement à la **Hochschule** — attention aux **Fristen** (dates limites : souvent 15 juillet / 15 janvier).\n5. **Zulassung** (admission) → **Visum** à l’ambassade d’Allemagne à Tunis, avec un **Sperrkonto** (environ 11 900 € bloqués par an, montant fixé chaque année) ou une **Verpflichtungserklärung**.\n6. En Allemagne : **Anmeldung** (déclaration de domicile), **Krankenversicherung** (assurance maladie obligatoire), **Immatrikulation** (inscription), puis **Aufenthaltstitel** à la *Ausländerbehörde*.\n\n## Universität ou Fachhochschule ?\n\n**Universität** : plus théorique, recherche, doctorat possible. **Fachhochschule / Hochschule für Angewandte Wissenschaften** : plus pratique, stages obligatoires, très appréciée des entreprises.\n\n## Vocabulaire de la vie étudiante\n\n*das Semester · die Vorlesung* (cours magistral) *· das Seminar · die Klausur* (examen écrit) *· die Hausarbeit* (mémoire/devoir) *· der Studiengang* (filière) *· die Mensa* (resto U) *· das Wohnheim* (résidence) *· der Semesterbeitrag* (frais semestriels, ~150–350 €, ticket de transport inclus) *· der Nebenjob* (petit boulot).\n\n## Parler de son projet (niveau B1)\n\n*Ich **habe vor**, in Deutschland Informatik **zu studieren**.* · *Dafür **brauche** ich ein C1-Zertifikat.* · ***Nachdem** ich das Studienkolleg **abgeschlossen habe**, möchte ich mich an der TU München bewerben.*\n\n⚠️ Les règles et montants changent : vérifie toujours sur le site de l’ambassade, du DAAD et de l’université.",
+      "en": "## Typical steps for a Tunisian bac holder\n\n1. **Anerkennung** (recognition): the Tunisian bac usually gives **indirect** access (*indirekte Hochschulzugangsberechtigung*). Check the **anabin** database or via **uni-assist**.\n2. Often: **Studienkolleg** (one-year foundation course) ending with the **Feststellungsprüfung** — or one or two successful years at a Tunisian university depending on the subject.\n3. **Sprachnachweis** (language proof): usually **B2/C1** — *TestDaF*, *DSH* or *Goethe-Zertifikat C1*. The Studienkolleg often asks for **B1/B2**.\n4. **Bewerbung** (application) via **uni-assist** or directly to the **Hochschule** — watch the **Fristen** (deadlines: often 15 July / 15 January).\n5. **Zulassung** (admission) → **visa** at the German embassy in Tunis, with a **Sperrkonto** (about €11,900 blocked per year, amount set annually) or a **Verpflichtungserklärung**.\n6. In Germany: **Anmeldung** (address registration), **Krankenversicherung** (compulsory health insurance), **Immatrikulation** (enrolment), then the **Aufenthaltstitel** at the *Ausländerbehörde*.\n\n## Universität or Fachhochschule?\n\n**Universität**: more theoretical, research, PhD possible. **Fachhochschule / University of Applied Sciences**: more practical, compulsory internships, highly valued by employers.\n\n## Student-life vocabulary\n\n*das Semester · die Vorlesung* (lecture) *· das Seminar · die Klausur* (written exam) *· die Hausarbeit* (term paper) *· der Studiengang* (degree programme) *· die Mensa* (canteen) *· das Wohnheim* (hall of residence) *· der Semesterbeitrag* (semester fee, ~€150–350 incl. transport ticket) *· der Nebenjob* (part-time job).\n\n## Talking about your plan (B1)\n\n*Ich **habe vor**, in Deutschland Informatik **zu studieren**.* · *Dafür **brauche** ich ein C1-Zertifikat.* · ***Nachdem** ich das Studienkolleg **abgeschlossen habe**, möchte ich mich an der TU München bewerben.*\n\n⚠️ Rules and amounts change: always check the embassy, DAAD and university websites.",
+      "ar": "## المراحل العادية لواحد عندو الباك التونسي\n\n1. **Anerkennung** (المعادلة): الباك التونسي عادةً يعطي دخول **غير مباشر** (*indirekte Hochschulzugangsberechtigung*). تثبّت في **anabin** ولا عن طريق **uni-assist**.\n2. ياسر مرّات: **Studienkolleg** (عام تحضيري) يوفى بـ **Feststellungsprüfung** — ولا عام ولا عامين ناجحين في جامعة تونسية حسب الاختصاص.\n3. **Sprachnachweis** (شهادة اللغة): عادةً **B2/C1** — *TestDaF*، *DSH* ولا *Goethe-Zertifikat C1*. الـ Studienkolleg ياسر مرّات يطلب **B1/B2**.\n4. **Bewerbung** (الترشّح) عن طريق **uni-assist** ولا مباشرة للـ **Hochschule** — ردّ بالك من الـ **Fristen** (الآجال: ياسر مرّات 15 جويلية / 15 جانفي).\n5. **Zulassung** (القبول) ← **الفيزا** في السفارة الألمانية في تونس، بـ **Sperrkonto** (تقريب 11 900 € مجمّدين في العام، المبلغ يتحدّد كل عام) ولا **Verpflichtungserklärung**.\n6. في ألمانيا: **Anmeldung** (تسجيل السكنى)، **Krankenversicherung** (التأمين على المرض، إجباري)، **Immatrikulation** (التسجيل)، ومن بعد **Aufenthaltstitel** في *Ausländerbehörde*.\n\n## Universität ولا Fachhochschule؟\n\n**Universität**: نظري أكثر، بحث، تنجّم تعمل دكتوراه. **Fachhochschule**: تطبيقي أكثر، ستاجات إجبارية، والشركات يحبّوها برشا.\n\n## كلمات حياة الطالب\n\n*das Semester · die Vorlesung* (كور عام) *· das Seminar · die Klausur* (امتحان كتابي) *· die Hausarbeit* (بحث) *· der Studiengang* (الاختصاص) *· die Mensa* (الريستو) *· das Wohnheim* (المبيت) *· der Semesterbeitrag* (معاليم السداسي، ~150–350 € فيهم الأبونمو) *· der Nebenjob* (خدمة جانبية).\n\n## تحكي على مشروعك (B1)\n\n*Ich **habe vor**, in Deutschland Informatik **zu studieren**.* · *Dafür **brauche** ich ein C1-Zertifikat.* · ***Nachdem** ich das Studienkolleg **abgeschlossen habe**, möchte ich mich an der TU München bewerben.*\n\n⚠️ القوانين والمبالغ يتبدّلو: ديما تثبّت في موقع السفارة، الـ DAAD والجامعة."
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Connaître les étapes et les mots clés de l’admission",
+        "en": "Know the admission steps and key words",
+        "ar": "تعرف مراحل القبول والكلمات المهمّة"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre des informations officielles sur les études",
+        "en": "Understand official information about studying",
+        "ar": "تفهم معلومات رسمية على القراية"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Présenter son projet d’études",
+        "en": "Present your study plans",
+        "ar": "تقدّم مشروع قرايتك"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich habe vor, in Deutschland Maschinenbau zu studieren.",
+       "fr": "J’ai l’intention d’étudier le génie mécanique en Allemagne.",
+       "en": "I plan to study mechanical engineering in Germany.",
+       "ar": "عندي نيّة نقرا هندسة ميكانيكية في ألمانيا."
+      },
+      {
+       "de": "Mit dem tunesischen Abitur muss man oft zuerst das Studienkolleg besuchen.",
+       "fr": "Avec le bac tunisien, il faut souvent d’abord faire le Studienkolleg.",
+       "en": "With the Tunisian bac you often have to attend the Studienkolleg first.",
+       "ar": "بالباك التونسي ياسر مرّات لازم تعدّي الـ Studienkolleg الأوّل."
+      },
+      {
+       "de": "Für das Visum braucht man ein Sperrkonto.",
+       "fr": "Pour le visa, il faut un compte bloqué.",
+       "en": "You need a blocked account for the visa.",
+       "ar": "للفيزا لازمك Sperrkonto."
+      },
+      {
+       "de": "Die Bewerbungsfrist endet am 15. Juli.",
+       "fr": "La date limite de candidature est le 15 juillet.",
+       "en": "The application deadline is 15 July.",
+       "ar": "آخر أجل للترشّح 15 جويلية."
+      },
+      {
+       "de": "Ich habe die Zulassung von der Hochschule Darmstadt bekommen!",
+       "fr": "J’ai reçu l’admission de la Hochschule de Darmstadt !",
+       "en": "I’ve got my admission from Darmstadt University of Applied Sciences!",
+       "ar": "خذيت القبول من Hochschule Darmstadt!"
+      },
+      {
+       "de": "Morgen habe ich eine Klausur in Mathe.",
+       "fr": "Demain j’ai un examen écrit de maths.",
+       "en": "Tomorrow I have a maths exam.",
+       "ar": "غدوة عندي امتحان ماط."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Anerkennung",
+       "art": "die",
+       "pl": "Anerkennungen",
+       "pos": "NOUN",
+       "fr": "reconnaissance (diplôme)",
+       "en": "recognition",
+       "ar": "المعادلة"
+      },
+      {
+       "de": "Studienkolleg",
+       "art": "das",
+       "pl": "Studienkollegs",
+       "pos": "NOUN",
+       "fr": "année préparatoire",
+       "en": "foundation course",
+       "ar": "العام التحضيري"
+      },
+      {
+       "de": "Bewerbung",
+       "art": "die",
+       "pl": "Bewerbungen",
+       "pos": "NOUN",
+       "fr": "candidature",
+       "en": "application",
+       "ar": "الترشّح"
+      },
+      {
+       "de": "Frist",
+       "art": "die",
+       "pl": "Fristen",
+       "pos": "NOUN",
+       "fr": "délai, date limite",
+       "en": "deadline",
+       "ar": "الأجل"
+      },
+      {
+       "de": "Zulassung",
+       "art": "die",
+       "pl": "Zulassungen",
+       "pos": "NOUN",
+       "fr": "admission",
+       "en": "admission",
+       "ar": "القبول"
+      },
+      {
+       "de": "Sperrkonto",
+       "art": "das",
+       "pl": "Sperrkonten",
+       "pos": "NOUN",
+       "fr": "compte bloqué",
+       "en": "blocked account",
+       "ar": "كونط مجمّد"
+      },
+      {
+       "de": "Krankenversicherung",
+       "art": "die",
+       "pl": "Krankenversicherungen",
+       "pos": "NOUN",
+       "fr": "assurance maladie",
+       "en": "health insurance",
+       "ar": "التأمين على المرض"
+      },
+      {
+       "de": "Immatrikulation",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "inscription (université)",
+       "en": "enrolment",
+       "ar": "التسجيل في الجامعة"
+      },
+      {
+       "de": "Studiengang",
+       "art": "der",
+       "pl": "Studiengänge",
+       "pos": "NOUN",
+       "fr": "filière",
+       "en": "degree programme",
+       "ar": "الاختصاص"
+      },
+      {
+       "de": "Vorlesung",
+       "art": "die",
+       "pl": "Vorlesungen",
+       "pos": "NOUN",
+       "fr": "cours magistral",
+       "en": "lecture",
+       "ar": "كور عام"
+      },
+      {
+       "de": "Klausur",
+       "art": "die",
+       "pl": "Klausuren",
+       "pos": "NOUN",
+       "fr": "examen écrit",
+       "en": "written exam",
+       "ar": "امتحان كتابي"
+      },
+      {
+       "de": "Wohnheim",
+       "art": "das",
+       "pl": "Wohnheime",
+       "pos": "NOUN",
+       "fr": "résidence universitaire",
+       "en": "hall of residence",
+       "ar": "المبيت"
+      },
+      {
+       "de": "vorhaben",
+       "pos": "VERB",
+       "fr": "avoir l’intention de",
+       "en": "to plan, intend",
+       "ar": "عندو نيّة"
+      },
+      {
+       "de": "sich bewerben (um/bei)",
+       "pos": "VERB",
+       "fr": "postuler",
+       "en": "to apply",
+       "ar": "يترشّح"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Les étapes.",
+        "en": "The steps.",
+        "ar": "المراحل."
+       },
+       "pairs": [
+        [
+         "die Bewerbung",
+         {
+          "fr": "candidature",
+          "en": "application",
+          "ar": "الترشّح"
+         }
+        ],
+        [
+         "die Zulassung",
+         {
+          "fr": "admission",
+          "en": "admission",
+          "ar": "القبول"
+         }
+        ],
+        [
+         "die Frist",
+         {
+          "fr": "date limite",
+          "en": "deadline",
+          "ar": "الأجل"
+         }
+        ],
+        [
+         "die Immatrikulation",
+         {
+          "fr": "inscription",
+          "en": "enrolment",
+          "ar": "التسجيل"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "Vrai ou faux ? Le Studienkolleg est une année préparatoire qui se termine par la Feststellungsprüfung.",
+        "en": "True or false? The Studienkolleg is a foundation year ending with the Feststellungsprüfung.",
+        "ar": "صحيح ولا غالط؟ الـ Studienkolleg عام تحضيري يوفى بـ Feststellungsprüfung."
+       },
+       "why": {
+        "fr": "Vrai.",
+        "en": "True.",
+        "ar": "صحيح."
+       },
+       "ok": true
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Für das Visum brauchen viele Studierende ein ___ (ca. 11.900 € pro Jahr).",
+        "en": "Choose: Für das Visum brauchen viele Studierende ein ___ (ca. 11.900 € pro Jahr).",
+        "ar": "اختار: Für das Visum brauchen viele Studierende ein ___ (ca. 11.900 € pro Jahr)."
+       },
+       "why": {
+        "fr": "das Sperrkonto.",
+        "en": "das Sperrkonto.",
+        "ar": "das Sperrkonto."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "Girokonto",
+        "Sperrkonto",
+        "Wohnheim"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Eine Fachhochschule ist ___",
+        "en": "Choose: Eine Fachhochschule ist ___",
+        "ar": "اختار: Eine Fachhochschule ist ___"
+       },
+       "why": {
+        "fr": "FH = plus pratique, stages.",
+        "en": "FH = more practical, internships.",
+        "ar": "FH = تطبيقي أكثر، ستاجات."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        {
+         "fr": "plus pratique, avec des stages",
+         "en": "more practical, with internships",
+         "ar": "تطبيقية أكثر، فيها ستاجات"
+        },
+        {
+         "fr": "seulement pour la recherche",
+         "en": "only for research",
+         "ar": "للبحث برك"
+        },
+        {
+         "fr": "une école de langue",
+         "en": "a language school",
+         "ar": "مدرسة لغات"
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Ich habe vor, in Deutschland Medizin ___ studieren.",
+        "en": "Complete: Ich habe vor, in Deutschland Medizin ___ studieren.",
+        "ar": "كمّل: Ich habe vor, in Deutschland Medizin ___ studieren."
+       },
+       "why": {
+        "fr": "vorhaben + zu + infinitif.",
+        "en": "vorhaben + zu + infinitive.",
+        "ar": "vorhaben + zu + مصدر."
+       },
+       "tag": "word_order",
+       "ans": [
+        [
+         "zu"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Ich bewerbe mich ___ einen Studienplatz in Informatik.",
+        "en": "Complete: Ich bewerbe mich ___ einen Studienplatz in Informatik.",
+        "ar": "كمّل: Ich bewerbe mich ___ einen Studienplatz in Informatik."
+       },
+       "why": {
+        "fr": "sich bewerben um + accusatif.",
+        "en": "sich bewerben um + accusative.",
+        "ar": "sich bewerben um + أكوزاتيف."
+       },
+       "tag": "preposition_choice",
+       "ans": [
+        [
+         "um"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : Eine schriftliche Prüfung an der Uni heißt ___.",
+         "en": "Choose: Eine schriftliche Prüfung an der Uni heißt ___.",
+         "ar": "اختار: Eine schriftliche Prüfung an der Uni heißt ___."
+        },
+        "why": {
+         "fr": "die Klausur.",
+         "en": "die Klausur.",
+         "ar": "die Klausur."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "die Vorlesung",
+         "die Klausur",
+         "die Mensa"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Que signifie : Die Bewerbungsfrist endet am 15. Januar.",
+         "en": "What does this mean: Die Bewerbungsfrist endet am 15. Januar.",
+         "ar": "شنوّة معناها: Die Bewerbungsfrist endet am 15. Januar."
+        },
+        "why": {
+         "fr": "Frist = date limite.",
+         "en": "Frist = deadline.",
+         "ar": "Frist = الأجل."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         {
+          "fr": "On peut postuler jusqu’au 15 janvier.",
+          "en": "You can apply until 15 January.",
+          "ar": "تنجّم تترشّح حتى 15 جانفي."
+         },
+         {
+          "fr": "Les cours commencent le 15 janvier.",
+          "en": "Classes start on 15 January.",
+          "ar": "القراية تبدا في 15 جانفي."
+         },
+         {
+          "fr": "Les résultats arrivent le 15 janvier.",
+          "en": "Results come out on 15 January.",
+          "ar": "النتايج تخرج في 15 جانفي."
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : In Deutschland ist die ___ für Studierende Pflicht. (assurance maladie / health insurance / التأمين على المرض)",
+         "en": "Complete: In Deutschland ist die ___ für Studierende Pflicht. (assurance maladie / health insurance / التأمين على المرض)",
+         "ar": "كمّل: In Deutschland ist die ___ für Studierende Pflicht. (assurance maladie / health insurance / التأمين على المرض)"
+        },
+        "why": {
+         "fr": "die Krankenversicherung.",
+         "en": "die Krankenversicherung.",
+         "ar": "die Krankenversicherung."
+        },
+        "tag": "spelling",
+        "ans": [
+         [
+          "Krankenversicherung"
+         ]
+        ]
+       },
+       {
+        "t": "short",
+        "skill": "SPEAKING",
+        "obj": 3,
+        "q": {
+         "fr": "Présente ton projet d’études en 4–5 phrases : quoi, où, pourquoi, quelles étapes tu dois encore faire.",
+         "en": "Present your study plan in 4–5 sentences: what, where, why, which steps you still have to take.",
+         "ar": "قدّم مشروع قرايتك في 4–5 جمل: شنوّة، وين، علاش، وشنوّة المراحل اللي مازالو."
+        },
+        "why": {
+         "fr": "Utilise vorhaben … zu, weil, nachdem/bevor et le vocabulaire de la leçon.",
+         "en": "Use vorhaben … zu, weil, nachdem/bevor and the lesson vocabulary.",
+         "ar": "استعمل vorhaben … zu، weil، nachdem/bevor وكلمات الدرس."
+        },
+        "rubric": "B1 text, 4-5 sentences: subject and place of study, reason (weil), at least two concrete steps using lesson vocabulary (Sprachnachweis, Studienkolleg, Bewerbung, Visum, Sperrkonto...). Reward zu-infinitive and correct subordinate clause word order.",
+        "sample": "Ich habe vor, in Deutschland Elektrotechnik zu studieren, weil die Ausbildung dort sehr praxisnah ist. Zuerst muss ich das B2-Zertifikat machen. Danach bewerbe ich mich über uni-assist für das Studienkolleg. Bevor ich das Visum beantrage, muss ich ein Sperrkonto eröffnen."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "je-desto-immer-mehr",
+     "title": {
+      "fr": "Je … desto, immer mehr : comparer l’évolution",
+      "en": "Je … desto, immer mehr: comparing change",
+      "ar": "Je … desto، immer mehr: تقارن التطوّر"
+     },
+     "summary": {
+      "fr": "Exprimer « plus… plus… » et une évolution progressive.",
+      "en": "Express “the more… the more…” and gradual change.",
+      "ar": "تعبّر على «كل ما… كل ما…» وعلى تطوّر شوية بشوية."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## je + comparatif …, desto/umso + comparatif …\n\n= « plus …, plus … » / « mieux …, mieux … »\n\n***Je mehr** ich übe, **desto besser** spreche ich.* — Plus je m’entraîne, mieux je parle.\n\n## La structure (très régulière !)\n\n| Partie 1 : **je** | Partie 2 : **desto / umso** |\n|---|---|\n| subordonnée → **verbe à la fin** | principale → **verbe juste après** le comparatif |\n| *Je früher **du aufstehst**,* | *desto mehr Zeit **hast** du.* |\n| *Je länger ich in Deutschland **lebe**,* | *umso besser **verstehe** ich die Kultur.* |\n\nLe comparatif suit **directement** je / desto, avec son nom si besoin : *Je **mehr Wörter** du kennst, desto **leichter** ist das Lesen.*\n\n**desto** et **umso** sont interchangeables (*umso* un peu plus courant à l’écrit).\n\n## Rappel des comparatifs\n\n*viel → mehr · gut → besser · gern → lieber · alt → älter · groß → größer · teuer → teurer · hoch → höher · früh → früher*\n\n## immer + comparatif = de plus en plus\n\n***Immer mehr** junge Tunesier lernen Deutsch.* — De plus en plus de jeunes Tunisiens apprennent l’allemand.\n*Die Mieten werden **immer teurer**.* · *Es wird **immer kälter**.*\nLe contraire : ***immer weniger*** (de moins en moins).\n\n## Erreur typique\n\n❌ *Je mehr ich übe, desto ich spreche besser.* → ✅ *…, desto **besser spreche ich**.* (comparatif + verbe + sujet)",
+      "en": "## je + comparative …, desto/umso + comparative …\n\n= “the more …, the more …” / “the better …, the better …”\n\n***Je mehr** ich übe, **desto besser** spreche ich.* — The more I practise, the better I speak.\n\n## The structure (very regular!)\n\n| Part 1: **je** | Part 2: **desto / umso** |\n|---|---|\n| subordinate → **verb at the end** | main clause → **verb right after** the comparative |\n| *Je früher **du aufstehst**,* | *desto mehr Zeit **hast** du.* |\n| *Je länger ich in Deutschland **lebe**,* | *umso besser **verstehe** ich die Kultur.* |\n\nThe comparative follows je / desto **directly**, with its noun if needed: *Je **mehr Wörter** du kennst, desto **leichter** ist das Lesen.*\n\n**desto** and **umso** are interchangeable (*umso* slightly more common in writing).\n\n## Comparatives reminder\n\n*viel → mehr · gut → besser · gern → lieber · alt → älter · groß → größer · teuer → teurer · hoch → höher · früh → früher*\n\n## immer + comparative = more and more\n\n***Immer mehr** junge Tunesier lernen Deutsch.* — More and more young Tunisians are learning German.\n*Die Mieten werden **immer teurer**.* · *Es wird **immer kälter**.*\nOpposite: ***immer weniger*** (less and less).\n\n## Typical mistake\n\n❌ *Je mehr ich übe, desto ich spreche besser.* → ✅ *…, desto **besser spreche ich**.* (comparative + verb + subject)",
+      "ar": "## je + مقارنة …, desto/umso + مقارنة …\n\n= «كل ما … كل ما …»\n\n***Je mehr** ich übe, **desto besser** spreche ich.* — كل ما نتمرّن أكثر، كل ما نحكي خير.\n\n## التركيبة (منظّمة برشا!)\n\n| الجزء 1: **je** | الجزء 2: **desto / umso** |\n|---|---|\n| جملة تابعة ← **الفعل في الآخر** | جملة رئيسية ← **الفعل طول بعد** المقارنة |\n| *Je früher **du aufstehst**,* | *desto mehr Zeit **hast** du.* |\n| *Je länger ich in Deutschland **lebe**,* | *umso besser **verstehe** ich die Kultur.* |\n\nالمقارنة تجي **طول** بعد je / desto، ومعاها الاسم كان لازم: *Je **mehr Wörter** du kennst, desto **leichter** ist das Lesen.*\n\n**desto** و**umso** كيف كيف (*umso* أكثر شوية في الكتابة).\n\n## تذكير بالمقارنات\n\n*viel ← mehr · gut ← besser · gern ← lieber · alt ← älter · groß ← größer · teuer ← teurer · hoch ← höher · früh ← früher*\n\n## immer + مقارنة = ديما أكثر\n\n***Immer mehr** junge Tunesier lernen Deutsch.* — ديما أكثر شباب توانسة يقراو ألماني.\n*Die Mieten werden **immer teurer**.* · *Es wird **immer kälter**.*\nالعكس: ***immer weniger*** (ديما أقل).\n\n## غلطة معروفة\n\n❌ *Je mehr ich übe, desto ich spreche besser.* ← ✅ *…, desto **besser spreche ich**.* (مقارنة + فعل + فاعل)"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Construire je … desto/umso avec le bon ordre des mots",
+        "en": "Build je … desto/umso with correct word order",
+        "ar": "تبني je … desto/umso بالترتيب الصحيح"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Exprimer une évolution avec immer + comparatif",
+        "en": "Express change with immer + comparative",
+        "ar": "تعبّر على تطوّر بـ immer + مقارنة"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Commenter une tendance (société, langue, prix)",
+        "en": "Comment on a trend (society, language, prices)",
+        "ar": "تعلّق على ظاهرة (مجتمع، لغة، أسوام)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Je mehr du liest, desto größer wird dein Wortschatz.",
+       "fr": "Plus tu lis, plus ton vocabulaire s’enrichit.",
+       "en": "The more you read, the bigger your vocabulary gets.",
+       "ar": "كل ما تقرا أكثر، كل ما تكبر الكلمات اللي تعرفهم."
+      },
+      {
+       "de": "Je früher wir losfahren, umso weniger Stau gibt es.",
+       "fr": "Plus on part tôt, moins il y a de bouchons.",
+       "en": "The earlier we leave, the less traffic there is.",
+       "ar": "كل ما نخرجو بكري، كل ما يكون الزحمة أقل."
+      },
+      {
+       "de": "Immer mehr Tunesier arbeiten in der Pflege in Deutschland.",
+       "fr": "De plus en plus de Tunisiens travaillent dans les soins en Allemagne.",
+       "en": "More and more Tunisians work in care in Germany.",
+       "ar": "ديما أكثر توانسة يخدمو في التمريض في ألمانيا."
+      },
+      {
+       "de": "Die Wohnungen in München werden immer teurer.",
+       "fr": "Les appartements à Munich deviennent de plus en plus chers.",
+       "en": "Flats in Munich are getting more and more expensive.",
+       "ar": "الديار في ميونخ ديما تغلى أكثر."
+      },
+      {
+       "de": "Je länger ich hier wohne, desto besser gefällt mir die Stadt.",
+       "fr": "Plus j’habite ici, plus la ville me plaît.",
+       "en": "The longer I live here, the more I like the city.",
+       "ar": "كل ما نطوّل هوني، كل ما تعجبني المدينة أكثر."
+      },
+      {
+       "de": "Je schneller man spricht, desto mehr Fehler macht man.",
+       "fr": "Plus on parle vite, plus on fait de fautes.",
+       "en": "The faster you speak, the more mistakes you make.",
+       "ar": "كل ما تحكي بالزربة، كل ما تغلط أكثر."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "je … desto",
+       "pos": "OTHER",
+       "fr": "plus … plus",
+       "en": "the more … the more",
+       "ar": "كل ما … كل ما"
+      },
+      {
+       "de": "umso",
+       "pos": "ADVERB",
+       "fr": "d’autant plus",
+       "en": "all the more",
+       "ar": "كل ما (أكثر)"
+      },
+      {
+       "de": "immer mehr",
+       "pos": "PHRASE",
+       "fr": "de plus en plus",
+       "en": "more and more",
+       "ar": "ديما أكثر"
+      },
+      {
+       "de": "immer weniger",
+       "pos": "PHRASE",
+       "fr": "de moins en moins",
+       "en": "less and less",
+       "ar": "ديما أقل"
+      },
+      {
+       "de": "Wortschatz",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "vocabulaire",
+       "en": "vocabulary",
+       "ar": "الكلمات اللي تعرفهم"
+      },
+      {
+       "de": "Stau",
+       "art": "der",
+       "pl": "Staus",
+       "pos": "NOUN",
+       "fr": "embouteillage",
+       "en": "traffic jam",
+       "ar": "زحمة"
+      },
+      {
+       "de": "Miete",
+       "art": "die",
+       "pl": "Mieten",
+       "pos": "NOUN",
+       "fr": "loyer",
+       "en": "rent",
+       "ar": "الكراء"
+      },
+      {
+       "de": "steigen",
+       "pos": "VERB",
+       "fr": "augmenter, monter",
+       "en": "to rise",
+       "ar": "يطلع، يزيد"
+      },
+      {
+       "de": "sinken",
+       "pos": "VERB",
+       "fr": "baisser",
+       "en": "to fall",
+       "ar": "يهبط"
+      },
+      {
+       "de": "zunehmen",
+       "pos": "VERB",
+       "fr": "augmenter",
+       "en": "to increase",
+       "ar": "يزيد"
+      },
+      {
+       "de": "leicht",
+       "pos": "ADJECTIVE",
+       "fr": "facile, léger",
+       "en": "easy, light",
+       "ar": "ساهل، خفيف"
+      },
+      {
+       "de": "schwer",
+       "pos": "ADJECTIVE",
+       "fr": "difficile, lourd",
+       "en": "difficult, heavy",
+       "ar": "صعيب، ثقيل"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Je mehr ich übe, ___",
+        "en": "Choose: Je mehr ich übe, ___",
+        "ar": "اختار: Je mehr ich übe, ___"
+       },
+       "why": {
+        "fr": "desto + comparatif + verbe + sujet.",
+        "en": "desto + comparative + verb + subject.",
+        "ar": "desto + مقارنة + فعل + فاعل."
+       },
+       "tag": "word_order",
+       "opts": [
+        "desto ich spreche besser.",
+        "desto besser spreche ich.",
+        "desto besser ich spreche."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Je ___, desto mehr Zeit hast du.",
+        "en": "Choose: Je ___, desto mehr Zeit hast du.",
+        "ar": "اختار: Je ___, desto mehr Zeit hast du."
+       },
+       "why": {
+        "fr": "Partie je : verbe à la fin.",
+        "en": "je part: verb at the end.",
+        "ar": "جزء je: الفعل في الآخر."
+       },
+       "tag": "verb_position_subordinate",
+       "opts": [
+        "früher du aufstehst",
+        "früher stehst du auf",
+        "früh du aufstehst"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Je ___ man schläft, desto müder ist man. (wenig)",
+        "en": "Complete: Je ___ man schläft, desto müder ist man. (wenig)",
+        "ar": "كمّل: Je ___ man schläft, desto müder ist man. (wenig)"
+       },
+       "why": {
+        "fr": "wenig → weniger.",
+        "en": "wenig → weniger.",
+        "ar": "wenig ← weniger."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "weniger"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Die Preise werden immer ___. (hoch)",
+        "en": "Complete: Die Preise werden immer ___. (hoch)",
+        "ar": "كمّل: Die Preise werden immer ___. (hoch)"
+       },
+       "why": {
+        "fr": "hoch → höher.",
+        "en": "hoch → höher.",
+        "ar": "hoch ← höher."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "höher"
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "je + comparatif + sujet … verbe ; desto + comparatif + verbe + sujet.",
+        "en": "je + comparative + subject … verb; desto + comparative + verb + subject.",
+        "ar": "je + مقارنة + فاعل … فعل؛ desto + مقارنة + فعل + فاعل."
+       },
+       "tag": "word_order",
+       "words": [
+        "Je",
+        "mehr",
+        "Wörter",
+        "du",
+        "kennst",
+        ",",
+        "desto",
+        "leichter",
+        "ist",
+        "das",
+        "Lesen"
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Que signifie : Immer mehr Menschen arbeiten von zu Hause.",
+        "en": "What does this mean: Immer mehr Menschen arbeiten von zu Hause.",
+        "ar": "شنوّة معناها: Immer mehr Menschen arbeiten von zu Hause."
+       },
+       "why": {
+        "fr": "immer mehr = de plus en plus.",
+        "en": "immer mehr = more and more.",
+        "ar": "immer mehr = ديما أكثر."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        {
+         "fr": "De plus en plus de gens travaillent de chez eux.",
+         "en": "More and more people work from home.",
+         "ar": "ديما أكثر ناس يخدمو من الدار."
+        },
+        {
+         "fr": "Tout le monde travaille toujours de chez soi.",
+         "en": "Everyone always works from home.",
+         "ar": "الكل ديما يخدمو من الدار."
+        },
+        {
+         "fr": "Moins de gens travaillent de chez eux.",
+         "en": "Fewer people work from home.",
+         "ar": "ناس أقل يخدمو من الدار."
+        }
+       ],
+       "ok": 0
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Trouve la phrase correcte : ",
+         "en": "Find the correct sentence: ",
+         "ar": "لقى الجملة الصحيحة: "
+        },
+        "why": {
+         "fr": "desto + comparatif + verbe.",
+         "en": "desto + comparative + verb.",
+         "ar": "desto + مقارنة + فعل."
+        },
+        "tag": "word_order",
+        "opts": [
+         "Je länger ich warte, desto ich bin nervöser.",
+         "Je länger ich warte, desto nervöser bin ich.",
+         "Je länger warte ich, desto nervöser bin ich."
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Es wird immer ___. (kalt)",
+         "en": "Complete: Es wird immer ___. (kalt)",
+         "ar": "كمّل: Es wird immer ___. (kalt)"
+        },
+        "why": {
+         "fr": "kalt → kälter.",
+         "en": "kalt → kälter.",
+         "ar": "kalt ← kälter."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         [
+          "kälter"
+         ]
+        ]
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Je ___ das Wetter ist, desto lieber gehe ich spazieren. (gut)",
+         "en": "Complete: Je ___ das Wetter ist, desto lieber gehe ich spazieren. (gut)",
+         "ar": "كمّل: Je ___ das Wetter ist, desto lieber gehe ich spazieren. (gut)"
+        },
+        "why": {
+         "fr": "gut → besser.",
+         "en": "gut → besser.",
+         "ar": "gut ← besser."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         [
+          "besser"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "SPEAKING",
+        "obj": 3,
+        "q": {
+         "fr": "Traduis : Plus tu parles allemand, mieux tu le parles.",
+         "en": "Translate: The more you speak German, the better you speak it.",
+         "ar": "ترجم: كل ما تحكي ألماني أكثر، كل ما تحكيه خير."
+        },
+        "why": {
+         "fr": "Je mehr du Deutsch sprichst, desto besser sprichst du es.",
+         "en": "Je mehr du Deutsch sprichst, desto besser sprichst du es.",
+         "ar": "Je mehr du Deutsch sprichst, desto besser sprichst du es."
+        },
+        "tag": "word_order",
+        "ans": [
+         "Je mehr du Deutsch sprichst, desto besser sprichst du es.",
+         "Je mehr du Deutsch sprichst, umso besser sprichst du es.",
+         "Je mehr du Deutsch sprichst, desto besser sprichst du.",
+         "Je mehr du Deutsch sprichst, umso besser sprichst du."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "environnement-ohne-statt-zu",
+     "title": {
+      "fr": "L’environnement : ohne … zu, statt … zu",
+      "en": "The environment: ohne … zu, statt … zu",
+      "ar": "البيئة: ohne … zu، statt … zu"
+     },
+     "summary": {
+      "fr": "Parler du climat et des gestes écologiques ; dire « sans faire » et « au lieu de faire ».",
+      "en": "Talk about climate and green habits; say “without doing” and “instead of doing”.",
+      "ar": "تحكي على المناخ والتصرّفات البيئية؛ وتقول «بلا ما تعمل» و«عوض ما تعمل»."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Le vocabulaire du climat\n\n*der Klimawandel* (changement climatique) · *die Umwelt* (environnement) · *der Umweltschutz* · *die Hitzewelle* (canicule) · *die Dürre* (sécheresse) · *der Wassermangel* · *erneuerbare Energien* (énergies renouvelables) · *die Solaranlage* · *Energie / Wasser sparen* · *den Müll vermeiden* (éviter les déchets) · *der CO₂-Ausstoß* (émissions)\n\nLien avec la Tunisie : *Tunesien leidet unter **Wassermangel** und **Dürre**. Gleichzeitig hat das Land viel Sonne – ideal für **Solarenergie**.*\n\n## ohne … zu + infinitif = sans + infinitif\n\n*Er fährt jeden Tag mit dem Auto, **ohne** über die Umwelt **nachzudenken**.* — sans réfléchir à l’environnement.\n*Sie ging, **ohne** sich **zu verabschieden**.*\n\n## statt / anstatt … zu + infinitif = au lieu de + infinitif\n\n***Statt** mit dem Auto **zu fahren**, nehme ich das Fahrrad.* — Au lieu de prendre la voiture, je prends le vélo.\n*Man sollte Leitungswasser trinken, **anstatt** Plastikflaschen **zu kaufen**.*\n\n## Règles de forme\n\n- **zu** juste devant l’infinitif, **à la fin** : *ohne ein Wort **zu sagen***.\n- Verbe séparable : **zu dans le verbe** : *aus**zu**machen, ein**zu**kaufen, nach**zu**denken*.\n- Virgule avant *ohne / statt*.\n- Seulement si le **sujet est le même** dans les deux parties. Sinon : ***ohne dass*** / ***statt dass*** + subordonnée : *Er nimmt mein Fahrrad, **ohne dass** ich es **weiß**.*\n\n## Conseiller (rappel B1)\n\n*Man **sollte** weniger Fleisch essen.* · *Es **wäre besser**, das Licht auszumachen.* · ***An deiner Stelle würde ich** mit dem Zug fahren.*",
+      "en": "## Climate vocabulary\n\n*der Klimawandel* (climate change) · *die Umwelt* (environment) · *der Umweltschutz* · *die Hitzewelle* (heatwave) · *die Dürre* (drought) · *der Wassermangel* · *erneuerbare Energien* (renewables) · *die Solaranlage* · *Energie / Wasser sparen* · *den Müll vermeiden* (avoid waste) · *der CO₂-Ausstoß* (emissions)\n\nTunisian link: *Tunesien leidet unter **Wassermangel** und **Dürre**. Gleichzeitig hat das Land viel Sonne – ideal für **Solarenergie**.*\n\n## ohne … zu + infinitive = without + -ing\n\n*Er fährt jeden Tag mit dem Auto, **ohne** über die Umwelt **nachzudenken**.* — without thinking about the environment.\n*Sie ging, **ohne** sich **zu verabschieden**.*\n\n## statt / anstatt … zu + infinitive = instead of + -ing\n\n***Statt** mit dem Auto **zu fahren**, nehme ich das Fahrrad.* — Instead of driving, I take the bike.\n*Man sollte Leitungswasser trinken, **anstatt** Plastikflaschen **zu kaufen**.*\n\n## Form rules\n\n- **zu** right before the infinitive, **at the end**: *ohne ein Wort **zu sagen***.\n- Separable verb: **zu inside the verb**: *aus**zu**machen, ein**zu**kaufen, nach**zu**denken*.\n- Comma before *ohne / statt*.\n- Only when the **subject is the same** in both parts. Otherwise: ***ohne dass*** / ***statt dass*** + subordinate clause: *Er nimmt mein Fahrrad, **ohne dass** ich es **weiß**.*\n\n## Giving advice (B1 reminder)\n\n*Man **sollte** weniger Fleisch essen.* · *Es **wäre besser**, das Licht auszumachen.* · ***An deiner Stelle würde ich** mit dem Zug fahren.*",
+      "ar": "## كلمات المناخ\n\n*der Klimawandel* (التغيّر المناخي) · *die Umwelt* (البيئة) · *der Umweltschutz* · *die Hitzewelle* (موجة سخانة) · *die Dürre* (الجفاف) · *der Wassermangel* (نقص الماء) · *erneuerbare Energien* (الطاقات المتجدّدة) · *die Solaranlage* · *Energie / Wasser sparen* · *den Müll vermeiden* · *der CO₂-Ausstoß* (الانبعاثات)\n\nمع تونس: *Tunesien leidet unter **Wassermangel** und **Dürre**. Gleichzeitig hat das Land viel Sonne – ideal für **Solarenergie**.*\n\n## ohne … zu + مصدر = بلا ما\n\n*Er fährt jeden Tag mit dem Auto, **ohne** über die Umwelt **nachzudenken**.* — بلا ما يخمّم في البيئة.\n*Sie ging, **ohne** sich **zu verabschieden**.*\n\n## statt / anstatt … zu + مصدر = عوض ما\n\n***Statt** mit dem Auto **zu fahren**, nehme ich das Fahrrad.* — عوض ما نركب الكرهبة، نركب البشكلات.\n*Man sollte Leitungswasser trinken, **anstatt** Plastikflaschen **zu kaufen**.*\n\n## قواعد الشكل\n\n- **zu** طول قبل المصدر، **في الآخر**: *ohne ein Wort **zu sagen***.\n- فعل يتفرّق: **zu في وسط الفعل**: *aus**zu**machen, ein**zu**kaufen, nach**zu**denken*.\n- فاصلة قبل *ohne / statt*.\n- كان **الفاعل نفسو** في الزوز أجزاء. وإلا: ***ohne dass*** / ***statt dass*** + جملة تابعة: *Er nimmt mein Fahrrad, **ohne dass** ich es **weiß**.*\n\n## تنصح (تذكير B1)\n\n*Man **sollte** weniger Fleisch essen.* · *Es **wäre besser**, das Licht auszumachen.* · ***An deiner Stelle würde ich** mit dem Zug fahren.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Parler du climat et de l’environnement",
+        "en": "Talk about climate and the environment",
+        "ar": "تحكي على المناخ والبيئة"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser ohne … zu et (an)statt … zu",
+        "en": "Use ohne … zu and (an)statt … zu",
+        "ar": "تستعمل ohne … zu و (an)statt … zu"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Distinguer ohne zu / ohne dass",
+        "en": "Distinguish ohne zu / ohne dass",
+        "ar": "تفرّق بين ohne zu و ohne dass"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Statt mit dem Auto zu fahren, nehme ich die Straßenbahn.",
+       "fr": "Au lieu de prendre la voiture, je prends le tram.",
+       "en": "Instead of driving, I take the tram.",
+       "ar": "عوض ما نركب الكرهبة، نركب الترام."
+      },
+      {
+       "de": "Viele Menschen kaufen Kleidung, ohne sie wirklich zu brauchen.",
+       "fr": "Beaucoup de gens achètent des vêtements sans vraiment en avoir besoin.",
+       "en": "Many people buy clothes without really needing them.",
+       "ar": "برشا ناس يشريو حوايج بلا ما يكونو محتاجينهم بالحق."
+      },
+      {
+       "de": "Tunesien leidet seit Jahren unter Wassermangel.",
+       "fr": "La Tunisie souffre depuis des années du manque d’eau.",
+       "en": "Tunisia has been suffering from water shortage for years.",
+       "ar": "تونس تعاني من نقص الماء عندها سنين."
+      },
+      {
+       "de": "Er verlässt das Zimmer, ohne das Licht auszumachen.",
+       "fr": "Il quitte la pièce sans éteindre la lumière.",
+       "en": "He leaves the room without switching off the light.",
+       "ar": "يخرج من البيت بلا ما يطفي الضوء."
+      },
+      {
+       "de": "Man sollte Leitungswasser trinken, anstatt Plastikflaschen zu kaufen.",
+       "fr": "On devrait boire l’eau du robinet au lieu d’acheter des bouteilles en plastique.",
+       "en": "You should drink tap water instead of buying plastic bottles.",
+       "ar": "المفروض نشربو ماء الروبيني عوض ما نشريو قرعات پلاستيك."
+      },
+      {
+       "de": "Sie hat mein Auto genommen, ohne dass ich es wusste.",
+       "fr": "Elle a pris ma voiture sans que je le sache.",
+       "en": "She took my car without me knowing.",
+       "ar": "خذات كرهبتي بلا ما نعرف."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Klimawandel",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "changement climatique",
+       "en": "climate change",
+       "ar": "التغيّر المناخي"
+      },
+      {
+       "de": "Umwelt",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "environnement",
+       "en": "environment",
+       "ar": "البيئة"
+      },
+      {
+       "de": "Umweltschutz",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "protection de l’environnement",
+       "en": "environmental protection",
+       "ar": "حماية البيئة"
+      },
+      {
+       "de": "Dürre",
+       "art": "die",
+       "pl": "Dürren",
+       "pos": "NOUN",
+       "fr": "sécheresse",
+       "en": "drought",
+       "ar": "الجفاف"
+      },
+      {
+       "de": "Wassermangel",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "manque d’eau",
+       "en": "water shortage",
+       "ar": "نقص الماء"
+      },
+      {
+       "de": "Hitzewelle",
+       "art": "die",
+       "pl": "Hitzewellen",
+       "pos": "NOUN",
+       "fr": "canicule",
+       "en": "heatwave",
+       "ar": "موجة سخانة"
+      },
+      {
+       "de": "erneuerbare Energien",
+       "pos": "PHRASE",
+       "fr": "énergies renouvelables",
+       "en": "renewable energy",
+       "ar": "الطاقات المتجدّدة"
+      },
+      {
+       "de": "sparen",
+       "pos": "VERB",
+       "fr": "économiser",
+       "en": "to save",
+       "ar": "يوفّر"
+      },
+      {
+       "de": "vermeiden",
+       "pos": "VERB",
+       "fr": "éviter",
+       "en": "to avoid",
+       "ar": "يتجنّب"
+      },
+      {
+       "de": "verschwenden",
+       "pos": "VERB",
+       "fr": "gaspiller",
+       "en": "to waste",
+       "ar": "يبذّر"
+      },
+      {
+       "de": "ohne … zu",
+       "pos": "OTHER",
+       "fr": "sans + infinitif",
+       "en": "without + -ing",
+       "ar": "بلا ما"
+      },
+      {
+       "de": "(an)statt … zu",
+       "pos": "OTHER",
+       "fr": "au lieu de + infinitif",
+       "en": "instead of + -ing",
+       "ar": "عوض ما"
+      },
+      {
+       "de": "leiden unter",
+       "pos": "VERB",
+       "fr": "souffrir de",
+       "en": "to suffer from",
+       "ar": "يعاني من"
+      },
+      {
+       "de": "Leitungswasser",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "eau du robinet",
+       "en": "tap water",
+       "ar": "ماء الروبيني"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Er fährt los, ___ zu tanken.",
+        "en": "Choose: Er fährt los, ___ zu tanken.",
+        "ar": "اختار: Er fährt los, ___ zu tanken."
+       },
+       "why": {
+        "fr": "sans + infinitif → ohne … zu.",
+        "en": "without + -ing → ohne … zu.",
+        "ar": "بلا ما ← ohne … zu."
+       },
+       "tag": "word_order",
+       "opts": [
+        "ohne",
+        "statt",
+        "um"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : ___ Plastiktüten zu benutzen, nehme ich eine Stofftasche mit. (au lieu de / instead of / عوض)",
+        "en": "Complete: ___ Plastiktüten zu benutzen, nehme ich eine Stofftasche mit. (au lieu de / instead of / عوض)",
+        "ar": "كمّل: ___ Plastiktüten zu benutzen, nehme ich eine Stofftasche mit. (au lieu de / instead of / عوض)"
+       },
+       "why": {
+        "fr": "Statt … zu.",
+        "en": "Statt … zu.",
+        "ar": "Statt … zu."
+       },
+       "tag": "word_order",
+       "ans": [
+        [
+         "Statt",
+         "Anstatt"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Er geht, ohne das Licht ___. (ausmachen)",
+        "en": "Complete: Er geht, ohne das Licht ___. (ausmachen)",
+        "ar": "كمّل: Er geht, ohne das Licht ___. (ausmachen)"
+       },
+       "why": {
+        "fr": "Séparable : auszumachen.",
+        "en": "Separable: auszumachen.",
+        "ar": "يتفرّق: auszumachen."
+       },
+       "tag": "separable_verb",
+       "ans": [
+        [
+         "auszumachen"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis : Er nimmt mein Handy, ___ ich es merke.",
+        "en": "Choose: Er nimmt mein Handy, ___ ich es merke.",
+        "ar": "اختار: Er nimmt mein Handy, ___ ich es merke."
+       },
+       "why": {
+        "fr": "Deux sujets différents → ohne dass.",
+        "en": "Two different subjects → ohne dass.",
+        "ar": "زوز فواعل مختلفين ← ohne dass."
+       },
+       "tag": "verb_position_subordinate",
+       "opts": [
+        "ohne zu",
+        "ohne dass",
+        "statt zu"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Le climat.",
+        "en": "Climate.",
+        "ar": "المناخ."
+       },
+       "pairs": [
+        [
+         "die Dürre",
+         {
+          "fr": "sécheresse",
+          "en": "drought",
+          "ar": "الجفاف"
+         }
+        ],
+        [
+         "der Wassermangel",
+         {
+          "fr": "manque d’eau",
+          "en": "water shortage",
+          "ar": "نقص الماء"
+         }
+        ],
+        [
+         "verschwenden",
+         {
+          "fr": "gaspiller",
+          "en": "to waste",
+          "ar": "يبذّر"
+         }
+        ],
+        [
+         "sparen",
+         {
+          "fr": "économiser",
+          "en": "to save",
+          "ar": "يوفّر"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Statt … zu fahren en tête, puis verbe + sujet.",
+        "en": "Statt … zu fahren first, then verb + subject.",
+        "ar": "Statt … zu fahren في الأوّل، ومن بعد فعل + فاعل."
+       },
+       "tag": "word_order",
+       "words": [
+        "Statt",
+        "mit",
+        "dem",
+        "Auto",
+        "zu",
+        "fahren",
+        ",",
+        "nehme",
+        "ich",
+        "das",
+        "Fahrrad"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Sie hat den Kurs verlassen, ohne sich ___ verabschieden.",
+         "en": "Complete: Sie hat den Kurs verlassen, ohne sich ___ verabschieden.",
+         "ar": "كمّل: Sie hat den Kurs verlassen, ohne sich ___ verabschieden."
+        },
+        "why": {
+         "fr": "ohne … zu + infinitif.",
+         "en": "ohne … zu + infinitive.",
+         "ar": "ohne … zu + مصدر."
+        },
+        "tag": "word_order",
+        "ans": [
+         [
+          "zu"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Trouve la phrase correcte : ",
+         "en": "Find the correct sentence: ",
+         "ar": "لقى الجملة الصحيحة: "
+        },
+        "why": {
+         "fr": "zu juste devant l’infinitif à la fin.",
+         "en": "zu right before the infinitive at the end.",
+         "ar": "zu طول قبل المصدر في الآخر."
+        },
+        "tag": "word_order",
+        "opts": [
+         "Ich kaufe ein, ohne zu eine Liste schreiben.",
+         "Ich kaufe ein, ohne eine Liste zu schreiben.",
+         "Ich kaufe ein, ohne eine Liste schreiben."
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : Solar- und Windenergie sind ___.",
+         "en": "Choose: Solar- und Windenergie sind ___.",
+         "ar": "اختار: Solar- und Windenergie sind ___."
+        },
+        "why": {
+         "fr": "erneuerbare Energien.",
+         "en": "erneuerbare Energien.",
+         "ar": "erneuerbare Energien."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "erneuerbare Energien",
+         "fossile Energien",
+         "Wassermangel"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Écris 3–4 phrases : que fais-tu (ou pourrais-tu faire) pour l’environnement ? Utilise statt … zu et ohne … zu au moins une fois chacun.",
+         "en": "Write 3–4 sentences: what do you do (or could you do) for the environment? Use statt … zu and ohne … zu at least once each.",
+         "ar": "اكتب 3–4 جمل: شنوّة تعمل (ولا تنجّم تعمل) للبيئة؟ استعمل statt … zu و ohne … zu على الأقل مرّة كل وحدة."
+        },
+        "why": {
+         "fr": "zu devant l’infinitif à la fin ; virgule avant statt / ohne.",
+         "en": "zu before the infinitive at the end; comma before statt / ohne.",
+         "ar": "zu قبل المصدر في الآخر؛ فاصلة قبل statt / ohne."
+        },
+        "rubric": "3-4 B1 sentences on environmental habits. Must contain one correct 'statt/anstatt ... zu + infinitive' and one correct 'ohne ... zu + infinitive' (zu at the end, inside separable verbs). Topic vocabulary (Energie sparen, Müll vermeiden, Fahrrad, Leitungswasser...).",
+        "sample": "Statt mit dem Auto zu fahren, nehme ich meistens den Bus. Ich trinke Leitungswasser, anstatt Plastikflaschen zu kaufen. Ich verlasse nie das Zimmer, ohne das Licht auszumachen. Außerdem versuche ich, weniger Fleisch zu essen."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,643 @@
+{
+ "cefr": "A2",
+ "modules": [
+  {
+   "slug": "examen-a2",
+   "title": {
+    "fr": "Examen A2",
+    "en": "A2 exam",
+    "ar": "امتحان A2"
+   },
+   "description": {
+    "fr": "L’examen final du niveau A2 et ton certificat.",
+    "en": "The A2 final exam and your certificate.",
+    "ar": "الامتحان النهائي متاع A2 والشهادة متاعك."
+   },
+   "lessons": [
+    {
+     "slug": "examen-final-a2",
+     "kind": "EXAM",
+     "title": {
+      "fr": "Examen final A2",
+      "en": "A2 final exam",
+      "ar": "الامتحان النهائي A2"
+     },
+     "summary": {
+      "fr": "25 questions sur le niveau A2 : grammaire, vocabulaire, lecture, écriture. 70 % pour réussir.",
+      "en": "25 questions on level A2: grammar, vocabulary, reading, writing. 70% to pass.",
+      "ar": "25 سؤال على مستوى A2: قواعد، كلمات، قراية، كتيبة. 70% باش تنجح."
+     },
+     "min": 40,
+     "explain": {
+      "fr": "## Comment se passe l’examen\n\n- **25 questions** couvrant tout le niveau A2 : Präteritum et Perfekt, weil/dass/wenn/ob, deshalb/trotzdem/denn, adjectifs, comparaison, datif, prépositions wo/wohin, verbes pronominaux, futur, politesse, voyages, achats, invitations et administration.\n- Des petits textes à lire et deux messages à écrire, corrigés selon une grille.\n- Il faut **70 %** pour réussir. Tu peux le repasser après révision.\n\n## Quand tu réussis\n\nTu obtiens ton **certificat DeutschPath A2**, vérifiable en ligne, et ton niveau passe automatiquement à **B1**.\n\n⚠️ Pour un visa ou un employeur, il faut un certificat **officiel** (Goethe, telc, ÖSD). Ce niveau t’y prépare : les épreuves officielles testent les mêmes compétences.\n\n**Viel Erfolg!**",
+      "en": "## How the exam works\n\n- **25 questions** covering all of A2: Präteritum and Perfekt, weil/dass/wenn/ob, deshalb/trotzdem/denn, adjectives, comparison, dative, wo/wohin prepositions, reflexive verbs, future, politeness, travel, shopping, invitations and public offices.\n- Short texts to read and two messages to write, marked with a rubric.\n- You need **70%** to pass. You can retake it after revising.\n\n## When you pass\n\nYou get your **DeutschPath A2 certificate**, verifiable online, and your level automatically moves up to **B1**.\n\n⚠️ For a visa or an employer you need an **official** certificate (Goethe, telc, ÖSD). This level prepares you: official exams test the same skills.\n\n**Viel Erfolg!**",
+      "ar": "## كيفاش يتعدّى الامتحان\n\n- **25 سؤال** على مستوى A2 الكل: Präteritum و Perfekt، weil/dass/wenn/ob، deshalb/trotzdem/denn، الصفات، المقارنة، الداتيف، حروف wo/wohin، الأفعال الانعكاسية، المستقبل، الأدب، السفر، الشراء، العرضات والإدارة.\n- نصوص صغار تقراهم وزوز ميساجات تكتبهم، يتصلّحو حسب شبكة.\n- لازمك **70%** باش تنجح. تنجم تعاودو بعد ما تراجع.\n\n## كي تنجح\n\nتاخذ **شهادة DeutschPath A2**، تتثبّت منها على الإنترنت، والمستوى متاعك يطلع وحدو لـ **B1**.\n\n⚠️ للفيزا ولا للخدمة، يلزمك شهادة **رسمية** (Goethe، telc، ÖSD). المستوى هذا يحضّرك ليها: الامتحانات الرسمية تقيس نفس المهارات.\n\n**Viel Erfolg!**"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Maîtriser la grammaire du niveau A2",
+        "en": "Master A2 grammar",
+        "ar": "تتحكّم في قواعد مستوى A2"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre des textes courts de la vie quotidienne",
+        "en": "Understand short everyday texts",
+        "ar": "تفهم نصوص قصيرة من الحياة اليومية"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire des messages simples et cohérents",
+        "en": "Write simple, coherent messages",
+        "ar": "تكتب ميساجات بسيطة ومترابطة"
+       }
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "title": {
+       "fr": "Examen final A2",
+       "en": "A2 final exam",
+       "ar": "الامتحان النهائي A2"
+      },
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Letztes Jahr ___ ich noch keine Arbeit. (haben)",
+         "en": "Complete: Letztes Jahr ___ ich noch keine Arbeit. (haben)",
+         "ar": "كمّل: Letztes Jahr ___ ich noch keine Arbeit. (haben)"
+        },
+        "why": {
+         "fr": "haben au prétérit : ich hatte.",
+         "en": "haben in the Präteritum: ich hatte.",
+         "ar": "haben في الـ Präteritum: ich hatte."
+        },
+        "tag": "tense_praeteritum",
+        "ans": [
+         [
+          "hatte"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Als Kind ___ ich nicht schwimmen.",
+         "en": "Complete: Als Kind ___ ich nicht schwimmen.",
+         "ar": "كمّل: Als Kind ___ ich nicht schwimmen."
+        },
+        "why": {
+         "fr": "Passé de können : konnte.",
+         "en": "Past of können: konnte.",
+         "ar": "ماضي können: konnte."
+        },
+        "tag": "modal_verb",
+        "opts": [
+         "konnte",
+         "kann",
+         "könnte"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Hast du deine Großeltern ___?",
+         "en": "Complete: Hast du deine Großeltern ___?",
+         "ar": "كمّل: Hast du deine Großeltern ___?"
+        },
+        "why": {
+         "fr": "be- inséparable : besucht.",
+         "en": "be- inseparable: besucht.",
+         "ar": "be- ما تتفرّقش: besucht."
+        },
+        "tag": "tense_perfekt",
+        "opts": [
+         "gebesucht",
+         "besucht",
+         "besuchen"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wir sind um sechs Uhr ___. (aufstehen)",
+         "en": "Complete: Wir sind um sechs Uhr ___. (aufstehen)",
+         "ar": "كمّل: Wir sind um sechs Uhr ___. (aufstehen)"
+        },
+        "why": {
+         "fr": "Séparable : auf-ge-standen.",
+         "en": "Separable: auf-ge-standen.",
+         "ar": "يتفرّق: auf-ge-standen."
+        },
+        "tag": "tense_perfekt",
+        "ans": [
+         [
+          "aufgestanden"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : Ich lerne Deutsch, weil ich in Deutschland…",
+         "en": "Choose: Ich lerne Deutsch, weil ich in Deutschland…",
+         "ar": "اختار: Ich lerne Deutsch, weil ich in Deutschland…"
+        },
+        "why": {
+         "fr": "weil → verbe conjugué à la fin.",
+         "en": "weil → conjugated verb at the end.",
+         "ar": "weil ← الفعل المصرّف في الآخر."
+        },
+        "tag": "verb_position_subordinate",
+        "opts": [
+         "studieren will.",
+         "will studieren.",
+         "studiere will."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich weiß nicht, ___ der Laden heute geöffnet ist.",
+         "en": "Complete: Ich weiß nicht, ___ der Laden heute geöffnet ist.",
+         "ar": "كمّل: Ich weiß nicht, ___ der Laden heute geöffnet ist."
+        },
+        "why": {
+         "fr": "Question oui/non → ob.",
+         "en": "Yes/no question → ob.",
+         "ar": "إيه/لا ← ob."
+        },
+        "opts": [
+         "wenn",
+         "ob",
+         "dass"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Es ist kalt, trotzdem ___ ohne Jacke.",
+         "en": "Complete: Es ist kalt, trotzdem ___ ohne Jacke.",
+         "ar": "كمّل: Es ist kalt, trotzdem ___ ohne Jacke."
+        },
+        "why": {
+         "fr": "trotzdem + verbe + sujet.",
+         "en": "trotzdem + verb + subject.",
+         "ar": "trotzdem + فعل + فاعل."
+        },
+        "tag": "verb_position_v2",
+        "opts": [
+         "er geht",
+         "geht er",
+         "er gehen"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "Subordonnée en 1er → verbe puis sujet.",
+         "en": "Subordinate first → verb, then subject.",
+         "ar": "التابعة في الأوّل ← فعل ومن بعد فاعل."
+        },
+        "tag": "verb_position_subordinate",
+        "words": [
+         "Wenn",
+         "ich",
+         "Zeit",
+         "habe",
+         ",",
+         "besuche",
+         "ich",
+         "dich"
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich suche einen ___ Job.",
+         "en": "Complete: Ich suche einen ___ Job.",
+         "ar": "كمّل: Ich suche einen ___ Job."
+        },
+        "why": {
+         "fr": "Accusatif masculin : einen guten.",
+         "en": "Masculine accusative: einen guten.",
+         "ar": "أكوزاتيف مذكّر: einen guten."
+        },
+        "tag": "adjective_ending",
+        "opts": [
+         "guter",
+         "guten",
+         "gute"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Die ___ Wohnung ist leider zu teuer. (schön)",
+         "en": "Complete: Die ___ Wohnung ist leider zu teuer. (schön)",
+         "ar": "كمّل: Die ___ Wohnung ist leider zu teuer. (schön)"
+        },
+        "why": {
+         "fr": "Nominatif féminin après die → -e.",
+         "en": "Feminine nominative after die → -e.",
+         "ar": "نوميناتيف مؤنّث بعد die ← -e."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         [
+          "schöne"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Mein Bruder ist ___ als ich.",
+         "en": "Complete: Mein Bruder ist ___ als ich.",
+         "ar": "كمّل: Mein Bruder ist ___ als ich."
+        },
+        "why": {
+         "fr": "jung → jünger.",
+         "en": "jung → jünger.",
+         "ar": "jung ← jünger."
+        },
+        "opts": [
+         "junger",
+         "jünger",
+         "am jüngsten"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich trinke ___ Tee als Kaffee. (gern → comparatif)",
+         "en": "Complete: Ich trinke ___ Tee als Kaffee. (gern → comparatif)",
+         "ar": "كمّل: Ich trinke ___ Tee als Kaffee. (gern → comparatif)"
+        },
+        "why": {
+         "fr": "gern → lieber.",
+         "en": "gern → lieber.",
+         "ar": "gern ← lieber."
+        },
+        "ans": [
+         [
+          "lieber"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Kannst du ___ bitte helfen?",
+         "en": "Complete: Kannst du ___ bitte helfen?",
+         "ar": "كمّل: Kannst du ___ bitte helfen?"
+        },
+        "why": {
+         "fr": "helfen + datif : mir.",
+         "en": "helfen + dative: mir.",
+         "ar": "helfen + داتيف: mir."
+        },
+        "tag": "case_dative",
+        "opts": [
+         "mich",
+         "mir",
+         "ich"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich hänge das Bild an ___ Wand.",
+         "en": "Complete: Ich hänge das Bild an ___ Wand.",
+         "ar": "كمّل: Ich hänge das Bild an ___ Wand."
+        },
+        "why": {
+         "fr": "hängen (action, wohin?) → accusatif : die Wand.",
+         "en": "hängen (action, wohin?) → accusative: die Wand.",
+         "ar": "hängen (فعل، wohin?) ← أكوزاتيف: die Wand."
+        },
+        "tag": "case_accusative",
+        "opts": [
+         "der",
+         "die",
+         "den"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Wir treffen ___ morgen vor dem Bahnhof.",
+         "en": "Complete: Wir treffen ___ morgen vor dem Bahnhof.",
+         "ar": "كمّل: Wir treffen ___ morgen vor dem Bahnhof."
+        },
+        "why": {
+         "fr": "wir → uns.",
+         "en": "wir → uns.",
+         "ar": "wir ← uns."
+        },
+        "tag": "pronoun",
+        "ans": [
+         [
+          "uns"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Nächstes Jahr ___ ich eine Ausbildung machen.",
+         "en": "Complete: Nächstes Jahr ___ ich eine Ausbildung machen.",
+         "ar": "كمّل: Nächstes Jahr ___ ich eine Ausbildung machen."
+        },
+        "why": {
+         "fr": "Futur : ich werde + infinitif.",
+         "en": "Future: ich werde + infinitive.",
+         "ar": "مستقبل: ich werde + مصدر."
+        },
+        "tag": "verb_conjugation",
+        "opts": [
+         "werde",
+         "wird",
+         "würde"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "La demande la plus polie :",
+         "en": "The most polite request:",
+         "ar": "أكثر طلب مؤدّب:"
+        },
+        "why": {
+         "fr": "Konjunktiv II : Könnten Sie bitte…?",
+         "en": "Konjunktiv II: Könnten Sie bitte…?",
+         "ar": "Konjunktiv II: Könnten Sie bitte…؟"
+        },
+        "tag": "register",
+        "opts": [
+         "Geben Sie mir das Formular!",
+         "Könnten Sie mir bitte das Formular geben?",
+         "Ich will das Formular."
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "LISTENING",
+        "obj": 2,
+        "q": {
+         "fr": "Annonce : « Wegen einer Störung fällt der RE 5 heute aus. » Que se passe-t-il ?",
+         "en": "Announcement: \"Wegen einer Störung fällt der RE 5 heute aus.\" What is happening?",
+         "ar": "إعلان: « Wegen einer Störung fällt der RE 5 heute aus. » شنوّة صاير؟"
+        },
+        "why": {
+         "fr": "ausfallen = être supprimé.",
+         "en": "ausfallen = to be cancelled.",
+         "ar": "ausfallen = يتنحّى."
+        },
+        "opts": [
+         {
+          "fr": "Le train RE 5 a du retard.",
+          "en": "The RE 5 train is late.",
+          "ar": "التران RE 5 متأخّر."
+         },
+         {
+          "fr": "Le train RE 5 est supprimé aujourd’hui.",
+          "en": "The RE 5 train is cancelled today.",
+          "ar": "التران RE 5 تنحّى اليوم."
+         },
+         {
+          "fr": "Le train RE 5 change de voie.",
+          "en": "The RE 5 train changes platform.",
+          "ar": "التران RE 5 بدّل الرصيف."
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Die Jacke ist zu klein, sie ___ mir nicht.",
+         "en": "Complete: Die Jacke ist zu klein, sie ___ mir nicht.",
+         "ar": "كمّل: Die Jacke ist zu klein, sie ___ mir nicht."
+        },
+        "why": {
+         "fr": "Taille → passen.",
+         "en": "Size → passen.",
+         "ar": "القدّ ← passen."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "passt",
+         "steht",
+         "gefällt"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "« Ich sage für Samstag ab » veut dire…",
+         "en": "\"Ich sage für Samstag ab\" means…",
+         "ar": "« Ich sage für Samstag ab » معناها…"
+        },
+        "why": {
+         "fr": "absagen = annuler, refuser.",
+         "en": "absagen = to cancel, decline.",
+         "ar": "absagen = يبطّل، يرفض."
+        },
+        "opts": [
+         {
+          "fr": "J’accepte pour samedi.",
+          "en": "I accept for Saturday.",
+          "ar": "نقبل السبت."
+         },
+         {
+          "fr": "J’annule / je refuse pour samedi.",
+          "en": "I’m cancelling / declining for Saturday.",
+          "ar": "نبطّل / نرفض السبت."
+         },
+         {
+          "fr": "J’invite samedi.",
+          "en": "I’m inviting on Saturday.",
+          "ar": "نعرض السبت."
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tf",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Texte : « Liebe Mieter, ab Montag wird der Aufzug repariert. Bitte benutzen Sie bis Freitag die Treppe. » → L’ascenseur ne marchera pas jusqu’à vendredi.",
+         "en": "Text: \"Liebe Mieter, ab Montag wird der Aufzug repariert. Bitte benutzen Sie bis Freitag die Treppe.\" → The lift won’t work until Friday.",
+         "ar": "نص: « Liebe Mieter, ab Montag wird der Aufzug repariert. Bitte benutzen Sie bis Freitag die Treppe. » ← الأسنسور ما يخدمش حتى للجمعة."
+        },
+        "why": {
+         "fr": "Le lift est réparé à partir de lundi ; il faut prendre l’escalier jusqu’à vendredi.",
+         "en": "The lift is being repaired from Monday; use the stairs until Friday.",
+         "ar": "الأسنسور يتصلّح من الاثنين؛ لازم تطلع في الدروج حتى للجمعة."
+        },
+        "ok": true
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Texte : « Sehr geehrte Frau Haddad, bitte bringen Sie zur Anmeldung Ihren Pass und den Mietvertrag mit. » Qu’est-ce que Mme Haddad doit apporter ?",
+         "en": "Text: \"Sehr geehrte Frau Haddad, bitte bringen Sie zur Anmeldung Ihren Pass und den Mietvertrag mit.\" What must Ms Haddad bring?",
+         "ar": "نص: « Sehr geehrte Frau Haddad, bitte bringen Sie zur Anmeldung Ihren Pass und den Mietvertrag mit. » شنوّة لازم تجيب مدام حدّاد؟"
+        },
+        "why": {
+         "fr": "Pass = passeport ; Mietvertrag = contrat de location.",
+         "en": "Pass = passport; Mietvertrag = rental contract.",
+         "ar": "Pass = باسبور؛ Mietvertrag = عقد الكراء."
+        },
+        "opts": [
+         {
+          "fr": "Son passeport et son contrat de location.",
+          "en": "Her passport and her rental contract.",
+          "ar": "الباسبور وعقد الكراء."
+         },
+         {
+          "fr": "Une photo et un formulaire.",
+          "en": "A photo and a form.",
+          "ar": "تصويرة وفورميلار."
+         },
+         {
+          "fr": "Son contrat de travail.",
+          "en": "Her employment contract.",
+          "ar": "عقد الخدمة."
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "Pronom réfléchi juste après le verbe.",
+         "en": "Reflexive pronoun right after the verb.",
+         "ar": "الضمير الانعكاسي طول بعد الفعل."
+        },
+        "tag": "word_order",
+        "words": [
+         "Ich",
+         "freue",
+         "mich",
+         "auf",
+         "die",
+         "Ferien"
+        ]
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Écris un message (4 à 5 phrases) à un ami : raconte ton dernier week-end (au passé) et dis pourquoi c’était bien ou pas (weil).",
+         "en": "Write a message (4 to 5 sentences) to a friend: tell them about your last weekend (in the past) and say why it was good or not (weil).",
+         "ar": "اكتب ميساج (4 لـ 5 جمل) لصاحبك: احكيلو على الويكاند اللي فات (في الماضي) وقلّو علاش كان باهي ولا لا (weil)."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Hallo Jonas, mein Wochenende war super! Am Samstag habe ich zuerst eingekauft, dann bin ich mit meiner Schwester ans Meer gefahren. Am Sonntag haben wir bei meinen Eltern gegessen. Es war schön, weil die ganze Familie da war. Und du? Viele Grüße, Mehdi",
+         "en": "Example of a good answer: Hallo Jonas, mein Wochenende war super! Am Samstag habe ich zuerst eingekauft, dann bin ich mit meiner Schwester ans Meer gefahren. Am Sonntag haben wir bei meinen Eltern gegessen. Es war schön, weil die ganze Familie da war. Und du? Viele Grüße, Mehdi",
+         "ar": "مثال على جواب باهي: Hallo Jonas, mein Wochenende war super! Am Samstag habe ich zuerst eingekauft, dann bin ich mit meiner Schwester ans Meer gefahren. Am Sonntag haben wir bei meinen Eltern gegessen. Es war schön, weil die ganze Familie da war. Und du? Viele Grüße, Mehdi"
+        },
+        "pts": 3,
+        "sample": "Hallo Jonas, mein Wochenende war super! Am Samstag habe ich zuerst eingekauft, dann bin ich mit meiner Schwester ans Meer gefahren. Am Sonntag haben wir bei meinen Eltern gegessen. Es war schön, weil die ganze Familie da war. Und du? Viele Grüße, Mehdi",
+        "rubric": "A2 final exam, writing. Full credit if the message has a greeting and closing, tells at least three past activities with correct Perfekt (haben/sein + participle) or Präteritum of sein/haben, uses sequencing words (zuerst, dann, danach) with verb-second word order, and gives a reason with weil (verb at the end). Partial credit if one or two of these elements are missing or there are frequent errors. Ignore minor spelling mistakes."
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Écris un e-mail formel court (3 à 4 phrases) au Bürgeramt : tu veux un rendez-vous pour la déclaration de domicile et tu demandes quels documents apporter.",
+         "en": "Write a short formal email (3 to 4 sentences) to the Bürgeramt: you want an appointment to register your address and you ask which documents to bring.",
+         "ar": "اكتب إيميل رسمي قصير (3 لـ 4 جمل) للـ Bürgeramt: تحب موعد للـ Anmeldung وتسأل شنوّة الأوراق اللي لازم تجيبهم."
+        },
+        "why": {
+         "fr": "Exemple de bonne réponse : Sehr geehrte Damen und Herren, ich bin neu in Köln und möchte einen Termin für die Anmeldung vereinbaren. Könnten Sie mir bitte sagen, welche Unterlagen ich mitbringen muss? Vielen Dank im Voraus. Mit freundlichen Grüßen, Sarra Mansour",
+         "en": "Example of a good answer: Sehr geehrte Damen und Herren, ich bin neu in Köln und möchte einen Termin für die Anmeldung vereinbaren. Könnten Sie mir bitte sagen, welche Unterlagen ich mitbringen muss? Vielen Dank im Voraus. Mit freundlichen Grüßen, Sarra Mansour",
+         "ar": "مثال على جواب باهي: Sehr geehrte Damen und Herren, ich bin neu in Köln und möchte einen Termin für die Anmeldung vereinbaren. Könnten Sie mir bitte sagen, welche Unterlagen ich mitbringen muss? Vielen Dank im Voraus. Mit freundlichen Grüßen, Sarra Mansour"
+        },
+        "pts": 3,
+        "sample": "Sehr geehrte Damen und Herren, ich bin neu in Köln und möchte einen Termin für die Anmeldung vereinbaren. Könnten Sie mir bitte sagen, welche Unterlagen ich mitbringen muss? Vielen Dank im Voraus. Mit freundlichen Grüßen, Sarra Mansour",
+        "rubric": "A2 final exam, formal writing. Full credit if the email uses a formal greeting and closing (Sehr geehrte Damen und Herren / Mit freundlichen Grüßen), uses Sie, asks for an appointment for the Anmeldung, and politely asks which documents are needed (ideally with könnten and an indirect question with the verb at the end). Partial credit if the register is informal or one request is missing. Ignore minor spelling mistakes."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1382 @@
+{
+ "cefr": "A0",
+ "modules": [
+  {
+   "slug": "se-reperer",
+   "title": {
+    "fr": "Se repérer au quotidien",
+    "en": "Finding your way around",
+    "ar": "تتصرّف في اليومي"
+   },
+   "description": {
+    "fr": "La météo, la ville et ses panneaux, épeler son nom et remplir un formulaire.",
+    "en": "Weather, the town and its signs, spelling your name and filling in a form.",
+    "ar": "الطقس، المدينة واللافتات، تهجّي اسمك وتعمّر استمارة."
+   },
+   "lessons": [
+    {
+     "slug": "meteo-et-saisons",
+     "title": {
+      "fr": "La météo et les saisons",
+      "en": "Weather and seasons",
+      "ar": "الطقس والفصول"
+     },
+     "summary": {
+      "fr": "Parler du temps qu’il fait : Es ist kalt. Es regnet.",
+      "en": "Talk about the weather: Es ist kalt. Es regnet.",
+      "ar": "تحكي على الطقس: Es ist kalt. Es regnet."
+     },
+     "min": 20,
+     "explain": {
+      "fr": "## Wie ist das Wetter ?\n\nPour la météo, l’allemand utilise le sujet **es** (comme « il » dans « il pleut ») :\n\n| | |\n|---|---|\n| Es ist **warm / heiß** | il fait chaud / très chaud |\n| Es ist **kalt** | il fait froid |\n| Es ist **sonnig** / Die Sonne scheint | il fait soleil |\n| Es **regnet** | il pleut |\n| Es **schneit** | il neige |\n| Es ist **windig** | il y a du vent |\n| Es ist **bewölkt** | c’est nuageux |\n\n## Températures\n\n*Es sind **30 Grad**.* (pluriel : es **sind**) · *Es ist minus fünf Grad.* · *Wie viel Grad sind es?*\n\n## Les saisons (toutes masculines)\n\n**der Frühling** printemps · **der Sommer** été · **der Herbst** automne · **der Winter** hiver\n\n« En été » = **im** Sommer (im = in + dem), comme pour les mois : *im Juli*.\n\n## Tunisie ↔ Allemagne\n\n*Im Sommer ist es in Tunesien sehr heiß, oft 40 Grad.* · *In Deutschland ist es im Winter kalt und es regnet oft.*\n\nPetite phrase pratique pour parler avec les Allemands (ils adorent parler du temps !) : ***Schönes Wetter heute, oder?***",
+      "en": "## Wie ist das Wetter?\n\nFor weather German uses the subject **es** (like “it” in “it’s raining”):\n\n| | |\n|---|---|\n| Es ist **warm / heiß** | it’s warm / hot |\n| Es ist **kalt** | it’s cold |\n| Es ist **sonnig** / Die Sonne scheint | it’s sunny |\n| Es **regnet** | it’s raining |\n| Es **schneit** | it’s snowing |\n| Es ist **windig** | it’s windy |\n| Es ist **bewölkt** | it’s cloudy |\n\n## Temperatures\n\n*Es sind **30 Grad**.* (plural: es **sind**) · *Es ist minus fünf Grad.* · *Wie viel Grad sind es?*\n\n## Seasons (all masculine)\n\n**der Frühling** spring · **der Sommer** summer · **der Herbst** autumn · **der Winter** winter\n\n“In summer” = **im** Sommer (im = in + dem), as with months: *im Juli*.\n\n## Tunisia ↔ Germany\n\n*Im Sommer ist es in Tunesien sehr heiß, oft 40 Grad.* · *In Deutschland ist es im Winter kalt und es regnet oft.*\n\nHandy small-talk line (Germans love talking about the weather!): ***Schönes Wetter heute, oder?***",
+      "ar": "## Wie ist das Wetter؟\n\nللطقس، الألماني يستعمل **es** كفاعل:\n\n| | |\n|---|---|\n| Es ist **warm / heiß** | الدنيا سخونة / سخانة برشا |\n| Es ist **kalt** | الدنيا برد |\n| Es ist **sonnig** / Die Sonne scheint | فمّا شمس |\n| Es **regnet** | تصبّ المطر |\n| Es **schneit** | تطيح الثلج |\n| Es ist **windig** | فمّا ريح |\n| Es ist **bewölkt** | مغيّمة |\n\n## درجات الحرارة\n\n*Es sind **30 Grad**.* (جمع: es **sind**) · *Es ist minus fünf Grad.* · *Wie viel Grad sind es?*\n\n## الفصول (الكل مذكّر)\n\n**der Frühling** الربيع · **der Sommer** الصيف · **der Herbst** الخريف · **der Winter** الشتاء\n\n«في الصيف» = **im** Sommer (im = in + dem)، كيف الشهور: *im Juli*.\n\n## تونس ↔ ألمانيا\n\n*Im Sommer ist es in Tunesien sehr heiß, oft 40 Grad.* · *In Deutschland ist es im Winter kalt und es regnet oft.*\n\nجملة تنفعك باش تحلّ الحديث مع الألمان (يموتو على الحديث على الطقس!): ***Schönes Wetter heute, oder?***"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Décrire la météo avec es",
+        "en": "Describe the weather with es",
+        "ar": "توصف الطقس بـ es"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Nommer les saisons et utiliser im",
+        "en": "Name the seasons and use im",
+        "ar": "تسمّي الفصول وتستعمل im"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Comparer le climat tunisien et allemand",
+        "en": "Compare the Tunisian and German climate",
+        "ar": "تقارن طقس تونس وألمانيا"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Heute ist es sonnig und warm.",
+       "fr": "Aujourd’hui il fait beau et chaud.",
+       "en": "Today it’s sunny and warm.",
+       "ar": "اليوم فمّا شمس والدنيا سخونة."
+      },
+      {
+       "de": "Es regnet schon den ganzen Tag.",
+       "fr": "Il pleut depuis toute la journée.",
+       "en": "It has been raining all day.",
+       "ar": "تصبّ المطر من الصباح."
+      },
+      {
+       "de": "Im Winter schneit es in Berlin.",
+       "fr": "En hiver il neige à Berlin.",
+       "en": "In winter it snows in Berlin.",
+       "ar": "في الشتاء تطيح الثلج في برلين."
+      },
+      {
+       "de": "Im August sind es in Tunis oft 38 Grad.",
+       "fr": "En août il fait souvent 38 degrés à Tunis.",
+       "en": "In August it’s often 38 degrees in Tunis.",
+       "ar": "في أوت ياسر مرّات 38 درجة في تونس."
+      },
+      {
+       "de": "Schönes Wetter heute, oder?",
+       "fr": "Beau temps aujourd’hui, non ?",
+       "en": "Nice weather today, isn’t it?",
+       "ar": "طقس مزيان اليوم، موش هكّا؟"
+      },
+      {
+       "de": "Im Herbst ist es oft windig.",
+       "fr": "En automne il y a souvent du vent.",
+       "en": "In autumn it’s often windy.",
+       "ar": "في الخريف ياسر مرّات فمّا ريح."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Wetter",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "temps (météo)",
+       "en": "weather",
+       "ar": "الطقس"
+      },
+      {
+       "de": "Sonne",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "soleil",
+       "en": "sun",
+       "ar": "الشمس"
+      },
+      {
+       "de": "Regen",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "pluie",
+       "en": "rain",
+       "ar": "المطر"
+      },
+      {
+       "de": "Schnee",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "neige",
+       "en": "snow",
+       "ar": "الثلج"
+      },
+      {
+       "de": "regnen",
+       "pos": "VERB",
+       "fr": "pleuvoir",
+       "en": "to rain",
+       "ar": "تصبّ المطر"
+      },
+      {
+       "de": "warm",
+       "pos": "ADJECTIVE",
+       "fr": "chaud",
+       "en": "warm",
+       "ar": "سخون"
+      },
+      {
+       "de": "heiß",
+       "pos": "ADJECTIVE",
+       "fr": "très chaud",
+       "en": "hot",
+       "ar": "سخون برشا"
+      },
+      {
+       "de": "kalt",
+       "pos": "ADJECTIVE",
+       "fr": "froid",
+       "en": "cold",
+       "ar": "بارد"
+      },
+      {
+       "de": "windig",
+       "pos": "ADJECTIVE",
+       "fr": "venteux",
+       "en": "windy",
+       "ar": "فيه ريح"
+      },
+      {
+       "de": "Frühling",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "printemps",
+       "en": "spring",
+       "ar": "الربيع"
+      },
+      {
+       "de": "Sommer",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "été",
+       "en": "summer",
+       "ar": "الصيف"
+      },
+      {
+       "de": "Herbst",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "automne",
+       "en": "autumn",
+       "ar": "الخريف"
+      },
+      {
+       "de": "Winter",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "hiver",
+       "en": "winter",
+       "ar": "الشتاء"
+      },
+      {
+       "de": "Grad",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "degré",
+       "en": "degree",
+       "ar": "درجة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Il pleut.",
+        "en": "Choose: It’s raining.",
+        "ar": "اختار: تصبّ المطر."
+       },
+       "why": {
+        "fr": "es regnet.",
+        "en": "es regnet.",
+        "ar": "es regnet."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "Es regnet.",
+        "Es ist Regen.",
+        "Er regnet."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Les saisons.",
+        "en": "Seasons.",
+        "ar": "الفصول."
+       },
+       "pairs": [
+        [
+         "der Frühling",
+         {
+          "fr": "printemps",
+          "en": "spring",
+          "ar": "الربيع"
+         }
+        ],
+        [
+         "der Sommer",
+         {
+          "fr": "été",
+          "en": "summer",
+          "ar": "الصيف"
+         }
+        ],
+        [
+         "der Herbst",
+         {
+          "fr": "automne",
+          "en": "autumn",
+          "ar": "الخريف"
+         }
+        ],
+        [
+         "der Winter",
+         {
+          "fr": "hiver",
+          "en": "winter",
+          "ar": "الشتاء"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : ___ Sommer ist es in Tunesien heiß.",
+        "en": "Complete: ___ Sommer ist es in Tunesien heiß.",
+        "ar": "كمّل: ___ Sommer ist es in Tunesien heiß."
+       },
+       "why": {
+        "fr": "im Sommer.",
+        "en": "im Sommer.",
+        "ar": "im Sommer."
+       },
+       "tag": "time_preposition",
+       "ans": [
+        [
+         "Im",
+         "im"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Es ___ 25 Grad.",
+        "en": "Choose: Es ___ 25 Grad.",
+        "ar": "اختار: Es ___ 25 Grad."
+       },
+       "why": {
+        "fr": "Degrés au pluriel → sind.",
+        "en": "Degrees are plural → sind.",
+        "ar": "الدرجات جمع ← sind."
+       },
+       "tag": "verb_sein",
+       "opts": [
+        "ist",
+        "sind",
+        "hat"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Vrai ou faux ? Es schneit. = Il fait soleil.",
+        "en": "True or false? Es schneit. = It’s sunny.",
+        "ar": "صحيح ولا غالط؟ Es schneit. = فمّا شمس."
+       },
+       "why": {
+        "fr": "Faux : es schneit = il neige.",
+        "en": "False: es schneit = it’s snowing.",
+        "ar": "غالط: es schneit = تطيح الثلج."
+       },
+       "ok": false
+      },
+      {
+       "t": "order",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Complément de temps en tête → verbe 2e.",
+        "en": "Time phrase first → verb 2nd.",
+        "ar": "الوقت في الأوّل ← الفعل ثاني."
+       },
+       "tag": "word_order",
+       "words": [
+        "Im",
+        "Winter",
+        "ist",
+        "es",
+        "in",
+        "Deutschland",
+        "kalt"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que signifie : Es ist sehr heiß.",
+         "en": "What does this mean: Es ist sehr heiß.",
+         "ar": "شنوّة معناها: Es ist sehr heiß."
+        },
+        "why": {
+         "fr": "heiß = très chaud.",
+         "en": "heiß = hot.",
+         "ar": "heiß = سخون برشا."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         {
+          "fr": "Il fait très froid.",
+          "en": "It’s very cold.",
+          "ar": "الدنيا برد برشا."
+         },
+         {
+          "fr": "Il fait très chaud.",
+          "en": "It’s very hot.",
+          "ar": "الدنيا سخونة برشا."
+         },
+         {
+          "fr": "Il y a du vent.",
+          "en": "It’s windy.",
+          "ar": "فمّا ريح."
+         }
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Der Winter, der Frühling, der Sommer und der ___.",
+         "en": "Complete: Der Winter, der Frühling, der Sommer und der ___.",
+         "ar": "كمّل: Der Winter, der Frühling, der Sommer und der ___."
+        },
+        "why": {
+         "fr": "der Herbst.",
+         "en": "der Herbst.",
+         "ar": "der Herbst."
+        },
+        "tag": "spelling",
+        "ans": [
+         [
+          "Herbst"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "SPEAKING",
+        "obj": 3,
+        "q": {
+         "fr": "Traduis : En été il fait chaud en Tunisie.",
+         "en": "Translate: In summer it’s hot in Tunisia.",
+         "ar": "ترجم: في الصيف الدنيا سخونة في تونس."
+        },
+        "why": {
+         "fr": "Im Sommer ist es in Tunesien heiß.",
+         "en": "Im Sommer ist es in Tunesien heiß.",
+         "ar": "Im Sommer ist es in Tunesien heiß."
+        },
+        "tag": "word_order",
+        "ans": [
+         "Im Sommer ist es in Tunesien heiß.",
+         "In Tunesien ist es im Sommer heiß.",
+         "Im Sommer ist es heiß in Tunesien.",
+         "Im Sommer ist es in Tunesien warm."
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : Wie ist das Wetter? – ___",
+         "en": "Choose: Wie ist das Wetter? – ___",
+         "ar": "اختار: Wie ist das Wetter? – ___"
+        },
+        "why": {
+         "fr": "Es ist bewölkt = c’est nuageux.",
+         "en": "Es ist bewölkt = it’s cloudy.",
+         "ar": "Es ist bewölkt = مغيّمة."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "Es ist bewölkt.",
+         "Es ist zwölf Uhr.",
+         "Es ist Montag."
+        ],
+        "ok": 0
+       }
+      ]
+     }
+    },
+    {
+     "slug": "en-ville-panneaux",
+     "title": {
+      "fr": "En ville : lieux et panneaux",
+      "en": "In town: places and signs",
+      "ar": "في المدينة: البلايص واللافتات"
+     },
+     "summary": {
+      "fr": "Reconnaître les lieux et les panneaux indispensables, demander Wo ist…?",
+      "en": "Recognise key places and signs, ask Wo ist…?",
+      "ar": "تعرف البلايص واللافتات المهمّين، وتسأل Wo ist…؟"
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Les lieux de la ville\n\n*der Bahnhof* (gare) · *die Apotheke* (pharmacie) · *der Supermarkt* · *die Bank* · *die Post* · *das Krankenhaus* (hôpital) · *die Haltestelle* (arrêt de bus/tram) · *die Toilette* · *das Rathaus* (mairie)\n\n## Demander où c’est\n\n- ***Entschuldigung, wo ist** der Bahnhof?* — Pardon, où est la gare ?\n- ***Gibt es hier** eine Apotheke?* — Y a-t-il une pharmacie ici ?\n- Réponses : *Da vorne.* (là-devant) · *Links.* (à gauche) · *Rechts.* (à droite) · *Geradeaus.* (tout droit) · *Gleich um die Ecke.* (juste au coin)\n\nAprès *es gibt*, on met l’**accusatif** : *Es gibt **einen** Supermarkt* (der → einen). *eine / ein* ne changent pas.\n\n## Panneaux à connaître absolument\n\n| Panneau | Sens |\n|---|---|\n| **Eingang / Ausgang** | entrée / sortie |\n| **Notausgang** | sortie de secours |\n| **Geöffnet / Geschlossen** | ouvert / fermé |\n| **Drücken / Ziehen** | pousser / tirer |\n| **Rauchen verboten** | interdit de fumer |\n| **Kasse** | caisse |\n| **Damen / Herren** | femmes / hommes (toilettes) |\n| **Gleis 3** | voie 3 (gare) |\n| **Notruf 112** | numéro d’urgence |\n\n## Bon à savoir\n\nEn Allemagne, beaucoup de magasins sont **fermés le dimanche** (*Sonntag geschlossen*). Les pharmacies de garde s’appellent **Notdienst**.",
+      "en": "## Places in town\n\n*der Bahnhof* (station) · *die Apotheke* (pharmacy) · *der Supermarkt* · *die Bank* · *die Post* · *das Krankenhaus* (hospital) · *die Haltestelle* (bus/tram stop) · *die Toilette* · *das Rathaus* (town hall)\n\n## Asking where it is\n\n- ***Entschuldigung, wo ist** der Bahnhof?* — Excuse me, where is the station?\n- ***Gibt es hier** eine Apotheke?* — Is there a pharmacy here?\n- Answers: *Da vorne.* (up ahead) · *Links.* (left) · *Rechts.* (right) · *Geradeaus.* (straight on) · *Gleich um die Ecke.* (just round the corner)\n\nAfter *es gibt* use the **accusative**: *Es gibt **einen** Supermarkt* (der → einen). *eine / ein* don’t change.\n\n## Signs you must know\n\n| Sign | Meaning |\n|---|---|\n| **Eingang / Ausgang** | entrance / exit |\n| **Notausgang** | emergency exit |\n| **Geöffnet / Geschlossen** | open / closed |\n| **Drücken / Ziehen** | push / pull |\n| **Rauchen verboten** | no smoking |\n| **Kasse** | till / checkout |\n| **Damen / Herren** | ladies / gents |\n| **Gleis 3** | platform 3 |\n| **Notruf 112** | emergency number |\n\n## Good to know\n\nIn Germany many shops are **closed on Sundays** (*Sonntag geschlossen*). Duty pharmacies are called **Notdienst**.",
+      "ar": "## بلايص المدينة\n\n*der Bahnhof* (المحطّة) · *die Apotheke* (الفرمسيان) · *der Supermarkt* · *die Bank* · *die Post* (البوسطة) · *das Krankenhaus* (السبيطار) · *die Haltestelle* (المحطّة متاع الكار/الترام) · *die Toilette* · *das Rathaus* (البلدية)\n\n## تسأل وين\n\n- ***Entschuldigung, wo ist** der Bahnhof?* — سامحني، وين المحطّة؟\n- ***Gibt es hier** eine Apotheke?* — فمّا فرمسيان هوني؟\n- الأجوبة: *Da vorne.* (القدّام) · *Links.* (على اليسار) · *Rechts.* (على اليمين) · *Geradeaus.* (طول) · *Gleich um die Ecke.* (في الكوان)\n\nبعد *es gibt* نستعملو **الأكوزاتيف**: *Es gibt **einen** Supermarkt* (der ← einen). *eine / ein* ما يتبدّلوش.\n\n## لافتات لازم تعرفهم\n\n| اللافتة | المعنى |\n|---|---|\n| **Eingang / Ausgang** | دخول / خروج |\n| **Notausgang** | خروج نجدة |\n| **Geöffnet / Geschlossen** | محلول / مسكّر |\n| **Drücken / Ziehen** | ادفع / جبد |\n| **Rauchen verboten** | ممنوع التدخين |\n| **Kasse** | الكاسة |\n| **Damen / Herren** | نساء / رجال |\n| **Gleis 3** | الرصيف 3 (في المحطّة) |\n| **Notruf 112** | رقم النجدة |\n\n## باش تعرف\n\nفي ألمانيا برشا حوانت **مسكّرين نهار الأحد** (*Sonntag geschlossen*). الفرمسيان متاع الليل يسمّيوه **Notdienst**."
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Nommer les lieux importants de la ville",
+        "en": "Name important places in town",
+        "ar": "تسمّي البلايص المهمّة في المدينة"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Demander où se trouve un lieu et comprendre la réponse",
+        "en": "Ask where a place is and understand the answer",
+        "ar": "تسأل وين بلاصة وتفهم الجواب"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre les panneaux du quotidien",
+        "en": "Understand everyday signs",
+        "ar": "تفهم اللافتات اليومية"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Entschuldigung, wo ist der Bahnhof? – Geradeaus und dann links.",
+       "fr": "Pardon, où est la gare ? – Tout droit puis à gauche.",
+       "en": "Excuse me, where’s the station? – Straight on and then left.",
+       "ar": "سامحني، وين المحطّة؟ – طول ومن بعد على اليسار."
+      },
+      {
+       "de": "Gibt es hier eine Apotheke?",
+       "fr": "Y a-t-il une pharmacie ici ?",
+       "en": "Is there a pharmacy here?",
+       "ar": "فمّا فرمسيان هوني؟"
+      },
+      {
+       "de": "Es gibt einen Supermarkt gleich um die Ecke.",
+       "fr": "Il y a un supermarché juste au coin.",
+       "en": "There’s a supermarket just round the corner.",
+       "ar": "فمّا سوبرمارشي في الكوان."
+      },
+      {
+       "de": "Die Tür ist zu. Da steht „Ziehen“.",
+       "fr": "La porte est fermée. C’est écrit « tirer ».",
+       "en": "The door is shut. It says “pull”.",
+       "ar": "الباب مسكّر. مكتوب «جبد»."
+      },
+      {
+       "de": "Der Zug fährt von Gleis 4.",
+       "fr": "Le train part de la voie 4.",
+       "en": "The train leaves from platform 4.",
+       "ar": "الترين يخرج من الرصيف 4."
+      },
+      {
+       "de": "Sonntag geschlossen.",
+       "fr": "Fermé le dimanche.",
+       "en": "Closed on Sundays.",
+       "ar": "مسكّر نهار الأحد."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Bahnhof",
+       "art": "der",
+       "pl": "Bahnhöfe",
+       "pos": "NOUN",
+       "fr": "gare",
+       "en": "station",
+       "ar": "المحطّة (ترينو)"
+      },
+      {
+       "de": "Apotheke",
+       "art": "die",
+       "pl": "Apotheken",
+       "pos": "NOUN",
+       "fr": "pharmacie",
+       "en": "pharmacy",
+       "ar": "فرمسيان"
+      },
+      {
+       "de": "Krankenhaus",
+       "art": "das",
+       "pl": "Krankenhäuser",
+       "pos": "NOUN",
+       "fr": "hôpital",
+       "en": "hospital",
+       "ar": "سبيطار"
+      },
+      {
+       "de": "Haltestelle",
+       "art": "die",
+       "pl": "Haltestellen",
+       "pos": "NOUN",
+       "fr": "arrêt (bus, tram)",
+       "en": "stop (bus, tram)",
+       "ar": "محطّة (كار)"
+      },
+      {
+       "de": "Eingang",
+       "art": "der",
+       "pl": "Eingänge",
+       "pos": "NOUN",
+       "fr": "entrée",
+       "en": "entrance",
+       "ar": "دخول"
+      },
+      {
+       "de": "Ausgang",
+       "art": "der",
+       "pl": "Ausgänge",
+       "pos": "NOUN",
+       "fr": "sortie",
+       "en": "exit",
+       "ar": "خروج"
+      },
+      {
+       "de": "geöffnet",
+       "pos": "ADJECTIVE",
+       "fr": "ouvert",
+       "en": "open",
+       "ar": "محلول"
+      },
+      {
+       "de": "geschlossen",
+       "pos": "ADJECTIVE",
+       "fr": "fermé",
+       "en": "closed",
+       "ar": "مسكّر"
+      },
+      {
+       "de": "links",
+       "pos": "ADVERB",
+       "fr": "à gauche",
+       "en": "left",
+       "ar": "على اليسار"
+      },
+      {
+       "de": "rechts",
+       "pos": "ADVERB",
+       "fr": "à droite",
+       "en": "right",
+       "ar": "على اليمين"
+      },
+      {
+       "de": "geradeaus",
+       "pos": "ADVERB",
+       "fr": "tout droit",
+       "en": "straight on",
+       "ar": "طول"
+      },
+      {
+       "de": "verboten",
+       "pos": "ADJECTIVE",
+       "fr": "interdit",
+       "en": "forbidden",
+       "ar": "ممنوع"
+      },
+      {
+       "de": "es gibt",
+       "pos": "PHRASE",
+       "fr": "il y a",
+       "en": "there is / there are",
+       "ar": "فمّا",
+       "exDe": "Es gibt hier keinen Bahnhof.",
+       "exTr": {
+        "fr": "Il n’y a pas de gare ici.",
+        "en": "There’s no station here.",
+        "ar": "ما فمّاش محطّة هوني."
+       }
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Les panneaux.",
+        "en": "Signs.",
+        "ar": "اللافتات."
+       },
+       "pairs": [
+        [
+         "Ausgang",
+         {
+          "fr": "sortie",
+          "en": "exit",
+          "ar": "خروج"
+         }
+        ],
+        [
+         "Drücken",
+         {
+          "fr": "pousser",
+          "en": "push",
+          "ar": "ادفع"
+         }
+        ],
+        [
+         "Ziehen",
+         {
+          "fr": "tirer",
+          "en": "pull",
+          "ar": "جبد"
+         }
+        ],
+        [
+         "Geschlossen",
+         {
+          "fr": "fermé",
+          "en": "closed",
+          "ar": "مسكّر"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Pardon, où est la pharmacie ?",
+        "en": "Choose: Excuse me, where is the pharmacy?",
+        "ar": "اختار: سامحني، وين الفرمسيان؟"
+       },
+       "why": {
+        "fr": "Entschuldigung, wo ist…?",
+        "en": "Entschuldigung, wo ist…?",
+        "ar": "Entschuldigung, wo ist…?"
+       },
+       "tag": "question_word",
+       "opts": [
+        "Entschuldigung, wo ist die Apotheke?",
+        "Entschuldigung, wer ist die Apotheke?",
+        "Entschuldigung, wohin Apotheke?"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Gibt es hier ___ Supermarkt? (der Supermarkt)",
+        "en": "Complete: Gibt es hier ___ Supermarkt? (der Supermarkt)",
+        "ar": "كمّل: Gibt es hier ___ Supermarkt? (der Supermarkt)"
+       },
+       "why": {
+        "fr": "es gibt + accusatif : einen.",
+        "en": "es gibt + accusative: einen.",
+        "ar": "es gibt + أكوزاتيف: einen."
+       },
+       "tag": "accusative_masculine",
+       "ans": [
+        [
+         "einen"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "Que signifie : Rauchen verboten",
+        "en": "What does this mean: Rauchen verboten",
+        "ar": "شنوّة معناها: Rauchen verboten"
+       },
+       "why": {
+        "fr": "verboten = interdit.",
+        "en": "verboten = forbidden.",
+        "ar": "verboten = ممنوع."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        {
+         "fr": "Fumer interdit",
+         "en": "No smoking",
+         "ar": "ممنوع التدخين"
+        },
+        {
+         "fr": "Zone fumeurs",
+         "en": "Smoking area",
+         "ar": "بلاصة التدخين"
+        },
+        {
+         "fr": "Fumer ici",
+         "en": "Smoke here",
+         "ar": "دخّن هوني"
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "Vrai ou faux ? En Allemagne, le numéro d’urgence (Notruf) est le 112.",
+        "en": "True or false? In Germany the emergency number (Notruf) is 112.",
+        "ar": "صحيح ولا غالط؟ في ألمانيا رقم النجدة (Notruf) هو 112."
+       },
+       "why": {
+        "fr": "Vrai : 112 est le numéro d’urgence en Allemagne (et en Europe).",
+        "en": "True: 112 is the emergency number in Germany (and Europe).",
+        "ar": "صحيح: 112 هو رقم النجدة في ألمانيا (وأوروبا)."
+       },
+       "ok": true
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Ich bin krank. Ich gehe ins ___.",
+        "en": "Choose: Ich bin krank. Ich gehe ins ___.",
+        "ar": "اختار: Ich bin krank. Ich gehe ins ___."
+       },
+       "why": {
+        "fr": "hôpital = Krankenhaus.",
+        "en": "hospital = Krankenhaus.",
+        "ar": "السبيطار = Krankenhaus."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "Krankenhaus",
+        "Rathaus",
+        "Bahnhof"
+       ],
+       "ok": 0
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Que signifie : geradeaus",
+         "en": "What does this mean: geradeaus",
+         "ar": "شنوّة معناها: geradeaus"
+        },
+        "why": {
+         "fr": "geradeaus = tout droit.",
+         "en": "geradeaus = straight on.",
+         "ar": "geradeaus = طول."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         {
+          "fr": "tout droit",
+          "en": "straight on",
+          "ar": "طول"
+         },
+         {
+          "fr": "à gauche",
+          "en": "left",
+          "ar": "على اليسار"
+         },
+         {
+          "fr": "derrière",
+          "en": "behind",
+          "ar": "اللّور"
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Der Bus hält an der ___. (arrêt / stop / محطّة)",
+         "en": "Complete: Der Bus hält an der ___. (arrêt / stop / محطّة)",
+         "ar": "كمّل: Der Bus hält an der ___. (arrêt / stop / محطّة)"
+        },
+        "why": {
+         "fr": "die Haltestelle.",
+         "en": "die Haltestelle.",
+         "ar": "die Haltestelle."
+        },
+        "tag": "spelling",
+        "ans": [
+         [
+          "Haltestelle"
+         ]
+        ]
+       },
+       {
+        "t": "tf",
+        "skill": "READING",
+        "obj": 3,
+        "q": {
+         "fr": "Vrai ou faux ? Eingang = sortie.",
+         "en": "True or false? Eingang = exit.",
+         "ar": "صحيح ولا غالط؟ Eingang = خروج."
+        },
+        "why": {
+         "fr": "Faux : Eingang = entrée.",
+         "en": "False: Eingang = entrance.",
+         "ar": "غالط: Eingang = دخول."
+        },
+        "ok": false
+       },
+       {
+        "t": "tr",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : Y a-t-il une banque ici ?",
+         "en": "Translate: Is there a bank here?",
+         "ar": "ترجم: فمّا بنكة هوني؟"
+        },
+        "why": {
+         "fr": "Gibt es hier eine Bank?",
+         "en": "Gibt es hier eine Bank?",
+         "ar": "Gibt es hier eine Bank?"
+        },
+        "tag": "word_order_question",
+        "ans": [
+         "Gibt es hier eine Bank?",
+         "Gibt es eine Bank hier?",
+         "Gibt es hier eine Bank"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "epeler-et-formulaire",
+     "title": {
+      "fr": "Épeler son nom et remplir un formulaire",
+      "en": "Spelling your name and filling in a form",
+      "ar": "تهجّي اسمك وتعمّر استمارة"
+     },
+     "summary": {
+      "fr": "Épeler à l’allemande et donner ses informations personnelles.",
+      "en": "Spell the German way and give personal details.",
+      "ar": "تهجّي بالألماني وتعطي معلوماتك الشخصية."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Wie schreibt man das ?\n\nLes noms tunisiens sont souvent difficiles pour les Allemands. Tu vas entendre : ***Wie schreibt man das?*** (Comment ça s’écrit ?) ou ***Können Sie das bitte buchstabieren?*** (Pouvez-vous épeler ?)\n\nLettres pièges pour les francophones : **E** se dit [é] · **I** [i] · **J** [yott] · **V** [faou] · **W** [vé] · **Y** [upsilonn] · **Z** [tsètt] · **H** [ha] · **Ä Ö Ü** · **ß** [ess-tsètt].\n\n*Ben Salah → B-E-N, S-A-L-A-H.* · Double lettre : *Doppel-M* (Hammami = H-A-**Doppel-M**-A-M-I).\n\n## Le formulaire (das Formular)\n\n| Champ | Sens | Exemple |\n|---|---|---|\n| **Vorname** | prénom | Yasmine |\n| **Nachname / Familienname** | nom | Trabelsi |\n| **Geburtsdatum** | date de naissance | 14.03.2001 |\n| **Geburtsort** | lieu de naissance | Sousse |\n| **Staatsangehörigkeit** | nationalité | tunesisch |\n| **Familienstand** | état civil | ledig / verheiratet |\n| **Adresse: Straße, Hausnummer, PLZ, Ort** | adresse, code postal, ville | Hauptstraße 5, 10115 Berlin |\n| **Telefonnummer / E-Mail** | | |\n| **Unterschrift** | signature | |\n\n## Dates à l’allemande\n\nFormat **jour.mois.année** avec des points : *14.03.2001*. Pour l’adresse, le **numéro vient après la rue** : *Goethestraße **12***.\n\n## Questions orales\n\n*Wie ist Ihr Name? · Wie ist Ihre Adresse? · Wann sind Sie geboren?* — *Am 14. März 2001.* · *Sind Sie verheiratet?* — *Nein, ich bin ledig.*",
+      "en": "## Wie schreibt man das?\n\nTunisian names are often hard for Germans. You’ll hear: ***Wie schreibt man das?*** (How do you spell that?) or ***Können Sie das bitte buchstabieren?*** (Could you spell it?)\n\nTricky letters: **E** sounds [ay] · **I** [ee] · **J** [yot] · **V** [fow] · **W** [vay] · **Y** [üpsilon] · **Z** [tset] · **H** [hah] · **Ä Ö Ü** · **ß** [ess-tset].\n\n*Ben Salah → B-E-N, S-A-L-A-H.* · Double letter: *Doppel-M* (Hammami = H-A-**Doppel-M**-A-M-I).\n\n## The form (das Formular)\n\n| Field | Meaning | Example |\n|---|---|---|\n| **Vorname** | first name | Yasmine |\n| **Nachname / Familienname** | surname | Trabelsi |\n| **Geburtsdatum** | date of birth | 14.03.2001 |\n| **Geburtsort** | place of birth | Sousse |\n| **Staatsangehörigkeit** | nationality | tunesisch |\n| **Familienstand** | marital status | ledig / verheiratet |\n| **Adresse: Straße, Hausnummer, PLZ, Ort** | address, postcode, town | Hauptstraße 5, 10115 Berlin |\n| **Telefonnummer / E-Mail** | | |\n| **Unterschrift** | signature | |\n\n## German dates\n\nFormat **day.month.year** with dots: *14.03.2001*. In an address the **number comes after the street**: *Goethestraße **12***.\n\n## Spoken questions\n\n*Wie ist Ihr Name? · Wie ist Ihre Adresse? · Wann sind Sie geboren?* — *Am 14. März 2001.* · *Sind Sie verheiratet?* — *Nein, ich bin ledig.*",
+      "ar": "## Wie schreibt man das؟\n\nالأسامي التونسية ياسر مرّات صعيبة على الألمان. باش تسمع: ***Wie schreibt man das?*** (كيفاش تتكتب؟) ولا ***Können Sie das bitte buchstabieren?*** (تنجّم تهجّيها؟)\n\nحروف ردّ بالك منهم: **E** تتقرا [é] · **I** [i] · **J** [يوت] · **V** [فاو] · **W** [ڤي] · **Y** [أوبسيلون] · **Z** [تسات] · **H** [ها] · **Ä Ö Ü** · **ß** [اس-تسات].\n\n*Ben Salah ← B-E-N, S-A-L-A-H.* · حرف مضاعف: *Doppel-M* (Hammami = H-A-**Doppel-M**-A-M-I).\n\n## الاستمارة (das Formular)\n\n| الخانة | المعنى | مثال |\n|---|---|---|\n| **Vorname** | الاسم | Yasmine |\n| **Nachname / Familienname** | اللقب | Trabelsi |\n| **Geburtsdatum** | تاريخ الولادة | 14.03.2001 |\n| **Geburtsort** | بلاصة الولادة | Sousse |\n| **Staatsangehörigkeit** | الجنسية | tunesisch |\n| **Familienstand** | الحالة المدنية | ledig (عازب) / verheiratet (معرّس) |\n| **Adresse: Straße, Hausnummer, PLZ, Ort** | العنوان، الترقيم البريدي، المدينة | Hauptstraße 5, 10115 Berlin |\n| **Telefonnummer / E-Mail** | | |\n| **Unterschrift** | الإمضاء | |\n\n## التاريخ بالألماني\n\n**نهار.شهر.عام** بالنقاط: *14.03.2001*. في العنوان **النومرو يجي بعد الشارع**: *Goethestraße **12***.\n\n## أسئلة بالفم\n\n*Wie ist Ihr Name? · Wie ist Ihre Adresse? · Wann sind Sie geboren?* — *Am 14. März 2001.* · *Sind Sie verheiratet?* — *Nein, ich bin ledig.*"
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Épeler son nom avec l’alphabet allemand",
+        "en": "Spell your name with the German alphabet",
+        "ar": "تهجّي اسمك بالحروف الألمانية"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre les champs d’un formulaire",
+        "en": "Understand the fields of a form",
+        "ar": "تفهم خانات استمارة"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire une date et une adresse à l’allemande",
+        "en": "Write a date and an address the German way",
+        "ar": "تكتب تاريخ وعنوان بالطريقة الألمانية"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Können Sie das bitte buchstabieren?",
+       "fr": "Pouvez-vous épeler, s’il vous plaît ?",
+       "en": "Could you spell that, please?",
+       "ar": "تنجّم تهجّيها من فضلك؟"
+      },
+      {
+       "de": "Mein Nachname ist Jaziri: J-A-Z-I-R-I.",
+       "fr": "Mon nom est Jaziri : J-A-Z-I-R-I.",
+       "en": "My surname is Jaziri: J-A-Z-I-R-I.",
+       "ar": "لقبي جزيري: J-A-Z-I-R-I."
+      },
+      {
+       "de": "Ich bin am 2. Mai 2003 in Monastir geboren.",
+       "fr": "Je suis né(e) le 2 mai 2003 à Monastir.",
+       "en": "I was born on 2 May 2003 in Monastir.",
+       "ar": "تولدت في 2 ماي 2003 في المنستير."
+      },
+      {
+       "de": "Meine Adresse ist Lindenstraße 8, 50667 Köln.",
+       "fr": "Mon adresse est Lindenstraße 8, 50667 Cologne.",
+       "en": "My address is Lindenstraße 8, 50667 Cologne.",
+       "ar": "عنواني Lindenstraße 8، 50667 كولن."
+      },
+      {
+       "de": "Ich bin ledig.",
+       "fr": "Je suis célibataire.",
+       "en": "I’m single.",
+       "ar": "أنا عازب/عازبة."
+      },
+      {
+       "de": "Bitte unterschreiben Sie hier.",
+       "fr": "Veuillez signer ici.",
+       "en": "Please sign here.",
+       "ar": "إمضي هوني من فضلك."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Vorname",
+       "art": "der",
+       "pl": "Vornamen",
+       "pos": "NOUN",
+       "fr": "prénom",
+       "en": "first name",
+       "ar": "الاسم"
+      },
+      {
+       "de": "Nachname",
+       "art": "der",
+       "pl": "Nachnamen",
+       "pos": "NOUN",
+       "fr": "nom de famille",
+       "en": "surname",
+       "ar": "اللقب"
+      },
+      {
+       "de": "Geburtsdatum",
+       "art": "das",
+       "pl": "Geburtsdaten",
+       "pos": "NOUN",
+       "fr": "date de naissance",
+       "en": "date of birth",
+       "ar": "تاريخ الولادة"
+      },
+      {
+       "de": "Geburtsort",
+       "art": "der",
+       "pl": "Geburtsorte",
+       "pos": "NOUN",
+       "fr": "lieu de naissance",
+       "en": "place of birth",
+       "ar": "بلاصة الولادة"
+      },
+      {
+       "de": "Staatsangehörigkeit",
+       "art": "die",
+       "pl": "Staatsangehörigkeiten",
+       "pos": "NOUN",
+       "fr": "nationalité",
+       "en": "nationality",
+       "ar": "الجنسية"
+      },
+      {
+       "de": "Straße",
+       "art": "die",
+       "pl": "Straßen",
+       "pos": "NOUN",
+       "fr": "rue",
+       "en": "street",
+       "ar": "نهج، شارع"
+      },
+      {
+       "de": "Postleitzahl (PLZ)",
+       "art": "die",
+       "pl": "Postleitzahlen",
+       "pos": "NOUN",
+       "fr": "code postal",
+       "en": "postcode",
+       "ar": "الترقيم البريدي"
+      },
+      {
+       "de": "Unterschrift",
+       "art": "die",
+       "pl": "Unterschriften",
+       "pos": "NOUN",
+       "fr": "signature",
+       "en": "signature",
+       "ar": "الإمضاء"
+      },
+      {
+       "de": "Formular",
+       "art": "das",
+       "pl": "Formulare",
+       "pos": "NOUN",
+       "fr": "formulaire",
+       "en": "form",
+       "ar": "استمارة"
+      },
+      {
+       "de": "buchstabieren",
+       "pos": "VERB",
+       "fr": "épeler",
+       "en": "to spell",
+       "ar": "يهجّي"
+      },
+      {
+       "de": "ledig",
+       "pos": "ADJECTIVE",
+       "fr": "célibataire",
+       "en": "single",
+       "ar": "عازب"
+      },
+      {
+       "de": "verheiratet",
+       "pos": "ADJECTIVE",
+       "fr": "marié",
+       "en": "married",
+       "ar": "معرّس"
+      },
+      {
+       "de": "geboren",
+       "pos": "ADJECTIVE",
+       "fr": "né",
+       "en": "born",
+       "ar": "مولود"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Les champs du formulaire.",
+        "en": "Form fields.",
+        "ar": "خانات الاستمارة."
+       },
+       "pairs": [
+        [
+         "Vorname",
+         {
+          "fr": "prénom",
+          "en": "first name",
+          "ar": "الاسم"
+         }
+        ],
+        [
+         "Nachname",
+         {
+          "fr": "nom",
+          "en": "surname",
+          "ar": "اللقب"
+         }
+        ],
+        [
+         "Geburtsort",
+         {
+          "fr": "lieu de naissance",
+          "en": "place of birth",
+          "ar": "بلاصة الولادة"
+         }
+        ],
+        [
+         "Unterschrift",
+         {
+          "fr": "signature",
+          "en": "signature",
+          "ar": "الإمضاء"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis : le 5 juin 2002",
+        "en": "Choose: 5 June 2002",
+        "ar": "اختار: 5 جوان 2002"
+       },
+       "why": {
+        "fr": "Format allemand : jour.mois.année.",
+        "en": "German format: day.month.year.",
+        "ar": "الفورما الألمانية: نهار.شهر.عام."
+       },
+       "tag": "number_order",
+       "opts": [
+        "06.05.2002",
+        "05.06.2002",
+        "2002/06/05"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis l’adresse correcte.",
+        "en": "Choose the correct address.",
+        "ar": "اختار العنوان الصحيح."
+       },
+       "why": {
+        "fr": "Le numéro après la rue.",
+        "en": "Number after the street.",
+        "ar": "النومرو بعد الشارع."
+       },
+       "tag": "word_order",
+       "opts": [
+        "12 Goethestraße",
+        "Goethestraße 12",
+        "Straße Goethe 12"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Comment se prononce la lettre W ?",
+        "en": "How is the letter W pronounced?",
+        "ar": "كيفاش يتقرا الحرف W؟"
+       },
+       "why": {
+        "fr": "W se dit [vé].",
+        "en": "W is said [vay].",
+        "ar": "W تتقرا [ڤي]."
+       },
+       "tag": "pronunciation_consonants",
+       "opts": [
+        "[double-vé]",
+        "[vé]",
+        "[ouè]"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "READING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Familienstand: ___ (célibataire / single / عازب)",
+        "en": "Complete: Familienstand: ___ (célibataire / single / عازب)",
+        "ar": "كمّل: Familienstand: ___ (célibataire / single / عازب)"
+       },
+       "why": {
+        "fr": "ledig = célibataire.",
+        "en": "ledig = single.",
+        "ar": "ledig = عازب."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "ledig"
+        ]
+       ]
+      },
+      {
+       "t": "tf",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Vrai ou faux ? « Doppel-S » veut dire deux S (ss).",
+        "en": "True or false? “Doppel-S” means two S (ss).",
+        "ar": "صحيح ولا غالط؟ «Doppel-S» معناها زوز S (ss)."
+       },
+       "why": {
+        "fr": "Vrai : Doppel- = lettre double.",
+        "en": "True: Doppel- = double letter.",
+        "ar": "صحيح: Doppel- = حرف مضاعف."
+       },
+       "ok": true
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 2,
+        "q": {
+         "fr": "Que signifie : Staatsangehörigkeit",
+         "en": "What does this mean: Staatsangehörigkeit",
+         "ar": "شنوّة معناها: Staatsangehörigkeit"
+        },
+        "why": {
+         "fr": "nationalité.",
+         "en": "nationality.",
+         "ar": "الجنسية."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         {
+          "fr": "nationalité",
+          "en": "nationality",
+          "ar": "الجنسية"
+         },
+         {
+          "fr": "état civil",
+          "en": "marital status",
+          "ar": "الحالة المدنية"
+         },
+         {
+          "fr": "profession",
+          "en": "job",
+          "ar": "الخدمة"
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Können Sie das bitte ___? (épeler / spell / تهجّي)",
+         "en": "Complete: Können Sie das bitte ___? (épeler / spell / تهجّي)",
+         "ar": "كمّل: Können Sie das bitte ___? (épeler / spell / تهجّي)"
+        },
+        "why": {
+         "fr": "buchstabieren.",
+         "en": "buchstabieren.",
+         "ar": "buchstabieren."
+        },
+        "tag": "spelling",
+        "ans": [
+         [
+          "buchstabieren"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Geburtsdatum : 23 octobre 1999",
+         "en": "Geburtsdatum: 23 October 1999",
+         "ar": "Geburtsdatum: 23 أكتوبر 1999"
+        },
+        "why": {
+         "fr": "jour.mois.année",
+         "en": "day.month.year",
+         "ar": "نهار.شهر.عام"
+        },
+        "tag": "number_order",
+        "opts": [
+         "23.10.1999",
+         "10.23.1999",
+         "1999.23.10"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tr",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : Je suis né(e) à Sfax.",
+         "en": "Translate: I was born in Sfax.",
+         "ar": "ترجم: تولدت في صفاقس."
+        },
+        "why": {
+         "fr": "Ich bin in Sfax geboren.",
+         "en": "Ich bin in Sfax geboren.",
+         "ar": "Ich bin in Sfax geboren."
+        },
+        "tag": "word_order",
+        "ans": [
+         "Ich bin in Sfax geboren.",
+         "Ich wurde in Sfax geboren.",
+         "Ich bin in Sfax geboren"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

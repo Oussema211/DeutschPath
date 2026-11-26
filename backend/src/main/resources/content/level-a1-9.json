@@ -1,0 +1,618 @@
+{
+ "cefr": "A1",
+ "modules": [
+  {
+   "slug": "examen-a1",
+   "title": {
+    "fr": "Examen A1",
+    "en": "A1 exam",
+    "ar": "امتحان A1"
+   },
+   "description": {
+    "fr": "Valide le niveau A1 et obtiens ton certificat.",
+    "en": "Validate level A1 and earn your certificate.",
+    "ar": "ثبّت مستوى A1 وخوذ الشهادة."
+   },
+   "lessons": [
+    {
+     "slug": "examen-final-a1",
+     "kind": "EXAM",
+     "title": {
+      "fr": "Examen final A1",
+      "en": "A1 final exam",
+      "ar": "الامتحان النهائي A1"
+     },
+     "summary": {
+      "fr": "25 questions sur le niveau A1 : grammaire, vocabulaire, lecture, écriture. 70 % pour réussir.",
+      "en": "25 questions on level A1: grammar, vocabulary, reading, writing. 70% to pass.",
+      "ar": "25 سؤال على مستوى A1: قواعد، كلمات، قراية، كتيبة. 70% باش تنجح."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Comment se passe l’examen\n\n- **25 questions** couvrant tout le niveau A1 : présent, verbes irréguliers et séparables, accusatif, datif, verbes de modalité, possessifs, Perfekt, l’heure, les rendez-vous, les courses, la ville, le logement, la santé et le travail.\n- Deux petits textes à écrire, corrigés selon une grille.\n- Il faut **70 %** pour réussir. Tu peux le repasser après révision.\n\n## Quand tu réussis\n\nTu obtiens ton **certificat DeutschPath A1**, vérifiable en ligne avec son code.\n\n⚠️ Pour un visa (regroupement familial, travail), il faut un certificat **officiel** (Goethe, telc, ÖSD). Ce niveau A1 t’y prépare : les épreuves officielles testent les mêmes compétences.\n\n**Viel Erfolg!**",
+      "en": "## How the exam works\n\n- **25 questions** covering all of A1: present tense, irregular and separable verbs, accusative, dative, modal verbs, possessives, Perfekt, telling the time, appointments, shopping, the city, housing, health and work.\n- Two short texts to write, marked with a rubric.\n- You need **70%** to pass. You can retake it after revising.\n\n## When you pass\n\nYou earn your **DeutschPath A1 certificate**, verifiable online with its code.\n\n⚠️ For a visa (family reunion, work) you need an **official** certificate (Goethe, telc, ÖSD). This A1 level prepares you for it: the official exams test the same skills.\n\n**Viel Erfolg!**",
+      "ar": "## كيفاش يتعدّى الامتحان\n\n- **25 سؤال** على مستوى A1 الكل: الحاضر، الأفعال الشاذّة والمنفصلة، الأكوزاتيف، الداتيف، أفعال الإمكانية، الملكيّة، الـ Perfekt، الوقت، المواعيد، القضيان، المدينة، السكنى، الصحّة والخدمة.\n- زوز نصوص صغار تكتبهم، يتصلّحو حسب شبكة.\n- لازمك **70%** باش تنجح. تنجم تعاودو بعد المراجعة.\n\n## كي تنجح\n\nتاخو **شهادة DeutschPath A1**، تتثبّت على الإنترنت بالكود متاعها.\n\n⚠️ للفيزا (لمّ الشمل، الخدمة) لازمك شهادة **رسمية** (Goethe، telc، ÖSD). مستوى A1 هذا يحضّرك ليها: الامتحانات الرسمية تخدم على نفس المهارات.\n\n**Viel Erfolg!**"
+     },
+     "obj": [
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Valider l’ensemble du niveau A1",
+        "en": "Validate the whole A1 level",
+        "ar": "تثبّت مستوى A1 الكل"
+       }
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "title": {
+       "fr": "Examen final A1",
+       "en": "A1 final exam",
+       "ar": "الامتحان النهائي A1"
+      },
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Du ___ in einem Krankenhaus. (arbeiten)",
+         "en": "Complete: Du ___ in einem Krankenhaus. (arbeiten)",
+         "ar": "كمّل: Du ___ in einem Krankenhaus. (arbeiten)"
+        },
+        "ans": [
+         [
+          "arbeitest"
+         ]
+        ],
+        "why": {
+         "fr": "du arbeitest.",
+         "en": "du arbeitest.",
+         "ar": "du arbeitest."
+        },
+        "tag": "verb_ending"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Er ___ jeden Tag die Zeitung. (lesen)",
+         "en": "Complete: Er ___ jeden Tag die Zeitung. (lesen)",
+         "ar": "كمّل: Er ___ jeden Tag die Zeitung. (lesen)"
+        },
+        "opts": [
+         "liest",
+         "lest",
+         "lesst"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "e → ie : er liest.",
+         "en": "e → ie: er liest.",
+         "ar": "e ← ie: er liest."
+        },
+        "tag": "verb_stem_change"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Quelle phrase est correcte ?",
+         "en": "Which sentence is correct?",
+         "ar": "أنا جملة صحيحة؟"
+        },
+        "opts": [
+         "Am Wochenende besuche ich meine Eltern.",
+         "Am Wochenende ich besuche meine Eltern.",
+         "Am Wochenende besuche meine Eltern ich."
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Verbe en position 2, puis le sujet.",
+         "en": "Verb in position 2, then the subject.",
+         "ar": "الفعل في البلاصة 2، من بعد الفاعل."
+        },
+        "tag": "verb_position_v2"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Ich habe ___ Bruder und zwei Schwestern.",
+         "en": "Complete: Ich habe ___ Bruder und zwei Schwestern.",
+         "ar": "كمّل: Ich habe ___ Bruder und zwei Schwestern."
+        },
+        "opts": [
+         "einen",
+         "ein",
+         "eine"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Accusatif masculin : einen.",
+         "en": "Masculine accusative: einen.",
+         "ar": "أكوزاتيف مذكّر: einen."
+        },
+        "tag": "accusative_masculine"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Ich habe heute ___ Zeit. (pas de)",
+         "en": "Complete: Ich habe heute ___ Zeit. (no)",
+         "ar": "كمّل: Ich habe heute ___ Zeit. (ما عنديش)"
+        },
+        "ans": [
+         [
+          "keine"
+         ]
+        ],
+        "why": {
+         "fr": "die Zeit → keine.",
+         "en": "die Zeit → keine.",
+         "ar": "die Zeit ← keine."
+        },
+        "tag": "negation_kein_nicht"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Pluriel de « die Wohnung » :",
+         "en": "Plural of \"die Wohnung\":",
+         "ar": "جمع « die Wohnung »:"
+        },
+        "opts": [
+         "die Wohnungen",
+         "die Wohnunge",
+         "die Wohnungs"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Féminin → -en.",
+         "en": "Feminine → -en.",
+         "ar": "مؤنّث ← -en."
+        },
+        "tag": "plural_form"
+       },
+       {
+        "t": "mc",
+        "skill": "LISTENING",
+        "q": {
+         "fr": "« halb sieben » =",
+         "en": "\"halb sieben\" =",
+         "ar": "« halb sieben » ="
+        },
+        "opts": [
+         "6:30",
+         "7:30",
+         "7:00"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "halb sieben = 6 h 30.",
+         "en": "halb sieben = 6:30.",
+         "ar": "halb sieben = 6:30."
+        },
+        "tag": "time_halb"
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Remets dans l’ordre : « Je me lève à 6 heures. »",
+         "en": "Put in order: \"I get up at 6.\"",
+         "ar": "رتّب: « نقوم مع الستّة. »"
+        },
+        "words": [
+         "Ich",
+         "stehe",
+         "um",
+         "6 Uhr",
+         "auf."
+        ],
+        "why": {
+         "fr": "Ich stehe um 6 Uhr auf.",
+         "en": "Ich stehe um 6 Uhr auf.",
+         "ar": "Ich stehe um 6 Uhr auf."
+        },
+        "tag": "separable_verb"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Der Termin ist ___ Dienstag ___ 15 Uhr.",
+         "en": "Complete: Der Termin ist ___ Dienstag ___ 15 Uhr.",
+         "ar": "كمّل: Der Termin ist ___ Dienstag ___ 15 Uhr."
+        },
+        "ans": [
+         [
+          "am"
+         ],
+         [
+          "um"
+         ]
+        ],
+        "why": {
+         "fr": "am + jour, um + heure.",
+         "en": "am + day, um + time.",
+         "ar": "am + نهار، um + ساعة."
+        },
+        "tag": "time_preposition"
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "q": {
+         "fr": "Au supermarché : « Bar oder mit Karte? » concerne…",
+         "en": "At the supermarket: \"Bar oder mit Karte?\" is about…",
+         "ar": "في السوبرماركت: « Bar oder mit Karte? » على…"
+        },
+        "opts": [
+         {
+          "fr": "le paiement",
+          "en": "payment",
+          "ar": "الخلاص"
+         },
+         {
+          "fr": "les sacs",
+          "en": "bags",
+          "ar": "السوايك"
+         },
+         {
+          "fr": "la consigne",
+          "en": "the deposit",
+          "ar": "الكفالة"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Payer en espèces ou par carte.",
+         "en": "Paying cash or by card.",
+         "ar": "تخلص كاش ولا بالكارطة."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Ich ___ heute Abend arbeiten. (müssen)",
+         "en": "Complete: Ich ___ heute Abend arbeiten. (müssen)",
+         "ar": "كمّل: Ich ___ heute Abend arbeiten. (müssen)"
+        },
+        "ans": [
+         [
+          "muss"
+         ]
+        ],
+        "why": {
+         "fr": "ich muss.",
+         "en": "ich muss.",
+         "ar": "ich muss."
+        },
+        "tag": "modal_conjugation"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Panneau à l’hôpital : « Hier darf man nicht rauchen. »",
+         "en": "Hospital sign: \"Hier darf man nicht rauchen.\"",
+         "ar": "لافتة في السبيطار: « Hier darf man nicht rauchen. »"
+        },
+        "opts": [
+         {
+          "fr": "Il est interdit de fumer ici.",
+          "en": "Smoking is not allowed here.",
+          "ar": "ممنوع التدخين هوني."
+         },
+         {
+          "fr": "On n’est pas obligé de fumer ici.",
+          "en": "You don’t have to smoke here.",
+          "ar": "موش لازم تدخّن هوني."
+         },
+         {
+          "fr": "On peut fumer ici.",
+          "en": "You can smoke here.",
+          "ar": "تنجم تدخّن هوني."
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "nicht dürfen = interdiction.",
+         "en": "nicht dürfen = prohibition.",
+         "ar": "nicht dürfen = منع."
+        },
+        "tag": "modal_meaning"
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Remets dans l’ordre : « Peux-tu m’aider ? »",
+         "en": "Put in order: \"Can you help me?\"",
+         "ar": "رتّب: « تنجم تعاوني؟ »"
+        },
+        "words": [
+         "Kannst",
+         "du",
+         "mir",
+         "helfen?"
+        ],
+        "why": {
+         "fr": "Kannst du mir helfen?",
+         "en": "Kannst du mir helfen?",
+         "ar": "Kannst du mir helfen?"
+        },
+        "tag": "modal_word_order"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Nadia und ___ Mann wohnen in Bremen.",
+         "en": "Nadia und ___ Mann wohnen in Bremen.",
+         "ar": "Nadia und ___ Mann wohnen in Bremen."
+        },
+        "opts": [
+         "ihr",
+         "sein",
+         "ihre"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Possesseur féminin, der Mann → ihr.",
+         "en": "Female owner, der Mann → ihr.",
+         "ar": "المالكة مؤنّثة، der Mann ← ihr."
+        },
+        "tag": "possessive"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Ich fahre mit ___ U-Bahn. (die U-Bahn)",
+         "en": "Complete: Ich fahre mit ___ U-Bahn. (die U-Bahn)",
+         "ar": "كمّل: Ich fahre mit ___ U-Bahn. (die U-Bahn)"
+        },
+        "opts": [
+         "der",
+         "die",
+         "den"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "mit + datif, féminin → der.",
+         "en": "mit + dative, feminine → der.",
+         "ar": "mit + داتيف، مؤنّث ← der."
+        },
+        "tag": "dative_article"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Morgen gehe ich ___ Arzt. (zu + dem)",
+         "en": "Complete: Morgen gehe ich ___ Arzt. (zu + dem)",
+         "ar": "كمّل: Morgen gehe ich ___ Arzt. (zu + dem)"
+        },
+        "ans": [
+         [
+          "zum"
+         ]
+        ],
+        "why": {
+         "fr": "zu dem = zum.",
+         "en": "zu dem = zum.",
+         "ar": "zu dem = zum."
+        },
+        "tag": "dative_contraction"
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "q": {
+         "fr": "Annonce : « 2-Zi.-Whg., 55 m², KM 480 €, NK 120 € ». Le loyer charges comprises est de…",
+         "en": "Ad: \"2-Zi.-Whg., 55 m², KM 480 €, NK 120 €\". The rent including charges is…",
+         "ar": "إعلان: « 2-Zi.-Whg., 55 m², KM 480 €, NK 120 € ». الكراء بالمصاريف…"
+        },
+        "opts": [
+         "600 €",
+         "480 €",
+         "360 €"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Warmmiete = 480 + 120 = 600 €.",
+         "en": "Warmmiete = 480 + 120 = €600.",
+         "ar": "Warmmiete = 480 + 120 = 600 أورو."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "LISTENING",
+        "q": {
+         "fr": "« Gehen Sie geradeaus und dann die erste Straße links. » →",
+         "en": "\"Gehen Sie geradeaus und dann die erste Straße links.\" →",
+         "ar": "« Gehen Sie geradeaus und dann die erste Straße links. » ←"
+        },
+        "opts": [
+         {
+          "fr": "tout droit, puis 1re rue à gauche",
+          "en": "straight on, then 1st street left",
+          "ar": "دغري، من بعد أوّل شارع على اليسار"
+         },
+         {
+          "fr": "à gauche, puis tout droit",
+          "en": "left, then straight on",
+          "ar": "يسار، من بعد دغري"
+         },
+         {
+          "fr": "1re rue à droite",
+          "en": "1st street right",
+          "ar": "أوّل شارع على اليمين"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "geradeaus = tout droit, links = gauche.",
+         "en": "geradeaus = straight on, links = left.",
+         "ar": "geradeaus = دغري، links = يسار."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Ich habe gestern Brot ___. (kaufen)",
+         "en": "Complete: Ich habe gestern Brot ___. (kaufen)",
+         "ar": "كمّل: Ich habe gestern Brot ___. (kaufen)"
+        },
+        "ans": [
+         [
+          "gekauft"
+         ]
+        ],
+        "why": {
+         "fr": "kaufen → gekauft.",
+         "en": "kaufen → gekauft.",
+         "ar": "kaufen ← gekauft."
+        },
+        "tag": "participle_form"
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Wir ___ letztes Jahr nach Deutschland gekommen.",
+         "en": "Complete: Wir ___ letztes Jahr nach Deutschland gekommen.",
+         "ar": "كمّل: Wir ___ letztes Jahr nach Deutschland gekommen."
+        },
+        "opts": [
+         "sind",
+         "haben",
+         "hat"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "kommen (déplacement) → sein.",
+         "en": "kommen (movement) → sein.",
+         "ar": "kommen (حركة) ← sein."
+        },
+        "tag": "perfekt_auxiliary"
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "q": {
+         "fr": "Complète : Er hat seine Mutter ___. (anrufen)",
+         "en": "Complete: Er hat seine Mutter ___. (anrufen)",
+         "ar": "كمّل: Er hat seine Mutter ___. (anrufen)"
+        },
+        "ans": [
+         [
+          "angerufen"
+         ]
+        ],
+        "why": {
+         "fr": "an-ge-rufen.",
+         "en": "an-ge-rufen.",
+         "ar": "an-ge-rufen."
+        },
+        "tag": "participle_form"
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "q": {
+         "fr": "« Ich habe Bauchschmerzen » veut dire…",
+         "en": "\"Ich habe Bauchschmerzen\" means…",
+         "ar": "« Ich habe Bauchschmerzen » معناها…"
+        },
+        "opts": [
+         {
+          "fr": "j’ai mal au ventre",
+          "en": "I have a stomach ache",
+          "ar": "كرشي توجعني"
+         },
+         {
+          "fr": "j’ai mal au dos",
+          "en": "I have back pain",
+          "ar": "ظهري يوجعني"
+         },
+         {
+          "fr": "j’ai de la fièvre",
+          "en": "I have a fever",
+          "ar": "عندي سخانة"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Bauch = ventre.",
+         "en": "Bauch = belly.",
+         "ar": "Bauch = كرش."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "q": {
+         "fr": "Féminin de « der Lehrer » :",
+         "en": "Feminine of \"der Lehrer\":",
+         "ar": "مؤنّث « der Lehrer »:"
+        },
+        "opts": [
+         "die Lehrerin",
+         "die Lehrin",
+         "die Lehrer"
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "Lehrer + in.",
+         "en": "Lehrer + in.",
+         "ar": "Lehrer + in."
+        },
+        "tag": "job_feminine"
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "q": {
+         "fr": "Écris un message (3 à 5 phrases) à ton professeur : tu es malade, tu ne peux pas venir au cours demain, et tu demandes les devoirs.",
+         "en": "Write a message (3 to 5 sentences) to your teacher: you are ill, you can’t come to class tomorrow, and you ask for the homework.",
+         "ar": "اكتب ميساج (3 لـ 5 جمل) للأستاذ متاعك: إنت مريض، ما تنجمش تجي للكور غدوة، وتطلب الواجبات."
+        },
+        "sample": "Liebe Frau Schmidt, ich bin leider krank. Ich habe Fieber und Kopfschmerzen. Morgen kann ich nicht zum Kurs kommen. Können Sie mir bitte die Hausaufgaben schicken? Viele Grüße, Amira",
+        "rubric": "A1 final exam, writing. Full credit if the message has a greeting and closing, says the person is ill (with a symptom), says they cannot come tomorrow (modal verb können + infinitive at the end) and politely asks for the homework. Partial credit if one point is missing or there are several verb-position errors. Ignore minor spelling mistakes.",
+        "pts": 3,
+        "why": {
+         "fr": "Exemple de bonne réponse : Liebe Frau Schmidt, ich bin leider krank. Ich habe Fieber und Kopfschmerzen. Morgen kann ich nicht zum Kurs kommen. Können Sie mir bitte die Hausaufgaben schicken? Viele Grüße, Amira",
+         "en": "Example of a good answer: Liebe Frau Schmidt, ich bin leider krank. Ich habe Fieber und Kopfschmerzen. Morgen kann ich nicht zum Kurs kommen. Können Sie mir bitte die Hausaufgaben schicken? Viele Grüße, Amira",
+         "ar": "مثال على جواب باهي: Liebe Frau Schmidt, ich bin leider krank. Ich habe Fieber und Kopfschmerzen. Morgen kann ich nicht zum Kurs kommen. Können Sie mir bitte die Hausaufgaben schicken? Viele Grüße, Amira"
+        }
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "q": {
+         "fr": "Raconte ton dernier week-end en 3 phrases au Perfekt.",
+         "en": "Describe your last weekend in 3 sentences in the Perfekt.",
+         "ar": "احكي على الويكاند اللي فات في 3 جمل بالـ Perfekt."
+        },
+        "sample": "Am Samstag habe ich eingekauft. Am Nachmittag bin ich zu meinem Bruder gefahren. Am Sonntag habe ich Deutsch gelernt.",
+        "rubric": "A1 final exam, writing. Full credit for three understandable sentences in the Perfekt with correct auxiliary (haben/sein) and participle at the end. Partial credit if the auxiliary choice or participle form is wrong in one sentence. Ignore minor spelling slips.",
+        "pts": 3,
+        "why": {
+         "fr": "Exemple de bonne réponse : Am Samstag habe ich eingekauft. Am Nachmittag bin ich zu meinem Bruder gefahren. Am Sonntag habe ich Deutsch gelernt.",
+         "en": "Example of a good answer: Am Samstag habe ich eingekauft. Am Nachmittag bin ich zu meinem Bruder gefahren. Am Sonntag habe ich Deutsch gelernt.",
+         "ar": "مثال على جواب باهي: Am Samstag habe ich eingekauft. Am Nachmittag bin ich zu meinem Bruder gefahren. Am Sonntag habe ich Deutsch gelernt."
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

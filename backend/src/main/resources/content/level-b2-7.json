@@ -1,0 +1,1284 @@
+{
+ "cefr": "B2",
+ "modules": [
+  {
+   "slug": "argumenter-negocier-resumer",
+   "title": {
+    "fr": "Argumenter, négocier, résumer",
+    "en": "Arguing, negotiating, summarising",
+    "ar": "تحاجج، تتفاوض، تلخّص"
+   },
+   "description": {
+    "fr": "La prise de position écrite (Goethe B2), la discussion orale avec compromis, et le résumé/paraphrase de textes.",
+    "en": "The written position statement (Goethe B2), oral discussion with compromise, and summarising/paraphrasing texts.",
+    "ar": "الموقف المكتوب (Goethe B2)، النقاش الشفوي والحل الوسط، والتلخيص وإعادة صياغة النصوص."
+   },
+   "lessons": [
+    {
+     "slug": "forumsbeitrag-stellung-nehmen",
+     "title": {
+      "fr": "Prendre position dans un forum (Goethe B2, Schreiben Teil 1)",
+      "en": "Taking a stand in a forum post (Goethe B2, Schreiben Teil 1)",
+      "ar": "تاخو موقف في منتدى (Goethe B2، Schreiben Teil 1)"
+     },
+     "summary": {
+      "fr": "Rédiger un texte argumentatif de ~150 mots : avis, raisons, exemples, contre-argument, conclusion.",
+      "en": "Write a ~150-word argumentative text: opinion, reasons, examples, counter-argument, conclusion.",
+      "ar": "تكتب نص حجاجي ~150 كلمة: رأي، أسباب، أمثلة، حجّة معاكسة، خاتمة."
+     },
+     "min": 45,
+     "explain": {
+      "fr": "## La tâche\n\nTu lis un commentaire de forum sur un sujet de société (télétravail, réseaux sociaux, études à l’étranger…) et tu écris ta **prise de position** d’environ **150 mots**, en traitant **4 points** donnés. Les correcteurs évaluent : **réalisation de la tâche, cohérence, vocabulaire, grammaire**.\n\n## Plan en 5 blocs\n\n| Bloc | Redemittel |\n|---|---|\n| **1. Einstieg** (accroche, reprise du thema) | *In letzter Zeit wird viel darüber diskutiert, ob …* · *Das Thema „…“ betrifft uns alle.* |\n| **2. Meinung** | *Ich bin der Ansicht / Auffassung, dass …* · *Meines Erachtens …* · *Ich vertrete die Meinung, dass …* |\n| **3. Argumente + Beispiele** | *Dafür spricht vor allem, dass …* · *Ein weiteres Argument ist …* · *Das zeigt sich beispielsweise daran, dass …* |\n| **4. Gegenargument** (concession) | *Zwar … , aber …* · *Man darf allerdings nicht vergessen, dass …* · *Kritiker wenden ein, dass …* · *Dem kann man entgegenhalten, dass …* |\n| **5. Fazit** | *Alles in allem bin ich überzeugt, dass …* · *Abschließend lässt sich sagen, dass …* |\n\n## Ce qui fait la différence B2\n\n- **Connecteurs variés** : *zwar … aber, einerseits … andererseits, nicht nur … sondern auch, obwohl, während, sodass, folglich, dennoch*.\n- **Style nominal ponctuel** : *die Nutzung sozialer Medien, die Vereinbarkeit von Familie und Beruf*.\n- **Nuancer** : *in gewissem Maße, tendenziell, in den meisten Fällen*.\n- **Konjunktiv II pour proposer** : *Es wäre sinnvoll, wenn … · Man sollte …*\n- **Exemple personnel** : *In Tunesien habe ich selbst erlebt, dass …*\n\n## Erreurs fréquentes à éviter\n\n- Oublier un des 4 points → perte de points directe.\n- Phrases trop longues sans verbe à la bonne place. **Mieux vaut 12 phrases justes que 6 phrases fausses.**\n- Répéter *ich denke* : varie avec *meines Erachtens, aus meiner Sicht, ich bin überzeugt*.",
+      "en": "## The task\n\nYou read a forum comment on a social topic (remote work, social media, studying abroad…) and write your **position statement** of about **150 words**, covering **4 given points**. Markers assess: **task completion, coherence, vocabulary, grammar**.\n\n## A 5-block plan\n\n| Block | Redemittel |\n|---|---|\n| **1. Einstieg** (opening, restate the topic) | *In letzter Zeit wird viel darüber diskutiert, ob …* · *Das Thema „…“ betrifft uns alle.* |\n| **2. Opinion** | *Ich bin der Ansicht / Auffassung, dass …* · *Meines Erachtens …* · *Ich vertrete die Meinung, dass …* |\n| **3. Arguments + examples** | *Dafür spricht vor allem, dass …* · *Ein weiteres Argument ist …* · *Das zeigt sich beispielsweise daran, dass …* |\n| **4. Counter-argument** (concession) | *Zwar … , aber …* · *Man darf allerdings nicht vergessen, dass …* · *Kritiker wenden ein, dass …* · *Dem kann man entgegenhalten, dass …* |\n| **5. Conclusion** | *Alles in allem bin ich überzeugt, dass …* · *Abschließend lässt sich sagen, dass …* |\n\n## What makes it B2\n\n- **Varied connectors**: *zwar … aber, einerseits … andererseits, nicht nur … sondern auch, obwohl, während, sodass, folglich, dennoch*.\n- **Some nominal style**: *die Nutzung sozialer Medien, die Vereinbarkeit von Familie und Beruf*.\n- **Nuance**: *in gewissem Maße, tendenziell, in den meisten Fällen*.\n- **Konjunktiv II for proposals**: *Es wäre sinnvoll, wenn … · Man sollte …*\n- **Personal example**: *In Tunesien habe ich selbst erlebt, dass …*\n\n## Common mistakes\n\n- Leaving out one of the 4 points → direct loss of marks.\n- Over-long sentences with the verb in the wrong place. **Better 12 correct sentences than 6 wrong ones.**\n- Repeating *ich denke*: vary with *meines Erachtens, aus meiner Sicht, ich bin überzeugt*.",
+      "ar": "## التمرين\n\nتقرا تعليق في منتدى على موضوع مجتمعي (الخدمة من الدار، الريزو سوسيو، القراية في الخارج…) وتكتب **موقفك** في تقريب **150 كلمة**، وتجاوب على **4 نقاط**. المصحّحين يشوفو: **إنجاز المطلوب، الترابط، الكلمات، القواعد**.\n\n## خطّة في 5 أجزاء\n\n| الجزء | Redemittel |\n|---|---|\n| **1. Einstieg** (بداية، تعاود الموضوع) | *In letzter Zeit wird viel darüber diskutiert, ob …* · *Das Thema „…“ betrifft uns alle.* |\n| **2. الرأي** | *Ich bin der Ansicht / Auffassung, dass …* · *Meines Erachtens …* · *Ich vertrete die Meinung, dass …* |\n| **3. الحجج + الأمثلة** | *Dafür spricht vor allem, dass …* · *Ein weiteres Argument ist …* · *Das zeigt sich beispielsweise daran, dass …* |\n| **4. الحجّة المعاكسة** | *Zwar … , aber …* · *Man darf allerdings nicht vergessen, dass …* · *Kritiker wenden ein, dass …* · *Dem kann man entgegenhalten, dass …* |\n| **5. الخلاصة** | *Alles in allem bin ich überzeugt, dass …* · *Abschließend lässt sich sagen, dass …* |\n\n## شنوّة اللي يفرّق B2\n\n- **روابط متنوّعة**: *zwar … aber, einerseits … andererseits, nicht nur … sondern auch, obwohl, während, sodass, folglich, dennoch*.\n- **أسلوب اسمي ساعات**: *die Nutzung sozialer Medien, die Vereinbarkeit von Familie und Beruf*.\n- **تنسّب**: *in gewissem Maße, tendenziell, in den meisten Fällen*.\n- **Konjunktiv II باش تقترح**: *Es wäre sinnvoll, wenn … · Man sollte …*\n- **مثال شخصي**: *In Tunesien habe ich selbst erlebt, dass …*\n\n## غلطات لازم تتجنّبها\n\n- تنسى نقطة من الأربعة ← تخسر نقاط طول.\n- جمل طويلة برشا والفعل موش في بلاصتو. **خير 12 جملة صحيحة على 6 جمل غالطين.**\n- تعاود *ich denke*: بدّل بـ *meines Erachtens, aus meiner Sicht, ich bin überzeugt*."
+     },
+     "obj": [
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Structurer une prise de position en 5 blocs",
+        "en": "Structure a position statement in 5 blocks",
+        "ar": "تنظّم موقف في 5 أجزاء"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Formuler avis, arguments et concession avec des Redemittel B2",
+        "en": "Express opinion, arguments and concession with B2 phrases",
+        "ar": "تعبّر على الرأي، الحجج والتنازل بجمل B2"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Rédiger un texte argumentatif de ~150 mots",
+        "en": "Write a ~150-word argumentative text",
+        "ar": "تكتب نص حجاجي ~150 كلمة"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "In letzter Zeit wird viel darüber diskutiert, ob Homeoffice die Zukunft ist.",
+       "fr": "Ces derniers temps, on discute beaucoup pour savoir si le télétravail est l’avenir.",
+       "en": "Lately there has been a lot of discussion about whether working from home is the future.",
+       "ar": "في الوقت الأخير برشا نقاش على إذا الخدمة من الدار هي المستقبل."
+      },
+      {
+       "de": "Ich bin der Auffassung, dass soziale Medien mehr schaden als nützen.",
+       "fr": "Je suis d’avis que les réseaux sociaux nuisent plus qu’ils n’aident.",
+       "en": "I take the view that social media do more harm than good.",
+       "ar": "رأيي اللي الريزو سوسيو يضرّو أكثر ما ينفعو."
+      },
+      {
+       "de": "Dafür spricht vor allem, dass man Zeit und Geld spart.",
+       "fr": "Ce qui plaide surtout en faveur de cela, c’est qu’on économise du temps et de l’argent.",
+       "en": "The main argument for it is that you save time and money.",
+       "ar": "أهم حجّة معاه اللي توفّر وقت وفلوس."
+      },
+      {
+       "de": "Zwar ist das Studium im Ausland teuer, aber es eröffnet viele Chancen.",
+       "fr": "Certes les études à l’étranger coûtent cher, mais elles ouvrent beaucoup de possibilités.",
+       "en": "Admittedly studying abroad is expensive, but it opens up many opportunities.",
+       "ar": "صحيح القراية في الخارج غالية، أما تحلّ برشا فرص."
+      },
+      {
+       "de": "Kritiker wenden ein, dass die Kommunikation im Team leidet.",
+       "fr": "Les critiques objectent que la communication dans l’équipe en souffre.",
+       "en": "Critics object that communication within the team suffers.",
+       "ar": "الناقدين يقولو اللي التواصل في الفريق يتضرّر."
+      },
+      {
+       "de": "Alles in allem bin ich überzeugt, dass die Vorteile überwiegen.",
+       "fr": "Dans l’ensemble, je suis convaincu(e) que les avantages l’emportent.",
+       "en": "All in all, I’m convinced the advantages outweigh the disadvantages.",
+       "ar": "بالجملة، أنا مقتنع اللي الإيجابيات أكثر."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "der Ansicht / Auffassung sein",
+       "pos": "PHRASE",
+       "fr": "être d’avis",
+       "en": "to be of the opinion",
+       "ar": "رأيو"
+      },
+      {
+       "de": "meines Erachtens",
+       "pos": "PHRASE",
+       "fr": "à mon sens",
+       "en": "in my view",
+       "ar": "في نظري"
+      },
+      {
+       "de": "dafür spricht, dass",
+       "pos": "PHRASE",
+       "fr": "ce qui plaide pour, c’est que",
+       "en": "what speaks for it is that",
+       "ar": "الحجّة معاه اللي"
+      },
+      {
+       "de": "einwenden",
+       "pos": "VERB",
+       "fr": "objecter",
+       "en": "to object",
+       "ar": "يعترض"
+      },
+      {
+       "de": "entgegenhalten",
+       "pos": "VERB",
+       "fr": "opposer (un argument)",
+       "en": "to counter",
+       "ar": "يردّ بحجّة"
+      },
+      {
+       "de": "überwiegen",
+       "pos": "VERB",
+       "fr": "l’emporter",
+       "en": "to outweigh",
+       "ar": "يغلب"
+      },
+      {
+       "de": "zwar … aber",
+       "pos": "OTHER",
+       "fr": "certes … mais",
+       "en": "admittedly … but",
+       "ar": "صحيح … أما"
+      },
+      {
+       "de": "alles in allem",
+       "pos": "PHRASE",
+       "fr": "dans l’ensemble",
+       "en": "all in all",
+       "ar": "بالجملة"
+      },
+      {
+       "de": "abschließend",
+       "pos": "ADVERB",
+       "fr": "pour conclure",
+       "en": "in conclusion",
+       "ar": "في الخاتمة"
+      },
+      {
+       "de": "betreffen",
+       "pos": "VERB",
+       "fr": "concerner",
+       "en": "to concern",
+       "ar": "يهمّ، يمسّ"
+      },
+      {
+       "de": "schaden / nützen",
+       "pos": "VERB",
+       "fr": "nuire / être utile",
+       "en": "to harm / to benefit",
+       "ar": "يضرّ / ينفع"
+      },
+      {
+       "de": "Vereinbarkeit",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "conciliation",
+       "en": "compatibility, balance",
+       "ar": "التوفيق"
+      },
+      {
+       "de": "tendenziell",
+       "pos": "ADVERB",
+       "fr": "plutôt, en tendance",
+       "en": "tendentially, on the whole",
+       "ar": "بصفة عامة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Associe la fonction et la formule.",
+        "en": "Match the function and the phrase.",
+        "ar": "اربط الوظيفة بالجملة."
+       },
+       "pairs": [
+        [
+         {
+          "fr": "donner son avis",
+          "en": "give your opinion",
+          "ar": "تعطي رأيك"
+         },
+         "Meines Erachtens …"
+        ],
+        [
+         {
+          "fr": "concéder",
+          "en": "concede",
+          "ar": "تتنازل"
+         },
+         "Zwar …, aber …"
+        ],
+        [
+         {
+          "fr": "objection",
+          "en": "objection",
+          "ar": "اعتراض"
+         },
+         "Kritiker wenden ein, dass …"
+        ],
+        [
+         {
+          "fr": "conclure",
+          "en": "conclude",
+          "ar": "تختم"
+         },
+         "Alles in allem …"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : ___ ist Homeoffice bequem, aber man fühlt sich oft allein.",
+        "en": "Choose: ___ ist Homeoffice bequem, aber man fühlt sich oft allein.",
+        "ar": "اختار: ___ ist Homeoffice bequem, aber man fühlt sich oft allein."
+       },
+       "why": {
+        "fr": "Concession : Zwar …, aber …",
+        "en": "Concession: Zwar …, aber …",
+        "ar": "تنازل: Zwar …, aber …"
+       },
+       "tag": "word_order",
+       "opts": [
+        "Zwar",
+        "Obwohl",
+        "Trotzdem"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich bin der ___, dass Bildung kostenlos sein sollte. (avis / view / رأي)",
+        "en": "Complete: Ich bin der ___, dass Bildung kostenlos sein sollte. (avis / view / رأي)",
+        "ar": "كمّل: Ich bin der ___, dass Bildung kostenlos sein sollte. (avis / view / رأي)"
+       },
+       "why": {
+        "fr": "der Ansicht / Auffassung sein.",
+        "en": "der Ansicht / Auffassung sein.",
+        "ar": "der Ansicht / Auffassung sein."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "Ansicht",
+         "Auffassung",
+         "Meinung"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis une bonne phrase d’introduction.",
+        "en": "Choose a good opening sentence.",
+        "ar": "اختار جملة بداية باهية."
+       },
+       "why": {
+        "fr": "Reprend le thème de façon neutre.",
+        "en": "Restates the topic neutrally.",
+        "ar": "تعاود الموضوع بطريقة محايدة."
+       },
+       "tag": "register",
+       "opts": [
+        "Ich schreibe jetzt.",
+        "In letzter Zeit wird viel darüber diskutiert, ob Handys an Schulen verboten werden sollten.",
+        "Hallo Leute, was geht?"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "order",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Dafür spricht + subordonnée dass (verbe à la fin).",
+        "en": "Dafür spricht + dass clause (verb at the end).",
+        "ar": "Dafür spricht + جملة dass (الفعل في الآخر)."
+       },
+       "tag": "verb_position_subordinate",
+       "words": [
+        "Dafür",
+        "spricht",
+        "vor",
+        "allem",
+        ",",
+        "dass",
+        "man",
+        "flexibler",
+        "arbeiten",
+        "kann"
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Alles in allem überwiegen die ___. (avantages / advantages / الإيجابيات)",
+        "en": "Complete: Alles in allem überwiegen die ___. (avantages / advantages / الإيجابيات)",
+        "ar": "كمّل: Alles in allem überwiegen die ___. (avantages / advantages / الإيجابيات)"
+       },
+       "why": {
+        "fr": "die Vorteile.",
+        "en": "die Vorteile.",
+        "ar": "die Vorteile."
+       },
+       "tag": "noun_plural",
+       "ans": [
+        [
+         "Vorteile"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Choisis : Man darf ___ nicht vergessen, dass Online-Kurse weniger persönlich sind.",
+         "en": "Choose: Man darf ___ nicht vergessen, dass Online-Kurse weniger persönlich sind.",
+         "ar": "اختار: Man darf ___ nicht vergessen, dass Online-Kurse weniger persönlich sind."
+        },
+        "why": {
+         "fr": "allerdings = toutefois (concession).",
+         "en": "allerdings = however (concession).",
+         "ar": "allerdings = أما (تنازل)."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "allerdings",
+         "deshalb",
+         "nämlich"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : Es ___ sinnvoll, wenn Schulen mehr Sprachen anbieten würden. (Konjunktiv II von sein)",
+         "en": "Complete: Es ___ sinnvoll, wenn Schulen mehr Sprachen anbieten würden. (Konjunktiv II von sein)",
+         "ar": "كمّل: Es ___ sinnvoll, wenn Schulen mehr Sprachen anbieten würden. (Konjunktiv II von sein)"
+        },
+        "why": {
+         "fr": "Es wäre sinnvoll, wenn …",
+         "en": "Es wäre sinnvoll, wenn …",
+         "ar": "Es wäre sinnvoll, wenn …"
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "wäre"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Trouve la phrase correcte : ",
+         "en": "Find the correct sentence: ",
+         "ar": "لقى الجملة الصحيحة: "
+        },
+        "why": {
+         "fr": "dass → verbe conjugué à la fin.",
+         "en": "dass → conjugated verb at the end.",
+         "ar": "dass ← الفعل المصرّف في الآخر."
+        },
+        "tag": "verb_position_subordinate",
+        "opts": [
+         "Ich bin überzeugt, dass die Vorteile überwiegen.",
+         "Ich bin überzeugt, dass überwiegen die Vorteile.",
+         "Ich bin überzeugt, die Vorteile dass überwiegen."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Forum : « Sollten alle Studierenden ein Semester im Ausland verbringen? » Écris ta position (~150 mots) : 1) ton avis, 2) deux arguments avec exemple, 3) un contre-argument, 4) une conclusion / proposition.",
+         "en": "Forum: “Should all students spend a semester abroad?” Write your position (~150 words): 1) your opinion, 2) two arguments with an example, 3) a counter-argument, 4) a conclusion / proposal.",
+         "ar": "منتدى: «لازم الطلبة الكل يعدّيو سداسي في الخارج؟» اكتب موقفك (~150 كلمة): 1) رأيك، 2) حجّتين بمثال، 3) حجّة معاكسة، 4) خاتمة / اقتراح."
+        },
+        "why": {
+         "fr": "Utilise au moins : Ich bin der Ansicht, dass … · Dafür spricht … · Zwar … aber … · Alles in allem …",
+         "en": "Use at least: Ich bin der Ansicht, dass … · Dafür spricht … · Zwar … aber … · Alles in allem …",
+         "ar": "استعمل على الأقل: Ich bin der Ansicht, dass … · Dafür spricht … · Zwar … aber … · Alles in allem …"
+        },
+        "rubric": "B2 forum post of about 150 words covering all 4 points: clear opinion, two developed arguments with at least one concrete example, a counter-argument introduced with a concession structure (zwar...aber / allerdings / Kritiker wenden ein), and a conclusion or proposal (Konjunktiv II welcome). Assess task completion, coherence and connectors, B2 vocabulary range, grammatical accuracy (verb position, cases).",
+        "sample": "In letzter Zeit wird oft darüber diskutiert, ob ein Auslandssemester Pflicht sein sollte. Ich bin der Ansicht, dass jeder Studierende diese Erfahrung machen sollte. Dafür spricht vor allem, dass man eine Fremdsprache im Alltag viel schneller lernt. Außerdem wird man selbstständiger: Als ich ein Semester in Leipzig verbracht habe, musste ich zum ersten Mal alles allein organisieren. Zwar ist ein Aufenthalt im Ausland teuer, aber es gibt zahlreiche Stipendien, zum Beispiel vom DAAD. Kritiker wenden ein, dass nicht alle Studiengänge flexibel genug sind. Dem kann man entgegenhalten, dass die Universitäten ihre Programme anpassen könnten. Alles in allem bin ich überzeugt, dass die Vorteile deutlich überwiegen. Es wäre sinnvoll, wenn die Hochschulen mehr Partnerschaften – auch mit Tunesien – anbieten würden."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "diskutieren-und-aushandeln",
+     "title": {
+      "fr": "Discuter et négocier : zustimmen, widersprechen, Kompromiss",
+      "en": "Discussing and negotiating: agreeing, disagreeing, compromise",
+      "ar": "تتناقش وتتفاوض: توافق، تعارض، تلقى حل وسط"
+     },
+     "summary": {
+      "fr": "Mener une discussion orale B2 : réagir, nuancer, proposer et trouver un compromis.",
+      "en": "Lead a B2 discussion: react, qualify, suggest and reach a compromise.",
+      "ar": "تدير نقاش شفوي B2: تتفاعل، تنسّب، تقترح وتلقى حل وسط."
+     },
+     "min": 40,
+     "explain": {
+      "fr": "## À l’examen (Goethe B2, Sprechen Teil 2 / telc B2)\n\nTu discutes avec un partenaire d’un sujet controversé ou vous devez **planifier ensemble** quelque chose. On évalue l’**interaction** : réagir à ce que dit l’autre, pas seulement réciter tes idées.\n\n## Boîte à outils\n\n| Fonction | Redemittel |\n|---|---|\n| **Approuver** | *Da stimme ich Ihnen voll und ganz zu.* · *Das sehe ich genauso.* · *Da haben Sie völlig recht.* |\n| **Approuver en partie** | *Da haben Sie im Prinzip recht, aber …* · *Das stimmt zum Teil, allerdings …* · *Ich verstehe Ihren Standpunkt, trotzdem …* |\n| **Contredire poliment** | *Da bin ich anderer Meinung.* · *Das sehe ich etwas anders.* · *Ich bezweifle, dass …* · *Ich glaube kaum, dass …* |\n| **Demander des précisions** | *Wie meinen Sie das genau?* · *Könnten Sie ein Beispiel nennen?* |\n| **Interrompre / reprendre la parole** | *Darf ich kurz etwas dazu sagen?* · *Entschuldigung, wenn ich Sie unterbreche, …* · *Um noch einmal auf … zurückzukommen …* |\n| **Proposer** | *Wie wäre es, wenn wir …?* · *Ich schlage vor, dass …* · *Was halten Sie davon, wenn …?* |\n| **Compromis** | *Können wir uns darauf einigen, dass …?* · *Wir könnten einen Kompromiss finden: …* · *Gut, dann machen wir es so.* |\n\n## Nuancer son discours\n\n*eigentlich* (en fait) · *im Großen und Ganzen* (globalement) · *unter Umständen* (le cas échéant) · *das kommt darauf an, ob …* (ça dépend si…) · *in gewisser Hinsicht* (à certains égards)\n\n## Registre\n\nÀ l’examen, on se **vouvoie** souvent avec l’examinateur mais pas toujours avec le partenaire : suis l’exemple de la consigne et **reste cohérent**.\n\n## Astuce pour les Tunisiens\n\nEn tunisien on coupe volontiers la parole avec énergie (*استنّى استنّى!*). En allemand, une interruption se fait **avec une formule d’excuse** — sinon ça paraît agressif.",
+      "en": "## In the exam (Goethe B2, Sprechen Teil 2 / telc B2)\n\nYou discuss a controversial topic with a partner, or you must **plan something together**. **Interaction** is assessed: reacting to what the other person says, not just reciting your ideas.\n\n## Toolbox\n\n| Function | Redemittel |\n|---|---|\n| **Agree** | *Da stimme ich Ihnen voll und ganz zu.* · *Das sehe ich genauso.* · *Da haben Sie völlig recht.* |\n| **Partly agree** | *Da haben Sie im Prinzip recht, aber …* · *Das stimmt zum Teil, allerdings …* · *Ich verstehe Ihren Standpunkt, trotzdem …* |\n| **Disagree politely** | *Da bin ich anderer Meinung.* · *Das sehe ich etwas anders.* · *Ich bezweifle, dass …* · *Ich glaube kaum, dass …* |\n| **Ask for clarification** | *Wie meinen Sie das genau?* · *Könnten Sie ein Beispiel nennen?* |\n| **Interrupt / take the floor** | *Darf ich kurz etwas dazu sagen?* · *Entschuldigung, wenn ich Sie unterbreche, …* · *Um noch einmal auf … zurückzukommen …* |\n| **Suggest** | *Wie wäre es, wenn wir …?* · *Ich schlage vor, dass …* · *Was halten Sie davon, wenn …?* |\n| **Compromise** | *Können wir uns darauf einigen, dass …?* · *Wir könnten einen Kompromiss finden: …* · *Gut, dann machen wir es so.* |\n\n## Qualifying what you say\n\n*eigentlich* (actually) · *im Großen und Ganzen* (by and large) · *unter Umständen* (possibly) · *das kommt darauf an, ob …* (it depends whether…) · *in gewisser Hinsicht* (in some respects)\n\n## Register\n\nIn the exam you often use **Sie** with the examiner but not always with your partner: follow the task’s example and **stay consistent**.\n\n## Tip for Tunisians\n\nIn Tunisian Arabic people happily interrupt with energy (*استنّى استنّى!*). In German an interruption comes **with an apology phrase** — otherwise it sounds aggressive.",
+      "ar": "## في الامتحان (Goethe B2، Sprechen Teil 2 / telc B2)\n\nتتناقش مع شريك على موضوع فيه خلاف، ولا لازمكم **تخطّطو مع بعضكم** لحاجة. يقيّمو **التفاعل**: تردّ على اللي يقولو الآخر، موش كان تحفظ أفكارك.\n\n## الصندوق\n\n| الوظيفة | Redemittel |\n|---|---|\n| **توافق** | *Da stimme ich Ihnen voll und ganz zu.* · *Das sehe ich genauso.* · *Da haben Sie völlig recht.* |\n| **توافق شوية** | *Da haben Sie im Prinzip recht, aber …* · *Das stimmt zum Teil, allerdings …* · *Ich verstehe Ihren Standpunkt, trotzdem …* |\n| **تعارض بالذوق** | *Da bin ich anderer Meinung.* · *Das sehe ich etwas anders.* · *Ich bezweifle, dass …* · *Ich glaube kaum, dass …* |\n| **تطلب توضيح** | *Wie meinen Sie das genau?* · *Könnten Sie ein Beispiel nennen?* |\n| **تقاطع / تاخو الكلمة** | *Darf ich kurz etwas dazu sagen?* · *Entschuldigung, wenn ich Sie unterbreche, …* · *Um noch einmal auf … zurückzukommen …* |\n| **تقترح** | *Wie wäre es, wenn wir …?* · *Ich schlage vor, dass …* · *Was halten Sie davon, wenn …?* |\n| **حل وسط** | *Können wir uns darauf einigen, dass …?* · *Wir könnten einen Kompromiss finden: …* · *Gut, dann machen wir es so.* |\n\n## تنسّب كلامك\n\n*eigentlich* (في الحقيقة) · *im Großen und Ganzen* (بصفة عامة) · *unter Umständen* (حسب الظروف) · *das kommt darauf an, ob …* (حسب إذا…) · *in gewisser Hinsicht* (من بعض النواحي)\n\n## المستوى\n\nفي الامتحان ياسر مرّات تحكي بـ **Sie** مع الممتحن أما موش ديما مع الشريك: اتبع المثال متاع التعليمة و**ابقى على نفس الطريقة**.\n\n## نصيحة للتوانسة\n\nبالتونسي نقصّو الكلام بسهولة وبحماس (*استنّى استنّى!*). بالألماني، المقاطعة تكون **بجملة اعتذار** — وإلا تجي عنيفة."
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Approuver, contredire et nuancer poliment",
+        "en": "Agree, disagree and qualify politely",
+        "ar": "توافق، تعارض وتنسّب بالذوق"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Interrompre, demander des précisions, reprendre la parole",
+        "en": "Interrupt, ask for clarification, take the floor",
+        "ar": "تقاطع، تطلب توضيح، تاخو الكلمة"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Proposer et négocier un compromis",
+        "en": "Suggest and negotiate a compromise",
+        "ar": "تقترح وتتفاوض على حل وسط"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Da stimme ich Ihnen voll und ganz zu.",
+       "fr": "Je suis entièrement d’accord avec vous.",
+       "en": "I completely agree with you.",
+       "ar": "موافقك مية في المية."
+      },
+      {
+       "de": "Das sehe ich etwas anders.",
+       "fr": "Je vois les choses un peu différemment.",
+       "en": "I see that a bit differently.",
+       "ar": "أنا نشوفها بطريقة أخرى شوية."
+      },
+      {
+       "de": "Entschuldigung, wenn ich Sie unterbreche, aber das stimmt so nicht ganz.",
+       "fr": "Excusez-moi de vous interrompre, mais ce n’est pas tout à fait exact.",
+       "en": "Sorry to interrupt, but that’s not quite right.",
+       "ar": "سامحني اللي نقصّلك الكلام، أما هذا موش صحيح بالكل."
+      },
+      {
+       "de": "Wie wäre es, wenn wir das Fest im Park machen?",
+       "fr": "Et si on faisait la fête dans le parc ?",
+       "en": "How about having the party in the park?",
+       "ar": "شنوّة رأيك نعملو الحفلة في الپارك؟"
+      },
+      {
+       "de": "Können wir uns darauf einigen, dass jeder etwas mitbringt?",
+       "fr": "Pouvons-nous nous mettre d’accord pour que chacun apporte quelque chose ?",
+       "en": "Can we agree that everyone brings something?",
+       "ar": "نجّمو نتّفقو اللي كل واحد يجيب حاجة؟"
+      },
+      {
+       "de": "Das kommt darauf an, wie viel Zeit wir haben.",
+       "fr": "Ça dépend du temps dont nous disposons.",
+       "en": "That depends on how much time we have.",
+       "ar": "حسب قدّاش عندنا وقت."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "zustimmen",
+       "pos": "VERB",
+       "fr": "approuver (+ datif)",
+       "en": "to agree (+ dative)",
+       "ar": "يوافق"
+      },
+      {
+       "de": "widersprechen",
+       "pos": "VERB",
+       "fr": "contredire (+ datif)",
+       "en": "to contradict",
+       "ar": "يعارض"
+      },
+      {
+       "de": "unterbrechen",
+       "pos": "VERB",
+       "fr": "interrompre",
+       "en": "to interrupt",
+       "ar": "يقاطع"
+      },
+      {
+       "de": "bezweifeln",
+       "pos": "VERB",
+       "fr": "douter de",
+       "en": "to doubt",
+       "ar": "يشكّ في"
+      },
+      {
+       "de": "sich einigen auf",
+       "pos": "VERB",
+       "fr": "se mettre d’accord sur",
+       "en": "to agree on",
+       "ar": "يتّفقو على"
+      },
+      {
+       "de": "Kompromiss",
+       "art": "der",
+       "pl": "Kompromisse",
+       "pos": "NOUN",
+       "fr": "compromis",
+       "en": "compromise",
+       "ar": "حل وسط"
+      },
+      {
+       "de": "Standpunkt",
+       "art": "der",
+       "pl": "Standpunkte",
+       "pos": "NOUN",
+       "fr": "point de vue",
+       "en": "point of view",
+       "ar": "وجهة نظر"
+      },
+      {
+       "de": "im Prinzip",
+       "pos": "PHRASE",
+       "fr": "en principe",
+       "en": "in principle",
+       "ar": "في المبدأ"
+      },
+      {
+       "de": "das kommt darauf an",
+       "pos": "PHRASE",
+       "fr": "ça dépend",
+       "en": "it depends",
+       "ar": "حسب"
+      },
+      {
+       "de": "im Großen und Ganzen",
+       "pos": "PHRASE",
+       "fr": "dans l’ensemble",
+       "en": "by and large",
+       "ar": "بصفة عامة"
+      },
+      {
+       "de": "Was halten Sie davon, …?",
+       "pos": "PHRASE",
+       "fr": "Que pensez-vous de… ?",
+       "en": "What do you think of…?",
+       "ar": "شنوّة رأيك في…؟"
+      },
+      {
+       "de": "einverstanden",
+       "pos": "ADJECTIVE",
+       "fr": "d’accord",
+       "en": "in agreement",
+       "ar": "موافق"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Associe la fonction et la phrase.",
+        "en": "Match the function and the sentence.",
+        "ar": "اربط الوظيفة بالجملة."
+       },
+       "pairs": [
+        [
+         {
+          "fr": "approuver",
+          "en": "agree",
+          "ar": "توافق"
+         },
+         "Das sehe ich genauso."
+        ],
+        [
+         {
+          "fr": "contredire",
+          "en": "disagree",
+          "ar": "تعارض"
+         },
+         "Da bin ich anderer Meinung."
+        ],
+        [
+         {
+          "fr": "proposer",
+          "en": "suggest",
+          "ar": "تقترح"
+         },
+         "Wie wäre es, wenn …?"
+        ],
+        [
+         {
+          "fr": "compromis",
+          "en": "compromise",
+          "ar": "حل وسط"
+         },
+         "Können wir uns darauf einigen, …?"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Comment interrompre poliment ?",
+        "en": "How do you interrupt politely?",
+        "ar": "كيفاش تقاطع بالذوق؟"
+       },
+       "why": {
+        "fr": "Formule d’excuse + raison.",
+        "en": "Apology phrase + reason.",
+        "ar": "جملة اعتذار + سبب."
+       },
+       "tag": "register",
+       "opts": [
+        "Stopp, das ist falsch!",
+        "Entschuldigung, wenn ich Sie unterbreche, …",
+        "Nein, nein, nein."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Da stimme ich ___ voll und ganz zu. (vous / you / حضرتك)",
+        "en": "Complete: Da stimme ich ___ voll und ganz zu. (vous / you / حضرتك)",
+        "ar": "كمّل: Da stimme ich ___ voll und ganz zu. (vous / you / حضرتك)"
+       },
+       "why": {
+        "fr": "zustimmen + datif → Ihnen.",
+        "en": "zustimmen + dative → Ihnen.",
+        "ar": "zustimmen + داتيف ← Ihnen."
+       },
+       "tag": "dative_pronoun",
+       "ans": [
+        [
+         "Ihnen"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Comment approuver en partie ?",
+        "en": "How do you partly agree?",
+        "ar": "كيفاش توافق شوية؟"
+       },
+       "why": {
+        "fr": "im Prinzip recht, aber …",
+        "en": "im Prinzip recht, aber …",
+        "ar": "im Prinzip recht, aber …"
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "Da haben Sie im Prinzip recht, aber …",
+        "Das ist total falsch.",
+        "Genau, 100 Prozent."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Können wir uns ___ einigen, dass wir uns um 18 Uhr treffen?",
+        "en": "Complete: Können wir uns ___ einigen, dass wir uns um 18 Uhr treffen?",
+        "ar": "كمّل: Können wir uns ___ einigen, dass wir uns um 18 Uhr treffen?"
+       },
+       "why": {
+        "fr": "sich einigen auf → darauf.",
+        "en": "sich einigen auf → darauf.",
+        "ar": "sich einigen auf ← darauf."
+       },
+       "tag": "preposition_choice",
+       "ans": [
+        [
+         "darauf"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis : Was halten Sie ___, wenn wir den Termin verschieben?",
+        "en": "Choose: Was halten Sie ___, wenn wir den Termin verschieben?",
+        "ar": "اختار: Was halten Sie ___, wenn wir den Termin verschieben?"
+       },
+       "why": {
+        "fr": "halten von → davon.",
+        "en": "halten von → davon.",
+        "ar": "halten von ← davon."
+       },
+       "tag": "preposition_choice",
+       "opts": [
+        "davon",
+        "darauf",
+        "dafür"
+       ],
+       "ok": 0
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Comment contredire poliment ?",
+         "en": "How do you disagree politely?",
+         "ar": "كيفاش تعارض بالذوق؟"
+        },
+        "why": {
+         "fr": "Das sehe ich etwas anders.",
+         "en": "Das sehe ich etwas anders.",
+         "ar": "Das sehe ich etwas anders."
+        },
+        "tag": "register",
+        "opts": [
+         "Das sehe ich etwas anders.",
+         "Quatsch!",
+         "Sie haben keine Ahnung."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Wie ___ Sie das genau? (vouloir dire / mean / تقصد)",
+         "en": "Complete: Wie ___ Sie das genau? (vouloir dire / mean / تقصد)",
+         "ar": "كمّل: Wie ___ Sie das genau? (vouloir dire / mean / تقصد)"
+        },
+        "why": {
+         "fr": "Wie meinen Sie das?",
+         "en": "Wie meinen Sie das?",
+         "ar": "Wie meinen Sie das?"
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "meinen"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 3,
+        "q": {
+         "fr": "Choisis : Ich ___ vor, dass wir zuerst die Kosten berechnen.",
+         "en": "Choose: Ich ___ vor, dass wir zuerst die Kosten berechnen.",
+         "ar": "اختار: Ich ___ vor, dass wir zuerst die Kosten berechnen."
+        },
+        "why": {
+         "fr": "vorschlagen → ich schlage … vor.",
+         "en": "vorschlagen → ich schlage … vor.",
+         "ar": "vorschlagen ← ich schlage … vor."
+        },
+        "tag": "separable_verb",
+        "opts": [
+         "schlage",
+         "schlägt",
+         "schlagen"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "short",
+        "skill": "SPEAKING",
+        "obj": 3,
+        "q": {
+         "fr": "Ton partenaire dit : « Wir sollten die Klassenfahrt nach Berlin machen, das ist am interessantesten. » Toi, tu préfères la mer du Nord (moins cher). Réponds en 3–4 phrases : approuve en partie, contredis avec un argument, propose un compromis.",
+         "en": "Your partner says: “We should do the class trip to Berlin, it’s the most interesting.” You prefer the North Sea (cheaper). Reply in 3–4 sentences: partly agree, disagree with an argument, suggest a compromise.",
+         "ar": "شريكك يقول: «Wir sollten die Klassenfahrt nach Berlin machen, das ist am interessantesten.» إنت تفضّل بحر الشمال (أرخص). جاوب في 3–4 جمل: وافق شوية، عارض بحجّة، اقترح حل وسط."
+        },
+        "why": {
+         "fr": "Exemple d’enchaînement : Im Prinzip … aber … · Wie wäre es, wenn …?",
+         "en": "Sample flow: Im Prinzip … aber … · Wie wäre es, wenn …?",
+         "ar": "مثال: Im Prinzip … aber … · Wie wäre es, wenn …?"
+        },
+        "rubric": "B2 spoken-style reply, 3-4 sentences: partial agreement (im Prinzip / zum Teil recht), polite disagreement with a reason (cost), a compromise proposal (Wie wäre es, wenn / Können wir uns darauf einigen). Natural interaction phrases, correct verb positions.",
+        "sample": "Da haben Sie im Prinzip recht, Berlin ist wirklich spannend. Allerdings ist die Fahrt dorthin ziemlich teuer, und nicht alle Familien können sich das leisten. Wie wäre es, wenn wir an die Nordsee fahren und dafür einen Tagesausflug nach Hamburg machen? So hätten wir Kultur und würden trotzdem Geld sparen."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "resumer-et-paraphraser",
+     "title": {
+      "fr": "Résumer et paraphraser un texte",
+      "en": "Summarising and paraphrasing a text",
+      "ar": "تلخّص وتعاود صياغة نص"
+     },
+     "summary": {
+      "fr": "Rapporter les idées d’un texte avec ses propres mots : verbes introducteurs, laut / zufolge, reformulation.",
+      "en": "Report a text’s ideas in your own words: reporting verbs, laut / zufolge, rephrasing.",
+      "ar": "تنقل أفكار نص بكلماتك: أفعال النقل، laut / zufolge، إعادة الصياغة."
+     },
+     "min": 40,
+     "explain": {
+      "fr": "## Pourquoi c’est essentiel au B2\n\nÀ l’université, au travail et à l’examen (lecture, oral, *Zusammenfassung*), il faut **reprendre les idées d’un auteur sans copier**. C’est une compétence clé du B2→C1.\n\n## Structure d’un résumé\n\n1. **Phrase d’introduction** : *Der Artikel „…“ von X, erschienen in der „Zeit“ am …, **befasst sich mit** dem Thema …* / *Im Text **geht es um** …*\n2. **Idées principales** (pas les exemples ni les chiffres de détail) dans l’**ordre logique**.\n3. **Position de l’auteur** : *Der Autor **vertritt die These**, dass …* · *Die Autorin **kommt zu dem Schluss**, dass …*\n4. Au **présent**, **sans ton opinion** (sauf si demandée), environ **1/3 de la longueur**.\n\n## Verbes introducteurs (plus précis que *sagen*)\n\n| Verbe | Nuance |\n|---|---|\n| **behaupten** | affirmer (sans preuve) |\n| **betonen / hervorheben** | souligner |\n| **erklären / erläutern** | expliquer |\n| **kritisieren** | critiquer |\n| **einräumen** | concéder |\n| **fordern** | exiger, réclamer |\n| **warnen vor** + D | mettre en garde contre |\n| **darauf hinweisen, dass** | faire remarquer que |\n\n## Citer la source\n\n***Laut** dem Autor / **laut** einer Studie …* (+ datif) · ***Dem Autor zufolge** …* (datif + zufolge, placé après) · ***Nach Ansicht** der Experten …* · ***Wie** die Studie **zeigt**, …*\nPour prendre de la distance : **Konjunktiv I** (*Der Autor sagt, die Mieten **seien** zu hoch*) — voir la leçon sur le discours indirect.\n\n## Techniques de paraphrase\n\n| Technique | Original → Paraphrase |\n|---|---|\n| **synonyme** | *viele Menschen* → *zahlreiche Personen* |\n| **verbe ↔ nom** | *weil die Preise steigen* → *wegen der steigenden Preise* |\n| **actif ↔ passif** | *Die Regierung plant neue Gesetze* → *Neue Gesetze werden geplant* |\n| **changement de connecteur** | *obwohl es regnet* → *trotz des Regens* |\n| **généraliser** | *Äpfel, Bananen und Orangen* → *Obst* |",
+      "en": "## Why it matters at B2\n\nAt university, at work and in exams (reading, speaking, *Zusammenfassung*), you must **convey an author’s ideas without copying**. It’s a key B2→C1 skill.\n\n## Structure of a summary\n\n1. **Opening sentence**: *Der Artikel „…“ von X, erschienen in der „Zeit“ am …, **befasst sich mit** dem Thema …* / *Im Text **geht es um** …*\n2. **Main ideas** (not examples or detailed figures) in **logical order**.\n3. **Author’s position**: *Der Autor **vertritt die These**, dass …* · *Die Autorin **kommt zu dem Schluss**, dass …*\n4. In the **present tense**, **without your opinion** (unless asked), about **1/3 of the length**.\n\n## Reporting verbs (more precise than *sagen*)\n\n| Verb | Nuance |\n|---|---|\n| **behaupten** | claim (without proof) |\n| **betonen / hervorheben** | emphasise |\n| **erklären / erläutern** | explain |\n| **kritisieren** | criticise |\n| **einräumen** | concede |\n| **fordern** | demand |\n| **warnen vor** + D | warn about |\n| **darauf hinweisen, dass** | point out that |\n\n## Citing the source\n\n***Laut** dem Autor / **laut** einer Studie …* (+ dative) · ***Dem Autor zufolge** …* (dative + zufolge, placed after) · ***Nach Ansicht** der Experten …* · ***Wie** die Studie **zeigt**, …*\nTo keep your distance: **Konjunktiv I** (*Der Autor sagt, die Mieten **seien** zu hoch*) — see the reported-speech lesson.\n\n## Paraphrasing techniques\n\n| Technique | Original → Paraphrase |\n|---|---|\n| **synonym** | *viele Menschen* → *zahlreiche Personen* |\n| **verb ↔ noun** | *weil die Preise steigen* → *wegen der steigenden Preise* |\n| **active ↔ passive** | *Die Regierung plant neue Gesetze* → *Neue Gesetze werden geplant* |\n| **change connector** | *obwohl es regnet* → *trotz des Regens* |\n| **generalise** | *Äpfel, Bananen und Orangen* → *Obst* |",
+      "ar": "## علاش مهمّة في B2\n\nفي الجامعة، في الخدمة وفي الامتحان (قراية، شفاهي، *Zusammenfassung*)، لازم **تنقل أفكار كاتب بلا ما تنسخ**. هذي مهارة أساسية من B2 لـ C1.\n\n## تركيبة التلخيص\n\n1. **جملة البداية**: *Der Artikel „…“ von X, erschienen in der „Zeit“ am …, **befasst sich mit** dem Thema …* / *Im Text **geht es um** …*\n2. **الأفكار الأساسية** (موش الأمثلة ولا الأرقام الصغار) بـ **ترتيب منطقي**.\n3. **موقف الكاتب**: *Der Autor **vertritt die These**, dass …* · *Die Autorin **kommt zu dem Schluss**, dass …*\n4. في **الحاضر**، **بلا رأيك** (إلا كان طلبوه)، تقريب **ثلث الطول**.\n\n## أفعال النقل (أدقّ من *sagen*)\n\n| الفعل | المعنى |\n|---|---|\n| **behaupten** | يدّعي (بلا دليل) |\n| **betonen / hervorheben** | يأكّد |\n| **erklären / erläutern** | يفسّر |\n| **kritisieren** | ينقد |\n| **einräumen** | يعترف، يتنازل |\n| **fordern** | يطالب |\n| **warnen vor** + D | ينبّه من |\n| **darauf hinweisen, dass** | يلفت النظر اللي |\n\n## تذكر المصدر\n\n***Laut** dem Autor / **laut** einer Studie …* (+ داتيف) · ***Dem Autor zufolge** …* (داتيف + zufolge، تجي بعد) · ***Nach Ansicht** der Experten …* · ***Wie** die Studie **zeigt**, …*\nباش تاخو مسافة: **Konjunktiv I** (*Der Autor sagt, die Mieten **seien** zu hoch*) — شوف درس الكلام المنقول.\n\n## تقنيات إعادة الصياغة\n\n| التقنية | الأصلي ← الصياغة |\n|---|---|\n| **مرادف** | *viele Menschen* ← *zahlreiche Personen* |\n| **فعل ↔ اسم** | *weil die Preise steigen* ← *wegen der steigenden Preise* |\n| **معلوم ↔ مجهول** | *Die Regierung plant neue Gesetze* ← *Neue Gesetze werden geplant* |\n| **تبديل الرابط** | *obwohl es regnet* ← *trotz des Regens* |\n| **تعميم** | *Äpfel, Bananen und Orangen* ← *Obst* |"
+     },
+     "obj": [
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Structurer un résumé objectif",
+        "en": "Structure an objective summary",
+        "ar": "تنظّم تلخيص موضوعي"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Utiliser des verbes introducteurs précis et citer la source",
+        "en": "Use precise reporting verbs and cite the source",
+        "ar": "تستعمل أفعال نقل دقيقة وتذكر المصدر"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Paraphraser (synonyme, nominalisation, passif, connecteur)",
+        "en": "Paraphrase (synonym, nominalisation, passive, connector)",
+        "ar": "تعاود الصياغة (مرادف، تسمية، مجهول، رابط)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Der Artikel befasst sich mit den Folgen der Digitalisierung für den Arbeitsmarkt.",
+       "fr": "L’article traite des conséquences de la numérisation sur le marché du travail.",
+       "en": "The article deals with the consequences of digitalisation for the labour market.",
+       "ar": "المقال يحكي على عواقب الرقمنة على سوق الشغل."
+      },
+      {
+       "de": "Die Autorin vertritt die These, dass Bildung der Schlüssel zur Integration ist.",
+       "fr": "L’autrice défend la thèse que l’éducation est la clé de l’intégration.",
+       "en": "The author argues that education is the key to integration.",
+       "ar": "الكاتبة تدافع على فكرة اللي التعليم هو مفتاح الاندماج."
+      },
+      {
+       "de": "Laut einer Studie arbeitet jeder vierte Beschäftigte im Homeoffice.",
+       "fr": "Selon une étude, un salarié sur quatre travaille à domicile.",
+       "en": "According to a study, one in four employees works from home.",
+       "ar": "حسب دراسة، واحد من كل أربعة خدّامة يخدم من الدار."
+      },
+      {
+       "de": "Dem Bericht zufolge sind die Mieten um zehn Prozent gestiegen.",
+       "fr": "D’après le rapport, les loyers ont augmenté de dix pour cent.",
+       "en": "According to the report, rents have risen by ten per cent.",
+       "ar": "حسب التقرير، الكراء زاد بعشرة بالمية."
+      },
+      {
+       "de": "Der Experte warnt vor einem Mangel an Fachkräften.",
+       "fr": "L’expert met en garde contre une pénurie de travailleurs qualifiés.",
+       "en": "The expert warns of a shortage of skilled workers.",
+       "ar": "الخبير ينبّه من نقص في اليد العاملة المختصّة."
+      },
+      {
+       "de": "Er räumt ein, dass die Maßnahme teuer ist.",
+       "fr": "Il concède que la mesure est coûteuse.",
+       "en": "He concedes that the measure is expensive.",
+       "ar": "يعترف اللي الإجراء غالي."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "sich befassen mit",
+       "pos": "VERB",
+       "fr": "traiter de",
+       "en": "to deal with",
+       "ar": "يحكي على، يتناول"
+      },
+      {
+       "de": "die These vertreten",
+       "pos": "PHRASE",
+       "fr": "défendre la thèse",
+       "en": "to argue (a thesis)",
+       "ar": "يدافع على فكرة"
+      },
+      {
+       "de": "behaupten",
+       "pos": "VERB",
+       "fr": "affirmer, prétendre",
+       "en": "to claim",
+       "ar": "يدّعي"
+      },
+      {
+       "de": "betonen",
+       "pos": "VERB",
+       "fr": "souligner",
+       "en": "to emphasise",
+       "ar": "يأكّد"
+      },
+      {
+       "de": "einräumen",
+       "pos": "VERB",
+       "fr": "concéder",
+       "en": "to concede",
+       "ar": "يعترف"
+      },
+      {
+       "de": "fordern",
+       "pos": "VERB",
+       "fr": "exiger, réclamer",
+       "en": "to demand",
+       "ar": "يطالب"
+      },
+      {
+       "de": "darauf hinweisen",
+       "pos": "VERB",
+       "fr": "faire remarquer",
+       "en": "to point out",
+       "ar": "يلفت النظر"
+      },
+      {
+       "de": "zufolge (+ Dat., nachgestellt)",
+       "pos": "PREPOSITION",
+       "fr": "d’après, selon",
+       "en": "according to",
+       "ar": "حسب"
+      },
+      {
+       "de": "zu dem Schluss kommen",
+       "pos": "PHRASE",
+       "fr": "arriver à la conclusion",
+       "en": "to come to the conclusion",
+       "ar": "يوصل للخلاصة"
+      },
+      {
+       "de": "Zusammenfassung",
+       "art": "die",
+       "pl": "Zusammenfassungen",
+       "pos": "NOUN",
+       "fr": "résumé",
+       "en": "summary",
+       "ar": "تلخيص"
+      },
+      {
+       "de": "zahlreich",
+       "pos": "ADJECTIVE",
+       "fr": "nombreux",
+       "en": "numerous",
+       "ar": "برشا، عديد"
+      },
+      {
+       "de": "Maßnahme",
+       "art": "die",
+       "pl": "Maßnahmen",
+       "pos": "NOUN",
+       "fr": "mesure",
+       "en": "measure",
+       "ar": "إجراء"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Verbe introducteur ↔ sens.",
+        "en": "Reporting verb ↔ meaning.",
+        "ar": "فعل النقل ↔ المعنى."
+       },
+       "pairs": [
+        [
+         "behaupten",
+         {
+          "fr": "affirmer sans preuve",
+          "en": "claim without proof",
+          "ar": "يدّعي بلا دليل"
+         }
+        ],
+        [
+         "einräumen",
+         {
+          "fr": "concéder",
+          "en": "concede",
+          "ar": "يعترف"
+         }
+        ],
+        [
+         "fordern",
+         {
+          "fr": "exiger",
+          "en": "demand",
+          "ar": "يطالب"
+         }
+        ],
+        [
+         "betonen",
+         {
+          "fr": "souligner",
+          "en": "emphasise",
+          "ar": "يأكّد"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Der Text ___ sich mit dem Thema Wohnungsnot.",
+        "en": "Choose: Der Text ___ sich mit dem Thema Wohnungsnot.",
+        "ar": "اختار: Der Text ___ sich mit dem Thema Wohnungsnot."
+       },
+       "why": {
+        "fr": "sich befassen mit.",
+        "en": "sich befassen mit.",
+        "ar": "sich befassen mit."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "befasst",
+        "geht",
+        "handelt"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Der Studie ___ nutzen 80 Prozent der Jugendlichen täglich TikTok. (d’après / according to / حسب — placé après)",
+        "en": "Complete: Der Studie ___ nutzen 80 Prozent der Jugendlichen täglich TikTok. (d’après / according to / حسب — placé après)",
+        "ar": "كمّل: Der Studie ___ nutzen 80 Prozent der Jugendlichen täglich TikTok. (d’après / according to / حسب — placé après)"
+       },
+       "why": {
+        "fr": "Datif + zufolge.",
+        "en": "Dative + zufolge.",
+        "ar": "داتيف + zufolge."
+       },
+       "tag": "case_dative",
+       "ans": [
+        [
+         "zufolge"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis la paraphrase de « weil die Preise steigen ».",
+        "en": "Choose the paraphrase of “weil die Preise steigen”.",
+        "ar": "اختار إعادة صياغة «weil die Preise steigen»."
+       },
+       "why": {
+        "fr": "Verbe → nom : wegen der steigenden Preise.",
+        "en": "Verb → noun: wegen der steigenden Preise.",
+        "ar": "فعل ← اسم: wegen der steigenden Preise."
+       },
+       "tag": "case_genitive",
+       "opts": [
+        "wegen der steigenden Preise",
+        "wegen die Preise steigen",
+        "weil steigende Preise"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis la paraphrase de « obwohl es regnet ».",
+        "en": "Choose the paraphrase of “obwohl es regnet”.",
+        "ar": "اختار إعادة صياغة «obwohl es regnet»."
+       },
+       "why": {
+        "fr": "obwohl → trotz + génitif.",
+        "en": "obwohl → trotz + genitive.",
+        "ar": "obwohl ← trotz + جينيتيف."
+       },
+       "tag": "case_genitive",
+       "opts": [
+        "trotz des Regens",
+        "trotz es regnet",
+        "obwohl des Regens"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "Vrai ou faux ? Dans un résumé objectif, on donne surtout son opinion personnelle.",
+        "en": "True or false? In an objective summary you mainly give your personal opinion.",
+        "ar": "صحيح ولا غالط؟ في التلخيص الموضوعي تعطي خاصة رأيك الشخصي."
+       },
+       "why": {
+        "fr": "Faux : le résumé reste neutre, sauf si on demande ton avis.",
+        "en": "False: a summary stays neutral unless your view is asked for.",
+        "ar": "غالط: التلخيص يبقى محايد إلا كان طلبو رأيك."
+       },
+       "ok": false
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Choisis : Der Minister ___ vor den Risiken.",
+         "en": "Choose: Der Minister ___ vor den Risiken.",
+         "ar": "اختار: Der Minister ___ vor den Risiken."
+        },
+        "why": {
+         "fr": "warnen vor + datif.",
+         "en": "warnen vor + dative.",
+         "ar": "warnen vor + داتيف."
+        },
+        "tag": "preposition_choice",
+        "opts": [
+         "warnt",
+         "fordert",
+         "behauptet"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : Die Regierung plant neue Gesetze. → Neue Gesetze ___ geplant.",
+         "en": "Complete: Die Regierung plant neue Gesetze. → Neue Gesetze ___ geplant.",
+         "ar": "كمّل: Die Regierung plant neue Gesetze. → Neue Gesetze ___ geplant."
+        },
+        "why": {
+         "fr": "Passif : werden + participe.",
+         "en": "Passive: werden + participle.",
+         "ar": "المجهول: werden + participe."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "werden"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis la phrase d’introduction correcte.",
+         "en": "Choose the correct opening sentence.",
+         "ar": "اختار جملة البداية الصحيحة."
+        },
+        "why": {
+         "fr": "Im Text geht es um + accusatif.",
+         "en": "Im Text geht es um + accusative.",
+         "ar": "Im Text geht es um + أكوزاتيف."
+        },
+        "tag": "preposition_choice",
+        "opts": [
+         "Im Text geht es um die Zukunft der Arbeit.",
+         "Im Text geht es über die Zukunft der Arbeit.",
+         "Der Text geht um der Zukunft der Arbeit."
+        ],
+        "ok": 0
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Paraphrase sans copier : « Viele junge Menschen ziehen in die Städte, weil sie dort bessere Jobs finden. Deshalb verlieren ländliche Regionen immer mehr Einwohner. »",
+         "en": "Paraphrase without copying: “Viele junge Menschen ziehen in die Städte, weil sie dort bessere Jobs finden. Deshalb verlieren ländliche Regionen immer mehr Einwohner.”",
+         "ar": "عاود الصياغة بلا نسخ: «Viele junge Menschen ziehen in die Städte, weil sie dort bessere Jobs finden. Deshalb verlieren ländliche Regionen immer mehr Einwohner.»"
+        },
+        "why": {
+         "fr": "Utilise au moins 2 techniques : synonyme, nominalisation (wegen + génitif), autre connecteur.",
+         "en": "Use at least 2 techniques: synonym, nominalisation (wegen + genitive), different connector.",
+         "ar": "استعمل على الأقل تقنيتين: مرادف، تسمية (wegen + جينيتيف)، رابط آخر."
+        },
+        "rubric": "Paraphrase keeping the meaning (young people move to cities for better jobs; rural areas lose population) with at least two techniques (synonyms such as zahlreiche junge Leute / Großstädte / Arbeitsplätze, nominalisation like 'wegen der besseren Berufschancen', other connector like 'folglich/infolgedessen'). Must not copy the original sentences. Check grammar (genitive after wegen).",
+        "sample": "Wegen der besseren Berufschancen wandern zahlreiche junge Leute in die Großstädte ab. Infolgedessen schrumpft die Bevölkerung auf dem Land kontinuierlich."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

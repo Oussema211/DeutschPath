@@ -1,0 +1,1320 @@
+{
+ "cefr": "B2",
+ "modules": [
+  {
+   "slug": "parler-naturellement-b2",
+   "title": {
+    "fr": "Parler naturellement et débattre de société",
+    "en": "Sounding natural and debating society",
+    "ar": "تحكي بطريقة طبيعية وتتناقش على المجتمع"
+   },
+   "description": {
+    "fr": "Les particules modales, les préfixes séparables ou non, et le grand débat migration et travail.",
+    "en": "Modal particles, separable or inseparable prefixes, and the big debate on migration and work.",
+    "ar": "الجزيئات النبرية، السوابق اللي تتفرّق ولا لا، والنقاش الكبير على الهجرة والخدمة."
+   },
+   "lessons": [
+    {
+     "slug": "particules-modales",
+     "title": {
+      "fr": "Les particules modales : doch, ja, mal, halt, eben, eigentlich",
+      "en": "Modal particles: doch, ja, mal, halt, eben, eigentlich",
+      "ar": "الجزيئات النبرية: doch، ja، mal، halt، eben، eigentlich"
+     },
+     "summary": {
+      "fr": "Les petits mots qui rendent l’allemand naturel : nuance, émotion, politesse.",
+      "en": "The little words that make German sound natural: nuance, emotion, politeness.",
+      "ar": "الكلمات الصغيرة اللي تخلّي الألماني طبيعي: نبرة، إحساس، أدب."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Pourquoi c’est important\n\nLes Allemands utilisent sans cesse ces particules à l’oral. Elles ne changent pas le sens « logique » mais le **ton** : elles adoucissent, insistent, montrent la surprise ou l’évidence. Sans elles, ton allemand sonne correct mais **raide, comme un livre**. Avec elles, tu sonnes **naturel** — c’est une marque du B2.\n\n## Les 7 principales\n\n| Particule | Effet | Exemple |\n|---|---|---|\n| **mal** | adoucit une demande | *Kannst du **mal** kurz kommen?* · *Hör **mal**!* |\n| **doch** | insistance, reproche doux, rappel | *Komm **doch** mit!* (allez, viens !) · *Das weißt du **doch**!* (tu le sais bien !) |\n| **ja** | évidence partagée ou surprise | *Du weißt **ja**, dass …* (comme tu sais) · *Das ist **ja** toll!* (mais c’est génial !) |\n| **denn** | question intéressée, plus douce | *Was machst du **denn** hier?* · *Wie geht’s **denn**?* |\n| **halt / eben** | « c’est comme ça », résignation | *Das ist **halt** so.* · *Dann nehmen wir **eben** den Bus.* |\n| **eigentlich** | « au fait », question indirecte, nuance | *Wie heißt du **eigentlich**?* · *Eigentlich habe ich keine Zeit, aber …* |\n| **wohl** | supposition | *Er ist **wohl** krank.* (il est sans doute malade) |\n\n## Combinaisons fréquentes\n\n***doch mal*** (*Ruf doch mal an!* — appelle donc !) · ***ja wohl*** · ***halt mal***\n\n## Place dans la phrase\n\nDans le **milieu de la phrase** (Mittelfeld), après le verbe conjugué et les pronoms, avant ce qui est nouveau/important : *Ich habe **dir das doch** gestern gesagt!*\nElles ne sont **jamais en position 1** et **jamais accentuées** (sinon le sens change : *DOCH!* = si !).\n\n## Comparaison avec le tunisien\n\nLe tunisien a le même genre de petits mots : *ياخي، راهو، برّا، يزّي، أكاهو*. *Komm doch!* ≈ *أيا برّا تعال!* · *Das ist halt so* ≈ *هكّا هي، أكاهو*. Pense à eux pour sentir le ton.",
+      "en": "## Why it matters\n\nGermans use these particles constantly in speech. They don’t change the “logical” meaning but the **tone**: softening, insisting, showing surprise or obviousness. Without them your German is correct but **stiff, bookish**. With them you sound **natural** — a hallmark of B2.\n\n## The main 7\n\n| Particle | Effect | Example |\n|---|---|---|\n| **mal** | softens a request | *Kannst du **mal** kurz kommen?* · *Hör **mal**!* |\n| **doch** | insistence, mild reproach, reminder | *Komm **doch** mit!* (come on, come along!) · *Das weißt du **doch**!* (you know that!) |\n| **ja** | shared obviousness or surprise | *Du weißt **ja**, dass …* (as you know) · *Das ist **ja** toll!* (wow, that’s great!) |\n| **denn** | interested, softer question | *Was machst du **denn** hier?* · *Wie geht’s **denn**?* |\n| **halt / eben** | “that’s how it is”, resignation | *Das ist **halt** so.* · *Dann nehmen wir **eben** den Bus.* |\n| **eigentlich** | “by the way”, nuance | *Wie heißt du **eigentlich**?* · *Eigentlich habe ich keine Zeit, aber …* |\n| **wohl** | assumption | *Er ist **wohl** krank.* (he’s probably ill) |\n\n## Common combinations\n\n***doch mal*** (*Ruf doch mal an!* — give me a call!) · ***ja wohl*** · ***halt mal***\n\n## Position\n\nIn the **middle field**, after the conjugated verb and pronouns, before what’s new/important: *Ich habe **dir das doch** gestern gesagt!*\nThey are **never in position 1** and **never stressed** (otherwise the meaning changes: *DOCH!* = yes I do!).\n\n## Comparison with Tunisian\n\nTunisian has the same kind of little words: *ياخي، راهو، برّا، يزّي، أكاهو*. *Komm doch!* ≈ *أيا برّا تعال!* · *Das ist halt so* ≈ *هكّا هي، أكاهو*. Use them to feel the tone.",
+      "ar": "## علاش مهمّين\n\nالألمان يستعملو الجزيئات هاذي ديما في الكلام. ما يبدّلوش المعنى «المنطقي» أما يبدّلو **النبرة**: يرطّبو، يأكّدو، يورّيو الدهشة ولا اللي الحاجة واضحة. بلاهم الألماني متاعك صحيح أما **ناشف كيف الكتاب**. بيهم تحكي **طبيعي** — وهذي علامة B2.\n\n## السبعة المهمّين\n\n| الجزيء | التأثير | مثال |\n|---|---|---|\n| **mal** | يرطّب الطلب | *Kannst du **mal** kurz kommen?* · *Hör **mal**!* |\n| **doch** | إلحاح، لوم خفيف، تذكير | *Komm **doch** mit!* (أيا برّا تعال!) · *Das weißt du **doch**!* (راك تعرفها!) |\n| **ja** | حاجة واضحة للزوز ولا دهشة | *Du weißt **ja**, dass …* (كيف ما تعرف) · *Das ist **ja** toll!* (ياخي هايلة!) |\n| **denn** | سؤال فيه اهتمام، أرطب | *Was machst du **denn** hier?* · *Wie geht’s **denn**?* |\n| **halt / eben** | «هكّا هي»، استسلام | *Das ist **halt** so.* · *Dann nehmen wir **eben** den Bus.* |\n| **eigentlich** | «بالمناسبة»، تنسيب | *Wie heißt du **eigentlich**?* · *Eigentlich habe ich keine Zeit, aber …* |\n| **wohl** | تخمين | *Er ist **wohl** krank.* (تقول مريض) |\n\n## تركيبات معروفة\n\n***doch mal*** (*Ruf doch mal an!* — أيا عيّطلي!) · ***ja wohl*** · ***halt mal***\n\n## البلاصة في الجملة\n\nفي **وسط الجملة**، بعد الفعل المصرّف والضمائر، قبل الحاجة الجديدة/المهمّة: *Ich habe **dir das doch** gestern gesagt!*\n**عمرهم ما يجيو في الأوّل** و**عمرهم ما يتشدّو بالنبرة** (وإلا يتبدّل المعنى: *DOCH!* = بلى!).\n\n## مقارنة مع التونسي\n\nالتونسي عندو نفس النوع: *ياخي، راهو، برّا، يزّي، أكاهو*. *Komm doch!* ≈ *أيا برّا تعال!* · *Das ist halt so* ≈ *هكّا هي، أكاهو*. خمّم فيهم باش تحسّ النبرة."
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre l’effet des particules modales",
+        "en": "Understand the effect of modal particles",
+        "ar": "تفهم تأثير الجزيئات النبرية"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Utiliser mal, doch, ja, denn, halt dans des situations courantes",
+        "en": "Use mal, doch, ja, denn, halt in everyday situations",
+        "ar": "تستعمل mal، doch، ja، denn، halt في مواقف يومية"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Placer la particule dans le milieu de la phrase",
+        "en": "Place the particle in the middle field",
+        "ar": "تحطّ الجزيء في وسط الجملة"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Kannst du mir mal helfen?",
+       "fr": "Tu peux m’aider deux secondes ?",
+       "en": "Could you give me a hand?",
+       "ar": "تنجّم تعاوني شوية؟"
+      },
+      {
+       "de": "Komm doch heute Abend vorbei!",
+       "fr": "Passe donc ce soir !",
+       "en": "Why don’t you drop by tonight!",
+       "ar": "أيا برّا فوت علينا الليلة!"
+      },
+      {
+       "de": "Das habe ich dir doch schon gesagt!",
+       "fr": "Je te l’ai pourtant déjà dit !",
+       "en": "I’ve already told you that!",
+       "ar": "راني قلتهولك!"
+      },
+      {
+       "de": "Was ist denn los?",
+       "fr": "Qu’est-ce qui se passe ?",
+       "en": "What’s the matter?",
+       "ar": "آش صاير؟"
+      },
+      {
+       "de": "Der Zug ist weg. Dann nehmen wir halt den nächsten.",
+       "fr": "Le train est parti. Bon, on prendra le suivant.",
+       "en": "The train’s gone. Oh well, we’ll take the next one.",
+       "ar": "الترين مشى. يزّي، ناخذو اللي بعدو."
+      },
+      {
+       "de": "Wie heißt du eigentlich?",
+       "fr": "Au fait, comment tu t’appelles ?",
+       "en": "What’s your name, by the way?",
+       "ar": "بالمناسبة، شنوّة اسمك؟"
+      },
+      {
+       "de": "Das ist ja eine Überraschung!",
+       "fr": "Mais quelle surprise !",
+       "en": "What a surprise!",
+       "ar": "ياخي مفاجأة!"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "mal",
+       "pos": "ADVERB",
+       "fr": "(adoucit une demande)",
+       "en": "(softens a request)",
+       "ar": "(يرطّب الطلب)"
+      },
+      {
+       "de": "doch",
+       "pos": "ADVERB",
+       "fr": "donc, pourtant (insistance)",
+       "en": "(insistence, reminder)",
+       "ar": "راهو، برّا (إلحاح)"
+      },
+      {
+       "de": "ja",
+       "pos": "ADVERB",
+       "fr": "(évidence, surprise)",
+       "en": "(obviousness, surprise)",
+       "ar": "(واضح، دهشة)"
+      },
+      {
+       "de": "denn",
+       "pos": "ADVERB",
+       "fr": "(question intéressée)",
+       "en": "(interested question)",
+       "ar": "(سؤال فيه اهتمام)"
+      },
+      {
+       "de": "halt",
+       "pos": "ADVERB",
+       "fr": "(c’est comme ça) — familier",
+       "en": "(that’s how it is) — informal",
+       "ar": "(هكّا هي)"
+      },
+      {
+       "de": "eben",
+       "pos": "ADVERB",
+       "fr": "(c’est comme ça), justement",
+       "en": "(that’s how it is), exactly",
+       "ar": "(هكّا هي)، بالضبط"
+      },
+      {
+       "de": "eigentlich",
+       "pos": "ADVERB",
+       "fr": "au fait, en fait",
+       "en": "actually, by the way",
+       "ar": "في الحقيقة، بالمناسبة"
+      },
+      {
+       "de": "wohl",
+       "pos": "ADVERB",
+       "fr": "sans doute (supposition)",
+       "en": "probably (assumption)",
+       "ar": "تقول، أكاهو"
+      },
+      {
+       "de": "vorbeikommen",
+       "pos": "VERB",
+       "fr": "passer (chez qn)",
+       "en": "to drop by",
+       "ar": "يفوت على"
+      },
+      {
+       "de": "Überraschung",
+       "art": "die",
+       "pl": "Überraschungen",
+       "pos": "NOUN",
+       "fr": "surprise",
+       "en": "surprise",
+       "ar": "مفاجأة"
+      },
+      {
+       "de": "Was ist los?",
+       "pos": "PHRASE",
+       "fr": "Qu’est-ce qui se passe ?",
+       "en": "What’s up?",
+       "ar": "آش صاير؟"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Particule ↔ effet.",
+        "en": "Particle ↔ effect.",
+        "ar": "الجزيء ↔ التأثير."
+       },
+       "pairs": [
+        [
+         "mal",
+         {
+          "fr": "adoucit une demande",
+          "en": "softens a request",
+          "ar": "يرطّب الطلب"
+         }
+        ],
+        [
+         "halt",
+         {
+          "fr": "c’est comme ça",
+          "en": "that’s how it is",
+          "ar": "هكّا هي"
+         }
+        ],
+        [
+         "wohl",
+         {
+          "fr": "supposition",
+          "en": "assumption",
+          "ar": "تخمين"
+         }
+        ],
+        [
+         "denn",
+         {
+          "fr": "question intéressée",
+          "en": "interested question",
+          "ar": "سؤال فيه اهتمام"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Tu insistes amicalement pour qu’un ami vienne : Komm ___ mit!",
+        "en": "You warmly insist that a friend comes: Komm ___ mit!",
+        "ar": "تلحّ على صاحبك باش يجي: Komm ___ mit!"
+       },
+       "why": {
+        "fr": "doch = allez ! (insistance).",
+        "en": "doch = come on! (insistence).",
+        "ar": "doch = أيا برّا! (إلحاح)."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "doch",
+        "wohl",
+        "eigentlich"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Le bus est parti. Résigné : Dann gehen wir ___ zu Fuß.",
+        "en": "The bus has gone. Resigned: Dann gehen wir ___ zu Fuß.",
+        "ar": "الكار مشى. مستسلم: Dann gehen wir ___ zu Fuß."
+       },
+       "why": {
+        "fr": "eben/halt = résignation.",
+        "en": "eben/halt = resignation.",
+        "ar": "eben/halt = استسلام."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "denn",
+        "eben",
+        "ja"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Que signifie : Er ist wohl krank.",
+        "en": "What does this mean: Er ist wohl krank.",
+        "ar": "شنوّة معناها: Er ist wohl krank."
+       },
+       "why": {
+        "fr": "wohl = supposition.",
+        "en": "wohl = assumption.",
+        "ar": "wohl = تخمين."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        {
+         "fr": "Il est sans doute malade.",
+         "en": "He’s probably ill.",
+         "ar": "تقول مريض."
+        },
+        {
+         "fr": "Il est bien malade (c’est sûr).",
+         "en": "He is definitely ill.",
+         "ar": "مريض أكيد."
+        },
+        {
+         "fr": "Il n’est pas malade.",
+         "en": "He isn’t ill.",
+         "ar": "موش مريض."
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Was machst du ___ hier? (question surprise / surprised question / سؤال فيه دهشة)",
+        "en": "Complete: Was machst du ___ hier? (question surprise / surprised question / سؤال فيه دهشة)",
+        "ar": "كمّل: Was machst du ___ hier? (question surprise / surprised question / سؤال فيه دهشة)"
+       },
+       "why": {
+        "fr": "denn dans une question.",
+        "en": "denn in a question.",
+        "ar": "denn في سؤال."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "denn"
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Particule au milieu, après les pronoms.",
+        "en": "Particle in the middle, after the pronouns.",
+        "ar": "الجزيء في الوسط، بعد الضمائر."
+       },
+       "tag": "word_order",
+       "words": [
+        "Ich",
+        "habe",
+        "dir",
+        "das",
+        "doch",
+        "gestern",
+        "gesagt"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Demande adoucie : Hör ___ zu!",
+         "en": "Softened request: Hör ___ zu!",
+         "ar": "طلب مرطّب: Hör ___ zu!"
+        },
+        "why": {
+         "fr": "mal adoucit l’impératif.",
+         "en": "mal softens the imperative.",
+         "ar": "mal ترطّب الأمر."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "mal",
+         "wohl",
+         "eben"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que signifie : Das ist ja toll!",
+         "en": "What does this mean: Das ist ja toll!",
+         "ar": "شنوّة معناها: Das ist ja toll!"
+        },
+        "why": {
+         "fr": "ja = surprise positive.",
+         "en": "ja = positive surprise.",
+         "ar": "ja = دهشة إيجابية."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         {
+          "fr": "Mais c’est génial !",
+          "en": "Wow, that’s great!",
+          "ar": "ياخي هايلة!"
+         },
+         {
+          "fr": "Oui, c’est génial.",
+          "en": "Yes, it’s great.",
+          "ar": "إيه، هايلة."
+         },
+         {
+          "fr": "Est-ce génial ?",
+          "en": "Is it great?",
+          "ar": "هايلة؟"
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tf",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Vrai ou faux ? Une particule modale peut se placer en position 1 : « Doch komm mit! »",
+         "en": "True or false? A modal particle can go in position 1: “Doch komm mit!”",
+         "ar": "صحيح ولا غالط؟ الجزيء النبري ينجّم يجي في الأوّل: «Doch komm mit!»"
+        },
+        "why": {
+         "fr": "Faux : jamais en position 1 → Komm doch mit!",
+         "en": "False: never in position 1 → Komm doch mit!",
+         "ar": "غالط: عمرو ما يجي في الأوّل ← Komm doch mit!"
+        },
+        "tag": "word_order",
+        "ok": false
+       },
+       {
+        "t": "tr",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis naturellement : Au fait, tu viens d’où ?",
+         "en": "Translate naturally: By the way, where are you from?",
+         "ar": "ترجم بطريقة طبيعية: بالمناسبة، منين إنت؟"
+        },
+        "why": {
+         "fr": "Woher kommst du eigentlich?",
+         "en": "Woher kommst du eigentlich?",
+         "ar": "Woher kommst du eigentlich?"
+        },
+        "tag": "word_order",
+        "ans": [
+         "Woher kommst du eigentlich?",
+         "Wo kommst du eigentlich her?",
+         "Woher kommst du denn eigentlich?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "prefixes-separables-ou-non",
+     "title": {
+      "fr": "Préfixes doubles : übersetzen ou übersetzen ? (durch-, über-, um-, unter-, wieder-)",
+      "en": "Two-way prefixes: übersetzen or übersetzen? (durch-, über-, um-, unter-, wieder-)",
+      "ar": "السوابق المزدوجة: übersetzen ولا übersetzen؟ (durch-، über-، um-، unter-، wieder-)"
+     },
+     "summary": {
+      "fr": "Les préfixes qui peuvent être séparables ou non, avec un changement de sens.",
+      "en": "Prefixes that can be separable or inseparable, with a change of meaning.",
+      "ar": "السوابق اللي تنجّم تتفرّق ولا لا، ويتبدّل المعنى."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Le principe\n\n**durch-, über-, um-, unter-, wider-, wieder-** peuvent être :\n\n| | Séparable | Inséparable |\n|---|---|---|\n| Accent | sur le **préfixe** : *ÜBERsetzen* | sur le **verbe** : *überSETZen* |\n| Sens | souvent **concret, spatial** | souvent **figuré, abstrait** |\n| Présent | *Er **setzt** uns ans andere Ufer **über**.* | *Er **übersetzt** den Text.* |\n| Participe | *über**ge**setzt* | *übersetzt* (sans ge-) |\n| zu + inf. | *über**zu**setzen* | *zu übersetzen* |\n\n## Les paires les plus utiles\n\n| Séparable (concret) | Inséparable (figuré) |\n|---|---|\n| **ÜBERsetzen** — faire traverser (bateau) | **überSETZen** — traduire |\n| **UMfahren** — renverser (en voiture) | **umFAHRen** — contourner |\n| **DURCHlesen** — lire en entier | **durchSUCHen** — fouiller (*insép. seulement*) |\n| **UNTERbringen** — loger, caser | **unterHALTen** — divertir / *sich unterhalten* — discuter |\n| **WIEDERkommen** — revenir | **wiederHOLen** — répéter (réviser) |\n| **UMziehen** — déménager | **umGEBen** — entourer |\n| **ÜBERlaufen** — déborder | **überLEGen** — réfléchir |\n\nVerbes très fréquents **toujours inséparables** à connaître : *übernachten, übernehmen, überraschen, überzeugen, überweisen, unterrichten, unterschreiben, unterstützen, unterbrechen, wiederholen, widersprechen*.\n\n## Exemples en contexte\n\n- *Ich **wiederhole** die Vokabeln jeden Abend.* — *Ich habe sie **wiederholt**.*\n- *Wir **ziehen** nächsten Monat nach Köln **um**.* — *Wir sind **umgezogen**.*\n- *Der Lehrer **unterbricht** mich ständig.* — *Er hat mich **unterbrochen**.*\n- *Wir **unterhalten uns** über Politik.* — *Wir haben uns **unterhalten**.*\n\n## Méthode\n\n1. Sens **figuré** ? → probablement **inséparable**.\n2. Doute ? Regarde le dictionnaire : *über|setzen* (séparable) vs *übersetzen* — ou le participe : *übergesetzt / übersetzt*.",
+      "en": "## The principle\n\n**durch-, über-, um-, unter-, wider-, wieder-** can be:\n\n| | Separable | Inseparable |\n|---|---|---|\n| Stress | on the **prefix**: *ÜBERsetzen* | on the **verb**: *überSETZen* |\n| Meaning | often **literal, spatial** | often **figurative, abstract** |\n| Present | *Er **setzt** uns ans andere Ufer **über**.* | *Er **übersetzt** den Text.* |\n| Participle | *über**ge**setzt* | *übersetzt* (no ge-) |\n| zu + inf. | *über**zu**setzen* | *zu übersetzen* |\n\n## The most useful pairs\n\n| Separable (literal) | Inseparable (figurative) |\n|---|---|\n| **ÜBERsetzen** — ferry across | **überSETZen** — translate |\n| **UMfahren** — knock down (by car) | **umFAHRen** — drive around |\n| **DURCHlesen** — read through | **durchSUCHen** — search (*inseparable only*) |\n| **UNTERbringen** — accommodate | **unterHALTen** — entertain / *sich unterhalten* — chat |\n| **WIEDERkommen** — come back | **wiederHOLen** — repeat (revise) |\n| **UMziehen** — move house | **umGEBen** — surround |\n| **ÜBERlaufen** — overflow | **überLEGen** — think over |\n\nVery common verbs that are **always inseparable**: *übernachten, übernehmen, überraschen, überzeugen, überweisen, unterrichten, unterschreiben, unterstützen, unterbrechen, wiederholen, widersprechen*.\n\n## In context\n\n- *Ich **wiederhole** die Vokabeln jeden Abend.* — *Ich habe sie **wiederholt**.*\n- *Wir **ziehen** nächsten Monat nach Köln **um**.* — *Wir sind **umgezogen**.*\n- *Der Lehrer **unterbricht** mich ständig.* — *Er hat mich **unterbrochen**.*\n- *Wir **unterhalten uns** über Politik.* — *Wir haben uns **unterhalten**.*\n\n## Method\n\n1. **Figurative** meaning? → probably **inseparable**.\n2. Unsure? Check the dictionary: *über|setzen* (separable) vs *übersetzen* — or the participle: *übergesetzt / übersetzt*.",
+      "ar": "## المبدأ\n\n**durch-, über-, um-, unter-, wider-, wieder-** ينجّمو يكونو:\n\n| | يتفرّق | ما يتفرّقش |\n|---|---|---|\n| النبرة | على **السابقة**: *ÜBERsetzen* | على **الفعل**: *überSETZen* |\n| المعنى | ياسر مرّات **حرفي، مكاني** | ياسر مرّات **مجازي** |\n| الحاضر | *Er **setzt** uns ans andere Ufer **über**.* | *Er **übersetzt** den Text.* |\n| Participe | *über**ge**setzt* | *übersetzt* (بلا ge-) |\n| zu + مصدر | *über**zu**setzen* | *zu übersetzen* |\n\n## أهم الأزواج\n\n| يتفرّق (حرفي) | ما يتفرّقش (مجازي) |\n|---|---|\n| **ÜBERsetzen** — يقطّع للجيهة الأخرى (بابور) | **überSETZen** — يترجم |\n| **UMfahren** — يطيّح (بالكرهبة) | **umFAHRen** — يدور على |\n| **DURCHlesen** — يقرا للآخر | **durchSUCHen** — يفتّش (*ما يتفرّقش برك*) |\n| **UNTERbringen** — يسكّن، يلقى بلاصة | **unterHALTen** — يسلّي / *sich unterhalten* — يتحدّث |\n| **WIEDERkommen** — يرجع | **wiederHOLen** — يعاود (يراجع) |\n| **UMziehen** — يبدّل الدار | **umGEBen** — يحيط بـ |\n| **ÜBERlaufen** — يفيض | **überLEGen** — يخمّم |\n\nأفعال معروفة برشا **ديما ما يتفرّقوش**: *übernachten, übernehmen, überraschen, überzeugen, überweisen, unterrichten, unterschreiben, unterstützen, unterbrechen, wiederholen, widersprechen*.\n\n## أمثلة\n\n- *Ich **wiederhole** die Vokabeln jeden Abend.* — *Ich habe sie **wiederholt**.*\n- *Wir **ziehen** nächsten Monat nach Köln **um**.* — *Wir sind **umgezogen**.*\n- *Der Lehrer **unterbricht** mich ständig.* — *Er hat mich **unterbrochen**.*\n- *Wir **unterhalten uns** über Politik.* — *Wir haben uns **unterhalten**.*\n\n## الطريقة\n\n1. المعنى **مجازي**؟ ← غالبًا **ما يتفرّقش**.\n2. شاكك؟ شوف القاموس: *über|setzen* (يتفرّق) و*übersetzen* — ولا الـ participe: *übergesetzt / übersetzt*."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Distinguer préfixe séparable et inséparable (accent, sens)",
+        "en": "Tell separable from inseparable prefixes (stress, meaning)",
+        "ar": "تفرّق بين السابقة اللي تتفرّق واللي لا (النبرة، المعنى)"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former le présent, le participe et zu + infinitif correctement",
+        "en": "Form the present, participle and zu-infinitive correctly",
+        "ar": "تكوّن الحاضر، الـ participe و zu + مصدر بالصحيح"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Utiliser les verbes fréquents : wiederholen, umziehen, unterhalten…",
+        "en": "Use common verbs: wiederholen, umziehen, unterhalten…",
+        "ar": "تستعمل الأفعال المعروفة: wiederholen، umziehen، unterhalten…"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Kannst du diesen Brief ins Arabische übersetzen?",
+       "fr": "Peux-tu traduire cette lettre en arabe ?",
+       "en": "Can you translate this letter into Arabic?",
+       "ar": "تنجّم تترجم الجواب هذا للعربي؟"
+      },
+      {
+       "de": "Wir ziehen im Sommer nach Frankfurt um.",
+       "fr": "Nous déménageons à Francfort cet été.",
+       "en": "We’re moving to Frankfurt in the summer.",
+       "ar": "باش نبدّلو الدار لفرانكفورت في الصيف."
+      },
+      {
+       "de": "Ich habe die Grammatik dreimal wiederholt.",
+       "fr": "J’ai révisé la grammaire trois fois.",
+       "en": "I’ve revised the grammar three times.",
+       "ar": "راجعت القواعد ثلاثة مرّات."
+      },
+      {
+       "de": "Wir haben uns lange über die Zukunft unterhalten.",
+       "fr": "Nous avons longuement discuté de l’avenir.",
+       "en": "We talked about the future for a long time.",
+       "ar": "تحدّثنا برشا على المستقبل."
+      },
+      {
+       "de": "Bitte unterbrechen Sie mich nicht!",
+       "fr": "Ne m’interrompez pas, s’il vous plaît !",
+       "en": "Please don’t interrupt me!",
+       "ar": "ما تقصّليش الكلام من فضلك!"
+      },
+      {
+       "de": "Lies den Vertrag gründlich durch, bevor du unterschreibst.",
+       "fr": "Lis le contrat en entier avant de signer.",
+       "en": "Read the contract through carefully before you sign.",
+       "ar": "اقرا العقد للآخر قبل ما تصحّح."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "übersetzen",
+       "pos": "VERB",
+       "fr": "traduire",
+       "en": "to translate",
+       "ar": "يترجم"
+      },
+      {
+       "de": "umziehen",
+       "pos": "VERB",
+       "fr": "déménager",
+       "en": "to move house",
+       "ar": "يبدّل الدار"
+      },
+      {
+       "de": "wiederholen",
+       "pos": "VERB",
+       "fr": "répéter, réviser",
+       "en": "to repeat, revise",
+       "ar": "يعاود، يراجع"
+      },
+      {
+       "de": "sich unterhalten",
+       "pos": "VERB",
+       "fr": "discuter",
+       "en": "to chat, talk",
+       "ar": "يتحدّث"
+      },
+      {
+       "de": "unterbrechen",
+       "pos": "VERB",
+       "fr": "interrompre",
+       "en": "to interrupt",
+       "ar": "يقاطع"
+      },
+      {
+       "de": "durchlesen",
+       "pos": "VERB",
+       "fr": "lire en entier",
+       "en": "to read through",
+       "ar": "يقرا للآخر"
+      },
+      {
+       "de": "überlegen",
+       "pos": "VERB",
+       "fr": "réfléchir",
+       "en": "to think over",
+       "ar": "يخمّم"
+      },
+      {
+       "de": "überzeugen",
+       "pos": "VERB",
+       "fr": "convaincre",
+       "en": "to convince",
+       "ar": "يقنع"
+      },
+      {
+       "de": "unterstützen",
+       "pos": "VERB",
+       "fr": "soutenir",
+       "en": "to support",
+       "ar": "يساند"
+      },
+      {
+       "de": "übernehmen",
+       "pos": "VERB",
+       "fr": "reprendre, assumer",
+       "en": "to take over",
+       "ar": "يتحمّل، ياخو على عاتقو"
+      },
+      {
+       "de": "umfahren",
+       "pos": "VERB",
+       "fr": "contourner (insép.) / renverser (sép.)",
+       "en": "drive round (insep.) / knock down (sep.)",
+       "ar": "يدور على / يطيّح"
+      },
+      {
+       "de": "wiederkommen",
+       "pos": "VERB",
+       "fr": "revenir",
+       "en": "to come back",
+       "ar": "يرجع"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Er ___ den Text ins Deutsche.",
+        "en": "Choose: Er ___ den Text ins Deutsche.",
+        "ar": "اختار: Er ___ den Text ins Deutsche."
+       },
+       "why": {
+        "fr": "Traduire = inséparable.",
+        "en": "Translate = inseparable.",
+        "ar": "يترجم = ما يتفرّقش."
+       },
+       "tag": "separable_verb",
+       "opts": [
+        "übersetzt",
+        "setzt … über",
+        "übergesetzt"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Wir sind letztes Jahr ___. (umziehen)",
+        "en": "Choose: Wir sind letztes Jahr ___. (umziehen)",
+        "ar": "اختار: Wir sind letztes Jahr ___. (umziehen)"
+       },
+       "why": {
+        "fr": "Séparable : umgezogen.",
+        "en": "Separable: umgezogen.",
+        "ar": "يتفرّق: umgezogen."
+       },
+       "tag": "participle_form",
+       "opts": [
+        "umzogen",
+        "umgezogen",
+        "geumzogen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich habe die Vokabeln gestern ___. (wiederholen)",
+        "en": "Complete: Ich habe die Vokabeln gestern ___. (wiederholen)",
+        "ar": "كمّل: Ich habe die Vokabeln gestern ___. (wiederholen)"
+       },
+       "why": {
+        "fr": "Inséparable : pas de ge- → wiederholt.",
+        "en": "Inseparable: no ge- → wiederholt.",
+        "ar": "ما يتفرّقش: بلا ge- ← wiederholt."
+       },
+       "tag": "participle_form",
+       "ans": [
+        [
+         "wiederholt"
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Séparable : particule à la fin.",
+        "en": "Separable: particle at the end.",
+        "ar": "يتفرّق: الجزء في الآخر."
+       },
+       "tag": "separable_verb",
+       "words": [
+        "Wir",
+        "ziehen",
+        "nächsten",
+        "Monat",
+        "nach",
+        "Köln",
+        "um"
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Er hat mich dauernd ___. (unterbrechen)",
+        "en": "Choose: Er hat mich dauernd ___. (unterbrechen)",
+        "ar": "اختار: Er hat mich dauernd ___. (unterbrechen)"
+       },
+       "why": {
+        "fr": "Inséparable : unterbrochen.",
+        "en": "Inseparable: unterbrochen.",
+        "ar": "ما يتفرّقش: unterbrochen."
+       },
+       "tag": "participle_form",
+       "opts": [
+        "untergebrochen",
+        "unterbrochen",
+        "geunterbrochen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Es ist wichtig, den Vertrag genau ___. (durchlesen, zu + inf.)",
+        "en": "Complete: Es ist wichtig, den Vertrag genau ___. (durchlesen, zu + inf.)",
+        "ar": "كمّل: Es ist wichtig, den Vertrag genau ___. (durchlesen, zu + inf.)"
+       },
+       "why": {
+        "fr": "Séparable : durchzulesen.",
+        "en": "Separable: durchzulesen.",
+        "ar": "يتفرّق: durchzulesen."
+       },
+       "tag": "separable_verb",
+       "ans": [
+        [
+         "durchzulesen"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 3,
+        "q": {
+         "fr": "Que signifie : Wir haben uns gut unterhalten.",
+         "en": "What does this mean: Wir haben uns gut unterhalten.",
+         "ar": "شنوّة معناها: Wir haben uns gut unterhalten."
+        },
+        "why": {
+         "fr": "sich unterhalten = discuter.",
+         "en": "sich unterhalten = chat.",
+         "ar": "sich unterhalten = يتحدّث."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         {
+          "fr": "Nous avons bien discuté.",
+          "en": "We had a good chat.",
+          "ar": "تحدّثنا مليح."
+         },
+         {
+          "fr": "Nous nous sommes bien logés.",
+          "en": "We were well accommodated.",
+          "ar": "سكنّا مليح."
+         },
+         {
+          "fr": "Nous avons bien mangé.",
+          "en": "We ate well.",
+          "ar": "كلينا مليح."
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Hast du dir das gut ___? (überlegen)",
+         "en": "Complete: Hast du dir das gut ___? (überlegen)",
+         "ar": "كمّل: Hast du dir das gut ___? (überlegen)"
+        },
+        "why": {
+         "fr": "Inséparable : überlegt.",
+         "en": "Inseparable: überlegt.",
+         "ar": "ما يتفرّقش: überlegt."
+        },
+        "tag": "participle_form",
+        "ans": [
+         [
+          "überlegt"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Trouve la phrase correcte : ",
+         "en": "Find the correct sentence: ",
+         "ar": "لقى الجملة الصحيحة: "
+        },
+        "why": {
+         "fr": "überzeugen est inséparable.",
+         "en": "überzeugen is inseparable.",
+         "ar": "überzeugen ما يتفرّقش."
+        },
+        "tag": "separable_verb",
+        "opts": [
+         "Sie zeugt mich über.",
+         "Sie überzeugt mich.",
+         "Sie hat mich übergezeugt."
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tr",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : J’ai traduit le texte.",
+         "en": "Translate: I translated the text.",
+         "ar": "ترجم: ترجمت النص."
+        },
+        "why": {
+         "fr": "Ich habe den Text übersetzt.",
+         "en": "Ich habe den Text übersetzt.",
+         "ar": "Ich habe den Text übersetzt."
+        },
+        "tag": "participle_form",
+        "ans": [
+         "Ich habe den Text übersetzt.",
+         "Ich übersetzte den Text.",
+         "Ich habe den Text übersetzt"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "migration-et-travail-en-allemagne",
+     "title": {
+      "fr": "Migration et travail en Allemagne : lois, voies et débat",
+      "en": "Migration and work in Germany: laws, routes and debate",
+      "ar": "الهجرة والخدمة في ألمانيا: القوانين، الطرق والنقاش"
+     },
+     "summary": {
+      "fr": "Comprendre les voies d’immigration professionnelle et débattre de l’intégration avec nuance.",
+      "en": "Understand the routes for skilled immigration and discuss integration with nuance.",
+      "ar": "تفهم طرق الهجرة المهنية وتتناقش على الاندماج بتنسيب."
+     },
+     "min": 45,
+     "explain": {
+      "fr": "## Les principales voies (à vérifier toujours sur *make-it-in-germany.com*)\n\n| Voie | Pour qui ? |\n|---|---|\n| **Blaue Karte EU** | diplômés universitaires avec une offre d’emploi au-dessus d’un salaire minimum fixé chaque année |\n| **Fachkräftevisum** | diplôme universitaire ou formation professionnelle **reconnue** + contrat de travail |\n| **Chancenkarte** (carte opportunité, système à points) | chercher un emploi sur place jusqu’à un an ; points pour diplôme, langue, expérience, âge |\n| **Ausbildung** | formation en alternance (2–3 ans) rémunérée, souvent avec B1/B2 |\n| **Anerkennungspartnerschaft** | travailler pendant la procédure de reconnaissance |\n\nBase légale : le **Fachkräfteeinwanderungsgesetz** (loi sur l’immigration de travailleurs qualifiés), réformé en 2023–2024.\n\n## Vocabulaire du débat\n\n*die Integration · die Einbürgerung* (naturalisation) *· die doppelte Staatsbürgerschaft · der Fachkräftemangel · der demografische Wandel* (vieillissement) *· die Vielfalt* (diversité) *· die Diskriminierung · die Chancengleichheit · der Braindrain / die Abwanderung von Fachkräften*\n\n## Argumenter avec nuance (B2)\n\n- ***Einerseits** braucht Deutschland dringend Arbeitskräfte, **andererseits** fehlen sie dann in den Herkunftsländern.*\n- ***Zwar** wurden die Gesetze vereinfacht, **doch** die Bürokratie bleibt eine Hürde.*\n- ***Je** besser die Sprachkenntnisse, **desto** schneller gelingt die Integration.*\n- ***Nicht nur** die Zuwanderer, **sondern auch** die Gesellschaft muss sich anpassen.*\n- ***Während** manche von einer Bereicherung sprechen, befürchten andere Konkurrenz auf dem Arbeitsmarkt.*\n\n## Grammaire en contexte : participes étendus (rappel B2)\n\n*die **in Deutschland lebenden** Tunesier* (les Tunisiens vivant en Allemagne) · *die **2024 reformierte** Regelung* (la règle réformée en 2024) · *ein **in Tunesien erworbener** Abschluss* (un diplôme obtenu en Tunisie).\n\n## Perspective tunisienne\n\nPlusieurs dizaines de milliers de Tunisiens vivent en Allemagne, et le pays fait partie des partenaires pour les programmes de recrutement (soins, ingénierie, informatique). Le débat sur la **fuite des cerveaux** (*Braindrain*) est très présent en Tunisie : c’est un excellent sujet d’exposé ou d’essai pour l’examen.",
+      "en": "## The main routes (always check on *make-it-in-germany.com*)\n\n| Route | For whom? |\n|---|---|\n| **EU Blue Card** | university graduates with a job offer above a minimum salary set each year |\n| **Skilled worker visa** | university degree or **recognised** vocational qualification + employment contract |\n| **Chancenkarte** (opportunity card, points system) | look for a job in Germany for up to a year; points for degree, language, experience, age |\n| **Ausbildung** | paid dual vocational training (2–3 years), often with B1/B2 |\n| **Recognition partnership** | work while the recognition procedure is ongoing |\n\nLegal basis: the **Fachkräfteeinwanderungsgesetz** (Skilled Immigration Act), reformed in 2023–2024.\n\n## Debate vocabulary\n\n*die Integration · die Einbürgerung* (naturalisation) *· die doppelte Staatsbürgerschaft · der Fachkräftemangel · der demografische Wandel* (ageing) *· die Vielfalt* (diversity) *· die Diskriminierung · die Chancengleichheit · der Braindrain / die Abwanderung von Fachkräften*\n\n## Arguing with nuance (B2)\n\n- ***Einerseits** braucht Deutschland dringend Arbeitskräfte, **andererseits** fehlen sie dann in den Herkunftsländern.*\n- ***Zwar** wurden die Gesetze vereinfacht, **doch** die Bürokratie bleibt eine Hürde.*\n- ***Je** besser die Sprachkenntnisse, **desto** schneller gelingt die Integration.*\n- ***Nicht nur** die Zuwanderer, **sondern auch** die Gesellschaft muss sich anpassen.*\n- ***Während** manche von einer Bereicherung sprechen, befürchten andere Konkurrenz auf dem Arbeitsmarkt.*\n\n## Grammar in context: extended participles (B2 reminder)\n\n*die **in Deutschland lebenden** Tunesier* (Tunisians living in Germany) · *die **2024 reformierte** Regelung* (the rule reformed in 2024) · *ein **in Tunesien erworbener** Abschluss* (a degree obtained in Tunisia).\n\n## Tunisian perspective\n\nTens of thousands of Tunisians live in Germany, and Tunisia is among the partner countries for recruitment programmes (care, engineering, IT). The **brain drain** debate is very present in Tunisia: an excellent topic for an exam presentation or essay.",
+      "ar": "## الطرق الأساسية (ديما تثبّت في *make-it-in-germany.com*)\n\n| الطريق | لشكون؟ |\n|---|---|\n| **Blaue Karte EU** | خرّيجين جامعة عندهم عرض خدمة فوق شهرية دنيا تتحدّد كل عام |\n| **Fachkräftevisum** | شهادة جامعية ولا تكوين مهني **معادل** + عقد خدمة |\n| **Chancenkarte** (بطاقة الفرصة، بالنقاط) | تلوّج على خدمة في ألمانيا حتى عام؛ نقاط على الشهادة، اللغة، الخبرة، العمر |\n| **Ausbildung** | تكوين مزدوج بالخلاص (2–3 سنين)، ياسر مرّات بـ B1/B2 |\n| **Anerkennungspartnerschaft** | تخدم وإنت تستنّى في المعادلة |\n\nالقانون: **Fachkräfteeinwanderungsgesetz** (قانون هجرة اليد العاملة المختصّة)، تبدّل في 2023–2024.\n\n## كلمات النقاش\n\n*die Integration (الاندماج) · die Einbürgerung* (التجنيس) *· die doppelte Staatsbürgerschaft (الجنسية المزدوجة) · der Fachkräftemangel · der demografische Wandel* (تهرّم السكان) *· die Vielfalt* (التنوّع) *· die Diskriminierung · die Chancengleichheit (تكافؤ الفرص) · der Braindrain (هجرة الأدمغة)*\n\n## تحاجج بتنسيب (B2)\n\n- ***Einerseits** braucht Deutschland dringend Arbeitskräfte, **andererseits** fehlen sie dann in den Herkunftsländern.*\n- ***Zwar** wurden die Gesetze vereinfacht, **doch** die Bürokratie bleibt eine Hürde.*\n- ***Je** besser die Sprachkenntnisse, **desto** schneller gelingt die Integration.*\n- ***Nicht nur** die Zuwanderer, **sondern auch** die Gesellschaft muss sich anpassen.*\n- ***Während** manche von einer Bereicherung sprechen, befürchten andere Konkurrenz auf dem Arbeitsmarkt.*\n\n## القواعد في السياق: الـ participes الموسّعة (تذكير B2)\n\n*die **in Deutschland lebenden** Tunesier* (التوانسة اللي عايشين في ألمانيا) · *die **2024 reformierte** Regelung* (القانون اللي تبدّل في 2024) · *ein **in Tunesien erworbener** Abschluss* (شهادة خذيتها في تونس).\n\n## من وجهة نظر تونسية\n\nعشرات الآلاف من التوانسة عايشين في ألمانيا، وتونس من البلدان الشريكة في برامج التشغيل (التمريض، الهندسة، الإعلامية). النقاش على **هجرة الأدمغة** (*Braindrain*) حاضر برشا في تونس: موضوع ممتاز لعرض ولا مقال في الامتحان."
+     },
+     "obj": [
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre les voies d’immigration professionnelle",
+        "en": "Understand skilled-immigration routes",
+        "ar": "تفهم طرق الهجرة المهنية"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Maîtriser le vocabulaire de l’intégration et de la migration",
+        "en": "Master integration and migration vocabulary",
+        "ar": "تتحكّم في كلمات الاندماج والهجرة"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Argumenter avec nuance (einerseits … andererseits, zwar … doch)",
+        "en": "Argue with nuance (einerseits … andererseits, zwar … doch)",
+        "ar": "تحاجج بتنسيب (einerseits … andererseits، zwar … doch)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Für die Blaue Karte braucht man einen Hochschulabschluss und ein Jobangebot.",
+       "fr": "Pour la carte bleue, il faut un diplôme universitaire et une offre d’emploi.",
+       "en": "For the Blue Card you need a university degree and a job offer.",
+       "ar": "للـ Blaue Karte لازمك شهادة جامعية وعرض خدمة."
+      },
+      {
+       "de": "Mit der Chancenkarte kann man bis zu einem Jahr in Deutschland Arbeit suchen.",
+       "fr": "Avec la Chancenkarte, on peut chercher du travail en Allemagne jusqu’à un an.",
+       "en": "With the opportunity card you can look for work in Germany for up to a year.",
+       "ar": "بالـ Chancenkarte تنجّم تلوّج على خدمة في ألمانيا حتى عام."
+      },
+      {
+       "de": "Einerseits braucht Deutschland Fachkräfte, andererseits fehlen sie dann in Tunesien.",
+       "fr": "D’un côté l’Allemagne a besoin de main-d’œuvre qualifiée, de l’autre elle manque ensuite en Tunisie.",
+       "en": "On the one hand Germany needs skilled workers, on the other they’re then missing in Tunisia.",
+       "ar": "من جيهة ألمانيا تحتاج يد عاملة مختصّة، ومن جيهة أخرى تنقص في تونس."
+      },
+      {
+       "de": "Zwar wurden die Verfahren vereinfacht, doch die Bürokratie bleibt eine Hürde.",
+       "fr": "Certes les procédures ont été simplifiées, mais la bureaucratie reste un obstacle.",
+       "en": "Admittedly procedures have been simplified, but bureaucracy remains a hurdle.",
+       "ar": "صحيح الإجراءات تسهّلت، أما البيروقراطية تبقى عائق."
+      },
+      {
+       "de": "Die in Deutschland lebenden Tunesier sind oft sehr gut ausgebildet.",
+       "fr": "Les Tunisiens vivant en Allemagne sont souvent très bien formés.",
+       "en": "Tunisians living in Germany are often very well qualified.",
+       "ar": "التوانسة اللي عايشين في ألمانيا ياسر مرّات مكوّنين مليح."
+      },
+      {
+       "de": "Nach fünf Jahren kann man unter bestimmten Bedingungen die Einbürgerung beantragen.",
+       "fr": "Après cinq ans, on peut sous certaines conditions demander la naturalisation.",
+       "en": "After five years you can apply for naturalisation under certain conditions.",
+       "ar": "بعد خمسة سنين تنجّم بشروط تطلب التجنيس."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Einwanderung",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "immigration",
+       "en": "immigration",
+       "ar": "الهجرة (للبلاد)"
+      },
+      {
+       "de": "Einbürgerung",
+       "art": "die",
+       "pl": "Einbürgerungen",
+       "pos": "NOUN",
+       "fr": "naturalisation",
+       "en": "naturalisation",
+       "ar": "التجنيس"
+      },
+      {
+       "de": "Staatsbürgerschaft",
+       "art": "die",
+       "pl": "Staatsbürgerschaften",
+       "pos": "NOUN",
+       "fr": "citoyenneté, nationalité",
+       "en": "citizenship",
+       "ar": "الجنسية"
+      },
+      {
+       "de": "Fachkräftemangel",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "pénurie de main-d’œuvre qualifiée",
+       "en": "skilled-worker shortage",
+       "ar": "نقص اليد العاملة المختصّة"
+      },
+      {
+       "de": "Vielfalt",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "diversité",
+       "en": "diversity",
+       "ar": "التنوّع"
+      },
+      {
+       "de": "Chancengleichheit",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "égalité des chances",
+       "en": "equal opportunities",
+       "ar": "تكافؤ الفرص"
+      },
+      {
+       "de": "Hürde",
+       "art": "die",
+       "pl": "Hürden",
+       "pos": "NOUN",
+       "fr": "obstacle",
+       "en": "hurdle",
+       "ar": "عائق"
+      },
+      {
+       "de": "Herkunftsland",
+       "art": "das",
+       "pl": "Herkunftsländer",
+       "pos": "NOUN",
+       "fr": "pays d’origine",
+       "en": "country of origin",
+       "ar": "البلاد الأصلية"
+      },
+      {
+       "de": "Bereicherung",
+       "art": "die",
+       "pl": "Bereicherungen",
+       "pos": "NOUN",
+       "fr": "enrichissement",
+       "en": "enrichment",
+       "ar": "إثراء"
+      },
+      {
+       "de": "einerseits … andererseits",
+       "pos": "OTHER",
+       "fr": "d’un côté … de l’autre",
+       "en": "on the one hand … on the other",
+       "ar": "من جيهة … ومن جيهة أخرى"
+      },
+      {
+       "de": "beantragen",
+       "pos": "VERB",
+       "fr": "demander (officiellement)",
+       "en": "to apply for",
+       "ar": "يطلب رسميًا"
+      },
+      {
+       "de": "befürchten",
+       "pos": "VERB",
+       "fr": "craindre",
+       "en": "to fear",
+       "ar": "يخاف من"
+      },
+      {
+       "de": "sich anpassen",
+       "pos": "VERB",
+       "fr": "s’adapter",
+       "en": "to adapt",
+       "ar": "يتأقلم"
+      },
+      {
+       "de": "gelingen",
+       "pos": "VERB",
+       "fr": "réussir (es gelingt mir)",
+       "en": "to succeed",
+       "ar": "ينجح"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Le débat.",
+        "en": "The debate.",
+        "ar": "النقاش."
+       },
+       "pairs": [
+        [
+         "die Einbürgerung",
+         {
+          "fr": "naturalisation",
+          "en": "naturalisation",
+          "ar": "التجنيس"
+         }
+        ],
+        [
+         "der Fachkräftemangel",
+         {
+          "fr": "pénurie de travailleurs qualifiés",
+          "en": "skilled-worker shortage",
+          "ar": "نقص اليد العاملة المختصّة"
+         }
+        ],
+        [
+         "die Vielfalt",
+         {
+          "fr": "diversité",
+          "en": "diversity",
+          "ar": "التنوّع"
+         }
+        ],
+        [
+         "die Hürde",
+         {
+          "fr": "obstacle",
+          "en": "hurdle",
+          "ar": "عائق"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Mit der ___ kann man in Deutschland bis zu einem Jahr Arbeit suchen (Punktesystem).",
+        "en": "Choose: Mit der ___ kann man in Deutschland bis zu einem Jahr Arbeit suchen (Punktesystem).",
+        "ar": "اختار: Mit der ___ kann man in Deutschland bis zu einem Jahr Arbeit suchen (Punktesystem)."
+       },
+       "why": {
+        "fr": "Chancenkarte = système à points.",
+        "en": "Chancenkarte = points system.",
+        "ar": "Chancenkarte = بالنقاط."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "Blauen Karte",
+        "Chancenkarte",
+        "Einbürgerung"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Einerseits gibt es viele Jobs, ___ ist die Bürokratie kompliziert.",
+        "en": "Complete: Einerseits gibt es viele Jobs, ___ ist die Bürokratie kompliziert.",
+        "ar": "كمّل: Einerseits gibt es viele Jobs, ___ ist die Bürokratie kompliziert."
+       },
+       "why": {
+        "fr": "einerseits … andererseits.",
+        "en": "einerseits … andererseits.",
+        "ar": "einerseits … andererseits."
+       },
+       "tag": "word_order",
+       "ans": [
+        [
+         "andererseits"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis : Zwar sind die Gesetze einfacher geworden, ___ dauert die Anerkennung oft lange.",
+        "en": "Choose: Zwar sind die Gesetze einfacher geworden, ___ dauert die Anerkennung oft lange.",
+        "ar": "اختار: Zwar sind die Gesetze einfacher geworden, ___ dauert die Anerkennung oft lange."
+       },
+       "why": {
+        "fr": "zwar … doch/aber + inversion.",
+        "en": "zwar … doch/aber + inversion.",
+        "ar": "zwar … doch/aber + قلب."
+       },
+       "tag": "word_order",
+       "opts": [
+        "doch",
+        "weil",
+        "obwohl"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Die in Deutschland ___ Tunesier (leben, participe I)",
+        "en": "Complete: Die in Deutschland ___ Tunesier (leben, participe I)",
+        "ar": "كمّل: Die in Deutschland ___ Tunesier (leben, participe I)"
+       },
+       "why": {
+        "fr": "Participe I + -en : lebenden.",
+        "en": "Participle I + -en: lebenden.",
+        "ar": "Participe I + -en: lebenden."
+       },
+       "tag": "adjective_ending",
+       "ans": [
+        [
+         "lebenden"
+        ]
+       ]
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 1,
+       "q": {
+        "fr": "Vrai ou faux ? Pour le Fachkräftevisum, le diplôme doit être reconnu en Allemagne.",
+        "en": "True or false? For the skilled-worker visa, the qualification must be recognised in Germany.",
+        "ar": "صحيح ولا غالط؟ للـ Fachkräftevisum، الشهادة لازمها معادلة في ألمانيا."
+       },
+       "why": {
+        "fr": "Vrai.",
+        "en": "True.",
+        "ar": "صحيح."
+       },
+       "ok": true
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Que signifie : die Abwanderung von Fachkräften",
+         "en": "What does this mean: die Abwanderung von Fachkräften",
+         "ar": "شنوّة معناها: die Abwanderung von Fachkräften"
+        },
+        "why": {
+         "fr": "Braindrain = départ des travailleurs qualifiés.",
+         "en": "Brain drain = departure of skilled workers.",
+         "ar": "هجرة الأدمغة."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         {
+          "fr": "le départ des travailleurs qualifiés",
+          "en": "the departure of skilled workers",
+          "ar": "خروج اليد العاملة المختصّة"
+         },
+         {
+          "fr": "l’arrivée de touristes",
+          "en": "the arrival of tourists",
+          "ar": "جيان السوّاح"
+         },
+         {
+          "fr": "la formation des apprentis",
+          "en": "apprentice training",
+          "ar": "تكوين المتربّصين"
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : Ein in Tunesien ___ Abschluss muss anerkannt werden. (erwerben, participe II)",
+         "en": "Complete: Ein in Tunesien ___ Abschluss muss anerkannt werden. (erwerben, participe II)",
+         "ar": "كمّل: Ein in Tunesien ___ Abschluss muss anerkannt werden. (erwerben, participe II)"
+        },
+        "why": {
+         "fr": "Participe II + terminaison : erworbener.",
+         "en": "Participle II + ending: erworbener.",
+         "ar": "Participe II + نهاية: erworbener."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         [
+          "erworbener"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Choisis : Nicht nur die Zuwanderer, ___ auch die Gesellschaft muss sich anpassen.",
+         "en": "Choose: Nicht nur die Zuwanderer, ___ auch die Gesellschaft muss sich anpassen.",
+         "ar": "اختار: Nicht nur die Zuwanderer, ___ auch die Gesellschaft muss sich anpassen."
+        },
+        "why": {
+         "fr": "nicht nur … sondern auch.",
+         "en": "nicht nur … sondern auch.",
+         "ar": "nicht nur … sondern auch."
+        },
+        "tag": "word_order",
+        "opts": [
+         "aber",
+         "sondern",
+         "denn"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Écris un paragraphe argumentatif (80–100 mots) : « Profitieren Tunesien und Deutschland gleichermaßen von der Migration von Fachkräften? » Utilise einerseits … andererseits et zwar … doch.",
+         "en": "Write an argumentative paragraph (80–100 words): “Do Tunisia and Germany benefit equally from skilled-worker migration?” Use einerseits … andererseits and zwar … doch.",
+         "ar": "اكتب فقرة حجاجية (80–100 كلمة): «Profitieren Tunesien und Deutschland gleichermaßen von der Migration von Fachkräften?» استعمل einerseits … andererseits و zwar … doch."
+        },
+        "why": {
+         "fr": "Pense aux deux pays, au Braindrain, aux transferts d’argent, à l’expérience acquise.",
+         "en": "Think about both countries, brain drain, remittances, experience gained.",
+         "ar": "خمّم في الزوز بلدان، هجرة الأدمغة، الفلوس اللي تتبعث، الخبرة."
+        },
+        "rubric": "B2 paragraph, 80-100 words, balanced view on whether both countries benefit (German labour shortage vs Tunisian brain drain; remittances; return migration/experience). Must use einerseits...andererseits and zwar...doch correctly (inversion after doch/andererseits). Assess nuance, topic vocabulary, accuracy.",
+        "sample": "Einerseits profitiert Deutschland eindeutig, weil der Fachkräftemangel in der Pflege und in der IT gemildert wird. Andererseits verliert Tunesien gut ausgebildete junge Menschen, deren Ausbildung der Staat finanziert hat. Zwar schicken viele Migranten Geld an ihre Familien, doch das ersetzt die fehlenden Ärzte und Ingenieure nicht. Außerdem kehren einige nach Jahren mit wertvoller Erfahrung zurück. Meines Erachtens wäre es sinnvoll, Partnerschaften zu fördern, bei denen Deutschland auch in die Ausbildung in Tunesien investiert. Nur so könnten beide Länder gleichermaßen gewinnen."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

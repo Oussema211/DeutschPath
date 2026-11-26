@@ -1,0 +1,1213 @@
+{
+ "cefr": "A2",
+ "modules": [
+  {
+   "slug": "phrases-plus-riches",
+   "title": {
+    "fr": "Des phrases plus riches",
+    "en": "Richer sentences",
+    "ar": "جمل أغنى"
+   },
+   "description": {
+    "fr": "Deux compléments dans la phrase, les indéfinis (man, jemand, nichts) et les questions indirectes polies.",
+    "en": "Two objects in a sentence, indefinite words (man, jemand, nichts) and polite indirect questions.",
+    "ar": "زوز مفاعيل في الجملة، الكلمات غير المحدّدة (man، jemand، nichts) والأسئلة غير المباشرة المؤدّبة."
+   },
+   "lessons": [
+    {
+     "slug": "deux-complements-datif-accusatif",
+     "title": {
+      "fr": "Deux compléments : Ich gebe dir das Buch / Ich gebe es dir",
+      "en": "Two objects: Ich gebe dir das Buch / Ich gebe es dir",
+      "ar": "زوز مفاعيل: Ich gebe dir das Buch / Ich gebe es dir"
+     },
+     "summary": {
+      "fr": "Ordonner la personne (datif) et la chose (accusatif) avec geben, zeigen, erklären…",
+      "en": "Order the person (dative) and the thing (accusative) with geben, zeigen, erklären…",
+      "ar": "ترتّب الشخص (داتيف) والحاجة (أكوزاتيف) مع geben، zeigen، erklären…"
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Les verbes à deux compléments\n\n**geben, schenken, zeigen, erklären, schicken, bringen, empfehlen, leihen, kaufen, sagen** : *quelqu’un* (datif, la personne) reçoit *quelque chose* (accusatif, la chose).\n\n*Ich gebe **dem Kellner** (D) **das Geld** (A).* — Je donne l’argent au serveur.\n\n## La règle d’ordre\n\n| Cas | Ordre | Exemple |\n|---|---|---|\n| 2 noms | **Datif → Accusatif** | *Ich zeige **meinem Freund die Stadt**.* |\n| pronom + nom | **pronom d’abord** | *Ich zeige **ihm** die Stadt.* · *Ich zeige **sie** meinem Freund.* |\n| 2 pronoms | **Accusatif → Datif** | *Ich zeige **sie ihm**.* |\n\nAstuce : **les pronoms sont courts et passent devant**. Et quand il y a deux pronoms, c’est l’inverse des noms : **A avant D** (*es mir, ihn dir, sie ihm*).\n\n## Exemples typiques\n\n- *Kannst du **mir** das Salz geben?* → *Kannst du **es mir** geben?*\n- *Der Lehrer erklärt **den Studenten** die Grammatik.* → *Er erklärt **sie ihnen**.*\n- *Ich schicke **dir** die Adresse per WhatsApp.* → *Ich schicke **sie dir**.*\n- *Können Sie **mir** ein Restaurant empfehlen?*\n\n## Piège pour les francophones\n\nEn français : *je **te le** donne* (datif avant). En allemand : *ich gebe **es dir*** (accusatif avant). Pense « **es-mir, es-dir** » comme une seule petite unité.",
+      "en": "## Verbs with two objects\n\n**geben, schenken, zeigen, erklären, schicken, bringen, empfehlen, leihen, kaufen, sagen**: *someone* (dative, the person) receives *something* (accusative, the thing).\n\n*Ich gebe **dem Kellner** (D) **das Geld** (A).* — I give the waiter the money.\n\n## The order rule\n\n| Case | Order | Example |\n|---|---|---|\n| 2 nouns | **Dative → Accusative** | *Ich zeige **meinem Freund die Stadt**.* |\n| pronoun + noun | **pronoun first** | *Ich zeige **ihm** die Stadt.* · *Ich zeige **sie** meinem Freund.* |\n| 2 pronouns | **Accusative → Dative** | *Ich zeige **sie ihm**.* |\n\nTip: **pronouns are short and go first**. With two pronouns it’s the reverse of nouns: **A before D** (*es mir, ihn dir, sie ihm*).\n\n## Typical examples\n\n- *Kannst du **mir** das Salz geben?* → *Kannst du **es mir** geben?*\n- *Der Lehrer erklärt **den Studenten** die Grammatik.* → *Er erklärt **sie ihnen**.*\n- *Ich schicke **dir** die Adresse per WhatsApp.* → *Ich schicke **sie dir**.*\n- *Können Sie **mir** ein Restaurant empfehlen?*\n\n## Trap\n\nFrench says *je **te le** donne* (dative first). German: *ich gebe **es dir*** (accusative first). Think of “**es-mir, es-dir**” as one little unit.",
+      "ar": "## الأفعال اللي عندها زوز مفاعيل\n\n**geben, schenken, zeigen, erklären, schicken, bringen, empfehlen, leihen, kaufen, sagen**: *واحد* (داتيف، الشخص) ياخو *حاجة* (أكوزاتيف، الحاجة).\n\n*Ich gebe **dem Kellner** (D) **das Geld** (A).* — نعطي الفلوس للسرفور.\n\n## قاعدة الترتيب\n\n| الحالة | الترتيب | مثال |\n|---|---|---|\n| زوز أسماء | **داتيف ← أكوزاتيف** | *Ich zeige **meinem Freund die Stadt**.* |\n| ضمير + اسم | **الضمير الأوّل** | *Ich zeige **ihm** die Stadt.* · *Ich zeige **sie** meinem Freund.* |\n| زوز ضمائر | **أكوزاتيف ← داتيف** | *Ich zeige **sie ihm**.* |\n\nنصيحة: **الضمائر قصار ويتقدّمو**. وكي يكونو زوز ضمائر، بالعكس متاع الأسماء: **A قبل D** (*es mir, ihn dir, sie ihm*).\n\n## أمثلة\n\n- *Kannst du **mir** das Salz geben?* ← *Kannst du **es mir** geben?*\n- *Der Lehrer erklärt **den Studenten** die Grammatik.* ← *Er erklärt **sie ihnen**.*\n- *Ich schicke **dir** die Adresse per WhatsApp.* ← *Ich schicke **sie dir**.*\n- *Können Sie **mir** ein Restaurant empfehlen?*\n\n## ردّ بالك\n\nبالفرنساوي: *je **te le** donne* (الداتيف قبل). بالألماني: *ich gebe **es dir*** (الأكوزاتيف قبل). خمّم في «**es-mir, es-dir**» كيف كلمة وحدة."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Identifier la personne (datif) et la chose (accusatif)",
+        "en": "Identify the person (dative) and the thing (accusative)",
+        "ar": "تعرف الشخص (داتيف) والحاجة (أكوزاتيف)"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Ordonner deux noms, ou un pronom et un nom",
+        "en": "Order two nouns, or a pronoun and a noun",
+        "ar": "ترتّب زوز أسماء، ولا ضمير واسم"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Ordonner deux pronoms : es mir, sie ihm",
+        "en": "Order two pronouns: es mir, sie ihm",
+        "ar": "ترتّب زوز ضمائر: es mir، sie ihm"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Kannst du mir bitte das Salz geben?",
+       "fr": "Tu peux me passer le sel, s’il te plaît ?",
+       "en": "Can you pass me the salt, please?",
+       "ar": "تنجّم تعطيني الملح من فضلك؟"
+      },
+      {
+       "de": "Ich zeige meinen Eltern die Fotos aus Berlin.",
+       "fr": "Je montre à mes parents les photos de Berlin.",
+       "en": "I’m showing my parents the photos from Berlin.",
+       "ar": "نورّي لوالديّ التصاور متاع برلين."
+      },
+      {
+       "de": "Die Fotos? Ich zeige sie ihnen morgen.",
+       "fr": "Les photos ? Je les leur montre demain.",
+       "en": "The photos? I’ll show them to them tomorrow.",
+       "ar": "التصاور؟ نورّيهملهم غدوة."
+      },
+      {
+       "de": "Können Sie mir ein gutes Restaurant empfehlen?",
+       "fr": "Pouvez-vous me recommander un bon restaurant ?",
+       "en": "Can you recommend a good restaurant to me?",
+       "ar": "تنجّم تنصحني بريستو باهي؟"
+      },
+      {
+       "de": "Mein Bruder leiht mir sein Auto.",
+       "fr": "Mon frère me prête sa voiture.",
+       "en": "My brother lends me his car.",
+       "ar": "خويا يسلّفني كرهبتو."
+      },
+      {
+       "de": "Hast du den Link? – Ja, ich schicke ihn dir sofort.",
+       "fr": "Tu as le lien ? – Oui, je te l’envoie tout de suite.",
+       "en": "Have you got the link? – Yes, I’ll send it to you right away.",
+       "ar": "عندك الليان؟ – إيه، نبعثهولك توّا."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "geben",
+       "pos": "VERB",
+       "fr": "donner",
+       "en": "to give",
+       "ar": "يعطي"
+      },
+      {
+       "de": "zeigen",
+       "pos": "VERB",
+       "fr": "montrer",
+       "en": "to show",
+       "ar": "يورّي"
+      },
+      {
+       "de": "erklären",
+       "pos": "VERB",
+       "fr": "expliquer",
+       "en": "to explain",
+       "ar": "يفسّر"
+      },
+      {
+       "de": "schicken",
+       "pos": "VERB",
+       "fr": "envoyer",
+       "en": "to send",
+       "ar": "يبعث"
+      },
+      {
+       "de": "bringen",
+       "pos": "VERB",
+       "fr": "apporter",
+       "en": "to bring",
+       "ar": "يجيب"
+      },
+      {
+       "de": "empfehlen",
+       "pos": "VERB",
+       "fr": "recommander",
+       "en": "to recommend",
+       "ar": "ينصح بـ"
+      },
+      {
+       "de": "leihen",
+       "pos": "VERB",
+       "fr": "prêter",
+       "en": "to lend",
+       "ar": "يسلّف"
+      },
+      {
+       "de": "schenken",
+       "pos": "VERB",
+       "fr": "offrir",
+       "en": "to give as a gift",
+       "ar": "يهدي"
+      },
+      {
+       "de": "Salz",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "sel",
+       "en": "salt",
+       "ar": "ملح"
+      },
+      {
+       "de": "Link",
+       "art": "der",
+       "pl": "Links",
+       "pos": "NOUN",
+       "fr": "lien",
+       "en": "link",
+       "ar": "ليان"
+      },
+      {
+       "de": "Schlüssel",
+       "art": "der",
+       "pl": "Schlüssel",
+       "pos": "NOUN",
+       "fr": "clé",
+       "en": "key",
+       "ar": "مفتاح"
+      },
+      {
+       "de": "sofort",
+       "pos": "ADVERB",
+       "fr": "tout de suite",
+       "en": "right away",
+       "ar": "توّا"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Ich gebe ___.",
+        "en": "Choose: Ich gebe ___.",
+        "ar": "اختار: Ich gebe ___."
+       },
+       "why": {
+        "fr": "Deux noms : datif (la personne) puis accusatif.",
+        "en": "Two nouns: dative (person) then accusative.",
+        "ar": "زوز أسماء: داتيف (الشخص) ومن بعد أكوزاتيف."
+       },
+       "tag": "word_order",
+       "opts": [
+        "das Geld dem Kellner",
+        "dem Kellner das Geld",
+        "den Kellner dem Geld"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis : Das Buch? Ich gebe ___ morgen.",
+        "en": "Choose: Das Buch? Ich gebe ___ morgen.",
+        "ar": "اختار: Das Buch? Ich gebe ___ morgen."
+       },
+       "why": {
+        "fr": "Deux pronoms : accusatif (es) puis datif (dir).",
+        "en": "Two pronouns: accusative (es) then dative (dir).",
+        "ar": "زوز ضمائر: أكوزاتيف (es) ومن بعد داتيف (dir)."
+       },
+       "tag": "word_order",
+       "opts": [
+        "dir es",
+        "es dir",
+        "es dich"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Ich zeige ___ die Stadt. (à lui / him / ليه)",
+        "en": "Choose: Ich zeige ___ die Stadt. (à lui / him / ليه)",
+        "ar": "اختار: Ich zeige ___ die Stadt. (à lui / him / ليه)"
+       },
+       "why": {
+        "fr": "Pronom au datif : ihm.",
+        "en": "Dative pronoun: ihm.",
+        "ar": "ضمير داتيف: ihm."
+       },
+       "tag": "dative_pronoun",
+       "opts": [
+        "ihn",
+        "ihm",
+        "er"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Der Lehrer erklärt ___ Studentin die Regel. (die Studentin)",
+        "en": "Complete: Der Lehrer erklärt ___ Studentin die Regel. (die Studentin)",
+        "ar": "كمّل: Der Lehrer erklärt ___ Studentin die Regel. (die Studentin)"
+       },
+       "why": {
+        "fr": "Datif féminin : der.",
+        "en": "Feminine dative: der.",
+        "ar": "داتيف مؤنث: der."
+       },
+       "tag": "dative_article",
+       "ans": [
+        [
+         "der"
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Deux pronoms : sie (A) puis ihm (D).",
+        "en": "Two pronouns: sie (A) then ihm (D).",
+        "ar": "زوز ضمائر: sie (A) ومن بعد ihm (D)."
+       },
+       "tag": "word_order",
+       "words": [
+        "Ich",
+        "schicke",
+        "sie",
+        "ihm",
+        "heute"
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Pronom datif avant le nom accusatif.",
+        "en": "Dative pronoun before the accusative noun.",
+        "ar": "ضمير الداتيف قبل الاسم في الأكوزاتيف."
+       },
+       "tag": "word_order",
+       "words": [
+        "Können",
+        "Sie",
+        "mir",
+        "ein",
+        "Hotel",
+        "empfehlen"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Choisis : Der Schlüssel? Ich bringe ___ gleich.",
+         "en": "Choose: Der Schlüssel? Ich bringe ___ gleich.",
+         "ar": "اختار: Der Schlüssel? Ich bringe ___ gleich."
+        },
+        "why": {
+         "fr": "der Schlüssel → ihn (A), puis euch (D).",
+         "en": "der Schlüssel → ihn (A), then euch (D).",
+         "ar": "der Schlüssel ← ihn (A)، ومن بعد euch (D)."
+        },
+        "tag": "word_order",
+        "opts": [
+         "euch ihn",
+         "ihn euch",
+         "ihm euch"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich schenke ___ Mutter Blumen. (meine)",
+         "en": "Complete: Ich schenke ___ Mutter Blumen. (meine)",
+         "ar": "كمّل: Ich schenke ___ Mutter Blumen. (meine)"
+        },
+        "why": {
+         "fr": "Datif féminin : meiner.",
+         "en": "Feminine dative: meiner.",
+         "ar": "داتيف مؤنث: meiner."
+        },
+        "tag": "dative_article",
+        "ans": [
+         [
+          "meiner"
+         ]
+        ]
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "Pronom (A) avant le nom (D).",
+         "en": "Pronoun (A) before the noun (D).",
+         "ar": "الضمير (A) قبل الاسم (D)."
+        },
+        "tag": "word_order",
+        "words": [
+         "Ich",
+         "gebe",
+         "es",
+         "meinem",
+         "Bruder"
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Traduis : Je te l’envoie (le lien) demain.",
+         "en": "Translate: I’ll send it (the link) to you tomorrow.",
+         "ar": "ترجم: نبعثهولك (الليان) غدوة."
+        },
+        "why": {
+         "fr": "Ich schicke ihn dir morgen.",
+         "en": "Ich schicke ihn dir morgen.",
+         "ar": "Ich schicke ihn dir morgen."
+        },
+        "tag": "word_order",
+        "ans": [
+         "Ich schicke ihn dir morgen.",
+         "Ich schicke dir ihn morgen.",
+         "Morgen schicke ich ihn dir.",
+         "Ich schicke ihn dir morgen"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "man-jemand-etwas",
+     "title": {
+      "fr": "man, jemand, niemand, etwas, nichts, alles",
+      "en": "man, jemand, niemand, etwas, nichts, alles",
+      "ar": "man، jemand، niemand، etwas، nichts، alles"
+     },
+     "summary": {
+      "fr": "Parler de façon générale et des personnes ou choses indéterminées.",
+      "en": "Speak in general terms and about unspecified people or things.",
+      "ar": "تحكي بصفة عامة وعلى ناس ولا حاجات موش محدّدين."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## man = « on » en général\n\n**man** + verbe à la **3e personne du singulier** : *In Deutschland **isst man** früh zu Abend.* · *Wie **sagt man** das auf Deutsch?*\n\nTrès utile pour les règles : *Hier **darf man** nicht parken.* · ***Man muss** den Müll trennen.*\n\nAttention : **man ≠ der Mann** ! Et *man* n’est jamais repris par *er* : *Wenn **man** müde ist, soll **man** schlafen.*\n« On » au sens de « nous » (*on va au ciné ?*) se dit plutôt **wir** : *Gehen **wir** ins Kino?*\n\n## Personnes\n\n| | |\n|---|---|\n| **jemand** | quelqu’un — *Ist **jemand** zu Hause?* |\n| **niemand** | personne — ***Niemand** hat angerufen.* |\n| **alle** | tout le monde (pluriel !) — ***Alle** sind da.* |\n| **viele / einige** | beaucoup / quelques-uns |\n\n## Choses\n\n| | |\n|---|---|\n| **etwas** (ou *was* à l’oral) | quelque chose — *Möchtest du **etwas** trinken?* |\n| **nichts** | rien — *Ich habe **nichts** gesehen.* |\n| **alles** | tout — *Ist **alles** klar?* |\n\n## etwas / nichts / alles + adjectif\n\nL’adjectif prend une **majuscule** et **-es** (après etwas/nichts) ou **-e** (après alles) :\n***etwas Neues*** (quelque chose de nouveau) · ***nichts Besonderes*** (rien de spécial) · ***alles Gute*** (tous mes vœux).\n\n## Négation\n\nUn seul mot négatif suffit : *Ich habe **nichts** gekauft* (pas *nicht nichts* !). Comme en arabe tunisien *ما شريت حتى شي*, mais l’allemand n’ajoute pas de *nicht*.",
+      "en": "## man = “one / you / people” in general\n\n**man** + verb in the **3rd person singular**: *In Deutschland **isst man** früh zu Abend.* · *Wie **sagt man** das auf Deutsch?*\n\nVery useful for rules: *Hier **darf man** nicht parken.* · ***Man muss** den Müll trennen.*\n\nCareful: **man ≠ der Mann**! And *man* is never replaced by *er*: *Wenn **man** müde ist, soll **man** schlafen.*\nFor “let’s” use **wir**: *Gehen **wir** ins Kino?*\n\n## People\n\n| | |\n|---|---|\n| **jemand** | someone — *Ist **jemand** zu Hause?* |\n| **niemand** | nobody — ***Niemand** hat angerufen.* |\n| **alle** | everyone (plural!) — ***Alle** sind da.* |\n| **viele / einige** | many / some |\n\n## Things\n\n| | |\n|---|---|\n| **etwas** (or *was* when speaking) | something — *Möchtest du **etwas** trinken?* |\n| **nichts** | nothing — *Ich habe **nichts** gesehen.* |\n| **alles** | everything — *Ist **alles** klar?* |\n\n## etwas / nichts / alles + adjective\n\nThe adjective takes a **capital** and **-es** (after etwas/nichts) or **-e** (after alles):\n***etwas Neues*** (something new) · ***nichts Besonderes*** (nothing special) · ***alles Gute*** (all the best).\n\n## Negation\n\nOne negative word is enough: *Ich habe **nichts** gekauft* (never *nicht nichts*!).",
+      "ar": "## man = «الواحد / الناس» بصفة عامة\n\n**man** + فعل في **الشخص الثالث المفرد**: *In Deutschland **isst man** früh zu Abend.* · *Wie **sagt man** das auf Deutsch?*\n\nتنفع برشا للقواعد: *Hier **darf man** nicht parken.* · ***Man muss** den Müll trennen.*\n\nردّ بالك: **man ≠ der Mann**! و*man* ما نعوّضوهاش بـ *er*: *Wenn **man** müde ist, soll **man** schlafen.*\n«يزّينا نمشيو» نقولوها بـ **wir**: *Gehen **wir** ins Kino?*\n\n## الناس\n\n| | |\n|---|---|\n| **jemand** | واحد، حد — *Ist **jemand** zu Hause?* |\n| **niemand** | حتى حد — ***Niemand** hat angerufen.* |\n| **alle** | الكل (جمع!) — ***Alle** sind da.* |\n| **viele / einige** | برشا / شوية |\n\n## الحاجات\n\n| | |\n|---|---|\n| **etwas** (ولا *was* بالفم) | حاجة — *Möchtest du **etwas** trinken?* |\n| **nichts** | حتى شي — *Ich habe **nichts** gesehen.* |\n| **alles** | كل شي — *Ist **alles** klar?* |\n\n## etwas / nichts / alles + صفة\n\nالصفة تاخو **حرف كبير** و**-es** (بعد etwas/nichts) ولا **-e** (بعد alles):\n***etwas Neues*** (حاجة جديدة) · ***nichts Besonderes*** (حتى شي خاص) · ***alles Gute*** (كل الخير).\n\n## النفي\n\nكلمة نفي وحدة تكفي: *Ich habe **nichts** gekauft* (موش *nicht nichts*!). كيف *ما شريت حتى شي*، أما الألماني ما يزيدش *nicht*."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser man avec le verbe à la 3e personne",
+        "en": "Use man with a 3rd-person verb",
+        "ar": "تستعمل man مع فعل في الشخص الثالث"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Utiliser jemand, niemand, alle, etwas, nichts, alles",
+        "en": "Use jemand, niemand, alle, etwas, nichts, alles",
+        "ar": "تستعمل jemand، niemand، alle، etwas، nichts، alles"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former etwas Neues, nichts Besonderes",
+        "en": "Form etwas Neues, nichts Besonderes",
+        "ar": "تكوّن etwas Neues، nichts Besonderes"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Wie sagt man „merci“ auf Deutsch?",
+       "fr": "Comment dit-on « merci » en allemand ?",
+       "en": "How do you say “merci” in German?",
+       "ar": "كيفاش نقولو «يعيشك» بالألماني؟"
+      },
+      {
+       "de": "Hier darf man nicht rauchen.",
+       "fr": "Ici on n’a pas le droit de fumer.",
+       "en": "You’re not allowed to smoke here.",
+       "ar": "هوني ممنوع التدخين."
+      },
+      {
+       "de": "Hat jemand meinen Schlüssel gesehen?",
+       "fr": "Quelqu’un a vu ma clé ?",
+       "en": "Has anyone seen my key?",
+       "ar": "حد شاف المفتاح متاعي؟"
+      },
+      {
+       "de": "Niemand war zu Hause.",
+       "fr": "Il n’y avait personne à la maison.",
+       "en": "Nobody was at home.",
+       "ar": "حتى حد ما كان في الدار."
+      },
+      {
+       "de": "Gibt es etwas Neues?",
+       "fr": "Il y a du nouveau ?",
+       "en": "Anything new?",
+       "ar": "فمّا جديد؟"
+      },
+      {
+       "de": "Ich habe heute nichts gegessen.",
+       "fr": "Je n’ai rien mangé aujourd’hui.",
+       "en": "I haven’t eaten anything today.",
+       "ar": "ما كليت حتى شي اليوم."
+      },
+      {
+       "de": "Alle waren auf der Hochzeit.",
+       "fr": "Tout le monde était au mariage.",
+       "en": "Everyone was at the wedding.",
+       "ar": "الكل كانو في العرس."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "man",
+       "pos": "PRONOUN",
+       "fr": "on (en général)",
+       "en": "one, you (general)",
+       "ar": "الواحد، الناس"
+      },
+      {
+       "de": "jemand",
+       "pos": "PRONOUN",
+       "fr": "quelqu’un",
+       "en": "someone",
+       "ar": "حد، واحد"
+      },
+      {
+       "de": "niemand",
+       "pos": "PRONOUN",
+       "fr": "personne",
+       "en": "nobody",
+       "ar": "حتى حد"
+      },
+      {
+       "de": "alle",
+       "pos": "PRONOUN",
+       "fr": "tous, tout le monde",
+       "en": "everyone",
+       "ar": "الكل"
+      },
+      {
+       "de": "etwas",
+       "pos": "PRONOUN",
+       "fr": "quelque chose",
+       "en": "something",
+       "ar": "حاجة"
+      },
+      {
+       "de": "alles",
+       "pos": "PRONOUN",
+       "fr": "tout",
+       "en": "everything",
+       "ar": "كل شي"
+      },
+      {
+       "de": "viele",
+       "pos": "PRONOUN",
+       "fr": "beaucoup (de gens)",
+       "en": "many",
+       "ar": "برشا"
+      },
+      {
+       "de": "einige",
+       "pos": "PRONOUN",
+       "fr": "quelques-uns",
+       "en": "some",
+       "ar": "شوية"
+      },
+      {
+       "de": "nichts Besonderes",
+       "pos": "PHRASE",
+       "fr": "rien de spécial",
+       "en": "nothing special",
+       "ar": "حتى شي خاص"
+      },
+      {
+       "de": "etwas Neues",
+       "pos": "PHRASE",
+       "fr": "quelque chose de nouveau",
+       "en": "something new",
+       "ar": "حاجة جديدة"
+      },
+      {
+       "de": "trennen",
+       "pos": "VERB",
+       "fr": "séparer, trier",
+       "en": "to separate",
+       "ar": "يفرز"
+      },
+      {
+       "de": "parken",
+       "pos": "VERB",
+       "fr": "se garer",
+       "en": "to park",
+       "ar": "يپاركي"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : In Tunesien ___ man viel Couscous.",
+        "en": "Choose: In Tunesien ___ man viel Couscous.",
+        "ar": "اختار: In Tunesien ___ man viel Couscous."
+       },
+       "why": {
+        "fr": "man + 3e pers. sing. : isst.",
+        "en": "man + 3rd pers. sing.: isst.",
+        "ar": "man + الشخص الثالث المفرد: isst."
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "essen",
+        "isst",
+        "esst"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Ist ___ da? – Nein, niemand.",
+        "en": "Choose: Ist ___ da? – Nein, niemand.",
+        "ar": "اختار: Ist ___ da? – Nein, niemand."
+       },
+       "why": {
+        "fr": "jemand = quelqu’un.",
+        "en": "jemand = someone.",
+        "ar": "jemand = حد."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "etwas",
+        "jemand",
+        "alles"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich habe Hunger, aber im Kühlschrank ist ___. (rien / nothing / حتى شي)",
+        "en": "Complete: Ich habe Hunger, aber im Kühlschrank ist ___. (rien / nothing / حتى شي)",
+        "ar": "كمّل: Ich habe Hunger, aber im Kühlschrank ist ___. (rien / nothing / حتى شي)"
+       },
+       "why": {
+        "fr": "nichts = rien.",
+        "en": "nichts = nothing.",
+        "ar": "nichts = حتى شي."
+       },
+       "tag": "negation",
+       "ans": [
+        [
+         "nichts"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Was gibt’s Neues? – Nichts ___. (besonders)",
+        "en": "Complete: Was gibt’s Neues? – Nichts ___. (besonders)",
+        "ar": "كمّل: Was gibt’s Neues? – Nichts ___. (besonders)"
+       },
+       "why": {
+        "fr": "nichts + adjectif majuscule + -es : Besonderes.",
+        "en": "nichts + capitalised adjective + -es: Besonderes.",
+        "ar": "nichts + صفة بحرف كبير + -es: Besonderes."
+       },
+       "tag": "noun_capitalization",
+       "ans": [
+        [
+         "Besonderes"
+        ]
+       ]
+      },
+      {
+       "t": "tf",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Vrai ou faux ? « Alle ist da. » est correct.",
+        "en": "True or false? “Alle ist da.” is correct.",
+        "ar": "صحيح ولا غالط؟ «Alle ist da.» صحيحة."
+       },
+       "why": {
+        "fr": "Faux : alle est pluriel → Alle sind da.",
+        "en": "False: alle is plural → Alle sind da.",
+        "ar": "غالط: alle جمع ← Alle sind da."
+       },
+       "tag": "verb_ending_plural",
+       "ok": false
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Trouve la phrase correcte : ",
+        "en": "Find the correct sentence: ",
+        "ar": "لقى الجملة الصحيحة: "
+       },
+       "why": {
+        "fr": "Un seul négatif : nichts.",
+        "en": "Only one negative: nichts.",
+        "ar": "نفي واحد: nichts."
+       },
+       "tag": "negation",
+       "opts": [
+        "Ich habe nicht nichts gekauft.",
+        "Ich habe nichts gekauft.",
+        "Ich nichts habe gekauft."
+       ],
+       "ok": 1
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : Hier ___ man nicht parken.",
+         "en": "Choose: Hier ___ man nicht parken.",
+         "ar": "اختار: Hier ___ man nicht parken."
+        },
+        "why": {
+         "fr": "man darf (3e pers. sing.).",
+         "en": "man darf (3rd pers. sing.).",
+         "ar": "man darf (الشخص الثالث المفرد)."
+        },
+        "tag": "modal_conjugation",
+        "opts": [
+         "dürfen",
+         "darf",
+         "darfst"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Choisis : Hast du ___ gehört? – Nein, nichts.",
+         "en": "Choose: Hast du ___ gehört? – Nein, nichts.",
+         "ar": "اختار: Hast du ___ gehört? – Nein, nichts."
+        },
+        "why": {
+         "fr": "etwas = quelque chose.",
+         "en": "etwas = something.",
+         "ar": "etwas = حاجة."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "jemand",
+         "niemand",
+         "etwas"
+        ],
+        "ok": 2
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : Ich wünsche dir alles ___! (gut)",
+         "en": "Complete: Ich wünsche dir alles ___! (gut)",
+         "ar": "كمّل: Ich wünsche dir alles ___! (gut)"
+        },
+        "why": {
+         "fr": "alles + -e : Gute.",
+         "en": "alles + -e: Gute.",
+         "ar": "alles + -e: Gute."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         [
+          "Gute"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : Comment dit-on ça en allemand ?",
+         "en": "Translate: How do you say that in German?",
+         "ar": "ترجم: كيفاش نقولو هذا بالألماني؟"
+        },
+        "why": {
+         "fr": "Wie sagt man das auf Deutsch?",
+         "en": "Wie sagt man das auf Deutsch?",
+         "ar": "Wie sagt man das auf Deutsch?"
+        },
+        "tag": "word_order_question",
+        "ans": [
+         "Wie sagt man das auf Deutsch?",
+         "Wie sagt man das auf Deutsch",
+         "Wie heißt das auf Deutsch?"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "questions-indirectes-polies",
+     "title": {
+      "fr": "Questions polies : Können Sie mir sagen, wo…?",
+      "en": "Polite questions: Können Sie mir sagen, wo…?",
+      "ar": "أسئلة بالذوق: Können Sie mir sagen, wo…؟"
+     },
+     "summary": {
+      "fr": "Poser une question indirecte avec un mot interrogatif (verbe à la fin).",
+      "en": "Ask an indirect question with a question word (verb at the end).",
+      "ar": "تسأل سؤال غير مباشر بكلمة استفهام (الفعل في الآخر)."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Pourquoi ?\n\nUne question directe peut sembler un peu brusque avec un inconnu. La question **indirecte** est la forme polie standard au guichet, au téléphone, dans la rue.\n\n*Wo ist der Bahnhof?* → ***Können Sie mir sagen, wo** der Bahnhof **ist**?*\n\n## La construction\n\n**Phrase d’introduction + , + mot interrogatif + sujet + … + verbe conjugué à la fin**\n\n| Introductions | |\n|---|---|\n| Können Sie mir sagen, … | Pouvez-vous me dire… |\n| Wissen Sie, … | Savez-vous… |\n| Ich möchte wissen, … | J’aimerais savoir… |\n| Ich weiß nicht, … | Je ne sais pas… |\n| Weißt du, … | Tu sais… |\n\n## Avec tous les mots en W-\n\n*Wissen Sie, **wann** der Zug **fährt**?* · *Ich weiß nicht, **wie** das **funktioniert**.* · *Können Sie mir sagen, **wie viel** das **kostet**?* · *Weißt du, **warum** sie nicht **gekommen ist**?*\n\n## Sans mot interrogatif : ob\n\nPour une question oui/non, on utilise **ob** (si) : *Ist der Arzt da?* → *Wissen Sie, **ob** der Arzt da **ist**?*\n\n## Erreurs fréquentes\n\n- ❌ *Können Sie mir sagen, wo ist der Bahnhof?* → ✅ *…, wo der Bahnhof **ist**?*\n- Le verbe séparable se recolle : *Wissen Sie, wann der Kurs **anfängt**?*\n- Le point d’interrogation dépend de la phrase principale : *Ich weiß nicht, wo er wohnt**.*** (pas de ?)",
+      "en": "## Why?\n\nA direct question can sound abrupt to a stranger. The **indirect** question is the standard polite form at a counter, on the phone, in the street.\n\n*Wo ist der Bahnhof?* → ***Können Sie mir sagen, wo** der Bahnhof **ist**?*\n\n## The structure\n\n**Intro phrase + , + question word + subject + … + conjugated verb at the end**\n\n| Intros | |\n|---|---|\n| Können Sie mir sagen, … | Can you tell me… |\n| Wissen Sie, … | Do you know… |\n| Ich möchte wissen, … | I’d like to know… |\n| Ich weiß nicht, … | I don’t know… |\n| Weißt du, … | Do you know… (informal) |\n\n## With every W-word\n\n*Wissen Sie, **wann** der Zug **fährt**?* · *Ich weiß nicht, **wie** das **funktioniert**.* · *Können Sie mir sagen, **wie viel** das **kostet**?* · *Weißt du, **warum** sie nicht **gekommen ist**?*\n\n## No question word: ob\n\nFor a yes/no question use **ob** (whether): *Ist der Arzt da?* → *Wissen Sie, **ob** der Arzt da **ist**?*\n\n## Common mistakes\n\n- ❌ *Können Sie mir sagen, wo ist der Bahnhof?* → ✅ *…, wo der Bahnhof **ist**?*\n- Separable verbs join up: *Wissen Sie, wann der Kurs **anfängt**?*\n- The question mark depends on the main clause: *Ich weiß nicht, wo er wohnt**.*** (no ?)",
+      "ar": "## علاش؟\n\nالسؤال المباشر ينجّم يجي ناشف شوية مع واحد ما تعرفوش. السؤال **غير المباشر** هو الطريقة المؤدّبة في الغيشي، في التليفون، في الشارع.\n\n*Wo ist der Bahnhof?* ← ***Können Sie mir sagen, wo** der Bahnhof **ist**?*\n\n## التركيبة\n\n**جملة بداية + , + كلمة استفهام + فاعل + … + الفعل المصرّف في الآخر**\n\n| البدايات | |\n|---|---|\n| Können Sie mir sagen, … | تنجّم تقلّي… |\n| Wissen Sie, … | تعرف… |\n| Ich möchte wissen, … | نحب نعرف… |\n| Ich weiß nicht, … | ما نعرفش… |\n| Weißt du, … | تعرف… (بـ du) |\n\n## مع كل كلمات W-\n\n*Wissen Sie, **wann** der Zug **fährt**?* · *Ich weiß nicht, **wie** das **funktioniert**.* · *Können Sie mir sagen, **wie viel** das **kostet**?* · *Weißt du, **warum** sie nicht **gekommen ist**?*\n\n## بلا كلمة استفهام: ob\n\nلسؤال إيه/لا نستعملو **ob** (إذا): *Ist der Arzt da?* ← *Wissen Sie, **ob** der Arzt da **ist**?*\n\n## غلطات معروفة\n\n- ❌ *Können Sie mir sagen, wo ist der Bahnhof?* ← ✅ *…, wo der Bahnhof **ist**?*\n- الفعل اللي يتفرّق يتلصق: *Wissen Sie, wann der Kurs **anfängt**?*\n- علامة الاستفهام حسب الجملة الأولى: *Ich weiß nicht, wo er wohnt**.*** (بلا ?)"
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Construire une question indirecte (verbe à la fin)",
+        "en": "Build an indirect question (verb at the end)",
+        "ar": "تبني سؤال غير مباشر (الفعل في الآخر)"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Choisir entre un mot en W- et ob",
+        "en": "Choose between a W-word and ob",
+        "ar": "تختار بين كلمة W- و ob"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Demander poliment une information",
+        "en": "Ask politely for information",
+        "ar": "تطلب معلومة بالذوق"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Können Sie mir sagen, wo die Post ist?",
+       "fr": "Pouvez-vous me dire où est la poste ?",
+       "en": "Can you tell me where the post office is?",
+       "ar": "تنجّم تقلّي وين البوسطة؟"
+      },
+      {
+       "de": "Wissen Sie, wann der nächste Bus kommt?",
+       "fr": "Savez-vous quand passe le prochain bus ?",
+       "en": "Do you know when the next bus is coming?",
+       "ar": "تعرف وقتاش يجي الكار الجاي؟"
+      },
+      {
+       "de": "Ich möchte wissen, wie viel der Kurs kostet.",
+       "fr": "J’aimerais savoir combien coûte le cours.",
+       "en": "I’d like to know how much the course costs.",
+       "ar": "نحب نعرف قدّاش يسوى الكور."
+      },
+      {
+       "de": "Ich weiß nicht, warum er nicht antwortet.",
+       "fr": "Je ne sais pas pourquoi il ne répond pas.",
+       "en": "I don’t know why he isn’t answering.",
+       "ar": "ما نعرفش علاش ما يجاوبش."
+      },
+      {
+       "de": "Weißt du, ob Sami heute kommt?",
+       "fr": "Tu sais si Sami vient aujourd’hui ?",
+       "en": "Do you know whether Sami is coming today?",
+       "ar": "تعرف إذا سامي جاي اليوم؟"
+      },
+      {
+       "de": "Können Sie mir sagen, wann der Kurs anfängt?",
+       "fr": "Pouvez-vous me dire quand le cours commence ?",
+       "en": "Can you tell me when the course starts?",
+       "ar": "تنجّم تقلّي وقتاش يبدا الكور؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Können Sie mir sagen, …",
+       "pos": "PHRASE",
+       "fr": "Pouvez-vous me dire…",
+       "en": "Can you tell me…",
+       "ar": "تنجّم تقلّي…"
+      },
+      {
+       "de": "Wissen Sie, …",
+       "pos": "PHRASE",
+       "fr": "Savez-vous…",
+       "en": "Do you know…",
+       "ar": "تعرف…"
+      },
+      {
+       "de": "wissen",
+       "pos": "VERB",
+       "fr": "savoir",
+       "en": "to know (a fact)",
+       "ar": "يعرف (معلومة)"
+      },
+      {
+       "de": "ob",
+       "pos": "OTHER",
+       "fr": "si (question)",
+       "en": "whether, if",
+       "ar": "إذا"
+      },
+      {
+       "de": "wie viel",
+       "pos": "ADVERB",
+       "fr": "combien",
+       "en": "how much",
+       "ar": "قدّاش"
+      },
+      {
+       "de": "wie lange",
+       "pos": "ADVERB",
+       "fr": "combien de temps",
+       "en": "how long",
+       "ar": "قدّاش من وقت"
+      },
+      {
+       "de": "funktionieren",
+       "pos": "VERB",
+       "fr": "fonctionner",
+       "en": "to work, function",
+       "ar": "يخدم (ماكينة)"
+      },
+      {
+       "de": "anfangen",
+       "pos": "VERB",
+       "fr": "commencer",
+       "en": "to begin",
+       "ar": "يبدا"
+      },
+      {
+       "de": "Auskunft",
+       "art": "die",
+       "pl": "Auskünfte",
+       "pos": "NOUN",
+       "fr": "renseignement",
+       "en": "information",
+       "ar": "معلومة، استعلامات"
+      },
+      {
+       "de": "Schalter",
+       "art": "der",
+       "pl": "Schalter",
+       "pos": "NOUN",
+       "fr": "guichet",
+       "en": "counter",
+       "ar": "غيشي"
+      },
+      {
+       "de": "nächste",
+       "pos": "ADJECTIVE",
+       "fr": "prochain",
+       "en": "next",
+       "ar": "الجاي"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Können Sie mir sagen, wo ___?",
+        "en": "Choose: Können Sie mir sagen, wo ___?",
+        "ar": "اختار: Können Sie mir sagen, wo ___?"
+       },
+       "why": {
+        "fr": "Verbe à la fin.",
+        "en": "Verb at the end.",
+        "ar": "الفعل في الآخر."
+       },
+       "tag": "verb_position_subordinate",
+       "opts": [
+        "ist die Toilette",
+        "die Toilette ist",
+        "die Toilette sein"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Mot en W-, sujet, … verbe à la fin.",
+        "en": "W-word, subject, … verb at the end.",
+        "ar": "كلمة W-، فاعل، … الفعل في الآخر."
+       },
+       "tag": "verb_position_subordinate",
+       "words": [
+        "Wissen",
+        "Sie",
+        ",",
+        "wann",
+        "der",
+        "Zug",
+        "fährt"
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Ist das Museum heute offen? → Wissen Sie, ___ das Museum heute offen ist?",
+        "en": "Choose: Ist das Museum heute offen? → Wissen Sie, ___ das Museum heute offen ist?",
+        "ar": "اختار: Ist das Museum heute offen? → Wissen Sie, ___ das Museum heute offen ist?"
+       },
+       "why": {
+        "fr": "Question oui/non → ob.",
+        "en": "Yes/no question → ob.",
+        "ar": "سؤال إيه/لا ← ob."
+       },
+       "tag": "question_word",
+       "opts": [
+        "wo",
+        "ob",
+        "dass"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich möchte wissen, ___ das Ticket kostet. (combien / how much / قدّاش)",
+        "en": "Complete: Ich möchte wissen, ___ das Ticket kostet. (combien / how much / قدّاش)",
+        "ar": "كمّل: Ich möchte wissen, ___ das Ticket kostet. (combien / how much / قدّاش)"
+       },
+       "why": {
+        "fr": "wie viel = combien.",
+        "en": "wie viel = how much.",
+        "ar": "wie viel = قدّاش."
+       },
+       "tag": "question_word",
+       "ans": [
+        [
+         "wie viel"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Weißt du, wann der Film ___? (anfangen)",
+        "en": "Complete: Weißt du, wann der Film ___? (anfangen)",
+        "ar": "كمّل: Weißt du, wann der Film ___? (anfangen)"
+       },
+       "why": {
+        "fr": "Séparable recollé à la fin : anfängt.",
+        "en": "Separable joined at the end: anfängt.",
+        "ar": "يتلصق في الآخر: anfängt."
+       },
+       "tag": "separable_verb",
+       "ans": [
+        [
+         "anfängt"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis la forme la plus polie.",
+        "en": "Choose the most polite form.",
+        "ar": "اختار الطريقة الأكثر أدب."
+       },
+       "why": {
+        "fr": "Question indirecte + Entschuldigung.",
+        "en": "Indirect question + Entschuldigung.",
+        "ar": "سؤال غير مباشر + Entschuldigung."
+       },
+       "tag": "register",
+       "opts": [
+        "Wo ist der Ausgang?",
+        "Entschuldigung, können Sie mir sagen, wo der Ausgang ist?",
+        "Ausgang wo?"
+       ],
+       "ok": 1
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "Verbe conjugué (ist) à la fin, après le participe.",
+         "en": "Conjugated verb (ist) at the end, after the participle.",
+         "ar": "الفعل المصرّف (ist) في الآخر، بعد الـ participe."
+        },
+        "tag": "verb_position_subordinate",
+        "words": [
+         "Ich",
+         "weiß",
+         "nicht",
+         ",",
+         "warum",
+         "sie",
+         "nicht",
+         "gekommen",
+         "ist"
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Choisis : Hat die Apotheke am Sonntag offen? → Wissen Sie, ___",
+         "en": "Choose: Hat die Apotheke am Sonntag offen? → Wissen Sie, ___",
+         "ar": "اختار: Hat die Apotheke am Sonntag offen? → Wissen Sie, ___"
+        },
+        "why": {
+         "fr": "ob + verbe à la fin.",
+         "en": "ob + verb at the end.",
+         "ar": "ob + الفعل في الآخر."
+        },
+        "tag": "verb_position_subordinate",
+        "opts": [
+         "ob die Apotheke am Sonntag offen hat?",
+         "hat die Apotheke am Sonntag offen?",
+         "wo die Apotheke am Sonntag offen hat?"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Können Sie mir sagen, wie lange die Fahrt ___? (dauern)",
+         "en": "Complete: Können Sie mir sagen, wie lange die Fahrt ___? (dauern)",
+         "ar": "كمّل: Können Sie mir sagen, wie lange die Fahrt ___? (dauern)"
+        },
+        "why": {
+         "fr": "die Fahrt dauert → à la fin.",
+         "en": "die Fahrt dauert → at the end.",
+         "ar": "die Fahrt dauert ← في الآخر."
+        },
+        "tag": "verb_position_subordinate",
+        "ans": [
+         [
+          "dauert"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "SPEAKING",
+        "obj": 3,
+        "q": {
+         "fr": "Traduis (poli) : Pouvez-vous me dire où est la gare ?",
+         "en": "Translate (polite): Can you tell me where the station is?",
+         "ar": "ترجم (بالذوق): تنجّم تقلّي وين المحطّة؟"
+        },
+        "why": {
+         "fr": "Können Sie mir sagen, wo der Bahnhof ist?",
+         "en": "Können Sie mir sagen, wo der Bahnhof ist?",
+         "ar": "Können Sie mir sagen, wo der Bahnhof ist?"
+        },
+        "tag": "verb_position_subordinate",
+        "ans": [
+         "Können Sie mir sagen, wo der Bahnhof ist?",
+         "Können Sie mir bitte sagen, wo der Bahnhof ist?",
+         "Können Sie mir sagen, wo der Bahnhof ist"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

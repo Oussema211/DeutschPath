@@ -1,0 +1,1301 @@
+{
+ "cefr": "A1",
+ "modules": [
+  {
+   "slug": "communiquer-au-quotidien",
+   "title": {
+    "fr": "Communiquer au quotidien",
+    "en": "Everyday communication",
+    "ar": "التواصل في اليومي"
+   },
+   "description": {
+    "fr": "Décrire sa semaine, écrire un message comme à l’examen A1, souhaiter et parler des fêtes.",
+    "en": "Describe your week, write a message like in the A1 exam, give wishes and talk about holidays.",
+    "ar": "توصف جمعتك، تكتب ميساج كيف في امتحان A1، تهنّي وتحكي على الأعياد."
+   },
+   "lessons": [
+    {
+     "slug": "routine-et-frequence",
+     "title": {
+      "fr": "Ma semaine : immer, oft, manchmal, nie",
+      "en": "My week: immer, oft, manchmal, nie",
+      "ar": "جمعتي: immer، oft، manchmal، nie"
+     },
+     "summary": {
+      "fr": "Décrire ses habitudes et dire à quelle fréquence on fait quelque chose.",
+      "en": "Describe your habits and say how often you do things.",
+      "ar": "توصف عاداتك وتقول قدّاش من مرّة تعمل حاجة."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## L’échelle de fréquence\n\n**immer** (toujours) 100 % → **fast immer** → **meistens** (la plupart du temps) → **oft** (souvent) → **manchmal** (parfois) → **selten** (rarement) → **nie** (jamais) 0 %\n\n## La place dans la phrase\n\nComme tout complément, l’adverbe peut aller en position 1, mais alors **le verbe reste en 2** et le sujet passe derrière :\n*Ich gehe **oft** ins Fitnessstudio.* → ***Oft** gehe ich ins Fitnessstudio.*\n\n## Combien de fois ?\n\n*Wie oft …?* — **einmal** (une fois), **zweimal**, **dreimal** + **pro Woche / im Monat / am Tag**\n*Ich telefoniere **zweimal pro Woche** mit meiner Mutter.*\n\n## Jours et moments répétés : -s\n\n*am Montag* (lundi, une fois) → **montags** (le lundi, chaque lundi) · **morgens, mittags, abends, nachts, am Wochenende** (le week-end).\n*Montags habe ich Deutschkurs.* · *Abends sehe ich oft fern.*\n\n## Ordre Temps – Manière – Lieu\n\nQuand il y a plusieurs compléments : **quand → comment → où** (« TeKaMoLo »)\n*Ich fahre **morgens** (quand) **mit dem Bus** (comment) **zur Arbeit** (où).*\n\n## Pour les Tunisiens en Allemagne\n\n*Freitags gehe ich in die Moschee.* · *Im Ramadan esse ich abends mit Freunden.*",
+      "en": "## The frequency scale\n\n**immer** (always) 100 % → **fast immer** → **meistens** (mostly) → **oft** (often) → **manchmal** (sometimes) → **selten** (rarely) → **nie** (never) 0 %\n\n## Position in the sentence\n\nLike any phrase, the adverb can go first, but then **the verb stays 2nd** and the subject moves after it:\n*Ich gehe **oft** ins Fitnessstudio.* → ***Oft** gehe ich ins Fitnessstudio.*\n\n## How many times?\n\n*Wie oft …?* — **einmal** (once), **zweimal**, **dreimal** + **pro Woche / im Monat / am Tag**\n*Ich telefoniere **zweimal pro Woche** mit meiner Mutter.*\n\n## Repeated days and times: -s\n\n*am Montag* (on Monday, once) → **montags** (on Mondays) · **morgens, mittags, abends, nachts, am Wochenende** (at weekends).\n*Montags habe ich Deutschkurs.* · *Abends sehe ich oft fern.*\n\n## Time – Manner – Place\n\nWith several phrases: **when → how → where** (“TeKaMoLo”)\n*Ich fahre **morgens** (when) **mit dem Bus** (how) **zur Arbeit** (where).*\n\n## For Tunisians in Germany\n\n*Freitags gehe ich in die Moschee.* · *Im Ramadan esse ich abends mit Freunden.*",
+      "ar": "## سلّم التكرار\n\n**immer** (ديما) 100 % ← **fast immer** ← **meistens** (أغلب الوقت) ← **oft** (ياسر مرّات) ← **manchmal** (ساعات) ← **selten** (قليل وين) ← **nie** (عمري ما) 0 %\n\n## البلاصة في الجملة\n\nتنجّم تحطّو في الأوّل، أما **الفعل يبقى ثاني** والفاعل يمشي وراه:\n*Ich gehe **oft** ins Fitnessstudio.* ← ***Oft** gehe ich ins Fitnessstudio.*\n\n## قدّاش من مرّة؟\n\n*Wie oft …?* — **einmal** (مرّة)، **zweimal**، **dreimal** + **pro Woche / im Monat / am Tag**\n*Ich telefoniere **zweimal pro Woche** mit meiner Mutter.*\n\n## الأيّام والأوقات اللي تتعاود: -s\n\n*am Montag* (نهار الاثنين، مرّة) ← **montags** (كل اثنين) · **morgens, mittags, abends, nachts, am Wochenende**.\n*Montags habe ich Deutschkurs.* · *Abends sehe ich oft fern.*\n\n## الترتيب: وقت – كيفاش – وين\n\nكي يكونو برشا: **وقتاش ← كيفاش ← وين** («TeKaMoLo»)\n*Ich fahre **morgens** (وقتاش) **mit dem Bus** (كيفاش) **zur Arbeit** (وين).*\n\n## للتوانسة في ألمانيا\n\n*Freitags gehe ich in die Moschee.* · *Im Ramadan esse ich abends mit Freunden.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Utiliser les adverbes de fréquence",
+        "en": "Use frequency adverbs",
+        "ar": "تستعمل كلمات التكرار"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Garder le verbe en 2e position avec un adverbe en tête",
+        "en": "Keep the verb 2nd with an adverb first",
+        "ar": "تخلّي الفعل ثاني كي تبدا بكلمة وقت"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Décrire sa semaine (montags, abends, zweimal pro Woche)",
+        "en": "Describe your week (montags, abends, zweimal pro Woche)",
+        "ar": "توصف جمعتك (montags، abends، zweimal pro Woche)"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich trinke morgens immer einen Kaffee.",
+       "fr": "Le matin, je bois toujours un café.",
+       "en": "I always drink a coffee in the morning.",
+       "ar": "الصباح ديما نشرب قهوة."
+      },
+      {
+       "de": "Manchmal koche ich für meine Freunde.",
+       "fr": "Parfois je cuisine pour mes amis.",
+       "en": "Sometimes I cook for my friends.",
+       "ar": "ساعات نطيّب لصحابي."
+      },
+      {
+       "de": "Wie oft machst du Sport? – Dreimal pro Woche.",
+       "fr": "Tu fais du sport combien de fois ? – Trois fois par semaine.",
+       "en": "How often do you do sport? – Three times a week.",
+       "ar": "قدّاش من مرّة تعمل سبور؟ – ثلاثة مرّات في الجمعة."
+      },
+      {
+       "de": "Samstags schlafe ich lange.",
+       "fr": "Le samedi, je fais la grasse matinée.",
+       "en": "On Saturdays I sleep in.",
+       "ar": "نهار السبت نرقد برشا."
+      },
+      {
+       "de": "Ich fahre morgens mit der U-Bahn zur Uni.",
+       "fr": "Le matin je vais à la fac en métro.",
+       "en": "In the morning I go to uni by underground.",
+       "ar": "الصباح نمشي للفاك بالمترو."
+      },
+      {
+       "de": "Ich bin nie zu spät.",
+       "fr": "Je ne suis jamais en retard.",
+       "en": "I’m never late.",
+       "ar": "عمري ما نتأخّر."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "immer",
+       "pos": "ADVERB",
+       "fr": "toujours",
+       "en": "always",
+       "ar": "ديما"
+      },
+      {
+       "de": "meistens",
+       "pos": "ADVERB",
+       "fr": "la plupart du temps",
+       "en": "mostly",
+       "ar": "أغلب الوقت"
+      },
+      {
+       "de": "oft",
+       "pos": "ADVERB",
+       "fr": "souvent",
+       "en": "often",
+       "ar": "ياسر مرّات"
+      },
+      {
+       "de": "manchmal",
+       "pos": "ADVERB",
+       "fr": "parfois",
+       "en": "sometimes",
+       "ar": "ساعات"
+      },
+      {
+       "de": "selten",
+       "pos": "ADVERB",
+       "fr": "rarement",
+       "en": "rarely",
+       "ar": "قليل وين"
+      },
+      {
+       "de": "einmal",
+       "pos": "ADVERB",
+       "fr": "une fois",
+       "en": "once",
+       "ar": "مرّة"
+      },
+      {
+       "de": "pro Woche",
+       "pos": "PHRASE",
+       "fr": "par semaine",
+       "en": "per week",
+       "ar": "في الجمعة"
+      },
+      {
+       "de": "montags",
+       "pos": "ADVERB",
+       "fr": "le lundi (chaque lundi)",
+       "en": "on Mondays",
+       "ar": "كل اثنين"
+      },
+      {
+       "de": "morgens",
+       "pos": "ADVERB",
+       "fr": "le matin",
+       "en": "in the morning",
+       "ar": "الصباح"
+      },
+      {
+       "de": "abends",
+       "pos": "ADVERB",
+       "fr": "le soir",
+       "en": "in the evening",
+       "ar": "العشية، الليل"
+      },
+      {
+       "de": "fernsehen",
+       "pos": "VERB",
+       "fr": "regarder la télé",
+       "en": "to watch TV",
+       "ar": "يتفرّج في التلفزة"
+      },
+      {
+       "de": "ausschlafen",
+       "pos": "VERB",
+       "fr": "faire la grasse matinée",
+       "en": "to sleep in",
+       "ar": "يرقد على خاطرو"
+      },
+      {
+       "de": "Fitnessstudio",
+       "art": "das",
+       "pl": "Fitnessstudios",
+       "pos": "NOUN",
+       "fr": "salle de sport",
+       "en": "gym",
+       "ar": "صالة رياضة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Fréquence.",
+        "en": "Frequency.",
+        "ar": "التكرار."
+       },
+       "pairs": [
+        [
+         "immer",
+         {
+          "fr": "toujours",
+          "en": "always",
+          "ar": "ديما"
+         }
+        ],
+        [
+         "oft",
+         {
+          "fr": "souvent",
+          "en": "often",
+          "ar": "ياسر مرّات"
+         }
+        ],
+        [
+         "manchmal",
+         {
+          "fr": "parfois",
+          "en": "sometimes",
+          "ar": "ساعات"
+         }
+        ],
+        [
+         "nie",
+         {
+          "fr": "jamais",
+          "en": "never",
+          "ar": "عمري ما"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Adverbe en tête → verbe 2e, sujet 3e.",
+        "en": "Adverb first → verb 2nd, subject 3rd.",
+        "ar": "الكلمة في الأوّل ← الفعل ثاني، الفاعل ثالث."
+       },
+       "tag": "word_order",
+       "words": [
+        "Manchmal",
+        "gehe",
+        "ich",
+        "ins",
+        "Kino"
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Abends ___ fern.",
+        "en": "Choose: Abends ___ fern.",
+        "ar": "اختار: Abends ___ fern."
+       },
+       "why": {
+        "fr": "Verbe en 2e position : sehe ich.",
+        "en": "Verb in 2nd position: sehe ich.",
+        "ar": "الفعل ثاني: sehe ich."
+       },
+       "tag": "word_order",
+       "opts": [
+        "ich sehe",
+        "sehe ich",
+        "ich fernsehe"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Ich habe ___ Deutschkurs. (le lundi, chaque lundi / on Mondays / كل اثنين)",
+        "en": "Complete: Ich habe ___ Deutschkurs. (le lundi, chaque lundi / on Mondays / كل اثنين)",
+        "ar": "كمّل: Ich habe ___ Deutschkurs. (le lundi, chaque lundi / on Mondays / كل اثنين)"
+       },
+       "why": {
+        "fr": "montags = chaque lundi.",
+        "en": "montags = every Monday.",
+        "ar": "montags = كل اثنين."
+       },
+       "tag": "time_preposition",
+       "ans": [
+        [
+         "montags"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis : Wie oft gehst du schwimmen? – ___",
+        "en": "Choose: Wie oft gehst du schwimmen? – ___",
+        "ar": "اختار: Wie oft gehst du schwimmen? – ___"
+       },
+       "why": {
+        "fr": "Réponse à wie oft : nombre de fois.",
+        "en": "Answer to wie oft: number of times.",
+        "ar": "جواب wie oft: قدّاش من مرّة."
+       },
+       "tag": "question_word",
+       "opts": [
+        "Zweimal pro Woche.",
+        "Um zwei Uhr.",
+        "Seit zwei Wochen."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Temps → manière → lieu.",
+        "en": "Time → manner → place.",
+        "ar": "وقت ← كيفاش ← وين."
+       },
+       "tag": "word_order",
+       "words": [
+        "Ich",
+        "fahre",
+        "morgens",
+        "mit",
+        "dem",
+        "Fahrrad",
+        "zur",
+        "Arbeit"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : 0 % (jamais)",
+         "en": "Choose: 0 % (never)",
+         "ar": "اختار: 0 % (عمري ما)"
+        },
+        "why": {
+         "fr": "nie = jamais.",
+         "en": "nie = never.",
+         "ar": "nie = عمري ما."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "selten",
+         "manchmal",
+         "nie"
+        ],
+        "ok": 2
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Oft ___ ich Tee. (trinken)",
+         "en": "Complete: Oft ___ ich Tee. (trinken)",
+         "ar": "كمّل: Oft ___ ich Tee. (trinken)"
+        },
+        "why": {
+         "fr": "Verbe 2e : trinke.",
+         "en": "Verb 2nd: trinke.",
+         "ar": "الفعل ثاني: trinke."
+        },
+        "tag": "word_order",
+        "ans": [
+         [
+          "trinke"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Trouve la phrase correcte : ",
+         "en": "Find the correct sentence: ",
+         "ar": "لقى الجملة الصحيحة: "
+        },
+        "why": {
+         "fr": "Verbe en position 2.",
+         "en": "Verb in position 2.",
+         "ar": "الفعل في البلاصة الثانية."
+        },
+        "tag": "word_order",
+        "opts": [
+         "Samstags ich schlafe lange.",
+         "Samstags schlafe ich lange.",
+         "Samstags lange ich schlafe."
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tr",
+        "skill": "SPEAKING",
+        "obj": 3,
+        "q": {
+         "fr": "Traduis : Je fais du sport deux fois par semaine.",
+         "en": "Translate: I do sport twice a week.",
+         "ar": "ترجم: نعمل سبور زوز مرّات في الجمعة."
+        },
+        "why": {
+         "fr": "Ich mache zweimal pro Woche Sport.",
+         "en": "Ich mache zweimal pro Woche Sport.",
+         "ar": "Ich mache zweimal pro Woche Sport."
+        },
+        "tag": "word_order",
+        "ans": [
+         "Ich mache zweimal pro Woche Sport.",
+         "Ich mache zweimal in der Woche Sport.",
+         "Zweimal pro Woche mache ich Sport.",
+         "Ich treibe zweimal pro Woche Sport."
+        ]
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Décris ta semaine en 3 phrases (utilise montags, oft, nie…).",
+         "en": "Describe your week in 3 sentences (use montags, oft, nie…).",
+         "ar": "اوصف جمعتك في 3 جمل (استعمل montags، oft، nie…)."
+        },
+        "why": {
+         "fr": "Verbe en 2e position, même si la phrase commence par un adverbe.",
+         "en": "Verb in 2nd position, even when the sentence starts with an adverb.",
+         "ar": "الفعل ثاني، حتى كي تبدا الجملة بكلمة وقت."
+        },
+        "rubric": "Three A1 sentences about weekly routine using at least two frequency/time adverbs (immer, oft, manchmal, nie, montags, abends...). Verb must be in position 2 (inversion after a fronted adverb).",
+        "sample": "Montags habe ich Deutschkurs. Abends koche ich oft mit meiner Schwester. Am Wochenende arbeite ich nie."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "messages-et-emails",
+     "title": {
+      "fr": "Écrire un message ou un e-mail court",
+      "en": "Writing a short message or e-mail",
+      "ar": "تكتب ميساج ولا إيمايل قصير"
+     },
+     "summary": {
+      "fr": "Inviter, s’excuser, demander quelque chose par écrit (tâche typique de l’examen A1).",
+      "en": "Invite, apologise and ask for something in writing (typical A1 exam task).",
+      "ar": "تعزم، تعتذر وتطلب حاجة بالكتابة (تمرين معروف في امتحان A1)."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## La structure d’un message\n\n1. **Salutation** · 2. **Pourquoi j’écris** · 3. **Les infos** (quand, où, quoi) · 4. **Question / demande** · 5. **Formule de fin** · 6. **Nom**\n\n## Saluer et terminer\n\n| | Informel (du) | Formel (Sie) |\n|---|---|---|\n| Début | **Liebe** Sara, / **Lieber** Ali, / Hallo Tom, | **Sehr geehrte** Frau Schmidt, / **Sehr geehrter** Herr Lang, |\n| Fin | **Viele Grüße** / **Liebe Grüße** / Bis bald! | **Mit freundlichen Grüßen** |\n\n**Liebe** pour une femme, **Lieber** pour un homme. Après la virgule de la salutation, on continue **en minuscule** : *Liebe Sara, **danke** für deine Nachricht.*\n\n## Phrases utiles\n\n- Inviter : *Ich habe am Samstag Geburtstag und mache eine Party. **Hast du Lust zu kommen?***\n- S’excuser : *Es tut mir leid, ich kann morgen **leider nicht** kommen. Ich bin krank.*\n- Demander : *Kannst du mir bitte … ? · Ich habe eine Frage: … · Wann hast du Zeit?*\n- Répondre : *Danke für deine Einladung! Ich komme gern.*\n- Terminer : *Schreib mir bitte bald! · Ruf mich an!*\n\n## À l’examen (Goethe A1, Schreiben Teil 2)\n\nOn te donne **3 points** à traiter (par ex. : remercier, dire que tu ne peux pas, proposer une autre date). **Écris au moins une phrase par point**, environ 30 mots, et n’oublie ni la salutation ni la formule de fin.\n\n## Exemple\n\n*Liebe Frau Hoffmann, ich kann am Dienstag leider nicht zum Kurs kommen. Ich habe einen Termin beim Arzt. Kann ich die Hausaufgaben per E-Mail bekommen? Vielen Dank! Mit freundlichen Grüßen, Mehdi Gharbi*",
+      "en": "## Structure of a message\n\n1. **Greeting** · 2. **Why I’m writing** · 3. **The details** (when, where, what) · 4. **Question / request** · 5. **Closing** · 6. **Name**\n\n## Opening and closing\n\n| | Informal (du) | Formal (Sie) |\n|---|---|---|\n| Opening | **Liebe** Sara, / **Lieber** Ali, / Hallo Tom, | **Sehr geehrte** Frau Schmidt, / **Sehr geehrter** Herr Lang, |\n| Closing | **Viele Grüße** / **Liebe Grüße** / Bis bald! | **Mit freundlichen Grüßen** |\n\n**Liebe** for a woman, **Lieber** for a man. After the comma of the greeting continue **in lower case**: *Liebe Sara, **danke** für deine Nachricht.*\n\n## Useful phrases\n\n- Invite: *Ich habe am Samstag Geburtstag und mache eine Party. **Hast du Lust zu kommen?***\n- Apologise: *Es tut mir leid, ich kann morgen **leider nicht** kommen. Ich bin krank.*\n- Ask: *Kannst du mir bitte … ? · Ich habe eine Frage: … · Wann hast du Zeit?*\n- Reply: *Danke für deine Einladung! Ich komme gern.*\n- Close: *Schreib mir bitte bald! · Ruf mich an!*\n\n## In the exam (Goethe A1, Schreiben Teil 2)\n\nYou get **3 points** to cover (e.g. thank, say you can’t come, suggest another date). **Write at least one sentence per point**, about 30 words, and don’t forget the greeting and closing.\n\n## Example\n\n*Liebe Frau Hoffmann, ich kann am Dienstag leider nicht zum Kurs kommen. Ich habe einen Termin beim Arzt. Kann ich die Hausaufgaben per E-Mail bekommen? Vielen Dank! Mit freundlichen Grüßen, Mehdi Gharbi*",
+      "ar": "## تركيبة الميساج\n\n1. **السلام** · 2. **علاش نكتب** · 3. **المعلومات** (وقتاش، وين، شنوّة) · 4. **سؤال / طلب** · 5. **كلمة الختام** · 6. **الاسم**\n\n## البداية والختام\n\n| | عادي (du) | رسمي (Sie) |\n|---|---|---|\n| البداية | **Liebe** Sara, / **Lieber** Ali, / Hallo Tom, | **Sehr geehrte** Frau Schmidt, / **Sehr geehrter** Herr Lang, |\n| الختام | **Viele Grüße** / **Liebe Grüße** / Bis bald! | **Mit freundlichen Grüßen** |\n\n**Liebe** لمرا، **Lieber** لراجل. بعد الفاصلة متاع السلام نكمّلو **بحرف صغير**: *Liebe Sara, **danke** für deine Nachricht.*\n\n## جمل تنفعك\n\n- تعزم: *Ich habe am Samstag Geburtstag und mache eine Party. **Hast du Lust zu kommen?***\n- تعتذر: *Es tut mir leid, ich kann morgen **leider nicht** kommen. Ich bin krank.*\n- تطلب: *Kannst du mir bitte … ? · Ich habe eine Frage: … · Wann hast du Zeit?*\n- تجاوب: *Danke für deine Einladung! Ich komme gern.*\n- تختم: *Schreib mir bitte bald! · Ruf mich an!*\n\n## في الامتحان (Goethe A1، Schreiben Teil 2)\n\nيعطيوك **3 نقاط** (مثلًا: تشكر، تقول ما تنجّمش تجي، تقترح نهار آخر). **اكتب على الأقل جملة لكل نقطة**، تقريب 30 كلمة، وما تنساش السلام والختام.\n\n## مثال\n\n*Liebe Frau Hoffmann, ich kann am Dienstag leider nicht zum Kurs kommen. Ich habe einen Termin beim Arzt. Kann ich die Hausaufgaben per E-Mail bekommen? Vielen Dank! Mit freundlichen Grüßen, Mehdi Gharbi*"
+     },
+     "obj": [
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Choisir la bonne salutation et formule de fin",
+        "en": "Choose the right greeting and closing",
+        "ar": "تختار السلام والختام المناسبين"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Inviter, s’excuser et demander par écrit",
+        "en": "Invite, apologise and ask in writing",
+        "ar": "تعزم، تعتذر وتطلب بالكتابة"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Traiter les 3 points d’une tâche d’examen",
+        "en": "Cover the 3 points of an exam task",
+        "ar": "تجاوب على 3 نقاط متاع تمرين امتحان"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Lieber Karim, danke für deine Nachricht!",
+       "fr": "Cher Karim, merci pour ton message !",
+       "en": "Dear Karim, thanks for your message!",
+       "ar": "عزيزي كريم، يعيشك على الميساج!"
+      },
+      {
+       "de": "Hast du am Freitag Zeit?",
+       "fr": "Tu as le temps vendredi ?",
+       "en": "Are you free on Friday?",
+       "ar": "عندك وقت نهار الجمعة؟"
+      },
+      {
+       "de": "Es tut mir leid, ich kann leider nicht kommen.",
+       "fr": "Je suis désolé(e), je ne peux malheureusement pas venir.",
+       "en": "I’m sorry, unfortunately I can’t come.",
+       "ar": "سامحني، للأسف ما نجّمش نجي."
+      },
+      {
+       "de": "Hast du Lust, mit mir ins Kino zu gehen?",
+       "fr": "Tu as envie d’aller au cinéma avec moi ?",
+       "en": "Do you fancy going to the cinema with me?",
+       "ar": "عندك خاطر تمشي معايا للسينما؟"
+      },
+      {
+       "de": "Sehr geehrte Frau Schulz, ich habe eine Frage.",
+       "fr": "Madame Schulz, j’ai une question.",
+       "en": "Dear Mrs Schulz, I have a question.",
+       "ar": "سيدتي Schulz، عندي سؤال."
+      },
+      {
+       "de": "Viele Grüße, Amel",
+       "fr": "Bien à toi, Amel",
+       "en": "Best wishes, Amel",
+       "ar": "سلامات، أمل"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Nachricht",
+       "art": "die",
+       "pl": "Nachrichten",
+       "pos": "NOUN",
+       "fr": "message",
+       "en": "message",
+       "ar": "ميساج"
+      },
+      {
+       "de": "Einladung",
+       "art": "die",
+       "pl": "Einladungen",
+       "pos": "NOUN",
+       "fr": "invitation",
+       "en": "invitation",
+       "ar": "عرضة"
+      },
+      {
+       "de": "Liebe / Lieber …",
+       "pos": "PHRASE",
+       "fr": "Chère / Cher …",
+       "en": "Dear … (informal)",
+       "ar": "عزيزتي / عزيزي …"
+      },
+      {
+       "de": "Sehr geehrte Damen und Herren",
+       "pos": "PHRASE",
+       "fr": "Madame, Monsieur",
+       "en": "Dear Sir or Madam",
+       "ar": "سيداتي سادتي"
+      },
+      {
+       "de": "Viele Grüße",
+       "pos": "PHRASE",
+       "fr": "Amitiés, bien à toi",
+       "en": "Best wishes",
+       "ar": "سلامات"
+      },
+      {
+       "de": "Mit freundlichen Grüßen",
+       "pos": "PHRASE",
+       "fr": "Cordialement",
+       "en": "Kind regards",
+       "ar": "مع أطيب التحيات"
+      },
+      {
+       "de": "Es tut mir leid.",
+       "pos": "PHRASE",
+       "fr": "Je suis désolé(e).",
+       "en": "I’m sorry.",
+       "ar": "سامحني."
+      },
+      {
+       "de": "Lust haben",
+       "pos": "PHRASE",
+       "fr": "avoir envie",
+       "en": "to fancy, feel like",
+       "ar": "عندو خاطر"
+      },
+      {
+       "de": "einladen",
+       "pos": "VERB",
+       "fr": "inviter",
+       "en": "to invite",
+       "ar": "يعرض"
+      },
+      {
+       "de": "antworten",
+       "pos": "VERB",
+       "fr": "répondre",
+       "en": "to answer",
+       "ar": "يجاوب"
+      },
+      {
+       "de": "schreiben",
+       "pos": "VERB",
+       "fr": "écrire",
+       "en": "to write",
+       "ar": "يكتب"
+      },
+      {
+       "de": "Termin",
+       "art": "der",
+       "pl": "Termine",
+       "pos": "NOUN",
+       "fr": "rendez-vous",
+       "en": "appointment",
+       "ar": "موعد"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : E-Mail an deinen Freund Ali: ___",
+        "en": "Choose: E-Mail an deinen Freund Ali: ___",
+        "ar": "اختار: E-Mail an deinen Freund Ali: ___"
+       },
+       "why": {
+        "fr": "Homme, informel → Lieber Ali,",
+        "en": "Man, informal → Lieber Ali,",
+        "ar": "راجل، عادي ← Lieber Ali,"
+       },
+       "tag": "register",
+       "opts": [
+        "Liebe Ali,",
+        "Lieber Ali,",
+        "Sehr geehrter Ali,"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : E-Mail an Frau Becker (Lehrerin): ___",
+        "en": "Choose: E-Mail an Frau Becker (Lehrerin): ___",
+        "ar": "اختار: E-Mail an Frau Becker (Lehrerin): ___"
+       },
+       "why": {
+        "fr": "Formel → Sehr geehrte Frau Becker,",
+        "en": "Formal → Sehr geehrte Frau Becker,",
+        "ar": "رسمي ← Sehr geehrte Frau Becker,"
+       },
+       "tag": "register_formal",
+       "opts": [
+        "Hallo Becker,",
+        "Lieber Frau Becker,",
+        "Sehr geehrte Frau Becker,"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis la fin d’un e-mail formel.",
+        "en": "Choose the ending of a formal e-mail.",
+        "ar": "اختار الختام متاع إيمايل رسمي."
+       },
+       "why": {
+        "fr": "Mit freundlichen Grüßen.",
+        "en": "Mit freundlichen Grüßen.",
+        "ar": "Mit freundlichen Grüßen."
+       },
+       "tag": "register_formal",
+       "opts": [
+        "Mit freundlichen Grüßen",
+        "Tschüss",
+        "Liebe Grüße, Schatz"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Es tut mir ___, ich kann nicht kommen.",
+        "en": "Complete: Es tut mir ___, ich kann nicht kommen.",
+        "ar": "كمّل: Es tut mir ___, ich kann nicht kommen."
+       },
+       "why": {
+        "fr": "Es tut mir leid = je suis désolé.",
+        "en": "Es tut mir leid = I’m sorry.",
+        "ar": "Es tut mir leid = سامحني."
+       },
+       "tag": "spelling",
+       "ans": [
+        [
+         "leid"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Hast du ___, am Sonntag Fußball zu spielen? (envie / fancy / خاطر)",
+        "en": "Complete: Hast du ___, am Sonntag Fußball zu spielen? (envie / fancy / خاطر)",
+        "ar": "كمّل: Hast du ___, am Sonntag Fußball zu spielen? (envie / fancy / خاطر)"
+       },
+       "why": {
+        "fr": "Lust haben = avoir envie.",
+        "en": "Lust haben = to fancy.",
+        "ar": "Lust haben = عندو خاطر."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "Lust"
+        ]
+       ]
+      },
+      {
+       "t": "tf",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "Vrai ou faux ? Après « Liebe Sara, » on continue avec une majuscule : Danke für…",
+        "en": "True or false? After “Liebe Sara,” you continue with a capital: Danke für…",
+        "ar": "صحيح ولا غالط؟ بعد «Liebe Sara,» نكمّلو بحرف كبير: Danke für…"
+       },
+       "why": {
+        "fr": "Faux : après la virgule, minuscule → danke für…",
+        "en": "False: after the comma, lower case → danke für…",
+        "ar": "غالط: بعد الفاصلة، حرف صغير ← danke für…"
+       },
+       "tag": "punctuation",
+       "ok": false
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : E-Mail an deine Freundin Lina: ___",
+         "en": "Choose: E-Mail an deine Freundin Lina: ___",
+         "ar": "اختار: E-Mail an deine Freundin Lina: ___"
+        },
+        "why": {
+         "fr": "Femme, informel → Liebe Lina,",
+         "en": "Woman, informal → Liebe Lina,",
+         "ar": "مرا، عادي ← Liebe Lina,"
+        },
+        "tag": "register",
+        "opts": [
+         "Liebe Lina,",
+         "Lieber Lina,",
+         "Sehr geehrte Lina,"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Danke für deine ___! Ich komme gern zur Party. (invitation / invitation / عرضة)",
+         "en": "Complete: Danke für deine ___! Ich komme gern zur Party. (invitation / invitation / عرضة)",
+         "ar": "كمّل: Danke für deine ___! Ich komme gern zur Party. (invitation / invitation / عرضة)"
+        },
+        "why": {
+         "fr": "die Einladung.",
+         "en": "die Einladung.",
+         "ar": "die Einladung."
+        },
+        "tag": "spelling",
+        "ans": [
+         [
+          "Einladung"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Comment s’excuser poliment ?",
+         "en": "How do you apologise politely?",
+         "ar": "كيفاش تعتذر بالذوق؟"
+        },
+        "why": {
+         "fr": "Formule standard.",
+         "en": "Standard phrase.",
+         "ar": "الجملة المعروفة."
+        },
+        "tag": "register",
+        "opts": [
+         "Ich komme nicht. Tschüss.",
+         "Es tut mir leid, ich kann leider nicht kommen.",
+         "Ich will nicht kommen."
+        ],
+        "ok": 1
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Ton ami Jonas t’invite à son anniversaire samedi. Écris-lui (env. 30 mots) : 1) remercie, 2) dis que tu ne peux pas venir et pourquoi, 3) propose de vous voir dimanche.",
+         "en": "Your friend Jonas invites you to his birthday on Saturday. Write to him (about 30 words): 1) thank him, 2) say you can’t come and why, 3) suggest meeting on Sunday.",
+         "ar": "صاحبك Jonas عرضك لعيد ميلادو نهار السبت. اكتبلو (تقريب 30 كلمة): 1) اشكرو، 2) قلّو ما تنجّمش تجي وعلاش، 3) اقترح تتلاقاو نهار الأحد."
+        },
+        "why": {
+         "fr": "Lieber Jonas, … Viele Grüße. Une phrase par point.",
+         "en": "Lieber Jonas, … Viele Grüße. One sentence per point.",
+         "ar": "Lieber Jonas, … Viele Grüße. جملة لكل نقطة."
+        },
+        "rubric": "Informal message ~30 words. Must have: greeting 'Lieber Jonas,', thanks for the invitation, refusal with reason (e.g. weil / Ich muss arbeiten), suggestion for Sunday (Hast du am Sonntag Zeit?), closing (Viele/Liebe Grüße) and name. Grade A1 accuracy leniently; penalise missing points.",
+        "sample": "Lieber Jonas, danke für deine Einladung! Leider kann ich am Samstag nicht kommen. Ich muss arbeiten. Hast du am Sonntag Zeit? Wir können zusammen Kaffee trinken. Viele Grüße, Yassine"
+       }
+      ]
+     }
+    },
+    {
+     "slug": "fetes-et-voeux",
+     "title": {
+      "fr": "Fêtes, anniversaires et vœux",
+      "en": "Celebrations, birthdays and wishes",
+      "ar": "الأعياد، أعياد الميلاد والتهاني"
+     },
+     "summary": {
+      "fr": "Souhaiter, féliciter, parler des fêtes tunisiennes et allemandes, dire la date avec am + ordinal.",
+      "en": "Wish, congratulate, talk about Tunisian and German holidays, give dates with am + ordinal.",
+      "ar": "تهنّي، تبارك، تحكي على أعياد تونس وألمانيا، وتقول التاريخ بـ am + عدد ترتيبي."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Formules de vœux\n\n| Occasion | Formule |\n|---|---|\n| Anniversaire | **Alles Gute zum Geburtstag!** / Herzlichen Glückwunsch! |\n| Réussite (examen, permis) | **Herzlichen Glückwunsch!** / Gratuliere! |\n| Nouvel An | **Frohes neues Jahr!** / Guten Rutsch! (avant le 31) |\n| Ramadan / Aïd | **Ramadan Mubarak!** / **Frohes Fest!** / Eid Mubarak! |\n| Noël | **Frohe Weihnachten!** |\n| Mariage | Alles Gute für eure Zukunft! |\n| Bon courage / bonne chance | **Viel Glück!** / Viel Erfolg! |\n\n## La date : am + nombre ordinal\n\n*Wann hast du Geburtstag?* — ***Am** dritt**en** Mai.* (le 3 mai)\nOrdinal = nombre + **-ten** (jusqu’à 19) / **-sten** (à partir de 20) après *am* :\n*am **ersten** (1.), am **zweiten**, am **dritten**, am **siebten**, am **zwanzigsten**, am **einunddreißigsten***.\nÀ l’écrit : *am 3. Mai* (le point = ordinal).\n\n## Fêtes allemandes à connaître\n\n**Weihnachten** (24–26 décembre) · **Silvester** (31 décembre) · **Ostern** (Pâques) · **der Tag der Deutschen Einheit** (3 octobre, fête nationale) · **Karneval / Fasching** (février).\n\n## Parler de ses fêtes\n\n*Im Ramadan fasten wir. Abends essen wir zusammen.* · *Zum Opferfest (Aïd el-Kébir) besuchen wir die Familie.* · *Am 20. März ist in Tunesien Unabhängigkeitstag.*\n\n## Offrir\n\n*Ich schenke **dir** ein Buch* (schenken + datif pour la personne). · *Das ist für dich!* — *Oh, danke, das ist aber nett!*",
+      "en": "## Wishes\n\n| Occasion | Phrase |\n|---|---|\n| Birthday | **Alles Gute zum Geburtstag!** / Herzlichen Glückwunsch! |\n| Success (exam, licence) | **Herzlichen Glückwunsch!** / Gratuliere! |\n| New Year | **Frohes neues Jahr!** / Guten Rutsch! (before the 31st) |\n| Ramadan / Eid | **Ramadan Mubarak!** / **Frohes Fest!** / Eid Mubarak! |\n| Christmas | **Frohe Weihnachten!** |\n| Wedding | Alles Gute für eure Zukunft! |\n| Good luck | **Viel Glück!** / Viel Erfolg! |\n\n## Dates: am + ordinal number\n\n*Wann hast du Geburtstag?* — ***Am** dritt**en** Mai.* (on 3 May)\nOrdinal = number + **-ten** (up to 19) / **-sten** (from 20) after *am*:\n*am **ersten** (1st), am **zweiten**, am **dritten**, am **siebten**, am **zwanzigsten**, am **einunddreißigsten***.\nIn writing: *am 3. Mai* (the dot = ordinal).\n\n## German holidays to know\n\n**Weihnachten** (24–26 Dec) · **Silvester** (31 Dec) · **Ostern** (Easter) · **der Tag der Deutschen Einheit** (3 Oct, national day) · **Karneval / Fasching** (February).\n\n## Talking about your holidays\n\n*Im Ramadan fasten wir. Abends essen wir zusammen.* · *Zum Opferfest (Eid al-Adha) besuchen wir die Familie.* · *Am 20. März ist in Tunesien Unabhängigkeitstag.*\n\n## Giving presents\n\n*Ich schenke **dir** ein Buch* (schenken + dative for the person). · *Das ist für dich!* — *Oh, danke, das ist aber nett!*",
+      "ar": "## التهاني\n\n| المناسبة | الجملة |\n|---|---|\n| عيد ميلاد | **Alles Gute zum Geburtstag!** / Herzlichen Glückwunsch! |\n| نجاح (امتحان، برمي) | **Herzlichen Glückwunsch!** / Gratuliere! |\n| راس العام | **Frohes neues Jahr!** / Guten Rutsch! (قبل 31) |\n| رمضان / العيد | **Ramadan Mubarak!** / **Frohes Fest!** / Eid Mubarak! |\n| الكريسماس | **Frohe Weihnachten!** |\n| عرس | Alles Gute für eure Zukunft! |\n| بالتوفيق | **Viel Glück!** / Viel Erfolg! |\n\n## التاريخ: am + عدد ترتيبي\n\n*Wann hast du Geburtstag?* — ***Am** dritt**en** Mai.* (في 3 ماي)\nالعدد الترتيبي = رقم + **-ten** (حتى 19) / **-sten** (من 20) بعد *am*:\n*am **ersten** (1)، am **zweiten**، am **dritten**، am **siebten**، am **zwanzigsten**، am **einunddreißigsten***.\nبالكتابة: *am 3. Mai* (النقطة = ترتيبي).\n\n## أعياد ألمانية لازم تعرفهم\n\n**Weihnachten** (24–26 ديسمبر) · **Silvester** (31 ديسمبر) · **Ostern** (عيد الفصح) · **der Tag der Deutschen Einheit** (3 أكتوبر، العيد الوطني) · **Karneval / Fasching** (فيفري).\n\n## تحكي على أعيادك\n\n*Im Ramadan fasten wir. Abends essen wir zusammen.* · *Zum Opferfest (العيد الكبير) besuchen wir die Familie.* · *Am 20. März ist in Tunesien Unabhängigkeitstag.*\n\n## تهدي\n\n*Ich schenke **dir** ein Buch* (schenken + داتيف للشخص). · *Das ist für dich!* — *Oh, danke, das ist aber nett!*"
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Souhaiter et féliciter selon l’occasion",
+        "en": "Wish and congratulate for each occasion",
+        "ar": "تهنّي وتبارك حسب المناسبة"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Dire une date avec am + ordinal",
+        "en": "Say a date with am + ordinal",
+        "ar": "تقول تاريخ بـ am + عدد ترتيبي"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Parler des fêtes tunisiennes et allemandes",
+        "en": "Talk about Tunisian and German holidays",
+        "ar": "تحكي على الأعياد التونسية والألمانية"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Alles Gute zum Geburtstag, Mama!",
+       "fr": "Joyeux anniversaire, maman !",
+       "en": "Happy birthday, Mum!",
+       "ar": "عيد ميلاد سعيد يا أمّي!"
+      },
+      {
+       "de": "Du hast die Prüfung bestanden? Herzlichen Glückwunsch!",
+       "fr": "Tu as réussi l’examen ? Félicitations !",
+       "en": "You passed the exam? Congratulations!",
+       "ar": "نجحت في الامتحان؟ مبروك!"
+      },
+      {
+       "de": "Mein Geburtstag ist am siebten Juni.",
+       "fr": "Mon anniversaire est le 7 juin.",
+       "en": "My birthday is on the seventh of June.",
+       "ar": "عيد ميلادي في 7 جوان."
+      },
+      {
+       "de": "Im Ramadan fasten wir von morgens bis abends.",
+       "fr": "Pendant le ramadan, nous jeûnons du matin au soir.",
+       "en": "During Ramadan we fast from morning to evening.",
+       "ar": "في رمضان نصومو من الصباح للمغرب."
+      },
+      {
+       "de": "Ich schenke meiner Schwester eine Uhr.",
+       "fr": "J’offre une montre à ma sœur.",
+       "en": "I’m giving my sister a watch.",
+       "ar": "باش نهدي لأختي مونتر."
+      },
+      {
+       "de": "Frohes Fest und viele Grüße an deine Familie!",
+       "fr": "Bonne fête et bien des choses à ta famille !",
+       "en": "Happy holiday and best wishes to your family!",
+       "ar": "عيدك مبروك وسلّملي على العايلة!"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Geburtstag",
+       "art": "der",
+       "pl": "Geburtstage",
+       "pos": "NOUN",
+       "fr": "anniversaire",
+       "en": "birthday",
+       "ar": "عيد ميلاد"
+      },
+      {
+       "de": "Fest",
+       "art": "das",
+       "pl": "Feste",
+       "pos": "NOUN",
+       "fr": "fête",
+       "en": "celebration, holiday",
+       "ar": "عيد، حفلة"
+      },
+      {
+       "de": "Geschenk",
+       "art": "das",
+       "pl": "Geschenke",
+       "pos": "NOUN",
+       "fr": "cadeau",
+       "en": "present",
+       "ar": "هدية"
+      },
+      {
+       "de": "schenken",
+       "pos": "VERB",
+       "fr": "offrir",
+       "en": "to give (as a present)",
+       "ar": "يهدي"
+      },
+      {
+       "de": "feiern",
+       "pos": "VERB",
+       "fr": "fêter",
+       "en": "to celebrate",
+       "ar": "يحتفل"
+      },
+      {
+       "de": "fasten",
+       "pos": "VERB",
+       "fr": "jeûner",
+       "en": "to fast",
+       "ar": "يصوم"
+      },
+      {
+       "de": "gratulieren",
+       "pos": "VERB",
+       "fr": "féliciter (+ datif)",
+       "en": "to congratulate",
+       "ar": "يبارك"
+      },
+      {
+       "de": "Herzlichen Glückwunsch!",
+       "pos": "PHRASE",
+       "fr": "Félicitations !",
+       "en": "Congratulations!",
+       "ar": "مبروك!"
+      },
+      {
+       "de": "Alles Gute!",
+       "pos": "PHRASE",
+       "fr": "Tous mes vœux !",
+       "en": "All the best!",
+       "ar": "كل عام وإنت بخير!"
+      },
+      {
+       "de": "Viel Glück!",
+       "pos": "PHRASE",
+       "fr": "Bonne chance !",
+       "en": "Good luck!",
+       "ar": "بالتوفيق!"
+      },
+      {
+       "de": "Weihnachten",
+       "pos": "NOUN",
+       "fr": "Noël",
+       "en": "Christmas",
+       "ar": "الكريسماس"
+      },
+      {
+       "de": "Silvester",
+       "pos": "NOUN",
+       "fr": "la Saint-Sylvestre",
+       "en": "New Year’s Eve",
+       "ar": "ليلة راس العام"
+      },
+      {
+       "de": "Opferfest",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "Aïd el-Kébir",
+       "en": "Eid al-Adha",
+       "ar": "العيد الكبير"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Associe la situation et le vœu.",
+        "en": "Match the situation and the wish.",
+        "ar": "اربط المناسبة بالتهنئة."
+       },
+       "pairs": [
+        [
+         {
+          "fr": "anniversaire",
+          "en": "birthday",
+          "ar": "عيد ميلاد"
+         },
+         "Alles Gute zum Geburtstag!"
+        ],
+        [
+         {
+          "fr": "examen réussi",
+          "en": "exam passed",
+          "ar": "نجاح في امتحان"
+         },
+         "Herzlichen Glückwunsch!"
+        ],
+        [
+         {
+          "fr": "avant un examen",
+          "en": "before an exam",
+          "ar": "قبل امتحان"
+         },
+         "Viel Glück!"
+        ],
+        [
+         {
+          "fr": "1er janvier",
+          "en": "1 January",
+          "ar": "1 جانفي"
+         },
+         "Frohes neues Jahr!"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich habe am ___ April Geburtstag. (3.)",
+        "en": "Complete: Ich habe am ___ April Geburtstag. (3.)",
+        "ar": "كمّل: Ich habe am ___ April Geburtstag. (3.)"
+       },
+       "why": {
+        "fr": "3. → am dritten.",
+        "en": "3rd → am dritten.",
+        "ar": "3 ← am dritten."
+       },
+       "tag": "number_spelling",
+       "ans": [
+        [
+         "dritten"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Le 1er mai → am ___ Mai",
+        "en": "1 May → am ___ Mai",
+        "ar": "1 ماي ← am ___ Mai"
+       },
+       "why": {
+        "fr": "1. → ersten.",
+        "en": "1st → ersten.",
+        "ar": "1 ← ersten."
+       },
+       "tag": "number_spelling",
+       "opts": [
+        "einen",
+        "ersten",
+        "einsten"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Le 20 mars → am ___ März",
+        "en": "20 March → am ___ März",
+        "ar": "20 مارس ← am ___ März"
+       },
+       "why": {
+        "fr": "À partir de 20 : -sten.",
+        "en": "From 20: -sten.",
+        "ar": "من 20: -sten."
+       },
+       "tag": "number_spelling",
+       "opts": [
+        "zwanzigten",
+        "zwanzigsten",
+        "zwanzig"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "skill": "VOCABULARY",
+       "obj": 3,
+       "q": {
+        "fr": "Vrai ou faux ? Der Tag der Deutschen Einheit est le 3 octobre.",
+        "en": "True or false? Der Tag der Deutschen Einheit is on 3 October.",
+        "ar": "صحيح ولا غالط؟ Der Tag der Deutschen Einheit في 3 أكتوبر."
+       },
+       "why": {
+        "fr": "Vrai : c’est la fête nationale allemande.",
+        "en": "True: it’s Germany’s national day.",
+        "ar": "صحيح: هو العيد الوطني الألماني."
+       },
+       "ok": true
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich schenke ___ Bruder ein Fahrrad. (mein)",
+        "en": "Complete: Ich schenke ___ Bruder ein Fahrrad. (mein)",
+        "ar": "كمّل: Ich schenke ___ Bruder ein Fahrrad. (mein)"
+       },
+       "why": {
+        "fr": "schenken + datif : meinem Bruder.",
+        "en": "schenken + dative: meinem Bruder.",
+        "ar": "schenken + داتيف: meinem Bruder."
+       },
+       "tag": "dative_article",
+       "ans": [
+        [
+         "meinem"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : Dein Freund hat den Führerschein bestanden. Du sagst: ___",
+         "en": "Choose: Dein Freund hat den Führerschein bestanden. Du sagst: ___",
+         "ar": "اختار: Dein Freund hat den Führerschein bestanden. Du sagst: ___"
+        },
+        "why": {
+         "fr": "Réussite → Herzlichen Glückwunsch!",
+         "en": "Success → Herzlichen Glückwunsch!",
+         "ar": "نجاح ← Herzlichen Glückwunsch!"
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "Gute Besserung!",
+         "Herzlichen Glückwunsch!",
+         "Guten Appetit!"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Wann hast du Geburtstag? – Am ___ Oktober. (7.)",
+         "en": "Complete: Wann hast du Geburtstag? – Am ___ Oktober. (7.)",
+         "ar": "كمّل: Wann hast du Geburtstag? – Am ___ Oktober. (7.)"
+        },
+        "why": {
+         "fr": "7. → siebten.",
+         "en": "7th → siebten.",
+         "ar": "7 ← siebten."
+        },
+        "tag": "number_spelling",
+        "ans": [
+         [
+          "siebten"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 3,
+        "q": {
+         "fr": "Que signifie : Im Ramadan fasten wir.",
+         "en": "What does this mean: Im Ramadan fasten wir.",
+         "ar": "شنوّة معناها: Im Ramadan fasten wir."
+        },
+        "why": {
+         "fr": "fasten = jeûner.",
+         "en": "fasten = to fast.",
+         "ar": "fasten = يصوم."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         {
+          "fr": "Pendant le ramadan nous jeûnons.",
+          "en": "During Ramadan we fast.",
+          "ar": "في رمضان نصومو."
+         },
+         {
+          "fr": "Pendant le ramadan nous faisons la fête.",
+          "en": "During Ramadan we party.",
+          "ar": "في رمضان نعملو حفلات."
+         },
+         {
+          "fr": "Pendant le ramadan nous voyageons.",
+          "en": "During Ramadan we travel.",
+          "ar": "في رمضان نسافرو."
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tr",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : Joyeux anniversaire !",
+         "en": "Translate: Happy birthday!",
+         "ar": "ترجم: عيد ميلاد سعيد!"
+        },
+        "why": {
+         "fr": "Alles Gute zum Geburtstag!",
+         "en": "Alles Gute zum Geburtstag!",
+         "ar": "Alles Gute zum Geburtstag!"
+        },
+        "tag": "vocabulary_choice",
+        "ans": [
+         "Alles Gute zum Geburtstag!",
+         "Herzlichen Glückwunsch zum Geburtstag!",
+         "Alles Gute zum Geburtstag",
+         "Happy Birthday!"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

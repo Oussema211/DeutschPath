@@ -1,0 +1,1310 @@
+{
+ "cefr": "A2",
+ "modules": [
+  {
+   "slug": "vivre-en-allemagne",
+   "title": {
+    "fr": "Vivre en Allemagne",
+    "en": "Living in Germany",
+    "ar": "تعيش في ألمانيا"
+   },
+   "description": {
+    "fr": "L’e-mail semi-formel de l’examen A2, les règles de l’immeuble et le tri, la banque, la poste et les contrats.",
+    "en": "The A2 exam semi-formal e-mail, house rules and recycling, the bank, the post office and contracts.",
+    "ar": "الإيمايل نص الرسمي متاع امتحان A2، قوانين العمارة والفرز، البنكة، البوسطة والعقود."
+   },
+   "lessons": [
+    {
+     "slug": "email-semi-formel",
+     "title": {
+      "fr": "L’e-mail semi-formel : demander, s’excuser, proposer",
+      "en": "The semi-formal e-mail: ask, apologise, suggest",
+      "ar": "الإيمايل نص رسمي: تطلب، تعتذر، تقترح"
+     },
+     "summary": {
+      "fr": "Écrire 40–50 mots à un voisin, une professeure, un collègue (tâche Goethe A2).",
+      "en": "Write 40–50 words to a neighbour, a teacher, a colleague (Goethe A2 task).",
+      "ar": "تكتب 40–50 كلمة لجار، لأستاذة، لزميل (تمرين Goethe A2)."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Semi-formel, c’est quoi ?\n\nTu écris à quelqu’un que tu connais un peu mais que tu **vouvoies** (professeure, voisin âgé, chef) ou que tu tutoies mais pour une demande sérieuse. Le ton est **poli et simple**.\n\n| | Semi-formel (Sie) |\n|---|---|\n| Début | **Liebe Frau Krause, / Lieber Herr Yilmaz,** · *Guten Tag Frau Krause,* |\n| Fin | **Viele Grüße** · **Herzliche Grüße** · *Freundliche Grüße* |\n\n## Les 4 parties\n\n1. **Raison** : *ich schreibe Ihnen, weil … · leider muss ich Ihnen sagen, dass …*\n2. **Détails** : quand, où, quoi, pourquoi (avec *weil, dass, deshalb*)\n3. **Demande / proposition** : *Könnten Sie mir bitte …? · Wäre es möglich, dass …? · Ich schlage vor, dass wir … · Passt Ihnen Donnerstag?*\n4. **Remerciement** : *Vielen Dank für Ihr Verständnis! · Ich freue mich auf Ihre Antwort.*\n\n## Boîte à phrases\n\n- S’excuser : *Entschuldigen Sie bitte, dass ich mich erst jetzt melde.*\n- Annuler : *Leider kann ich den Termin am Montag nicht wahrnehmen / nicht kommen.*\n- Proposer : *Hätten Sie vielleicht am Mittwoch Zeit?*\n- Demander un service : *Könnten Sie bitte mein Paket annehmen? Ich bin bis 18 Uhr bei der Arbeit.*\n\n## Barème de l’examen (Goethe A2, Schreiben Teil 2)\n\nOn vérifie : **les 3 points sont traités**, la forme (salutation, fin), la cohérence (connecteurs) et la grammaire. Utilise **au moins un *weil* ou *dass*** et **un *Könnten Sie…*** : c’est ce qui te fait passer de A1 à A2.",
+      "en": "## What is semi-formal?\n\nYou write to someone you know a bit but address as **Sie** (teacher, older neighbour, boss) or a du-person for something serious. Tone: **polite and simple**.\n\n| | Semi-formal (Sie) |\n|---|---|\n| Opening | **Liebe Frau Krause, / Lieber Herr Yilmaz,** · *Guten Tag Frau Krause,* |\n| Closing | **Viele Grüße** · **Herzliche Grüße** · *Freundliche Grüße* |\n\n## The 4 parts\n\n1. **Reason**: *ich schreibe Ihnen, weil … · leider muss ich Ihnen sagen, dass …*\n2. **Details**: when, where, what, why (with *weil, dass, deshalb*)\n3. **Request / suggestion**: *Könnten Sie mir bitte …? · Wäre es möglich, dass …? · Ich schlage vor, dass wir … · Passt Ihnen Donnerstag?*\n4. **Thanks**: *Vielen Dank für Ihr Verständnis! · Ich freue mich auf Ihre Antwort.*\n\n## Phrase box\n\n- Apologise: *Entschuldigen Sie bitte, dass ich mich erst jetzt melde.*\n- Cancel: *Leider kann ich den Termin am Montag nicht wahrnehmen / nicht kommen.*\n- Suggest: *Hätten Sie vielleicht am Mittwoch Zeit?*\n- Ask a favour: *Könnten Sie bitte mein Paket annehmen? Ich bin bis 18 Uhr bei der Arbeit.*\n\n## Exam marking (Goethe A2, Schreiben Teil 2)\n\nExaminers check: **all 3 points covered**, form (greeting, closing), coherence (connectors) and grammar. Use **at least one *weil* or *dass*** and **one *Könnten Sie…***: that’s what lifts you from A1 to A2.",
+      "ar": "## شنوّة نص رسمي؟\n\nتكتب لواحد تعرفو شوية أما تحكي معاه بـ **Sie** (أستاذة، جار كبير، شاف) ولا بـ du أما لطلب جدّي. الأسلوب **مؤدّب وبسيط**.\n\n| | نص رسمي (Sie) |\n|---|---|\n| البداية | **Liebe Frau Krause, / Lieber Herr Yilmaz,** · *Guten Tag Frau Krause,* |\n| الختام | **Viele Grüße** · **Herzliche Grüße** · *Freundliche Grüße* |\n\n## الأربعة أجزاء\n\n1. **السبب**: *ich schreibe Ihnen, weil … · leider muss ich Ihnen sagen, dass …*\n2. **التفاصيل**: وقتاش، وين، شنوّة، علاش (بـ *weil, dass, deshalb*)\n3. **طلب / اقتراح**: *Könnten Sie mir bitte …? · Wäre es möglich, dass …? · Ich schlage vor, dass wir … · Passt Ihnen Donnerstag?*\n4. **الشكر**: *Vielen Dank für Ihr Verständnis! · Ich freue mich auf Ihre Antwort.*\n\n## صندوق الجمل\n\n- تعتذر: *Entschuldigen Sie bitte, dass ich mich erst jetzt melde.*\n- تلغي: *Leider kann ich den Termin am Montag nicht wahrnehmen / nicht kommen.*\n- تقترح: *Hätten Sie vielleicht am Mittwoch Zeit?*\n- تطلب خدمة: *Könnten Sie bitte mein Paket annehmen? Ich bin bis 18 Uhr bei der Arbeit.*\n\n## كيفاش يصحّحو (Goethe A2، Schreiben Teil 2)\n\nيشوفو: **الثلاثة نقاط موجودين**، الشكل (السلام، الختام)، الربط (connecteurs) والقواعد. استعمل **على الأقل *weil* ولا *dass*** و**جملة *Könnten Sie…***: هذا اللي يطلّعك من A1 لـ A2."
+     },
+     "obj": [
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Adopter le ton semi-formel (salutation, fin)",
+        "en": "Use the semi-formal tone (greeting, closing)",
+        "ar": "تستعمل الأسلوب نص الرسمي (سلام، ختام)"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Formuler une demande avec Könnten Sie… / Wäre es möglich…",
+        "en": "Make a request with Könnten Sie… / Wäre es möglich…",
+        "ar": "تطلب بـ Könnten Sie… / Wäre es möglich…"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Rédiger un e-mail A2 qui traite 3 points",
+        "en": "Write an A2 e-mail covering 3 points",
+        "ar": "تكتب إيمايل A2 فيه 3 نقاط"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Liebe Frau Krause, leider kann ich morgen nicht zum Kurs kommen.",
+       "fr": "Chère Madame Krause, malheureusement je ne peux pas venir au cours demain.",
+       "en": "Dear Mrs Krause, unfortunately I can’t come to class tomorrow.",
+       "ar": "مدام Krause العزيزة، للأسف ما نجّمش نجي للكور غدوة."
+      },
+      {
+       "de": "Könnten Sie bitte mein Paket annehmen?",
+       "fr": "Pourriez-vous réceptionner mon colis, s’il vous plaît ?",
+       "en": "Could you please accept my parcel?",
+       "ar": "تنجّم تشدّلي الكوليّة متاعي من فضلك؟"
+      },
+      {
+       "de": "Hätten Sie vielleicht am Mittwoch Zeit?",
+       "fr": "Auriez-vous peut-être le temps mercredi ?",
+       "en": "Would you perhaps have time on Wednesday?",
+       "ar": "عندك وقت نهار الإربعاء؟"
+      },
+      {
+       "de": "Entschuldigen Sie bitte, dass ich erst jetzt antworte.",
+       "fr": "Excusez-moi de ne répondre que maintenant.",
+       "en": "Sorry for only replying now.",
+       "ar": "سامحني اللي ما جاوبتش كان توّا."
+      },
+      {
+       "de": "Vielen Dank für Ihr Verständnis!",
+       "fr": "Merci beaucoup pour votre compréhension !",
+       "en": "Thank you very much for your understanding!",
+       "ar": "يعيشك برشا على تفهّمك!"
+      },
+      {
+       "de": "Ich freue mich auf Ihre Antwort.",
+       "fr": "Dans l’attente de votre réponse.",
+       "en": "I look forward to your reply.",
+       "ar": "نستنّى في جوابك."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Könnten Sie …?",
+       "pos": "PHRASE",
+       "fr": "Pourriez-vous… ?",
+       "en": "Could you…?",
+       "ar": "تنجّم…؟"
+      },
+      {
+       "de": "Wäre es möglich, …",
+       "pos": "PHRASE",
+       "fr": "Serait-il possible…",
+       "en": "Would it be possible…",
+       "ar": "ممكن…"
+      },
+      {
+       "de": "sich melden",
+       "pos": "VERB",
+       "fr": "donner de ses nouvelles",
+       "en": "to get in touch",
+       "ar": "يتّصل، يبعث خبر"
+      },
+      {
+       "de": "absagen",
+       "pos": "VERB",
+       "fr": "annuler",
+       "en": "to cancel",
+       "ar": "يلغي"
+      },
+      {
+       "de": "verschieben",
+       "pos": "VERB",
+       "fr": "reporter",
+       "en": "to postpone",
+       "ar": "يأخّر (موعد)"
+      },
+      {
+       "de": "vorschlagen",
+       "pos": "VERB",
+       "fr": "proposer",
+       "en": "to suggest",
+       "ar": "يقترح"
+      },
+      {
+       "de": "annehmen",
+       "pos": "VERB",
+       "fr": "accepter, réceptionner",
+       "en": "to accept, take in",
+       "ar": "يقبل، يشدّ"
+      },
+      {
+       "de": "Paket",
+       "art": "das",
+       "pl": "Pakete",
+       "pos": "NOUN",
+       "fr": "colis",
+       "en": "parcel",
+       "ar": "كوليّة"
+      },
+      {
+       "de": "Verständnis",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "compréhension",
+       "en": "understanding",
+       "ar": "تفهّم"
+      },
+      {
+       "de": "Herzliche Grüße",
+       "pos": "PHRASE",
+       "fr": "Bien cordialement",
+       "en": "Warm regards",
+       "ar": "سلامات حارّة"
+      },
+      {
+       "de": "sich freuen auf",
+       "pos": "VERB",
+       "fr": "se réjouir de (futur)",
+       "en": "to look forward to",
+       "ar": "يستنّى بفرحة"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : E-Mail an deine Deutschlehrerin Frau Krause (semi-formell): ___",
+        "en": "Choose: E-Mail an deine Deutschlehrerin Frau Krause (semi-formell): ___",
+        "ar": "اختار: E-Mail an deine Deutschlehrerin Frau Krause (semi-formell): ___"
+       },
+       "why": {
+        "fr": "Semi-formel : Liebe Frau Krause,",
+        "en": "Semi-formal: Liebe Frau Krause,",
+        "ar": "نص رسمي: Liebe Frau Krause,"
+       },
+       "tag": "register",
+       "opts": [
+        "Hey Krause,",
+        "Liebe Frau Krause,",
+        "Sehr geehrte Damen und Herren,"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis la demande polie.",
+        "en": "Choose the polite request.",
+        "ar": "اختار الطلب المؤدّب."
+       },
+       "why": {
+        "fr": "Könnten Sie… = pourriez-vous.",
+        "en": "Könnten Sie… = could you.",
+        "ar": "Könnten Sie… = تنجّم…"
+       },
+       "tag": "register_formal",
+       "opts": [
+        "Nehmen Sie mein Paket!",
+        "Könnten Sie bitte mein Paket annehmen?",
+        "Sie nehmen mein Paket an."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Ich kann am Montag nicht kommen, ___ ich krank bin.",
+        "en": "Complete: Ich kann am Montag nicht kommen, ___ ich krank bin.",
+        "ar": "كمّل: Ich kann am Montag nicht kommen, ___ ich krank bin."
+       },
+       "why": {
+        "fr": "Raison → weil.",
+        "en": "Reason → weil.",
+        "ar": "السبب ← weil."
+       },
+       "tag": "verb_position_subordinate",
+       "ans": [
+        [
+         "weil"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich freue mich ___ Ihre Antwort.",
+        "en": "Complete: Ich freue mich ___ Ihre Antwort.",
+        "ar": "كمّل: Ich freue mich ___ Ihre Antwort."
+       },
+       "why": {
+        "fr": "sich freuen auf (futur).",
+        "en": "sich freuen auf (future).",
+        "ar": "sich freuen auf (المستقبل)."
+       },
+       "tag": "preposition_choice",
+       "ans": [
+        [
+         "auf"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Que signifie : Können wir den Termin verschieben?",
+        "en": "What does this mean: Können wir den Termin verschieben?",
+        "ar": "شنوّة معناها: Können wir den Termin verschieben?"
+       },
+       "why": {
+        "fr": "verschieben = reporter.",
+        "en": "verschieben = postpone.",
+        "ar": "verschieben = يأخّر."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        {
+         "fr": "Pouvons-nous reporter le rendez-vous ?",
+         "en": "Can we postpone the appointment?",
+         "ar": "نجّمو نأخّرو الموعد؟"
+        },
+        {
+         "fr": "Pouvons-nous annuler le cours ?",
+         "en": "Can we cancel the course?",
+         "ar": "نجّمو نلغيو الكور؟"
+        },
+        {
+         "fr": "Pouvons-nous confirmer ?",
+         "en": "Can we confirm?",
+         "ar": "نجّمو نأكّدو؟"
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "order",
+       "skill": "WRITING",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Hätten (verbe) en tête : question polie.",
+        "en": "Hätten (verb) first: polite question.",
+        "ar": "Hätten (الفعل) في الأوّل: سؤال مؤدّب."
+       },
+       "tag": "word_order_question",
+       "words": [
+        "Hätten",
+        "Sie",
+        "vielleicht",
+        "am",
+        "Donnerstag",
+        "Zeit"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis la fin d’un e-mail semi-formel.",
+         "en": "Choose the ending of a semi-formal e-mail.",
+         "ar": "اختار الختام متاع إيمايل نص رسمي."
+        },
+        "why": {
+         "fr": "Viele Grüße / Herzliche Grüße.",
+         "en": "Viele Grüße / Herzliche Grüße.",
+         "ar": "Viele Grüße / Herzliche Grüße."
+        },
+        "tag": "register",
+        "opts": [
+         "Viele Grüße",
+         "Hdl",
+         "Tschau Kakao"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Vielen Dank für Ihr ___! (compréhension / understanding / تفهّم)",
+         "en": "Complete: Vielen Dank für Ihr ___! (compréhension / understanding / تفهّم)",
+         "ar": "كمّل: Vielen Dank für Ihr ___! (compréhension / understanding / تفهّم)"
+        },
+        "why": {
+         "fr": "das Verständnis.",
+         "en": "das Verständnis.",
+         "ar": "das Verständnis."
+        },
+        "tag": "spelling",
+        "ans": [
+         [
+          "Verständnis"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Trouve la phrase correcte : ",
+         "en": "Find the correct sentence: ",
+         "ar": "لقى الجملة الصحيحة: "
+        },
+        "why": {
+         "fr": "Après dass : verbe à la fin.",
+         "en": "After dass: verb at the end.",
+         "ar": "بعد dass: الفعل في الآخر."
+        },
+        "tag": "verb_position_subordinate",
+        "opts": [
+         "Leider muss ich sagen, dass ich kann nicht kommen.",
+         "Leider muss ich sagen, dass ich nicht kommen kann.",
+         "Leider muss ich sagen, dass kann ich nicht kommen."
+        ],
+        "ok": 1
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Tu pars 2 semaines en Tunisie. Écris à ta voisine Frau Lange (40–50 mots) : 1) dis pourquoi tu écris, 2) demande-lui d’arroser tes plantes / prendre ton courrier, 3) propose de lui donner la clé.",
+         "en": "You’re going to Tunisia for 2 weeks. Write to your neighbour Frau Lange (40–50 words): 1) say why you’re writing, 2) ask her to water your plants / take in your post, 3) offer to give her the key.",
+         "ar": "باش تمشي جمعتين لتونس. اكتب لجارتك Frau Lange (40–50 كلمة): 1) قلها علاش تكتب، 2) اطلب منها تسقي النبتات / تشدّ البريد، 3) اقترح تعطيها المفتاح."
+        },
+        "why": {
+         "fr": "Liebe Frau Lange, … Könnten Sie…? … Viele Grüße. Utilise weil ou dass.",
+         "en": "Liebe Frau Lange, … Könnten Sie…? … Viele Grüße. Use weil or dass.",
+         "ar": "Liebe Frau Lange, … Könnten Sie…? … Viele Grüße. استعمل weil ولا dass."
+        },
+        "rubric": "Semi-formal e-mail, 40-50 words, Sie-form. Must include: greeting (Liebe Frau Lange,), reason (trip to Tunisia, 2 weeks), polite request with Könnten Sie / Wäre es möglich (plants, mail), offer of the key with a time, thanks and closing (Viele Grüße + name). Reward a subordinate clause (weil/dass) with correct verb-final order. A2 level.",
+        "sample": "Liebe Frau Lange, ich fliege morgen für zwei Wochen nach Tunesien, weil meine Schwester heiratet. Könnten Sie bitte meine Blumen gießen und meine Post nehmen? Ich kann Ihnen heute Abend den Schlüssel bringen. Passt Ihnen 19 Uhr? Vielen Dank! Viele Grüße, Nour"
+       }
+      ]
+     }
+    },
+    {
+     "slug": "regles-et-voisinage",
+     "title": {
+      "fr": "Vivre en Allemagne : règles, voisins et tri des déchets",
+      "en": "Living in Germany: rules, neighbours and recycling",
+      "ar": "تعيش في ألمانيا: القوانين، الجيران وفرز الزبلة"
+     },
+     "summary": {
+      "fr": "Comprendre la Hausordnung, les heures de calme et le tri des déchets ; parler des règles avec man darf / man muss.",
+      "en": "Understand the house rules, quiet hours and recycling; talk about rules with man darf / man muss.",
+      "ar": "تفهم Hausordnung، أوقات الهدوء وفرز الزبلة؛ وتحكي على القوانين بـ man darf / man muss."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## La Hausordnung (règlement de l’immeuble)\n\nChaque immeuble a son règlement. Les points classiques :\n\n- **Ruhezeiten** (heures de calme) : en général **22h–6h** et souvent **13h–15h**, et **le dimanche toute la journée** (*Sonntagsruhe*). Pas de perceuse, pas de musique forte.\n- **Treppenhaus** (cage d’escalier) : on ne laisse rien devant la porte ; parfois chacun nettoie à tour de rôle (*Kehrwoche* dans le sud).\n- **Rauchen** sur le balcon : souvent toléré, mais demande.\n\n## La Mülltrennung (le tri)\n\n| Poubelle | Quoi |\n|---|---|\n| **Gelbe Tonne / Gelber Sack** (jaune) | plastique, métal, emballages |\n| **Blaue Tonne** (bleue) | papier, carton |\n| **Biotonne** (marron/verte) | déchets alimentaires, épluchures |\n| **Restmüll** (grise/noire) | tout le reste |\n| **Glascontainer** | verre (blanc, vert, brun) — pas le dimanche ! |\n\n**Pfand** : les bouteilles avec consigne (0,25 €) se rapportent au supermarché, à la machine *Pfandautomat*.\n\n## Parler des règles\n\n| | |\n|---|---|\n| man **muss** | on doit |\n| man **darf** | on a le droit |\n| man **darf nicht** | il est interdit |\n| man **muss nicht** | on n’est pas obligé (≠ interdit !) |\n| man **soll** | on est censé |\n\n*Nach 22 Uhr **darf man** keine laute Musik **machen**.* · *Man **muss nicht** jeden Tag putzen.*\n\n## Avec les voisins\n\n*Entschuldigung, könnten Sie die Musik bitte etwas leiser machen?* · *Ich mache am Samstag eine kleine Feier – ich hoffe, das stört nicht.* Astuce culturelle : laisser un petit mot (*Zettel*) dans l’entrée avant une fête est très apprécié.",
+      "en": "## The Hausordnung (house rules)\n\nEvery building has its rules. The classics:\n\n- **Ruhezeiten** (quiet hours): usually **10 pm–6 am**, often **1–3 pm**, and **all day Sunday** (*Sonntagsruhe*). No drilling, no loud music.\n- **Treppenhaus** (stairwell): don’t leave things outside your door; sometimes tenants take turns cleaning (*Kehrwoche* in the south).\n- **Smoking** on the balcony: often tolerated, but ask.\n\n## Mülltrennung (recycling)\n\n| Bin | What |\n|---|---|\n| **Gelbe Tonne / Gelber Sack** (yellow) | plastic, metal, packaging |\n| **Blaue Tonne** (blue) | paper, cardboard |\n| **Biotonne** (brown/green) | food waste, peelings |\n| **Restmüll** (grey/black) | everything else |\n| **Glascontainer** | glass (clear, green, brown) — not on Sundays! |\n\n**Pfand**: bottles with a deposit (€0.25) go back to the supermarket, into the *Pfandautomat*.\n\n## Talking about rules\n\n| | |\n|---|---|\n| man **muss** | you must |\n| man **darf** | you may |\n| man **darf nicht** | it’s forbidden |\n| man **muss nicht** | you don’t have to (≠ forbidden!) |\n| man **soll** | you’re supposed to |\n\n*Nach 22 Uhr **darf man** keine laute Musik **machen**.* · *Man **muss nicht** jeden Tag putzen.*\n\n## With the neighbours\n\n*Entschuldigung, könnten Sie die Musik bitte etwas leiser machen?* · *Ich mache am Samstag eine kleine Feier – ich hoffe, das stört nicht.* Cultural tip: leaving a short note (*Zettel*) in the hallway before a party is much appreciated.",
+      "ar": "## الـ Hausordnung (قانون العمارة)\n\nكل عمارة عندها قانونها. النقاط المعروفة:\n\n- **Ruhezeiten** (أوقات الهدوء): عادةً **من 22 لـ 6 الصباح**، وساعات **من 13 لـ 15**، و**نهار الأحد الكل** (*Sonntagsruhe*). لا بيرسوز، لا موسيقى عالية.\n- **Treppenhaus** (الدروج): ما تخلّي حتى شي قدّام الباب؛ ساعات كل واحد ينظّف بالدور (*Kehrwoche* في الجنوب).\n- **التدخين** في البالكون: ساعات مسموح، أما اسأل.\n\n## الـ Mülltrennung (فرز الزبلة)\n\n| الپوبيلة | شنوّة |\n|---|---|\n| **Gelbe Tonne / Gelber Sack** (صفراء) | پلاستيك، معدن، أمبالاج |\n| **Blaue Tonne** (زرقاء) | ورق، كرتون |\n| **Biotonne** (قهوية/خضراء) | بقايا الماكلة، القشور |\n| **Restmüll** (رمادية/كحلة) | كل شي آخر |\n| **Glascontainer** | البلّار (أبيض، أخضر، قهوي) — موش نهار الأحد! |\n\n**Pfand**: القرعات اللي عليهم «كونسينيا» (0,25 €) ترجّعهم للسوبرمارشي، في *Pfandautomat*.\n\n## تحكي على القوانين\n\n| | |\n|---|---|\n| man **muss** | لازم |\n| man **darf** | مسموح |\n| man **darf nicht** | ممنوع |\n| man **muss nicht** | موش لازم (≠ ممنوع!) |\n| man **soll** | المفروض |\n\n*Nach 22 Uhr **darf man** keine laute Musik **machen**.* · *Man **muss nicht** jeden Tag putzen.*\n\n## مع الجيران\n\n*Entschuldigung, könnten Sie die Musik bitte etwas leiser machen?* · *Ich mache am Samstag eine kleine Feier – ich hoffe, das stört nicht.* نصيحة: تخلّي ورقة صغيرة (*Zettel*) في المدخل قبل حفلة، الألمان يحبّوها برشا."
+     },
+     "obj": [
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre un règlement d’immeuble",
+        "en": "Understand house rules",
+        "ar": "تفهم قانون عمارة"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Exprimer obligation et interdiction (muss, darf nicht, muss nicht)",
+        "en": "Express obligation and prohibition (muss, darf nicht, muss nicht)",
+        "ar": "تعبّر على الإلزام والمنع (muss، darf nicht، muss nicht)"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Trier les déchets et parler avec ses voisins",
+        "en": "Sort waste and talk to neighbours",
+        "ar": "تفرز الزبلة وتحكي مع جيرانك"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Von 22 bis 6 Uhr ist Nachtruhe.",
+       "fr": "De 22h à 6h, c’est le calme de la nuit.",
+       "en": "From 10 pm to 6 am it’s quiet time.",
+       "ar": "من 22 لـ 6 الصباح وقت هدوء الليل."
+      },
+      {
+       "de": "Am Sonntag darf man keine Glasflaschen wegwerfen.",
+       "fr": "Le dimanche, on n’a pas le droit de jeter des bouteilles en verre.",
+       "en": "On Sundays you mustn’t throw away glass bottles.",
+       "ar": "نهار الأحد ممنوع ترمي قرعات بلّار."
+      },
+      {
+       "de": "Joghurtbecher kommen in die Gelbe Tonne.",
+       "fr": "Les pots de yaourt vont dans la poubelle jaune.",
+       "en": "Yoghurt pots go in the yellow bin.",
+       "ar": "پوتات الياغورت يمشيو للپوبيلة الصفراء."
+      },
+      {
+       "de": "Man muss nicht jeden Tag den Müll rausbringen.",
+       "fr": "On n’est pas obligé de sortir les poubelles tous les jours.",
+       "en": "You don’t have to take the rubbish out every day.",
+       "ar": "موش لازم تخرّج الزبلة كل يوم."
+      },
+      {
+       "de": "Könnten Sie die Musik bitte etwas leiser machen?",
+       "fr": "Pourriez-vous baisser un peu la musique ?",
+       "en": "Could you turn the music down a bit, please?",
+       "ar": "تنجّم تهبّط الموسيقى شوية من فضلك؟"
+      },
+      {
+       "de": "Die Pfandflaschen bringe ich zum Supermarkt zurück.",
+       "fr": "Je rapporte les bouteilles consignées au supermarché.",
+       "en": "I take the deposit bottles back to the supermarket.",
+       "ar": "نرجّع القرعات متاع الـ Pfand للسوبرمارشي."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Hausordnung",
+       "art": "die",
+       "pl": "Hausordnungen",
+       "pos": "NOUN",
+       "fr": "règlement intérieur",
+       "en": "house rules",
+       "ar": "قانون العمارة"
+      },
+      {
+       "de": "Ruhezeit",
+       "art": "die",
+       "pl": "Ruhezeiten",
+       "pos": "NOUN",
+       "fr": "heures de calme",
+       "en": "quiet hours",
+       "ar": "وقت الهدوء"
+      },
+      {
+       "de": "Nachbar / die Nachbarin",
+       "art": "der",
+       "pl": "Nachbarn",
+       "pos": "NOUN",
+       "fr": "voisin / voisine",
+       "en": "neighbour",
+       "ar": "جار / جارة"
+      },
+      {
+       "de": "Müll",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "déchets, poubelle",
+       "en": "rubbish",
+       "ar": "الزبلة"
+      },
+      {
+       "de": "Tonne",
+       "art": "die",
+       "pl": "Tonnen",
+       "pos": "NOUN",
+       "fr": "poubelle (conteneur)",
+       "en": "bin",
+       "ar": "پوبيلة كبيرة"
+      },
+      {
+       "de": "Pfand",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "consigne",
+       "en": "deposit",
+       "ar": "الضمان على القرعة"
+      },
+      {
+       "de": "Treppenhaus",
+       "art": "das",
+       "pl": "Treppenhäuser",
+       "pos": "NOUN",
+       "fr": "cage d’escalier",
+       "en": "stairwell",
+       "ar": "الدروج"
+      },
+      {
+       "de": "wegwerfen",
+       "pos": "VERB",
+       "fr": "jeter",
+       "en": "to throw away",
+       "ar": "يرمي"
+      },
+      {
+       "de": "rausbringen",
+       "pos": "VERB",
+       "fr": "sortir (les poubelles)",
+       "en": "to take out",
+       "ar": "يخرّج"
+      },
+      {
+       "de": "stören",
+       "pos": "VERB",
+       "fr": "déranger",
+       "en": "to disturb",
+       "ar": "يقلق"
+      },
+      {
+       "de": "laut / leise",
+       "pos": "ADJECTIVE",
+       "fr": "bruyant / silencieux",
+       "en": "loud / quiet",
+       "ar": "عالي / بالشوية"
+      },
+      {
+       "de": "verboten",
+       "pos": "ADJECTIVE",
+       "fr": "interdit",
+       "en": "forbidden",
+       "ar": "ممنوع"
+      },
+      {
+       "de": "erlaubt",
+       "pos": "ADJECTIVE",
+       "fr": "autorisé",
+       "en": "allowed",
+       "ar": "مسموح"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 3,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Quel déchet dans quelle poubelle ?",
+        "en": "Which waste in which bin?",
+        "ar": "أنا زبلة في أنا پوبيلة؟"
+       },
+       "pairs": [
+        [
+         {
+          "fr": "journal",
+          "en": "newspaper",
+          "ar": "جورنال"
+         },
+         "Blaue Tonne"
+        ],
+        [
+         {
+          "fr": "bouteille en plastique (sans Pfand)",
+          "en": "plastic bottle (no deposit)",
+          "ar": "قرعة پلاستيك (بلا Pfand)"
+         },
+         "Gelbe Tonne"
+        ],
+        [
+         {
+          "fr": "épluchures de pommes de terre",
+          "en": "potato peelings",
+          "ar": "قشور البطاطا"
+         },
+         "Biotonne"
+        ],
+        [
+         {
+          "fr": "bouteille de vin",
+          "en": "wine bottle",
+          "ar": "قرعة شراب"
+         },
+         "Glascontainer"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Nach 22 Uhr ___ man keine laute Musik hören.",
+        "en": "Choose: Nach 22 Uhr ___ man keine laute Musik hören.",
+        "ar": "اختار: Nach 22 Uhr ___ man keine laute Musik hören."
+       },
+       "why": {
+        "fr": "Interdiction → darf (+ keine/nicht).",
+        "en": "Prohibition → darf (+ keine/nicht).",
+        "ar": "منع ← darf (+ keine/nicht)."
+       },
+       "tag": "modal_meaning",
+       "opts": [
+        "muss",
+        "darf",
+        "will"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Que signifie : Man muss nicht jeden Tag putzen.",
+        "en": "What does this mean: Man muss nicht jeden Tag putzen.",
+        "ar": "شنوّة معناها: Man muss nicht jeden Tag putzen."
+       },
+       "why": {
+        "fr": "muss nicht = pas obligé (≠ interdit).",
+        "en": "muss nicht = don’t have to (≠ forbidden).",
+        "ar": "muss nicht = موش لازم (≠ ممنوع)."
+       },
+       "tag": "modal_meaning",
+       "opts": [
+        {
+         "fr": "Il est interdit de nettoyer tous les jours.",
+         "en": "Cleaning every day is forbidden.",
+         "ar": "ممنوع تنظّف كل يوم."
+        },
+        {
+         "fr": "On n’est pas obligé de nettoyer tous les jours.",
+         "en": "You don’t have to clean every day.",
+         "ar": "موش لازم تنظّف كل يوم."
+        },
+        {
+         "fr": "On doit nettoyer tous les jours.",
+         "en": "You must clean every day.",
+         "ar": "لازم تنظّف كل يوم."
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 1,
+       "q": {
+        "fr": "Vrai ou faux ? En Allemagne, le dimanche est un jour de calme : pas de travaux bruyants.",
+        "en": "True or false? In Germany Sunday is a quiet day: no noisy work.",
+        "ar": "صحيح ولا غالط؟ في ألمانيا نهار الأحد نهار هدوء: لا خدمة فيها حس."
+       },
+       "why": {
+        "fr": "Vrai : Sonntagsruhe.",
+        "en": "True: Sonntagsruhe.",
+        "ar": "صحيح: Sonntagsruhe."
+       },
+       "ok": true
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Die Flaschen mit ___ bringe ich zum Supermarkt zurück. (consigne / deposit / ضمان)",
+        "en": "Complete: Die Flaschen mit ___ bringe ich zum Supermarkt zurück. (consigne / deposit / ضمان)",
+        "ar": "كمّل: Die Flaschen mit ___ bringe ich zum Supermarkt zurück. (consigne / deposit / ضمان)"
+       },
+       "why": {
+        "fr": "das Pfand.",
+        "en": "das Pfand.",
+        "ar": "das Pfand."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "Pfand"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Ton voisin fait trop de bruit à 23h. Tu dis :",
+        "en": "Your neighbour is too loud at 11 pm. You say:",
+        "ar": "جارك عامل حس برشا على 23. تقول:"
+       },
+       "why": {
+        "fr": "Demande polie avec könnten.",
+        "en": "Polite request with könnten.",
+        "ar": "طلب مؤدّب بـ könnten."
+       },
+       "tag": "register",
+       "opts": [
+        "Ruhe jetzt!",
+        "Entschuldigung, könnten Sie bitte etwas leiser sein?",
+        "Sie sind laut."
+       ],
+       "ok": 1
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Choisis : Im Treppenhaus ___ man keine Schuhe stehen lassen.",
+         "en": "Choose: Im Treppenhaus ___ man keine Schuhe stehen lassen.",
+         "ar": "اختار: Im Treppenhaus ___ man keine Schuhe stehen lassen."
+        },
+        "why": {
+         "fr": "Interdiction → darf … keine.",
+         "en": "Prohibition → darf … keine.",
+         "ar": "منع ← darf … keine."
+        },
+        "tag": "modal_meaning",
+        "opts": [
+         "darf",
+         "muss",
+         "möchte"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 3,
+        "q": {
+         "fr": "Choisis : Altes Papier kommt in die ___.",
+         "en": "Choose: Altes Papier kommt in die ___.",
+         "ar": "اختار: Altes Papier kommt in die ___."
+        },
+        "why": {
+         "fr": "Papier → Blaue Tonne.",
+         "en": "Paper → blue bin.",
+         "ar": "الورق ← Blaue Tonne."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "Gelbe Tonne",
+         "Blaue Tonne",
+         "Biotonne"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich hoffe, die Party ___ Sie nicht. (stören)",
+         "en": "Complete: Ich hoffe, die Party ___ Sie nicht. (stören)",
+         "ar": "كمّل: Ich hoffe, die Party ___ Sie nicht. (stören)"
+        },
+        "why": {
+         "fr": "die Party stört (3e pers.).",
+         "en": "die Party stört (3rd pers.).",
+         "ar": "die Party stört (الشخص الثالث)."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "stört"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : On n’a pas le droit de fumer ici.",
+         "en": "Translate: You’re not allowed to smoke here.",
+         "ar": "ترجم: ممنوع التدخين هوني."
+        },
+        "why": {
+         "fr": "Hier darf man nicht rauchen.",
+         "en": "Hier darf man nicht rauchen.",
+         "ar": "Hier darf man nicht rauchen."
+        },
+        "tag": "modal_meaning",
+        "ans": [
+         "Hier darf man nicht rauchen.",
+         "Man darf hier nicht rauchen.",
+         "Hier ist Rauchen verboten.",
+         "Rauchen ist hier verboten."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "banque-poste-contrats",
+     "title": {
+      "fr": "Banque, poste et contrats (téléphone, internet)",
+      "en": "Bank, post office and contracts (phone, internet)",
+      "ar": "البنكة، البوسطة والعقود (تليفون، إنترنت)"
+     },
+     "summary": {
+      "fr": "Ouvrir un compte, envoyer ou retirer un colis, comprendre un contrat et résilier.",
+      "en": "Open an account, send or collect a parcel, understand a contract and cancel it.",
+      "ar": "تحلّ كونط، تبعث ولا تشدّ كوليّة، تفهم عقد وتفسخو."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## À la banque\n\nPour presque tout en Allemagne (loyer, salaire, téléphone), il faut un **Girokonto** (compte courant) avec un **IBAN**.\n\n- *Ich möchte **ein Konto eröffnen**.* — Je voudrais ouvrir un compte.\n- Documents : **Reisepass**, **Meldebescheinigung** (attestation de domicile), parfois **Aufenthaltstitel** (titre de séjour).\n- **Geld abheben** (retirer) au **Geldautomat** · **Geld überweisen** (virer) · **die Überweisung** (le virement) · **die EC-Karte / Girocard**.\n- Pour les étudiants : **das Sperrkonto** (compte bloqué exigé pour le visa).\n\n## À la poste\n\n*Ich möchte **dieses Paket nach Tunesien schicken**.* · *Wie viel kostet ein Brief nach Tunesien?* · ***Eine Briefmarke**, bitte.*\nColis non livré ? Tu trouves un avis (**Benachrichtigungskarte**) : *Ich möchte mein Paket **abholen**.* (+ pièce d’identité). Souvent à la **Packstation** ou chez un voisin.\n\n## Les contrats (der Vertrag)\n\n| Mot | Sens |\n|---|---|\n| **der Handyvertrag** | forfait mobile avec contrat |\n| **die Prepaid-Karte** | carte prépayée (sans contrat) |\n| **die Laufzeit** (24 Monate) | durée minimale |\n| **monatlich** | par mois |\n| **kündigen / die Kündigung** | résilier / la résiliation |\n| **die Kündigungsfrist** | délai de préavis |\n\n## Attention, piège classique !\n\nBeaucoup de contrats allemands **se prolongent automatiquement** (*verlängert sich automatisch*). Il faut **résilier par écrit**, à temps : *Hiermit **kündige** ich meinen Vertrag **fristgerecht zum** 31. März.* (Par la présente, je résilie mon contrat dans les délais au 31 mars.)\n\nConseil : commence par une **carte prépayée** en arrivant ; ne signe rien que tu ne comprends pas (*Kann ich den Vertrag mitnehmen und zu Hause lesen?*).",
+      "en": "## At the bank\n\nFor almost everything in Germany (rent, salary, phone) you need a **Girokonto** (current account) with an **IBAN**.\n\n- *Ich möchte **ein Konto eröffnen**.* — I’d like to open an account.\n- Documents: **Reisepass**, **Meldebescheinigung** (proof of registered address), sometimes **Aufenthaltstitel** (residence permit).\n- **Geld abheben** (withdraw) at the **Geldautomat** · **Geld überweisen** (transfer) · **die Überweisung** (transfer) · **die EC-Karte / Girocard**.\n- For students: **das Sperrkonto** (blocked account required for the visa).\n\n## At the post office\n\n*Ich möchte **dieses Paket nach Tunesien schicken**.* · *Wie viel kostet ein Brief nach Tunesien?* · ***Eine Briefmarke**, bitte.*\nParcel not delivered? You get a card (**Benachrichtigungskarte**): *Ich möchte mein Paket **abholen**.* (+ ID). Often at a **Packstation** or with a neighbour.\n\n## Contracts (der Vertrag)\n\n| Word | Meaning |\n|---|---|\n| **der Handyvertrag** | mobile contract |\n| **die Prepaid-Karte** | prepaid SIM (no contract) |\n| **die Laufzeit** (24 Monate) | minimum term |\n| **monatlich** | monthly |\n| **kündigen / die Kündigung** | to cancel / cancellation |\n| **die Kündigungsfrist** | notice period |\n\n## Classic trap!\n\nMany German contracts **renew automatically** (*verlängert sich automatisch*). You must **cancel in writing**, on time: *Hiermit **kündige** ich meinen Vertrag **fristgerecht zum** 31. März.* (I hereby cancel my contract with due notice as of 31 March.)\n\nTip: start with a **prepaid card** when you arrive; never sign what you don’t understand (*Kann ich den Vertrag mitnehmen und zu Hause lesen?*).",
+      "ar": "## في البنكة\n\nباش تعمل كل شي تقريب في ألمانيا (الكراء، الشهرية، التليفون) لازمك **Girokonto** (كونط جاري) بـ **IBAN**.\n\n- *Ich möchte **ein Konto eröffnen**.* — نحب نحلّ كونط.\n- الأوراق: **Reisepass** (باسبور)، **Meldebescheinigung** (شهادة سكنى)، وساعات **Aufenthaltstitel** (بطاقة إقامة).\n- **Geld abheben** (تسحب فلوس) من **Geldautomat** · **Geld überweisen** (تبعث بالفيرمو) · **die Überweisung** (الفيرمو) · **die EC-Karte / Girocard**.\n- للطلبة: **das Sperrkonto** (الكونط المجمّد اللي يطلبوه للفيزا).\n\n## في البوسطة\n\n*Ich möchte **dieses Paket nach Tunesien schicken**.* · *Wie viel kostet ein Brief nach Tunesien?* · ***Eine Briefmarke**, bitte.*\nالكوليّة ما وصلتش؟ تلقى ورقة (**Benachrichtigungskarte**): *Ich möchte mein Paket **abholen**.* (+ الكارطة). ياسر مرّات في **Packstation** ولا عند جار.\n\n## العقود (der Vertrag)\n\n| الكلمة | المعنى |\n|---|---|\n| **der Handyvertrag** | عقد تليفون |\n| **die Prepaid-Karte** | پوس بالشحن (بلا عقد) |\n| **die Laufzeit** (24 Monate) | المدّة الدنيا |\n| **monatlich** | كل شهر |\n| **kündigen / die Kündigung** | يفسخ / الفسخ |\n| **die Kündigungsfrist** | مهلة الفسخ |\n\n## ردّ بالك، فخّ معروف!\n\nبرشا عقود ألمانية **تتجدّد وحدها** (*verlängert sich automatisch*). لازم **تفسخ بالكتابة** وفي الوقت: *Hiermit **kündige** ich meinen Vertrag **fristgerecht zum** 31. März.*\n\nنصيحة: ابدا بـ **پوس بالشحن** كي توصل؛ وما تصحّح على حتى شي ما فهمتوش (*Kann ich den Vertrag mitnehmen und zu Hause lesen?*)."
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Ouvrir un compte et faire des opérations bancaires",
+        "en": "Open an account and do banking",
+        "ar": "تحلّ كونط وتعمل عمليات بنكية"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Envoyer et retirer un colis à la poste",
+        "en": "Send and collect a parcel at the post office",
+        "ar": "تبعث وتشدّ كوليّة من البوسطة"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre et résilier un contrat",
+        "en": "Understand and cancel a contract",
+        "ar": "تفهم عقد وتفسخو"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Guten Tag, ich möchte ein Girokonto eröffnen.",
+       "fr": "Bonjour, je voudrais ouvrir un compte courant.",
+       "en": "Hello, I’d like to open a current account.",
+       "ar": "صباح الخير، نحب نحلّ كونط جاري."
+      },
+      {
+       "de": "Welche Unterlagen brauche ich?",
+       "fr": "De quels documents ai-je besoin ?",
+       "en": "Which documents do I need?",
+       "ar": "شنوّة الأوراق اللي لازمني؟"
+      },
+      {
+       "de": "Ich möchte 200 Euro nach Tunesien überweisen.",
+       "fr": "Je voudrais virer 200 euros en Tunisie.",
+       "en": "I’d like to transfer 200 euros to Tunisia.",
+       "ar": "نحب نبعث 200 أورو لتونس."
+      },
+      {
+       "de": "Ich habe eine Karte im Briefkasten. Ich möchte mein Paket abholen.",
+       "fr": "J’ai un avis dans ma boîte aux lettres. Je voudrais retirer mon colis.",
+       "en": "There’s a card in my letterbox. I’d like to collect my parcel.",
+       "ar": "لقيت ورقة في صندوق البريد. نحب نشدّ الكوليّة متاعي."
+      },
+      {
+       "de": "Der Vertrag hat eine Laufzeit von 24 Monaten.",
+       "fr": "Le contrat a une durée de 24 mois.",
+       "en": "The contract has a term of 24 months.",
+       "ar": "العقد مدّتو 24 شهر."
+      },
+      {
+       "de": "Hiermit kündige ich meinen Vertrag fristgerecht.",
+       "fr": "Par la présente, je résilie mon contrat dans les délais.",
+       "en": "I hereby cancel my contract with due notice.",
+       "ar": "بهذا نفسخ العقد متاعي في الوقت."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Konto",
+       "art": "das",
+       "pl": "Konten",
+       "pos": "NOUN",
+       "fr": "compte (bancaire)",
+       "en": "account",
+       "ar": "كونط"
+      },
+      {
+       "de": "eröffnen",
+       "pos": "VERB",
+       "fr": "ouvrir (un compte)",
+       "en": "to open (an account)",
+       "ar": "يحلّ (كونط)"
+      },
+      {
+       "de": "abheben",
+       "pos": "VERB",
+       "fr": "retirer (argent)",
+       "en": "to withdraw",
+       "ar": "يسحب (فلوس)"
+      },
+      {
+       "de": "überweisen",
+       "pos": "VERB",
+       "fr": "virer",
+       "en": "to transfer",
+       "ar": "يبعث بالفيرمو"
+      },
+      {
+       "de": "Geldautomat",
+       "art": "der",
+       "pl": "Geldautomaten",
+       "pos": "NOUN",
+       "fr": "distributeur",
+       "en": "cash machine",
+       "ar": "الدّيستريبوتور"
+      },
+      {
+       "de": "Briefmarke",
+       "art": "die",
+       "pl": "Briefmarken",
+       "pos": "NOUN",
+       "fr": "timbre",
+       "en": "stamp",
+       "ar": "طابع"
+      },
+      {
+       "de": "abholen",
+       "pos": "VERB",
+       "fr": "aller chercher, retirer",
+       "en": "to collect, pick up",
+       "ar": "يمشي يشدّ"
+      },
+      {
+       "de": "Vertrag",
+       "art": "der",
+       "pl": "Verträge",
+       "pos": "NOUN",
+       "fr": "contrat",
+       "en": "contract",
+       "ar": "عقد"
+      },
+      {
+       "de": "kündigen",
+       "pos": "VERB",
+       "fr": "résilier",
+       "en": "to cancel (a contract)",
+       "ar": "يفسخ"
+      },
+      {
+       "de": "Laufzeit",
+       "art": "die",
+       "pl": "Laufzeiten",
+       "pos": "NOUN",
+       "fr": "durée (contrat)",
+       "en": "term (contract)",
+       "ar": "مدّة العقد"
+      },
+      {
+       "de": "monatlich",
+       "pos": "ADJECTIVE",
+       "fr": "mensuel",
+       "en": "monthly",
+       "ar": "كل شهر"
+      },
+      {
+       "de": "Unterlagen",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "documents",
+       "en": "documents",
+       "ar": "الأوراق"
+      },
+      {
+       "de": "Meldebescheinigung",
+       "art": "die",
+       "pl": "Meldebescheinigungen",
+       "pos": "NOUN",
+       "fr": "attestation de domicile",
+       "en": "proof of registration",
+       "ar": "شهادة سكنى"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "La banque.",
+        "en": "The bank.",
+        "ar": "البنكة."
+       },
+       "pairs": [
+        [
+         "Geld abheben",
+         {
+          "fr": "retirer de l’argent",
+          "en": "withdraw money",
+          "ar": "يسحب فلوس"
+         }
+        ],
+        [
+         "überweisen",
+         {
+          "fr": "virer",
+          "en": "transfer",
+          "ar": "يبعث بالفيرمو"
+         }
+        ],
+        [
+         "ein Konto eröffnen",
+         {
+          "fr": "ouvrir un compte",
+          "en": "open an account",
+          "ar": "يحلّ كونط"
+         }
+        ],
+        [
+         "der Geldautomat",
+         {
+          "fr": "distributeur",
+          "en": "cash machine",
+          "ar": "الدّيستريبوتور"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Du hast eine Karte im Briefkasten. Du sagst: Ich möchte mein Paket ___.",
+        "en": "Choose: Du hast eine Karte im Briefkasten. Du sagst: Ich möchte mein Paket ___.",
+        "ar": "اختار: Du hast eine Karte im Briefkasten. Du sagst: Ich möchte mein Paket ___."
+       },
+       "why": {
+        "fr": "abholen = aller chercher.",
+        "en": "abholen = collect.",
+        "ar": "abholen = تمشي تشدّ."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "abheben",
+        "abholen",
+        "absagen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Ich möchte meinen Handyvertrag ___. (résilier / cancel / نفسخ)",
+        "en": "Complete: Ich möchte meinen Handyvertrag ___. (résilier / cancel / نفسخ)",
+        "ar": "كمّل: Ich möchte meinen Handyvertrag ___. (résilier / cancel / نفسخ)"
+       },
+       "why": {
+        "fr": "kündigen = résilier.",
+        "en": "kündigen = cancel.",
+        "ar": "kündigen = يفسخ."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "kündigen"
+        ]
+       ]
+      },
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "Vrai ou faux ? « Der Vertrag verlängert sich automatisch » veut dire que le contrat s’arrête automatiquement.",
+        "en": "True or false? “Der Vertrag verlängert sich automatisch” means the contract ends automatically.",
+        "ar": "صحيح ولا غالط؟ «Der Vertrag verlängert sich automatisch» معناها العقد يوفى وحدو."
+       },
+       "why": {
+        "fr": "Faux : il se prolonge automatiquement.",
+        "en": "False: it renews automatically.",
+        "ar": "غالط: يتجدّد وحدو."
+       },
+       "ok": false
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "Que signifie : Laufzeit: 24 Monate",
+        "en": "What does this mean: Laufzeit: 24 Monate",
+        "ar": "شنوّة معناها: Laufzeit: 24 Monate"
+       },
+       "why": {
+        "fr": "Durée minimale du contrat.",
+        "en": "Minimum contract term.",
+        "ar": "المدّة الدنيا متاع العقد."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        {
+         "fr": "durée du contrat : 24 mois",
+         "en": "contract term: 24 months",
+         "ar": "مدّة العقد: 24 شهر"
+        },
+        {
+         "fr": "prix : 24 €",
+         "en": "price: €24",
+         "ar": "السوم: 24 €"
+        },
+        {
+         "fr": "livraison en 24 jours",
+         "en": "delivery in 24 days",
+         "ar": "التوصيل في 24 يوم"
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ich möchte dieses Paket ___ Tunesien schicken.",
+        "en": "Complete: Ich möchte dieses Paket ___ Tunesien schicken.",
+        "ar": "كمّل: Ich möchte dieses Paket ___ Tunesien schicken."
+       },
+       "why": {
+        "fr": "Pays sans article → nach.",
+        "en": "Country without article → nach.",
+        "ar": "بلاد بلا article ← nach."
+       },
+       "tag": "preposition_choice",
+       "ans": [
+        [
+         "nach"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : Welche ___ brauche ich für das Konto?",
+         "en": "Choose: Welche ___ brauche ich für das Konto?",
+         "ar": "اختار: Welche ___ brauche ich für das Konto?"
+        },
+        "why": {
+         "fr": "die Unterlagen = les documents.",
+         "en": "die Unterlagen = documents.",
+         "ar": "die Unterlagen = الأوراق."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "Unterlagen",
+         "Briefmarken",
+         "Verträge"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich möchte 100 Euro von meinem Konto ___. (retirer / withdraw / نسحب)",
+         "en": "Complete: Ich möchte 100 Euro von meinem Konto ___. (retirer / withdraw / نسحب)",
+         "ar": "كمّل: Ich möchte 100 Euro von meinem Konto ___. (retirer / withdraw / نسحب)"
+        },
+        "why": {
+         "fr": "Geld abheben.",
+         "en": "Geld abheben.",
+         "ar": "Geld abheben."
+        },
+        "tag": "separable_verb",
+        "ans": [
+         [
+          "abheben"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 3,
+        "q": {
+         "fr": "Choisis : Hiermit ___ ich meinen Vertrag zum 30. Juni.",
+         "en": "Choose: Hiermit ___ ich meinen Vertrag zum 30. Juni.",
+         "ar": "اختار: Hiermit ___ ich meinen Vertrag zum 30. Juni."
+        },
+        "why": {
+         "fr": "Lettre de résiliation : kündige.",
+         "en": "Cancellation letter: kündige.",
+         "ar": "جواب فسخ: kündige."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "kündige",
+         "eröffne",
+         "überweise"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "tr",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : Je voudrais ouvrir un compte.",
+         "en": "Translate: I’d like to open an account.",
+         "ar": "ترجم: نحب نحلّ كونط."
+        },
+        "why": {
+         "fr": "Ich möchte ein Konto eröffnen.",
+         "en": "Ich möchte ein Konto eröffnen.",
+         "ar": "Ich möchte ein Konto eröffnen."
+        },
+        "tag": "word_order",
+        "ans": [
+         "Ich möchte ein Konto eröffnen.",
+         "Ich würde gern ein Konto eröffnen.",
+         "Ich möchte ein Girokonto eröffnen.",
+         "Ich möchte ein Konto eröffnen"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

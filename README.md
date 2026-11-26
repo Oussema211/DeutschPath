@@ -234,10 +234,10 @@ motion is disabled for users who ask for reduced motion.
 
 The official course **"Allemand de A0 à B2"** is a versioned content pack in
 `backend/src/main/resources/content` (format: `content/README.md`), imported at every API start in
-all environments (`CONTENT_IMPORT_ENABLED`). Current pack: **A0 (11 lessons + exam) and A1 (19
-lessons + exam)**, every text in French, English and Tunisian Derja, 316 exercises, 204 vocabulary
-words, 33 embedded YouTube lessons (privacy-enhanced embeds, checked with YouTube oEmbed). A2, B1
-and B2 follow the same format.
+all environments (`CONTENT_IMPORT_ENABLED`). Current pack: **114 lessons + 5 level exams**
+(A0: 17, A1: 25, A2: 24, B1: 24, B2: 24 lessons), every text in French, English and Tunisian Derja,
+1,189 exercises, 946 vocabulary words, embedded YouTube lessons (privacy-enhanced embeds, checked
+with YouTube oEmbed). Each level exam lives in its own `level-<cefr>-9.json` file so it always stays last.
 
 - Ids are derived from the slug path, so editing a lesson updates it in place and never loses
   student progress. **Never rename a published slug.**

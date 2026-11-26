@@ -1,0 +1,1351 @@
+{
+ "cefr": "A1",
+ "modules": [
+  {
+   "slug": "agir-avec-la-langue",
+   "title": {
+    "fr": "Agir avec la langue",
+    "en": "Getting things done in German",
+    "ar": "تتصرّف بالألماني"
+   },
+   "description": {
+    "fr": "L’impératif, les pronoms personnels à l’accusatif et au datif, et la négation nicht / kein.",
+    "en": "The imperative, accusative and dative personal pronouns, and negation with nicht / kein.",
+    "ar": "الأمر، الضمائر في الأكوزاتيف والداتيف، والنفي بـ nicht / kein."
+   },
+   "lessons": [
+    {
+     "slug": "imperatif",
+     "title": {
+      "fr": "L’impératif : Komm! Kommen Sie bitte!",
+      "en": "The imperative: Komm! Kommen Sie bitte!",
+      "ar": "الأمر: Komm! Kommen Sie bitte!"
+     },
+     "summary": {
+      "fr": "Donner des consignes, des conseils et des ordres polis.",
+      "en": "Give instructions, advice and polite requests.",
+      "ar": "تعطي تعليمات، نصائح وأوامر بالذوق."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Trois formes selon la personne\n\n| À qui ? | Formation | Exemple |\n|---|---|---|\n| **du** (un ami) | radical du verbe, **sans du** et sans -st | *Komm! Trink Wasser! Mach das!* |\n| **ihr** (des amis) | forme ihr, **sans ihr** | *Kommt! Trinkt Wasser! Macht das!* |\n| **Sie** (poli) | forme Sie, **Sie après le verbe** | *Kommen Sie! Trinken Sie Wasser!* |\n\n## Les verbes à changement e → i/ie gardent le changement à du\n\n*du **nimmst** → **Nimm**! · du **liest** → **Lies**! · du **sprichst** → **Sprich** langsam! · du **isst** → **Iss**!*\nMais **a → ä** disparaît : *du fährst → **Fahr** langsam!* · *du schläfst → **Schlaf** gut!*\n\n## sein : forme irrégulière\n\n***Sei** ruhig! · **Seid** pünktlich! · **Seien Sie** bitte pünktlich!*\n\n## Verbes séparables : la particule à la fin\n\n*aufstehen → **Steh** bitte **auf**! · anrufen → **Ruf** mich **an**! · zumachen → **Machen Sie** die Tür **zu**!*\n\n## Rendre l’ordre plus doux\n\nAjoute **bitte** et **mal** : *Komm **bitte mal** her!* · *Warten Sie **bitte** einen Moment.* Sans *bitte*, un ordre allemand peut paraître sec, surtout avec *Sie*.\n\n## Où tu l’entendras\n\nConsignes de cours (*Hören Sie! Lesen Sie den Text! Ergänzen Sie!*), recettes, médecin (*Nehmen Sie die Tabletten dreimal täglich!*), panneaux.",
+      "en": "## Three forms depending on the person\n\n| To whom? | Formation | Example |\n|---|---|---|\n| **du** (a friend) | verb stem, **no du**, no -st | *Komm! Trink Wasser! Mach das!* |\n| **ihr** (friends) | ihr form, **no ihr** | *Kommt! Trinkt Wasser! Macht das!* |\n| **Sie** (polite) | Sie form, **Sie after the verb** | *Kommen Sie! Trinken Sie Wasser!* |\n\n## Verbs with e → i/ie keep the change in the du form\n\n*du **nimmst** → **Nimm**! · du **liest** → **Lies**! · du **sprichst** → **Sprich** langsam! · du **isst** → **Iss**!*\nBut **a → ä** disappears: *du fährst → **Fahr** langsam!* · *du schläfst → **Schlaf** gut!*\n\n## sein: irregular\n\n***Sei** ruhig! · **Seid** pünktlich! · **Seien Sie** bitte pünktlich!*\n\n## Separable verbs: particle at the end\n\n*aufstehen → **Steh** bitte **auf**! · anrufen → **Ruf** mich **an**! · zumachen → **Machen Sie** die Tür **zu**!*\n\n## Softening the order\n\nAdd **bitte** and **mal**: *Komm **bitte mal** her!* · *Warten Sie **bitte** einen Moment.* Without *bitte*, a German command can sound blunt, especially with *Sie*.\n\n## Where you’ll hear it\n\nClassroom instructions (*Hören Sie! Lesen Sie den Text! Ergänzen Sie!*), recipes, the doctor (*Nehmen Sie die Tabletten dreimal täglich!*), signs.",
+      "ar": "## ثلاثة أشكال حسب الشخص\n\n| لشكون؟ | كيفاش | مثال |\n|---|---|---|\n| **du** (صاحبك) | جذر الفعل، **بلا du** وبلا -st | *Komm! Trink Wasser! Mach das!* |\n| **ihr** (صحابك) | شكل ihr، **بلا ihr** | *Kommt! Trinkt Wasser! Macht das!* |\n| **Sie** (باحترام) | شكل Sie، و**Sie بعد الفعل** | *Kommen Sie! Trinken Sie Wasser!* |\n\n## الأفعال اللي تتبدّل e ← i/ie تبقى متبدّلة مع du\n\n*du **nimmst** ← **Nimm**! · du **liest** ← **Lies**! · du **sprichst** ← **Sprich** langsam! · du **isst** ← **Iss**!*\nأما **a ← ä** تطيح: *du fährst ← **Fahr** langsam!* · *du schläfst ← **Schlaf** gut!*\n\n## sein: شاذ\n\n***Sei** ruhig! · **Seid** pünktlich! · **Seien Sie** bitte pünktlich!*\n\n## الأفعال اللي تتفرّق: الجزء يمشي للآخر\n\n*aufstehen ← **Steh** bitte **auf**! · anrufen ← **Ruf** mich **an**! · zumachen ← **Machen Sie** die Tür **zu**!*\n\n## باش يولّي الأمر أرطب\n\nزيد **bitte** و**mal**: *Komm **bitte mal** her!* · *Warten Sie **bitte** einen Moment.* بلا *bitte*، الأمر بالألماني يجي ناشف، خاصة مع *Sie*.\n\n## وين باش تسمعو\n\nتعليمات الكور (*Hören Sie! Lesen Sie den Text! Ergänzen Sie!*)، الوصفات، الطبيب (*Nehmen Sie die Tabletten dreimal täglich!*)، اللافتات."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Former l’impératif à du, ihr et Sie",
+        "en": "Form the imperative for du, ihr and Sie",
+        "ar": "تكوّن الأمر مع du، ihr و Sie"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Gérer les verbes irréguliers et séparables à l’impératif",
+        "en": "Handle irregular and separable verbs in the imperative",
+        "ar": "تتصرّف مع الأفعال الشاذة واللي تتفرّق في الأمر"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Formuler une demande polie avec bitte / mal",
+        "en": "Make a polite request with bitte / mal",
+        "ar": "تطلب بالذوق بـ bitte / mal"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Komm bitte mal her!",
+       "fr": "Viens ici, s’il te plaît !",
+       "en": "Come here, please!",
+       "ar": "أيا تعال لهنا من فضلك!"
+      },
+      {
+       "de": "Nehmen Sie die Tabletten dreimal am Tag.",
+       "fr": "Prenez les comprimés trois fois par jour.",
+       "en": "Take the tablets three times a day.",
+       "ar": "خوذ الحبوب ثلاثة مرّات في النهار."
+      },
+      {
+       "de": "Sprich bitte langsam, ich verstehe nicht alles.",
+       "fr": "Parle lentement s’il te plaît, je ne comprends pas tout.",
+       "en": "Please speak slowly, I don’t understand everything.",
+       "ar": "احكي بالشوية من فضلك، ما نفهمش كل شي."
+      },
+      {
+       "de": "Kinder, seid bitte leise!",
+       "fr": "Les enfants, soyez sages (silencieux) s’il vous plaît !",
+       "en": "Kids, please be quiet!",
+       "ar": "يا صغار، اسكتو من فضلكم!"
+      },
+      {
+       "de": "Ruf mich morgen an!",
+       "fr": "Appelle-moi demain !",
+       "en": "Call me tomorrow!",
+       "ar": "عيّطلي غدوة!"
+      },
+      {
+       "de": "Lesen Sie den Text und ergänzen Sie die Lücken.",
+       "fr": "Lisez le texte et complétez les trous.",
+       "en": "Read the text and fill in the gaps.",
+       "ar": "اقرا النص وعمّر الفراغات."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Komm!",
+       "pos": "PHRASE",
+       "fr": "Viens !",
+       "en": "Come!",
+       "ar": "تعال!"
+      },
+      {
+       "de": "bitte",
+       "pos": "ADVERB",
+       "fr": "s’il te/vous plaît",
+       "en": "please",
+       "ar": "من فضلك"
+      },
+      {
+       "de": "mal",
+       "pos": "ADVERB",
+       "fr": "(adoucit une demande)",
+       "en": "(softens a request)",
+       "ar": "(يرطّب الطلب)"
+      },
+      {
+       "de": "warten",
+       "pos": "VERB",
+       "fr": "attendre",
+       "en": "to wait",
+       "ar": "يستنّى"
+      },
+      {
+       "de": "nehmen",
+       "pos": "VERB",
+       "fr": "prendre",
+       "en": "to take",
+       "ar": "ياخو"
+      },
+      {
+       "de": "anrufen",
+       "pos": "VERB",
+       "fr": "appeler (téléphone)",
+       "en": "to call (phone)",
+       "ar": "يعيّط (تليفون)"
+      },
+      {
+       "de": "aufmachen",
+       "pos": "VERB",
+       "fr": "ouvrir",
+       "en": "to open",
+       "ar": "يحلّ"
+      },
+      {
+       "de": "zumachen",
+       "pos": "VERB",
+       "fr": "fermer",
+       "en": "to close",
+       "ar": "يسكّر"
+      },
+      {
+       "de": "leise",
+       "pos": "ADJECTIVE",
+       "fr": "silencieux, doucement",
+       "en": "quiet",
+       "ar": "بالشوية، ساكت"
+      },
+      {
+       "de": "langsam",
+       "pos": "ADJECTIVE",
+       "fr": "lent, lentement",
+       "en": "slow(ly)",
+       "ar": "بالشوية"
+      },
+      {
+       "de": "ergänzen",
+       "pos": "VERB",
+       "fr": "compléter",
+       "en": "to complete",
+       "ar": "يكمّل"
+      },
+      {
+       "de": "vergessen",
+       "pos": "VERB",
+       "fr": "oublier",
+       "en": "to forget",
+       "ar": "ينسى",
+       "exDe": "Vergiss deinen Pass nicht!",
+       "exTr": {
+        "fr": "N’oublie pas ton passeport !",
+        "en": "Don’t forget your passport!",
+        "ar": "ما تنساش الباسبور متاعك!"
+       }
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : (du) ___ bitte das Fenster! (aufmachen)",
+        "en": "Choose: (du) ___ bitte das Fenster! (aufmachen)",
+        "ar": "اختار: (du) ___ bitte das Fenster! (aufmachen)"
+       },
+       "why": {
+        "fr": "du-impératif : Mach … auf!",
+        "en": "du imperative: Mach … auf!",
+        "ar": "أمر du: Mach … auf!"
+       },
+       "tag": "verb_conjugation",
+       "opts": [
+        "Machst",
+        "Mach",
+        "Machen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : (du, nehmen) ___ den Bus!",
+        "en": "Complete: (du, nehmen) ___ den Bus!",
+        "ar": "كمّل: (du, nehmen) ___ den Bus!"
+       },
+       "why": {
+        "fr": "du nimmst → Nimm!",
+        "en": "du nimmst → Nimm!",
+        "ar": "du nimmst ← Nimm!"
+       },
+       "tag": "verb_stem_change",
+       "ans": [
+        [
+         "Nimm"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : (du, fahren) ___ nicht so schnell!",
+        "en": "Complete: (du, fahren) ___ nicht so schnell!",
+        "ar": "كمّل: (du, fahren) ___ nicht so schnell!"
+       },
+       "why": {
+        "fr": "a → ä disparaît : Fahr!",
+        "en": "a → ä disappears: Fahr!",
+        "ar": "a ← ä تطيح: Fahr!"
+       },
+       "tag": "verb_stem_change",
+       "ans": [
+        [
+         "Fahr",
+         "Fahre"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Herr Weber, ___ bitte Platz!",
+        "en": "Choose: Herr Weber, ___ bitte Platz!",
+        "ar": "اختار: Herr Weber, ___ bitte Platz!"
+       },
+       "why": {
+        "fr": "Sie-impératif : verbe + Sie.",
+        "en": "Sie imperative: verb + Sie.",
+        "ar": "أمر Sie: فعل + Sie."
+       },
+       "tag": "formal_informal",
+       "opts": [
+        "nehmen Sie",
+        "Sie nehmen",
+        "nimm"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Séparable : particule à la fin.",
+        "en": "Separable: particle at the end.",
+        "ar": "يتفرّق: الجزء في الآخر."
+       },
+       "tag": "separable_verb",
+       "words": [
+        "Ruf",
+        "mich",
+        "bitte",
+        "heute",
+        "Abend",
+        "an"
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Kinder, ___ bitte pünktlich! (sein, ihr)",
+        "en": "Complete: Kinder, ___ bitte pünktlich! (sein, ihr)",
+        "ar": "كمّل: Kinder, ___ bitte pünktlich! (sein, ihr)"
+       },
+       "why": {
+        "fr": "ihr → Seid!",
+        "en": "ihr → Seid!",
+        "ar": "ihr ← Seid!"
+       },
+       "tag": "verb_sein",
+       "ans": [
+        [
+         "seid"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Laquelle est la plus polie ?",
+        "en": "Which is the most polite?",
+        "ar": "أنا وحدة أكثر أدب؟"
+       },
+       "why": {
+        "fr": "bitte + Sie = très poli.",
+        "en": "bitte + Sie = very polite.",
+        "ar": "bitte + Sie = مؤدّب برشا."
+       },
+       "tag": "register",
+       "opts": [
+        "Warte!",
+        "Warten Sie!",
+        "Warten Sie bitte einen Moment."
+       ],
+       "ok": 2
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : (du, lesen) ___ den Text!",
+         "en": "Complete: (du, lesen) ___ den Text!",
+         "ar": "كمّل: (du, lesen) ___ den Text!"
+        },
+        "why": {
+         "fr": "du liest → Lies!",
+         "en": "du liest → Lies!",
+         "ar": "du liest ← Lies!"
+        },
+        "tag": "verb_stem_change",
+        "ans": [
+         [
+          "Lies"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : (ihr) ___ eure Hausaufgaben!",
+         "en": "Choose: (ihr) ___ eure Hausaufgaben!",
+         "ar": "اختار: (ihr) ___ eure Hausaufgaben!"
+        },
+        "why": {
+         "fr": "ihr macht → Macht!",
+         "en": "ihr macht → Macht!",
+         "ar": "ihr macht ← Macht!"
+        },
+        "tag": "verb_conjugation",
+        "opts": [
+         "Macht",
+         "Mach",
+         "Macht ihr"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "Sie-impératif + particule à la fin.",
+         "en": "Sie imperative + particle at the end.",
+         "ar": "أمر Sie + الجزء في الآخر."
+        },
+        "tag": "separable_verb",
+        "words": [
+         "Machen",
+         "Sie",
+         "bitte",
+         "die",
+         "Tür",
+         "zu"
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "SPEAKING",
+        "obj": 3,
+        "q": {
+         "fr": "Traduis (tutoiement) : Parle lentement, s’il te plaît !",
+         "en": "Translate (informal): Speak slowly, please!",
+         "ar": "ترجم (بـ du): احكي بالشوية من فضلك!"
+        },
+        "why": {
+         "fr": "Sprich bitte langsam!",
+         "en": "Sprich bitte langsam!",
+         "ar": "Sprich bitte langsam!"
+        },
+        "tag": "verb_stem_change",
+        "ans": [
+         "Sprich bitte langsam!",
+         "Sprich langsam, bitte!",
+         "Bitte sprich langsam!",
+         "Sprich bitte langsam"
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Choisis : (Sie, sein) ___ bitte ruhig!",
+         "en": "Choose: (Sie, sein) ___ bitte ruhig!",
+         "ar": "اختار: (Sie, sein) ___ bitte ruhig!"
+        },
+        "why": {
+         "fr": "sein → Seien Sie!",
+         "en": "sein → Seien Sie!",
+         "ar": "sein ← Seien Sie!"
+        },
+        "tag": "verb_sein",
+        "opts": [
+         "Sind Sie",
+         "Seien Sie",
+         "Sei"
+        ],
+        "ok": 1
+       }
+      ]
+     }
+    },
+    {
+     "slug": "pronoms-mich-dir-ihn",
+     "title": {
+      "fr": "Les pronoms : mich, dich, ihn… mir, dir, ihm",
+      "en": "Pronouns: mich, dich, ihn… mir, dir, ihm",
+      "ar": "الضمائر: mich، dich، ihn… mir، dir، ihm"
+     },
+     "summary": {
+      "fr": "Remplacer une personne ou une chose à l’accusatif et au datif.",
+      "en": "Replace a person or thing in the accusative and dative.",
+      "ar": "تعوّض شخص ولا حاجة في الأكوزاتيف والداتيف."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## Le tableau à connaître par cœur\n\n| Nominatif | Accusatif | Datif | |\n|---|---|---|---|\n| ich | **mich** | **mir** | moi / me |\n| du | **dich** | **dir** | toi / te |\n| er | **ihn** | **ihm** | lui / le |\n| sie | **sie** | **ihr** | elle / la / lui |\n| es | **es** | **ihm** | |\n| wir | **uns** | **uns** | nous |\n| ihr | **euch** | **euch** | vous |\n| sie / Sie | **sie / Sie** | **ihnen / Ihnen** | eux / vous (poli) |\n\n## Accusatif : le complément direct\n\nAprès les verbes comme *sehen, besuchen, lieben, fragen, anrufen, kennen* et après **für, ohne, gegen** :\n*Ich besuche **dich** morgen.* · *Kennst du **ihn**?* · *Das Geschenk ist für **euch**.*\n\n## Datif : « à quelqu’un »\n\nAprès **helfen, danken, gefallen, gehören, schmecken** et après **mit, bei, zu, von, aus, nach** :\n*Kannst du **mir** helfen?* · *Wie geht es **dir**?* · *Das Essen schmeckt **ihm**.* · *Ich komme mit **dir**.*\n\n## Les objets aussi !\n\nLe pronom suit le genre allemand : *Der Film? Ich finde **ihn** super.* (der → ihn) · *Die Jacke? Ich nehme **sie**.* · *Das Buch? Ich lese **es**.*\n\n## Pièges pour les francophones\n\n- Le pronom vient **après** le verbe conjugué, pas devant : *Ich **sehe dich*** (pas *Ich dich sehe*).\n- *Wie geht es **dir**?* et *Das gefällt **mir*** sont au **datif** (on dit littéralement « ça plaît à moi »).\n- **ihr** a trois sens : *vous* (nominatif), *à elle* (datif), *son/leur* (possessif). Le contexte décide.",
+      "en": "## The table to learn by heart\n\n| Nominative | Accusative | Dative | |\n|---|---|---|---|\n| ich | **mich** | **mir** | me |\n| du | **dich** | **dir** | you |\n| er | **ihn** | **ihm** | him |\n| sie | **sie** | **ihr** | her |\n| es | **es** | **ihm** | it |\n| wir | **uns** | **uns** | us |\n| ihr | **euch** | **euch** | you (pl.) |\n| sie / Sie | **sie / Sie** | **ihnen / Ihnen** | them / you (polite) |\n\n## Accusative: the direct object\n\nAfter verbs like *sehen, besuchen, lieben, fragen, anrufen, kennen* and after **für, ohne, gegen**:\n*Ich besuche **dich** morgen.* · *Kennst du **ihn**?* · *Das Geschenk ist für **euch**.*\n\n## Dative: “to someone”\n\nAfter **helfen, danken, gefallen, gehören, schmecken** and after **mit, bei, zu, von, aus, nach**:\n*Kannst du **mir** helfen?* · *Wie geht es **dir**?* · *Das Essen schmeckt **ihm**.* · *Ich komme mit **dir**.*\n\n## Objects too!\n\nThe pronoun follows the German gender: *Der Film? Ich finde **ihn** super.* (der → ihn) · *Die Jacke? Ich nehme **sie**.* · *Das Buch? Ich lese **es**.*\n\n## Traps\n\n- The pronoun comes **after** the conjugated verb: *Ich **sehe dich***.\n- *Wie geht es **dir**?* and *Das gefällt **mir*** are **dative** (literally “it pleases to me”).\n- **ihr** has three meanings: *you* (pl. nominative), *to her* (dative), *her/their* (possessive). Context decides.",
+      "ar": "## الجدول اللي لازم تحفظو\n\n| نوميناتيف | أكوزاتيف | داتيف | |\n|---|---|---|---|\n| ich | **mich** | **mir** | ني / ليّ |\n| du | **dich** | **dir** | ك / ليك |\n| er | **ihn** | **ihm** | ه / ليه |\n| sie | **sie** | **ihr** | ها / ليها |\n| es | **es** | **ihm** | |\n| wir | **uns** | **uns** | نا / لينا |\n| ihr | **euch** | **euch** | كم / ليكم |\n| sie / Sie | **sie / Sie** | **ihnen / Ihnen** | هم / حضرتك |\n\n## الأكوزاتيف: المفعول المباشر\n\nبعد أفعال كيف *sehen, besuchen, lieben, fragen, anrufen, kennen* وبعد **für, ohne, gegen**:\n*Ich besuche **dich** morgen.* · *Kennst du **ihn**?* · *Das Geschenk ist für **euch**.*\n\n## الداتيف: «لـ واحد»\n\nبعد **helfen, danken, gefallen, gehören, schmecken** وبعد **mit, bei, zu, von, aus, nach**:\n*Kannst du **mir** helfen?* · *Wie geht es **dir**?* · *Das Essen schmeckt **ihm**.* · *Ich komme mit **dir**.*\n\n## حتى الحاجات!\n\nالضمير يتبع الجنس الألماني: *Der Film? Ich finde **ihn** super.* (der ← ihn) · *Die Jacke? Ich nehme **sie**.* · *Das Buch? Ich lese **es**.*\n\n## ردّ بالك\n\n- الضمير يجي **بعد** الفعل المصرّف: *Ich **sehe dich***.\n- *Wie geht es **dir**?* و*Das gefällt **mir*** في **الداتيف** (حرفيًا «يعجب ليّ»).\n- **ihr** عندها ثلاثة معاني: *إنتوما*، *ليها*، *متاعها/متاعهم*. السياق هو اللي يقرّر."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser les pronoms à l’accusatif",
+        "en": "Use accusative pronouns",
+        "ar": "تستعمل ضمائر الأكوزاتيف"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser les pronoms au datif (helfen, gefallen, mit…)",
+        "en": "Use dative pronouns (helfen, gefallen, mit…)",
+        "ar": "تستعمل ضمائر الداتيف (helfen، gefallen، mit…)"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Reprendre un objet avec ihn / sie / es",
+        "en": "Refer back to an object with ihn / sie / es",
+        "ar": "ترجع لحاجة بـ ihn / sie / es"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich rufe dich heute Abend an.",
+       "fr": "Je t’appelle ce soir.",
+       "en": "I’ll call you tonight.",
+       "ar": "نعيّطلك الليلة."
+      },
+      {
+       "de": "Kannst du mir bitte helfen?",
+       "fr": "Tu peux m’aider, s’il te plaît ?",
+       "en": "Can you help me, please?",
+       "ar": "تنجّم تعاوني من فضلك؟"
+      },
+      {
+       "de": "Der Pullover? Ich finde ihn zu teuer.",
+       "fr": "Le pull ? Je le trouve trop cher.",
+       "en": "The jumper? I find it too expensive.",
+       "ar": "البلوزة؟ نلقاها غالية برشا."
+      },
+      {
+       "de": "Das Couscous schmeckt uns sehr gut.",
+       "fr": "Le couscous nous plaît beaucoup.",
+       "en": "We really like the couscous.",
+       "ar": "الكسكسي عاجبنا برشا."
+      },
+      {
+       "de": "Wie geht es Ihnen, Frau Klein?",
+       "fr": "Comment allez-vous, Madame Klein ?",
+       "en": "How are you, Mrs Klein?",
+       "ar": "كيفاش حالك يا مدام Klein؟"
+      },
+      {
+       "de": "Kommst du mit uns ins Kino?",
+       "fr": "Tu viens avec nous au cinéma ?",
+       "en": "Are you coming to the cinema with us?",
+       "ar": "تجي معانا للسينما؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "mich / mir",
+       "pos": "PRONOUN",
+       "fr": "me / à moi",
+       "en": "me / to me",
+       "ar": "ني / ليّ"
+      },
+      {
+       "de": "dich / dir",
+       "pos": "PRONOUN",
+       "fr": "te / à toi",
+       "en": "you / to you",
+       "ar": "ك / ليك"
+      },
+      {
+       "de": "ihn / ihm",
+       "pos": "PRONOUN",
+       "fr": "le / à lui",
+       "en": "him / to him",
+       "ar": "ه / ليه"
+      },
+      {
+       "de": "uns",
+       "pos": "PRONOUN",
+       "fr": "nous",
+       "en": "us",
+       "ar": "نا"
+      },
+      {
+       "de": "euch",
+       "pos": "PRONOUN",
+       "fr": "vous",
+       "en": "you (pl.)",
+       "ar": "كم"
+      },
+      {
+       "de": "helfen",
+       "pos": "VERB",
+       "fr": "aider (+ datif)",
+       "en": "to help (+ dative)",
+       "ar": "يعاون"
+      },
+      {
+       "de": "gefallen",
+       "pos": "VERB",
+       "fr": "plaire (+ datif)",
+       "en": "to please (+ dative)",
+       "ar": "يعجب"
+      },
+      {
+       "de": "schmecken",
+       "pos": "VERB",
+       "fr": "avoir bon goût (+ datif)",
+       "en": "to taste (good)",
+       "ar": "يعجب (ماكلة)"
+      },
+      {
+       "de": "besuchen",
+       "pos": "VERB",
+       "fr": "rendre visite",
+       "en": "to visit",
+       "ar": "يزور"
+      },
+      {
+       "de": "kennen",
+       "pos": "VERB",
+       "fr": "connaître",
+       "en": "to know (person, place)",
+       "ar": "يعرف"
+      },
+      {
+       "de": "danken",
+       "pos": "VERB",
+       "fr": "remercier (+ datif)",
+       "en": "to thank",
+       "ar": "يشكر"
+      },
+      {
+       "de": "für",
+       "pos": "PREPOSITION",
+       "fr": "pour (+ accusatif)",
+       "en": "for (+ accusative)",
+       "ar": "لـ، على خاطر"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Ich liebe ___. (toi / you / إنت)",
+        "en": "Choose: Ich liebe ___. (toi / you / إنت)",
+        "ar": "اختار: Ich liebe ___. (toi / you / إنت)"
+       },
+       "why": {
+        "fr": "lieben + accusatif → dich.",
+        "en": "lieben + accusative → dich.",
+        "ar": "lieben + أكوزاتيف ← dich."
+       },
+       "tag": "accusative_pronoun",
+       "opts": [
+        "dir",
+        "dich",
+        "du"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Kannst du ___ helfen? (moi / me / أنا)",
+        "en": "Choose: Kannst du ___ helfen? (moi / me / أنا)",
+        "ar": "اختار: Kannst du ___ helfen? (moi / me / أنا)"
+       },
+       "why": {
+        "fr": "helfen + datif → mir.",
+        "en": "helfen + dative → mir.",
+        "ar": "helfen + داتيف ← mir."
+       },
+       "tag": "dative_pronoun",
+       "opts": [
+        "mich",
+        "mir",
+        "ich"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Der Film ist super. Ich finde ___ toll.",
+        "en": "Complete: Der Film ist super. Ich finde ___ toll.",
+        "ar": "كمّل: Der Film ist super. Ich finde ___ toll."
+       },
+       "why": {
+        "fr": "der Film → ihn.",
+        "en": "der Film → ihn.",
+        "ar": "der Film ← ihn."
+       },
+       "tag": "accusative_pronoun",
+       "ans": [
+        [
+         "ihn"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Wie geht es ___? (du)",
+        "en": "Complete: Wie geht es ___? (du)",
+        "ar": "كمّل: Wie geht es ___? (du)"
+       },
+       "why": {
+        "fr": "es geht + datif → dir.",
+        "en": "es geht + dative → dir.",
+        "ar": "es geht + داتيف ← dir."
+       },
+       "tag": "dative_pronoun",
+       "ans": [
+        [
+         "dir"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Das Geschenk ist für ___. (nous / us / إحنا)",
+        "en": "Choose: Das Geschenk ist für ___. (nous / us / إحنا)",
+        "ar": "اختار: Das Geschenk ist für ___. (nous / us / إحنا)"
+       },
+       "why": {
+        "fr": "für + accusatif → uns.",
+        "en": "für + accusative → uns.",
+        "ar": "für + أكوزاتيف ← uns."
+       },
+       "tag": "accusative_pronoun",
+       "opts": [
+        "wir",
+        "uns",
+        "unser"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Die Jacke gefällt ___. (elle / her / هي)",
+        "en": "Choose: Die Jacke gefällt ___. (elle / her / هي)",
+        "ar": "اختار: Die Jacke gefällt ___. (elle / her / هي)"
+       },
+       "why": {
+        "fr": "gefallen + datif ; sie → ihr.",
+        "en": "gefallen + dative; sie → ihr.",
+        "ar": "gefallen + داتيف؛ sie ← ihr."
+       },
+       "tag": "dative_pronoun",
+       "opts": [
+        "sie",
+        "ihr",
+        "ihm"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Pronom après le verbe conjugué.",
+        "en": "Pronoun after the conjugated verb.",
+        "ar": "الضمير بعد الفعل المصرّف."
+       },
+       "tag": "word_order",
+       "words": [
+        "Ich",
+        "besuche",
+        "euch",
+        "am",
+        "Samstag"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Ich komme mit ___. (toi / you / إنت)",
+         "en": "Complete: Ich komme mit ___. (toi / you / إنت)",
+         "ar": "كمّل: Ich komme mit ___. (toi / you / إنت)"
+        },
+        "why": {
+         "fr": "mit + datif → dir.",
+         "en": "mit + dative → dir.",
+         "ar": "mit + داتيف ← dir."
+        },
+        "tag": "dative_pronoun",
+        "ans": [
+         [
+          "dir"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Choisis : Die Tasche? Ich kaufe ___.",
+         "en": "Choose: Die Tasche? Ich kaufe ___.",
+         "ar": "اختار: Die Tasche? Ich kaufe ___."
+        },
+        "why": {
+         "fr": "die Tasche → sie.",
+         "en": "die Tasche → sie.",
+         "ar": "die Tasche ← sie."
+        },
+        "tag": "accusative_pronoun",
+        "opts": [
+         "ihn",
+         "sie",
+         "ihr"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : Kennst du Herrn Bauer? – Ja, ich kenne ___.",
+         "en": "Choose: Kennst du Herrn Bauer? – Ja, ich kenne ___.",
+         "ar": "اختار: Kennst du Herrn Bauer? – Ja, ich kenne ___."
+        },
+        "why": {
+         "fr": "Herr Bauer (er) → ihn.",
+         "en": "Herr Bauer (er) → ihn.",
+         "ar": "Herr Bauer (er) ← ihn."
+        },
+        "tag": "accusative_pronoun",
+        "opts": [
+         "ihm",
+         "er",
+         "ihn"
+        ],
+        "ok": 2
+       },
+       {
+        "t": "tr",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : Le gâteau lui plaît (à lui).",
+         "en": "Translate: He likes the cake (the cake pleases him).",
+         "ar": "ترجم: الكعكة عجباتو."
+        },
+        "why": {
+         "fr": "Der Kuchen schmeckt ihm.",
+         "en": "Der Kuchen schmeckt ihm.",
+         "ar": "Der Kuchen schmeckt ihm."
+        },
+        "tag": "dative_pronoun",
+        "ans": [
+         "Der Kuchen schmeckt ihm.",
+         "Der Kuchen gefällt ihm.",
+         "Der Kuchen schmeckt ihm"
+        ]
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : Ich danke ___ für die Hilfe, Frau Meier. (vous, poli / you, polite / حضرتك)",
+         "en": "Complete: Ich danke ___ für die Hilfe, Frau Meier. (vous, poli / you, polite / حضرتك)",
+         "ar": "كمّل: Ich danke ___ für die Hilfe, Frau Meier. (vous, poli / you, polite / حضرتك)"
+        },
+        "why": {
+         "fr": "danken + datif ; Sie → Ihnen.",
+         "en": "danken + dative; Sie → Ihnen.",
+         "ar": "danken + داتيف؛ Sie ← Ihnen."
+        },
+        "tag": "dative_pronoun",
+        "ans": [
+         [
+          "Ihnen"
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "negation-nicht-kein",
+     "title": {
+      "fr": "Dire non : nicht ou kein ?",
+      "en": "Saying no: nicht or kein?",
+      "ar": "تقول لا: nicht ولا kein؟"
+     },
+     "summary": {
+      "fr": "Choisir entre nicht et kein et placer nicht au bon endroit.",
+      "en": "Choose between nicht and kein and put nicht in the right place.",
+      "ar": "تختار بين nicht و kein وتحطّ nicht في بلاصتها."
+     },
+     "min": 30,
+     "explain": {
+      "fr": "## La règle simple\n\n- **kein** remplace **ein / eine / —** devant un nom : *Ich habe **ein** Auto → Ich habe **kein** Auto.* · *Ich trinke Kaffee → Ich trinke **keinen** Kaffee.*\n- **nicht** nie tout le reste : un verbe, un adjectif, un nom avec **der/die/das** ou un possessif, un nom propre.\n\n| Phrase positive | Négation |\n|---|---|\n| Das ist ein Problem. | Das ist **kein** Problem. |\n| Ich habe Zeit. | Ich habe **keine** Zeit. |\n| Ich komme. | Ich komme **nicht**. |\n| Das ist teuer. | Das ist **nicht** teuer. |\n| Das ist **mein** Handy. | Das ist **nicht** mein Handy. |\n| Ich kenne **den** Mann. | Ich kenne den Mann **nicht**. |\n\n**kein** se décline comme *mein* : *kein Tisch, keine Lampe, kein Buch, keine Bücher* · accusatif masculin **keinen**.\n\n## Où placer nicht ?\n\n1. **À la fin** quand il nie toute la phrase : *Ich arbeite heute **nicht**.* · *Er ruft mich **nicht** an* (avant la particule).\n2. **Devant** l’adjectif, le complément de lieu ou l’infinitif/participe : *Das ist **nicht** gut.* · *Ich wohne **nicht** in Berlin.* · *Ich kann **nicht** kommen.* · *Ich habe **nicht** geschlafen.*\n3. **Devant** le mot qu’on veut contredire : *Ich fahre **nicht** heute, sondern morgen.*\n\n## Répondre à une question négative : doch !\n\n*Kommst du **nicht**?* — ***Doch**, ich komme!* (si !) · *Nein, ich komme nicht.*\n**doch** = « si » en français. Les Tunisiens francophones le comprennent tout de suite !\n\n## Autres négations\n\n**nie** (jamais) · **nichts** (rien) · **niemand** (personne) · **noch nicht** (pas encore) · **nicht mehr / kein … mehr** (ne … plus).",
+      "en": "## The simple rule\n\n- **kein** replaces **ein / eine / —** before a noun: *Ich habe **ein** Auto → Ich habe **kein** Auto.* · *Ich trinke Kaffee → Ich trinke **keinen** Kaffee.*\n- **nicht** negates everything else: a verb, an adjective, a noun with **der/die/das** or a possessive, a proper name.\n\n| Positive | Negative |\n|---|---|\n| Das ist ein Problem. | Das ist **kein** Problem. |\n| Ich habe Zeit. | Ich habe **keine** Zeit. |\n| Ich komme. | Ich komme **nicht**. |\n| Das ist teuer. | Das ist **nicht** teuer. |\n| Das ist **mein** Handy. | Das ist **nicht** mein Handy. |\n| Ich kenne **den** Mann. | Ich kenne den Mann **nicht**. |\n\n**kein** declines like *mein*: *kein Tisch, keine Lampe, kein Buch, keine Bücher* · masculine accusative **keinen**.\n\n## Where does nicht go?\n\n1. **At the end** when it negates the whole sentence: *Ich arbeite heute **nicht**.* · *Er ruft mich **nicht** an* (before the particle).\n2. **Before** an adjective, a place phrase or an infinitive/participle: *Das ist **nicht** gut.* · *Ich wohne **nicht** in Berlin.* · *Ich kann **nicht** kommen.* · *Ich habe **nicht** geschlafen.*\n3. **Before** the word you contradict: *Ich fahre **nicht** heute, sondern morgen.*\n\n## Answering a negative question: doch!\n\n*Kommst du **nicht**?* — ***Doch**, ich komme!* (yes I am!) · *Nein, ich komme nicht.*\n**doch** = French “si”: contradicting a negative question.\n\n## Other negatives\n\n**nie** (never) · **nichts** (nothing) · **niemand** (nobody) · **noch nicht** (not yet) · **nicht mehr / kein … mehr** (no longer).",
+      "ar": "## القاعدة البسيطة\n\n- **kein** تعوّض **ein / eine / —** قدّام اسم: *Ich habe **ein** Auto ← Ich habe **kein** Auto.* · *Ich trinke Kaffee ← Ich trinke **keinen** Kaffee.*\n- **nicht** تنفي كل شي آخر: فعل، صفة، اسم مع **der/die/das** ولا ضمير ملكية، اسم علم.\n\n| إيجابي | نفي |\n|---|---|\n| Das ist ein Problem. | Das ist **kein** Problem. |\n| Ich habe Zeit. | Ich habe **keine** Zeit. |\n| Ich komme. | Ich komme **nicht**. |\n| Das ist teuer. | Das ist **nicht** teuer. |\n| Das ist **mein** Handy. | Das ist **nicht** mein Handy. |\n| Ich kenne **den** Mann. | Ich kenne den Mann **nicht**. |\n\n**kein** تتصرّف كيف *mein*: *kein Tisch, keine Lampe, kein Buch, keine Bücher* · أكوزاتيف مذكّر **keinen**.\n\n## وين نحطّو nicht؟\n\n1. **في الآخر** كي تنفي الجملة الكل: *Ich arbeite heute **nicht**.* · *Er ruft mich **nicht** an* (قبل الجزء).\n2. **قدّام** الصفة، البلاصة ولا المصدر/الـ participe: *Das ist **nicht** gut.* · *Ich wohne **nicht** in Berlin.* · *Ich kann **nicht** kommen.* · *Ich habe **nicht** geschlafen.*\n3. **قدّام** الكلمة اللي تحب تعارضها: *Ich fahre **nicht** heute, sondern morgen.*\n\n## تجاوب على سؤال منفي: doch!\n\n*Kommst du **nicht**?* — ***Doch**, ich komme!* (بلى/si!) · *Nein, ich komme nicht.*\n**doch** = «si» بالفرنساوي.\n\n## نفي آخر\n\n**nie** (عمري ما) · **nichts** (حتى شي) · **niemand** (حتى حد) · **noch nicht** (مازال) · **nicht mehr / kein … mehr** (ما عادش)."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Choisir entre nicht et kein",
+        "en": "Choose between nicht and kein",
+        "ar": "تختار بين nicht و kein"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Placer nicht correctement dans la phrase",
+        "en": "Place nicht correctly in the sentence",
+        "ar": "تحطّ nicht في بلاصتها الصحيحة"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Répondre avec doch, nie, nichts, noch nicht",
+        "en": "Answer with doch, nie, nichts, noch nicht",
+        "ar": "تجاوب بـ doch، nie، nichts، noch nicht"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Kein Problem!",
+       "fr": "Pas de problème !",
+       "en": "No problem!",
+       "ar": "ما فمّا حتى مشكل!"
+      },
+      {
+       "de": "Ich habe heute leider keine Zeit.",
+       "fr": "Malheureusement je n’ai pas le temps aujourd’hui.",
+       "en": "Unfortunately I don’t have time today.",
+       "ar": "للأسف ما عنديش وقت اليوم."
+      },
+      {
+       "de": "Ich esse kein Schweinefleisch.",
+       "fr": "Je ne mange pas de porc.",
+       "en": "I don’t eat pork.",
+       "ar": "ما ناكلش لحم حلّوف."
+      },
+      {
+       "de": "Das ist nicht mein Koffer.",
+       "fr": "Ce n’est pas ma valise.",
+       "en": "That isn’t my suitcase.",
+       "ar": "هذي موش الفاليجة متاعي."
+      },
+      {
+       "de": "Hast du keinen Hunger? – Doch, ich habe Hunger!",
+       "fr": "Tu n’as pas faim ? – Si, j’ai faim !",
+       "en": "Aren’t you hungry? – Yes, I am!",
+       "ar": "موش جيعان؟ – بلى، جيعان!"
+      },
+      {
+       "de": "Ich war noch nie in Deutschland.",
+       "fr": "Je ne suis encore jamais allé(e) en Allemagne.",
+       "en": "I’ve never been to Germany yet.",
+       "ar": "عمري ما مشيت لألمانيا."
+      },
+      {
+       "de": "Ich rauche nicht mehr.",
+       "fr": "Je ne fume plus.",
+       "en": "I don’t smoke any more.",
+       "ar": "ما عادش ندخّن."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "nicht",
+       "pos": "ADVERB",
+       "fr": "ne … pas",
+       "en": "not",
+       "ar": "موش، ما … ش"
+      },
+      {
+       "de": "kein",
+       "pos": "OTHER",
+       "fr": "pas de, aucun",
+       "en": "no, not a",
+       "ar": "حتى، ما … ش"
+      },
+      {
+       "de": "doch",
+       "pos": "ADVERB",
+       "fr": "si (réponse)",
+       "en": "yes (contradicting)",
+       "ar": "بلى"
+      },
+      {
+       "de": "nie",
+       "pos": "ADVERB",
+       "fr": "jamais",
+       "en": "never",
+       "ar": "عمري ما"
+      },
+      {
+       "de": "nichts",
+       "pos": "PRONOUN",
+       "fr": "rien",
+       "en": "nothing",
+       "ar": "حتى شي"
+      },
+      {
+       "de": "niemand",
+       "pos": "PRONOUN",
+       "fr": "personne",
+       "en": "nobody",
+       "ar": "حتى حد"
+      },
+      {
+       "de": "noch nicht",
+       "pos": "ADVERB",
+       "fr": "pas encore",
+       "en": "not yet",
+       "ar": "مازال"
+      },
+      {
+       "de": "nicht mehr",
+       "pos": "ADVERB",
+       "fr": "ne … plus",
+       "en": "no longer",
+       "ar": "ما عادش"
+      },
+      {
+       "de": "sondern",
+       "pos": "OTHER",
+       "fr": "mais (au contraire)",
+       "en": "but (rather)",
+       "ar": "أما (بالعكس)"
+      },
+      {
+       "de": "leider",
+       "pos": "ADVERB",
+       "fr": "malheureusement",
+       "en": "unfortunately",
+       "ar": "للأسف"
+      },
+      {
+       "de": "Schweinefleisch",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "viande de porc",
+       "en": "pork",
+       "ar": "لحم حلّوف"
+      },
+      {
+       "de": "Zeit",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "temps",
+       "en": "time",
+       "ar": "وقت"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Ich habe ___ Auto.",
+        "en": "Choose: Ich habe ___ Auto.",
+        "ar": "اختار: Ich habe ___ Auto."
+       },
+       "why": {
+        "fr": "ein Auto → kein Auto.",
+        "en": "ein Auto → kein Auto.",
+        "ar": "ein Auto ← kein Auto."
+       },
+       "tag": "negation_kein_nicht",
+       "opts": [
+        "nicht",
+        "kein",
+        "keinen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Das Essen ist ___ scharf.",
+        "en": "Choose: Das Essen ist ___ scharf.",
+        "ar": "اختار: Das Essen ist ___ scharf."
+       },
+       "why": {
+        "fr": "Adjectif → nicht.",
+        "en": "Adjective → nicht.",
+        "ar": "صفة ← nicht."
+       },
+       "tag": "negation_kein_nicht",
+       "opts": [
+        "kein",
+        "keine",
+        "nicht"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Ich trinke ___ Kaffee. (der Kaffee)",
+        "en": "Complete: Ich trinke ___ Kaffee. (der Kaffee)",
+        "ar": "كمّل: Ich trinke ___ Kaffee. (der Kaffee)"
+       },
+       "why": {
+        "fr": "Accusatif masculin : keinen.",
+        "en": "Masculine accusative: keinen.",
+        "ar": "أكوزاتيف مذكّر: keinen."
+       },
+       "tag": "negation_kein_nicht",
+       "ans": [
+        [
+         "keinen"
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "nicht devant l’infinitif.",
+        "en": "nicht before the infinitive.",
+        "ar": "nicht قدّام المصدر."
+       },
+       "tag": "negation",
+       "words": [
+        "Ich",
+        "kann",
+        "heute",
+        "nicht",
+        "kommen"
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "nicht avant la particule séparable.",
+        "en": "nicht before the separable particle.",
+        "ar": "nicht قبل الجزء اللي يتفرّق."
+       },
+       "tag": "negation",
+       "words": [
+        "Er",
+        "ruft",
+        "mich",
+        "nicht",
+        "an"
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis : Bist du nicht müde? – ___, ich bin sehr müde!",
+        "en": "Choose: Bist du nicht müde? – ___, ich bin sehr müde!",
+        "ar": "اختار: Bist du nicht müde? – ___, ich bin sehr müde!"
+       },
+       "why": {
+        "fr": "Contredire une question négative → Doch.",
+        "en": "Contradicting a negative question → Doch.",
+        "ar": "تعارض سؤال منفي ← Doch."
+       },
+       "tag": "negation",
+       "opts": [
+        "Ja",
+        "Doch",
+        "Nein"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Das ist ___ Handy. (ce n’est pas mon / it’s not my / موش متاعي)",
+        "en": "Choose: Das ist ___ Handy. (ce n’est pas mon / it’s not my / موش متاعي)",
+        "ar": "اختار: Das ist ___ Handy. (ce n’est pas mon / it’s not my / موش متاعي)"
+       },
+       "why": {
+        "fr": "Possessif → nicht mein.",
+        "en": "Possessive → nicht mein.",
+        "ar": "ملكية ← nicht mein."
+       },
+       "tag": "negation_kein_nicht",
+       "opts": [
+        "kein mein",
+        "nicht mein",
+        "keine mein"
+       ],
+       "ok": 1
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : Wir haben ___ Kinder.",
+         "en": "Choose: Wir haben ___ Kinder.",
+         "ar": "اختار: Wir haben ___ Kinder."
+        },
+        "why": {
+         "fr": "Pluriel sans article → keine.",
+         "en": "Plural without article → keine.",
+         "ar": "جمع بلا article ← keine."
+        },
+        "tag": "negation_kein_nicht",
+        "opts": [
+         "nicht",
+         "keine",
+         "kein"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "order",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Remets les mots dans l’ordre.",
+         "en": "Put the words in the right order.",
+         "ar": "رتّب الكلمات."
+        },
+        "why": {
+         "fr": "nicht à la fin.",
+         "en": "nicht at the end.",
+         "ar": "nicht في الآخر."
+        },
+        "tag": "negation",
+        "words": [
+         "Ich",
+         "verstehe",
+         "die",
+         "Frage",
+         "nicht"
+        ]
+       },
+       {
+        "t": "fill",
+        "skill": "SPEAKING",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : Hast du schon gegessen? – Nein, ___ nicht. (pas encore / not yet / مازال)",
+         "en": "Complete: Hast du schon gegessen? – Nein, ___ nicht. (pas encore / not yet / مازال)",
+         "ar": "كمّل: Hast du schon gegessen? – Nein, ___ nicht. (pas encore / not yet / مازال)"
+        },
+        "why": {
+         "fr": "noch nicht = pas encore.",
+         "en": "noch nicht = not yet.",
+         "ar": "noch nicht = مازال."
+        },
+        "tag": "negation",
+        "ans": [
+         [
+          "noch"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : Je n’ai pas de temps.",
+         "en": "Translate: I have no time.",
+         "ar": "ترجم: ما عنديش وقت."
+        },
+        "why": {
+         "fr": "Ich habe keine Zeit.",
+         "en": "Ich habe keine Zeit.",
+         "ar": "Ich habe keine Zeit."
+        },
+        "tag": "negation_kein_nicht",
+        "ans": [
+         "Ich habe keine Zeit.",
+         "Ich habe keine Zeit",
+         "Ich hab keine Zeit."
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Trouve la phrase correcte : ",
+         "en": "Find the correct sentence: ",
+         "ar": "لقى الجملة الصحيحة: "
+        },
+        "why": {
+         "fr": "nicht devant le complément de lieu.",
+         "en": "nicht before the place phrase.",
+         "ar": "nicht قدّام البلاصة."
+        },
+        "tag": "negation",
+        "opts": [
+         "Ich wohne in Berlin nicht.",
+         "Ich wohne nicht in Berlin.",
+         "Ich nicht wohne in Berlin."
+        ],
+        "ok": 1
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

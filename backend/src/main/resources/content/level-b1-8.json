@@ -1,0 +1,1325 @@
+{
+ "cefr": "B1",
+ "modules": [
+  {
+   "slug": "s-exprimer-comme-a-l-examen",
+   "title": {
+    "fr": "S’exprimer comme à l’examen B1",
+    "en": "Expressing yourself as in the B1 exam",
+    "ar": "تعبّر كيف في امتحان B1"
+   },
+   "description": {
+    "fr": "La présentation orale, les relatives avec was/wo/wer et la lecture d’articles de presse.",
+    "en": "The oral presentation, relative clauses with was/wo/wer and reading newspaper articles.",
+    "ar": "العرض الشفوي، الجمل الموصولة بـ was/wo/wer وقراية المقالات الصحفية."
+   },
+   "lessons": [
+    {
+     "slug": "faire-une-presentation",
+     "title": {
+      "fr": "Faire une présentation (Goethe B1, Sprechen Teil 2)",
+      "en": "Giving a presentation (Goethe B1, Sprechen Teil 2)",
+      "ar": "تعمل عرض (Goethe B1، Sprechen Teil 2)"
+     },
+     "summary": {
+      "fr": "Structurer un exposé de 3–4 minutes avec les bonnes formules.",
+      "en": "Structure a 3–4 minute talk with the right phrases.",
+      "ar": "تنظّم عرض 3–4 دقايق بالجمل المناسبة."
+     },
+     "min": 40,
+     "explain": {
+      "fr": "## Les 5 parties (comme à l’examen)\n\n| Partie | Formules (Redemittel) |\n|---|---|\n| **1. Einleitung** (introduction) | *Ich möchte heute über das Thema „…“ sprechen.* · *Meine Präsentation besteht aus drei Teilen.* |\n| **2. Eigene Erfahrung** (mon expérience) | *Ich habe damit folgende Erfahrungen gemacht: …* · *Als ich in … war, habe ich …* |\n| **3. Situation im Heimatland** | *In Tunesien ist das ganz anders / ähnlich: …* · *Bei uns ist es üblich, dass …* |\n| **4. Vor- und Nachteile + Meinung** | *Ein Vorteil ist, dass … · Ein Nachteil ist, dass …* · *Meiner Meinung nach …* · *Ich finde es wichtig, dass …* |\n| **5. Schluss** (conclusion) | *Damit komme ich zum Schluss.* · *Zusammenfassend kann man sagen, dass …* · *Vielen Dank für Ihre Aufmerksamkeit. Haben Sie Fragen?* |\n\n## Relier les parties\n\n*Zuerst … · Danach / Dann … · Außerdem … · Zum Schluss …* · *Jetzt komme ich zum nächsten Punkt: …*\n\n## Réagir aux questions (Teil 2, après la présentation)\n\n- Ton partenaire présente → tu poses **une question** : *Mich würde interessieren, ob/wie … · Sie haben gesagt, dass … Können Sie das genauer erklären?*\n- On te pose une question : *Das ist eine gute Frage. · Da bin ich mir nicht sicher, aber ich denke, …*\n\n## Conseils d’examinateur\n\n- **Parle librement** à partir de mots-clés, ne lis pas.\n- **Une phrase avec weil/dass/obwohl par partie** = niveau B1 visible.\n- Gère le temps : ~30 secondes par partie.\n- Utilise des **exemples tunisiens** concrets : c’est authentique et facile à développer.\n\n## Exemple d’introduction\n\n*Ich möchte heute über das Thema „**Handy in der Schule**“ sprechen. Zuerst erzähle ich von meinen Erfahrungen, dann beschreibe ich die Situation in Tunesien, danach spreche ich über Vor- und Nachteile, und zum Schluss sage ich meine Meinung.*",
+      "en": "## The 5 parts (as in the exam)\n\n| Part | Phrases (Redemittel) |\n|---|---|\n| **1. Einleitung** (introduction) | *Ich möchte heute über das Thema „…“ sprechen.* · *Meine Präsentation besteht aus drei Teilen.* |\n| **2. Eigene Erfahrung** (own experience) | *Ich habe damit folgende Erfahrungen gemacht: …* · *Als ich in … war, habe ich …* |\n| **3. Situation im Heimatland** | *In Tunesien ist das ganz anders / ähnlich: …* · *Bei uns ist es üblich, dass …* |\n| **4. Pros and cons + opinion** | *Ein Vorteil ist, dass … · Ein Nachteil ist, dass …* · *Meiner Meinung nach …* · *Ich finde es wichtig, dass …* |\n| **5. Schluss** (conclusion) | *Damit komme ich zum Schluss.* · *Zusammenfassend kann man sagen, dass …* · *Vielen Dank für Ihre Aufmerksamkeit. Haben Sie Fragen?* |\n\n## Linking the parts\n\n*Zuerst … · Danach / Dann … · Außerdem … · Zum Schluss …* · *Jetzt komme ich zum nächsten Punkt: …*\n\n## Handling questions (Teil 2, after the talk)\n\n- Your partner presents → you ask **one question**: *Mich würde interessieren, ob/wie … · Sie haben gesagt, dass … Können Sie das genauer erklären?*\n- You’re asked a question: *Das ist eine gute Frage. · Da bin ich mir nicht sicher, aber ich denke, …*\n\n## Examiner tips\n\n- **Speak freely** from keywords, don’t read.\n- **One weil/dass/obwohl sentence per part** = visible B1 level.\n- Manage time: ~30 seconds per part.\n- Use concrete **Tunisian examples**: authentic and easy to develop.\n\n## Sample introduction\n\n*Ich möchte heute über das Thema „**Handy in der Schule**“ sprechen. Zuerst erzähle ich von meinen Erfahrungen, dann beschreibe ich die Situation in Tunesien, danach spreche ich über Vor- und Nachteile, und zum Schluss sage ich meine Meinung.*",
+      "ar": "## الخمسة أجزاء (كيف في الامتحان)\n\n| الجزء | الجمل (Redemittel) |\n|---|---|\n| **1. Einleitung** (المقدّمة) | *Ich möchte heute über das Thema „…“ sprechen.* · *Meine Präsentation besteht aus drei Teilen.* |\n| **2. Eigene Erfahrung** (تجربتي) | *Ich habe damit folgende Erfahrungen gemacht: …* · *Als ich in … war, habe ich …* |\n| **3. Situation im Heimatland** (في بلادي) | *In Tunesien ist das ganz anders / ähnlich: …* · *Bei uns ist es üblich, dass …* |\n| **4. الإيجابيات والسلبيات + رأيي** | *Ein Vorteil ist, dass … · Ein Nachteil ist, dass …* · *Meiner Meinung nach …* · *Ich finde es wichtig, dass …* |\n| **5. Schluss** (الخاتمة) | *Damit komme ich zum Schluss.* · *Zusammenfassend kann man sagen, dass …* · *Vielen Dank für Ihre Aufmerksamkeit. Haben Sie Fragen?* |\n\n## تربط الأجزاء\n\n*Zuerst … · Danach / Dann … · Außerdem … · Zum Schluss …* · *Jetzt komme ich zum nächsten Punkt: …*\n\n## الأسئلة (Teil 2، بعد العرض)\n\n- شريكك يعرض ← إنت تسأل **سؤال**: *Mich würde interessieren, ob/wie … · Sie haben gesagt, dass … Können Sie das genauer erklären?*\n- يسألوك: *Das ist eine gute Frage. · Da bin ich mir nicht sicher, aber ich denke, …*\n\n## نصايح الممتحن\n\n- **احكي بحرّية** من كلمات مفاتيح، ما تقراش.\n- **جملة بـ weil/dass/obwohl في كل جزء** = مستوى B1 يبان.\n- نظّم الوقت: ~30 ثانية لكل جزء.\n- استعمل **أمثلة تونسية**: طبيعية وساهلة باش تحكي عليها.\n\n## مثال مقدّمة\n\n*Ich möchte heute über das Thema „**Handy in der Schule**“ sprechen. Zuerst erzähle ich von meinen Erfahrungen, dann beschreibe ich die Situation in Tunesien, danach spreche ich über Vor- und Nachteile, und zum Schluss sage ich meine Meinung.*"
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Structurer une présentation en 5 parties",
+        "en": "Structure a presentation in 5 parts",
+        "ar": "تنظّم عرض في 5 أجزاء"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Utiliser les formules d’introduction, transition et conclusion",
+        "en": "Use phrases for introduction, transition and conclusion",
+        "ar": "تستعمل جمل المقدّمة، الانتقال والخاتمة"
+       }
+      },
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Poser et répondre à des questions sur un exposé",
+        "en": "Ask and answer questions about a talk",
+        "ar": "تسأل وتجاوب على أسئلة على عرض"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich möchte heute über das Thema „Leben auf dem Land oder in der Stadt“ sprechen.",
+       "fr": "Je voudrais parler aujourd’hui du thème « vivre à la campagne ou en ville ».",
+       "en": "Today I’d like to talk about “living in the country or in the city”.",
+       "ar": "اليوم نحب نحكي على موضوع «العيشة في الريف ولا في المدينة»."
+      },
+      {
+       "de": "In Tunesien ist es üblich, dass die Familie zusammen isst.",
+       "fr": "En Tunisie, il est habituel que la famille mange ensemble.",
+       "en": "In Tunisia it’s usual for the family to eat together.",
+       "ar": "في تونس العادة اللي العايلة تاكل مع بعضها."
+      },
+      {
+       "de": "Ein Vorteil ist, dass man viel Zeit spart.",
+       "fr": "Un avantage, c’est qu’on gagne beaucoup de temps.",
+       "en": "One advantage is that you save a lot of time.",
+       "ar": "من الإيجابيات اللي توفّر برشا وقت."
+      },
+      {
+       "de": "Damit komme ich zum Schluss.",
+       "fr": "J’en arrive ainsi à la conclusion.",
+       "en": "That brings me to my conclusion.",
+       "ar": "وهكّا نوصل للخاتمة."
+      },
+      {
+       "de": "Vielen Dank für Ihre Aufmerksamkeit.",
+       "fr": "Merci de votre attention.",
+       "en": "Thank you for your attention.",
+       "ar": "يعيشكم على الانتباه."
+      },
+      {
+       "de": "Mich würde interessieren, wie das in Ihrem Land ist.",
+       "fr": "Ça m’intéresserait de savoir comment c’est dans votre pays.",
+       "en": "I’d be interested to know what it’s like in your country.",
+       "ar": "يهمّني نعرف كيفاش الحال في بلادك."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Präsentation",
+       "art": "die",
+       "pl": "Präsentationen",
+       "pos": "NOUN",
+       "fr": "présentation, exposé",
+       "en": "presentation",
+       "ar": "عرض"
+      },
+      {
+       "de": "Einleitung",
+       "art": "die",
+       "pl": "Einleitungen",
+       "pos": "NOUN",
+       "fr": "introduction",
+       "en": "introduction",
+       "ar": "مقدّمة"
+      },
+      {
+       "de": "Schluss",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "conclusion",
+       "en": "conclusion",
+       "ar": "خاتمة"
+      },
+      {
+       "de": "Vorteil",
+       "art": "der",
+       "pl": "Vorteile",
+       "pos": "NOUN",
+       "fr": "avantage",
+       "en": "advantage",
+       "ar": "إيجابية"
+      },
+      {
+       "de": "Nachteil",
+       "art": "der",
+       "pl": "Nachteile",
+       "pos": "NOUN",
+       "fr": "inconvénient",
+       "en": "disadvantage",
+       "ar": "سلبية"
+      },
+      {
+       "de": "Erfahrung",
+       "art": "die",
+       "pl": "Erfahrungen",
+       "pos": "NOUN",
+       "fr": "expérience",
+       "en": "experience",
+       "ar": "تجربة"
+      },
+      {
+       "de": "Heimatland",
+       "art": "das",
+       "pl": "Heimatländer",
+       "pos": "NOUN",
+       "fr": "pays d’origine",
+       "en": "home country",
+       "ar": "البلاد الأصلية"
+      },
+      {
+       "de": "üblich",
+       "pos": "ADJECTIVE",
+       "fr": "habituel",
+       "en": "usual",
+       "ar": "عادي، معمول بيه"
+      },
+      {
+       "de": "zusammenfassend",
+       "pos": "ADVERB",
+       "fr": "en résumé",
+       "en": "in summary",
+       "ar": "بالمختصر"
+      },
+      {
+       "de": "Aufmerksamkeit",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "attention",
+       "en": "attention",
+       "ar": "الانتباه"
+      },
+      {
+       "de": "meiner Meinung nach",
+       "pos": "PHRASE",
+       "fr": "à mon avis",
+       "en": "in my opinion",
+       "ar": "في رأيي"
+      },
+      {
+       "de": "bestehen aus",
+       "pos": "VERB",
+       "fr": "se composer de",
+       "en": "to consist of",
+       "ar": "يتكوّن من"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Associe la partie et la formule.",
+        "en": "Match the part and the phrase.",
+        "ar": "اربط الجزء بالجملة."
+       },
+       "pairs": [
+        [
+         "Einleitung",
+         "Ich möchte heute über … sprechen."
+        ],
+        [
+         "Heimatland",
+         "In Tunesien ist das anders."
+        ],
+        [
+         "Meinung",
+         "Meiner Meinung nach …"
+        ],
+        [
+         "Schluss",
+         "Damit komme ich zum Schluss."
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Comment terminer poliment ?",
+        "en": "How do you finish politely?",
+        "ar": "كيفاش تختم بالذوق؟"
+       },
+       "why": {
+        "fr": "Formule de clôture standard.",
+        "en": "Standard closing phrase.",
+        "ar": "جملة الختام المعروفة."
+       },
+       "tag": "register",
+       "opts": [
+        "Fertig.",
+        "Vielen Dank für Ihre Aufmerksamkeit.",
+        "Das war’s, tschüss."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Ein Vorteil ist, ___ man flexibel ist.",
+        "en": "Complete: Ein Vorteil ist, ___ man flexibel ist.",
+        "ar": "كمّل: Ein Vorteil ist, ___ man flexibel ist."
+       },
+       "why": {
+        "fr": "Ein Vorteil ist, dass …",
+        "en": "Ein Vorteil ist, dass …",
+        "ar": "Ein Vorteil ist, dass …"
+       },
+       "tag": "verb_position_subordinate",
+       "ans": [
+        [
+         "dass"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : In Tunesien ist es ___, dass man Gäste zum Essen einlädt. (habituel / usual / عادي)",
+        "en": "Complete: In Tunesien ist es ___, dass man Gäste zum Essen einlädt. (habituel / usual / عادي)",
+        "ar": "كمّل: In Tunesien ist es ___, dass man Gäste zum Essen einlädt. (habituel / usual / عادي)"
+       },
+       "why": {
+        "fr": "üblich = habituel.",
+        "en": "üblich = usual.",
+        "ar": "üblich = عادي."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "üblich"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis une bonne question pour le présentateur.",
+        "en": "Choose a good question for the presenter.",
+        "ar": "اختار سؤال باهي للي يعرض."
+       },
+       "why": {
+        "fr": "Mich würde interessieren, … = question polie.",
+        "en": "Mich würde interessieren, … = polite question.",
+        "ar": "Mich würde interessieren, … = سؤال مؤدّب."
+       },
+       "tag": "register",
+       "opts": [
+        "Mich würde interessieren, wie Sie das gelernt haben.",
+        "Sagen Sie mir alles!",
+        "Warum so?"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "order",
+       "skill": "SPEAKING",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Zusammenfassend kann man sagen, dass + verbe à la fin.",
+        "en": "Zusammenfassend kann man sagen, dass + verb at the end.",
+        "ar": "Zusammenfassend kann man sagen, dass + الفعل في الآخر."
+       },
+       "tag": "verb_position_subordinate",
+       "words": [
+        "Zusammenfassend",
+        "kann",
+        "man",
+        "sagen",
+        ",",
+        "dass",
+        "das",
+        "Thema",
+        "sehr",
+        "wichtig",
+        "ist"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Quelle est la partie 3 de la présentation ?",
+         "en": "What is part 3 of the presentation?",
+         "ar": "شنوّة الجزء 3 متاع العرض؟"
+        },
+        "why": {
+         "fr": "Situation im Heimatland.",
+         "en": "Situation in your home country.",
+         "ar": "الوضع في بلادك."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "Situation im Heimatland",
+         "Vielen Dank",
+         "Guten Tag"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Damit komme ich zum ___. (conclusion / conclusion / الخاتمة)",
+         "en": "Complete: Damit komme ich zum ___. (conclusion / conclusion / الخاتمة)",
+         "ar": "كمّل: Damit komme ich zum ___. (conclusion / conclusion / الخاتمة)"
+        },
+        "why": {
+         "fr": "der Schluss.",
+         "en": "der Schluss.",
+         "ar": "der Schluss."
+        },
+        "tag": "spelling",
+        "ans": [
+         [
+          "Schluss"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "SPEAKING",
+        "obj": 2,
+        "q": {
+         "fr": "Trouve la phrase correcte : ",
+         "en": "Find the correct sentence: ",
+         "ar": "لقى الجملة الصحيحة: "
+        },
+        "why": {
+         "fr": "dass → verbe à la fin.",
+         "en": "dass → verb at the end.",
+         "ar": "dass ← الفعل في الآخر."
+        },
+        "tag": "verb_position_subordinate",
+        "opts": [
+         "Ein Nachteil ist, dass es kostet viel Geld.",
+         "Ein Nachteil ist, dass es viel Geld kostet.",
+         "Ein Nachteil ist, es dass viel Geld kostet."
+        ],
+        "ok": 1
+       },
+       {
+        "t": "short",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Écris l’introduction (2–3 phrases) d’une présentation sur le thème « Apprendre une langue en ligne ».",
+         "en": "Write the introduction (2–3 sentences) of a presentation on “Learning a language online”.",
+         "ar": "اكتب المقدّمة (2–3 جمل) متاع عرض على موضوع «تعلّم لغة على الإنترنت»."
+        },
+        "why": {
+         "fr": "Annonce le thème et la structure (Zuerst … dann … zum Schluss …).",
+         "en": "Announce the topic and the structure (Zuerst … dann … zum Schluss …).",
+         "ar": "قدّم الموضوع والتنظيم (Zuerst … dann … zum Schluss …)."
+        },
+        "rubric": "B1 presentation introduction: names the topic with 'Ich möchte (heute) über das Thema ... sprechen' or similar, and announces the structure with sequencing words (zuerst, dann/danach, zum Schluss). 2-3 correct sentences.",
+        "sample": "Ich möchte heute über das Thema „Sprachen online lernen“ sprechen. Zuerst erzähle ich von meinen eigenen Erfahrungen, dann beschreibe ich die Situation in Tunesien. Danach nenne ich Vor- und Nachteile, und zum Schluss sage ich meine Meinung."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "relatives-was-wo-wer",
+     "title": {
+      "fr": "Relatives avec was, wo et wer : alles, was … / Wer …, der …",
+      "en": "Relative clauses with was, wo and wer: alles, was … / Wer …, der …",
+      "ar": "الجمل الموصولة بـ was، wo و wer: alles, was … / Wer …, der …"
+     },
+     "summary": {
+      "fr": "Les relatives après alles, etwas, nichts, un superlatif, un lieu, et les phrases générales avec wer.",
+      "en": "Relative clauses after alles, etwas, nichts, a superlative, a place, and general statements with wer.",
+      "ar": "الجمل الموصولة بعد alles، etwas، nichts، أفعل التفضيل، بلاصة، والجمل العامة بـ wer."
+     },
+     "min": 35,
+     "explain": {
+      "fr": "## Rappel\n\nAprès un nom, on utilise *der/die/das* (B1, leçon des relatives) : *der Mann, **der** …* · *das Buch, **das** …*\n\n## was : après un pronom ou une phrase entière\n\n| Antécédent | Exemple |\n|---|---|\n| **alles, etwas, nichts, vieles, das** | *Das ist **alles, was** ich weiß.* · *Es gibt **nichts, was** ich lieber esse.* |\n| **superlatif neutre** | *Das ist **das Beste, was** mir passiert ist.* |\n| **toute la phrase précédente** | *Er hat die Prüfung bestanden, **was** mich sehr freut.* (ce qui me réjouit) |\n\n## wo : après un lieu (à l’oral et souvent à l’écrit)\n\n*Sousse ist die Stadt, **wo** ich geboren bin.* = *…, **in der** ich geboren bin.*\nAprès un nom de ville/pays, **wo** est obligatoire : *Ich fahre nach Berlin, **wo** mein Bruder wohnt.*\nAussi pour le temps à l’oral : *in dem Moment, **wo** …*\n\n## wo(r) + préposition\n\nPour reprendre *etwas/alles/nichts/das* avec un verbe à préposition : *Das ist etwas, **worüber** ich oft nachdenke.* · *Es gibt nichts, **wofür** ich mich schäme.*\n\n## wer …, (der) … : « celui qui »\n\nPhrases générales, proverbes : ***Wer** viel übt, (**der**) spricht besser.* — Celui qui s’entraîne beaucoup parle mieux.\n***Wer** zu spät kommt, **den** bestraft das Leben.* (proverbe ; *den* = accusatif !)\n\n## Toujours\n\nVirgule avant le relatif · **verbe conjugué à la fin** de la relative.",
+      "en": "## Reminder\n\nAfter a noun you use *der/die/das* (B1 relative-clause lesson): *der Mann, **der** …* · *das Buch, **das** …*\n\n## was: after a pronoun or a whole clause\n\n| Antecedent | Example |\n|---|---|\n| **alles, etwas, nichts, vieles, das** | *Das ist **alles, was** ich weiß.* · *Es gibt **nichts, was** ich lieber esse.* |\n| **neuter superlative** | *Das ist **das Beste, was** mir passiert ist.* |\n| **the whole previous clause** | *Er hat die Prüfung bestanden, **was** mich sehr freut.* (which makes me very happy) |\n\n## wo: after a place (spoken and often written)\n\n*Sousse ist die Stadt, **wo** ich geboren bin.* = *…, **in der** ich geboren bin.*\nAfter a city/country name **wo** is required: *Ich fahre nach Berlin, **wo** mein Bruder wohnt.*\nAlso for time in speech: *in dem Moment, **wo** …*\n\n## wo(r) + preposition\n\nTo refer back to *etwas/alles/nichts/das* with a prepositional verb: *Das ist etwas, **worüber** ich oft nachdenke.* · *Es gibt nichts, **wofür** ich mich schäme.*\n\n## wer …, (der) …: “whoever”\n\nGeneral statements, proverbs: ***Wer** viel übt, (**der**) spricht besser.* — Whoever practises a lot speaks better.\n***Wer** zu spät kommt, **den** bestraft das Leben.* (proverb; *den* = accusative!)\n\n## Always\n\nComma before the relative · **conjugated verb at the end** of the relative clause.",
+      "ar": "## تذكير\n\nبعد اسم نستعملو *der/die/das* (درس الموصولات B1): *der Mann, **der** …* · *das Buch, **das** …*\n\n## was: بعد ضمير ولا جملة كاملة\n\n| السابق | مثال |\n|---|---|\n| **alles, etwas, nichts, vieles, das** | *Das ist **alles, was** ich weiß.* · *Es gibt **nichts, was** ich lieber esse.* |\n| **أفعل تفضيل محايد** | *Das ist **das Beste, was** mir passiert ist.* |\n| **الجملة اللي قبل الكل** | *Er hat die Prüfung bestanden, **was** mich sehr freut.* (وهذا يفرّحني) |\n\n## wo: بعد بلاصة\n\n*Sousse ist die Stadt, **wo** ich geboren bin.* = *…, **in der** ich geboren bin.*\nبعد اسم مدينة/بلاد **wo** إجبارية: *Ich fahre nach Berlin, **wo** mein Bruder wohnt.*\nوحتى للوقت بالفم: *in dem Moment, **wo** …*\n\n## wo(r) + حرف جر\n\nباش ترجع لـ *etwas/alles/nichts/das* مع فعل بحرف جر: *Das ist etwas, **worüber** ich oft nachdenke.* · *Es gibt nichts, **wofür** ich mich schäme.*\n\n## wer …, (der) …: «اللي»\n\nجمل عامة، أمثال: ***Wer** viel übt, (**der**) spricht besser.* — اللي يتمرّن برشا يحكي خير.\n***Wer** zu spät kommt, **den** bestraft das Leben.* (مثل؛ *den* = أكوزاتيف!)\n\n## ديما\n\nفاصلة قبل الموصول · **الفعل المصرّف في الآخر** متاع الجملة الموصولة."
+     },
+     "obj": [
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser was après alles, etwas, nichts, un superlatif ou une phrase",
+        "en": "Use was after alles, etwas, nichts, a superlative or a clause",
+        "ar": "تستعمل was بعد alles، etwas، nichts، أفعل التفضيل ولا جملة"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Utiliser wo après un lieu et wo(r) + préposition",
+        "en": "Use wo after a place and wo(r) + preposition",
+        "ar": "تستعمل wo بعد بلاصة و wo(r) + حرف جر"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Formuler une vérité générale avec wer …, der …",
+        "en": "Make a general statement with wer …, der …",
+        "ar": "تقول حقيقة عامة بـ wer …, der …"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Das ist alles, was ich dazu sagen kann.",
+       "fr": "C’est tout ce que je peux en dire.",
+       "en": "That’s all I can say about it.",
+       "ar": "هذا كل شي نجّم نقولو على الموضوع."
+      },
+      {
+       "de": "Das ist das Schönste, was ich je gesehen habe.",
+       "fr": "C’est la plus belle chose que j’aie jamais vue.",
+       "en": "That’s the most beautiful thing I’ve ever seen.",
+       "ar": "هذا أحلى حاجة شفتها في حياتي."
+      },
+      {
+       "de": "Sie hat die Stelle bekommen, was uns alle freut.",
+       "fr": "Elle a obtenu le poste, ce qui nous réjouit tous.",
+       "en": "She got the job, which makes us all happy.",
+       "ar": "خذات الخدمة، وهذا يفرّحنا الكل."
+      },
+      {
+       "de": "Tozeur ist die Stadt, wo meine Großeltern leben.",
+       "fr": "Tozeur est la ville où vivent mes grands-parents.",
+       "en": "Tozeur is the town where my grandparents live.",
+       "ar": "توزر هي المدينة اللي يعيشو فيها جدودي."
+      },
+      {
+       "de": "Gibt es etwas, worüber du dich ärgerst?",
+       "fr": "Y a-t-il quelque chose qui t’énerve ?",
+       "en": "Is there anything that annoys you?",
+       "ar": "فمّا حاجة تنرفزك؟"
+      },
+      {
+       "de": "Wer Deutsch lernt, braucht Geduld.",
+       "fr": "Qui apprend l’allemand a besoin de patience.",
+       "en": "Anyone learning German needs patience.",
+       "ar": "اللي يقرا ألماني يلزمو الصبر."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "alles, was",
+       "pos": "PHRASE",
+       "fr": "tout ce que/qui",
+       "en": "everything that",
+       "ar": "كل شي اللي"
+      },
+      {
+       "de": "nichts, was",
+       "pos": "PHRASE",
+       "fr": "rien que/qui",
+       "en": "nothing that",
+       "ar": "حتى شي اللي"
+      },
+      {
+       "de": "wo (relatif)",
+       "pos": "ADVERB",
+       "fr": "où",
+       "en": "where",
+       "ar": "وين، اللي فيها"
+      },
+      {
+       "de": "wer …, der …",
+       "pos": "PHRASE",
+       "fr": "celui qui …",
+       "en": "whoever …",
+       "ar": "اللي …"
+      },
+      {
+       "de": "worüber",
+       "pos": "ADVERB",
+       "fr": "de quoi, sur quoi",
+       "en": "about what",
+       "ar": "على شنوّة"
+      },
+      {
+       "de": "wofür",
+       "pos": "ADVERB",
+       "fr": "pour quoi",
+       "en": "for what",
+       "ar": "على شنوّة، لشنوّة"
+      },
+      {
+       "de": "Geduld",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "patience",
+       "en": "patience",
+       "ar": "الصبر"
+      },
+      {
+       "de": "sich ärgern über",
+       "pos": "VERB",
+       "fr": "s’énerver de",
+       "en": "to be annoyed about",
+       "ar": "يتنرفز من"
+      },
+      {
+       "de": "nachdenken über",
+       "pos": "VERB",
+       "fr": "réfléchir à",
+       "en": "to think about",
+       "ar": "يخمّم في"
+      },
+      {
+       "de": "passieren",
+       "pos": "VERB",
+       "fr": "arriver, se passer",
+       "en": "to happen",
+       "ar": "يصير"
+      },
+      {
+       "de": "Sprichwort",
+       "art": "das",
+       "pl": "Sprichwörter",
+       "pos": "NOUN",
+       "fr": "proverbe",
+       "en": "proverb",
+       "ar": "مثل"
+      },
+      {
+       "de": "je (+ Perfekt)",
+       "pos": "ADVERB",
+       "fr": "jamais (déjà)",
+       "en": "ever",
+       "ar": "في حياتي"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Das ist alles, ___ ich weiß.",
+        "en": "Choose: Das ist alles, ___ ich weiß.",
+        "ar": "اختار: Das ist alles, ___ ich weiß."
+       },
+       "why": {
+        "fr": "Après alles → was.",
+        "en": "After alles → was.",
+        "ar": "بعد alles ← was."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "das",
+        "was",
+        "wo"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Monastir ist die Stadt, ___ ich studiert habe.",
+        "en": "Choose: Monastir ist die Stadt, ___ ich studiert habe.",
+        "ar": "اختار: Monastir ist die Stadt, ___ ich studiert habe."
+       },
+       "why": {
+        "fr": "Lieu → wo.",
+        "en": "Place → wo.",
+        "ar": "بلاصة ← wo."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "was",
+        "wo",
+        "wer"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das ist das Beste, ___ du machen kannst.",
+        "en": "Complete: Das ist das Beste, ___ du machen kannst.",
+        "ar": "كمّل: Das ist das Beste, ___ du machen kannst."
+       },
+       "why": {
+        "fr": "Superlatif neutre → was.",
+        "en": "Neuter superlative → was.",
+        "ar": "أفعل تفضيل محايد ← was."
+       },
+       "tag": "pronoun",
+       "ans": [
+        [
+         "was"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Er kommt immer zu spät, ___ mich nervt.",
+        "en": "Complete: Er kommt immer zu spät, ___ mich nervt.",
+        "ar": "كمّل: Er kommt immer zu spät, ___ mich nervt."
+       },
+       "why": {
+        "fr": "Reprend toute la phrase → was.",
+        "en": "Refers to the whole clause → was.",
+        "ar": "يرجع للجملة الكل ← was."
+       },
+       "tag": "pronoun",
+       "ans": [
+        [
+         "was"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Das ist etwas, ___ ich mich sehr freue. (sich freuen über)",
+        "en": "Choose: Das ist etwas, ___ ich mich sehr freue. (sich freuen über)",
+        "ar": "اختار: Das ist etwas, ___ ich mich sehr freue. (sich freuen über)"
+       },
+       "why": {
+        "fr": "über + was → worüber.",
+        "en": "über + was → worüber.",
+        "ar": "über + was ← worüber."
+       },
+       "tag": "preposition_choice",
+       "opts": [
+        "was",
+        "worüber",
+        "darüber"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis : ___ viel liest, schreibt besser.",
+        "en": "Choose: ___ viel liest, schreibt besser.",
+        "ar": "اختار: ___ viel liest, schreibt besser."
+       },
+       "why": {
+        "fr": "Vérité générale → Wer.",
+        "en": "General statement → Wer.",
+        "ar": "حقيقة عامة ← Wer."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "Der",
+        "Wer",
+        "Was"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "was + sujet … verbe à la fin.",
+        "en": "was + subject … verb at the end.",
+        "ar": "was + فاعل … الفعل في الآخر."
+       },
+       "tag": "verb_position_subordinate",
+       "words": [
+        "Es",
+        "gibt",
+        "nichts",
+        ",",
+        "was",
+        "ich",
+        "lieber",
+        "esse"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : Ich verstehe nicht alles, ___ er sagt.",
+         "en": "Choose: Ich verstehe nicht alles, ___ er sagt.",
+         "ar": "اختار: Ich verstehe nicht alles, ___ er sagt."
+        },
+        "why": {
+         "fr": "Après alles → was.",
+         "en": "After alles → was.",
+         "ar": "بعد alles ← was."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "was",
+         "das",
+         "der"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Wir fahren nach Hamburg, ___ unsere Freunde wohnen.",
+         "en": "Complete: Wir fahren nach Hamburg, ___ unsere Freunde wohnen.",
+         "ar": "كمّل: Wir fahren nach Hamburg, ___ unsere Freunde wohnen."
+        },
+        "why": {
+         "fr": "Ville → wo.",
+         "en": "City → wo.",
+         "ar": "مدينة ← wo."
+        },
+        "tag": "pronoun",
+        "ans": [
+         [
+          "wo"
+         ]
+        ]
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : ___ zu spät kommt, den bestraft das Leben.",
+         "en": "Complete: ___ zu spät kommt, den bestraft das Leben.",
+         "ar": "كمّل: ___ zu spät kommt, den bestraft das Leben."
+        },
+        "why": {
+         "fr": "Proverbe : Wer …, den …",
+         "en": "Proverb: Wer …, den …",
+         "ar": "مثل: Wer …, den …"
+        },
+        "tag": "pronoun",
+        "ans": [
+         [
+          "Wer"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "GRAMMAR",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : C’est tout ce que j’ai.",
+         "en": "Translate: That’s all I have.",
+         "ar": "ترجم: هذا كل شي عندي."
+        },
+        "why": {
+         "fr": "Das ist alles, was ich habe.",
+         "en": "Das ist alles, was ich habe.",
+         "ar": "Das ist alles, was ich habe."
+        },
+        "tag": "pronoun",
+        "ans": [
+         "Das ist alles, was ich habe.",
+         "Das ist alles, was ich habe",
+         "Mehr habe ich nicht."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "slug": "lire-un-article-de-presse",
+     "title": {
+      "fr": "Lire un article de presse : comprendre l’essentiel",
+      "en": "Reading a newspaper article: getting the gist",
+      "ar": "تقرا مقال صحفي: تفهم المهم"
+     },
+     "summary": {
+      "fr": "Stratégies de lecture, vocabulaire des médias et des chiffres, compréhension d’un texte authentique.",
+      "en": "Reading strategies, media and numbers vocabulary, understanding an authentic-style text.",
+      "ar": "استراتيجيات القراية، كلمات الإعلام والأرقام، فهم نص كيف الحقيقي."
+     },
+     "min": 40,
+     "explain": {
+      "fr": "## Stratégie en 4 étapes\n\n1. **Titre, sous-titre, photo** : de quoi ça parle ? Fais une hypothèse.\n2. **Lecture globale** : lis vite, sans dictionnaire. Cherche **qui ? quoi ? où ? quand ? pourquoi ?** (*die W-Fragen*)\n3. **Lecture sélective** : cherche seulement l’info demandée (chiffre, nom, date).\n4. **Mots inconnus** : devine avec le contexte, les mots composés (*Fach|kräfte|mangel* = manque de main-d’œuvre qualifiée) et les ressemblances avec le français/l’anglais.\n\n## Le langage des chiffres\n\n*Laut einer Umfrage …* (selon un sondage) · *… Prozent der Befragten* (des personnes interrogées) · *die Hälfte* (la moitié) · *ein Drittel* (un tiers) · *ein Viertel* · *die Mehrheit / die Minderheit* · *Die Zahl **ist gestiegen / gesunken*** · *um 10 Prozent* (de 10 %) · *auf 2 Millionen* (à 2 millions)\n\n## Texte : « Pflegekräfte aus Tunesien »\n\n> *Deutschland fehlen Hunderttausende Pflegekräfte. Deshalb werben Krankenhäuser und Altenheime immer häufiger im Ausland an – auch in Tunesien. Laut der Bundesagentur für Arbeit ist die Zahl der Pflegekräfte aus Tunesien in den letzten fünf Jahren deutlich gestiegen. Viele junge Tunesierinnen und Tunesier haben bereits einen Abschluss in Krankenpflege. Bevor sie in Deutschland arbeiten dürfen, müssen sie ihren Abschluss anerkennen lassen und Deutsch mindestens auf dem Niveau B1, oft B2, nachweisen. „Die Sprache ist der Schlüssel“, sagt Amira B., die seit zwei Jahren in einer Klinik in Stuttgart arbeitet. „Am Anfang habe ich die Patienten kaum verstanden, besonders den Dialekt. Heute fühle ich mich im Team wohl.“ Kritiker warnen jedoch, dass Tunesien selbst Fachkräfte verliert.*\n\n## Vocabulaire du texte\n\n*die Pflegekraft* (soignant·e) · *anwerben* (recruter) · *der Abschluss* (diplôme) · *nachweisen* (prouver) · *deutlich* (nettement) · *kaum* (à peine) · *warnen* (avertir) · *der Kritiker* (critique) · *die Fachkraft* (travailleur qualifié)\n\n## Reconnaître le discours rapporté\n\nGuillemets „ … “ + *sagt X* · *laut X* (selon X, + datif) · *X zufolge* (d’après X) · *wie X berichtet* (comme le rapporte X). Utile pour distinguer **faits** et **opinions**.",
+      "en": "## A 4-step strategy\n\n1. **Headline, subheading, photo**: what’s it about? Make a guess.\n2. **Skim**: read fast, no dictionary. Look for **who? what? where? when? why?** (*die W-Fragen*)\n3. **Scan**: look only for the information asked for (number, name, date).\n4. **Unknown words**: guess from context, compound words (*Fach|kräfte|mangel* = skilled-worker shortage) and similarities with English/French.\n\n## The language of numbers\n\n*Laut einer Umfrage …* (according to a survey) · *… Prozent der Befragten* (of those asked) · *die Hälfte* (half) · *ein Drittel* (a third) · *ein Viertel* · *die Mehrheit / die Minderheit* · *Die Zahl **ist gestiegen / gesunken*** · *um 10 Prozent* (by 10 %) · *auf 2 Millionen* (to 2 million)\n\n## Text: “Care workers from Tunisia”\n\n> *Deutschland fehlen Hunderttausende Pflegekräfte. Deshalb werben Krankenhäuser und Altenheime immer häufiger im Ausland an – auch in Tunesien. Laut der Bundesagentur für Arbeit ist die Zahl der Pflegekräfte aus Tunesien in den letzten fünf Jahren deutlich gestiegen. Viele junge Tunesierinnen und Tunesier haben bereits einen Abschluss in Krankenpflege. Bevor sie in Deutschland arbeiten dürfen, müssen sie ihren Abschluss anerkennen lassen und Deutsch mindestens auf dem Niveau B1, oft B2, nachweisen. „Die Sprache ist der Schlüssel“, sagt Amira B., die seit zwei Jahren in einer Klinik in Stuttgart arbeitet. „Am Anfang habe ich die Patienten kaum verstanden, besonders den Dialekt. Heute fühle ich mich im Team wohl.“ Kritiker warnen jedoch, dass Tunesien selbst Fachkräfte verliert.*\n\n## Text vocabulary\n\n*die Pflegekraft* (care worker) · *anwerben* (recruit) · *der Abschluss* (qualification) · *nachweisen* (prove) · *deutlich* (significantly) · *kaum* (hardly) · *warnen* (warn) · *der Kritiker* (critic) · *die Fachkraft* (skilled worker)\n\n## Spotting reported speech\n\nQuotation marks „ … “ + *sagt X* · *laut X* (according to X, + dative) · *X zufolge* · *wie X berichtet* (as X reports). Useful for telling **facts** from **opinions**.",
+      "ar": "## استراتيجية في 4 مراحل\n\n1. **العنوان، العنوان الفرعي، التصويرة**: على شنوّة يحكي؟ اعمل تخمين.\n2. **قراية عامة**: اقرا بالزربة، بلا قاموس. لوّج على **شكون؟ شنوّة؟ وين؟ وقتاش؟ علاش؟** (*die W-Fragen*)\n3. **قراية انتقائية**: لوّج كان على المعلومة المطلوبة (رقم، اسم، تاريخ).\n4. **كلمات ما تعرفهاش**: خمّن من السياق، من الكلمات المركّبة (*Fach|kräfte|mangel* = نقص اليد العاملة المختصّة) ومن الشبه مع الفرنساوي/الإنجليزي.\n\n## لغة الأرقام\n\n*Laut einer Umfrage …* (حسب سبر آراء) · *… Prozent der Befragten* (من اللي سألوهم) · *die Hälfte* (النص) · *ein Drittel* (الثلث) · *ein Viertel* (الربع) · *die Mehrheit / die Minderheit* (الأغلبية / الأقلية) · *Die Zahl **ist gestiegen / gesunken*** · *um 10 Prozent* (بـ 10 %) · *auf 2 Millionen* (لـ 2 مليون)\n\n## النص: «ممرّضين من تونس»\n\n> *Deutschland fehlen Hunderttausende Pflegekräfte. Deshalb werben Krankenhäuser und Altenheime immer häufiger im Ausland an – auch in Tunesien. Laut der Bundesagentur für Arbeit ist die Zahl der Pflegekräfte aus Tunesien in den letzten fünf Jahren deutlich gestiegen. Viele junge Tunesierinnen und Tunesier haben bereits einen Abschluss in Krankenpflege. Bevor sie in Deutschland arbeiten dürfen, müssen sie ihren Abschluss anerkennen lassen und Deutsch mindestens auf dem Niveau B1, oft B2, nachweisen. „Die Sprache ist der Schlüssel“, sagt Amira B., die seit zwei Jahren in einer Klinik in Stuttgart arbeitet. „Am Anfang habe ich die Patienten kaum verstanden, besonders den Dialekt. Heute fühle ich mich im Team wohl.“ Kritiker warnen jedoch, dass Tunesien selbst Fachkräfte verliert.*\n\n## كلمات النص\n\n*die Pflegekraft* (ممرّض/ة) · *anwerben* (يجنّد، يجيب خدّامة) · *der Abschluss* (شهادة) · *nachweisen* (يثبت) · *deutlich* (بشكل واضح) · *kaum* (بالكاد) · *warnen* (ينبّه) · *der Kritiker* (ناقد) · *die Fachkraft* (خدّام مختصّ)\n\n## تعرف الكلام المنقول\n\nالمعقّفات „ … “ + *sagt X* · *laut X* (حسب X، + داتيف) · *X zufolge* · *wie X berichtet* (كيف ما يقول X). تنفعك باش تفرّق بين **الحقايق** و**الآراء**."
+     },
+     "obj": [
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Appliquer une stratégie de lecture (global / sélectif)",
+        "en": "Apply a reading strategy (skimming / scanning)",
+        "ar": "تطبّق استراتيجية قراية (عامة / انتقائية)"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre le langage des chiffres et des sondages",
+        "en": "Understand the language of figures and surveys",
+        "ar": "تفهم لغة الأرقام وسبر الآراء"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Comprendre un article et distinguer faits et opinions",
+        "en": "Understand an article and tell facts from opinions",
+        "ar": "تفهم مقال وتفرّق بين الحقايق والآراء"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Laut einer Umfrage lernen 60 Prozent der Befragten online.",
+       "fr": "Selon un sondage, 60 % des personnes interrogées apprennent en ligne.",
+       "en": "According to a survey, 60 % of respondents learn online.",
+       "ar": "حسب سبر آراء، 60 % من اللي سألوهم يقراو أونلاين."
+      },
+      {
+       "de": "Die Zahl der Studierenden ist um 5 Prozent gestiegen.",
+       "fr": "Le nombre d’étudiants a augmenté de 5 %.",
+       "en": "The number of students has risen by 5 %.",
+       "ar": "عدد الطلبة زاد بـ 5 %."
+      },
+      {
+       "de": "Die Hälfte der Befragten ist dagegen.",
+       "fr": "La moitié des personnes interrogées est contre.",
+       "en": "Half of those asked are against it.",
+       "ar": "النص من اللي سألوهم ضدّ."
+      },
+      {
+       "de": "Deutschland fehlen viele Fachkräfte.",
+       "fr": "L’Allemagne manque de nombreux travailleurs qualifiés.",
+       "en": "Germany is short of many skilled workers.",
+       "ar": "ألمانيا ناقصتها برشا يد عاملة مختصّة."
+      },
+      {
+       "de": "Am Anfang habe ich den Dialekt kaum verstanden.",
+       "fr": "Au début, je comprenais à peine le dialecte.",
+       "en": "At first I hardly understood the dialect.",
+       "ar": "في الأوّل بالكاد كنت نفهم اللهجة."
+      },
+      {
+       "de": "Kritiker warnen jedoch vor den Folgen.",
+       "fr": "Des critiques mettent toutefois en garde contre les conséquences.",
+       "en": "Critics, however, warn of the consequences.",
+       "ar": "أما فمّا ناقدين ينبّهو من العواقب."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Umfrage",
+       "art": "die",
+       "pl": "Umfragen",
+       "pos": "NOUN",
+       "fr": "sondage",
+       "en": "survey",
+       "ar": "سبر آراء"
+      },
+      {
+       "de": "der/die Befragte",
+       "pl": "Befragten",
+       "pos": "NOUN",
+       "fr": "personne interrogée",
+       "en": "respondent",
+       "ar": "اللي سألوه"
+      },
+      {
+       "de": "Hälfte",
+       "art": "die",
+       "pl": "Hälften",
+       "pos": "NOUN",
+       "fr": "moitié",
+       "en": "half",
+       "ar": "النص"
+      },
+      {
+       "de": "Drittel",
+       "art": "das",
+       "pl": "Drittel",
+       "pos": "NOUN",
+       "fr": "tiers",
+       "en": "third",
+       "ar": "الثلث"
+      },
+      {
+       "de": "Mehrheit",
+       "art": "die",
+       "pl": "Mehrheiten",
+       "pos": "NOUN",
+       "fr": "majorité",
+       "en": "majority",
+       "ar": "الأغلبية"
+      },
+      {
+       "de": "Pflegekraft",
+       "art": "die",
+       "pl": "Pflegekräfte",
+       "pos": "NOUN",
+       "fr": "soignant(e)",
+       "en": "care worker",
+       "ar": "ممرّض/ة"
+      },
+      {
+       "de": "Fachkraft",
+       "art": "die",
+       "pl": "Fachkräfte",
+       "pos": "NOUN",
+       "fr": "travailleur qualifié",
+       "en": "skilled worker",
+       "ar": "خدّام مختصّ"
+      },
+      {
+       "de": "Abschluss",
+       "art": "der",
+       "pl": "Abschlüsse",
+       "pos": "NOUN",
+       "fr": "diplôme",
+       "en": "qualification",
+       "ar": "شهادة"
+      },
+      {
+       "de": "laut (+ Dat.)",
+       "pos": "PREPOSITION",
+       "fr": "selon",
+       "en": "according to",
+       "ar": "حسب"
+      },
+      {
+       "de": "deutlich",
+       "pos": "ADJECTIVE",
+       "fr": "net, nettement",
+       "en": "clear(ly), significant(ly)",
+       "ar": "واضح"
+      },
+      {
+       "de": "kaum",
+       "pos": "ADVERB",
+       "fr": "à peine",
+       "en": "hardly",
+       "ar": "بالكاد"
+      },
+      {
+       "de": "anwerben",
+       "pos": "VERB",
+       "fr": "recruter",
+       "en": "to recruit",
+       "ar": "يجنّد خدّامة"
+      },
+      {
+       "de": "nachweisen",
+       "pos": "VERB",
+       "fr": "prouver",
+       "en": "to prove",
+       "ar": "يثبت"
+      },
+      {
+       "de": "warnen vor",
+       "pos": "VERB",
+       "fr": "mettre en garde contre",
+       "en": "to warn about",
+       "ar": "ينبّه من"
+      }
+     ],
+     "practice": [
+      {
+       "t": "tf",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "Texte « Pflegekräfte aus Tunesien » — Vrai ou faux ? La plupart des soignants tunisiens n’ont aucun diplôme.",
+        "en": "Text “Care workers from Tunisia” — True or false? Most Tunisian care workers have no qualification.",
+        "ar": "نص «ممرّضين من تونس» — صحيح ولا غالط؟ أغلب الممرّضين التوانسة ما عندهمش شهادة."
+       },
+       "why": {
+        "fr": "Faux : « Viele … haben bereits einen Abschluss in Krankenpflege ».",
+        "en": "False: “Viele … haben bereits einen Abschluss in Krankenpflege”.",
+        "ar": "غالط: «Viele … haben bereits einen Abschluss in Krankenpflege»."
+       },
+       "ok": false
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "Texte — Quel niveau de langue faut-il au minimum ?",
+        "en": "Text — What minimum language level is needed?",
+        "ar": "النص — قدّاش المستوى الأدنى في اللغة؟"
+       },
+       "why": {
+        "fr": "« mindestens auf dem Niveau B1, oft B2 ».",
+        "en": "“mindestens auf dem Niveau B1, oft B2”.",
+        "ar": "«mindestens auf dem Niveau B1, oft B2»."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "A2",
+        "B1",
+        "C1"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 3,
+       "q": {
+        "fr": "Texte — Quelle phrase est une opinion (et non un fait) ?",
+        "en": "Text — Which sentence is an opinion (not a fact)?",
+        "ar": "النص — أنا جملة رأي (موش حقيقة)؟"
+       },
+       "why": {
+        "fr": "Une citation subjective entre guillemets.",
+        "en": "A subjective quote in quotation marks.",
+        "ar": "كلام شخصي بين معقّفات."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "Die Zahl ist gestiegen.",
+        "„Die Sprache ist der Schlüssel.“",
+        "Amira arbeitet in Stuttgart."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Que signifie : ein Drittel der Befragten",
+        "en": "What does this mean: ein Drittel der Befragten",
+        "ar": "شنوّة معناها: ein Drittel der Befragten"
+       },
+       "why": {
+        "fr": "Drittel = tiers.",
+        "en": "Drittel = third.",
+        "ar": "Drittel = الثلث."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        {
+         "fr": "un tiers des personnes interrogées",
+         "en": "a third of respondents",
+         "ar": "الثلث من اللي سألوهم"
+        },
+        {
+         "fr": "trois personnes interrogées",
+         "en": "three respondents",
+         "ar": "ثلاثة من اللي سألوهم"
+        },
+        {
+         "fr": "la troisième question",
+         "en": "the third question",
+         "ar": "السؤال الثالث"
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Die Zahl der Arbeitslosen ist ___ 3 Prozent gesunken. (de 3 % / by 3 % / بـ 3 %)",
+        "en": "Complete: Die Zahl der Arbeitslosen ist ___ 3 Prozent gesunken. (de 3 % / by 3 % / بـ 3 %)",
+        "ar": "كمّل: Die Zahl der Arbeitslosen ist ___ 3 Prozent gesunken. (de 3 % / by 3 % / بـ 3 %)"
+       },
+       "why": {
+        "fr": "um + chiffre = de (différence).",
+        "en": "um + number = by (difference).",
+        "ar": "um + رقم = بـ (الفرق)."
+       },
+       "tag": "preposition_choice",
+       "ans": [
+        [
+         "um"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "READING",
+       "obj": 1,
+       "q": {
+        "fr": "Que signifie : Am Anfang habe ich die Patienten kaum verstanden.",
+        "en": "What does this mean: Am Anfang habe ich die Patienten kaum verstanden.",
+        "ar": "شنوّة معناها: Am Anfang habe ich die Patienten kaum verstanden."
+       },
+       "why": {
+        "fr": "kaum = à peine.",
+        "en": "kaum = hardly.",
+        "ar": "kaum = بالكاد."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        {
+         "fr": "Au début je comprenais à peine les patients.",
+         "en": "At first I hardly understood the patients.",
+         "ar": "في الأوّل بالكاد كنت نفهم المرضى."
+        },
+        {
+         "fr": "Au début je comprenais bien les patients.",
+         "en": "At first I understood the patients well.",
+         "ar": "في الأوّل كنت نفهم المرضى مليح."
+        },
+        {
+         "fr": "Au début je ne voyais pas les patients.",
+         "en": "At first I didn’t see the patients.",
+         "ar": "في الأوّل ما كنتش نشوف المرضى."
+        }
+       ],
+       "ok": 0
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "tf",
+        "skill": "READING",
+        "obj": 3,
+        "q": {
+         "fr": "Texte — Vrai ou faux ? Le nombre de soignants tunisiens en Allemagne a nettement augmenté en cinq ans.",
+         "en": "Text — True or false? The number of Tunisian care workers in Germany has risen significantly in five years.",
+         "ar": "النص — صحيح ولا غالط؟ عدد الممرّضين التوانسة في ألمانيا زاد بشكل واضح في خمسة سنين."
+        },
+        "why": {
+         "fr": "Vrai : « deutlich gestiegen ».",
+         "en": "True: “deutlich gestiegen”.",
+         "ar": "صحيح: «deutlich gestiegen»."
+        },
+        "ok": true
+       },
+       {
+        "t": "mc",
+        "skill": "READING",
+        "obj": 3,
+        "q": {
+         "fr": "Texte — Que craignent les critiques ?",
+         "en": "Text — What do the critics fear?",
+         "ar": "النص — شنوّة اللي يخوّف الناقدين؟"
+        },
+        "why": {
+         "fr": "« dass Tunesien selbst Fachkräfte verliert ».",
+         "en": "“dass Tunesien selbst Fachkräfte verliert”.",
+         "ar": "«dass Tunesien selbst Fachkräfte verliert»."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         {
+          "fr": "Que la Tunisie perde ses propres travailleurs qualifiés.",
+          "en": "That Tunisia loses its own skilled workers.",
+          "ar": "اللي تونس تخسر اليد العاملة المختصّة متاعها."
+         },
+         {
+          "fr": "Que les soignants ne parlent pas assez bien.",
+          "en": "That care workers don’t speak well enough.",
+          "ar": "اللي الممرّضين ما يحكيوش مليح."
+         },
+         {
+          "fr": "Que les hôpitaux allemands ferment.",
+          "en": "That German hospitals close.",
+          "ar": "اللي السبيطارات الألمانية يسكّرو."
+         }
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : ___ einer Umfrage sind 70 Prozent zufrieden. (selon / according to / حسب)",
+         "en": "Complete: ___ einer Umfrage sind 70 Prozent zufrieden. (selon / according to / حسب)",
+         "ar": "كمّل: ___ einer Umfrage sind 70 Prozent zufrieden. (selon / according to / حسب)"
+        },
+        "why": {
+         "fr": "Laut + datif.",
+         "en": "Laut + dative.",
+         "ar": "Laut + داتيف."
+        },
+        "tag": "preposition_choice",
+        "ans": [
+         [
+          "Laut",
+          "laut"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Choisis : 50 Prozent = ___",
+         "en": "Choose: 50 Prozent = ___",
+         "ar": "اختار: 50 Prozent = ___"
+        },
+        "why": {
+         "fr": "die Hälfte.",
+         "en": "die Hälfte.",
+         "ar": "die Hälfte."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "ein Viertel",
+         "die Hälfte",
+         "die Mehrheit"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 3,
+        "q": {
+         "fr": "Résume le texte « Pflegekräfte aus Tunesien » en 2–3 phrases (qui ? quoi ? pourquoi ? quel problème ?).",
+         "en": "Summarise the text “Care workers from Tunisia” in 2–3 sentences (who? what? why? what problem?).",
+         "ar": "لخّص نص «ممرّضين من تونس» في 2–3 جمل (شكون؟ شنوّة؟ علاش؟ شنوّة المشكل؟)."
+        },
+        "why": {
+         "fr": "Utilise tes propres mots et laut / deshalb / jedoch.",
+         "en": "Use your own words and laut / deshalb / jedoch.",
+         "ar": "استعمل كلماتك وlaut / deshalb / jedoch."
+        },
+        "rubric": "B1 summary in 2-3 sentences of the text: Germany lacks care workers, therefore recruits abroad incl. Tunisia; number has risen; conditions (recognition, B1/B2); criticism that Tunisia loses skilled workers. Own words, no copying of whole sentences.",
+        "sample": "Weil in Deutschland viele Pflegekräfte fehlen, holen Kliniken immer mehr Personal aus Tunesien. Die Pflegekräfte müssen ihren Abschluss anerkennen lassen und gut Deutsch sprechen. Kritiker sagen jedoch, dass Tunesien dadurch selbst Fachkräfte verliert."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

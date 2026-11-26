@@ -1,0 +1,1385 @@
+{
+ "cefr": "A0",
+ "modules": [
+  {
+   "slug": "moi-et-mon-monde",
+   "title": {
+    "fr": "Moi et mon monde",
+    "en": "Me and my world",
+    "ar": "أنا والدنيا متاعي"
+   },
+   "description": {
+    "fr": "Origine et langues, loisirs, couleurs et objets : parler de soi et décrire ce qui nous entoure.",
+    "en": "Origin and languages, hobbies, colours and objects: talk about yourself and describe what’s around you.",
+    "ar": "الأصل واللغات، الهوايات، الألوان والحاجات: تحكي على روحك وتوصف اللي حولك."
+   },
+   "lessons": [
+    {
+     "slug": "pays-langues-nationalites",
+     "title": {
+      "fr": "Pays, langues et nationalités",
+      "en": "Countries, languages and nationalities",
+      "ar": "البلدان، اللغات والجنسيات"
+     },
+     "summary": {
+      "fr": "Dire d’où l’on vient, où l’on habite et quelles langues on parle.",
+      "en": "Say where you come from, where you live and which languages you speak.",
+      "ar": "تقول منين إنت، وين تسكن وشنوّة اللغات اللي تحكيهم."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Woher kommst du ?\n\n| Question | Réponse |\n|---|---|\n| **Woher** kommst du? (d’où viens-tu ?) | Ich komme **aus** Tunesien. |\n| **Wo** wohnst du? (où habites-tu ?) | Ich wohne **in** Sfax. |\n| **Welche Sprachen** sprichst du? | Ich spreche Arabisch, Französisch und ein bisschen Deutsch. |\n\n**aus** = origine (d’où ?) · **in** = lieu où l’on est (où ?).\n\n## Pays avec article\n\nLa plupart des pays n’ont pas d’article : *aus Tunesien, aus Deutschland, aus Frankreich*. Quelques-uns en ont un et il change après *aus* / *in* :\n\n- **die Türkei** → *aus **der** Türkei, in **der** Türkei*\n- **die Schweiz** → *aus der Schweiz*\n- **die USA** (pluriel) → *aus **den** USA, in **den** USA*\n\n## Nationalité : homme / femme\n\n| Pays | Homme | Femme | Langue |\n|---|---|---|---|\n| Tunesien | Tunesier | Tunesier**in** | Arabisch |\n| Deutschland | Deutscher | Deutsche | Deutsch |\n| Frankreich | Franzose | Französin | Französisch |\n| Marokko | Marokkaner | Marokkaner**in** | Arabisch |\n\nLes langues s’écrivent avec une **majuscule** : *Ich spreche **Englisch***.\n\n## Piège pour les francophones\n\nOn ne dit **pas** *Ich bin von Tunesien*. On dit **Ich komme aus Tunesien** ou **Ich bin Tunesier/Tunesierin**. Et pas d’article devant la nationalité : *Ich bin Tunesierin* (pas *eine Tunesierin*).",
+      "en": "## Woher kommst du?\n\n| Question | Answer |\n|---|---|\n| **Woher** kommst du? (where are you from?) | Ich komme **aus** Tunesien. |\n| **Wo** wohnst du? (where do you live?) | Ich wohne **in** Sfax. |\n| **Welche Sprachen** sprichst du? | Ich spreche Arabisch, Französisch und ein bisschen Deutsch. |\n\n**aus** = origin (from where?) · **in** = place where you are (where?).\n\n## Countries with an article\n\nMost countries have no article: *aus Tunesien, aus Deutschland, aus Frankreich*. A few do, and it changes after *aus* / *in*:\n\n- **die Türkei** → *aus **der** Türkei, in **der** Türkei*\n- **die Schweiz** → *aus der Schweiz*\n- **die USA** (plural) → *aus **den** USA, in **den** USA*\n\n## Nationality: man / woman\n\n| Country | Man | Woman | Language |\n|---|---|---|---|\n| Tunesien | Tunesier | Tunesier**in** | Arabisch |\n| Deutschland | Deutscher | Deutsche | Deutsch |\n| Frankreich | Franzose | Französin | Französisch |\n| Marokko | Marokkaner | Marokkaner**in** | Arabisch |\n\nLanguages take a **capital letter**: *Ich spreche **Englisch***.\n\n## Common trap\n\nDon’t say *Ich bin von Tunesien*. Say **Ich komme aus Tunesien** or **Ich bin Tunesier/Tunesierin**. No article before a nationality: *Ich bin Tunesierin* (not *eine Tunesierin*).",
+      "ar": "## Woher kommst du؟\n\n| السؤال | الجواب |\n|---|---|\n| **Woher** kommst du? (منين إنت؟) | Ich komme **aus** Tunesien. |\n| **Wo** wohnst du? (وين تسكن؟) | Ich wohne **in** Sfax. |\n| **Welche Sprachen** sprichst du? | Ich spreche Arabisch, Französisch und ein bisschen Deutsch. |\n\n**aus** = منين جيت (الأصل) · **in** = وين إنت توّا.\n\n## بلدان عندهم article\n\nأغلب البلدان ما عندهمش article: *aus Tunesien, aus Deutschland, aus Frankreich*. شوية برك عندهم، ويتبدّل بعد *aus* / *in*:\n\n- **die Türkei** ← *aus **der** Türkei, in **der** Türkei*\n- **die Schweiz** ← *aus der Schweiz*\n- **die USA** (جمع) ← *aus **den** USA, in **den** USA*\n\n## الجنسية: راجل / مرا\n\n| البلاد | راجل | مرا | اللغة |\n|---|---|---|---|\n| Tunesien | Tunesier | Tunesier**in** | Arabisch |\n| Deutschland | Deutscher | Deutsche | Deutsch |\n| Frankreich | Franzose | Französin | Französisch |\n| Marokko | Marokkaner | Marokkaner**in** | Arabisch |\n\nاللغات يتكتبو بـ **حرف كبير**: *Ich spreche **Englisch***.\n\n## ردّ بالك\n\nما تقولش *Ich bin von Tunesien*. قول **Ich komme aus Tunesien** ولا **Ich bin Tunesier/Tunesierin**. وما تحطّش article قدّام الجنسية: *Ich bin Tunesierin* (موش *eine Tunesierin*)."
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Dire d’où l’on vient et où l’on habite",
+        "en": "Say where you come from and where you live",
+        "ar": "تقول منين إنت ووين تسكن"
+       }
+      },
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Nommer pays, nationalités et langues",
+        "en": "Name countries, nationalities and languages",
+        "ar": "تسمّي البلدان، الجنسيات واللغات"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Choisir aus ou in, avec ou sans article",
+        "en": "Choose aus or in, with or without an article",
+        "ar": "تختار aus ولا in، بـ article ولا بلاش"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich komme aus Tunesien, aus Bizerte.",
+       "fr": "Je viens de Tunisie, de Bizerte.",
+       "en": "I come from Tunisia, from Bizerte.",
+       "ar": "أنا من تونس، من بنزرت."
+      },
+      {
+       "de": "Ich wohne jetzt in München.",
+       "fr": "J’habite maintenant à Munich.",
+       "en": "I live in Munich now.",
+       "ar": "توّا نسكن في ميونخ."
+      },
+      {
+       "de": "Ich spreche Arabisch, Französisch und ein bisschen Deutsch.",
+       "fr": "Je parle arabe, français et un peu allemand.",
+       "en": "I speak Arabic, French and a little German.",
+       "ar": "نحكي عربي، فرنساوي وشوية ألماني."
+      },
+      {
+       "de": "Sie ist Tunesierin, er ist Deutscher.",
+       "fr": "Elle est tunisienne, il est allemand.",
+       "en": "She is Tunisian, he is German.",
+       "ar": "هي تونسية، هو ألماني."
+      },
+      {
+       "de": "Meine Freundin kommt aus der Türkei.",
+       "fr": "Mon amie vient de Turquie.",
+       "en": "My friend comes from Turkey.",
+       "ar": "صاحبتي من تركيا."
+      },
+      {
+       "de": "Woher kommen Sie? – Aus Marokko.",
+       "fr": "D’où venez-vous ? – Du Maroc.",
+       "en": "Where are you from? – From Morocco.",
+       "ar": "منين حضرتك؟ – من المغرب."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Land",
+       "art": "das",
+       "pl": "Länder",
+       "pos": "NOUN",
+       "fr": "pays",
+       "en": "country",
+       "ar": "بلاد"
+      },
+      {
+       "de": "Sprache",
+       "art": "die",
+       "pl": "Sprachen",
+       "pos": "NOUN",
+       "fr": "langue",
+       "en": "language",
+       "ar": "لغة"
+      },
+      {
+       "de": "Tunesien",
+       "pos": "NOUN",
+       "fr": "Tunisie",
+       "en": "Tunisia",
+       "ar": "تونس"
+      },
+      {
+       "de": "Deutschland",
+       "pos": "NOUN",
+       "fr": "Allemagne",
+       "en": "Germany",
+       "ar": "ألمانيا"
+      },
+      {
+       "de": "Frankreich",
+       "pos": "NOUN",
+       "fr": "France",
+       "en": "France",
+       "ar": "فرنسا"
+      },
+      {
+       "de": "Tunesier / Tunesierin",
+       "pos": "NOUN",
+       "fr": "Tunisien / Tunisienne",
+       "en": "Tunisian (m/f)",
+       "ar": "تونسي / تونسية"
+      },
+      {
+       "de": "Arabisch",
+       "pos": "NOUN",
+       "fr": "arabe (langue)",
+       "en": "Arabic",
+       "ar": "العربية"
+      },
+      {
+       "de": "Französisch",
+       "pos": "NOUN",
+       "fr": "français (langue)",
+       "en": "French",
+       "ar": "الفرنساوية"
+      },
+      {
+       "de": "Englisch",
+       "pos": "NOUN",
+       "fr": "anglais (langue)",
+       "en": "English",
+       "ar": "الإنجليزية"
+      },
+      {
+       "de": "sprechen",
+       "pos": "VERB",
+       "fr": "parler (une langue)",
+       "en": "to speak",
+       "ar": "يحكي (لغة)",
+       "exDe": "Ich spreche Arabisch.",
+       "exTr": {
+        "fr": "Je parle arabe.",
+        "en": "I speak Arabic.",
+        "ar": "نحكي عربي."
+       }
+      },
+      {
+       "de": "wohnen",
+       "pos": "VERB",
+       "fr": "habiter",
+       "en": "to live (reside)",
+       "ar": "يسكن"
+      },
+      {
+       "de": "woher",
+       "pos": "ADVERB",
+       "fr": "d’où",
+       "en": "where from",
+       "ar": "منين"
+      },
+      {
+       "de": "ein bisschen",
+       "pos": "ADVERB",
+       "fr": "un peu",
+       "en": "a little",
+       "ar": "شوية"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis : Ich komme ___ Tunesien.",
+        "en": "Choose: Ich komme ___ Tunesien.",
+        "ar": "اختار: Ich komme ___ Tunesien."
+       },
+       "why": {
+        "fr": "Origine → aus.",
+        "en": "Origin → aus.",
+        "ar": "الأصل ← aus."
+       },
+       "tag": "preposition_aus_in",
+       "opts": [
+        "in",
+        "aus",
+        "von"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis : Ich wohne ___ Hamburg.",
+        "en": "Choose: Ich wohne ___ Hamburg.",
+        "ar": "اختار: Ich wohne ___ Hamburg."
+       },
+       "why": {
+        "fr": "Lieu où l’on habite → in.",
+        "en": "Place where you live → in.",
+        "ar": "البلاصة اللي تسكن فيها ← in."
+       },
+       "tag": "preposition_aus_in",
+       "opts": [
+        "in",
+        "aus",
+        "nach"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Er kommt aus ___ Türkei.",
+        "en": "Complete: Er kommt aus ___ Türkei.",
+        "ar": "كمّل: Er kommt aus ___ Türkei."
+       },
+       "why": {
+        "fr": "die Türkei → aus der Türkei.",
+        "en": "die Türkei → aus der Türkei.",
+        "ar": "die Türkei ← aus der Türkei."
+       },
+       "tag": "preposition_aus",
+       "ans": [
+        [
+         "der"
+        ]
+       ]
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Langues : majuscule en allemand.",
+        "en": "Languages: capital letter in German.",
+        "ar": "اللغات: بحرف كبير بالألماني."
+       },
+       "pairs": [
+        [
+         "Arabisch",
+         {
+          "fr": "arabe",
+          "en": "Arabic",
+          "ar": "عربي"
+         }
+        ],
+        [
+         "Französisch",
+         {
+          "fr": "français",
+          "en": "French",
+          "ar": "فرنساوي"
+         }
+        ],
+        [
+         "Englisch",
+         {
+          "fr": "anglais",
+          "en": "English",
+          "ar": "إنجليزي"
+         }
+        ],
+        [
+         "Deutsch",
+         {
+          "fr": "allemand",
+          "en": "German",
+          "ar": "ألماني"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Amira kommt aus Tunesien. Sie ist ___.",
+        "en": "Choose: Amira kommt aus Tunesien. Sie ist ___.",
+        "ar": "اختار: Amira kommt aus Tunesien. Sie ist ___."
+       },
+       "why": {
+        "fr": "Femme → -in : Tunesierin.",
+        "en": "Woman → -in: Tunesierin.",
+        "ar": "مرا ← -in: Tunesierin."
+       },
+       "tag": "job_feminine",
+       "opts": [
+        "Tunesier",
+        "Tunesierin",
+        "eine Tunesierin"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "order",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Verbe en 2e position.",
+        "en": "Verb in 2nd position.",
+        "ar": "الفعل في البلاصة الثانية."
+       },
+       "tag": "word_order_question",
+       "words": [
+        "Woher",
+        "kommst",
+        "du"
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Choisis : Wir wohnen ___ den USA.",
+         "en": "Choose: Wir wohnen ___ den USA.",
+         "ar": "اختار: Wir wohnen ___ den USA."
+        },
+        "why": {
+         "fr": "in den USA (pluriel).",
+         "en": "in den USA (plural).",
+         "ar": "in den USA (جمع)."
+        },
+        "tag": "preposition_aus_in",
+        "opts": [
+         "in",
+         "aus",
+         "bei"
+        ],
+        "ok": 0
+       },
+       {
+        "t": "fill",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Complète : ___ kommen Sie? – Aus Algerien.",
+         "en": "Complete: ___ kommen Sie? – Aus Algerien.",
+         "ar": "كمّل: ___ kommen Sie? – Aus Algerien."
+        },
+        "why": {
+         "fr": "Woher = d’où.",
+         "en": "Woher = where from.",
+         "ar": "Woher = منين."
+        },
+        "tag": "question_word",
+        "ans": [
+         [
+          "Woher"
+         ]
+        ]
+       },
+       {
+        "t": "tf",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Vrai ou faux ? Cette phrase est bien écrite : Ich spreche französisch.",
+         "en": "True or false? This sentence is spelled correctly: Ich spreche französisch.",
+         "ar": "صحيح ولا غالط؟ الجملة هذي مكتوبة صحيحة: Ich spreche französisch."
+        },
+        "why": {
+         "fr": "Faux : la langue prend une majuscule → Französisch.",
+         "en": "False: the language takes a capital → Französisch.",
+         "ar": "غالط: اللغة بحرف كبير ← Französisch."
+        },
+        "tag": "noun_capitalization",
+        "ok": false
+       },
+       {
+        "t": "tr",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : Je viens de Tunisie et j’habite à Berlin.",
+         "en": "Translate: I come from Tunisia and I live in Berlin.",
+         "ar": "ترجم: أنا من تونس ونسكن في برلين."
+        },
+        "why": {
+         "fr": "Ich komme aus Tunesien und ich wohne in Berlin.",
+         "en": "Ich komme aus Tunesien und ich wohne in Berlin.",
+         "ar": "Ich komme aus Tunesien und ich wohne in Berlin."
+        },
+        "tag": "preposition_aus_in",
+        "ans": [
+         "Ich komme aus Tunesien und ich wohne in Berlin.",
+         "Ich komme aus Tunesien und wohne in Berlin.",
+         "Ich komme aus Tunesien und ich wohne in Berlin"
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 2,
+        "q": {
+         "fr": "Choisis : Pierre kommt aus Frankreich. Er spricht ___.",
+         "en": "Choose: Pierre kommt aus Frankreich. Er spricht ___.",
+         "ar": "اختار: Pierre kommt aus Frankreich. Er spricht ___."
+        },
+        "why": {
+         "fr": "Frankreich → Französisch.",
+         "en": "Frankreich → Französisch.",
+         "ar": "Frankreich ← Französisch."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "Frankreich",
+         "Franzose",
+         "Französisch"
+        ],
+        "ok": 2
+       }
+      ]
+     }
+    },
+    {
+     "slug": "loisirs-et-gern",
+     "title": {
+      "fr": "Mes loisirs : gern, lieber, nicht gern",
+      "en": "My hobbies: gern, lieber, nicht gern",
+      "ar": "هواياتي: gern، lieber، nicht gern"
+     },
+     "summary": {
+      "fr": "Dire ce qu’on aime faire, et ce qu’on n’aime pas.",
+      "en": "Say what you like doing, and what you don’t.",
+      "ar": "تقول شنوّة تحب تعمل وشنوّة ما تحبّش."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## « Aimer faire » = verbe + gern\n\nEn allemand, on n’utilise pas un verbe « aimer » + infinitif. On conjugue le verbe d’activité et on ajoute **gern** :\n\n- *Ich **spiele gern** Fußball.* — J’aime jouer au foot.\n- *Ich **koche** nicht **gern**.* — Je n’aime pas cuisiner.\n- *Ich **lese lieber**.* — Je préfère lire.\n\n| | |\n|---|---|\n| **gern** | aimer faire |\n| **lieber** | préférer |\n| **am liebsten** | aimer le plus |\n| **nicht gern** | ne pas aimer |\n\n## Poser la question\n\n- *Was machst du **gern**?* — Qu’est-ce que tu aimes faire ?\n- ***Spielst** du **gern** Fußball?* — *Ja, sehr gern! / Nein, nicht so gern.*\n\n## Mögen + nom\n\nPour une chose (nom), on utilise **mögen** : *Ich **mag** Musik. Magst du Couscous?*\nConjugaison : ich mag · du magst · er/sie mag · wir mögen · ihr mögt · sie/Sie mögen.\n\n## Les loisirs en verbes\n\n*Fußball spielen · schwimmen · lesen · kochen · tanzen · reisen · Musik hören · Filme sehen · ins Café gehen · Freunde treffen*\n\n## Astuce\n\n**gern** se place **après le verbe conjugué** (et après les pronoms) : *Ich trinke **gern** Kaffee*. Au lieu de dire *Ich liebe…* pour tout (trop fort), dis plutôt **gern** ou **mag**.",
+      "en": "## “To like doing” = verb + gern\n\nGerman doesn’t use “like” + infinitive. You conjugate the activity verb and add **gern**:\n\n- *Ich **spiele gern** Fußball.* — I like playing football.\n- *Ich **koche** nicht **gern**.* — I don’t like cooking.\n- *Ich **lese lieber**.* — I prefer reading.\n\n| | |\n|---|---|\n| **gern** | like doing |\n| **lieber** | prefer |\n| **am liebsten** | like most of all |\n| **nicht gern** | not like |\n\n## Asking\n\n- *Was machst du **gern**?* — What do you like doing?\n- ***Spielst** du **gern** Fußball?* — *Ja, sehr gern! / Nein, nicht so gern.*\n\n## mögen + noun\n\nFor a thing (noun) use **mögen**: *Ich **mag** Musik. Magst du Couscous?*\nConjugation: ich mag · du magst · er/sie mag · wir mögen · ihr mögt · sie/Sie mögen.\n\n## Hobbies as verbs\n\n*Fußball spielen · schwimmen · lesen · kochen · tanzen · reisen · Musik hören · Filme sehen · ins Café gehen · Freunde treffen*\n\n## Tip\n\n**gern** goes **after the conjugated verb** (and after pronouns): *Ich trinke **gern** Kaffee*. Instead of *Ich liebe…* for everything (too strong), say **gern** or **mag**.",
+      "ar": "## «نحب نعمل» = فعل + gern\n\nبالألماني ما نقولوش «نحب» + مصدر. نصرّفو فعل النشاط ونزيدو **gern**:\n\n- *Ich **spiele gern** Fußball.* — نحب نلعب الكورة.\n- *Ich **koche** nicht **gern**.* — ما نحبّش نطيّب.\n- *Ich **lese lieber**.* — نفضّل نقرا.\n\n| | |\n|---|---|\n| **gern** | نحب نعمل |\n| **lieber** | نفضّل |\n| **am liebsten** | أكثر حاجة نحبها |\n| **nicht gern** | ما نحبّش |\n\n## كيفاش تسأل\n\n- *Was machst du **gern**?* — شنوّة تحب تعمل؟\n- ***Spielst** du **gern** Fußball?* — *Ja, sehr gern! / Nein, nicht so gern.*\n\n## mögen + اسم\n\nلحاجة (اسم) نستعملو **mögen**: *Ich **mag** Musik. Magst du Couscous?*\nالتصريف: ich mag · du magst · er/sie mag · wir mögen · ihr mögt · sie/Sie mögen.\n\n## الهوايات\n\n*Fußball spielen · schwimmen · lesen · kochen · tanzen · reisen · Musik hören · Filme sehen · ins Café gehen · Freunde treffen*\n\n## نصيحة\n\n**gern** تجي **بعد الفعل المصرّف**: *Ich trinke **gern** Kaffee*. عوض ما تقول *Ich liebe…* على كل شي (قوية برشا)، قول **gern** ولا **mag**."
+     },
+     "obj": [
+      {
+       "skill": "SPEAKING",
+       "d": {
+        "fr": "Dire ce qu’on aime / préfère faire",
+        "en": "Say what you like / prefer doing",
+        "ar": "تقول شنوّة تحب / تفضّل تعمل"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Placer gern, lieber, am liebsten",
+        "en": "Place gern, lieber, am liebsten",
+        "ar": "تحطّ gern، lieber، am liebsten في بلاصتهم"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Conjuguer mögen avec un nom",
+        "en": "Conjugate mögen with a noun",
+        "ar": "تصرّف mögen مع اسم"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich spiele gern Fußball.",
+       "fr": "J’aime jouer au foot.",
+       "en": "I like playing football.",
+       "ar": "نحب نلعب الكورة."
+      },
+      {
+       "de": "Meine Schwester tanzt gern, aber sie kocht nicht gern.",
+       "fr": "Ma sœur aime danser, mais elle n’aime pas cuisiner.",
+       "en": "My sister likes dancing, but she doesn’t like cooking.",
+       "ar": "أختي تحب تشطح، أما ما تحبّش تطيّب."
+      },
+      {
+       "de": "Ich trinke lieber Tee als Kaffee.",
+       "fr": "Je préfère le thé au café.",
+       "en": "I prefer tea to coffee.",
+       "ar": "نفضّل التاي على القهوة."
+      },
+      {
+       "de": "Am liebsten gehe ich mit Freunden ans Meer.",
+       "fr": "Ce que j’aime le plus, c’est aller à la mer avec des amis.",
+       "en": "Most of all I like going to the sea with friends.",
+       "ar": "أكثر حاجة نحبها نمشي للبحر مع صحابي."
+      },
+      {
+       "de": "Magst du Musik? – Ja, ich mag Rap.",
+       "fr": "Tu aimes la musique ? – Oui, j’aime le rap.",
+       "en": "Do you like music? – Yes, I like rap.",
+       "ar": "تحب الموسيقى؟ – إيه، نحب الراب."
+      },
+      {
+       "de": "Was machst du gern am Wochenende?",
+       "fr": "Qu’est-ce que tu aimes faire le week-end ?",
+       "en": "What do you like doing at the weekend?",
+       "ar": "شنوّة تحب تعمل في الويكاند؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "gern",
+       "pos": "ADVERB",
+       "fr": "volontiers (aimer faire)",
+       "en": "gladly (like doing)",
+       "ar": "بالخاطر (نحب نعمل)"
+      },
+      {
+       "de": "lieber",
+       "pos": "ADVERB",
+       "fr": "plutôt (préférer)",
+       "en": "rather (prefer)",
+       "ar": "خير (نفضّل)"
+      },
+      {
+       "de": "am liebsten",
+       "pos": "ADVERB",
+       "fr": "le plus volontiers",
+       "en": "most of all",
+       "ar": "أكثر حاجة"
+      },
+      {
+       "de": "mögen",
+       "pos": "VERB",
+       "fr": "aimer (bien)",
+       "en": "to like",
+       "ar": "يحب",
+       "exDe": "Ich mag Couscous.",
+       "exTr": {
+        "fr": "J’aime le couscous.",
+        "en": "I like couscous.",
+        "ar": "نحب الكسكسي."
+       }
+      },
+      {
+       "de": "spielen",
+       "pos": "VERB",
+       "fr": "jouer",
+       "en": "to play",
+       "ar": "يلعب"
+      },
+      {
+       "de": "schwimmen",
+       "pos": "VERB",
+       "fr": "nager",
+       "en": "to swim",
+       "ar": "يعوم"
+      },
+      {
+       "de": "kochen",
+       "pos": "VERB",
+       "fr": "cuisiner",
+       "en": "to cook",
+       "ar": "يطيّب"
+      },
+      {
+       "de": "tanzen",
+       "pos": "VERB",
+       "fr": "danser",
+       "en": "to dance",
+       "ar": "يشطح"
+      },
+      {
+       "de": "reisen",
+       "pos": "VERB",
+       "fr": "voyager",
+       "en": "to travel",
+       "ar": "يسافر"
+      },
+      {
+       "de": "Musik hören",
+       "pos": "PHRASE",
+       "fr": "écouter de la musique",
+       "en": "to listen to music",
+       "ar": "يسمع موسيقى"
+      },
+      {
+       "de": "Freunde treffen",
+       "pos": "PHRASE",
+       "fr": "voir des amis",
+       "en": "to meet friends",
+       "ar": "يتلاقى بصحابو"
+      },
+      {
+       "de": "Hobby",
+       "art": "das",
+       "pl": "Hobbys",
+       "pos": "NOUN",
+       "fr": "loisir",
+       "en": "hobby",
+       "ar": "هواية"
+      },
+      {
+       "de": "Wochenende",
+       "art": "das",
+       "pl": "Wochenenden",
+       "pos": "NOUN",
+       "fr": "week-end",
+       "en": "weekend",
+       "ar": "الويكاند"
+      }
+     ],
+     "practice": [
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : J’aime nager.",
+        "en": "Choose: I like swimming.",
+        "ar": "اختار: نحب نعوم."
+       },
+       "why": {
+        "fr": "Verbe conjugué + gern.",
+        "en": "Conjugated verb + gern.",
+        "ar": "فعل مصرّف + gern."
+       },
+       "tag": "word_order",
+       "opts": [
+        "Ich gern schwimme.",
+        "Ich schwimme gern.",
+        "Ich mag schwimmen gern."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Complète : Tee oder Kaffee? – Ich trinke ___ Tee. (préférer / prefer / نفضّل)",
+        "en": "Complete: Tee oder Kaffee? – Ich trinke ___ Tee. (préférer / prefer / نفضّل)",
+        "ar": "كمّل: Tee oder Kaffee? – Ich trinke ___ Tee. (préférer / prefer / نفضّل)"
+       },
+       "why": {
+        "fr": "lieber = préférer.",
+        "en": "lieber = prefer.",
+        "ar": "lieber = نفضّل."
+       },
+       "tag": "vocabulary_choice",
+       "ans": [
+        [
+         "lieber"
+        ]
+       ]
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Du ___ Musik, oder? (mögen)",
+        "en": "Complete: Du ___ Musik, oder? (mögen)",
+        "ar": "كمّل: Du ___ Musik, oder? (mögen)"
+       },
+       "why": {
+        "fr": "du magst.",
+        "en": "du magst.",
+        "ar": "du magst."
+       },
+       "tag": "verb_conjugation",
+       "ans": [
+        [
+         "magst"
+        ]
+       ]
+      },
+      {
+       "t": "order",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Remets les mots dans l’ordre.",
+        "en": "Put the words in the right order.",
+        "ar": "رتّب الكلمات."
+       },
+       "why": {
+        "fr": "Verbe en 2e position, gern juste après.",
+        "en": "Verb in 2nd position, gern right after.",
+        "ar": "الفعل ثاني، وgern وراه طول."
+       },
+       "tag": "word_order",
+       "words": [
+        "Am",
+        "Wochenende",
+        "spiele",
+        "ich",
+        "gern",
+        "Fußball"
+       ]
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Les loisirs.",
+        "en": "Hobbies.",
+        "ar": "الهوايات."
+       },
+       "pairs": [
+        [
+         "kochen",
+         {
+          "fr": "cuisiner",
+          "en": "to cook",
+          "ar": "يطيّب"
+         }
+        ],
+        [
+         "tanzen",
+         {
+          "fr": "danser",
+          "en": "to dance",
+          "ar": "يشطح"
+         }
+        ],
+        [
+         "reisen",
+         {
+          "fr": "voyager",
+          "en": "to travel",
+          "ar": "يسافر"
+         }
+        ],
+        [
+         "schwimmen",
+         {
+          "fr": "nager",
+          "en": "to swim",
+          "ar": "يعوم"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "SPEAKING",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : Spielst du gern Tennis? – Nein, …",
+        "en": "Choose: Spielst du gern Tennis? – Nein, …",
+        "ar": "اختار: Spielst du gern Tennis? – Nein, …"
+       },
+       "why": {
+        "fr": "Réponse négative naturelle : nicht so gern.",
+        "en": "Natural negative answer: nicht so gern.",
+        "ar": "جواب سلبي طبيعي: nicht so gern."
+       },
+       "tag": "negation",
+       "opts": [
+        "nicht so gern.",
+        "kein gern.",
+        "gern nicht."
+       ],
+       "ok": 0
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Complète : Wir ___ Pizza. (mögen)",
+         "en": "Complete: Wir ___ Pizza. (mögen)",
+         "ar": "كمّل: Wir ___ Pizza. (mögen)"
+        },
+        "why": {
+         "fr": "wir mögen.",
+         "en": "wir mögen.",
+         "ar": "wir mögen."
+        },
+        "tag": "verb_conjugation",
+        "ans": [
+         [
+          "mögen"
+         ]
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Choisis : Ce que je préfère, c’est lire. → ___ lese ich.",
+         "en": "Choose: What I like most is reading. → ___ lese ich.",
+         "ar": "اختار: أكثر حاجة نحبها القراية. ← ___ lese ich."
+        },
+        "why": {
+         "fr": "am liebsten = le plus.",
+         "en": "am liebsten = most of all.",
+         "ar": "am liebsten = أكثر حاجة."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "Gern",
+         "Lieber",
+         "Am liebsten"
+        ],
+        "ok": 2
+       },
+       {
+        "t": "tf",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Vrai ou faux ? Ich koche nicht gern. = Je n’aime pas cuisiner.",
+         "en": "True or false? Ich koche nicht gern. = I don’t like cooking.",
+         "ar": "صحيح ولا غالط؟ Ich koche nicht gern. = ما نحبّش نطيّب."
+        },
+        "why": {
+         "fr": "Vrai : nicht gern = ne pas aimer faire.",
+         "en": "True: nicht gern = not like doing.",
+         "ar": "صحيح: nicht gern = ما نحبّش."
+        },
+        "ok": true
+       },
+       {
+        "t": "tr",
+        "skill": "SPEAKING",
+        "obj": 1,
+        "q": {
+         "fr": "Traduis : J’aime voyager.",
+         "en": "Translate: I like travelling.",
+         "ar": "ترجم: نحب نسافر."
+        },
+        "why": {
+         "fr": "Ich reise gern.",
+         "en": "Ich reise gern.",
+         "ar": "Ich reise gern."
+        },
+        "tag": "word_order",
+        "ans": [
+         "Ich reise gern.",
+         "Ich reise gern",
+         "Ich reise gerne."
+        ]
+       },
+       {
+        "t": "short",
+        "skill": "WRITING",
+        "obj": 1,
+        "q": {
+         "fr": "Écris 2 phrases : ce que tu aimes faire le week-end et ce que tu n’aimes pas faire.",
+         "en": "Write 2 sentences: what you like doing at the weekend and what you don’t like doing.",
+         "ar": "اكتب جملتين: شنوّة تحب تعمل في الويكاند وشنوّة ما تحبّش."
+        },
+        "why": {
+         "fr": "Utilise gern et nicht gern après le verbe.",
+         "en": "Use gern and nicht gern after the verb.",
+         "ar": "استعمل gern و nicht gern بعد الفعل."
+        },
+        "rubric": "Two correct A0 sentences: one with 'verb + gern', one with 'verb + nicht gern'. Verb in second position.",
+        "sample": "Am Wochenende spiele ich gern Fußball. Ich koche nicht gern."
+       }
+      ]
+     }
+    },
+    {
+     "slug": "couleurs-objets-adjectifs",
+     "title": {
+      "fr": "Couleurs, objets et premiers adjectifs",
+      "en": "Colours, objects and first adjectives",
+      "ar": "الألوان، الحاجات وأوّل صفات"
+     },
+     "summary": {
+      "fr": "Décrire un objet : Das ist ein Tisch. Der Tisch ist groß und braun.",
+      "en": "Describe an object: Das ist ein Tisch. Der Tisch ist groß und braun.",
+      "ar": "توصف حاجة: Das ist ein Tisch. Der Tisch ist groß und braun."
+     },
+     "min": 25,
+     "explain": {
+      "fr": "## Was ist das ?\n\n- *Was ist das?* — Qu’est-ce que c’est ?\n- *Das ist **ein** Stuhl / **eine** Lampe / **ein** Handy.* — C’est une chaise / une lampe / un portable.\n- *Das sind Bücher.* — Ce sont des livres (pluriel, sans article).\n\n## Décrire : sein + adjectif\n\nAprès **sein**, l’adjectif ne change **jamais** : *Der Tisch ist **groß**. Die Lampe ist **groß**. Die Bücher sind **groß**.*\n\n| Contraires | |\n|---|---|\n| groß ↔ klein | grand ↔ petit |\n| neu ↔ alt | neuf ↔ vieux |\n| teuer ↔ billig | cher ↔ bon marché |\n| schön ↔ hässlich | beau ↔ laid |\n| lang ↔ kurz | long ↔ court |\n\n## Les couleurs\n\n**rot** rouge · **blau** bleu · **grün** vert · **gelb** jaune · **schwarz** noir · **weiß** blanc · **grau** gris · **braun** marron · **orange** orange · **rosa** rose · **lila** violet\n\n*Welche Farbe hat dein Auto?* — *Es ist **rot**.* · Clair / foncé : **hell**blau, **dunkel**grün.\n\n## Pronom : er, sie, es\n\nPour reprendre un objet, le pronom suit **l’article** : *der Tisch → **er** ist neu · die Lampe → **sie** ist alt · das Handy → **es** ist teuer*. Attention : **er** pour une table (en français « elle » !).\n\n## Astuce mémoire\n\nLe drapeau tunisien : *Die Flagge ist **rot** und **weiß***. Le drapeau allemand : ***schwarz**, **rot**, **gold***.",
+      "en": "## Was ist das?\n\n- *Was ist das?* — What is it?\n- *Das ist **ein** Stuhl / **eine** Lampe / **ein** Handy.* — It’s a chair / a lamp / a mobile phone.\n- *Das sind Bücher.* — These are books (plural, no article).\n\n## Describing: sein + adjective\n\nAfter **sein**, the adjective **never** changes: *Der Tisch ist **groß**. Die Lampe ist **groß**. Die Bücher sind **groß**.*\n\n| Opposites | |\n|---|---|\n| groß ↔ klein | big ↔ small |\n| neu ↔ alt | new ↔ old |\n| teuer ↔ billig | expensive ↔ cheap |\n| schön ↔ hässlich | beautiful ↔ ugly |\n| lang ↔ kurz | long ↔ short |\n\n## Colours\n\n**rot** red · **blau** blue · **grün** green · **gelb** yellow · **schwarz** black · **weiß** white · **grau** grey · **braun** brown · **orange** orange · **rosa** pink · **lila** purple\n\n*Welche Farbe hat dein Auto?* — *Es ist **rot**.* · Light / dark: **hell**blau, **dunkel**grün.\n\n## Pronoun: er, sie, es\n\nTo refer back to an object, the pronoun follows **the article**: *der Tisch → **er** ist neu · die Lampe → **sie** ist alt · das Handy → **es** ist teuer*. So a table is **er** (“he”)!\n\n## Memory tip\n\nThe Tunisian flag: *Die Flagge ist **rot** und **weiß***. The German flag: ***schwarz**, **rot**, **gold***.",
+      "ar": "## Was ist das؟\n\n- *Was ist das?* — شنوّة هذا؟\n- *Das ist **ein** Stuhl / **eine** Lampe / **ein** Handy.* — هذا كرسي / هذي لمبة / هذا تليفون.\n- *Das sind Bücher.* — هاذوما كتب (جمع، بلا article).\n\n## توصف: sein + صفة\n\nبعد **sein**، الصفة **ما تتبدّلش أبدًا**: *Der Tisch ist **groß**. Die Lampe ist **groß**. Die Bücher sind **groß**.*\n\n| الأضداد | |\n|---|---|\n| groß ↔ klein | كبير ↔ صغير |\n| neu ↔ alt | جديد ↔ قديم |\n| teuer ↔ billig | غالي ↔ رخيص |\n| schön ↔ hässlich | مزيان ↔ خايب |\n| lang ↔ kurz | طويل ↔ قصير |\n\n## الألوان\n\n**rot** أحمر · **blau** أزرق · **grün** أخضر · **gelb** أصفر · **schwarz** أكحل · **weiß** أبيض · **grau** رمادي · **braun** قهوي · **orange** برتقالي · **rosa** روز · **lila** موف\n\n*Welche Farbe hat dein Auto?* — *Es ist **rot**.* · فاتح / غامق: **hell**blau، **dunkel**grün.\n\n## الضمير: er، sie، es\n\nباش ترجع لحاجة، الضمير يتبع **الـ article**: *der Tisch ← **er** ist neu · die Lampe ← **sie** ist alt · das Handy ← **es** ist teuer*. يعني الطاولة = **er** (هو)!\n\n## باش تتفكّر\n\nعلم تونس: *Die Flagge ist **rot** und **weiß***. علم ألمانيا: ***schwarz**, **rot**, **gold***."
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Nommer les couleurs et des objets du quotidien",
+        "en": "Name colours and everyday objects",
+        "ar": "تسمّي الألوان والحاجات اليومية"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Décrire avec sein + adjectif invariable",
+        "en": "Describe with sein + unchanging adjective",
+        "ar": "توصف بـ sein + صفة ما تتبدّلش"
+       }
+      },
+      {
+       "skill": "GRAMMAR",
+       "d": {
+        "fr": "Reprendre un nom avec er, sie, es",
+        "en": "Refer back to a noun with er, sie, es",
+        "ar": "ترجع للاسم بـ er، sie، es"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Was ist das? – Das ist ein Stuhl.",
+       "fr": "Qu’est-ce que c’est ? – C’est une chaise.",
+       "en": "What’s that? – It’s a chair.",
+       "ar": "شنوّة هذا؟ – هذا كرسي."
+      },
+      {
+       "de": "Der Tisch ist alt, aber er ist schön.",
+       "fr": "La table est vieille, mais elle est belle.",
+       "en": "The table is old, but it is beautiful.",
+       "ar": "الطاولة قديمة، أما مزيانة."
+      },
+      {
+       "de": "Mein Handy ist schwarz und neu.",
+       "fr": "Mon portable est noir et neuf.",
+       "en": "My phone is black and new.",
+       "ar": "التليفون متاعي أكحل وجديد."
+      },
+      {
+       "de": "Die Tasche ist sehr teuer.",
+       "fr": "Le sac est très cher.",
+       "en": "The bag is very expensive.",
+       "ar": "الساك غالي برشا."
+      },
+      {
+       "de": "Welche Farbe hat die Flagge von Tunesien? – Rot und weiß.",
+       "fr": "De quelle couleur est le drapeau tunisien ? – Rouge et blanc.",
+       "en": "What colour is the Tunisian flag? – Red and white.",
+       "ar": "شنوّة لون علم تونس؟ – أحمر وأبيض."
+      },
+      {
+       "de": "Die Lampe ist kaputt.",
+       "fr": "La lampe est cassée.",
+       "en": "The lamp is broken.",
+       "ar": "اللمبة مكسّرة."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "rot",
+       "pos": "ADJECTIVE",
+       "fr": "rouge",
+       "en": "red",
+       "ar": "أحمر"
+      },
+      {
+       "de": "blau",
+       "pos": "ADJECTIVE",
+       "fr": "bleu",
+       "en": "blue",
+       "ar": "أزرق"
+      },
+      {
+       "de": "grün",
+       "pos": "ADJECTIVE",
+       "fr": "vert",
+       "en": "green",
+       "ar": "أخضر"
+      },
+      {
+       "de": "gelb",
+       "pos": "ADJECTIVE",
+       "fr": "jaune",
+       "en": "yellow",
+       "ar": "أصفر"
+      },
+      {
+       "de": "schwarz",
+       "pos": "ADJECTIVE",
+       "fr": "noir",
+       "en": "black",
+       "ar": "أكحل"
+      },
+      {
+       "de": "weiß",
+       "pos": "ADJECTIVE",
+       "fr": "blanc",
+       "en": "white",
+       "ar": "أبيض"
+      },
+      {
+       "de": "groß",
+       "pos": "ADJECTIVE",
+       "fr": "grand",
+       "en": "big",
+       "ar": "كبير"
+      },
+      {
+       "de": "klein",
+       "pos": "ADJECTIVE",
+       "fr": "petit",
+       "en": "small",
+       "ar": "صغير"
+      },
+      {
+       "de": "teuer",
+       "pos": "ADJECTIVE",
+       "fr": "cher",
+       "en": "expensive",
+       "ar": "غالي"
+      },
+      {
+       "de": "billig",
+       "pos": "ADJECTIVE",
+       "fr": "bon marché",
+       "en": "cheap",
+       "ar": "رخيص"
+      },
+      {
+       "de": "kaputt",
+       "pos": "ADJECTIVE",
+       "fr": "cassé, en panne",
+       "en": "broken",
+       "ar": "مكسّر، مدڨدڨ"
+      },
+      {
+       "de": "Tisch",
+       "art": "der",
+       "pl": "Tische",
+       "pos": "NOUN",
+       "fr": "table",
+       "en": "table",
+       "ar": "طاولة"
+      },
+      {
+       "de": "Stuhl",
+       "art": "der",
+       "pl": "Stühle",
+       "pos": "NOUN",
+       "fr": "chaise",
+       "en": "chair",
+       "ar": "كرسي"
+      },
+      {
+       "de": "Tasche",
+       "art": "die",
+       "pl": "Taschen",
+       "pos": "NOUN",
+       "fr": "sac",
+       "en": "bag",
+       "ar": "ساك"
+      },
+      {
+       "de": "Farbe",
+       "art": "die",
+       "pl": "Farben",
+       "pos": "NOUN",
+       "fr": "couleur",
+       "en": "colour",
+       "ar": "لون"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Relie chaque élément à sa traduction.",
+        "en": "Match each item with its translation.",
+        "ar": "اربط كل كلمة بمعناها."
+       },
+       "why": {
+        "fr": "Les couleurs.",
+        "en": "Colours.",
+        "ar": "الألوان."
+       },
+       "pairs": [
+        [
+         "rot",
+         {
+          "fr": "rouge",
+          "en": "red",
+          "ar": "أحمر"
+         }
+        ],
+        [
+         "grün",
+         {
+          "fr": "vert",
+          "en": "green",
+          "ar": "أخضر"
+         }
+        ],
+        [
+         "schwarz",
+         {
+          "fr": "noir",
+          "en": "black",
+          "ar": "أكحل"
+         }
+        ],
+        [
+         "gelb",
+         {
+          "fr": "jaune",
+          "en": "yellow",
+          "ar": "أصفر"
+         }
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 2,
+       "q": {
+        "fr": "Choisis : Die Lampen sind ___.",
+        "en": "Choose: Die Lampen sind ___.",
+        "ar": "اختار: Die Lampen sind ___."
+       },
+       "why": {
+        "fr": "Après sein, l’adjectif ne change pas.",
+        "en": "After sein the adjective doesn’t change.",
+        "ar": "بعد sein الصفة ما تتبدّلش."
+       },
+       "tag": "adjective_ending",
+       "opts": [
+        "neue",
+        "neu",
+        "neuen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Choisis : Der Stuhl ist alt. ___ ist kaputt.",
+        "en": "Choose: Der Stuhl ist alt. ___ ist kaputt.",
+        "ar": "اختار: Der Stuhl ist alt. ___ ist kaputt."
+       },
+       "why": {
+        "fr": "der Stuhl → er.",
+        "en": "der Stuhl → er.",
+        "ar": "der Stuhl ← er."
+       },
+       "tag": "pronoun",
+       "opts": [
+        "Er",
+        "Sie",
+        "Es"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "GRAMMAR",
+       "obj": 3,
+       "q": {
+        "fr": "Complète : Wo ist das Handy? – ___ ist auf dem Tisch.",
+        "en": "Complete: Wo ist das Handy? – ___ ist auf dem Tisch.",
+        "ar": "كمّل: Wo ist das Handy? – ___ ist auf dem Tisch."
+       },
+       "why": {
+        "fr": "das Handy → es.",
+        "en": "das Handy → es.",
+        "ar": "das Handy ← es."
+       },
+       "tag": "pronoun",
+       "ans": [
+        [
+         "Es"
+        ]
+       ]
+      },
+      {
+       "t": "mc",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Choisis : groß ↔ ___",
+        "en": "Choose: groß ↔ ___",
+        "ar": "اختار: groß ↔ ___"
+       },
+       "why": {
+        "fr": "Contraire de groß : klein.",
+        "en": "Opposite of groß: klein.",
+        "ar": "عكس groß: klein."
+       },
+       "tag": "vocabulary_choice",
+       "opts": [
+        "klein",
+        "kurz",
+        "billig"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Complète : Das ist ___ Tasche. (une / a / ساك)",
+        "en": "Complete: Das ist ___ Tasche. (une / a / ساك)",
+        "ar": "كمّل: Das ist ___ Tasche. (une / a / ساك)"
+       },
+       "why": {
+        "fr": "die Tasche → eine.",
+        "en": "die Tasche → eine.",
+        "ar": "die Tasche ← eine."
+       },
+       "tag": "article_indefinite",
+       "ans": [
+        [
+         "eine"
+        ]
+       ]
+      }
+     ],
+     "check": {
+      "pass": 75,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "GRAMMAR",
+        "obj": 3,
+        "q": {
+         "fr": "Choisis : Die Tasche ist schön. ___ ist aus Tunesien.",
+         "en": "Choose: Die Tasche ist schön. ___ ist aus Tunesien.",
+         "ar": "اختار: Die Tasche ist schön. ___ ist aus Tunesien."
+        },
+        "why": {
+         "fr": "die Tasche → sie.",
+         "en": "die Tasche → sie.",
+         "ar": "die Tasche ← sie."
+        },
+        "tag": "pronoun",
+        "opts": [
+         "Er",
+         "Sie",
+         "Es"
+        ],
+        "ok": 1
+       },
+       {
+        "t": "tf",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Vrai ou faux ? teuer et billig sont des contraires.",
+         "en": "True or false? teuer and billig are opposites.",
+         "ar": "صحيح ولا غالط؟ teuer و billig عكس بعضهم."
+        },
+        "why": {
+         "fr": "Vrai : cher ↔ bon marché.",
+         "en": "True: expensive ↔ cheap.",
+         "ar": "صحيح: غالي ↔ رخيص."
+        },
+        "ok": true
+       },
+       {
+        "t": "fill",
+        "skill": "GRAMMAR",
+        "obj": 2,
+        "q": {
+         "fr": "Complète : Das Auto ___ weiß. (sein)",
+         "en": "Complete: Das Auto ___ weiß. (sein)",
+         "ar": "كمّل: Das Auto ___ weiß. (sein)"
+        },
+        "why": {
+         "fr": "das Auto → ist.",
+         "en": "das Auto → ist.",
+         "ar": "das Auto ← ist."
+        },
+        "tag": "verb_sein",
+        "ans": [
+         [
+          "ist"
+         ]
+        ]
+       },
+       {
+        "t": "tr",
+        "skill": "WRITING",
+        "obj": 2,
+        "q": {
+         "fr": "Traduis : La table est grande et marron.",
+         "en": "Translate: The table is big and brown.",
+         "ar": "ترجم: الطاولة كبيرة وقهوية."
+        },
+        "why": {
+         "fr": "Der Tisch ist groß und braun.",
+         "en": "Der Tisch ist groß und braun.",
+         "ar": "Der Tisch ist groß und braun."
+        },
+        "tag": "adjective_ending",
+        "ans": [
+         "Der Tisch ist groß und braun.",
+         "Der Tisch ist groß und braun"
+        ]
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Choisis : Die Flagge von Deutschland ist schwarz, rot und ___.",
+         "en": "Choose: Die Flagge von Deutschland ist schwarz, rot und ___.",
+         "ar": "اختار: Die Flagge von Deutschland ist schwarz, rot und ___."
+        },
+        "why": {
+         "fr": "Schwarz-Rot-Gold.",
+         "en": "Black-red-gold.",
+         "ar": "أكحل-أحمر-ذهبي."
+        },
+        "tag": "vocabulary_choice",
+        "opts": [
+         "blau",
+         "gold",
+         "grün"
+        ],
+        "ok": 1
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

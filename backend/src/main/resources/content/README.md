@@ -5,6 +5,8 @@ The official curriculum, loaded into the database at every API start by `Content
 - `course.json`: the course (slug, title, description).
 - `level-<cefr>-<n>.json`: a level, possibly split over several files; files of the same `cefr` are
   merged in file-name order (modules appended). Level metadata comes from the first file.
+- `level-<cefr>-9.json` holds the level **exam** module, so it is always the last lesson of the level.
+  Add new modules in files `-1` … `-8` (single digit: `-10` would sort before `-2`).
 
 **Never rename a `slug`** of a published module or lesson: the row ids are derived from the slug path,
 so a new slug creates a new lesson and students lose the progress attached to the old one. Fixing a
