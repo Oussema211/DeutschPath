@@ -125,7 +125,8 @@ class LiveTutorIT extends IntegrationTest {
     String instruction = req.at("/bidiGenerateContentSetup/systemInstruction/parts/0/text").asText();
     assertThat(instruction)
         .contains("You are the German teacher of DeutschPath")
-        .contains("First name: Test Student")
+        .containsPattern("- First name: Test\\R")
+        .doesNotContain("Test Student")
         .contains("How to talk to this student: Absolute beginner")
         .contains("LIVE VOICE CONVERSATION")
         .contains("chose to talk with you in Tunisian Derja");

@@ -12,6 +12,10 @@ RUN pnpm build
 
 FROM nginx:1.27-alpine
 ENV API_UPSTREAM=http://api:8088
+# Literal "$host" (nginx variable) unless the API is a separate public host; see nginx.conf.
+ENV API_HOST=\$host
+# Only these two are substituted, so nginx's own $variables are left untouched.
+ENV NGINX_ENVSUBST_FILTER=^API_
 COPY nginx.conf /etc/nginx/templates/default.conf.template
 COPY --from=build /src/dist/frontend/browser /usr/share/nginx/html
 # Unprivileged: nginx listens on 8080 and writes only to /tmp-backed paths.

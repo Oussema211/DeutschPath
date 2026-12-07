@@ -65,5 +65,9 @@ public record AiProperties(
       @DecimalMin("0") double inputPerMillion,
       @DecimalMin("0") double outputPerMillion,
       @DecimalMin("0") double lightInputPerMillion,
-      @DecimalMin("0") double lightOutputPerMillion) {}
+      @DecimalMin("0") double lightOutputPerMillion,
+      /* Server voice (TTS), USD per 1M characters spoken; 0 = not estimated. */
+      @DecimalMin("0") double voicePerMillionChars,
+      /* Live voice calls, USD per minute of call; 0 = not estimated. */
+      @DecimalMin("0") double livePerMinute) {}
 }

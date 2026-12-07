@@ -86,7 +86,8 @@ class AiUsageRepository {
     return n == null ? 0 : n;
   }
 
-  record FeatureTotal(String feature, long requests, long inputTokens, long outputTokens, long audioSeconds, long students) {}
+  record FeatureTotal(
+      String feature, long requests, long inputTokens, long outputTokens, long audioSeconds, long characters, long students) {}
 
   List<FeatureTotal> totalsSince(LocalDate from) {
     List<FeatureTotal> rows = new java.util.ArrayList<>(jdbc.query(
@@ -96,7 +97,7 @@ class AiUsageRepository {
         from ai_usage_daily where usage_date >= ? group by feature order by feature
         """,
         (rs, n) -> new FeatureTotal(rs.getString("feature"), rs.getLong("r"), rs.getLong("i"), rs.getLong("o"),
-            rs.getLong("a"), rs.getLong("s")),
+            rs.getLong("a"), 0, rs.getLong("s")),
         from));
     rows.addAll(jdbc.query(
         """
@@ -104,7 +105,23 @@ class AiUsageRepository {
                coalesce(sum(output_tokens),0) o, 0 a, count(distinct user_id) s
         from tutor_usage_daily where usage_date >= ?
         """,
-        (rs, n) -> new FeatureTotal("TUTOR", rs.getLong("r"), rs.getLong("i"), rs.getLong("o"), 0, rs.getLong("s")),
+        (rs, n) -> new FeatureTotal("TUTOR", rs.getLong("r"), rs.getLong("i"), rs.getLong("o"), 0, 0, rs.getLong("s")),
+        from));
+    // The teacher's server voice: characters spoken.
+    rows.addAll(jdbc.query(
+        """
+        select coalesce(sum(requests),0) r, coalesce(sum(characters),0) c, count(distinct user_id) s
+        from tutor_voice_usage_daily where usage_date >= ?
+        """,
+        (rs, n) -> new FeatureTotal("VOICE", rs.getLong("r"), 0, 0, 0, rs.getLong("c"), rs.getLong("s")),
+        from));
+    // Live voice calls: seconds used (still-open calls count with their reservation, as the quota does).
+    rows.addAll(jdbc.query(
+        """
+        select count(*) r, coalesce(sum(coalesce(used_seconds, reserved_seconds)),0) a, count(distinct user_id) s
+        from tutor_live_sessions where usage_date >= ?
+        """,
+        (rs, n) -> new FeatureTotal("LIVE", rs.getLong("r"), 0, 0, rs.getLong("a"), 0, rs.getLong("s")),
         from));
     return rows;
   }
@@ -114,9 +131,11 @@ class AiUsageRepository {
         """
         select count(distinct user_id) from (
           select user_id from ai_usage_daily where usage_date >= ?
-          union select user_id from tutor_usage_daily where usage_date >= ?) u
+          union select user_id from tutor_usage_daily where usage_date >= ?
+          union select user_id from tutor_voice_usage_daily where usage_date >= ?
+          union select user_id from tutor_live_sessions where usage_date >= ?) u
         """,
-        Long.class, from, from);
+        Long.class, from, from, from, from);
     return n == null ? 0 : n;
   }
 }

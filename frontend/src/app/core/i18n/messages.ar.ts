@@ -809,6 +809,7 @@ export const ar: Messages = {
   "admin.ai.tokensIn": "توكنز داخلة",
   "admin.ai.tokensOut": "توكنز خارجة",
   "admin.ai.audio": "صوت (ث)",
+  "admin.ai.characters": "حروف الصوت",
   "admin.ai.students": "التلاميذ",
   "admin.ai.note": "من {from}. تقدير حسب الأسعار المضبوطة (AI_PRICE_*)، بلا أداءات وصرف.",
   'nav.subscription': 'الاشتراك',

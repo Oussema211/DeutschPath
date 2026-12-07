@@ -10,7 +10,8 @@ spring:
       # Tomcat's 30 s default cut slow or long answers mid-stream.
       request-timeout: ${MVC_ASYNC_TIMEOUT:PT3M}
   datasource:
-    url: ${DB_URL:jdbc:postgresql://localhost:5433/deutschpath}
+    # Either a full JDBC URL (DB_URL) or its parts (managed hosts such as Render expose host/port/name).
+    url: ${DB_URL:jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5433}/${DB_NAME:deutschpath}${DB_URL_PARAMS:}}
     username: ${DB_USER:deutschpath}
     password: ${DB_PASSWORD:}
     hikari:
@@ -141,6 +142,10 @@ app:
       output-per-million: ${AI_PRICE_OUTPUT:2.50}
       light-input-per-million: ${AI_PRICE_LIGHT_INPUT:0.10}
       light-output-per-million: ${AI_PRICE_LIGHT_OUTPUT:0.40}
+      # Tutor voice (TTS characters) and live calls (minutes) are shown as usage; set these to the
+      # provider's current rates to include them in the cost estimate (0 = usage only).
+      voice-per-million-chars: ${AI_PRICE_VOICE_PER_MILLION_CHARS:0}
+      live-per-minute: ${AI_PRICE_LIVE_PER_MINUTE:0}
   # Official curriculum loaded at startup from classpath:content (see content/README.md).
   content:
     import-enabled: ${CONTENT_IMPORT_ENABLED:true}

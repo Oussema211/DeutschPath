@@ -1,0 +1,82 @@
+# Render Blueprint: one-click deployment of DeutschPath (Dashboard → New → Blueprint → this repo).
+# Three resources: PostgreSQL, the Spring Boot API (Docker) and the nginx web front (Docker) that
+# serves Angular and proxies /api to the API, so browser and API share one origin.
+# Step-by-step guide and the values to fill in after the first deploy: docs/DEPLOYMENT.md
+# Secrets marked `sync: false` are asked for in the dashboard and never stored in Git.
+
+databases:
+  - name: deutschpath-db
+    plan: free
+    databaseName: deutschpath
+    user: deutschpath
+    postgresMajorVersion: "17"
+    ipAllowList: []          # reachable only from Render services
+
+services:
+  - type: web
+    name: deutschpath-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /actuator/health/readiness
+    autoDeploy: true
+    envVars:
+      # Render injects PORT; the API listens on it (server.port=${PORT}).
+      - key: SPRING_PROFILES_ACTIVE
+        value: prod
+      - key: DB_HOST
+        fromDatabase: { name: deutschpath-db, property: host }
+      - key: DB_PORT
+        fromDatabase: { name: deutschpath-db, property: port }
+      - key: DB_NAME
+        fromDatabase: { name: deutschpath-db, property: database }
+      - key: DB_USER
+        fromDatabase: { name: deutschpath-db, property: user }
+      - key: DB_PASSWORD
+        fromDatabase: { name: deutschpath-db, property: password }
+      - key: DB_POOL_SIZE
+        value: "5"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: REFRESH_COOKIE_SECURE
+        value: "true"
+      # Requests arrive through Render's proxy and the web service. "native" trusts X-Forwarded-For
+      # only from private-network proxies, so a client cannot spoof its IP to dodge rate limits.
+      - key: FORWARD_HEADERS_STRATEGY
+        value: native
+      # Swagger UI kept on for the defense demo; set to false for a real production launch.
+      - key: API_DOCS_ENABLED
+        value: "true"
+      - key: JAVA_TOOL_OPTIONS
+        value: "-XX:+UseSerialGC -Xss512k -XX:MaxMetaspaceSize=192m"   # fits the 512 MB free instance
+      # ---- fill in the dashboard (see docs/DEPLOYMENT.md) ----
+      - key: CORS_ALLOWED_ORIGINS   # https://deutschpath-web.onrender.com
+        sync: false
+      - key: FRONTEND_URL           # https://deutschpath-web.onrender.com
+        sync: false
+      - key: GEMINI_API_KEY         # Google AI Studio key: enables every AI feature
+        sync: false
+      - key: BOOTSTRAP_ADMIN_EMAIL
+        sync: false
+      - key: BOOTSTRAP_ADMIN_PASSWORD
+        sync: false
+      - key: GOOGLE_CLIENT_ID       # optional: "Sign in with Google"
+        sync: false
+
+  - type: web
+    name: deutschpath-web
+    runtime: docker
+    plan: free
+    rootDir: frontend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: "8080"
+      # The API's public URL and hostname (free services cannot use Render's private network).
+      - key: API_UPSTREAM           # https://deutschpath-api.onrender.com
+        sync: false
+      - key: API_HOST               # deutschpath-api.onrender.com
+        sync: false

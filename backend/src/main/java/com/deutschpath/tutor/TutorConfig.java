@@ -1,6 +1,7 @@
 package com.deutschpath.tutor;
 
 import com.deutschpath.common.config.AppProperties;
+import com.deutschpath.common.privacy.PiiRedactor;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
@@ -12,8 +13,9 @@ import org.springframework.context.annotation.Configuration;
 class TutorConfig {
   private static final Logger log = LoggerFactory.getLogger(TutorConfig.class);
 
+  // Not @Primary: the adapters are exposed through single-interface views (chatView), so this is the
+  // only LlmClient in production, and a test's @Primary fake must win whatever the registration order.
   @Bean
-  @org.springframework.context.annotation.Primary
   @ConditionalOnMissingBean(LlmClient.class)
   LlmClient llmClient(
       AppProperties props,
@@ -24,7 +26,7 @@ class TutorConfig {
     AppProperties.Tutor cfg = props.tutor();
     if (cfg.configured() && "anthropic".equalsIgnoreCase(cfg.provider())) {
       log.info("AI tutor enabled (provider=anthropic, model={})", cfg.model());
-      return new AnthropicLlmClient(cfg);
+      return chatView(new AnthropicLlmClient(cfg));
     }
     // Gemini is used whenever GEMINI_API_KEY is set and Anthropic is not explicitly configured.
     if (gemini.client() != null) {
@@ -52,6 +54,10 @@ class TutorConfig {
    * A view that is ONLY an LlmClient. The GeminiClient object also implements StructuredAi (which
    * AiConfig exposes through its own view); exposing the raw object here would make StructuredAi
    * injection points ambiguous as soon as GEMINI_API_KEY is set.
+   *
+   * <p>It is also the privacy boundary of every tutor and memory call: the student context and all
+   * conversation turns pass through {@link PiiRedactor} before reaching the provider. The fixed
+   * instructions contain no personal data and are sent unchanged (cacheable prefix).
    */
   static LlmClient chatView(LlmClient c) {
     return new LlmClient() {
@@ -72,14 +78,22 @@ class TutorConfig {
 
       @Override
       public Result complete(Request request) {
-        return c.complete(request);
+        return c.complete(redacted(request));
       }
 
       @Override
       public Result stream(Request request, java.util.function.Consumer<String> onText) {
-        return c.stream(request, onText);
+        return c.stream(redacted(request), onText);
       }
     };
+  }
+
+  static LlmClient.Request redacted(LlmClient.Request r) {
+    return new LlmClient.Request(
+        r.stableInstructions(),
+        PiiRedactor.redact(r.studentContext()),
+        r.turns().stream().map(t -> new LlmClient.Turn(t.role(), PiiRedactor.redact(t.text()))).toList(),
+        r.maxOutputTokens());
   }
 
   @Bean

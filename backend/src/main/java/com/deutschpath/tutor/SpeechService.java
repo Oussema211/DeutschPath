@@ -4,9 +4,7 @@ import com.deutschpath.common.config.AppProperties;
 import com.deutschpath.common.error.ApiException;
 import java.time.Clock;
 import java.time.LocalDate;
-import java.util.Map;
 import java.util.UUID;
-import java.util.concurrent.ConcurrentHashMap;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;
@@ -14,8 +12,8 @@ import org.springframework.stereotype.Service;
 
 /**
  * Speaks the teacher's replies with the configured provider, enforcing a per-student daily character
- * budget. The budget is kept in memory (resets on restart; one counter per instance) — enough to stop
- * runaway cost from a single account without another table.
+ * budget. Usage is stored per day in the database ({@link VoiceUsage}), so the limit survives restarts
+ * and holds across instances, and the admin AI dashboard can report it.
  */
 @Service
 public class SpeechService {
@@ -25,12 +23,11 @@ public class SpeechService {
   private final int dailyCharLimit;
   private final int maxCharsPerRequest;
   private final Clock clock;
-  private final Map<UUID, Usage> usage = new ConcurrentHashMap<>();
+  private final VoiceUsage usage;
 
-  private record Usage(LocalDate day, int chars) {}
-
-  public SpeechService(SpeechClient speech, AppProperties props, Clock clock) {
+  public SpeechService(SpeechClient speech, AppProperties props, Clock clock, VoiceUsage usage) {
     this.speech = speech;
+    this.usage = usage;
     AppProperties.Voice v = props.voice();
     this.dailyCharLimit = v == null ? 20000 : v.dailyCharLimit();
     this.maxCharsPerRequest = v == null ? 600 : v.maxCharsPerRequest();
@@ -57,19 +54,14 @@ public class SpeechService {
       throw ApiException.badRequest("TEXT_TOO_LONG", "Text too long for one utterance.");
     }
     LocalDate today = LocalDate.now(clock.withZone(TutorService.ZONE));
-    Usage after =
-        usage.compute(userId, (id, u) -> {
-          int used = u == null || !u.day().equals(today) ? 0 : u.chars();
-          return new Usage(today, used + text.length());
-        });
-    if (after.chars() > dailyCharLimit) {
-      usage.computeIfPresent(userId, (id, u) -> new Usage(u.day(), u.chars() - text.length()));
+    if (usage.reserve(userId, today, text.length()) > dailyCharLimit) {
+      usage.release(userId, today, text.length());
       throw new ApiException(HttpStatus.TOO_MANY_REQUESTS, "VOICE_QUOTA_EXCEEDED", "Daily voice limit reached.");
     }
     try {
       return speech.synthesize(text);
     } catch (SpeechClient.SpeechException e) {
-      usage.computeIfPresent(userId, (id, u) -> new Usage(u.day(), Math.max(0, u.chars() - text.length())));
+      usage.release(userId, today, text.length());
       log.warn("Speech synthesis failed: {}", e.getMessage());
       throw new ApiException(HttpStatus.BAD_GATEWAY, "VOICE_FAILED", "The voice could not be generated.");
     }

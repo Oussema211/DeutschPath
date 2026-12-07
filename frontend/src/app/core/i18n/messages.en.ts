@@ -817,6 +817,7 @@ export const en: Messages = {
   "admin.ai.tokensIn": "Input tokens",
   "admin.ai.tokensOut": "Output tokens",
   "admin.ai.audio": "Audio (s)",
+  "admin.ai.characters": "Voice characters",
   "admin.ai.students": "Students",
   "admin.ai.note": "Since {from}. Estimate from the configured prices (AI_PRICE_*), excluding tax and exchange rates.",
   'nav.subscription': 'Subscription',

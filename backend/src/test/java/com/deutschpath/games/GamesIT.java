@@ -16,6 +16,7 @@ import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
+import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -37,6 +38,18 @@ class GamesIT extends IntegrationTest {
     insert("Spielzeugkiste", "die", "NOUN", "A0");
     insert("spielerisch", null, "ADJECTIVE", "A1");
     insert("Spieltheoriemodell", "das", "NOUN", "B2");
+  }
+
+  /**
+   * The suite shares one database: remove the extra words again, or later suites that complete the
+   * sample lesson L1 (LearningJourneyIT) or count non-sample vocabulary (MigrationIT) see them.
+   */
+  @AfterEach
+  void removeWords() {
+    // Reviews of these words go with them (ON DELETE CASCADE).
+    for (String w : List.of("Spielzeugkiste", "spielerisch", "Spieltheoriemodell")) {
+      jdbc.update("delete from vocabulary_items where german = ?", w);
+    }
   }
 
   void insert(String german, String article, String pos, String cefr) {

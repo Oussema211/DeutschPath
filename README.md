@@ -1,5 +1,7 @@
 # DeutschPath
 
+[![CI](https://github.com/Oussema211/DeutschPath/actions/workflows/ci.yml/badge.svg)](https://github.com/Oussema211/DeutschPath/actions/workflows/ci.yml)
+
 A guided German school for Tunisian learners (A0 → B2): structured lessons, server-graded
 exercises and lesson checks, spaced-repetition vocabulary, persistent progress, and an AI teacher
 that explains in Tunisian Derja.
@@ -9,9 +11,14 @@ that explains in Tunisian Derja.
 | Frontend | Angular 22 (standalone, zoneless, signals), Tailwind v4, Angular CDK — `frontend/` |
 | Backend | Spring Boot 3.5 (Java 21) modular monolith, Spring Security (JWT), JPA, Flyway — `backend/` |
 | Database | PostgreSQL 17 (Docker Compose) |
-| AI | Provider-independent `LlmClient`; Anthropic adapter (official Java SDK) |
+| AI | Google Gemini (Interactions, Live, TTS) behind provider-independent ports (`LlmClient`, `StructuredAi`); optional Anthropic Claude adapter for the tutor |
 
-Design/product plan: [`docs/MASTER_PLAN.md`](docs/MASTER_PLAN.md).
+| Document | Content |
+|---|---|
+| [`docs/RAPPORT.md`](docs/RAPPORT.md) · [PDF](docs/RAPPORT.pdf) | Technical report (FR): architecture, frameworks, AI models, **all prompts**, AI safety rules, how generative AI was used across the development cycle |
+| [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) | Render blueprint and Docker Compose deployment, production checklist |
+| [`docs/DEMO.md`](docs/DEMO.md) | 15-minute demo script and likely questions |
+| [`docs/MASTER_PLAN.md`](docs/MASTER_PLAN.md) | Original product / UX / design plan |
 
 ---
 
@@ -89,7 +96,10 @@ retries (2, only on 429/5xx/network errors), a response cache and shared practic
 admins see usage and estimated cost at `/admin/ai`. Admins can verify the key there with one ~100-token
 call ("Test connection").
 
-**Privacy:** every Gemini request is sent with `store: false`, prompts and student text are never
+**Privacy:** before anything reaches a provider, `PiiRedactor` masks email addresses, IBANs and
+long digit runs (phone, card, ID numbers) at the single provider boundary (`TutorConfig.chatView`,
+`AiConfig.structuredView`, the Live session setup), and the tutor only receives the student's first
+name. Every Gemini request is sent with `store: false`, prompts and student text are never
 logged, and recordings are discarded after analysis. Writing history, cached answers and tutor
 conversations are deleted after `AI_RETENTION_DAYS` (180). On Gemini's **free tier** Google may use
 requests to improve its products, so use a paid key in production.
@@ -131,8 +141,8 @@ Endpoints: `POST /api/tutor/conversations/{id}/messages/stream` (NDJSON: `delta`
 ## Tests
 
 ```bash
-cd backend  && mvn test                         # 77 tests: unit + integration on a real PostgreSQL (Testcontainers; Docker must run)
-cd frontend && pnpm exec ng test --watch=false  # 46 unit/component tests (Vitest)
+cd backend  && mvn test                         # 210 tests: unit + integration on a real PostgreSQL (Testcontainers; Docker must run)
+cd frontend && pnpm exec ng test --watch=false  # 65 unit/component tests (Vitest)
 cd frontend && pnpm build                       # production build
 ```
 
@@ -149,7 +159,10 @@ expired/forged tokens, role isolation (students get 403 on `/api/admin/**`), **s
 isolation** (another student's cards, notifications, sessions, tutor conversations → 404),
 curriculum loaded from PostgreSQL with lock states, draft invisibility, grading of every exercise
 type, completion rules, progress surviving logout/login, dashboard built from real data, quotas and
-failure handling of the tutor (fake LLM, no network), migrations from a clean database.
+failure handling of the tutor (fake LLM, no network), personal data masked before any AI provider call
+(`PiiRedactorTest`, `*PrivacyBoundaryTest`), migrations from a clean database. GitHub Actions runs
+the backend suite, the frontend tests + production build and both Docker image builds on every push
+(`.github/workflows/ci.yml`).
 
 ---
 
@@ -163,11 +176,14 @@ backend/src/main/java/com/deutschpath/
 ├─ exercise/      exercise engine (7 types), grading, assessments, AnswerEvaluator port; admin authoring
 ├─ progress/      lesson progress & unlock rules, skills, repeated mistakes, achievements, events
 ├─ vocabulary/    SM-2 deck (filled from completed lessons), revision sessions
-├─ tutor/         LlmClient port, Anthropic adapter, context builder, quotas, conversations
+├─ tutor/         LlmClient port, Gemini/Anthropic adapters, context builder, voice, live calls, memory
+├─ ai/            StructuredAi port, AiGateway, writing/speaking coaches, AI grading, practice, placement
+├─ billing/       trial, subscriptions, manual payment review
+├─ certificate/   level certificates + public verification
 ├─ notification/  in-app notifications
 ├─ dashboard/     read models: dashboard, progress analytics, revision
 ├─ admin/         staff review of students
-└─ common/        security config, error handling (problem+json), properties
+└─ common/        security config, error handling (problem+json), properties, privacy (PII redaction)
 ```
 
 - **Modules talk through services and small SPIs** (`CurriculumSpi`, `CompletionEvidence`) plus
@@ -296,7 +312,6 @@ certificate aligned with the CEFR and **not** an official Goethe / telc / ÖSD c
 - In-memory login rate limiter (fine for one API instance; move to DB/Redis to scale out).
 - Spring Boot 3.5's open-source support ended in June 2026; plan the upgrade to Boot 4.
 - Landing page is client-rendered (prerendering for SEO is planned).
-- Content pack covers A0 and A1; A2, B1 and B2 are still to be written.
 - Payments are verified manually from screenshots; automatic Flouci merchant API integration
   (instant activation) needs a Flouci merchant account.
 - `gemini-2.5-*` models are closed to new API keys: the defaults are `gemini-3.5-flash-lite`

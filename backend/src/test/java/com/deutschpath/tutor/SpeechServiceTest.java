@@ -29,10 +29,24 @@ class SpeechServiceTest {
     }
   }
 
+  /** Same contract as the JDBC store (VoiceUsageIT checks that one against PostgreSQL). */
+  static class MemoryUsage implements VoiceUsage {
+    final java.util.Map<String, Integer> chars = new java.util.HashMap<>();
+
+    public int reserve(UUID userId, java.time.LocalDate day, int n) {
+      return chars.merge(userId + "|" + day, n, Integer::sum);
+    }
+
+    public void release(UUID userId, java.time.LocalDate day, int n) {
+      chars.computeIfPresent(userId + "|" + day, (k, v) -> Math.max(0, v - n));
+    }
+  }
+
   static SpeechService service(FakeSpeech fake, int dailyLimit) {
     AppProperties props = new AppProperties(null, null, null, null, null,
         new AppProperties.Voice("fake", "k", null, null, dailyLimit, 50));
-    return new SpeechService(fake, props, Clock.fixed(Instant.parse("2026-11-17T10:00:00Z"), ZoneOffset.UTC));
+    return new SpeechService(fake, props, Clock.fixed(Instant.parse("2026-11-17T10:00:00Z"), ZoneOffset.UTC),
+        new MemoryUsage());
   }
 
   @Test

@@ -824,6 +824,7 @@ export const fr = {
   "admin.ai.tokensIn": "Tokens entrée",
   "admin.ai.tokensOut": "Tokens sortie",
   "admin.ai.audio": "Audio (s)",
+  "admin.ai.characters": "Caractères voix",
   "admin.ai.students": "Élèves",
   "admin.ai.note": "Depuis le {from}. Estimation selon les tarifs configurés (AI_PRICE_*), hors TVA et change.",
   'nav.subscription': 'Abonnement',

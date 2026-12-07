@@ -16,6 +16,7 @@ interface FeatureUsage {
   inputTokens: number;
   outputTokens: number;
   audioSeconds: number;
+  characters: number;
   students: number;
   estimatedUsd: number;
 }
@@ -81,6 +82,7 @@ interface UsageReport {
                   <th>{{ i18n.t('admin.ai.tokensIn') }}</th>
                   <th>{{ i18n.t('admin.ai.tokensOut') }}</th>
                   <th>{{ i18n.t('admin.ai.audio') }}</th>
+                  <th>{{ i18n.t('admin.ai.characters') }}</th>
                   <th>{{ i18n.t('admin.ai.students') }}</th>
                   <th>USD</th>
                 </tr>
@@ -93,6 +95,7 @@ interface UsageReport {
                     <td class="dp-num">{{ i18n.formatNumber(f.inputTokens) }}</td>
                     <td class="dp-num">{{ i18n.formatNumber(f.outputTokens) }}</td>
                     <td class="dp-num">{{ f.audioSeconds }}</td>
+                    <td class="dp-num">{{ i18n.formatNumber(f.characters) }}</td>
                     <td class="dp-num">{{ f.students }}</td>
                     <td class="dp-num">{{ f.estimatedUsd.toFixed(4) }}</td>
                   </tr>

@@ -114,7 +114,9 @@ class TutorIT extends IntegrationTest {
     LlmClient.Request req = llm.requests.get(0);
     assertThat(req.stableInstructions()).contains("⟦").contains("Never call an incorrect sentence correct");
     assertThat(req.studentContext())
-        .contains("Test Student")
+        // Only the first given name reaches the model (PiiRedactor.firstName), never the full name.
+        .containsPattern("- First name: Test\\R")
+        .doesNotContain("Test Student")
         .contains("Arabic letters")
         .contains("Goal: PFLEGE")
         .contains("CURRENT LESSON: Saluer et prendre congé (exemple)")

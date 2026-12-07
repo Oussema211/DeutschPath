@@ -1,5 +1,6 @@
 package com.deutschpath.tutor;
 
+import com.deutschpath.common.privacy.PiiRedactor;
 import com.deutschpath.common.config.AiProperties;
 import com.deutschpath.common.error.ApiException;
 import com.fasterxml.jackson.databind.JsonNode;
@@ -202,8 +203,10 @@ public class LiveTutorService {
   // ------------------------------------------------------------------ internals ---------
 
   String systemInstruction(UUID userId, TutorConversation conversation, String voiceLang) {
+    // Context and history are redacted here: the browser opens the Live session itself, so this is
+    // the last point where the server controls what the model receives.
     StringBuilder sb = new StringBuilder(TutorPrompt.INSTRUCTIONS).append("\n\n")
-        .append(contextBuilder.build(userId, conversation.lessonId));
+        .append(PiiRedactor.redact(contextBuilder.build(userId, conversation.lessonId)));
     List<TutorMessage> recent = new ArrayList<>(
         messages.findByConversationIdOrderByCreatedAtDesc(conversation.id, PageRequest.of(0, RECENT_MESSAGES)));
     Collections.reverse(recent);
@@ -212,7 +215,7 @@ public class LiveTutorService {
       sb.append("\nEARLIER IN THIS CONVERSATION (continue from here, do not repeat it):\n");
       for (TutorMessage m : recent) {
         String text = m.content.length() > 500 ? m.content.substring(0, 500) + " …" : m.content;
-        sb.append("STUDENT".equals(m.role) ? "Student: " : "Teacher: ").append(text).append('\n');
+        sb.append("STUDENT".equals(m.role) ? "Student: " : "Teacher: ").append(PiiRedactor.redact(text)).append('\n');
       }
     }
     sb.append("\n").append(TutorPrompt.LIVE_MODE).append(TutorPrompt.spokenLanguage(voiceLang));

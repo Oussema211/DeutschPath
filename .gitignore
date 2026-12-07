@@ -9,3 +9,7 @@ target/
 .pgdata/
 hs_err_pid*.log
 replay_pid*.log
+
+# Course brief (not part of the project)
+*.pptx
+!docs/**/*.pptx

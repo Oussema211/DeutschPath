@@ -31,8 +31,8 @@ public class AdminAiController {
   public AdminAiController(
       AiUsageRepository usage,
       AiProperties props,
-      @org.springframework.beans.factory.annotation.Qualifier("structuredAi") StructuredAi ai,
-      @org.springframework.beans.factory.annotation.Qualifier("llmClient") LlmClient tutor,
+      StructuredAi ai,
+      LlmClient tutor,
       AiGateway gateway) {
     this.usage = usage;
     this.props = props;
@@ -41,7 +41,9 @@ public class AdminAiController {
     this.gateway = gateway;
   }
 
-  public record FeatureUsage(String feature, long requests, long inputTokens, long outputTokens, long audioSeconds, long students, double estimatedUsd) {}
+  public record FeatureUsage(
+      String feature, long requests, long inputTokens, long outputTokens, long audioSeconds, long characters,
+      long students, double estimatedUsd) {}
 
   public record UsageReport(
       LocalDate from,
@@ -64,11 +66,14 @@ public class AdminAiController {
     AiProperties.Pricing p = props.pricing();
     List<FeatureUsage> features = usage.totalsSince(from).stream()
         .map(t -> {
-          boolean light = "GRADING".equals(t.feature());
-          double in = light ? p.lightInputPerMillion() : p.inputPerMillion();
-          double out = light ? p.lightOutputPerMillion() : p.outputPerMillion();
-          double usd = (t.inputTokens() * in + t.outputTokens() * out) / 1_000_000.0;
-          return new FeatureUsage(t.feature(), t.requests(), t.inputTokens(), t.outputTokens(), t.audioSeconds(), t.students(), round(usd));
+          double usd = switch (t.feature()) {
+            case "VOICE" -> t.characters() * p.voicePerMillionChars() / 1_000_000.0;
+            case "LIVE" -> t.audioSeconds() / 60.0 * p.livePerMinute();
+            case "GRADING" -> (t.inputTokens() * p.lightInputPerMillion() + t.outputTokens() * p.lightOutputPerMillion()) / 1_000_000.0;
+            default -> (t.inputTokens() * p.inputPerMillion() + t.outputTokens() * p.outputPerMillion()) / 1_000_000.0;
+          };
+          return new FeatureUsage(t.feature(), t.requests(), t.inputTokens(), t.outputTokens(), t.audioSeconds(),
+              t.characters(), t.students(), round(usd));
         })
         .toList();
     long tokens = features.stream().mapToLong(f -> f.inputTokens() + f.outputTokens()).sum();

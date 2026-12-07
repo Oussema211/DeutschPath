@@ -63,7 +63,9 @@ class TutorContextBuilder {
   String build(UUID userId, UUID lessonId) {
     ProfileResponse p = profiles.get(userId);
     StringBuilder sb = new StringBuilder("STUDENT CONTEXT (from the DeutschPath database)\n");
-    sb.append("- First name: ").append(p.displayName()).append('\n');
+    // Only the first given name is shared with the model: never the full name, email or phone.
+    String firstName = com.deutschpath.common.privacy.PiiRedactor.firstName(p.displayName());
+    if (!firstName.isEmpty()) sb.append("- First name: ").append(firstName).append('\n');
     sb.append("- Derja script: ")
         .append("LATIN".equals(p.derjaScript()) ? "Arabizi (Latin letters)" : "Arabic letters")
         .append('\n');
