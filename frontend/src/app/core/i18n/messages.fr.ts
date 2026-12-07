@@ -534,6 +534,7 @@ export const fr = {
   'admin.edit': 'Modifier',
   'admin.saved': 'Enregistré.',
   'admin.deleted': 'Supprimé.',
+  'admin.confirmDelete': 'Supprimer ce brouillon et tout son contenu ?',
   'admin.status': 'Statut',
   'admin.status.DRAFT': 'Brouillon',
   'admin.status.PUBLISHED': 'Publié',

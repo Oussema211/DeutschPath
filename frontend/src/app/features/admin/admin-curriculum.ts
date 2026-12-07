@@ -97,6 +97,17 @@ export class AdminCurriculum {
     });
   }
 
+  protected remove(kind: 'courses' | 'levels' | 'modules' | 'lessons', id: string): void {
+    if (!confirm(this.i18n.t('admin.confirmDelete'))) return;
+    this.api.deleteNode(kind, id).subscribe({
+      next: () => {
+        this.toast.success(this.i18n.t('admin.deleted'));
+        this.tree.reload();
+      },
+      error: (e: unknown) => this.fail(e),
+    });
+  }
+
   protected tone(s: ContentStatus): 'success' | 'warning' | 'neutral' {
     return s === 'PUBLISHED' ? 'success' : s === 'DRAFT' ? 'warning' : 'neutral';
   }

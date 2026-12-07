@@ -1,5 +1,6 @@
 package com.deutschpath.admin;
 
+import static org.assertj.core.api.Assertions.assertThat;
 import static org.hamcrest.Matchers.greaterThanOrEqualTo;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.delete;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
@@ -108,6 +109,40 @@ class AdminIT extends IntegrationTest {
         .andExpect(status().isOk())
         .andExpect(jsonPath("$.sample").value(false))
         .andExpect(jsonPath("$.objectives[0].description").value("Présenter sa famille."));
+  }
+
+  @Test
+  void onlyDraftContentWithoutStudentWorkCanBeDeleted() throws Exception {
+    TestAuth.Session t = teacher();
+    TestAuth.Session s = student();
+    String slug = "loeschen-" + UUID.randomUUID().toString().substring(0, 8);
+    String course = id(send(t, post("/api/admin/courses"), Map.of("slug", slug, "title", "Entwurf")).andExpect(status().isCreated()));
+    String level = id(send(t, post("/api/admin/courses/" + course + "/levels"), Map.of("cefr", "A1", "title", "A1")).andExpect(status().isCreated()));
+    String module = id(send(t, post("/api/admin/levels/" + level + "/modules"), Map.of("title", "Modul")).andExpect(status().isCreated()));
+    String lesson = id(send(t, post("/api/admin/modules/" + module + "/lessons"), Map.of("title", "Lektion", "estimatedMinutes", 10)).andExpect(status().isCreated()));
+
+    mvc.perform(delete("/api/admin/lessons/" + lesson).header("Authorization", s.bearer())).andExpect(status().isForbidden());
+    mvc.perform(delete("/api/admin/lessons/" + UUID.randomUUID()).header("Authorization", t.bearer())).andExpect(status().isNotFound());
+
+    // Published content is never deleted (students may see it): archive instead.
+    jdbc.update("update lessons set status = 'PUBLISHED' where id = ?::uuid", lesson);
+    mvc.perform(delete("/api/admin/courses/" + course).header("Authorization", t.bearer()))
+        .andExpect(status().isConflict()).andExpect(jsonPath("$.code").value("CONTENT_IN_USE"));
+
+    // Back to draft, but a student has progress on it: still refused.
+    jdbc.update("update lessons set status = 'DRAFT' where id = ?::uuid", lesson);
+    jdbc.update("insert into lesson_progress (user_id, lesson_id, status) values (?, ?::uuid, 'IN_PROGRESS')", s.userId(), lesson);
+    mvc.perform(delete("/api/admin/modules/" + module).header("Authorization", t.bearer()))
+        .andExpect(status().isConflict()).andExpect(jsonPath("$.code").value("CONTENT_IN_USE"));
+    assertThat(jdbc.queryForObject("select count(*) from lesson_progress where lesson_id = ?::uuid", Integer.class, lesson)).isOne();
+
+    // Untouched draft content goes, with everything under it.
+    jdbc.update("delete from lesson_progress where lesson_id = ?::uuid", lesson);
+    mvc.perform(delete("/api/admin/lessons/" + lesson).header("Authorization", t.bearer())).andExpect(status().isNoContent());
+    mvc.perform(delete("/api/admin/courses/" + course).header("Authorization", t.bearer())).andExpect(status().isNoContent());
+    assertThat(jdbc.queryForObject("select count(*) from modules where id = ?::uuid", Integer.class, module)).isZero();
+    assertThat(jdbc.queryForObject("select count(*) from course_levels where id = ?::uuid", Integer.class, level)).isZero();
+    mvc.perform(get("/api/admin/lessons/" + lesson).header("Authorization", t.bearer())).andExpect(status().isNotFound());
   }
 
   @Test

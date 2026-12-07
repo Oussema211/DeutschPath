@@ -141,8 +141,8 @@ Endpoints: `POST /api/tutor/conversations/{id}/messages/stream` (NDJSON: `delta`
 ## Tests
 
 ```bash
-cd backend  && mvn test                         # 210 tests: unit + integration on a real PostgreSQL (Testcontainers; Docker must run)
-cd frontend && pnpm exec ng test --watch=false  # 65 unit/component tests (Vitest)
+cd backend  && mvn test                         # 211 tests: unit + integration on a real PostgreSQL (Testcontainers; Docker must run)
+cd frontend && pnpm exec ng test --watch=false  # 66 unit/component tests (Vitest)
 cd frontend && pnpm build                       # production build
 ```
 

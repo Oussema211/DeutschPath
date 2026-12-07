@@ -62,6 +62,8 @@ français ou anglais).
 | Gestion des erreurs API (timeout, quota, clé absente) | §6.3 : tableau des cas et des codes HTTP |
 | Code versionné | GitHub, historique par phases (§7.2) |
 | Démo dans le navigateur, idéalement déployée | `docs/DEMO.md`, `render.yaml`, `docs/DEPLOYMENT.md` |
+| Opérations CRUD | §3.2 : cours, niveaux, modules, leçons, exercices (enseignant) ; conversations, rédactions (élève) |
+| Captures de l'application | §10 |
 | Présentation des prompts et modèles | §5 (prompts de l'application), §7 (prompts de développement) |
 | Rapport : architecture, frameworks, API, modèles, prompts | ce document |
 
@@ -125,7 +127,7 @@ flowchart TB
   end
   subgraph API["Conteneur API (Spring Boot 3.5, Java 21)"]
     SEC["Spring Security<br/>JWT 15 min + refresh tournant"]
-    MOD["Monolithe modulaire<br/>auth · user · curriculum · exercise · progress<br/>vocabulary · tutor · ai · billing · certificate · admin"]
+    MOD["Monolithe modulaire (15 modules)<br/>auth · user · curriculum · content · exercise<br/>progress · vocabulary · games · dashboard · notification<br/>billing · certificate · admin · <b>tutor</b> · <b>ai</b>"]
     GW["Frontière IA<br/>AiGateway · PiiRedactor<br/>quotas · cache · validation"]
   end
   DB[("PostgreSQL 17<br/>Flyway V1–V11")]
@@ -148,7 +150,50 @@ flowchart TB
 - **Même origine** : nginx sert l'Angular et relaie `/api`, donc le cookie de rafraîchissement
   (`HttpOnly; Secure; SameSite=Strict`) fonctionne sans CORS en production.
 
-### 3.2 Architecture de la couche IA
+### 3.2 Les 15 modules du backend
+
+Chaque module est un package `com.deutschpath.<module>` ; `common` regroupe la configuration, la
+sécurité, la gestion des erreurs et la confidentialité. Les deux modules IA du mini-projet sont en gras.
+
+| # | Module | Rôle | Tables principales | API |
+|---|---|---|---|---|
+| 1 | `auth` | Inscription, connexion (mot de passe, Google, code e-mail), rotation des jetons, mot de passe oublié | `users`, `roles`, `user_roles`, `refresh_tokens` | `/api/auth/**` |
+| 2 | `user` | Profil élève, langue d'interface, onboarding | `student_profiles` | `/api/student/profile`, `/api/student/onboarding` |
+| 3 | `curriculum` | Arbre Cours → Niveau → Module → Leçon, publication, prérequis ; **CRUD enseignant** | `courses`, `course_levels`, `modules`, `lessons`, `lesson_*` | `/api/courses/**`, `/api/admin/courses…lessons` |
+| 4 | `content` | Import idempotent des leçons A0–B2 depuis les fichiers JSON versionnés | (alimente le curriculum) | — |
+| 5 | `exercise` | 7 types d'exercices notés côté serveur, contrôles de leçon ; **CRUD enseignant** | `exercises`, `exercise_options`, `assessments`, `assessment_attempts`, `student_answers` | `/api/exercises/**`, `/api/admin/exercises/**` |
+| 6 | `progress` | Progression, compétences, erreurs récurrentes, succès, examens de niveau | `lesson_progress`, `student_skills`, `student_errors`, `student_achievements` | `/api/lessons/{id}/start`, `/complete` |
+| 7 | `vocabulary` | Révision espacée SM-2, sessions de révision | `vocabulary_items`, `vocabulary_reviews`, `revision_sessions` | `/api/vocabulary/**` |
+| 8 | `games` | Jeux de vocabulaire à partir des mots vus par l'élève | (lit `vocabulary_*`) | `/api/games/words` |
+| 9 | `dashboard` | Tableau de bord élève : prochaine leçon, série, progression, révisions | (lecture seule) | `/api/student/dashboard`, `/progress`, `/revision` |
+| 10 | `notification` | Notifications in-app (succès, rappels, paiements) | `notifications` | `/api/notifications/**` |
+| 11 | `billing` | Essai 7 jours, demandes de paiement (Flouci/D17) validées par l'admin | `subscriptions`, `payment_requests` | `/api/billing/**`, `/api/admin/billing/**` |
+| 12 | `certificate` | Certificats de niveau avec code de vérification publique | `certificates` | `/api/certificates/**`, `/api/public/certificates/{code}` |
+| 13 | `admin` | Suivi des élèves par l'enseignant/admin | (lecture) | `/api/admin/students/**` |
+| 14 | **`tutor`** | **Module IA 1 — professeur IA** (texte, voix, appel temps réel, mémoire) | `tutor_*` | `/api/tutor/**` |
+| 15 | **`ai`** | **Module IA 2 — évaluation et génération** (rédaction, prononciation, notation, exercices, placement) | `ai_*`, `placement_attempts` | `/api/ai/**`, `/api/placement/**`, `/api/admin/ai/**` |
+
+Côté Angular, les écrans sont regroupés par espace : `landing`, `auth`, `onboarding`, `student`
+(tableau de bord, leçons, vocabulaire, professeur IA, certificats), `practice` (rédaction, oral,
+exercices générés, placement), `games`, `admin` (curriculum, leçons, élèves, paiements, IA) et `verify`.
+
+#### Opérations CRUD
+
+| Ressource | Create | Read | Update | Delete |
+|---|---|---|---|---|
+| Cours, niveaux, modules, leçons (enseignant) | `POST /api/admin/courses`, `…/levels`, `…/modules`, `…/lessons` | `GET /api/admin/courses`, `GET /api/admin/lessons/{id}` | `PUT /api/admin/{courses,levels,modules,lessons}/{id}` (+ objectifs, exemples, ressources) | `DELETE /api/admin/{courses,levels,modules,lessons}/{id}` |
+| Exercices et contrôle de leçon (enseignant) | `POST /api/admin/lessons/{id}/exercises` | `GET /api/admin/lessons/{id}/exercises` | `PUT /api/admin/exercises/{id}`, `PUT …/assessment` | `DELETE /api/admin/exercises/{id}` |
+| Conversations avec le professeur IA (élève) | `POST /api/tutor/conversations` | `GET /api/tutor/conversations`, `…/{id}/messages` | ajout de messages | `DELETE /api/tutor/conversations/{id}` |
+| Rédactions corrigées (élève) | `POST /api/ai/writing` | `GET /api/ai/writing`, `…/{id}` | — | `DELETE /api/ai/writing/{id}` |
+| Profil (élève) | onboarding | `GET /api/student/profile` | `PUT /api/student/profile` | — |
+
+**Règle de suppression** : seul un contenu jamais vu par les élèves peut être supprimé — le nœud et tous
+ses descendants doivent être en brouillon (`DRAFT`) et aucun élève ne doit avoir de progression,
+réponse, tentative de contrôle ou certificat dessus. Sinon l'API répond `409 CONTENT_IN_USE` et
+l'enseignant archive le contenu (`ARCHIVED`). Les exercices déjà répondus ne sont pas supprimables
+non plus. Ces règles sont testées dans `AdminIT`.
+
+### 3.3 Architecture de la couche IA
 
 ```mermaid
 flowchart TB
@@ -187,7 +232,7 @@ Principes :
 3. **Objets nuls** : sans clé, `StructuredAi.Unavailable` et `UnavailableLlmClient` gardent
    l'application fonctionnelle, et les écrans IA indiquent « indisponible ».
 
-### 3.3 Séquence : un message au professeur IA
+### 3.4 Séquence : un message au professeur IA
 
 ```mermaid
 sequenceDiagram
@@ -216,7 +261,7 @@ sequenceDiagram
   end
 ```
 
-### 3.4 Séquence : correction d'une rédaction
+### 3.5 Séquence : correction d'une rédaction
 
 ```mermaid
 sequenceDiagram
@@ -242,7 +287,7 @@ sequenceDiagram
   W-->>U: corrections vérifiées, texte corrigé, version modèle
 ```
 
-### 3.5 Modèle de données (extrait)
+### 3.6 Modèle de données (extrait)
 
 | Domaine | Tables principales |
 |---|---|
@@ -258,7 +303,7 @@ sequenceDiagram
 Les migrations sont versionnées (`backend/src/main/resources/db/migration/V1…V11`) et testées depuis
 une base vide (`MigrationIT`).
 
-### 3.6 Principales API REST
+### 3.7 Principales API REST
 
 Documentées par OpenAPI (Swagger UI : `/api/docs`).
 
@@ -738,11 +783,20 @@ corrigé.
   `@ConditionalOnMissingBean` dépend de l'ordre d'enregistrement. Elle l'a prouvé en lançant les tests
   sur une copie propre de `HEAD` (worktree Git), a retiré les `@Primary` devenus inutiles et a
   corrigé `GamesIT`, qui laissait 3 mots dans la base partagée et faisait échouer `MigrationIT` et
-  `LearningJourneyIT` selon l'ordre d'exécution. Résultat : **208/208 tests verts** (210/210 après l’ajout de `VoiceUsageIT`).
+  `LearningJourneyIT` selon l'ordre d'exécution. Résultat : **208/208 tests verts** (211/211 à la fin du rattrapage).
 - **Module 1 complété** : le budget voix du professeur, auparavant en mémoire (remis à zéro à chaque
   redémarrage), est désormais persisté (migration V11, port `VoiceUsage`) ; les caractères de voix
   et les minutes d'appel temps réel apparaissent sur `/admin/ai` avec un prix configurable
   (`AI_PRICE_VOICE_PER_MILLION_CHARS`, `AI_PRICE_LIVE_PER_MINUTE`). Couvert par `VoiceUsageIT`.
+- **CRUD complet du curriculum** : ajout de `DELETE` sur cours, niveaux, modules et leçons, limité
+  au contenu jamais vu par les élèves (brouillon, sans progression ni réponse ni certificat ;
+  sinon `409 CONTENT_IN_USE`), bouton corbeille dans l'espace enseignant, test dans `AdminIT`.
+- **Captures d'écran = revue visuelle** : en capturant l'application avec Gemini réel, l'IA a repéré
+  quatre défauts d'interface invisibles dans les tests, puis les a corrigés : réponse française du
+  professeur affichée de droite à gauche quand l'élève lit la darija en lettres arabes (sens
+  désormais déduit du texte, test ajouté) ; puces sélectionnées illisibles (texte blanc sur fond
+  clair) ; historique des rédactions qui débordait de sa carte ; critère « Consigne » affiché vide
+  sans consigne. Traduction arabe erronée de « Supprimé » corrigée au passage.
 - **Vérification du déploiement** : image web construite et configuration nginx rendue contrôlée
   dans les deux modes (Compose, Render), proxy HTTPS avec SNI testé, image API démarrée avec
   seulement `DB_HOST/DB_PORT/DB_NAME` sur une base jetable (migrations appliquées, 119 leçons importées,
@@ -785,8 +839,8 @@ corrigé.
 
 | Suite | Contenu | Commande |
 |---|---|---|
-| Backend : unitaires + intégration | **210 tests** (35 classes de test) sur un **vrai PostgreSQL** (Testcontainers) : authentification (rotation, réutilisation, limitation de débit), autorisation (403 admin), **isolation des données entre élèves** (404), curriculum, notation des 7 types d'exercices, progression, vocabulaire SM-2, abonnement, certificats, **IA** (`AiFeaturesIT` avec fournisseur scénarisé, `AiUnavailableIT`, `GeminiClientTest`, `AiProviderWiringTest`, `FallbackLlmClientTest`, `TutorIT`, `LiveTutorIT`, `VoiceUsageIT`, `PiiRedactorTest`, `*PrivacyBoundaryTest`), migrations depuis une base vide, contenu | `cd backend && mvn test` |
-| Frontend | **65 tests** Vitest (composants, services, garde de routes, design system) | `cd frontend && pnpm exec ng test --watch=false` |
+| Backend : unitaires + intégration | **211 tests** (35 classes de test) sur un **vrai PostgreSQL** (Testcontainers) : authentification (rotation, réutilisation, limitation de débit), autorisation (403 admin), **isolation des données entre élèves** (404), curriculum, notation des 7 types d'exercices, progression, vocabulaire SM-2, abonnement, certificats, **IA** (`AiFeaturesIT` avec fournisseur scénarisé, `AiUnavailableIT`, `GeminiClientTest`, `AiProviderWiringTest`, `FallbackLlmClientTest`, `TutorIT`, `LiveTutorIT`, `VoiceUsageIT`, `PiiRedactorTest`, `*PrivacyBoundaryTest`), migrations depuis une base vide, contenu | `cd backend && mvn test` |
+| Frontend | **66 tests** Vitest (composants, services, garde de routes, design system) | `cd frontend && pnpm exec ng test --watch=false` |
 | Build de production | Compilation AOT, budgets | `cd frontend && pnpm build` |
 | Parcours navigateur | Puppeteer : inscription → onboarding → leçon → pratique → contrôle → rechargement → révision → leçon verrouillée → mobile RTL → tuteur → déconnexion → espace staff | `cd e2e && node journey.mjs ./shots` |
 
@@ -828,6 +882,51 @@ checklist de production : [`docs/DEPLOYMENT.md`](DEPLOYMENT.md).
 
 Le script de la soutenance (15 min), les comptes et les données à préparer, ainsi que le plan de
 secours hors ligne sont dans [`docs/DEMO.md`](DEMO.md).
+
+### Captures d'écran
+
+Captures prises sur l'application en fonctionnement (API Spring + Angular + PostgreSQL), avec de
+**vraies réponses Gemini** pour le professeur IA et la correction de rédaction.
+
+**Accueil** — promesse, essai gratuit, langue de l'interface :
+
+![Page d'accueil](img/01-accueil.jpg)
+
+**Tableau de bord de l'élève** — prochaine leçon, appel vocal avec le professeur :
+
+![Tableau de bord](img/02-tableau-de-bord.jpg)
+
+**Leçon** — objectifs, vidéo, puis pratique et contrôle :
+
+![Leçon](img/03-lecon.jpg)
+
+**Module 1 — Professeur IA** : question écrite en darija (lettres latines), réponse en français
+adaptée au niveau A0, mots allemands surlignés, bouton « Écouter » (synthèse vocale) :
+
+![Professeur IA](img/04-professeur-ia.jpg)
+
+**Module 2 — Correction de rédaction** : note recalculée par le serveur, critères, chaque erreur
+avec sa catégorie et son explication, texte corrigé et version modèle :
+
+![Correction de rédaction](img/05-correction-redaction.jpg)
+
+**Module 2 — Exercices générés** à la compétence et au niveau de l'élève :
+
+![Exercices générés](img/06-exercices-generes.jpg)
+
+**Module 2 — Test de niveau** adaptatif :
+
+![Test de niveau](img/07-test-de-niveau.jpg)
+
+**Espace enseignant — curriculum (CRUD)** : création, statut (brouillon, publié, archivé) et
+suppression des brouillons (icône corbeille) :
+
+![Curriculum](img/08-admin-curriculum.jpg)
+
+**Espace admin — IA et coûts** : requêtes, tokens, caractères de voix, secondes d'appel, élèves et
+coût estimé par fonctionnalité, test de la clé du fournisseur :
+
+![IA et coûts](img/09-admin-ia.jpg)
 
 ---
 

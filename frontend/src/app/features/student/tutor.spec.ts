@@ -75,6 +75,27 @@ describe('TutorPage', () => {
     expect(el.querySelector('.tu-listen')).toBeTruthy();
   });
 
+  it('lays out a French reply left-to-right even when Derja is read in Arabic letters', () => {
+    const { fixture, el } = setup(true);
+    const exchange = {
+      student: { id: 'm1', role: 'STUDENT', content: 'Comment dire merci ?', createdAt: '2026-11-17T10:00:01Z' },
+      tutor: { id: 'm2', role: 'TUTOR', content: 'On dit ⟦Danke⟧. À toi !', createdAt: '2026-11-17T10:00:02Z' },
+      truncated: false,
+      remainingToday: 29,
+    } as const;
+    vi.spyOn(TestBed.inject(TutorApi), 'stream').mockReturnValue(
+      of({ type: 'delta', text: 'On dit ⟦Danke⟧. À toi !' } as const, { type: 'done', exchange } as never),
+    );
+    const input = el.querySelector<HTMLTextAreaElement>('#tu-input')!;
+    input.value = 'Comment dire merci ?';
+    input.dispatchEvent(new Event('input'));
+    fixture.detectChanges();
+    el.querySelector<HTMLButtonElement>('button[type=submit]')!.click();
+    fixture.detectChanges();
+    const bubbles = [...el.querySelectorAll('.cm__bubble')].map((b) => b.getAttribute('dir'));
+    expect(bubbles).toEqual(['ltr', 'ltr']);
+  });
+
   it('keeps the draft when sending fails', () => {
     const { fixture, el } = setup(true);
     vi.spyOn(TestBed.inject(TutorApi), 'stream').mockReturnValue(

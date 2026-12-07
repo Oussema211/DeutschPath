@@ -72,7 +72,8 @@
 .pr-chip.is-active {
   background: var(--primary-soft);
   border-color: var(--primary);
-  color: var(--primary-ink);
+  /* --primary-ink is for text ON solid primary; on the soft tint use the primary colour itself. */
+  color: var(--primary);
   font-weight: 600;
 }
 .pr-chip:focus-visible {
@@ -212,6 +213,8 @@
 }
 .pr-history {
   display: grid;
+  /* An auto column grows to the unwrapped excerpt and breaks the card; cap it so the ellipsis applies. */
+  grid-template-columns: minmax(0, 1fr);
   gap: 4px;
   margin: 0;
   padding: 0;

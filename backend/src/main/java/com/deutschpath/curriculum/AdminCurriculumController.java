@@ -20,6 +20,7 @@ import java.util.UUID;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
+import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -37,9 +38,11 @@ import org.springframework.web.bind.annotation.RestController;
 @SecurityRequirement(name = "bearer")
 public class AdminCurriculumController {
   private final AdminCurriculumService service;
+  private final CurriculumDeletion deletion;
 
-  public AdminCurriculumController(AdminCurriculumService service) {
+  public AdminCurriculumController(AdminCurriculumService service, CurriculumDeletion deletion) {
     this.service = service;
+    this.deletion = deletion;
   }
 
   public record Created(UUID id) {}
@@ -118,5 +121,35 @@ public class AdminCurriculumController {
   @Operation(summary = "Replace video/audio/document resources (https only)")
   public LessonEditor resources(@PathVariable UUID id, @Valid @RequestBody ReplaceResources req) {
     return service.replaceResources(id, req.items());
+  }
+
+  // Delete: draft content only (409 CONTENT_IN_USE otherwise; archive instead).
+
+  @DeleteMapping("/courses/{id}")
+  @Operation(summary = "Delete a draft course and everything under it")
+  public ResponseEntity<Void> deleteCourse(@PathVariable UUID id) {
+    deletion.delete(CurriculumDeletion.Node.COURSE, id);
+    return ResponseEntity.noContent().build();
+  }
+
+  @DeleteMapping("/levels/{id}")
+  @Operation(summary = "Delete a draft level and everything under it")
+  public ResponseEntity<Void> deleteLevel(@PathVariable UUID id) {
+    deletion.delete(CurriculumDeletion.Node.LEVEL, id);
+    return ResponseEntity.noContent().build();
+  }
+
+  @DeleteMapping("/modules/{id}")
+  @Operation(summary = "Delete a draft module and its lessons")
+  public ResponseEntity<Void> deleteModule(@PathVariable UUID id) {
+    deletion.delete(CurriculumDeletion.Node.MODULE, id);
+    return ResponseEntity.noContent().build();
+  }
+
+  @DeleteMapping("/lessons/{id}")
+  @Operation(summary = "Delete a draft lesson (exercises, objectives, examples, resources included)")
+  public ResponseEntity<Void> deleteLesson(@PathVariable UUID id) {
+    deletion.delete(CurriculumDeletion.Node.LESSON, id);
+    return ResponseEntity.noContent().build();
   }
 }

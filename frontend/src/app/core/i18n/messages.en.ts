@@ -527,6 +527,7 @@ export const en: Messages = {
   'admin.edit': 'Edit',
   'admin.saved': 'Saved.',
   'admin.deleted': 'Deleted.',
+  'admin.confirmDelete': 'Delete this draft and everything in it?',
   'admin.status': 'Status',
   'admin.status.DRAFT': 'Draft',
   'admin.status.PUBLISHED': 'Published',

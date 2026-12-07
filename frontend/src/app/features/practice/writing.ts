@@ -63,7 +63,8 @@ export class WritingPage {
   protected readonly criteria = computed(() => {
     const r = this.result();
     if (!r) return [];
-    return CRITERIA.filter((c) => r.feedback.scores[c.key] !== null).map((c) => ({
+    // A null or absent score means the criterion was not assessed (e.g. no task given): hide it.
+    return CRITERIA.filter((c) => r.feedback.scores[c.key] != null).map((c) => ({
       label: c.label,
       value: r.feedback.scores[c.key] as number,
     }));

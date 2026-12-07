@@ -472,6 +472,10 @@ export class AdminApi {
       body,
     );
   }
+  /** Draft content only: the server answers 409 CONTENT_IN_USE otherwise (archive instead). */
+  deleteNode(kind: 'courses' | 'levels' | 'modules' | 'lessons', id: string): Observable<void> {
+    return this.http.delete<void>(`${this.base}/${kind}/${encodeURIComponent(id)}`);
+  }
   deleteExercise(id: string): Observable<void> {
     return this.http.delete<void>(`${this.base}/exercises/${encodeURIComponent(id)}`);
   }

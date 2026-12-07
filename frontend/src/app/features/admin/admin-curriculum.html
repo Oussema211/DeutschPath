@@ -104,6 +104,18 @@
             >
               {{ i18n.t('admin.addLevel') }}
             </button>
+            @if (c.status === 'DRAFT') {
+              <button
+                dpButton
+                variant="ghost"
+                size="sm"
+                icon="trash"
+                [iconOnly]="true"
+                (click)="remove('courses', c.id)"
+              >
+                {{ i18n.t('admin.remove') }}
+              </button>
+            }
           </div>
           @if (isAdding('level', c.id)) {
             <ng-container *ngTemplateOutlet="inlineForm; context: { kind: 'level' }" />
@@ -133,6 +145,18 @@
                 >
                   {{ i18n.t('admin.addModule') }}
                 </button>
+                @if (lv.status === 'DRAFT') {
+                  <button
+                    dpButton
+                    variant="ghost"
+                    size="sm"
+                    icon="trash"
+                    [iconOnly]="true"
+                    (click)="remove('levels', lv.id)"
+                  >
+                    {{ i18n.t('admin.remove') }}
+                  </button>
+                }
               </div>
               @if (isAdding('module', lv.id)) {
                 <ng-container *ngTemplateOutlet="inlineForm; context: { kind: 'module' }" />
@@ -162,6 +186,18 @@
                     >
                       {{ i18n.t('admin.addLesson') }}
                     </button>
+                    @if (m.status === 'DRAFT') {
+                      <button
+                        dpButton
+                        variant="ghost"
+                        size="sm"
+                        icon="trash"
+                        [iconOnly]="true"
+                        (click)="remove('modules', m.id)"
+                      >
+                        {{ i18n.t('admin.remove') }}
+                      </button>
+                    }
                   </div>
                   @if (isAdding('lesson', m.id)) {
                     <ng-container *ngTemplateOutlet="inlineForm; context: { kind: 'lesson' }" />
@@ -182,6 +218,18 @@
                           [routerLink]="['/admin/lessons', l.id]"
                           >{{ i18n.t('admin.edit') }}</a
                         >
+                        @if (l.status === 'DRAFT') {
+                          <button
+                            dpButton
+                            variant="ghost"
+                            size="sm"
+                            icon="trash"
+                            [iconOnly]="true"
+                            (click)="remove('lessons', l.id)"
+                          >
+                            {{ i18n.t('admin.remove') }}
+                          </button>
+                        }
                       </div>
                     }
                   </div>

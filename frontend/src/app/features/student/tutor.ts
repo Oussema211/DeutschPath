@@ -297,9 +297,13 @@ export class TutorPage {
 
   /** Language of a message's unmarked text (voice replies are always in Arabic script). */
   protected langOf(m: TutorMessage | string, role: 'TUTOR' | 'STUDENT' = 'TUTOR'): SegmentLang {
-    const text = typeof m === 'string' ? m : m.content;
-    if (role === 'TUTOR' && this.script() !== 'LATIN') return 'ar';
-    return ARABIC.test(text.replace(/⟦[^⟧]*⟧/g, '')) ? 'ar' : 'fr';
+    // Direction follows the text itself: a French or English reply stays LTR even when the student
+    // reads Derja in Arabic letters. Before any letter has arrived (start of a stream), fall back to
+    // the student's script so the bubble does not flip.
+    const text = (typeof m === 'string' ? m : m.content).replace(/⟦[^⟧]*⟧/g, '');
+    if (ARABIC.test(text)) return 'ar';
+    if (role === 'TUTOR' && this.script() !== 'LATIN' && !/\p{L}/u.test(text)) return 'ar';
+    return 'fr';
   }
 
   /**
