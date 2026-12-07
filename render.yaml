@@ -65,7 +65,10 @@ services:
       # ---- the only value to enter when deploying ----
       - key: GEMINI_API_KEY         # Google AI Studio key: enables every AI feature
         sync: false
-      # Optional "Sign in with Google": add GOOGLE_CLIENT_ID later in the dashboard if wanted.
+      # "Sign in with Google": OAuth Web client id (public by design, sent to every browser).
+      # Its Authorized JavaScript origins must include https://deutschpath-web.onrender.com.
+      - key: GOOGLE_CLIENT_ID
+        value: 815050218494-p94k7ubsbig4akfjr0guisvhljolfvi1.apps.googleusercontent.com
 
   - type: web
     name: deutschpath-web

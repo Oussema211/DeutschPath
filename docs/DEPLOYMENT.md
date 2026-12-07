@@ -40,8 +40,9 @@ still build.
    | web | `API_HOST` | `deutschpath-api.onrender.com` |
 
    If Render adds a suffix to a service name (name already taken), correct these URLs in each
-   service's Environment tab after the first deploy. `GOOGLE_CLIENT_ID` (Google sign-in) is optional
-   and can be added there later.
+   service's Environment tab after the first deploy. `GOOGLE_CLIENT_ID` (Google sign-in) is set in
+   `render.yaml`; in Google Cloud Console → APIs & Services → Credentials → that OAuth client, add
+   `https://deutschpath-web.onrender.com` to **Authorized JavaScript origins**.
 
 3. **Apply**. The first build takes about 10 minutes (Maven + Angular). Flyway creates the schema and the
    content pack (114 lessons + 5 exams) is imported at API start.
