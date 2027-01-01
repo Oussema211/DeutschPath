@@ -1,0 +1,16 @@
+// Cloudflare Workers: serves the Angular build and forwards /api to the API on Render.
+// Deploy with hosting/3-publish-website.bat (it passes the real API address as API_ORIGIN).
+{
+  "name": "deutschpath",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "vars": { "API_ORIGIN": "https://deutschpath-api-eu.onrender.com" },
+  "assets": {
+    "directory": "dist/frontend/browser",
+    "binding": "ASSETS",
+    // "none": a missing file goes to worker/index.js, which answers the app for pages and 404 for files.
+    "not_found_handling": "none",
+    "run_worker_first": ["/api/*"]
+  }
+}

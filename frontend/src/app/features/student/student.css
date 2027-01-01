@@ -384,3 +384,18 @@
 .pf-link dp-icon:first-child {
   color: var(--primary);
 }
+
+/* Today's plan steps */
+.st-plan {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+.st-plan:hover .st-list__main {
+  text-decoration: underline;
+}
+.st-plan:focus-visible {
+  outline: none;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--focus-ring);
+}

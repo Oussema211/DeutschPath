@@ -29,6 +29,7 @@ const CARDS: HubCard[] = [
   { route: '/app/practice/drill', icon: 'brain', tone: 'st-tone-violet', title: 'practice.card.drill.title', body: 'practice.card.drill.body', feature: 'PRACTICE', ai: true },
   { route: '/app/placement', icon: 'target', tone: 'st-tone-amber', title: 'practice.card.placement.title', body: 'practice.card.placement.body', ai: false },
   { route: '/app/revision', icon: 'rotate-ccw', tone: 'st-tone-green', title: 'practice.card.revision.title', body: 'practice.card.revision.body', ai: false },
+  { route: '/app/library', icon: 'library', tone: 'st-tone-coral', title: 'practice.card.library.title', body: 'practice.card.library.body', ai: false },
   { route: '/app/tutor', icon: 'bot', tone: 'st-tone-indigo', title: 'practice.card.tutor.title', body: 'practice.card.tutor.body', ai: false },
 ];
 

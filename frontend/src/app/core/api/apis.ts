@@ -23,6 +23,8 @@ import type {
   Rating,
   RevisionSession,
   RevisionView,
+  SearchResults,
+  StudyTime,
   TutorConversation,
   TutorExchange,
   TutorMessage,
@@ -60,6 +62,14 @@ export class ProfileApi {
   }
   update(body: UpdateProfileRequest): Observable<Profile> {
     return this.http.put<Profile>(`${API}/student/profile`, body);
+  }
+  /** All my personal data, as a JSON file. */
+  exportData(): Observable<Blob> {
+    return this.http.get(`${API}/student/export`, { responseType: 'blob' });
+  }
+  /** Password accounts confirm with the password, Google-only accounts with their email. */
+  deleteAccount(confirm: { password?: string; email?: string }): Observable<void> {
+    return this.http.post<void>(`${API}/auth/delete-account`, confirm);
   }
   onboarding(body: OnboardingRequest): Observable<Profile> {
     return this.http.post<Profile>(`${API}/student/onboarding`, body);
@@ -130,6 +140,15 @@ export class ProgressApi {
   }
   revision(): Observable<RevisionView> {
     return this.http.get<RevisionView>(`${API}/student/revision`);
+  }
+  studyTime(): Observable<StudyTime> {
+    return this.http.get<StudyTime>(`${API}/student/study-time`);
+  }
+  recordStudyTime(seconds: number): Observable<StudyTime> {
+    return this.http.post<StudyTime>(`${API}/student/study-time`, { seconds });
+  }
+  search(q: string): Observable<SearchResults> {
+    return this.http.get<SearchResults>(`${API}/student/search`, { params: { q } });
   }
 }
 

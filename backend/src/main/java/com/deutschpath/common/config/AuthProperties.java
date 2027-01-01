@@ -22,7 +22,11 @@ public record AuthProperties(
     /* Minimum time between two emails of the same kind to the same account (anti mail-bombing). */
     @NotNull Duration emailResendCooldown,
     /* Emails (codes, reset links) one client IP may trigger per 15 minutes. */
-    @jakarta.validation.constraints.Min(1) int maxEmailsPerIp) {
+    @jakarta.validation.constraints.Min(1) int maxEmailsPerIp,
+    /* Contact address on the public privacy and terms pages. Blank = hidden. */
+    String supportEmail,
+    /* Support phone in international format (+216…), public like the email. Blank = hidden. */
+    @jakarta.validation.constraints.Pattern(regexp = "(\\+[0-9 ]{8,20})?") String supportPhone) {
 
   public boolean googleEnabled() {
     return googleClientId != null && !googleClientId.isBlank();

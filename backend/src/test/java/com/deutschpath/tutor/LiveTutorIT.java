@@ -35,6 +35,9 @@ import org.springframework.test.web.servlet.ResultActions;
  * (no network, no real key). The scripted LLM from TutorIT answers the memory refresh.
  */
 @Import(TutorIT.FakeLlmConfig.class)
+@org.springframework.test.context.TestPropertySource(properties = {
+  "app.live.daily-seconds-per-student=1800", "app.live.max-session-seconds=600", "app.live.max-concurrent=3"
+})
 class LiveTutorIT extends IntegrationTest {
   static final HttpServer google;
   static final AtomicReference<String> lastTokenRequest = new AtomicReference<>();
@@ -79,6 +82,7 @@ class LiveTutorIT extends IntegrationTest {
   void reset() {
     tokenStatus.set(200);
     lastTokenRequest.set(null);
+    jdbc.update("delete from tutor_live_sessions");
     llm.requests.clear();
     llm.next.set(null);
   }
@@ -189,6 +193,23 @@ class LiveTutorIT extends IntegrationTest {
         s.userId(), conversation);
     post(s, "/api/tutor/live/sessions", Map.of()).andExpect(status().isTooManyRequests())
         .andExpect(jsonPath("$.code").value("LIVE_QUOTA_EXCEEDED"));
+  }
+
+  @Test
+  void onlyAFewStudentsCallAtTheSameTime() throws Exception {
+    TestAuth.Session first = student();
+    for (int i = 0; i < 2; i++) { // restarting a call does not take a second line
+      post(first, "/api/tutor/live/sessions", Map.of()).andExpect(status().isCreated());
+    }
+    post(student(), "/api/tutor/live/sessions", Map.of()).andExpect(status().isCreated());
+    TestAuth.Session s3 = student();
+    JsonNode third = body(post(s3, "/api/tutor/live/sessions", Map.of()).andExpect(status().isCreated()));
+
+    TestAuth.Session waiting = student();
+    post(waiting, "/api/tutor/live/sessions", Map.of()).andExpect(status().isServiceUnavailable())
+        .andExpect(jsonPath("$.code").value("LIVE_BUSY"));
+    post(s3, "/api/tutor/live/sessions/" + third.get("sessionId").asText() + "/end", Map.of("seconds", 1)).andExpect(status().isOk());
+    post(waiting, "/api/tutor/live/sessions", Map.of()).andExpect(status().isCreated());
   }
 
   @Test

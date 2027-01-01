@@ -154,6 +154,43 @@
         </form>
       </section>
 
+      @if (!install.installed() && (install.canPrompt() || install.needsShareMenu)) {
+        <section class="dp-card pf-form" aria-labelledby="pf-install">
+          <h2 id="pf-install" class="dp-h3">{{ i18n.t('install.title') }}</h2>
+          <p class="dp-muted m-0 text-sm">{{ i18n.t('install.body') }}</p>
+          @if (install.canPrompt()) {
+            <div class="pf-actions">
+              <button dpButton type="button" variant="secondary" (click)="install.install()">{{ i18n.t('install.cta') }}</button>
+            </div>
+          } @else {
+            <p class="m-0 text-sm">{{ i18n.t('install.ios') }}</p>
+          }
+        </section>
+      }
+
+      <section class="dp-card pf-form" aria-labelledby="pf-data">
+        <h2 id="pf-data" class="dp-h3">{{ i18n.t('privacy.title') }}</h2>
+        <p class="dp-muted m-0 text-sm">{{ i18n.t('privacy.exportHint') }} <a class="pf-legal" routerLink="/privacy">{{ i18n.t('legal.privacy') }}</a></p>
+        <div class="pf-actions">
+          <button dpButton type="button" variant="secondary" icon="file-text" [loading]="exporting()" (click)="exportData()">{{ i18n.t('privacy.export') }}</button>
+          @if (!isStaff() && !deleting()) {
+            <button dpButton type="button" variant="ghost" icon="trash" (click)="deleting.set(true)">{{ i18n.t('privacy.delete') }}</button>
+          }
+        </div>
+        @if (deleting()) {
+          <form class="pf-form pf-danger" (submit)="$event.preventDefault(); deleteAccount(confirmBox.value)">
+            <p class="m-0" role="alert">{{ i18n.t('privacy.deleteWarning') }}</p>
+            <dp-field [label]="i18n.t(hasPassword() ? 'privacy.deletePassword' : 'privacy.deleteEmail')" [error]="deleteError()">
+              <input #confirmBox dpInput [type]="hasPassword() ? 'password' : 'email'" [attr.autocomplete]="hasPassword() ? 'current-password' : 'off'" maxlength="254" />
+            </dp-field>
+            <div class="pf-actions">
+              <button dpButton type="button" variant="secondary" (click)="deleting.set(false); deleteError.set(null)">{{ i18n.t('common.cancel') }}</button>
+              <button dpButton type="submit" variant="danger" icon="trash" [loading]="deletePending()">{{ i18n.t('privacy.deleteConfirm') }}</button>
+            </div>
+          </form>
+        }
+      </section>
+
       <section class="dp-card pf-form" aria-labelledby="pf-account">
         <h2 id="pf-account" class="dp-h3">{{ i18n.t('profile.account') }}</h2>
         <div class="pf-actions">

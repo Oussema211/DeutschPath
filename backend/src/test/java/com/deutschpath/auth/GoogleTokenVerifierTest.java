@@ -35,7 +35,7 @@ class GoogleTokenVerifierTest {
   }
 
   static AuthProperties props(String clientId) {
-    return new AuthProperties("http://localhost:4200", clientId, false, Duration.ZERO, 10);
+    return new AuthProperties("http://localhost:4200", clientId, false, Duration.ZERO, 10, "", "");
   }
 
   static GoogleTokenVerifier verifier() {

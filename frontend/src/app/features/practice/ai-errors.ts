@@ -6,6 +6,7 @@ const BY_CODE: Record<string, MessageKey> = {
   AI_UNAVAILABLE: 'ai.error.unavailable',
   AI_QUOTA_EXCEEDED: 'ai.error.quota',
   AI_AUDIO_QUOTA_EXCEEDED: 'ai.error.audioQuota',
+  AI_DAY_FULL: 'ai.error.dayFull',
   AI_BUDGET_EXHAUSTED: 'ai.error.budget',
   AI_FAILED: 'ai.error.failed',
   AI_INVALID_OUTPUT: 'ai.error.invalid',

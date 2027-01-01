@@ -63,6 +63,7 @@
 .dp-sidebar__header {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 8px;
   padding: 4px 6px;
@@ -88,6 +89,7 @@
   font-size: 0.625rem;
   font-weight: 800;
   letter-spacing: 0.08em;
+  white-space: nowrap;
   color: #ffd166;
 }
 .dp-sidebar__hud-dot {
@@ -300,6 +302,33 @@
 .dp-iconbtn:focus-visible {
   outline: none;
   box-shadow: var(--focus-ring);
+}
+
+/* Phones: everything fits down to 320px. The language is also in the profile. */
+@media (max-width: 30rem) {
+  .dp-topbar {
+    gap: 6px;
+    padding-inline: 12px;
+  }
+  .dp-topbar__brand {
+    zoom: 0.84;
+  }
+  .dp-topbar__actions {
+    gap: 4px;
+  }
+  .dp-topbar .dp-langselect {
+    display: none;
+  }
+  .dp-topbar .dp-iconbtn {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 22rem) {
+  .dp-topbar__brand {
+    zoom: 0.7;
+  }
 }
 
 /* ---------- Main ---------- */

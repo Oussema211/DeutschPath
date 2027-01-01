@@ -83,7 +83,10 @@ public final class AuthDtos {
           String newPassword) {}
 
   /** Public sign-in options for the web app. */
-  public record AuthConfig(String googleClientId, boolean emailDelivery) {}
+  public record AuthConfig(String googleClientId, boolean emailDelivery, String supportEmail, String supportPhone) {}
+
+  /** Password accounts confirm with {@code password}; Google-only accounts by typing {@code email}. */
+  public record DeleteAccountRequest(@Size(max = 72) String password, @Size(max = 254) String email) {}
 
   public record MessageResponse(boolean success, String message) {}
 }

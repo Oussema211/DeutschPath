@@ -18,6 +18,10 @@ export function authErrorMessage(e: unknown, i18n: I18nService): string {
       return i18n.t('auth.error.disabled');
     case 'WRONG_PASSWORD':
       return i18n.t('auth.error.wrongPassword');
+    case 'WRONG_EMAIL':
+      return i18n.t('auth.error.wrongEmail');
+    case 'STAFF_ACCOUNT':
+      return i18n.t('auth.error.staff');
     default:
       return err.status === 0 ? i18n.t('error.offlineBody') : i18n.t('error.genericBody');
   }

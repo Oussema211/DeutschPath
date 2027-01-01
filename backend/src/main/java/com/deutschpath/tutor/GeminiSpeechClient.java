@@ -42,8 +42,15 @@ final class GeminiSpeechClient implements SpeechClient {
   private final String apiRevision;
   private final String model;
   private final String voice;
+  private final com.deutschpath.ai.GeminiQuota quota;
 
   GeminiSpeechClient(AiProperties.Gemini gemini, AppProperties.Voice voiceCfg, ObjectMapper json) {
+    this(gemini, voiceCfg, json, com.deutschpath.ai.GeminiQuota.unlimited());
+  }
+
+  GeminiSpeechClient(AiProperties.Gemini gemini, AppProperties.Voice voiceCfg, ObjectMapper json,
+      com.deutschpath.ai.GeminiQuota quota) {
+    this.quota = quota;
     this.json = json;
     String base = gemini.baseUrl().endsWith("/") ? gemini.baseUrl().substring(0, gemini.baseUrl().length() - 1) : gemini.baseUrl();
     this.endpoint = URI.create(base + "/interactions");
@@ -75,6 +82,11 @@ final class GeminiSpeechClient implements SpeechClient {
   @Override
   public byte[] synthesize(String text) {
     try {
+      quota.acquire(model, false); // no room: the browser's own voice reads the text
+    } catch (LlmClient.LlmException e) {
+      throw new SpeechException(e.getMessage(), e);
+    }
+    try {
       HttpRequest.Builder req = HttpRequest.newBuilder(endpoint)
           .timeout(Duration.ofSeconds(30))
           .header("Content-Type", "application/json")
@@ -84,6 +96,7 @@ final class GeminiSpeechClient implements SpeechClient {
           req.POST(HttpRequest.BodyPublishers.ofByteArray(json.writeValueAsBytes(body(text)))).build(),
           HttpResponse.BodyHandlers.ofByteArray());
       if (res.statusCode() / 100 != 2) {
+        if (res.statusCode() == 429) quota.throttled(model);
         if (res.statusCode() == 401 || res.statusCode() == 403) {
           log.error("Gemini speech rejected the API key (check GEMINI_API_KEY)");
         } else {
@@ -91,6 +104,7 @@ final class GeminiSpeechClient implements SpeechClient {
         }
         throw new SpeechException("Speech provider error " + res.statusCode(), null);
       }
+      quota.succeeded(model);
       return audio(json.readTree(res.body()));
     } catch (IOException e) {
       throw new SpeechException("Speech provider unreachable", e);

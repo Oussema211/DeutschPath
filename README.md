@@ -104,6 +104,46 @@ logged, and recordings are discarded after analysis. Writing history, cached ans
 conversations are deleted after `AI_RETENTION_DAYS` (180). On Gemini's **free tier** Google may use
 requests to improve its products, so use a paid key in production.
 
+### Study time, quick search and sources
+
+- **Study time** (`/api/student/study-time`, table `study_time_daily`): the browser reports active
+  seconds on learning pages (lessons, practice, games, revision, placement, AI teacher). It stops
+  after 2 minutes without activity, or 10 when an embedded video has the focus. The server never
+  credits more than the real time elapsed since the previous report, so two open tabs count once.
+  Days follow Africa/Tunis. The dashboard and progress page compare it with the daily goal.
+- **Quick search** (Ctrl/⌘ K, `/api/student/search`): pages, lessons, course words (German, French,
+  Arabic, English; accents optional) and external sources. Words need an active trial or subscription.
+- **Sources** (`/app/library`): external sites listed in
+  `frontend/src/app/features/library/sources.ts`. Open each link before adding it and recheck the
+  list from time to time. Saved sources are kept on the device only.
+
+### One free Gemini key for all students
+
+`GEMINI_FREE_TIER=true` (default) shares one free key (`ai/GeminiQuota`):
+
+- at most 450 requests a day and 12 a minute per Lite model, 18 a day for the stronger tutor model
+  and for the server voice. When those run out, the Lite model and the browser's voice take over.
+- each student gets a fair share of the day, smaller when more students are active (at least 3), and
+  never more than 30 tutor messages, 4 writings, 4 recordings, 3 practice sets and 5 minutes of live call.
+- Google does not publish its free limits. Compare the numbers with AI Studio > Rate limits; if Google
+  refuses earlier, the app pauses that model by itself. `/admin/ai` shows today's use.
+
+With billing enabled, set `GEMINI_FREE_TIER=false` and raise the per-student limits. The per-minute
+count is kept in memory, so run one API instance.
+
+### Privacy, account and install
+
+- `/privacy` and `/terms` (text in `frontend/src/app/features/legal/legal-text.ts`, three languages).
+  Set `SUPPORT_PHONE` and/or `SUPPORT_EMAIL` to show a contact (also on the home and subscription pages). Have the text reviewed before a public launch, and
+  update it when stored data or providers change.
+- **Download my data** (`GET /api/student/export`) lists its columns explicitly: add new personal
+  tables there. **Delete my account** (`POST /api/auth/delete-account`) removes the student and every
+  linked row, payments included; staff accounts are refused.
+- **Sessions:** refresh tokens rotate. The previous token is accepted for 30 more seconds, so a reload
+  during a refresh does not sign the student out. Later reuse, or signing out, revokes the whole family.
+- **Install:** `public/sw.js` makes the site installable and shows `offline.html` without a network.
+  It never caches the app or API answers.
+
 ### Anthropic instead of Gemini for the tutor (optional)
 
 With `GEMINI_API_KEY` set, the tutor uses Gemini. To use Claude for the tutor chat instead:

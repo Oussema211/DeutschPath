@@ -27,13 +27,16 @@ public class AdminAiController {
   private final StructuredAi ai;
   private final LlmClient tutor;
   private final AiGateway gateway;
+  private final GeminiQuota quota;
 
   public AdminAiController(
       AiUsageRepository usage,
       AiProperties props,
       StructuredAi ai,
       LlmClient tutor,
-      AiGateway gateway) {
+      AiGateway gateway,
+      GeminiQuota quota) {
+    this.quota = quota;
     this.usage = usage;
     this.props = props;
     this.ai = ai;
@@ -57,7 +60,9 @@ public class AdminAiController {
       long activeStudents,
       double estimatedUsd,
       double estimatedUsdPerActiveStudent,
-      List<FeatureUsage> features) {}
+      List<FeatureUsage> features,
+      /* Shared free allowance today, per model; empty with a paid key. */
+      List<GeminiQuota.ModelUsage> freeToday) {}
 
   @GetMapping("/usage")
   @Operation(summary = "This month's AI usage per feature with an estimated cost (USD)")
@@ -83,7 +88,8 @@ public class AdminAiController {
         tutor.available() ? tutor.provider() : "none",
         props.limits().monthlyTokenBudget(), tokens,
         round(100.0 * tokens / props.limits().monthlyTokenBudget()), active, round(usd),
-        active == 0 ? 0 : round(usd / active), features);
+        active == 0 ? 0 : round(usd / active), features,
+        ai.available() ? quota.today() : List.of());
   }
 
   public record CheckResult(boolean ok, String provider, String model, long inputTokens, long outputTokens) {}

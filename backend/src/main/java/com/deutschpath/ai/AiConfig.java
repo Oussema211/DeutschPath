@@ -19,10 +19,10 @@ class AiConfig {
 
   /** The shared Gemini adapter, or null-object behaviour via {@link GeminiHolder#client()} = null. */
   @Bean
-  GeminiHolder geminiHolder(AiProperties props, ObjectMapper json) {
+  GeminiHolder geminiHolder(AiProperties props, ObjectMapper json, GeminiQuota quota) {
     if (props.geminiConfigured()) {
       log.info("Gemini enabled (model={}, light model={})", props.gemini().model(), props.gemini().lightModel());
-      return new GeminiHolder(new GeminiClient(props.gemini(), json));
+      return new GeminiHolder(new GeminiClient(props.gemini(), json, quota));
     }
     log.info(props.enabled() ? "AI features disabled (no GEMINI_API_KEY)." : "AI features disabled (app.ai.enabled=false).");
     return new GeminiHolder(null);

@@ -24,6 +24,7 @@ import type {
 import { I18nService } from '../../core/i18n/i18n.service';
 import type { MessageKey } from '../../core/i18n/messages.fr';
 import { safeStorage } from '../../core/storage/safe-storage';
+import { StudyTimer } from '../../core/study/study-timer';
 import { LiveCall, type LiveEndReason } from '../../core/voice/live-call';
 import { MicLevel } from '../../core/voice/mic-level';
 import { SentenceChunker } from '../../core/voice/sentence-chunker';
@@ -186,6 +187,9 @@ export class TutorPage {
   private readonly thread = viewChild<ElementRef<HTMLElement>>('thread');
 
   constructor() {
+    // A call needs no clicks: keep counting study time while it lasts.
+    const studyTimer = inject(StudyTimer);
+    effect(() => studyTimer.inCall.set(!!this.liveCall()));
     effect(() => {
       const d = this.boot.data();
       if (!d) return;
@@ -226,6 +230,7 @@ export class TutorPage {
       });
     });
     inject(DestroyRef).onDestroy(() => {
+      studyTimer.inCall.set(false);
       this.endVoice();
       this.streamSub?.unsubscribe();
     });
@@ -389,6 +394,9 @@ export class TutorPage {
     } else if (err.code === 'TUTOR_QUOTA_EXCEEDED') {
       this.status.update((s) => (s ? { ...s, remainingToday: 0 } : s));
       this.toast.error(this.i18n.t('tutor.quota'));
+      this.endVoice();
+    } else if (err.code === 'TUTOR_DAY_FULL') {
+      this.toast.error(this.i18n.t('ai.error.dayFull'));
       this.endVoice();
     } else if (err.code === 'TUTOR_BUDGET_EXHAUSTED') {
       this.toast.error(this.i18n.t('tutor.budget'));

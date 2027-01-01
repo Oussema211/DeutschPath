@@ -14,6 +14,7 @@ import { toApiError } from '../../core/api/api-error';
 import type { Profile } from '../../core/api/models';
 import { AuthService } from '../../core/auth/auth.service';
 import { I18nService, LOCALES, type Locale } from '../../core/i18n/i18n.service';
+import { InstallService } from '../../core/pwa/install.service';
 import { ThemeService, type ThemePreference } from '../../core/theme/theme.service';
 import { passwordPolicy } from '../auth/register';
 import { authErrorMessage } from '../auth/auth-errors';
@@ -75,6 +76,11 @@ import { PageState } from '../../shared/page-state';
     .pf-badge--warn {
       background: var(--accent-soft);
       color: var(--state-progress);
+    }
+    .pf-legal { color: var(--primary); }
+    .pf-danger {
+      border: 1px solid var(--danger);
+      border-radius: var(--radius-md);
     }
     .pf-actions {
       display: flex;
@@ -235,6 +241,52 @@ export class ProfilePage {
           );
         },
       });
+  }
+
+  // ---- Personal data: download, delete the account
+  protected readonly install = inject(InstallService);
+  protected readonly isStaff = computed(() => this.auth.hasRole('ADMIN', 'TEACHER'));
+  protected readonly exporting = signal(false);
+  protected readonly deleting = signal(false);
+  protected readonly deletePending = signal(false);
+  protected readonly deleteError = signal<string | null>(null);
+
+  protected exportData(): void {
+    if (this.exporting()) return;
+    this.exporting.set(true);
+    this.api.exportData().subscribe({
+      next: (blob) => {
+        this.exporting.set(false);
+        const url = URL.createObjectURL(blob);
+        const a = Object.assign(document.createElement('a'), { href: url, download: 'deutschpath-data.json' });
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 10_000);
+      },
+      error: () => {
+        this.exporting.set(false);
+        this.toast.error(this.i18n.t('privacy.exportError'));
+      },
+    });
+  }
+
+  protected deleteAccount(value: string): void {
+    if (this.deletePending()) return;
+    if (!value.trim()) {
+      this.deleteError.set(this.i18n.t('validation.required'));
+      return;
+    }
+    this.deletePending.set(true);
+    this.deleteError.set(null);
+    this.api.deleteAccount(this.hasPassword() ? { password: value } : { email: value }).subscribe({
+      next: () => {
+        this.auth.accountDeleted();
+        this.toast.success(this.i18n.t('privacy.deleted'));
+      },
+      error: (e: unknown) => {
+        this.deletePending.set(false);
+        this.deleteError.set(authErrorMessage(e, this.i18n));
+      },
+    });
   }
 
   protected logout(): void {

@@ -41,6 +41,7 @@ public class TutorService {
   private final Clock clock;
   private final com.deutschpath.billing.BillingService billing;
   private final TutorMemoryService memory;
+  private final com.deutschpath.ai.GeminiQuota quota;
 
   public TutorService(
       TutorConversationRepository conversations,
@@ -53,7 +54,9 @@ public class TutorService {
       PlatformTransactionManager txManager,
       Clock clock,
       com.deutschpath.billing.BillingService billing,
-      TutorMemoryService memory) {
+      TutorMemoryService memory,
+      com.deutschpath.ai.GeminiQuota quota) {
+    this.quota = quota;
     this.billing = billing;
     this.memory = memory;
     this.conversations = conversations;
@@ -80,7 +83,7 @@ public class TutorService {
   public Status status(UUID userId) {
     int used = usage.messagesOn(userId, today());
     return new Status(llm.available(), llm.available() ? llm.model() : null,
-        cfg.dailyMessageLimit(), used, Math.max(0, cfg.dailyMessageLimit() - used));
+        cfg.dailyMessageLimit(), used, Math.max(0, Math.min(cfg.dailyMessageLimit() - used, share(userId, today()).left())));
   }
 
   public List<ConversationView> list(UUID userId) {
@@ -147,6 +150,11 @@ public class TutorService {
     if (usage.tokensOn(userId, day) >= cfg.dailyTokenLimitPerStudent()) {
       throw new ApiException(HttpStatus.TOO_MANY_REQUESTS, "TUTOR_QUOTA_EXCEEDED", "Daily limit reached. Come back tomorrow.");
     }
+    var share = share(userId, day);
+    if (share.dayFull()) throw dayFull();
+    if (share.left() <= 0) {
+      throw new ApiException(HttpStatus.TOO_MANY_REQUESTS, "TUTOR_QUOTA_EXCEEDED", "Daily limit reached. Come back tomorrow.");
+    }
     int used = tx.execute(s -> usage.reserveMessage(userId, day));
     if (used > cfg.dailyMessageLimit()) {
       tx.executeWithoutResult(s -> usage.releaseMessage(userId, day));
@@ -188,6 +196,7 @@ public class TutorService {
     } catch (LlmClient.LlmException e) {
       tx.executeWithoutResult(s -> usage.releaseMessage(userId, day));
       log.warn("Tutor call failed: {}", e.getMessage());
+      if (e instanceof com.deutschpath.ai.GeminiQuota.QuotaExhausted q && q.dayFull()) throw dayFull();
       throw new ApiException(
           e.retryable() ? HttpStatus.SERVICE_UNAVAILABLE : HttpStatus.BAD_GATEWAY,
           "TUTOR_FAILED",
@@ -221,7 +230,7 @@ public class TutorService {
       c.updatedAt = now;
       if ("Nouvelle conversation".equals(c.title)) c.title = truncate(content, 60);
       return new Exchange(view(student), view(tutor), result.finish() == Finish.TRUNCATED,
-          Math.max(0, cfg.dailyMessageLimit() - p.used()));
+          Math.max(0, Math.min(cfg.dailyMessageLimit() - p.used(), share(userId, day).left())));
     });
     memory.refreshSoon(userId, false);
     return saved;
@@ -234,6 +243,16 @@ public class TutorService {
 
   private TutorConversation owned(UUID userId, UUID conversationId) {
     return conversations.findByIdAndUserId(conversationId, userId).orElseThrow(() -> ApiException.notFound("Conversation"));
+  }
+
+  /** The student's part of the shared free allowance (unlimited with a paid key or another provider). */
+  private com.deutschpath.ai.GeminiQuota.Share share(UUID userId, LocalDate day) {
+    if (!"gemini".equals(llm.provider())) return new com.deutschpath.ai.GeminiQuota.Share(Integer.MAX_VALUE, false);
+    return quota.share(userId, day, false);
+  }
+
+  private static ApiException dayFull() {
+    return new ApiException(HttpStatus.TOO_MANY_REQUESTS, "TUTOR_DAY_FULL", "The AI teacher has reached today's limit for everyone. Come back tomorrow.");
   }
 
   private LocalDate today() {

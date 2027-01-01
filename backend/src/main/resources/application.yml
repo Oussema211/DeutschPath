@@ -83,7 +83,7 @@ app:
     gemini-model: ${TUTOR_GEMINI_MODEL:gemini-3.8-flash}
     # Long-term teacher's notes about each student, refreshed in the background.
     memory-enabled: ${TUTOR_MEMORY_ENABLED:true}
-    daily-message-limit: ${TUTOR_DAILY_MESSAGE_LIMIT:150}
+    daily-message-limit: ${TUTOR_DAILY_MESSAGE_LIMIT:30}
     daily-token-limit-per-student: ${TUTOR_DAILY_TOKEN_LIMIT:400000}
     monthly-token-budget: ${TUTOR_MONTHLY_TOKEN_BUDGET:30000000}
     # Recent messages sent with each question (older ones are covered by the teacher's notes).
@@ -95,8 +95,9 @@ app:
     enabled: ${LIVE_ENABLED:true}
     model: ${LIVE_MODEL:gemini-3.8-live}
     voice: ${LIVE_VOICE:Sulafat}
-    daily-seconds-per-student: ${LIVE_DAILY_SECONDS:1800}
-    max-session-seconds: ${LIVE_MAX_SESSION_SECONDS:600}
+    daily-seconds-per-student: ${LIVE_DAILY_SECONDS:300}
+    max-session-seconds: ${LIVE_MAX_SESSION_SECONDS:300}
+    max-concurrent: ${LIVE_MAX_CONCURRENT:3}
     websocket-url: ${LIVE_WS_URL:wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContentConstrained}
   voice:
     provider: ${VOICE_PROVIDER:auto}
@@ -123,11 +124,23 @@ app:
       thinking-level: ${GEMINI_THINKING_LEVEL:}
       request-timeout: ${GEMINI_TIMEOUT:PT45S}
       max-retries: ${GEMINI_MAX_RETRIES:2}
+    # One free Gemini key shared by all students. Google does not publish the free limits: compare
+    # with https://aistudio.google.com (Rate limits) and stay a little below. With billing enabled,
+    # set GEMINI_FREE_TIER=false and raise the per-student limits below.
+    free-tier:
+      enabled: ${GEMINI_FREE_TIER:true}
+      requests-per-minute: ${GEMINI_FREE_PER_MINUTE:12}
+      requests-per-day: ${GEMINI_FREE_PER_DAY:450}
+      # Other models: the stronger tutor model (then GEMINI_MODEL takes over) and the server voice
+      # (then the browser's voice takes over).
+      strong-requests-per-minute: ${GEMINI_FREE_STRONG_PER_MINUTE:4}
+      strong-requests-per-day: ${GEMINI_FREE_STRONG_PER_DAY:18}
+      max-wait: ${GEMINI_FREE_MAX_WAIT:PT15S}
     limits:
-      writing-per-day: ${AI_WRITING_PER_DAY:10}
-      speaking-per-day: ${AI_SPEAKING_PER_DAY:8}
-      grading-per-day: ${AI_GRADING_PER_DAY:60}
-      practice-per-day: ${AI_PRACTICE_PER_DAY:8}
+      writing-per-day: ${AI_WRITING_PER_DAY:4}
+      speaking-per-day: ${AI_SPEAKING_PER_DAY:4}
+      grading-per-day: ${AI_GRADING_PER_DAY:30}
+      practice-per-day: ${AI_PRACTICE_PER_DAY:3}
       placement-per-day: ${AI_PLACEMENT_PER_DAY:2}
       speaking-seconds-per-day: ${AI_SPEAKING_SECONDS_PER_DAY:360}
       max-recording-seconds: ${AI_MAX_RECORDING_SECONDS:60}
@@ -169,6 +182,10 @@ app:
     google-client-id: ${GOOGLE_CLIENT_ID:}
     # NEVER true in production: exposes login codes at /api/auth/dev/latest-code.
     expose-dev-codes: false
+    # Contact address shown on the privacy and terms pages. Blank hides it.
+    support-email: ${SUPPORT_EMAIL:}
+    # Support phone, international format (+216...). Blank hides it.
+    support-phone: "${SUPPORT_PHONE:}"
     email-resend-cooldown: ${EMAIL_RESEND_COOLDOWN:PT60S}
     max-emails-per-ip: ${MAX_EMAILS_PER_IP:10}
   mail:

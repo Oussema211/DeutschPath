@@ -22,12 +22,26 @@ public record AiProperties(
     @Valid @NotNull Gemini gemini,
     @Valid @NotNull Limits limits,
     @Valid @NotNull Pricing pricing,
+    @Valid @NotNull FreeTier freeTier,
     /* Writing submissions and cached AI answers older than this are deleted. */
     @Min(1) int retentionDays) {
 
   public boolean geminiConfigured() {
     return enabled && gemini.apiKey() != null && !gemini.apiKey().isBlank();
   }
+
+  /** One free Gemini key shared by everyone; limits stay a little below Google's (see GeminiQuota). */
+  public record FreeTier(
+      /* false once billing is enabled for the key. */
+      boolean enabled,
+      /* GEMINI_MODEL and GEMINI_LIGHT_MODEL, each. */
+      @Min(1) int requestsPerMinute,
+      @Min(1) int requestsPerDay,
+      /* Any other model (stronger tutor model, server voice): much smaller free allowance. */
+      @Min(1) int strongRequestsPerMinute,
+      @Min(1) int strongRequestsPerDay,
+      /* How long a request may wait for its turn when many students ask at once. */
+      @NotNull Duration maxWait) {}
 
   public record Gemini(
       String apiKey,

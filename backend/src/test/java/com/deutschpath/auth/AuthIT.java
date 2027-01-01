@@ -150,12 +150,31 @@ class AuthIT extends IntegrationTest {
     Cookie rotated = first.getCookie("dp_refresh");
     assertThat(rotated.getValue()).isNotEqualTo(s.refreshCookie().getValue());
 
-    // The old token is replayed (e.g. stolen): rejected, and the whole family is revoked …
+    // Right after the rotation the old token still works: a reload can lose the first response.
+    Cookie branch =
+        mvc.perform(post("/api/auth/refresh").cookie(s.refreshCookie()))
+            .andExpect(status().isOk()).andReturn().getResponse().getCookie("dp_refresh");
+
+    jdbc.update(
+        "update refresh_tokens set revoked_at = revoked_at - interval '31 seconds' where user_id = ? and revoked_at is not null",
+        s.userId());
+    // Later, the old token is replayed (e.g. stolen): rejected, and the whole family is revoked …
     mvc.perform(post("/api/auth/refresh").cookie(s.refreshCookie()))
         .andExpect(status().isUnauthorized())
         .andExpect(jsonPath("$.code").value("INVALID_REFRESH_TOKEN"));
     // … so the legitimately rotated token no longer works either.
     mvc.perform(post("/api/auth/refresh").cookie(rotated)).andExpect(status().isUnauthorized());
+    mvc.perform(post("/api/auth/refresh").cookie(branch)).andExpect(status().isUnauthorized());
+  }
+
+  @Test
+  void signingOutEndsTheGracePeriod() throws Exception {
+    TestAuth.Session s = TestAuth.register(mvc, json);
+    Cookie next =
+        mvc.perform(post("/api/auth/refresh").cookie(s.refreshCookie()))
+            .andExpect(status().isOk()).andReturn().getResponse().getCookie("dp_refresh");
+    mvc.perform(post("/api/auth/logout").cookie(next)).andExpect(status().isNoContent());
+    mvc.perform(post("/api/auth/refresh").cookie(s.refreshCookie())).andExpect(status().isUnauthorized());
   }
 
   @Test

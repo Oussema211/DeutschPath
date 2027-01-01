@@ -9,6 +9,7 @@ import { ProgressBar, ProgressRing } from '../../design-system/progress/progress
 import { RelativeTimePipe, ShortDatePipe } from '../../shared/formatting';
 import { createLoader } from '../../shared/loader';
 import { PageState } from '../../shared/page-state';
+import { StudyTimeCard } from './study-time-card';
 
 const WEEKS = 12;
 
@@ -24,6 +25,7 @@ const WEEKS = 12;
     RelativeTimePipe,
     ShortDatePipe,
     PageState,
+    StudyTimeCard,
   ],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './progress.html',

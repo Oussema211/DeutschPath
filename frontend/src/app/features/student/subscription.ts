@@ -17,6 +17,7 @@ import { Icon } from '../../design-system/icon/icon';
 import { ToastService } from '../../design-system/toast/toast';
 import { createLoader } from '../../shared/loader';
 import { PageState } from '../../shared/page-state';
+import { SupportContact } from '../../shared/support-contact';
 
 const MAX_BYTES = 5 * 1024 * 1024;
 const TYPES = ['image/jpeg', 'image/png', 'image/webp'];
@@ -27,7 +28,7 @@ const TYPES = ['image/jpeg', 'image/png', 'image/webp'];
  */
 @Component({
   selector: 'dp-subscription',
-  imports: [DpDatePipe, Badge, Button, Icon, PageState],
+  imports: [DpDatePipe, Badge, Button, Icon, PageState, SupportContact],
   changeDetection: ChangeDetectionStrategy.OnPush,
   styleUrls: ['./student.css', '../practice/practice.css'],
   template: `
@@ -125,6 +126,8 @@ const TYPES = ['image/jpeg', 'image/png', 'image/webp'];
               </section>
             }
           }
+
+          <dp-support-contact />
 
           @if (d.history.length) {
             <section class="dp-card sb-history dp-enter" aria-labelledby="hist-title">

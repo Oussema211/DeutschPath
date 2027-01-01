@@ -1,13 +1,15 @@
-import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
 import { AuthService } from '../../core/auth/auth.service';
 import { BillingApi, formatTnd, type BillingStatus } from '../../core/api/billing-api';
 import { I18nService } from '../../core/i18n/i18n.service';
+import { StudyTimer } from '../../core/study/study-timer';
 import { AppShell, type NavItem } from '../../design-system/app-shell/app-shell';
 import { Avatar } from '../../design-system/avatar/avatar';
 import { Icon } from '../../design-system/icon/icon';
 import { ToastService } from '../../design-system/toast/toast';
 import { BestScores } from '../games/game-kit';
+import { QuickSearch } from '../search/quick-search';
 import { NotificationBell } from './notification-bell';
 
 export const STUDENT_NAV: NavItem[] = [
@@ -21,11 +23,12 @@ export const STUDENT_NAV: NavItem[] = [
 
 @Component({
   selector: 'dp-student-shell',
-  imports: [AppShell, RouterOutlet, RouterLink, Avatar, Icon, NotificationBell],
+  imports: [AppShell, RouterOutlet, RouterLink, Avatar, Icon, NotificationBell, QuickSearch],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <dp-app-shell [navItems]="nav()" homeRoute="/app">
       <ng-container dpShellActions>
+        <dp-quick-search />
         <a routerLink="/app/games" class="ss-arcade-chip" [attr.aria-label]="i18n.t('nav.games')">
           <span class="ss-arcade-chip__star">⭐</span>
           <span class="ss-arcade-chip__score">{{ arcadeTotal() }}</span>
@@ -37,6 +40,7 @@ export const STUDENT_NAV: NavItem[] = [
         </a>
       </ng-container>
       <div dpShellFooter class="ss-footer">
+        <a routerLink="/app/library" class="ss-row"><dp-icon name="library" [size]="18" />{{ i18n.t('nav.library') }}</a>
         <a routerLink="/app/subscription" class="ss-row"><dp-icon name="key" [size]="18" />{{ i18n.t('nav.subscription') }}</a>
         <a routerLink="/app/certificates" class="ss-row"><dp-icon name="trophy" [size]="18" />{{ i18n.t('nav.certificates') }}</a>
         @if (isStaff()) {
@@ -118,6 +122,12 @@ export const STUDENT_NAV: NavItem[] = [
         box-shadow var(--dur-fast) var(--ease-luxury),
         border-color var(--dur-fast) var(--ease-out);
     }
+    /* Phones: the games tab is one tap away, keep the top bar uncluttered. */
+    @media (max-width: 40rem) {
+      .ss-arcade-chip {
+        display: none;
+      }
+    }
     .ss-arcade-chip:hover {
       transform: scale(1.05);
       border-color: #f59e0b;
@@ -168,12 +178,19 @@ export const STUDENT_NAV: NavItem[] = [
       background: var(--sb-hover, var(--surface-2));
       color: var(--logo-word, var(--ink));
     }
+    /* Banners line up with the page content (.dp-container gutters). */
+    @media (min-width: 48rem) {
+      .ss-verify,
+      .ss-trial {
+        --ss-gutter: 40px;
+      }
+    }
     .ss-verify {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 10px 12px;
-      margin-block-end: 16px;
+      margin: 16px var(--ss-gutter, 20px);
       padding: 12px 16px;
       border-radius: var(--radius-md);
       background: var(--accent-soft);
@@ -222,7 +239,7 @@ export const STUDENT_NAV: NavItem[] = [
       flex-wrap: wrap;
       align-items: center;
       gap: 10px 12px;
-      margin-block-end: 16px;
+      margin: 16px var(--ss-gutter, 20px);
       padding: 12px 16px;
       border-radius: var(--radius-md);
       background: var(--primary-soft);
@@ -270,6 +287,9 @@ export class StudentShell {
   protected readonly price = formatTnd;
 
   constructor() {
+    const studyTimer = inject(StudyTimer);
+    studyTimer.start();
+    inject(DestroyRef).onDestroy(() => studyTimer.stop());
     inject(BillingApi).status().subscribe({ next: (b) => this.billing.set(b), error: () => undefined });
   }
 

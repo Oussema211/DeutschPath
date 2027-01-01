@@ -15,6 +15,7 @@ import { ProgressBar, ProgressRing } from '../../design-system/progress/progress
 import { RelativeTimePipe } from '../../shared/formatting';
 import { createLoader } from '../../shared/loader';
 import { PageState } from '../../shared/page-state';
+import { StudyTimeCard } from './study-time-card';
 
 const ACTIVITY: Record<string, { icon: IconName; key: MessageKey }> = {
   LESSON_COMPLETED: { icon: 'circle-check', key: 'activity.LESSON_COMPLETED' },
@@ -40,6 +41,7 @@ const ACTIVITY: Record<string, { icon: IconName; key: MessageKey }> = {
     ProgressRing,
     RelativeTimePipe,
     PageState,
+    StudyTimeCard,
   ],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './dashboard.html',
@@ -69,6 +71,23 @@ export class DashboardPage {
           ? 'dash.next.next'
           : 'dash.next.start',
     );
+  });
+
+  /** Concrete steps for today with a time estimate (about 10 seconds per flash card). */
+  protected readonly plan = computed(() => {
+    const d = this.d();
+    if (!d) return null;
+    const steps: { icon: IconName; label: string; minutes: number; route: string[]; query?: Record<string, number> }[] = [];
+    if (d.vocabulary.due > 0) {
+      const n = Math.min(20, d.vocabulary.due);
+      steps.push({ icon: 'layers', label: this.i18n.t('plan.words', { n }), minutes: Math.ceil(n / 6), route: ['/app/revision'] });
+    }
+    if (d.nextLesson) {
+      steps.push({ icon: 'book-open', label: d.nextLesson.title, minutes: d.nextLesson.estimatedMinutes, route: ['/app/lessons', d.nextLesson.id] });
+    }
+    steps.push({ icon: 'mic', label: this.i18n.t('plan.talk'), minutes: 5, route: ['/app/tutor'], query: { voice: 1 } });
+    steps.push({ icon: 'library', label: this.i18n.t('plan.source'), minutes: 5, route: ['/app/library'] });
+    return { steps, total: steps.reduce((sum, s) => sum + s.minutes, 0) };
   });
 
   protected readonly pathFinished = computed(() => {

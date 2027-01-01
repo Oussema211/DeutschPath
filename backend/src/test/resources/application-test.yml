@@ -16,6 +16,9 @@ app:
     memory-enabled: false
     api-key: ""
   ai:
+    # GeminiFreeTierIT switches it on.
+    free-tier:
+      enabled: false
     # Tests never reach a real provider: AI tests plug in a scripted StructuredAi.
     gemini:
       api-key: ""

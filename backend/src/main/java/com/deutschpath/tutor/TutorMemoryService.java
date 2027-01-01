@@ -30,6 +30,8 @@ public class TutorMemoryService {
   static final int MAX_NOTES_CHARS = 1500;
   /** New messages (student + teacher) needed before a background refresh. */
   static final int REFRESH_AFTER_MESSAGES = 8;
+  /** Same, while one free key is shared: notes must not eat the students' requests. */
+  static final int REFRESH_AFTER_MESSAGES_FREE = 20;
   private static final int MAX_TURNS_PER_REFRESH = 60;
 
   static final String INSTRUCTIONS =
@@ -50,6 +52,7 @@ public class TutorMemoryService {
   private final LlmClient llm;
   private final Clock clock;
   private final boolean enabled;
+  private final int refreshAfter;
   private final ConcurrentHashMap<UUID, Boolean> running = new ConcurrentHashMap<>();
   private final ThreadPoolExecutor executor =
       new ThreadPoolExecutor(1, 2, 60, TimeUnit.SECONDS, new ArrayBlockingQueue<>(200),
@@ -64,8 +67,10 @@ public class TutorMemoryService {
       JdbcTemplate jdbc,
       LlmClient llm,
       Clock clock,
+      com.deutschpath.ai.GeminiQuota quota,
       @org.springframework.beans.factory.annotation.Value("${app.tutor.memory-enabled:true}") boolean enabled) {
     this.enabled = enabled;
+    this.refreshAfter = quota.enabled() ? REFRESH_AFTER_MESSAGES_FREE : REFRESH_AFTER_MESSAGES;
     this.jdbc = jdbc;
     this.llm = llm;
     this.clock = clock;
@@ -115,7 +120,7 @@ public class TutorMemoryService {
         """,
         (rs, i) -> new String[] {rs.getString(1), rs.getString(2), rs.getTimestamp(3).toInstant().toString()},
         userId, Timestamp.from(since), MAX_TURNS_PER_REFRESH);
-    if (turns.isEmpty() || (!force && turns.size() < REFRESH_AFTER_MESSAGES)) return false;
+    if (turns.isEmpty() || (!force && turns.size() < refreshAfter)) return false;
     java.util.Collections.reverse(turns);
     Instant until = Instant.parse(turns.get(turns.size() - 1)[2]);
 

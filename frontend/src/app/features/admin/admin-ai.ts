@@ -34,6 +34,8 @@ interface UsageReport {
   estimatedUsd: number;
   estimatedUsdPerActiveStudent: number;
   features: FeatureUsage[];
+  /** Shared free allowance today; empty with a paid key. */
+  freeToday?: { model: string; used: number; limit: number }[];
 }
 
 /** This month's AI usage and estimated cost, plus a one-call provider check (admins). */
@@ -72,6 +74,16 @@ interface UsageReport {
               <span><strong>{{ r.provider }}</strong> · {{ r.model ?? '—' }}</span>
               <span class="dp-muted">{{ i18n.t('admin.ai.light') }} {{ r.lightModel ?? '—' }} · {{ i18n.t('admin.ai.tutor') }} {{ r.tutorProvider }}</span>
             </section>
+            @if (r.freeToday?.length) {
+              <section class="dp-card st-card">
+                <h2 class="st-card__title">{{ i18n.t('admin.ai.free') }}</h2>
+                @for (m of r.freeToday; track m.model) {
+                  <span class="dp-num">{{ m.model }}: {{ m.used }} / {{ m.limit }}</span>
+                  <dp-progress-bar [value]="m.used" [max]="m.limit" [label]="m.model" />
+                }
+                <span class="dp-muted text-sm">{{ i18n.t('admin.ai.freeNote') }}</span>
+              </section>
+            }
           </div>
           <div class="dp-card ad-table-wrap">
             <table class="ad-table">

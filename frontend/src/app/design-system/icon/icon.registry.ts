@@ -72,6 +72,9 @@ import {
   Zap,
   Puzzle,
   Timer,
+  Bookmark,
+  BookmarkCheck,
+  Library,
   type IconNode,
 } from 'lucide';
 
@@ -154,6 +157,9 @@ export const ICONS = {
   zap: Zap,
   puzzle: Puzzle,
   timer: Timer,
+  bookmark: Bookmark,
+  'bookmark-check': BookmarkCheck,
+  library: Library,
 } satisfies Record<string, IconNode>;
 
 export type IconName = keyof typeof ICONS;

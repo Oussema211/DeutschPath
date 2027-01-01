@@ -526,8 +526,11 @@
   </div>
   <div class="dp-container lp-footer__bottom">
     <p>© {{ year }} DeutschPath · {{ i18n.t('landing.footer.made') }}</p>
+    <dp-support-contact />
     <p>
-      <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">{{ i18n.t('landing.footer.photos') }}</a>
+      <a routerLink="/privacy">{{ i18n.t('legal.privacy') }}</a>
+      · <a routerLink="/terms">{{ i18n.t('legal.terms') }}</a>
+      · <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">{{ i18n.t('landing.footer.photos') }}</a>
       · <a href="#main">{{ i18n.t('landing.backToTop') }}</a>
     </p>
   </div>

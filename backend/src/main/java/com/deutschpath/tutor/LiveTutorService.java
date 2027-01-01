@@ -126,6 +126,12 @@ public class LiveTutorService {
       throw new ApiException(HttpStatus.TOO_MANY_REQUESTS, "LIVE_QUOTA_EXCEEDED", "No live voice time left today. Come back tomorrow.");
     }
     int reserve = Math.min(left, cfg.maxSessionSeconds());
+    Integer open = jdbc.queryForObject(
+        "select count(distinct user_id) from tutor_live_sessions where user_id <> ? and ended_at is null and started_at + reserved_seconds * interval '1 second' > ?",
+        Integer.class, userId, Timestamp.from(Instant.now(clock)));
+    if (open != null && open >= cfg.maxConcurrent()) {
+      throw new ApiException(HttpStatus.SERVICE_UNAVAILABLE, "LIVE_BUSY", "All live lines are busy. Try again in a few minutes.");
+    }
 
     TutorConversation conversation = conversationId != null
         ? conversations.findByIdAndUserId(conversationId, userId).orElseThrow(() -> ApiException.notFound("Conversation"))

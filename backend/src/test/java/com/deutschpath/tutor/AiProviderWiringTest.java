@@ -28,6 +28,7 @@ class AiProviderWiringTest {
     return new ApplicationContextRunner()
         .withInitializer(new ConfigDataApplicationContextInitializer())
         .withBean(ObjectMapper.class)
+        .withBean(com.deutschpath.ai.GeminiQuota.class, com.deutschpath.ai.GeminiQuota::unlimited)
         .withUserConfiguration(Props.class, Class.forName("com.deutschpath.ai.AiConfig"), TutorConfig.class)
         .withPropertyValues("app.jwt.secret=test-secret-test-secret-test-secret-test-secret-0123456789");
   }

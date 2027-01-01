@@ -60,7 +60,12 @@ public class AuthController {
   @Operation(summary = "Public sign-in options (Google client id, email delivery)")
   public AuthDtos.AuthConfig config() {
     return new AuthDtos.AuthConfig(
-        authProps.googleEnabled() ? authProps.googleClientId() : null, mailer.delivers());
+        authProps.googleEnabled() ? authProps.googleClientId() : null, mailer.delivers(),
+        blankToNull(authProps.supportEmail()), blankToNull(authProps.supportPhone()));
+  }
+
+  private static String blankToNull(String s) {
+    return s == null || s.isBlank() ? null : s.strip();
   }
 
   @PostMapping("/register")
@@ -135,6 +140,16 @@ public class AuthController {
   public ResponseEntity<AuthResponse> changePassword(
       @Valid @RequestBody AuthDtos.ChangePasswordRequest req) {
     return respond(HttpStatus.OK, auth.changePassword(currentUser.id(), req));
+  }
+
+  @PostMapping("/delete-account")
+  @Operation(summary = "Permanently delete my student account and all its data (password, or email for Google accounts)")
+  public ResponseEntity<Void> deleteAccount(@Valid @RequestBody AuthDtos.DeleteAccountRequest req) {
+    limiter.acquire("delete:" + currentUser.id(), 5);
+    auth.deleteAccount(currentUser.id(), req);
+    return ResponseEntity.noContent()
+        .header(HttpHeaders.SET_COOKIE, buildCookie("", Duration.ZERO).toString())
+        .build();
   }
 
   @GetMapping("/me")

@@ -106,6 +106,11 @@ type FieldName = 'displayName' | 'email' | 'password';
         <button dpButton type="submit" size="lg" [block]="true" [loading]="submitting()" trailingIcon="arrow-right">
           {{ i18n.t('auth.register.submit') }}
         </button>
+        <p class="dp-muted m-0 text-center text-sm">
+          {{ i18n.t('legal.accept') }}
+          <a routerLink="/terms" target="_blank" class="auth-link">{{ i18n.t('legal.terms') }}</a> ·
+          <a routerLink="/privacy" target="_blank" class="auth-link">{{ i18n.t('legal.privacy') }}</a>
+        </p>
         <dp-google-button (credential)="google($event)" />
         <p class="dp-muted m-0 text-center text-sm">
           {{ i18n.t('auth.register.haveAccount') }}

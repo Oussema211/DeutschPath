@@ -233,6 +233,26 @@ public class UserAccountService {
     return toAccount(user, profiles.findById(user.getId()).orElse(null));
   }
 
+  /**
+   * Deletes a student with everything linked to them (foreign keys cascade). Staff accounts are
+   * refused: removing the last admin would lock the school out.
+   */
+  @Transactional
+  public void deleteStudent(UUID userId, String password, String email) {
+    User user = users.findById(userId).filter(User::isEnabled).orElseThrow(() -> ApiException.notFound("User"));
+    if (user.hasRole(Role.ADMIN) || user.hasRole(Role.TEACHER)) {
+      throw ApiException.forbidden("STAFF_ACCOUNT", "Staff accounts cannot be deleted here.");
+    }
+    if (user.hasPassword()) {
+      if (password == null || !passwordEncoder.matches(password, user.getPasswordHash())) {
+        throw ApiException.badRequest("WRONG_PASSWORD", "The current password is incorrect.");
+      }
+    } else if (!user.getEmail().equals(normalizeEmail(email))) {
+      throw ApiException.badRequest("WRONG_EMAIL", "Type the email address of this account.");
+    }
+    users.delete(user);
+  }
+
   static String normalizeEmail(String email) {
     return email == null ? "" : email.trim().toLowerCase(java.util.Locale.ROOT);
   }

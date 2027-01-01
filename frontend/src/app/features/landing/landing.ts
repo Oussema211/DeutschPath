@@ -20,6 +20,7 @@ import { ChatMessage } from '../../design-system/chat-message/chat-message';
 import { Icon } from '../../design-system/icon/icon';
 import type { IconName } from '../../design-system/icon/icon.registry';
 import { Reveal } from '../../shared/reveal';
+import { SupportContact } from '../../shared/support-contact';
 import { TrialOffer } from './trial-offer';
 
 type Gender = 'der' | 'die' | 'das';
@@ -30,7 +31,7 @@ type Gender = 'der' | 'die' | 'das';
  */
 @Component({
   selector: 'dp-landing',
-  imports: [RouterLink, Logo, Button, Icon, ChatMessage, LevelBadge, Reveal, TrialOffer],
+  imports: [RouterLink, Logo, Button, Icon, ChatMessage, LevelBadge, Reveal, SupportContact, TrialOffer],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './landing.html',
   styleUrl: './landing.css',

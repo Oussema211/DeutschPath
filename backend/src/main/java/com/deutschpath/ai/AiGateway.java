@@ -53,6 +53,7 @@ public class AiGateway {
   private final TransactionTemplate tx;
   private final Clock clock;
   private final com.deutschpath.billing.BillingService billing;
+  private final GeminiQuota quota;
 
   public AiGateway(
       StructuredAi ai,
@@ -62,7 +63,9 @@ public class AiGateway {
       ObjectMapper json,
       PlatformTransactionManager txManager,
       Clock clock,
-      com.deutschpath.billing.BillingService billing) {
+      com.deutschpath.billing.BillingService billing,
+      GeminiQuota quota) {
+    this.quota = quota;
     this.billing = billing;
     this.ai = ai;
     this.usage = usage;
@@ -129,6 +132,7 @@ public class AiGateway {
       record(userId, day, feature, in, out);
       release(userId, day, feature, audioSeconds);
       log.warn("AI {} call failed: {}", feature, e.getMessage());
+      if (e instanceof GeminiQuota.QuotaExhausted q && q.dayFull()) throw dayFull();
       throw new ApiException(
           e.retryable() ? HttpStatus.SERVICE_UNAVAILABLE : HttpStatus.BAD_GATEWAY,
           "AI_FAILED", "The AI could not answer right now. Please try again later.");
@@ -149,11 +153,24 @@ public class AiGateway {
     if (audioSeconds > 0 && usage.audioSecondsOn(userId, day) + audioSeconds > l.speakingSecondsPerDay()) {
       throw new ApiException(HttpStatus.TOO_MANY_REQUESTS, "AI_AUDIO_QUOTA_EXCEEDED", "Daily speaking time used up. Come back tomorrow.");
     }
+    GeminiQuota.Share share = share(userId, day, feature);
+    if (share.dayFull()) throw dayFull();
+    if (share.left() <= 0) throw quotaExceeded();
     int used = tx.execute(s -> usage.reserve(userId, day, feature, audioSeconds));
     if (used > feature.dailyLimit(l)) {
       release(userId, day, feature, audioSeconds);
       throw quotaExceeded();
     }
+  }
+
+  /** The student's part of the shared free allowance (unlimited with a paid key or another provider). */
+  private GeminiQuota.Share share(UUID userId, LocalDate day, AiFeature feature) {
+    if (!"gemini".equals(ai.provider())) return new GeminiQuota.Share(Integer.MAX_VALUE, false);
+    return quota.share(userId, day, feature == AiFeature.GRADING);
+  }
+
+  private static ApiException dayFull() {
+    return new ApiException(HttpStatus.TOO_MANY_REQUESTS, "AI_DAY_FULL", "The AI has reached today's limit for everyone. Come back tomorrow.");
   }
 
   private static ApiException quotaExceeded() {
@@ -173,11 +190,13 @@ public class AiGateway {
 
   public java.util.List<Remaining> remaining(UUID userId) {
     LocalDate day = today();
+    GeminiQuota.Share main = share(userId, day, AiFeature.WRITING);
+    GeminiQuota.Share light = share(userId, day, AiFeature.GRADING);
     return java.util.Arrays.stream(AiFeature.values())
         .map(f -> {
           int limit = f.dailyLimit(props.limits());
           int used = usage.requestsOn(userId, day, f);
-          return new Remaining(f, limit, used, Math.max(0, limit - used));
+          return new Remaining(f, limit, used, Math.max(0, Math.min(limit - used, (f == AiFeature.GRADING ? light : main).left())));
         })
         .toList();
   }

@@ -20,6 +20,7 @@ class TutorConfig {
   LlmClient llmClient(
       AppProperties props,
       com.deutschpath.ai.GeminiHolder gemini,
+      com.deutschpath.ai.GeminiQuota quota,
       com.deutschpath.common.config.AiProperties ai,
       com.fasterxml.jackson.databind.ObjectMapper json,
       @org.springframework.beans.factory.annotation.Value("${app.tutor.gemini-model:}") String tutorModel) {
@@ -38,7 +39,7 @@ class TutorConfig {
             new com.deutschpath.common.config.AiProperties.Gemini(
                 g.apiKey(), g.baseUrl(), g.apiRevision(), tutorModel, g.lightModel(), g.thinkingLevel(),
                 java.time.Duration.ofSeconds(12), 0),
-            json);
+            json, quota);
         log.info("AI tutor enabled (provider=gemini, model={}, fallback={})", tutorModel, gemini.client().model());
         return chatView(new FallbackLlmClient(strong, gemini.client(), java.time.Clock.systemUTC()));
       }
@@ -101,6 +102,7 @@ class TutorConfig {
   SpeechClient speechClient(
       AppProperties props,
       com.deutschpath.common.config.AiProperties ai,
+      com.deutschpath.ai.GeminiQuota quota,
       com.fasterxml.jackson.databind.ObjectMapper json) {
     AppProperties.Voice cfg = props.voice();
     String provider = cfg == null || cfg.provider() == null || cfg.provider().isBlank()
@@ -109,7 +111,7 @@ class TutorConfig {
     // the default ("auto") whenever that key is set, so no browser voice pack is needed.
     if ("gemini".equals(provider) || "auto".equals(provider)) {
       if (ai.geminiConfigured()) {
-        GeminiSpeechClient gemini = new GeminiSpeechClient(ai.gemini(), cfg, json);
+        GeminiSpeechClient gemini = new GeminiSpeechClient(ai.gemini(), cfg, json, quota);
         log.info("Tutor voice enabled (provider=gemini, model={})", gemini.model());
         return gemini;
       }

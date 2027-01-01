@@ -172,6 +172,12 @@ export class AuthService {
     );
   }
 
+  /** The account no longer exists (the server already cleared the cookie). */
+  accountDeleted(): void {
+    this.clear();
+    void this.router.navigateByUrl('/');
+  }
+
   /** Session ended server-side (refresh failed): clear and send the user to sign in. */
   expire(returnUrl?: string): void {
     this.clear();

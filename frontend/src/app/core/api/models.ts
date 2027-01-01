@@ -22,6 +22,9 @@ export interface SessionUser {
 export interface AuthConfig {
   googleClientId: string | null;
   emailDelivery: boolean;
+  /** Contact address for the legal pages, when configured. */
+  supportEmail?: string | null;
+  supportPhone?: string | null;
 }
 
 export interface AuthResponse {
@@ -45,6 +48,38 @@ export interface Profile {
   currentLevelId: string | null;
   onboardingCompleted: boolean;
   roles: Role[];
+}
+
+export interface StudyTime {
+  todaySeconds: number;
+  /** 0 when the student has no daily goal. */
+  goalMinutes: number;
+  weekSeconds: number;
+  totalSeconds: number;
+  /** Last 7 days, oldest first. */
+  week: { date: string; seconds: number }[];
+}
+
+export interface SearchResults {
+  lessons: {
+    id: string;
+    title: string;
+    moduleTitle: string;
+    cefr: Cefr;
+    estimatedMinutes: number;
+    state: LessonState;
+  }[];
+  words: {
+    id: string;
+    german: string;
+    article?: 'der' | 'die' | 'das';
+    translationFr?: string;
+    translationAr?: string;
+    translationEn?: string;
+    cefr: Cefr;
+    lessonId: string;
+    lessonLocked: boolean;
+  }[];
 }
 
 export interface Counts {

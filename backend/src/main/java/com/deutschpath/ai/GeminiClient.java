@@ -43,12 +43,22 @@ public class GeminiClient implements LlmClient, StructuredAi {
   private final URI endpoint;
   private final URI streamEndpoint;
   private final long backoffMillis;
+  private final GeminiQuota quota;
 
   public GeminiClient(AiProperties.Gemini cfg, ObjectMapper json) {
-    this(cfg, json, 500);
+    this(cfg, json, 500, GeminiQuota.unlimited());
+  }
+
+  public GeminiClient(AiProperties.Gemini cfg, ObjectMapper json, GeminiQuota quota) {
+    this(cfg, json, 500, quota);
   }
 
   GeminiClient(AiProperties.Gemini cfg, ObjectMapper json, long backoffMillis) {
+    this(cfg, json, backoffMillis, GeminiQuota.unlimited());
+  }
+
+  GeminiClient(AiProperties.Gemini cfg, ObjectMapper json, long backoffMillis, GeminiQuota quota) {
+    this.quota = quota;
     this.cfg = cfg;
     this.json = json;
     this.backoffMillis = backoffMillis;
@@ -101,7 +111,7 @@ public class GeminiClient implements LlmClient, StructuredAi {
       try {
         return streamOnce(body, st, onText);
       } catch (LlmException e) {
-        if (!e.retryable() || st.text.length() > 0 || attempt >= cfg.maxRetries()) throw e;
+        if (!e.retryable() || e instanceof GeminiQuota.QuotaExhausted || st.text.length() > 0 || attempt >= cfg.maxRetries()) throw e;
         attempt++;
         log.info("Gemini stream failed before any text ({}); retry {}", e.getMessage(), attempt);
         sleep(backoffMillis * attempt * attempt);
@@ -278,7 +288,7 @@ public class GeminiClient implements LlmClient, StructuredAi {
         }
         return parse(sb.toString());
       } catch (LlmException e) {
-        if (!e.retryable() || attempt >= cfg.maxRetries()) throw e;
+        if (!e.retryable() || e instanceof GeminiQuota.QuotaExhausted || attempt >= cfg.maxRetries()) throw e;
         attempt++;
         sleep(backoffMillis * attempt * attempt);
       }
@@ -301,6 +311,9 @@ public class GeminiClient implements LlmClient, StructuredAi {
             .header("x-goog-api-key", cfg.apiKey())
             .POST(HttpRequest.BodyPublishers.ofByteArray(payload));
     if (cfg.apiRevision() != null && !cfg.apiRevision().isBlank()) req.header("Api-Revision", cfg.apiRevision());
+    String model = body.path("model").asText();
+    // A client without retries has a fallback model: use that instead of waiting for a slot.
+    quota.acquire(model, cfg.maxRetries() > 0);
     HttpResponse<Stream<String>> res;
     try {
       res = http.send(req.build(), HttpResponse.BodyHandlers.ofLines());
@@ -313,13 +326,17 @@ public class GeminiClient implements LlmClient, StructuredAi {
       throw new LlmException("Interrupted", false, e);
     }
     int code = res.statusCode();
-    if (code / 100 == 2) return res;
+    if (code / 100 == 2) {
+      quota.succeeded(model);
+      return res;
+    }
     String errorStatus = errorStatus(res);
     if (code == 401 || code == 403) {
       log.error("Gemini rejected the API key (HTTP {}). Check GEMINI_API_KEY.", code);
       throw new LlmException("Provider authentication failed", false, null);
     }
     if (code == 429) {
+      quota.throttled(model);
       log.warn("Gemini rate limit or quota reached ({})", errorStatus);
       throw new LlmException("Provider rate limit", true, null);
     }

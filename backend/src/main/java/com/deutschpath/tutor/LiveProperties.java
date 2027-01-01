@@ -23,5 +23,7 @@ public record LiveProperties(
     @Min(60) int dailySecondsPerStudent,
     /* One session never runs longer than this (the token expires); the student can start another. */
     @Min(60) @Max(1800) int maxSessionSeconds,
+    /* Calls open at the same time on the whole site; above it students get the standard voice mode. */
+    @Min(1) int maxConcurrent,
     /* wss URL of the constrained (ephemeral-token) Live endpoint. */
     @NotBlank String websocketUrl) {}

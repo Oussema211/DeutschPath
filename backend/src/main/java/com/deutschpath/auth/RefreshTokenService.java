@@ -30,6 +30,13 @@ public class RefreshTokenService {
   private static final Logger log = LoggerFactory.getLogger(RefreshTokenService.class);
   private static final SecureRandom RANDOM = new SecureRandom();
 
+  /**
+   * A page reloaded (or a second tab opened) while a refresh is in flight sends the previous token
+   * again. Within this window that is a lost response, not theft. Kept short: it is also how long a
+   * stolen, just-rotated token stays usable.
+   */
+  static final Duration REUSE_GRACE = Duration.ofSeconds(30);
+
   private final RefreshTokenRepository repo;
   private final Duration ttl;
   private final Clock clock;
@@ -57,6 +64,12 @@ public class RefreshTokenService {
         repo.findByHashForUpdate(hash(rawToken)).orElseThrow(RefreshTokenService::invalid);
     Instant now = Instant.now(clock);
     if (current.isRevoked()) {
+      // Signing out (or a detected reuse) revokes the whole family, which also ends the grace.
+      if (current.rotatedSince(now.minus(REUSE_GRACE))
+          && current.getExpiresAt().isAfter(now)
+          && repo.existsByFamilyIdAndRevokedAtIsNull(current.getFamilyId())) {
+        return create(current.getUserId(), current.getFamilyId()).issued();
+      }
       log.warn("Refresh token reuse detected; revoking token family");
       repo.revokeFamily(current.getFamilyId(), now);
       throw invalid();
@@ -71,7 +84,7 @@ public class RefreshTokenService {
   @Transactional
   public void revoke(String rawToken) {
     if (rawToken == null || rawToken.isBlank()) return;
-    repo.findByHashForUpdate(hash(rawToken)).ifPresent(t -> t.revoke(Instant.now(clock), null));
+    repo.findByHashForUpdate(hash(rawToken)).ifPresent(t -> repo.revokeFamily(t.getFamilyId(), Instant.now(clock)));
   }
 
   @Transactional

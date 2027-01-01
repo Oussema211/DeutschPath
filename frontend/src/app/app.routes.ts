@@ -115,6 +115,11 @@ export const routes: Routes = [
         loadComponent: () => import('./features/practice/drill').then((m) => m.DrillPage),
       },
       {
+        path: 'library',
+        title: 'Sources · DeutschPath',
+        loadComponent: () => import('./features/library/library').then((m) => m.LibraryPage),
+      },
+      {
         path: 'games',
         title: 'Jeux · DeutschPath',
         loadComponent: () => import('./features/games/games-hub').then((m) => m.GamesHub),
@@ -226,6 +231,18 @@ export const routes: Routes = [
     path: 'verify/:code',
     title: 'Vérifier un certificat · DeutschPath',
     loadComponent: () => import('./features/verify/verify').then((m) => m.VerifyPage),
+  },
+  {
+    path: 'privacy',
+    title: 'Confidentialité · DeutschPath',
+    data: { doc: 'privacy' },
+    loadComponent: () => import('./features/legal/legal').then((m) => m.LegalPage),
+  },
+  {
+    path: 'terms',
+    title: 'Conditions d’utilisation · DeutschPath',
+    data: { doc: 'terms' },
+    loadComponent: () => import('./features/legal/legal').then((m) => m.LegalPage),
   },
   {
     // Internal design-system reference (not linked from the product).

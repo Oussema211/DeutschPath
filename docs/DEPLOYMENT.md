@@ -109,7 +109,8 @@ container. Then set `REFRESH_COOKIE_SECURE=true`, `SPRING_PROFILES_ACTIVE=prod`,
 - [ ] `REFRESH_COOKIE_SECURE=true` (HTTPS only)
 - [ ] `CORS_ALLOWED_ORIGINS` / `FRONTEND_URL` = the real web origin
 - [ ] `GEMINI_API_KEY` set; `/admin/ai` → Test connection passes
-- [ ] paid Gemini key for real students (on the free tier Google may use requests to improve its products)
+- [ ] `GEMINI_FREE_*` limits compared with AI Studio > Rate limits
+- [ ] paid Gemini key for real students, then `GEMINI_FREE_TIER=false` (on the free tier Google may use requests to improve its products)
 - [ ] `AI_MONTHLY_TOKEN_BUDGET` sized to the budget (default 30M tokens)
 - [ ] `API_DOCS_ENABLED=false` once the defense is over
 - [ ] database backups (Render paid plans: daily; Compose: `pg_dump` cron)

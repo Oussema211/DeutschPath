@@ -138,6 +138,12 @@ public class AuthService {
     return start(account);
   }
 
+  @Transactional
+  public void deleteAccount(UUID userId, AuthDtos.DeleteAccountRequest req) {
+    accounts.deleteStudent(userId, req.password(), req.email());
+    log.info("A student deleted their account");
+  }
+
   // ---------------------------------------------------------------- Google
 
   @Transactional

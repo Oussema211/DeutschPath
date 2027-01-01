@@ -65,10 +65,19 @@ services:
       # ---- the only value to enter when deploying ----
       - key: GEMINI_API_KEY         # Google AI Studio key: enables every AI feature
         sync: false
+      # Free key shared by all students; "false" after enabling billing for the key.
+      - key: GEMINI_FREE_TIER
+        value: "true"
       # "Sign in with Google": OAuth Web client id (public by design, sent to every browser).
       # Its Authorized JavaScript origins must include https://deutschpath-web.onrender.com.
       - key: GOOGLE_CLIENT_ID
         value: 815050218494-p94k7ubsbig4akfjr0guisvhljolfvi1.apps.googleusercontent.com
+
+      # Contact address shown on the privacy and terms pages (fill in before a public launch).
+      - key: SUPPORT_EMAIL
+        value: ""
+      - key: SUPPORT_PHONE
+        value: "+21695117604"
 
   - type: web
     name: deutschpath-web

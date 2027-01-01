@@ -67,6 +67,11 @@ class RefreshToken {
     return revokedAt != null;
   }
 
+  /** Rotated (not signed out) at or after {@code since}: its successor may never have reached the browser. */
+  boolean rotatedSince(Instant since) {
+    return replacedById != null && !revokedAt.isBefore(since);
+  }
+
   void revoke(Instant at, UUID replacedBy) {
     if (revokedAt == null) revokedAt = at;
     if (replacedBy != null) replacedById = replacedBy;

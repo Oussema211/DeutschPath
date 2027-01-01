@@ -71,6 +71,28 @@
         </a>
 
         <div class="st-grid">
+          <dp-study-time-card />
+
+          @if (plan(); as p) {
+            <section class="dp-card st-card st-tone-green" aria-labelledby="dash-plan">
+              <h2 id="dash-plan" class="st-card__title">
+                <dp-icon name="check-check" [size]="18" />{{ i18n.t('plan.title') }}
+              </h2>
+              <p class="dp-muted m-0 text-sm">{{ i18n.t('plan.total', { n: p.total }) }}</p>
+              <ol class="st-list">
+                @for (s of p.steps; track s.icon) {
+                  <li>
+                    <a class="st-list__row st-plan" [routerLink]="s.route" [queryParams]="s.query ?? null">
+                      <span class="st-activity-icon"><dp-icon [name]="s.icon" [size]="16" /></span>
+                      <span class="st-list__main" dir="auto">{{ s.label }}</span>
+                      <span class="dp-muted dp-num text-sm">{{ i18n.t('time.min', { m: s.minutes }) }}</span>
+                    </a>
+                  </li>
+                }
+              </ol>
+            </section>
+          }
+
           <!-- Progress -->
           <section class="dp-card st-card st-tone-indigo" aria-labelledby="dash-progress">
             <h2 id="dash-progress" class="st-card__title">
@@ -171,12 +193,6 @@
                 {{ i18n.t('dash.streak.keep') }}
               }
             </p>
-            @if (d.dailyGoalMinutes) {
-              <p class="m-0 text-sm">
-                <dp-icon name="target" [size]="16" />
-                {{ i18n.t('dash.goal', { n: d.dailyGoalMinutes }) }}
-              </p>
-            }
           </section>
 
           <!-- Weak areas -->
