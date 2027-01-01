@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "nomen-verb-verbindungen",
+     "video": [{"yt": "C5VqK_VXaBE", "by": "Let's GO! Deutsch mit Laura und Theresa", "title": {"fr": "Les expressions verbo-nominales (Nomen-Verb-Verbindungen) (vidéo en allemand)", "en": "Noun-verb collocations (Nomen-Verb-Verbindungen) (video in German)", "ar": "العبارات الاسمية الفعلية (Nomen-Verb-Verbindungen) (فيديو بالألماني)"}}],
+     "links": [{"url": "https://www.dwds.de/", "by": "DWDS", "title": {"fr": "Vérifier les combinaisons de mots", "en": "Check which words go together", "ar": "ثبّت في تركيبات الكلمات"}}, {"url": "https://www.tagesschau.de/", "by": "tagesschau", "title": {"fr": "Articles de presse authentiques", "en": "Authentic news articles", "ar": "مقالات صحفية حقيقية"}}],
      "title": {
       "fr": "Les expressions verbo-nominales (Nomen-Verb-Verbindungen)",
       "en": "Noun-verb collocations (Nomen-Verb-Verbindungen)",
@@ -358,6 +360,8 @@
     },
     {
      "slug": "ordre-des-mots-mittelfeld",
+     "video": [{"yt": "S581_aDlfNY", "by": "Studi-Deutsch", "title": {"fr": "L’ordre des mots au milieu de la phrase (vidéo en allemand)", "en": "Word order in the middle of the sentence (video in German)", "ar": "ترتيب الكلمات في وسط الجملة (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/phrase-declarative-simple", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/main-clauses"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : l’ordre des mots", "en": "Rules and exercises: word order", "ar": "قواعد وتمارين (بالفرنسية): ترتيب الكلمات"}}, {"url": "https://mein-deutschbuch.de/angaben/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Angaben", "en": "Explained in German: Angaben", "ar": "شرح بالألمانية: Angaben"}}],
      "title": {
       "fr": "L’ordre des mots au milieu de la phrase",
       "en": "Word order in the middle of the sentence",
@@ -693,6 +697,8 @@
     },
     {
      "slug": "monde-du-travail-allemand",
+     "video": [{"yt": "GPO5srU5clU", "by": "Prozubi", "title": {"fr": "Le monde du travail en Allemagne : contrat et droits (vidéo en allemand)", "en": "The world of work in Germany: contract and rights (video in German)", "ar": "عالم الخدمة في ألمانيا: العقد والحقوق (فيديو بالألماني)"}}],
+     "links": [{"url": "https://www.make-it-in-germany.com/en/", "by": "Make it in Germany", "title": {"fr": "Travailler en Allemagne : portail officiel", "en": "Working in Germany: official portal", "ar": "الخدمة في ألمانيا: البوابة الرسمية"}}, {"url": "https://www.anerkennung-in-deutschland.de/html/en/index.php", "by": "Anerkennung in Deutschland", "title": {"fr": "Faire reconnaître son diplôme", "en": "Getting your qualification recognised", "ar": "معادلة الديبلوم"}}],
      "title": {
       "fr": "Le monde du travail en Allemagne : contrat et droits",
       "en": "The world of work in Germany: contract and rights",

@@ -16,6 +16,8 @@
    "lessons": [
     {
      "slug": "faire-une-presentation",
+     "video": [{"yt": "jVGnSYo_aMQ", "by": "Learn German", "title": {"fr": "Faire une présentation (Goethe B1, Sprechen Teil 2) (vidéo en anglais)", "en": "Giving a presentation (Goethe B1, Sprechen Teil 2) (video in English)", "ar": "تعمل عرض (Goethe B1، Sprechen Teil 2) (فيديو بالإنقليزي)"}}],
+     "links": [{"url": "https://www.goethe.de/ins/de/de/prf/exc.html", "by": "Goethe-Institut", "title": {"fr": "Sujets d’entraînement officiels Goethe A1 à C2", "en": "Official Goethe practice papers A1 to C2", "ar": "نماذج Goethe الرسمية من A1 لـ C2"}}, {"url": "https://learngerman.dw.com/en/deine-deutschpr%C3%BCfung/s-68305661", "by": "Deutsche Welle", "title": {"fr": "Se préparer à l’examen d’allemand", "en": "Preparing for your German exam", "ar": "التحضير لامتحان الألمانية"}}],
      "title": {
       "fr": "Faire une présentation (Goethe B1, Sprechen Teil 2)",
       "en": "Giving a presentation (Goethe B1, Sprechen Teil 2)",
@@ -436,6 +438,8 @@
     },
     {
      "slug": "relatives-was-wo-wer",
+     "video": [{"yt": "84Txip2CtTI", "by": "Rocking German Grammar", "title": {"fr": "Relatives avec was, wo et wer : alles, was … / Wer …, der … · 1 (vidéo en allemand)", "en": "Relative clauses with was, wo and wer: alles, was … / Wer …, der … · 1 (video in German)", "ar": "الجمل الموصولة بـ was، wo و wer: alles, was … / Wer …, der … · 1 (فيديو بالألماني)"}}, {"yt": "YmR4JWktUso", "by": "Rocking German Grammar", "title": {"fr": "Relatives avec was, wo et wer : alles, was … / Wer …, der … · 2 (vidéo en allemand)", "en": "Relative clauses with was, wo and wer: alles, was … / Wer …, der … · 2 (video in German)", "ar": "الجمل الموصولة بـ was، wo و wer: alles, was … / Wer …, der … · 2 (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/propositions-subordonnees/relatives", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/relative-clauses"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les relatives", "en": "Rules and exercises: relative clauses", "ar": "قواعد وتمارين (بالفرنسية): جمل الوصل"}}, {"url": "https://mein-deutschbuch.de/relativpronomen-relativsaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Relativpronomen und Relativsätze", "en": "Explained in German: Relativpronomen und Relativsätze", "ar": "شرح بالألمانية: Relativpronomen und Relativsätze"}}],
      "title": {
       "fr": "Relatives avec was, wo et wer : alles, was … / Wer …, der …",
       "en": "Relative clauses with was, wo and wer: alles, was … / Wer …, der …",
@@ -856,6 +860,8 @@
     },
     {
      "slug": "lire-un-article-de-presse",
+     "video": [{"yt": "2wbe68E5INE", "by": "Deutsch kompakt", "title": {"fr": "Lire un article de presse : comprendre l’essentiel (vidéo en allemand)", "en": "Reading a newspaper article: getting the gist (video in German)", "ar": "تقرا مقال صحفي: تفهم المهم (فيديو بالألماني)"}}],
+     "links": [{"url": "https://learngerman.dw.com/de/top-thema/s-55861562", "by": "Deutsche Welle", "title": {"fr": "Top-Thema : articles simples avec audio et exercices", "en": "Top-Thema: simple articles with audio and exercises", "ar": "Top-Thema: مقالات ساهلة بالصوت والتمارين"}}, {"url": "https://www.nachrichtenleicht.de/", "by": "Deutschlandfunk", "title": {"fr": "L’actualité en allemand simple", "en": "The news in simple German", "ar": "الأخبار بألمانية ساهلة"}}],
      "title": {
       "fr": "Lire un article de presse : comprendre l’essentiel",
       "en": "Reading a newspaper article: getting the gist",

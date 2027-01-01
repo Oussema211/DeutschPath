@@ -65,6 +65,24 @@ class ContentImportIT extends IntegrationTest {
         Integer b2Words = jdbc.queryForObject("select count(*) from vocabulary_items where cefr_level = 'B2'", Integer.class);
         assertThat(b2Words).isGreaterThan(50);
 
+        Integer withoutLink = jdbc.queryForObject(
+            """
+            select count(*) from lessons le
+            join modules m on m.id = le.module_id join course_levels l on l.id = m.level_id
+            join courses c on c.id = l.course_id
+            where c.slug = 'allemand-a0-b2' and le.status = 'PUBLISHED'
+              and not exists (select 1 from lesson_resources r where r.lesson_id = le.id and r.type = 'LINK')
+            """,
+            Integer.class);
+        assertThat(withoutLink).isZero();
+        String englishUrl = jdbc.queryForObject(
+            """
+            select min(r.translations -> 'en' ->> 'url') from lesson_resources r
+            join lessons le on le.id = r.lesson_id where le.slug = 'passif-present' and r.provider = 'Lingolia'
+            """,
+            String.class);
+        assertThat(englishUrl).isEqualTo("https://deutsch.lingolia.com/en/grammar/verbs/passive");
+
         // Re-importing the same pack changes nothing (idempotent, checksums).
         ContentImporter.Stats again = importer.importNow();
         assertThat(again.updated).isZero();

@@ -16,6 +16,8 @@
    "lessons": [
     {
      "slug": "particules-modales",
+     "video": [{"yt": "-Awhco_VHWE", "by": "Easy German", "title": {"fr": "Les particules modales : doch, ja, mal, halt, eben, eigentlich (vidéo en allemand)", "en": "Modal particles: doch, ja, mal, halt, eben, eigentlich (video in German)", "ar": "الجزيئات النبرية: doch، ja، mal، halt، eben، eigentlich (فيديو بالألماني)"}}],
+     "links": [{"url": "https://mein-deutschbuch.de/partikeln/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Partikeln", "en": "Explained in German: Partikeln", "ar": "شرح بالألمانية: Partikeln"}}, {"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-adverbes", "en": "https://deutsch.lingolia.com/en/grammar/adverbs"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les adverbes", "en": "Rules and exercises: adverbs", "ar": "قواعد وتمارين (بالفرنسية): الظروف"}}],
      "title": {
       "fr": "Les particules modales : doch, ja, mal, halt, eben, eigentlich",
       "en": "Modal particles: doch, ja, mal, halt, eben, eigentlich",
@@ -460,6 +462,8 @@
     },
     {
      "slug": "prefixes-separables-ou-non",
+     "video": [{"yt": "43cvuUFNdmQ", "by": "Deutsch mit Rieke", "title": {"fr": "Préfixes doubles : übersetzen ou übersetzen ? (durch-, über-, um-, unter-, wieder-) (vidéo en allemand)", "en": "Two-way prefixes: übersetzen or übersetzen? (durch-, über-, um-, unter-, wieder-) (video in German)", "ar": "السوابق المزدوجة: übersetzen ولا übersetzen؟ (durch-، über-، um-، unter-، wieder-) (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/verbes-a-particule", "en": "https://deutsch.lingolia.com/en/grammar/verbs/separable-verbs"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les verbes à particule", "en": "Rules and exercises: separable and inseparable verbs", "ar": "قواعد وتمارين (بالفرنسية): الأفعال المنفصلة"}}, {"url": "https://mein-deutschbuch.de/trennbare-verben/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Trennbare Verben", "en": "Explained in German: Trennbare Verben", "ar": "شرح بالألمانية: Trennbare Verben"}}],
      "title": {
       "fr": "Préfixes doubles : übersetzen ou übersetzen ? (durch-, über-, um-, unter-, wieder-)",
       "en": "Two-way prefixes: übersetzen or übersetzen? (durch-, über-, um-, unter-, wieder-)",
@@ -867,6 +871,8 @@
     },
     {
      "slug": "migration-et-travail-en-allemagne",
+     "video": [{"yt": "CQZKnq0qgeM", "by": "Make it in Germany", "title": {"fr": "Migration et travail en Allemagne : lois, voies et débat (vidéo en allemand)", "en": "Migration and work in Germany: laws, routes and debate (video in German)", "ar": "الهجرة والخدمة في ألمانيا: القوانين، الطرق والنقاش (فيديو بالألماني)"}}],
+     "links": [{"url": "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search", "by": "Make it in Germany", "title": {"fr": "La Chancenkarte : conditions et points", "en": "The Opportunity Card: requirements and points", "ar": "الـ Chancenkarte: الشروط والنقاط"}}, {"url": "https://www.make-it-in-germany.com/en/", "by": "Make it in Germany", "title": {"fr": "Travailler en Allemagne : portail officiel", "en": "Working in Germany: official portal", "ar": "الخدمة في ألمانيا: البوابة الرسمية"}}, {"url": "https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/", "by": "bpb", "title": {"fr": "Politique et société en langage simple", "en": "Politics and society in simple language", "ar": "السياسة والمجتمع بلغة ساهلة"}}],
      "title": {
       "fr": "Migration et travail en Allemagne : lois, voies et débat",
       "en": "Migration and work in Germany: laws, routes and debate",

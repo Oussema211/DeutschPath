@@ -276,6 +276,18 @@ public class ContentImporter {
           id("resource", path, String.valueOf(rPos)), lessonId, t.fr, url, v.path("by").asText(null), rPos,
           tr(Map.of("title", t)));
     }
+    for (JsonNode v : l.path("links")) {
+      rPos++;
+      Loc t = loc(v.get("title"));
+      Loc url = loc(v.get("url"));
+      jdbc.update(
+          """
+          insert into lesson_resources (id, lesson_id, type, title, url, provider, position, translations)
+          values (?, ?, 'LINK', ?, ?, ?, ?, ?::jsonb)
+          """,
+          id("resource", path, String.valueOf(rPos)), lessonId, t.fr, url.fr, v.path("by").asText(null), rPos,
+          tr(Map.of("title", t, "url", url)));
+    }
 
     // Examples.
     jdbc.update("delete from lesson_examples where lesson_id = ?", lessonId);

@@ -16,6 +16,7 @@
    "lessons": [
     {
      "slug": "nombres-0-20",
+     "links": [{"url": "https://learngerman.dw.com/en/wichtige-nummern/l-37269501", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Wichtige nummern »", "en": "Video and exercises: “Wichtige nummern”", "ar": "فيديو وتمارين: «Wichtige nummern»"}}, {"url": "https://www.loecsen.com/en/learn-german", "by": "Loecsen", "title": {"fr": "Mots et phrases de base avec audio", "en": "Basic words and phrases with audio", "ar": "كلمات وجمل أساسية بالصوت"}}],
      "title": {
       "fr": "Les nombres de 0 à 20",
       "en": "Numbers 0 to 20",
@@ -346,6 +347,7 @@
     },
     {
      "slug": "nombres-21-100-age",
+     "links": [{"url": "https://learngerman.dw.com/en/zahlen-von-1-bis-100/l-37265621", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Zahlen von 1 bis 100 »", "en": "Video and exercises: “Zahlen von 1 bis 100”", "ar": "فيديو وتمارين: «Zahlen von 1 bis 100»"}}, {"url": "https://learngerman.dw.com/en/wichtige-nummern/l-37269501", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Wichtige nummern »", "en": "Video and exercises: “Wichtige nummern”", "ar": "فيديو وتمارين: «Wichtige nummern»"}}],
      "title": {
       "fr": "Nombres jusqu’à 100, âge et téléphone",
       "en": "Numbers to 100, age and phone",
@@ -673,6 +675,7 @@
     },
     {
      "slug": "jours-mois-dates",
+     "links": [{"url": "https://learngerman.dw.com/en/tageszeiten/l-37445884", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Tageszeiten »", "en": "Video and exercises: “Tageszeiten”", "ar": "فيديو وتمارين: «Tageszeiten»"}}, {"url": "https://learngerman.dw.com/en/am-sonntag-koche-ich/l-37452061", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Am sonntag koche ich »", "en": "Video and exercises: “Am sonntag koche ich”", "ar": "فيديو وتمارين: «Am sonntag koche ich»"}}],
      "title": {
       "fr": "Les jours, les mois et les moments de la journée",
       "en": "Days, months and times of day",

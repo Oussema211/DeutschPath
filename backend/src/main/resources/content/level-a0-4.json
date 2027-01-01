@@ -16,6 +16,7 @@
    "lessons": [
     {
      "slug": "au-cafe-politesse",
+     "links": [{"url": "https://learngerman.dw.com/en/was-trinkst-du/l-37279418", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Was trinkst du »", "en": "Video and exercises: “Was trinkst du”", "ar": "فيديو وتمارين: «Was trinkst du»"}}, {"url": "https://learngerman.dw.com/en/zahlen-bitte/l-37280348", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Zahlen bitte »", "en": "Video and exercises: “Zahlen bitte”", "ar": "فيديو وتمارين: «Zahlen bitte»"}}],
      "title": {
       "fr": "Au café : commander poliment",
       "en": "At the café: ordering politely",
@@ -359,6 +360,7 @@
     },
     {
      "slug": "famille-et-haben",
+     "links": [{"url": "https://learngerman.dw.com/en/meine-familie/l-37661741", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Meine familie »", "en": "Video and exercises: “Meine familie”", "ar": "فيديو وتمارين: «Meine familie»"}}, {"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/sein-et-haben", "en": "https://deutsch.lingolia.com/en/grammar/verbs/sein-haben"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : sein et haben", "en": "Rules and exercises: sein and haben", "ar": "قواعد وتمارين (بالفرنسية): sein و haben"}}],
      "title": {
       "fr": "La famille et le verbe haben",
       "en": "Family and the verb haben",

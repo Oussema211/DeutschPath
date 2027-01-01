@@ -16,6 +16,7 @@
    "lessons": [
     {
      "slug": "examen-final-a2",
+     "links": [{"url": "https://www.goethe.de/en/spr/prf/ueb/pa2.html", "by": "Goethe-Institut", "title": {"fr": "Entraînement officiel à l’examen A2", "en": "Official A2 exam training", "ar": "تدريب رسمي على امتحان A2"}}, {"url": "https://learngerman.dw.com/en/final-test-a2/l-44877174", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Final test a2 »", "en": "Video and exercises: “Final test a2”", "ar": "فيديو وتمارين: «Final test a2»"}}],
      "kind": "EXAM",
      "title": {
       "fr": "Examen final A2",

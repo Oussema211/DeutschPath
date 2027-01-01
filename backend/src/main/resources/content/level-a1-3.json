@@ -12,6 +12,7 @@
       "lessons": [
         {
           "slug": "heure-et-journee",
+          "links": [{"url": "https://learngerman.dw.com/en/wie-sp%C3%A4t-ist-es/l-37453621", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Wie spät ist es »", "en": "Video and exercises: “Wie spät ist es”", "ar": "فيديو وتمارين: «Wie spät ist es»"}}, {"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/verbes-a-particule", "en": "https://deutsch.lingolia.com/en/grammar/verbs/separable-verbs"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les verbes à particule", "en": "Rules and exercises: separable and inseparable verbs", "ar": "قواعد وتمارين (بالفرنسية): الأفعال المنفصلة"}}],
           "title": { "fr": "L’heure et ma journée (verbes séparables)", "en": "Time and my day (separable verbs)", "ar": "الوقت ونهاري (الأفعال المنفصلة)" },
           "summary": { "fr": "Dire l’heure et raconter sa journée avec aufstehen, einkaufen…", "en": "Tell the time and describe your day with aufstehen, einkaufen…", "ar": "تقول الوقت وتحكي على نهارك بـ aufstehen، einkaufen…" },
           "min": 22,
@@ -62,6 +63,7 @@
         },
         {
           "slug": "rendez-vous-am-um-im",
+          "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-prepositions/prepositions-de-temps", "en": "https://deutsch.lingolia.com/en/grammar/prepositions/time"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les prépositions de temps", "en": "Rules and exercises: prepositions of time", "ar": "قواعد وتمارين (بالفرنسية): حروف الزمان"}}, {"url": "https://learngerman.dw.com/en/hast-du-morgen-zeit/l-37461035", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Hast du morgen zeit »", "en": "Video and exercises: “Hast du morgen zeit”", "ar": "فيديو وتمارين: «Hast du morgen zeit»"}}],
           "title": { "fr": "Prendre rendez-vous : am, um, im", "en": "Making appointments: am, um, im", "ar": "تاخو موعد: am، um، im" },
           "summary": { "fr": "Fixer un rendez-vous et utiliser les prépositions de temps.", "en": "Arrange an appointment and use time prepositions.", "ar": "تحدّد موعد وتستعمل حروف الوقت." },
           "min": 18,
@@ -109,6 +111,7 @@
         },
         {
           "slug": "courses-et-prix",
+          "links": [{"url": "https://learngerman.dw.com/en/lebensmittel/l-37597045", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Lebensmittel »", "en": "Video and exercises: “Lebensmittel”", "ar": "فيديو وتمارين: «Lebensmittel»"}}, {"url": "https://learngerman.dw.com/en/mengen-und-preise/l-37628421", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Mengen und preise »", "en": "Video and exercises: “Mengen und preise”", "ar": "فيديو وتمارين: «Mengen und preise»"}}],
           "title": { "fr": "Faire les courses : aliments et prix", "en": "Shopping: food and prices", "ar": "القضيان: الماكلة والأسوام" },
           "summary": { "fr": "Au supermarché, au marché : quantités, prix, payer.", "en": "At the supermarket and market: quantities, prices, paying.", "ar": "في السوبرماركت والسوق: الكميّات، الأسوام، الخلاص." },
           "min": 20,

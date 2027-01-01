@@ -27,6 +27,7 @@
    "lessons": [
     {
      "slug": "alphabet-et-sons",
+     "links": [{"url": "https://learngerman.dw.com/en/von-a-bis-z/l-37256418", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Von a bis z »", "en": "Video and exercises: “Von a bis z”", "ar": "فيديو وتمارين: «Von a bis z»"}}, {"url": "https://learngerman.dw.com/en/beginners/s-62078399", "by": "Deutsche Welle", "title": {"fr": "Tous les cours DW pour débutants", "en": "All DW courses for beginners", "ar": "دروس DW الكل للمبتدئين"}}],
      "title": {
       "fr": "L’alphabet et les sons",
       "en": "The alphabet and sounds",
@@ -417,6 +418,7 @@
     },
     {
      "slug": "saluer",
+     "links": [{"url": "https://learngerman.dw.com/en/hallo/l-37250531", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Hallo »", "en": "Video and exercises: “Hallo”", "ar": "فيديو وتمارين: «Hallo»"}}, {"url": "https://learngerman.dw.com/en/tsch%C3%BCss/l-37251033", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Tschüss »", "en": "Video and exercises: “Tschüss”", "ar": "فيديو وتمارين: «Tschüss»"}}],
      "title": {
       "fr": "Saluer et prendre congé",
       "en": "Greetings and goodbyes",
@@ -754,6 +756,7 @@
     },
     {
      "slug": "se-presenter",
+     "links": [{"url": "https://learngerman.dw.com/en/ich-hei%C3%9Fe-emma/l-37262882", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Ich heiße emma »", "en": "Video and exercises: “Ich heiße emma”", "ar": "فيديو وتمارين: «Ich heiße emma»"}}, {"url": "https://learngerman.dw.com/en/das-ist-nico/l-37262923", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Das ist nico »", "en": "Video and exercises: “Das ist nico”", "ar": "فيديو وتمارين: «Das ist nico»"}}],
      "title": {
       "fr": "Se présenter",
       "en": "Introducing yourself",

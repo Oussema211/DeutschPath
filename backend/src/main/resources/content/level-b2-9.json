@@ -16,6 +16,7 @@
    "lessons": [
     {
      "slug": "examen-final-b2",
+     "links": [{"url": "https://www.goethe.de/ins/de/de/prf/exc.html", "by": "Goethe-Institut", "title": {"fr": "Sujets d’entraînement officiels Goethe A1 à C2", "en": "Official Goethe practice papers A1 to C2", "ar": "نماذج Goethe الرسمية من A1 لـ C2"}}, {"url": "https://learngerman.dw.com/en/deine-deutschpr%C3%BCfung/s-68305661", "by": "Deutsche Welle", "title": {"fr": "Se préparer à l’examen d’allemand", "en": "Preparing for your German exam", "ar": "التحضير لامتحان الألمانية"}}],
      "kind": "EXAM",
      "title": {
       "fr": "Examen final B2",

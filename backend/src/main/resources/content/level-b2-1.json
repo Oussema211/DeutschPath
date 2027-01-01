@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "nominalisation",
+     "video": [{"yt": "ydS7zDDaF-g", "by": "Rocking German Grammar", "title": {"fr": "La nominalisation : du style verbal au style nominal (vidéo en allemand)", "en": "Nominalisation: from verbal to nominal style (video in German)", "ar": "التسمية: من الأسلوب الفعلي للأسلوب الاسمي (فيديو بالألماني)"}}],
+     "links": [{"url": "https://mein-deutschbuch.de/nominalisierung/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Nominalisierung", "en": "Explained in German: Nominalisierung", "ar": "شرح بالألمانية: Nominalisierung"}}, {"url": "https://mein-deutschbuch.de/praepositionen/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Präpositionen", "en": "Explained in German: Präpositionen", "ar": "شرح بالألمانية: Präpositionen"}}],
      "title": {
       "fr": "La nominalisation : du style verbal au style nominal",
       "en": "Nominalisation: from verbal to nominal style",
@@ -381,6 +383,8 @@
     },
     {
      "slug": "connecteurs-b2",
+     "video": [{"yt": "-k6wRjjy5H0", "by": "IFU German Language School Vienna", "title": {"fr": "Les connecteurs du B2 : obwohl, falls, indem, sodass (vidéo en allemand)", "en": "B2 connectors: obwohl, falls, indem, sodass (video in German)", "ar": "روابط B2: obwohl، falls، indem، sodass (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/conjonctions", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/conjunctions"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : conjonctions et connecteurs", "en": "Rules and exercises: conjunctions and connectors", "ar": "قواعد وتمارين (بالفرنسية): أدوات الربط"}}, {"url": "https://mein-deutschbuch.de/konzessivsaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Konzessivsätze", "en": "Explained in German: Konzessivsätze", "ar": "شرح بالألمانية: Konzessivsätze"}}, {"url": "https://mein-deutschbuch.de/konsekutivsaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Konsekutivsätze", "en": "Explained in German: Konsekutivsätze", "ar": "شرح بالألمانية: Konsekutivsätze"}}],
      "title": {
       "fr": "Les connecteurs du B2 : obwohl, falls, indem, sodass",
       "en": "B2 connectors: obwohl, falls, indem, sodass",
@@ -708,6 +712,8 @@
     },
     {
      "slug": "participes-attributs",
+     "video": [{"yt": "3JTZJSVpMGk", "by": "Benjamin - Der Deutschlehrer", "title": {"fr": "Les participes comme adjectifs : der lachende Mann, das gekaufte Buch (vidéo en allemand)", "en": "Participles as adjectives: der lachende Mann, das gekaufte Buch (video in German)", "ar": "الـ participes كصفات: der lachende Mann، das gekaufte Buch (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/participes", "en": "https://deutsch.lingolia.com/en/grammar/verbs/participles"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les participes I et II", "en": "Rules and exercises: participles I and II", "ar": "قواعد وتمارين (بالفرنسية): Partizip I و II"}}, {"url": "https://mein-deutschbuch.de/partizipien-als-adjektive/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Partizipien als Adjektive", "en": "Explained in German: Partizipien als Adjektive", "ar": "شرح بالألمانية: Partizipien als Adjektive"}}],
      "title": {
       "fr": "Les participes comme adjectifs : der lachende Mann, das gekaufte Buch",
       "en": "Participles as adjectives: der lachende Mann, das gekaufte Buch",

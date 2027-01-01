@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "n-declinaison",
+     "video": [{"yt": "9W4OSheAvgA", "by": "Lingster Academy", "title": {"fr": "La n-déclinaison : den Kollegen, dem Kunden (vidéo en allemand)", "en": "The n-declension: den Kollegen, dem Kunden (video in German)", "ar": "تصريف الـ n: den Kollegen، dem Kunden (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/noms-et-articles/declinaison/masculins-faibles", "en": "https://deutsch.lingolia.com/en/grammar/nouns/declension/n-declension"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les masculins faibles", "en": "Rules and exercises: the n-declension", "ar": "قواعد وتمارين (بالفرنسية): الـ n-Deklination"}}, {"url": "https://mein-deutschbuch.de/n-deklination/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : n-Deklination", "en": "Explained in German: n-Deklination", "ar": "شرح بالألمانية: n-Deklination"}}, {"url": "https://mein-deutschbuch.de/grammatikuebungen-n-deklination/", "by": "mein-deutschbuch.de", "title": {"fr": "Exercices : n-Deklination", "en": "Exercises: n-Deklination", "ar": "تمارين: n-Deklination"}}],
      "title": {
       "fr": "La n-déclinaison : den Kollegen, dem Kunden",
       "en": "The n-declension: den Kollegen, dem Kunden",
@@ -350,6 +352,8 @@
     },
     {
      "slug": "adjectifs-substantives-sans-article",
+     "video": [{"yt": "EFKRj5LPnpU", "by": "Benjamin - Der Deutschlehrer", "title": {"fr": "Adjectifs substantivés et adjectifs sans article · 1 (vidéo en allemand)", "en": "Adjectives as nouns and adjectives without an article · 1 (video in German)", "ar": "الصفات كأسماء والصفات من غير أداة · 1 (فيديو بالألماني)"}}, {"yt": "X2XLz_eriR0", "by": "Rocking German Grammar", "title": {"fr": "Adjectifs substantivés et adjectifs sans article · 2 (vidéo en allemand)", "en": "Adjectives as nouns and adjectives without an article · 2 (video in German)", "ar": "الصفات كأسماء والصفات من غير أداة · 2 (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/noms-et-articles/declinaison/adjectifs-substantives", "en": "https://deutsch.lingolia.com/en/grammar/nouns/declension/nominalised-adjectives"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les adjectifs substantivés", "en": "Rules and exercises: nominalised adjectives", "ar": "قواعد وتمارين (بالفرنسية): الصفات المستعملة كأسماء"}}, {"url": "https://mein-deutschbuch.de/adjektivdeklination-nach-nullartikel/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Adjektivdeklination nach Nullartikel", "en": "Explained in German: Adjektivdeklination nach Nullartikel", "ar": "شرح بالألمانية: Adjektivdeklination nach Nullartikel"}}],
      "title": {
       "fr": "Adjectifs substantivés et adjectifs sans article",
       "en": "Adjectives as nouns and adjectives without an article",
@@ -667,6 +671,8 @@
     },
     {
      "slug": "prepositions-genitif-b2",
+     "video": [{"yt": "fOcGGfPImBM", "by": "Elm Akademie", "title": {"fr": "Les prépositions du registre soutenu (+ génitif) (vidéo en allemand)", "en": "Formal-register prepositions (+ genitive) (video in German)", "ar": "حروف الجرّ متاع الأسلوب الراقي (+ جينيتيف) (فيديو بالألماني)"}}],
+     "links": [{"url": "https://mein-deutschbuch.de/praepositionen-mit-genitiv/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Präpositionen mit Genitiv", "en": "Explained in German: Präpositionen mit Genitiv", "ar": "شرح بالألمانية: Präpositionen mit Genitiv"}}, {"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-prepositions/liste", "en": "https://deutsch.lingolia.com/en/grammar/prepositions/list"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : liste des prépositions", "en": "Rules and exercises: list of prepositions", "ar": "قواعد وتمارين (بالفرنسية): قائمة حروف الجر"}}],
      "title": {
       "fr": "Les prépositions du registre soutenu (+ génitif)",
       "en": "Formal-register prepositions (+ genitive)",

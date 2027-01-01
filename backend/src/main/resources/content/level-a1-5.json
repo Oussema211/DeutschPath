@@ -16,6 +16,7 @@
    "lessons": [
     {
      "slug": "prepositions-datif",
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-prepositions/liste", "en": "https://deutsch.lingolia.com/en/grammar/prepositions/list"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : liste des prépositions", "en": "Rules and exercises: list of prepositions", "ar": "قواعد وتمارين (بالفرنسية): قائمة حروف الجر"}}, {"url": "https://mein-deutschbuch.de/praepositionen-mit-dativ/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Präpositionen mit Dativ", "en": "Explained in German: Präpositionen mit Dativ", "ar": "شرح بالألمانية: Präpositionen mit Dativ"}}],
      "title": {
       "fr": "Prépositions avec le datif : mit, bei, zu, aus…",
       "en": "Dative prepositions: mit, bei, zu, aus…",
@@ -345,6 +346,7 @@
     },
     {
      "slug": "orientation-transports",
+     "links": [{"url": "https://learngerman.dw.com/en/an-der-ampel-links/l-37595076", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « An der ampel links »", "en": "Video and exercises: “An der ampel links”", "ar": "فيديو وتمارين: «An der ampel links»"}}, {"url": "https://learngerman.dw.com/en/mit-bus-und-bahn/l-37595395", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Mit bus und bahn »", "en": "Video and exercises: “Mit bus und bahn”", "ar": "فيديو وتمارين: «Mit bus und bahn»"}}],
      "title": {
       "fr": "Demander son chemin et les transports",
       "en": "Asking the way and transport",
@@ -733,6 +735,7 @@
     },
     {
      "slug": "logement",
+     "links": [{"url": "https://learngerman.dw.com/en/meine-wohnung/l-37425763", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Meine wohnung »", "en": "Video and exercises: “Meine wohnung”", "ar": "فيديو وتمارين: «Meine wohnung»"}}, {"url": "https://learngerman.dw.com/en/so-wohne-ich/l-37425145", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « So wohne ich »", "en": "Video and exercises: “So wohne ich”", "ar": "فيديو وتمارين: «So wohne ich»"}}],
      "title": {
       "fr": "Le logement : chercher un appartement",
       "en": "Housing: looking for a flat",

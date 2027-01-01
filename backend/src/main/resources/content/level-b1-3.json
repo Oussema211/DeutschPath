@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "verbes-a-preposition",
+     "video": [{"yt": "BDWYr9G_3mM", "by": "Alluni", "title": {"fr": "Les verbes à préposition fixe (vidéo en allemand)", "en": "Verbs with fixed prepositions (video in German)", "ar": "الأفعال اللي عندها حرف جرّ ثابت (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-prepositions/liste-des-prepositions-neutres", "en": "https://deutsch.lingolia.com/en/grammar/prepositions/verbs-nouns-adjectives"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : verbes, noms et adjectifs à préposition", "en": "Rules and exercises: verbs, nouns and adjectives with prepositions", "ar": "قواعد وتمارين (بالفرنسية): أفعال وأسماء بحرف جر"}}, {"url": "https://mein-deutschbuch.de/verben-mit-praepositionalergaenzungen/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Verben mit Präpositionalergänzungen", "en": "Explained in German: Verben mit Präpositionalergänzungen", "ar": "شرح بالألمانية: Verben mit Präpositionalergänzungen"}}],
      "title": {
       "fr": "Les verbes à préposition fixe",
       "en": "Verbs with fixed prepositions",
@@ -353,6 +355,8 @@
     },
     {
      "slug": "da-et-wo-composes",
+     "video": [{"yt": "9qLggRnrg4E", "by": "Frag Amalia", "title": {"fr": "darauf, daran, worauf ? Les mots en da- et wo- (vidéo en allemand)", "en": "darauf, daran, worauf? da- and wo- words (video in German)", "ar": "darauf، daran، worauf؟ الكلمات بـ da- و wo- (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-prepositions/liste-des-prepositions-neutres", "en": "https://deutsch.lingolia.com/en/grammar/prepositions/verbs-nouns-adjectives"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : verbes, noms et adjectifs à préposition", "en": "Rules and exercises: verbs, nouns and adjectives with prepositions", "ar": "قواعد وتمارين (بالفرنسية): أفعال وأسماء بحرف جر"}}, {"url": "https://mein-deutschbuch.de/praepositionalergaenzung/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Präpositionalergänzung", "en": "Explained in German: Präpositionalergänzung", "ar": "شرح بالألمانية: Präpositionalergänzung"}}],
      "title": {
       "fr": "darauf, daran, worauf ? Les mots en da- et wo-",
       "en": "darauf, daran, worauf? da- and wo- words",
@@ -669,6 +673,8 @@
     },
     {
      "slug": "lassen-et-datif-reflechi",
+     "video": [{"yt": "FP1uqeOgrG0", "by": "Learn German in 10 Minutes", "title": {"fr": "lassen et les réfléchis au datif (vidéo en anglais)", "en": "lassen and dative reflexives (video in English)", "ar": "lassen والانعكاسي في الداتيف (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/verbes-pronominaux", "en": "https://deutsch.lingolia.com/en/grammar/verbs/reflexive-verbs"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les verbes pronominaux", "en": "Rules and exercises: reflexive verbs", "ar": "قواعد وتمارين (بالفرنسية): الأفعال الانعكاسية"}}, {"url": "https://mein-deutschbuch.de/reflexivpronomen/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Reflexivpronomen", "en": "Explained in German: Reflexivpronomen", "ar": "شرح بالألمانية: Reflexivpronomen"}}],
      "title": {
       "fr": "lassen et les réfléchis au datif",
       "en": "lassen and dative reflexives",

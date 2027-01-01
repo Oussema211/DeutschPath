@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "adjectifs-apres-der",
+     "video": [{"yt": "DUym5jf8rks", "by": "Deutsch lernen mit Deutschlernerblog", "title": {"fr": "Les adjectifs après der, die, das (vidéo en allemand)", "en": "Adjectives after der, die, das (video in German)", "ar": "الصفات بعد der، die، das (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-adjectifs/declinaison", "en": "https://deutsch.lingolia.com/en/grammar/adjectives/declension"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : la déclinaison des adjectifs", "en": "Rules and exercises: adjective declension", "ar": "قواعد وتمارين (بالفرنسية): تصريف الصفات"}}, {"url": "https://mein-deutschbuch.de/adjektivdeklination-nach-bestimmten-artikel/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Adjektivdeklination nach bestimmtem Artikel", "en": "Explained in German: Adjektivdeklination nach bestimmtem Artikel", "ar": "شرح بالألمانية: Adjektivdeklination nach bestimmtem Artikel"}}],
      "title": {
       "fr": "Les adjectifs après der, die, das",
       "en": "Adjectives after der, die, das",
@@ -363,6 +365,8 @@
     },
     {
      "slug": "adjectifs-apres-ein",
+     "video": [{"yt": "1KFxpYSBrBI", "by": "Sprakuko - Deutsch lernen", "title": {"fr": "Les adjectifs après ein, kein, mein (vidéo en allemand)", "en": "Adjectives after ein, kein, mein (video in German)", "ar": "الصفات بعد ein، kein، mein (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-adjectifs/declinaison", "en": "https://deutsch.lingolia.com/en/grammar/adjectives/declension"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : la déclinaison des adjectifs", "en": "Rules and exercises: adjective declension", "ar": "قواعد وتمارين (بالفرنسية): تصريف الصفات"}}, {"url": "https://mein-deutschbuch.de/adjektivdeklination-mit-dem-unbestimmten-artikel/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Adjektivdeklination mit dem unbestimmten Artikel", "en": "Explained in German: Adjektivdeklination mit dem unbestimmten Artikel", "ar": "شرح بالألمانية: Adjektivdeklination mit dem unbestimmten Artikel"}}],
      "title": {
       "fr": "Les adjectifs après ein, kein, mein",
       "en": "Adjectives after ein, kein, mein",
@@ -685,6 +689,8 @@
     },
     {
      "slug": "comparatif-superlatif",
+     "video": [{"yt": "mAZBzUHhYhg", "by": "Learn German", "title": {"fr": "Comparer : besser, am besten (vidéo en anglais)", "en": "Comparing: besser, am besten (video in English)", "ar": "نقارنو: besser، am besten (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-adjectifs", "en": "https://deutsch.lingolia.com/en/grammar/adjectives"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : adjectifs et comparaison", "en": "Rules and exercises: adjectives and comparison", "ar": "قواعد وتمارين (بالفرنسية): الصفات والمقارنة"}}, {"url": "https://mein-deutschbuch.de/komparativ-superlativ/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Komparativ und Superlativ", "en": "Explained in German: Komparativ und Superlativ", "ar": "شرح بالألمانية: Komparativ und Superlativ"}}],
      "title": {
       "fr": "Comparer : besser, am besten",
       "en": "Comparing: besser, am besten",

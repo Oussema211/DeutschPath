@@ -89,7 +89,7 @@
                   @for (r of media(); track r.id) {
                     <dp-media-player [resource]="r" />
                   }
-                } @else {
+                } @else if (l.kind !== 'EXAM') {
                   <div class="lp-novideo">
                     <dp-icon name="video" [size]="20" />
                     <span>{{ i18n.t('lesson.noVideo') }}</span>
@@ -126,11 +126,36 @@
                     </ul>
                   </section>
                 }
-                @for (r of links(); track r.id) {
-                  <a class="lp-link" [href]="r.url" target="_blank" rel="noopener noreferrer">
-                    <dp-icon name="external-link" [size]="16" />{{ r.title }}
-                  </a>
-                }
+                <section class="dp-card st-card" aria-labelledby="more-title">
+                  <h2 id="more-title" class="st-card__title">
+                    <dp-icon name="library" [size]="18" />{{ i18n.t('lesson.more') }}
+                  </h2>
+                  @if (links().length) {
+                    <ul class="lp-more">
+                      @for (r of links(); track r.id) {
+                        <li>
+                          <a class="lp-link" [href]="r.url" target="_blank" rel="noopener noreferrer">
+                            <dp-icon name="external-link" [size]="16" />
+                            <span dir="auto">{{ r.title }}</span>
+                            <span class="dp-sr-only">({{ i18n.t('search.newTab') }})</span>
+                          </a>
+                          @if (r.provider) {
+                            <span class="dp-muted text-sm"><bdi>{{ r.provider }}</bdi></span>
+                          }
+                        </li>
+                      }
+                    </ul>
+                  }
+                  <a
+                    dpButton
+                    variant="secondary"
+                    size="sm"
+                    icon="library"
+                    routerLink="/app/library"
+                    [queryParams]="{ level: l.module.level.cefr }"
+                    >{{ i18n.t('lesson.more.library', { level: l.module.level.cefr }) }}</a
+                  >
+                </section>
               </div>
               <aside class="lp-learn__side">
                 <section class="dp-card st-card" aria-labelledby="obj-title">

@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "verbes-au-datif",
+     "video": [{"yt": "8zn8D3b0on4", "by": "YourGermanTeacher", "title": {"fr": "Les verbes au datif : helfen, gefallen, gehören (vidéo en anglais)", "en": "Dative verbs: helfen, gefallen, gehören (video in English)", "ar": "الأفعال بالداتيف: helfen، gefallen، gehören (فيديو بالإنقليزي)"}}],
+     "links": [{"url": "https://mein-deutschbuch.de/dativ-ergaenzung/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Dativ-Ergänzung", "en": "Explained in German: Dativ-Ergänzung", "ar": "شرح بالألمانية: Dativ-Ergänzung"}}, {"url": "https://mein-deutschbuch.de/grammatikuebungen-verben-mit-dativ/", "by": "mein-deutschbuch.de", "title": {"fr": "Exercices : Verben mit Dativ", "en": "Exercises: Verben mit Dativ", "ar": "تمارين: Verben mit Dativ"}}, {"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-declinaisons", "en": "https://deutsch.lingolia.com/en/grammar/declension"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les 4 cas", "en": "Rules and exercises: the 4 cases", "ar": "قواعد وتمارين (بالفرنسية): الحالات الأربعة"}}],
      "title": {
       "fr": "Les verbes au datif : helfen, gefallen, gehören",
       "en": "Dative verbs: helfen, gefallen, gehören",
@@ -360,6 +362,8 @@
     },
     {
      "slug": "prepositions-wo-wohin",
+     "video": [{"yt": "DR0X8JbGZOg", "by": "Jannika Deutsch", "title": {"fr": "Wo ou wohin ? Les prépositions à deux cas (vidéo en allemand)", "en": "Wo or wohin? Two-way prepositions (video in German)", "ar": "Wo ولا wohin؟ حروف الجرّ بزوز حالات (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-prepositions/prepositions-de-lieu", "en": "https://deutsch.lingolia.com/en/grammar/prepositions/place"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les prépositions de lieu", "en": "Rules and exercises: prepositions of place", "ar": "قواعد وتمارين (بالفرنسية): حروف المكان"}}, {"url": "https://mein-deutschbuch.de/wechselpraepositionen/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Wechselpräpositionen", "en": "Explained in German: Wechselpräpositionen", "ar": "شرح بالألمانية: Wechselpräpositionen"}}],
      "title": {
       "fr": "Wo ou wohin ? Les prépositions à deux cas",
       "en": "Wo or wohin? Two-way prepositions",
@@ -687,6 +691,8 @@
     },
     {
      "slug": "verbes-reflechis",
+     "video": [{"yt": "UMbQxcw8MW0", "by": "YourGermanTeacher", "title": {"fr": "Les verbes pronominaux : sich freuen, sich beeilen (vidéo en anglais)", "en": "Reflexive verbs: sich freuen, sich beeilen (video in English)", "ar": "الأفعال الانعكاسية: sich freuen، sich beeilen (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/verbes-pronominaux", "en": "https://deutsch.lingolia.com/en/grammar/verbs/reflexive-verbs"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les verbes pronominaux", "en": "Rules and exercises: reflexive verbs", "ar": "قواعد وتمارين (بالفرنسية): الأفعال الانعكاسية"}}, {"url": "https://mein-deutschbuch.de/reflexive-verben/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Reflexive Verben", "en": "Explained in German: Reflexive Verben", "ar": "شرح بالألمانية: Reflexive Verben"}}],
      "title": {
       "fr": "Les verbes pronominaux : sich freuen, sich beeilen",
       "en": "Reflexive verbs: sich freuen, sich beeilen",

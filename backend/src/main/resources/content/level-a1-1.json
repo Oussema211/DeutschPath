@@ -19,6 +19,7 @@
       "lessons": [
         {
           "slug": "verbes-reguliers",
+          "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-temps/present", "en": "https://deutsch.lingolia.com/en/grammar/tenses/present-tense"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le présent", "en": "Rules and exercises: the present tense", "ar": "قواعد وتمارين (بالفرنسية): المضارع"}}, {"url": "https://mein-deutschbuch.de/konjugation-der-verben/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Konjugation der Verben", "en": "Explained in German: Konjugation der Verben", "ar": "شرح بالألمانية: Konjugation der Verben"}}],
           "title": { "fr": "Les verbes réguliers au présent", "en": "Regular verbs in the present", "ar": "الأفعال العاديّة في الحاضر" },
           "summary": { "fr": "Les terminaisons -e, -st, -t, -en, -t, -en.", "en": "The endings -e, -st, -t, -en, -t, -en.", "ar": "النهايات -e، -st، -t، -en، -t، -en." },
           "min": 20,
@@ -66,6 +67,7 @@
         },
         {
           "slug": "verbes-irreguliers",
+          "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-temps/verbes-irreguliers", "en": "https://deutsch.lingolia.com/en/grammar/tenses/irregular-verbs"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les verbes irréguliers", "en": "Rules and exercises: irregular verbs", "ar": "قواعد وتمارين (بالفرنسية): الأفعال الشاذة"}}, {"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-temps/present", "en": "https://deutsch.lingolia.com/en/grammar/tenses/present-tense"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le présent", "en": "Rules and exercises: the present tense", "ar": "قواعد وتمارين (بالفرنسية): المضارع"}}],
           "title": { "fr": "Verbes irréguliers : fahren, essen, lesen…", "en": "Irregular verbs: fahren, essen, lesen…", "ar": "الأفعال الشاذّة: fahren، essen، lesen…" },
           "summary": { "fr": "Les verbes qui changent de voyelle avec du et er/sie/es.", "en": "Verbs that change their vowel with du and er/sie/es.", "ar": "الأفعال اللي تبدّل الحرف مع du و er/sie/es." },
           "min": 20,
@@ -114,6 +116,7 @@
         },
         {
           "slug": "verbe-position-2",
+          "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/phrase-declarative-simple", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/main-clauses"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : l’ordre des mots", "en": "Rules and exercises: word order", "ar": "قواعد وتمارين (بالفرنسية): ترتيب الكلمات"}}, {"url": "https://mein-deutschbuch.de/satzlehre/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Satzlehre", "en": "Explained in German: Satzlehre", "ar": "شرح بالألمانية: Satzlehre"}}],
           "title": { "fr": "Le verbe en position 2", "en": "The verb in second position", "ar": "الفعل في البلاصة الثانية" },
           "summary": { "fr": "La règle d’or de la phrase allemande, et les questions oui/non.", "en": "The golden rule of the German sentence, and yes/no questions.", "ar": "القاعدة الذهبية في الجملة الألمانية، وأسئلة إيه/لا." },
           "min": 18,

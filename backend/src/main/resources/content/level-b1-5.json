@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "konjunktiv-souhaits-irreel",
+     "video": [{"yt": "fvALt7eKK14", "by": "Learn German", "title": {"fr": "Le Konjunktiv II : souhaits et hypothèses (vidéo en anglais)", "en": "Konjunktiv II: wishes and hypotheses (video in English)", "ar": "الـ Konjunktiv II: الأماني والفرضيات (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/konjunktiv", "en": "https://deutsch.lingolia.com/en/grammar/verbs/subjunctive"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le Konjunktiv I et II", "en": "Rules and exercises: Konjunktiv I and II", "ar": "قواعد وتمارين (بالفرنسية): الـ Konjunktiv I و II"}}, {"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/propositions-subordonnees/conditionnelles", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/conditional-clauses"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les phrases conditionnelles", "en": "Rules and exercises: conditional clauses", "ar": "قواعد وتمارين (بالفرنسية): جمل الشرط"}}, {"url": "https://mein-deutschbuch.de/wunschsaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Wunschsätze", "en": "Explained in German: Wunschsätze", "ar": "شرح بالألمانية: Wunschsätze"}}],
      "title": {
       "fr": "Le Konjunktiv II : souhaits et hypothèses",
       "en": "Konjunktiv II: wishes and hypotheses",
@@ -360,6 +362,8 @@
     },
     {
      "slug": "conseils-et-politesse-b1",
+     "video": [{"yt": "UnpjDISMH_8", "by": "meindeutschbuch", "title": {"fr": "Conseiller, reprocher, demander avec tact (vidéo en allemand)", "en": "Advising, reproaching, asking tactfully (video in German)", "ar": "تنصح، تلوم، تطلب بلطف (فيديو بالألماني)"}}],
+     "links": [{"url": "https://mein-deutschbuch.de/ratschlaege-geben/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Ratschläge geben", "en": "Explained in German: Ratschläge geben", "ar": "شرح بالألمانية: Ratschläge geben"}}, {"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/konjunktiv", "en": "https://deutsch.lingolia.com/en/grammar/verbs/subjunctive"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le Konjunktiv I et II", "en": "Rules and exercises: Konjunktiv I and II", "ar": "قواعد وتمارين (بالفرنسية): الـ Konjunktiv I و II"}}],
      "title": {
       "fr": "Conseiller, reprocher, demander avec tact",
       "en": "Advising, reproaching, asking tactfully",
@@ -706,6 +710,8 @@
     },
     {
      "slug": "connecteurs-doubles",
+     "video": [{"yt": "ynAhw7XGlg0", "by": "Duo Deutsch", "title": {"fr": "Les connecteurs doubles : entweder … oder, sowohl … als auch (vidéo en allemand)", "en": "Two-part connectors: entweder … oder, sowohl … als auch (video in German)", "ar": "الروابط المزدوجة: entweder … oder، sowohl … als auch (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/conjonctions", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/conjunctions"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : conjonctions et connecteurs", "en": "Rules and exercises: conjunctions and connectors", "ar": "قواعد وتمارين (بالفرنسية): أدوات الربط"}}, {"url": "https://mein-deutschbuch.de/konjunktionen/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Konjunktionen", "en": "Explained in German: Konjunktionen", "ar": "شرح بالألمانية: Konjunktionen"}}],
      "title": {
       "fr": "Les connecteurs doubles : entweder … oder, sowohl … als auch",
       "en": "Two-part connectors: entweder … oder, sowohl … als auch",

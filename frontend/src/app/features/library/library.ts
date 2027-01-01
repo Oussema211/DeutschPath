@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import { ActivatedRoute } from '@angular/router';
 import type { Cefr } from '../../core/api/models';
 import { AuthService } from '../../core/auth/auth.service';
 import { I18nService } from '../../core/i18n/i18n.service';
@@ -111,7 +112,10 @@ export class LibraryPage {
     'all', 'saved', 'course', 'listen', 'read', 'grammar', 'dictionary', 'exam', 'life',
   ];
   protected readonly query = signal('');
-  protected readonly level = signal<Cefr | null>(null);
+  /** ?level=A2 (from a lesson) opens the library already filtered. */
+  protected readonly level = signal<Cefr | null>(
+    this.levels.find((l) => l === inject(ActivatedRoute).snapshot.queryParamMap.get('level')) ?? null,
+  );
   protected readonly kind = signal<KindFilter>('all');
   protected readonly saved = signal<ReadonlySet<string>>(this.readSaved());
 

@@ -16,6 +16,8 @@
    "lessons": [
     {
      "slug": "imperatif",
+     "video": [{"yt": "PX6OfYm2inE", "by": "Speak German with Claudia", "title": {"fr": "L’impératif : Komm! Kommen Sie bitte! (vidéo en anglais)", "en": "The imperative: Komm! Kommen Sie bitte! (video in English)", "ar": "الأمر: Komm! Kommen Sie bitte! (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/imperatif", "en": "https://deutsch.lingolia.com/en/grammar/verbs/imperative"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : l’impératif", "en": "Rules and exercises: the imperative", "ar": "قواعد وتمارين (بالفرنسية): الأمر"}}, {"url": "https://mein-deutschbuch.de/imperativ/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Imperativ", "en": "Explained in German: Imperativ", "ar": "شرح بالألمانية: Imperativ"}}, {"url": "https://learngerman.dw.com/en/nehmen-sie/l-37782214", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Nehmen sie »", "en": "Video and exercises: “Nehmen sie”", "ar": "فيديو وتمارين: «Nehmen sie»"}}],
      "title": {
       "fr": "L’impératif : Komm! Kommen Sie bitte!",
       "en": "The imperative: Komm! Kommen Sie bitte!",
@@ -463,6 +465,8 @@
     },
     {
      "slug": "pronoms-mich-dir-ihn",
+     "video": [{"yt": "GHRHSR-5thc", "by": "YourGermanTeacher", "title": {"fr": "Les pronoms : mich, dich, ihn… mir, dir, ihm · 1 (vidéo en anglais)", "en": "Pronouns: mich, dich, ihn… mir, dir, ihm · 1 (video in English)", "ar": "الضمائر: mich، dich، ihn… mir، dir، ihm · 1 (فيديو بالإنقليزي)"}}, {"yt": "4F3oFBa3MuE", "by": "YourGermanTeacher", "title": {"fr": "Les pronoms : mich, dich, ihn… mir, dir, ihm · 2 (vidéo en anglais)", "en": "Pronouns: mich, dich, ihn… mir, dir, ihm · 2 (video in English)", "ar": "الضمائر: mich، dich، ihn… mir، dir، ihm · 2 (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-pronoms/pronoms-personnels", "en": "https://deutsch.lingolia.com/en/grammar/pronouns/personal-pronouns"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les pronoms personnels", "en": "Rules and exercises: personal pronouns", "ar": "قواعد وتمارين (بالفرنسية): الضمائر الشخصية"}}, {"url": "https://mein-deutschbuch.de/personalpronomen/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Personalpronomen", "en": "Explained in German: Personalpronomen", "ar": "شرح بالألمانية: Personalpronomen"}}],
      "title": {
       "fr": "Les pronoms : mich, dich, ihn… mir, dir, ihm",
       "en": "Pronouns: mich, dich, ihn… mir, dir, ihm",
@@ -899,6 +903,8 @@
     },
     {
      "slug": "negation-nicht-kein",
+     "video": [{"yt": "JdoaWHPXjw8", "by": "Franci Teaches German", "title": {"fr": "Dire non : nicht ou kein ? (vidéo en anglais)", "en": "Saying no: nicht or kein? (video in English)", "ar": "تقول لا: nicht ولا kein؟ (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/negation", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/negation"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : la négation", "en": "Rules and exercises: negation", "ar": "قواعد وتمارين (بالفرنسية): النفي"}}, {"url": "https://mein-deutschbuch.de/negation-verneinung/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Negation", "en": "Explained in German: Negation", "ar": "شرح بالألمانية: Negation"}}],
      "title": {
       "fr": "Dire non : nicht ou kein ?",
       "en": "Saying no: nicht or kein?",

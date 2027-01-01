@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "reclamation-formelle",
+     "video": [{"yt": "gWYr2dbwrqE", "by": "Let's GO! Deutsch mit Laura und Theresa", "title": {"fr": "La réclamation formelle (Beschwerde) (vidéo en allemand)", "en": "The formal complaint (Beschwerde) (video in German)", "ar": "الشكوى الرسمية (Beschwerde) (فيديو بالألماني)"}}],
+     "links": [{"url": "https://www.verbraucherzentrale.de/", "by": "Verbraucherzentrale", "title": {"fr": "Droits des consommateurs (en allemand)", "en": "Consumer rights (in German)", "ar": "حقوق المستهلك (بالألمانية)"}}, {"url": "https://learngerman.dw.com/en/reklamation/l-38166784", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Reklamation »", "en": "Video and exercises: “Reklamation”", "ar": "فيديو وتمارين: «Reklamation»"}}],
      "title": {
       "fr": "La réclamation formelle (Beschwerde)",
       "en": "The formal complaint (Beschwerde)",
@@ -397,6 +399,8 @@
     },
     {
      "slug": "presenter-et-decrire-un-graphique",
+     "video": [{"yt": "uTshWkips6A", "by": "Let's GO! Deutsch mit Laura und Theresa", "title": {"fr": "Présenter et décrire un graphique (vidéo en allemand)", "en": "Presenting and describing a chart (video in German)", "ar": "تقدّم وتوصف رسم بياني (فيديو بالألماني)"}}],
+     "links": [{"url": "https://www.destatis.de/DE/Home/_inhalt.html", "by": "Statistisches Bundesamt", "title": {"fr": "Graphiques et chiffres officiels à décrire", "en": "Official charts and figures to describe", "ar": "رسوم وأرقام رسمية باش توصفها"}}, {"url": "https://de.statista.com/aktuell/infografiken/", "by": "Statista", "title": {"fr": "Infographies en allemand", "en": "Infographics in German", "ar": "إنفوغرافيك بالألمانية"}}],
      "title": {
       "fr": "Présenter et décrire un graphique",
       "en": "Presenting and describing a chart",
@@ -754,6 +758,8 @@
     },
     {
      "slug": "discussion-et-erorterung",
+     "video": [{"yt": "-ibwEcfh9Lg", "by": "Dein Sprachcoach", "title": {"fr": "Discuter et rédiger une Erörterung (vidéo en allemand)", "en": "Discussing and writing an argumentative essay (video in German)", "ar": "النقاش وكتابة Erörterung (فيديو بالألماني)"}}],
+     "links": [{"url": "https://www.goethe.de/ins/de/de/prf/exc.html", "by": "Goethe-Institut", "title": {"fr": "Sujets d’entraînement officiels Goethe A1 à C2", "en": "Official Goethe practice papers A1 to C2", "ar": "نماذج Goethe الرسمية من A1 لـ C2"}}, {"url": "https://www.bpb.de/kurz-knapp/lexika/lexikon-in-einfacher-sprache/", "by": "bpb", "title": {"fr": "Politique et société en langage simple", "en": "Politics and society in simple language", "ar": "السياسة والمجتمع بلغة ساهلة"}}],
      "title": {
       "fr": "Discuter et rédiger une Erörterung",
       "en": "Discussing and writing an argumentative essay",

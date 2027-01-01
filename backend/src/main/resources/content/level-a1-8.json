@@ -16,6 +16,8 @@
    "lessons": [
     {
      "slug": "routine-et-frequence",
+     "video": [{"yt": "bgntEB5I5fI", "by": "YourGermanTeacher", "title": {"fr": "Ma semaine : immer, oft, manchmal, nie (vidéo en anglais)", "en": "My week: immer, oft, manchmal, nie (video in English)", "ar": "جمعتي: immer، oft، manchmal، nie (فيديو بالإنقليزي)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/emmas-tag/l-37442425", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Emmas tag »", "en": "Video and exercises: “Emmas tag”", "ar": "فيديو وتمارين: «Emmas tag»"}}, {"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-adverbes", "en": "https://deutsch.lingolia.com/en/grammar/adverbs"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les adverbes", "en": "Rules and exercises: adverbs", "ar": "قواعد وتمارين (بالفرنسية): الظروف"}}],
      "title": {
       "fr": "Ma semaine : immer, oft, manchmal, nie",
       "en": "My week: immer, oft, manchmal, nie",
@@ -468,6 +470,8 @@
     },
     {
      "slug": "messages-et-emails",
+     "video": [{"yt": "nS4zv05ZSic", "by": "Five Minute German", "title": {"fr": "Écrire un message ou un e-mail court (vidéo en anglais)", "en": "Writing a short message or e-mail (video in English)", "ar": "تكتب ميساج ولا إيمايل قصير (فيديو بالإنقليزي)"}}],
+     "links": [{"url": "https://www.goethe.de/ins/de/en/prf/prf/gzsd1/ueb.html", "by": "Goethe-Institut", "title": {"fr": "Sujets d’entraînement officiels A1", "en": "Official A1 practice papers", "ar": "نماذج تدريب رسمية A1"}}, {"url": "https://learngerman.dw.com/en/hast-du-morgen-zeit/l-37461035", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Hast du morgen zeit »", "en": "Video and exercises: “Hast du morgen zeit”", "ar": "فيديو وتمارين: «Hast du morgen zeit»"}}],
      "title": {
       "fr": "Écrire un message ou un e-mail court",
       "en": "Writing a short message or e-mail",
@@ -857,6 +861,8 @@
     },
     {
      "slug": "fetes-et-voeux",
+     "video": [{"yt": "XzwKECNQX9A", "by": "lingoni GERMAN", "title": {"fr": "Fêtes, anniversaires et vœux (vidéo en anglais)", "en": "Celebrations, birthdays and wishes (video in English)", "ar": "الأعياد، أعياد الميلاد والتهاني (فيديو بالإنقليزي)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/herzlichen-gl%C3%BCckwunsch/l-38260975", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Herzlichen glückwunsch »", "en": "Video and exercises: “Herzlichen glückwunsch”", "ar": "فيديو وتمارين: «Herzlichen glückwunsch»"}}, {"url": "https://learngerman.dw.com/en/feste-und-feiertage/l-38263408", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Feste und feiertage »", "en": "Video and exercises: “Feste und feiertage”", "ar": "فيديو وتمارين: «Feste und feiertage»"}}],
      "title": {
       "fr": "Fêtes, anniversaires et vœux",
       "en": "Celebrations, birthdays and wishes",

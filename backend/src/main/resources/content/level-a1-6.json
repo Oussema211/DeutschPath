@@ -16,6 +16,7 @@
    "lessons": [
     {
      "slug": "perfekt-haben",
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-temps/parfait", "en": "https://deutsch.lingolia.com/en/grammar/tenses/present-perfect"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le parfait (Perfekt)", "en": "Rules and exercises: the perfect (Perfekt)", "ar": "قواعد وتمارين (بالفرنسية): الـ Perfekt"}}, {"url": "https://mein-deutschbuch.de/perfekt/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Perfekt", "en": "Explained in German: Perfekt", "ar": "شرح بالألمانية: Perfekt"}}],
      "title": {
       "fr": "Le passé composé avec haben",
       "en": "The perfect tense with haben",
@@ -354,6 +355,7 @@
     },
     {
      "slug": "perfekt-sein",
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-temps/parfait", "en": "https://deutsch.lingolia.com/en/grammar/tenses/present-perfect"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le parfait (Perfekt)", "en": "Rules and exercises: the perfect (Perfekt)", "ar": "قواعد وتمارين (بالفرنسية): الـ Perfekt"}}, {"url": "https://learngerman.dw.com/en/wie-war-dein-urlaub/l-37648534", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Wie war dein urlaub »", "en": "Video and exercises: “Wie war dein urlaub”", "ar": "فيديو وتمارين: «Wie war dein urlaub»"}}],
      "title": {
       "fr": "Le passé composé avec sein",
       "en": "The perfect tense with sein",
@@ -675,6 +677,7 @@
     },
     {
      "slug": "chez-le-medecin",
+     "links": [{"url": "https://learngerman.dw.com/en/beim-arzt/l-37778169", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Beim arzt »", "en": "Video and exercises: “Beim arzt”", "ar": "فيديو وتمارين: «Beim arzt»"}}, {"url": "https://learngerman.dw.com/en/geht-es-dir-gut/l-37778457", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Geht es dir gut »", "en": "Video and exercises: “Geht es dir gut”", "ar": "فيديو وتمارين: «Geht es dir gut»"}}],
      "title": {
       "fr": "Chez le médecin : le corps et la santé",
       "en": "At the doctor’s: body and health",
@@ -1080,6 +1083,7 @@
     },
     {
      "slug": "travail-et-metiers",
+     "links": [{"url": "https://learngerman.dw.com/en/mein-beruf/l-37475138", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Mein beruf »", "en": "Video and exercises: “Mein beruf”", "ar": "فيديو وتمارين: «Mein beruf»"}}, {"url": "https://learngerman.dw.com/en/traumberufe/l-37477568", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Traumberufe »", "en": "Video and exercises: “Traumberufe”", "ar": "فيديو وتمارين: «Traumberufe»"}}],
      "title": {
       "fr": "Le travail et les métiers",
       "en": "Work and jobs",

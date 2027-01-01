@@ -16,6 +16,7 @@
    "lessons": [
     {
      "slug": "koennen-muessen-wollen",
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/verbes-modaux", "en": "https://deutsch.lingolia.com/en/grammar/verbs/modal-verbs"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les verbes de modalité", "en": "Rules and exercises: modal verbs", "ar": "قواعد وتمارين (بالفرنسية): أفعال الإمكانية"}}, {"url": "https://mein-deutschbuch.de/modalverben/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Modalverben", "en": "Explained in German: Modalverben", "ar": "شرح بالألمانية: Modalverben"}}],
      "title": {
       "fr": "können, müssen, wollen",
       "en": "können, müssen, wollen",
@@ -360,6 +361,7 @@
     },
     {
      "slug": "moechten-duerfen-sollen",
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/verbes-modaux", "en": "https://deutsch.lingolia.com/en/grammar/verbs/modal-verbs"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les verbes de modalité", "en": "Rules and exercises: modal verbs", "ar": "قواعد وتمارين (بالفرنسية): أفعال الإمكانية"}}, {"url": "https://learngerman.dw.com/en/was-darf-es-sein/l-37635620", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Was darf es sein »", "en": "Video and exercises: “Was darf es sein”", "ar": "فيديو وتمارين: «Was darf es sein»"}}],
      "title": {
       "fr": "möchten, dürfen, sollen",
       "en": "möchten, dürfen, sollen",
@@ -720,6 +722,7 @@
     },
     {
      "slug": "possessifs",
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-pronoms/pronoms-possessifs", "en": "https://deutsch.lingolia.com/en/grammar/pronouns/possessive-pronouns"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les possessifs", "en": "Rules and exercises: possessives", "ar": "قواعد وتمارين (بالفرنسية): الملكية"}}, {"url": "https://learngerman.dw.com/en/wem-geh%C3%B6rt-das/l-37372077", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Wem gehört das »", "en": "Video and exercises: “Wem gehört das”", "ar": "فيديو وتمارين: «Wem gehört das»"}}],
      "title": {
       "fr": "Les possessifs : mein, dein, sein, ihr…",
       "en": "Possessives: mein, dein, sein, ihr…",

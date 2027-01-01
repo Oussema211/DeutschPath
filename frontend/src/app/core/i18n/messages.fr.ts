@@ -472,6 +472,8 @@ export const fr = {
 
   'common.cancel': 'Annuler',
   'lesson.askTutor': 'Demander au professeur',
+  'lesson.more': 'Pour aller plus loin',
+  'lesson.more.library': 'Toutes les sources {level}',
   'lesson.askTutor.body':
     'Une question sur cette leçon ? Le professeur IA connaît son contenu et t’explique dans ta langue.',
   'tutor.title': 'Ton professeur d’allemand',

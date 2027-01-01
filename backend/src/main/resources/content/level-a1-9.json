@@ -16,6 +16,7 @@
    "lessons": [
     {
      "slug": "examen-final-a1",
+     "links": [{"url": "https://www.goethe.de/ins/de/en/prf/prf/gzsd1/ueb.html", "by": "Goethe-Institut", "title": {"fr": "Sujets d’entraînement officiels A1", "en": "Official A1 practice papers", "ar": "نماذج تدريب رسمية A1"}}, {"url": "https://learngerman.dw.com/en/final-test-a1/l-44875550", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Final test a1 »", "en": "Video and exercises: “Final test a1”", "ar": "فيديو وتمارين: «Final test a1»"}}],
      "kind": "EXAM",
      "title": {
       "fr": "Examen final A1",

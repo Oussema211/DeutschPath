@@ -95,7 +95,8 @@ public class CurriculumQueryService {
             .map(
                 r ->
                     new ResourceView(
-                        r.id, r.type.name(), ContentLang.pick(r.title, r.translations, "title", lang), r.url,
+                        r.id, r.type.name(), ContentLang.pick(r.title, r.translations, "title", lang),
+                        ContentLang.pick(r.url, r.translations, "url", lang),
                         r.provider, r.durationSeconds, ContentLang.pick(r.transcript, r.translations, "transcript", lang)))
             .toList(),
         l.getExamples().stream()

@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "praeteritum-sein-haben-modaux",
+     "video": [{"yt": "ZoWuDnKs7yw", "by": "Benjamin - Der Deutschlehrer", "title": {"fr": "war, hatte, konnte : le prétérit des verbes clés · 1 (vidéo en allemand)", "en": "war, hatte, konnte: the simple past of key verbs · 1 (video in German)", "ar": "war، hatte، konnte: الماضي متاع الأفعال المهمّة · 1 (فيديو بالألماني)"}}, {"yt": "MgDJTV34E0s", "by": "Learn German with Herr Antrim", "title": {"fr": "war, hatte, konnte : le prétérit des verbes clés · 2 (vidéo en anglais)", "en": "war, hatte, konnte: the simple past of key verbs · 2 (video in English)", "ar": "war، hatte، konnte: الماضي متاع الأفعال المهمّة · 2 (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-temps/preterit", "en": "https://deutsch.lingolia.com/en/grammar/tenses/simple-past"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le prétérit", "en": "Rules and exercises: the simple past", "ar": "قواعد وتمارين (بالفرنسية): الـ Präteritum"}}, {"url": "https://learngerman.dw.com/en/damals/l-38214756", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Damals »", "en": "Video and exercises: “Damals”", "ar": "فيديو وتمارين: «Damals»"}}],
      "title": {
       "fr": "war, hatte, konnte : le prétérit des verbes clés",
       "en": "war, hatte, konnte: the simple past of key verbs",
@@ -366,6 +368,8 @@
     },
     {
      "slug": "perfekt-particules",
+     "video": [{"yt": "ELh71SQVYJw", "by": "Five Minute German", "title": {"fr": "Le Perfekt des verbes à particule et en -ieren (vidéo en anglais)", "en": "The Perfekt of prefix verbs and -ieren verbs (video in English)", "ar": "الـ Perfekt متاع الأفعال بالبادئة وبـ -ieren (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-temps/parfait", "en": "https://deutsch.lingolia.com/en/grammar/tenses/present-perfect"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le parfait (Perfekt)", "en": "Rules and exercises: the perfect (Perfekt)", "ar": "قواعد وتمارين (بالفرنسية): الـ Perfekt"}}, {"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/verbes-a-particule", "en": "https://deutsch.lingolia.com/en/grammar/verbs/separable-verbs"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les verbes à particule", "en": "Rules and exercises: separable and inseparable verbs", "ar": "قواعد وتمارين (بالفرنسية): الأفعال المنفصلة"}}, {"url": "https://mein-deutschbuch.de/trennbare-verben/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Trennbare Verben", "en": "Explained in German: Trennbare Verben", "ar": "شرح بالألمانية: Trennbare Verben"}}],
      "title": {
       "fr": "Le Perfekt des verbes à particule et en -ieren",
       "en": "The Perfekt of prefix verbs and -ieren verbs",
@@ -707,6 +711,8 @@
     },
     {
      "slug": "raconter-son-week-end",
+     "video": [{"yt": "IBfyMa90CQ4", "by": "Learn German with Herr Antrim", "title": {"fr": "Raconter son week-end (vidéo en anglais)", "en": "Talking about your weekend (video in English)", "ar": "تحكي على الويكاند متاعك (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-temps/parfait", "en": "https://deutsch.lingolia.com/en/grammar/tenses/present-perfect"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le parfait (Perfekt)", "en": "Rules and exercises: the perfect (Perfekt)", "ar": "قواعد وتمارين (بالفرنسية): الـ Perfekt"}}, {"url": "https://learngerman.dw.com/en/freizeitstress/l-38056981", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Freizeitstress »", "en": "Video and exercises: “Freizeitstress”", "ar": "فيديو وتمارين: «Freizeitstress»"}}],
      "title": {
       "fr": "Raconter son week-end",
       "en": "Talking about your weekend",

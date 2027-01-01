@@ -16,6 +16,8 @@
    "lessons": [
     {
      "slug": "etudier-en-allemagne",
+     "video": [{"yt": "8WY_SHhycNQ", "by": "Universität Marburg", "title": {"fr": "Étudier en Allemagne : du bac tunisien à l’inscription (vidéo en allemand)", "en": "Studying in Germany: from the Tunisian bac to enrolment (video in German)", "ar": "تقرا في ألمانيا: من الباك التونسي حتى التسجيل (فيديو بالألماني)"}}],
+     "links": [{"url": "https://www.uni-assist.de/en/how-to-apply/", "by": "uni-assist", "title": {"fr": "Comment postuler dans une université allemande", "en": "How to apply to a German university", "ar": "كيفاش تقدّم لجامعة ألمانية"}}, {"url": "https://www.anerkennung-in-deutschland.de/html/en/index.php", "by": "Anerkennung in Deutschland", "title": {"fr": "Faire reconnaître son diplôme", "en": "Getting your qualification recognised", "ar": "معادلة الديبلوم"}}],
      "title": {
       "fr": "Étudier en Allemagne : du bac tunisien à l’inscription",
       "en": "Studying in Germany: from the Tunisian bac to enrolment",
@@ -486,6 +488,8 @@
     },
     {
      "slug": "je-desto-immer-mehr",
+     "video": [{"yt": "o205lTv8boA", "by": "Rocking German Grammar", "title": {"fr": "Je … desto, immer mehr : comparer l’évolution (vidéo en allemand)", "en": "Je … desto, immer mehr: comparing change (video in German)", "ar": "Je … desto، immer mehr: تقارن التطوّر (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-adjectifs", "en": "https://deutsch.lingolia.com/en/grammar/adjectives"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : adjectifs et comparaison", "en": "Rules and exercises: adjectives and comparison", "ar": "قواعد وتمارين (بالفرنسية): الصفات والمقارنة"}}, {"url": "https://mein-deutschbuch.de/komparativ-superlativ/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Komparativ und Superlativ", "en": "Explained in German: Komparativ und Superlativ", "ar": "شرح بالألمانية: Komparativ und Superlativ"}}],
      "title": {
       "fr": "Je … desto, immer mehr : comparer l’évolution",
       "en": "Je … desto, immer mehr: comparing change",
@@ -902,6 +906,8 @@
     },
     {
      "slug": "environnement-ohne-statt-zu",
+     "video": [{"yt": "CuvZ4OMfn_Q", "by": "Learn With Me Lingo", "title": {"fr": "L’environnement : ohne … zu, statt … zu (vidéo en allemand)", "en": "The environment: ohne … zu, statt … zu (video in German)", "ar": "البيئة: ohne … zu، statt … zu (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/propositions-subordonnees/infinitives", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/infinitive-clauses"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les propositions infinitives", "en": "Rules and exercises: infinitive clauses", "ar": "قواعد وتمارين (بالفرنسية): جمل المصدر (zu)"}}, {"url": "https://mein-deutschbuch.de/infinitivsaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Infinitivsätze", "en": "Explained in German: Infinitivsätze", "ar": "شرح بالألمانية: Infinitivsätze"}}, {"url": "https://www.umweltbundesamt.de/en", "by": "Umweltbundesamt", "title": {"fr": "L’agence allemande de l’environnement", "en": "The German Environment Agency", "ar": "الوكالة الألمانية للبيئة"}}],
      "title": {
       "fr": "L’environnement : ohne … zu, statt … zu",
       "en": "The environment: ohne … zu, statt … zu",

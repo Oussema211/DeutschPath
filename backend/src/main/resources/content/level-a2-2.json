@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "weil-et-dass",
+     "video": [{"yt": "oRJhKJ23sGQ", "by": "Andrea Thionville", "title": {"fr": "weil et dass : le verbe part à la fin · 1 (vidéo en allemand)", "en": "weil and dass: the verb goes to the end · 1 (video in German)", "ar": "weil و dass: الفعل يمشي للآخر · 1 (فيديو بالألماني)"}}, {"yt": "nMQ0uP4vLG0", "by": "Deutsch mit Inap", "title": {"fr": "weil et dass : le verbe part à la fin · 2 (vidéo en allemand)", "en": "weil and dass: the verb goes to the end · 2 (video in German)", "ar": "weil و dass: الفعل يمشي للآخر · 2 (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/conjonctions", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/conjunctions"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : conjonctions et connecteurs", "en": "Rules and exercises: conjunctions and connectors", "ar": "قواعد وتمارين (بالفرنسية): أدوات الربط"}}, {"url": "https://mein-deutschbuch.de/kausalsaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Kausalsätze", "en": "Explained in German: Kausalsätze", "ar": "شرح بالألمانية: Kausalsätze"}}, {"url": "https://mein-deutschbuch.de/dass-saetze-im-akkusativ/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : dass-Sätze im Akkusativ", "en": "Explained in German: dass-Sätze im Akkusativ", "ar": "شرح بالألمانية: dass-Sätze im Akkusativ"}}],
      "title": {
       "fr": "weil et dass : le verbe part à la fin",
       "en": "weil and dass: the verb goes to the end",
@@ -366,6 +368,8 @@
     },
     {
      "slug": "wenn-et-ob",
+     "video": [{"yt": "6XlMcv8xpLw", "by": "Germany 4Students", "title": {"fr": "wenn et ob : conditions et questions indirectes · 1 (vidéo en anglais)", "en": "wenn and ob: conditions and indirect questions · 1 (video in English)", "ar": "wenn و ob: الشروط والأسئلة غير المباشرة · 1 (فيديو بالإنقليزي)"}}, {"yt": "Rl1f9qLfob4", "by": "Learn German", "title": {"fr": "wenn et ob : conditions et questions indirectes · 2 (vidéo en anglais)", "en": "wenn and ob: conditions and indirect questions · 2 (video in English)", "ar": "wenn و ob: الشروط والأسئلة غير المباشرة · 2 (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/propositions-subordonnees/questions-indirectes", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/indirect-questions"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les questions indirectes", "en": "Rules and exercises: indirect questions", "ar": "قواعد وتمارين (بالفرنسية): الأسئلة غير المباشرة"}}, {"url": "https://mein-deutschbuch.de/konditionalsaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Konditionalsätze", "en": "Explained in German: Konditionalsätze", "ar": "شرح بالألمانية: Konditionalsätze"}}, {"url": "https://learngerman.dw.com/en/was-passiert-wenn/l-38263473", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Was passiert wenn »", "en": "Video and exercises: “Was passiert wenn”", "ar": "فيديو وتمارين: «Was passiert wenn»"}}],
      "title": {
       "fr": "wenn et ob : conditions et questions indirectes",
       "en": "wenn and ob: conditions and indirect questions",
@@ -695,6 +699,8 @@
     },
     {
      "slug": "deshalb-trotzdem-denn",
+     "video": [{"yt": "TI09hM_Fv4M", "by": "Jannika Deutsch", "title": {"fr": "deshalb, trotzdem, denn, sondern (vidéo en allemand)", "en": "deshalb, trotzdem, denn, sondern (video in German)", "ar": "deshalb، trotzdem، denn، sondern (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/conjonctions", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/conjunctions"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : conjonctions et connecteurs", "en": "Rules and exercises: conjunctions and connectors", "ar": "قواعد وتمارين (بالفرنسية): أدوات الربط"}}, {"url": "https://mein-deutschbuch.de/satzverbindende-adverbien/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Satzverbindende Adverbien", "en": "Explained in German: Satzverbindende Adverbien", "ar": "شرح بالألمانية: Satzverbindende Adverbien"}}],
      "title": {
       "fr": "deshalb, trotzdem, denn, sondern",
       "en": "deshalb, trotzdem, denn, sondern",

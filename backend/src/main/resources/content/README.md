@@ -41,7 +41,8 @@ script) are shown to students who chose those languages, with French as the fall
 | `min` | estimated minutes |
 | `explain` | localized Markdown explanation (`## headings`, lists, tables, **bold** for German) |
 | `obj` | objectives: `{ "skill": "GRAMMAR|VOCABULARY|LISTENING|READING|WRITING|SPEAKING", "d": text }` |
-| `video` | `{ "yt": "<YouTube id>", "title": text, "by": "channel" }` (embedded in privacy mode) |
+| `video` | `{ "yt": "<YouTube id>", "title": text, "by": "channel" }` (embedded in privacy mode); several allowed as a list. Required except for exams |
+| `links` | "Go further" box: `[{ "url": "https://…" or {"fr","en"?,"ar"?}, "by": "site", "title": text }]`, at least one. Open each page before adding it |
 | `ex` | examples: `{ "de", "fr", "en", "ar", "note"? }` |
 | `vocab` | `{ "de", "art"?: der/die/das, "pl"?, "pos": NOUN/VERB/…, "fr", "en", "ar", "exDe"?, "exTr"? }` |
 | `practice` | exercises (instant feedback) |

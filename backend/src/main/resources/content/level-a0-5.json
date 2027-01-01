@@ -16,6 +16,8 @@
    "lessons": [
     {
      "slug": "pays-langues-nationalites",
+     "video": [{"yt": "oEqJ3eZB2m0", "by": "Learn German", "title": {"fr": "Pays, langues et nationalités (vidéo en anglais)", "en": "Countries, languages and nationalities (video in English)", "ar": "البلدان، اللغات والجنسيات (فيديو بالإنقليزي)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/woher-kommst-du/l-37263828", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Woher kommst du »", "en": "Video and exercises: “Woher kommst du”", "ar": "فيديو وتمارين: «Woher kommst du»"}}, {"url": "https://learngerman.dw.com/en/andere-l%C3%A4nder/l-37337244", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Andere länder »", "en": "Video and exercises: “Andere länder”", "ar": "فيديو وتمارين: «Andere länder»"}}],
      "title": {
       "fr": "Pays, langues et nationalités",
       "en": "Countries, languages and nationalities",
@@ -469,6 +471,8 @@
     },
     {
      "slug": "loisirs-et-gern",
+     "video": [{"yt": "LQh5uDAMBzY", "by": "Grenzenlosci", "title": {"fr": "Mes loisirs : gern, lieber, nicht gern (vidéo en allemand)", "en": "My hobbies: gern, lieber, nicht gern (video in German)", "ar": "هواياتي: gern، lieber، nicht gern (فيديو بالألماني)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/was-macht-dir-spa%C3%9F/l-37630630", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Was macht dir spaß »", "en": "Video and exercises: “Was macht dir spaß”", "ar": "فيديو وتمارين: «Was macht dir spaß»"}}, {"url": "https://learngerman.dw.com/en/emmas-wochenende/l-37452629", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Emmas wochenende »", "en": "Video and exercises: “Emmas wochenende”", "ar": "فيديو وتمارين: «Emmas wochenende»"}}],
      "title": {
       "fr": "Mes loisirs : gern, lieber, nicht gern",
       "en": "My hobbies: gern, lieber, nicht gern",
@@ -918,6 +922,8 @@
     },
     {
      "slug": "couleurs-objets-adjectifs",
+     "video": [{"yt": "PUwc6SC9A5o", "by": "Learn German with Potato", "title": {"fr": "Couleurs, objets et premiers adjectifs (vidéo en anglais)", "en": "Colours, objects and first adjectives (video in English)", "ar": "الألوان، الحاجات وأوّل صفات (فيديو بالإنقليزي)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/das-auto-ist-rot/l-37401537", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Das auto ist rot »", "en": "Video and exercises: “Das auto ist rot”", "ar": "فيديو وتمارين: «Das auto ist rot»"}}, {"url": "https://learngerman.dw.com/en/was-ist-das/l-37368285", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Was ist das »", "en": "Video and exercises: “Was ist das”", "ar": "فيديو وتمارين: «Was ist das»"}}],
      "title": {
       "fr": "Couleurs, objets et premiers adjectifs",
       "en": "Colours, objects and first adjectives",

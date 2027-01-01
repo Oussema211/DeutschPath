@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "futur-et-projets",
+     "video": [{"yt": "WQKtUHgfqOw", "by": "YourGermanTeacher", "title": {"fr": "Parler de ses projets : werden et le présent (vidéo en anglais)", "en": "Talking about plans: werden and the present (video in English)", "ar": "تحكي على مشاريعك: werden والحاضر (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-temps/futur-simple", "en": "https://deutsch.lingolia.com/en/grammar/tenses/future"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le futur", "en": "Rules and exercises: the future", "ar": "قواعد وتمارين (بالفرنسية): المستقبل"}}, {"url": "https://mein-deutschbuch.de/futur-1/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Futur 1", "en": "Explained in German: Futur 1", "ar": "شرح بالألمانية: Futur 1"}}],
      "title": {
       "fr": "Parler de ses projets : werden et le présent",
       "en": "Talking about plans: werden and the present",
@@ -362,6 +364,8 @@
     },
     {
      "slug": "politesse-konjunktiv",
+     "video": [{"yt": "4GqZbVUdeCI", "by": "DeutschRatzFatz", "title": {"fr": "Être poli : würde, könnte, hätte gern (vidéo en allemand)", "en": "Being polite: würde, könnte, hätte gern (video in German)", "ar": "تكون مؤدّب: würde، könnte، hätte gern (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/konjunktiv", "en": "https://deutsch.lingolia.com/en/grammar/verbs/subjunctive"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le Konjunktiv I et II", "en": "Rules and exercises: Konjunktiv I and II", "ar": "قواعد وتمارين (بالفرنسية): الـ Konjunktiv I و II"}}, {"url": "https://mein-deutschbuch.de/konjunktiv-2-der-hoeflichkeit/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Konjunktiv 2 der Höflichkeit", "en": "Explained in German: Konjunktiv 2 der Höflichkeit", "ar": "شرح بالألمانية: Konjunktiv 2 der Höflichkeit"}}],
      "title": {
       "fr": "Être poli : würde, könnte, hätte gern",
       "en": "Being polite: würde, könnte, hätte gern",
@@ -703,6 +707,8 @@
     },
     {
      "slug": "administration-et-formulaires",
+     "video": [{"yt": "ispClvq58-Y", "by": "freeGermanlessons", "title": {"fr": "À l’administration : formulaires et rendez-vous (vidéo en allemand)", "en": "At public offices: forms and appointments (video in German)", "ar": "في الإدارة: الفورميلارات والمواعيد (فيديو بالألماني)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/auf-dem-amt/l-37269629", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Auf dem amt »", "en": "Video and exercises: “Auf dem amt”", "ar": "فيديو وتمارين: «Auf dem amt»"}}, {"url": "https://handbookgermany.de/en/registration", "by": "Handbook Germany", "title": {"fr": "Déclarer son adresse (en anglais)", "en": "Registering your address", "ar": "تسجيل العنوان (بالإنقليزي)"}}],
      "title": {
       "fr": "À l’administration : formulaires et rendez-vous",
       "en": "At public offices: forms and appointments",

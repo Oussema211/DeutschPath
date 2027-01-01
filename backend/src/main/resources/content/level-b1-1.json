@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "praeteritum-complet",
+     "video": [{"yt": "Hq7Sor_71Dg", "by": "Deutsch mit Christiane", "title": {"fr": "Le Präteritum : raconter à l’écrit · 1 (vidéo en allemand)", "en": "The Präteritum: narrating in writing · 1 (video in German)", "ar": "الـ Präteritum: تحكي بالكتيبة · 1 (فيديو بالألماني)"}}, {"yt": "pSqH1t6UQPE", "by": "Deutsch mit Christiane", "title": {"fr": "Le Präteritum : raconter à l’écrit · 2 (vidéo en allemand)", "en": "The Präteritum: narrating in writing · 2 (video in German)", "ar": "الـ Präteritum: تحكي بالكتيبة · 2 (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-temps/preterit", "en": "https://deutsch.lingolia.com/en/grammar/tenses/simple-past"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le prétérit", "en": "Rules and exercises: the simple past", "ar": "قواعد وتمارين (بالفرنسية): الـ Präteritum"}}, {"url": "https://mein-deutschbuch.de/praeteritum/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Präteritum", "en": "Explained in German: Präteritum", "ar": "شرح بالألمانية: Präteritum"}}, {"url": "https://mein-deutschbuch.de/grammatikuebungen-praeteritum/", "by": "mein-deutschbuch.de", "title": {"fr": "Exercices : Präteritum", "en": "Exercises: Präteritum", "ar": "تمارين: Präteritum"}}],
      "title": {
       "fr": "Le Präteritum : raconter à l’écrit",
       "en": "The Präteritum: narrating in writing",
@@ -383,6 +385,8 @@
     },
     {
      "slug": "plusquamperfekt-nachdem",
+     "video": [{"yt": "zrRFdOEATho", "by": "Learn German with Herr Antrim", "title": {"fr": "Le Plusquamperfekt et nachdem (vidéo en anglais)", "en": "The Plusquamperfekt and nachdem (video in English)", "ar": "الـ Plusquamperfekt و nachdem (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-temps/plus-que-parfait", "en": "https://deutsch.lingolia.com/en/grammar/tenses/past-perfect"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le plus-que-parfait", "en": "Rules and exercises: the past perfect", "ar": "قواعد وتمارين (بالفرنسية): الـ Plusquamperfekt"}}, {"url": "https://mein-deutschbuch.de/nachdem/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : nachdem", "en": "Explained in German: nachdem", "ar": "شرح بالألمانية: nachdem"}}],
      "title": {
       "fr": "Le Plusquamperfekt et nachdem",
       "en": "The Plusquamperfekt and nachdem",
@@ -714,6 +718,8 @@
     },
     {
      "slug": "als-wenn-waehrend",
+     "video": [{"yt": "SMz5BDUU4Zs", "by": "Deutsch lernen mit Heidi", "title": {"fr": "als, wenn, während, seit : les subordonnées de temps · 1 (vidéo en allemand)", "en": "als, wenn, während, seit: time clauses · 1 (video in German)", "ar": "als، wenn، während، seit: جمل الوقت · 1 (فيديو بالألماني)"}}, {"yt": "BDrRF3k8nKA", "by": "Rocking German Grammar", "title": {"fr": "als, wenn, während, seit : les subordonnées de temps · 2 (vidéo en allemand)", "en": "als, wenn, während, seit: time clauses · 2 (video in German)", "ar": "als، wenn، während، seit: جمل الوقت · 2 (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/conjonctions", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/conjunctions"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : conjonctions et connecteurs", "en": "Rules and exercises: conjunctions and connectors", "ar": "قواعد وتمارين (بالفرنسية): أدوات الربط"}}, {"url": "https://mein-deutschbuch.de/temporalsaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Temporalsätze", "en": "Explained in German: Temporalsätze", "ar": "شرح بالألمانية: Temporalsätze"}}, {"url": "https://mein-deutschbuch.de/wenn-und-als/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : wenn und als", "en": "Explained in German: wenn und als", "ar": "شرح بالألمانية: wenn und als"}}],
      "title": {
       "fr": "als, wenn, während, seit : les subordonnées de temps",
       "en": "als, wenn, während, seit: time clauses",

@@ -1,7 +1,7 @@
 import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { TestBed } from '@angular/core/testing';
-import { provideRouter } from '@angular/router';
+import { ActivatedRoute, convertToParamMap, provideRouter } from '@angular/router';
 import { I18nService } from '../../core/i18n/i18n.service';
 import { QuickSearch } from '../search/quick-search';
 import { LibraryPage } from './library';
@@ -49,6 +49,16 @@ describe('source library', () => {
     const again = TestBed.createComponent(LibraryPage);
     again.detectChanges();
     expect(again.nativeElement.querySelectorAll('.lb-save[aria-pressed="true"]').length).toBe(1);
+  });
+
+  it('opens filtered on the level given by a lesson', () => {
+    const snapshot = { queryParamMap: convertToParamMap({ level: 'A0' }) };
+    TestBed.resetTestingModule().configureTestingModule({
+      providers: [provideRouter([]), provideHttpClient(), { provide: ActivatedRoute, useValue: { snapshot } }],
+    });
+    const f = TestBed.createComponent(LibraryPage);
+    f.detectChanges();
+    expect(f.nativeElement.querySelectorAll('article').length).toBe(SOURCES.filter((s) => fitsLevel(s, 'A0')).length);
   });
 
   it('quick search waits for typing to settle, then shows lessons, words and sources', async () => {

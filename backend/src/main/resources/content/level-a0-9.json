@@ -16,6 +16,7 @@
    "lessons": [
     {
      "slug": "examen-final-a0",
+     "links": [{"url": "https://learngerman.dw.com/en/beginners/s-62078399", "by": "Deutsche Welle", "title": {"fr": "Tous les cours DW pour débutants", "en": "All DW courses for beginners", "ar": "دروس DW الكل للمبتدئين"}}, {"url": "https://www.loecsen.com/en/learn-german", "by": "Loecsen", "title": {"fr": "Mots et phrases de base avec audio", "en": "Basic words and phrases with audio", "ar": "كلمات وجمل أساسية بالصوت"}}],
      "kind": "EXAM",
      "title": {
       "fr": "Examen final A0",

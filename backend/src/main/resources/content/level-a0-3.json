@@ -16,6 +16,7 @@
    "lessons": [
     {
      "slug": "articles-der-die-das",
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/noms-et-articles/article", "en": "https://deutsch.lingolia.com/en/grammar/nouns-and-articles/articles-noun-markers"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les articles", "en": "Rules and exercises: articles", "ar": "قواعد وتمارين (بالفرنسية): الأدوات"}}, {"url": "https://learngerman.dw.com/en/was-ist-das/l-37368285", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Was ist das »", "en": "Video and exercises: “Was ist das”", "ar": "فيديو وتمارين: «Was ist das»"}}],
      "title": {
       "fr": "Les articles der, die, das",
       "en": "The articles der, die, das",
@@ -373,6 +374,7 @@
     },
     {
      "slug": "pronoms-et-sein",
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/sein-et-haben", "en": "https://deutsch.lingolia.com/en/grammar/verbs/sein-haben"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : sein et haben", "en": "Rules and exercises: sein and haben", "ar": "قواعد وتمارين (بالفرنسية): sein و haben"}}, {"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-pronoms/pronoms-personnels", "en": "https://deutsch.lingolia.com/en/grammar/pronouns/personal-pronouns"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les pronoms personnels", "en": "Rules and exercises: personal pronouns", "ar": "قواعد وتمارين (بالفرنسية): الضمائر الشخصية"}}],
      "title": {
       "fr": "Les pronoms et le verbe sein",
       "en": "Pronouns and the verb sein",
@@ -724,6 +726,7 @@
     },
     {
      "slug": "questions-w",
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/questions", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/questions"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : poser des questions", "en": "Rules and exercises: asking questions", "ar": "قواعد وتمارين (بالفرنسية): طرح الأسئلة"}}, {"url": "https://learngerman.dw.com/en/woher-kommst-du/l-37263828", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Woher kommst du »", "en": "Video and exercises: “Woher kommst du”", "ar": "فيديو وتمارين: «Woher kommst du»"}}],
      "title": {
       "fr": "Poser des questions : wer, was, wo…",
       "en": "Asking questions: wer, was, wo…",

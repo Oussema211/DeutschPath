@@ -467,6 +467,8 @@ export const en: Messages = {
 
   'common.cancel': 'Cancel',
   'lesson.askTutor': 'Ask the teacher',
+  'lesson.more': 'Go further',
+  'lesson.more.library': 'All {level} sources',
   'lesson.askTutor.body':
     'A question about this lesson? The AI teacher knows its content and explains it in your language.',
   'tutor.title': 'Your German teacher',

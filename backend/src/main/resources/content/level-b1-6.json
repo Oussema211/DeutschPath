@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "candidature-et-cv",
+     "video": [{"yt": "aBZF3fD0mdw", "by": "Dein Sprachcoach", "title": {"fr": "La candidature : lettre de motivation et CV (vidéo en allemand)", "en": "Applying: cover letter and CV (video in German)", "ar": "المطلب: رسالة التحفيز والسي في (فيديو بالألماني)"}}],
+     "links": [{"url": "https://europass.europa.eu/en/create-europass-cv", "by": "Europass", "title": {"fr": "Créer gratuitement son CV européen", "en": "Create a European CV for free", "ar": "اعمل CV أوروبي بلاش"}}, {"url": "https://learngerman.dw.com/en/bewerbung/l-38227164", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Bewerbung »", "en": "Video and exercises: “Bewerbung”", "ar": "فيديو وتمارين: «Bewerbung»"}}],
      "title": {
       "fr": "La candidature : lettre de motivation et CV",
       "en": "Applying: cover letter and CV",
@@ -412,6 +414,8 @@
     },
     {
      "slug": "entretien-d-embauche",
+     "video": [{"yt": "zVMBTdJMgNY", "by": "Deutsche Gespräche Podcast", "title": {"fr": "L’entretien d’embauche (vidéo en allemand)", "en": "The job interview (video in German)", "ar": "مقابلة الخدمة (فيديو بالألماني)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/bewerbungsgespr%C3%A4ch/l-38224991", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Bewerbungsgespräch »", "en": "Video and exercises: “Bewerbungsgespräch”", "ar": "فيديو وتمارين: «Bewerbungsgespräch»"}}, {"url": "https://learngerman.dw.com/en/ist-die-stelle-noch-frei/l-38228687", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Ist die stelle noch frei »", "en": "Video and exercises: “Ist die stelle noch frei”", "ar": "فيديو وتمارين: «Ist die stelle noch frei»"}}],
      "title": {
       "fr": "L’entretien d’embauche",
       "en": "The job interview",
@@ -770,6 +774,8 @@
     },
     {
      "slug": "donner-son-avis-argumenter",
+     "video": [{"yt": "m9N-q74a5iE", "by": "Dein Sprachcoach", "title": {"fr": "Donner son avis et argumenter (vidéo en allemand)", "en": "Giving your opinion and arguing (video in German)", "ar": "تعطي رأيك وتقدّم حجج (فيديو بالألماني)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/meiner-meinung-nach/l-38259877", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Meiner meinung nach »", "en": "Video and exercises: “Meiner meinung nach”", "ar": "فيديو وتمارين: «Meiner meinung nach»"}}, {"url": "https://learngerman.dw.com/en/deine-deutschpr%C3%BCfung/s-68305661", "by": "Deutsche Welle", "title": {"fr": "Se préparer à l’examen d’allemand", "en": "Preparing for your German exam", "ar": "التحضير لامتحان الألمانية"}}],
      "title": {
       "fr": "Donner son avis et argumenter",
       "en": "Giving your opinion and arguing",

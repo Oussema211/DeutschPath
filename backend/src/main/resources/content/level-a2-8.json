@@ -16,6 +16,8 @@
    "lessons": [
     {
      "slug": "email-semi-formel",
+     "video": [{"yt": "42cmmEXGcpo", "by": "Five Minute German", "title": {"fr": "L’e-mail semi-formel : demander, s’excuser, proposer (vidéo en anglais)", "en": "The semi-formal e-mail: ask, apologise, suggest (video in English)", "ar": "الإيمايل نص رسمي: تطلب، تعتذر، تقترح (فيديو بالإنقليزي)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/mit-freundlichen-gr%C3%BC%C3%9Fen/l-38179728", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Mit freundlichen grüßen »", "en": "Video and exercises: “Mit freundlichen grüßen”", "ar": "فيديو وتمارين: «Mit freundlichen grüßen»"}}, {"url": "https://www.goethe.de/en/spr/prf/ueb/pa2.html", "by": "Goethe-Institut", "title": {"fr": "Entraînement officiel à l’examen A2", "en": "Official A2 exam training", "ar": "تدريب رسمي على امتحان A2"}}],
      "title": {
       "fr": "L’e-mail semi-formel : demander, s’excuser, proposer",
       "en": "The semi-formal e-mail: ask, apologise, suggest",
@@ -414,6 +416,8 @@
     },
     {
      "slug": "regles-et-voisinage",
+     "video": [{"yt": "Lu_1gwBt3Kw", "by": "easy newstime", "title": {"fr": "Vivre en Allemagne : règles, voisins et tri des déchets (vidéo en allemand)", "en": "Living in Germany: rules, neighbours and recycling (video in German)", "ar": "تعيش في ألمانيا: القوانين، الجيران وفرز الزبلة (فيديو بالألماني)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/nachbarschaft/l-38179300", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Nachbarschaft »", "en": "Video and exercises: “Nachbarschaft”", "ar": "فيديو وتمارين: «Nachbarschaft»"}}, {"url": "https://learngerman.dw.com/en/leben-in-deutschland/l-37777069", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Leben in deutschland »", "en": "Video and exercises: “Leben in deutschland”", "ar": "فيديو وتمارين: «Leben in deutschland»"}}],
      "title": {
       "fr": "Vivre en Allemagne : règles, voisins et tri des déchets",
       "en": "Living in Germany: rules, neighbours and recycling",
@@ -860,6 +864,8 @@
     },
     {
      "slug": "banque-poste-contrats",
+     "video": [{"yt": "mY-kyiVl1Go", "by": "Deutsch lernen mit der Trickfilm", "title": {"fr": "Banque, poste et contrats (téléphone, internet) (vidéo en allemand)", "en": "Bank, post office and contracts (phone, internet) (video in German)", "ar": "البنكة، البوسطة والعقود (تليفون، إنترنت) (فيديو بالألماني)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/mein-bankkonto/l-38179694", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Mein bankkonto »", "en": "Video and exercises: “Mein bankkonto”", "ar": "فيديو وتمارين: «Mein bankkonto»"}}, {"url": "https://handbookgermany.de/en/bank-account", "by": "Handbook Germany", "title": {"fr": "Ouvrir un compte bancaire (en anglais)", "en": "Opening a bank account", "ar": "تحلّ حساب بنكي (بالإنقليزي)"}}],
      "title": {
       "fr": "Banque, poste et contrats (téléphone, internet)",
       "en": "Bank, post office and contracts (phone, internet)",

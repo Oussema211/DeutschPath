@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "discours-indirect-konjunktiv-1",
+     "video": [{"yt": "ZB6IReKDLII", "by": "Benjamin - Der Deutschlehrer", "title": {"fr": "Le discours indirect : Konjunktiv I (vidéo en allemand)", "en": "Indirect speech: Konjunktiv I (video in German)", "ar": "الكلام غير المباشر: Konjunktiv I (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/propositions-subordonnees/discours-indirect", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/indirect-speech"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le discours indirect", "en": "Rules and exercises: indirect speech", "ar": "قواعد وتمارين (بالفرنسية): الكلام المنقول"}}, {"url": "https://mein-deutschbuch.de/konjunktiv-1/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Konjunktiv 1", "en": "Explained in German: Konjunktiv 1", "ar": "شرح بالألمانية: Konjunktiv 1"}}],
      "title": {
       "fr": "Le discours indirect : Konjunktiv I",
       "en": "Indirect speech: Konjunktiv I",
@@ -365,6 +367,8 @@
     },
     {
      "slug": "konjunktiv-2-passe-als-ob",
+     "video": [{"yt": "tH9F5D9Us-Y", "by": "EasyDeutsch", "title": {"fr": "Le Konjunktiv II passé et als ob (vidéo en allemand)", "en": "Past Konjunktiv II and als ob (video in German)", "ar": "الـ Konjunktiv II في الماضي و als ob (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/konjunktiv", "en": "https://deutsch.lingolia.com/en/grammar/verbs/subjunctive"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le Konjunktiv I et II", "en": "Rules and exercises: Konjunktiv I and II", "ar": "قواعد وتمارين (بالفرنسية): الـ Konjunktiv I و II"}}, {"url": "https://mein-deutschbuch.de/irreale-vergleichssaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Irreale Vergleichssätze", "en": "Explained in German: Irreale Vergleichssätze", "ar": "شرح بالألمانية: Irreale Vergleichssätze"}}],
      "title": {
       "fr": "Le Konjunktiv II passé et als ob",
       "en": "Past Konjunktiv II and als ob",
@@ -691,6 +695,8 @@
     },
     {
      "slug": "modaux-subjectifs",
+     "video": [{"yt": "V3EaDpAMMWE", "by": "Deutsch mit Rieke", "title": {"fr": "Les modaux subjectifs : er soll, sie dürfte, das muss… (vidéo en allemand)", "en": "Subjective modals: er soll, sie dürfte, das muss… (video in German)", "ar": "أفعال الإمكانية الذاتية: er soll، sie dürfte، das muss… (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/verbes-modaux", "en": "https://deutsch.lingolia.com/en/grammar/verbs/modal-verbs"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les verbes de modalité", "en": "Rules and exercises: modal verbs", "ar": "قواعد وتمارين (بالفرنسية): أفعال الإمكانية"}}, {"url": "https://mein-deutschbuch.de/modalverben/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Modalverben", "en": "Explained in German: Modalverben", "ar": "شرح بالألمانية: Modalverben"}}],
      "title": {
       "fr": "Les modaux subjectifs : er soll, sie dürfte, das muss…",
       "en": "Subjective modals: er soll, sie dürfte, das muss…",

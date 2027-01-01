@@ -461,6 +461,8 @@ export const ar: Messages = {
 
   'common.cancel': 'بطّل',
   'lesson.askTutor': 'اسأل الأستاذ',
+  'lesson.more': 'زيد تعمّق',
+  'lesson.more.library': 'المصادر الكل متاع {level}',
   'lesson.askTutor.body':
     'عندك سؤال على الدرس هذا؟ الأستاذ الذكي يعرف المحتوى متاعو ويفسّرلك بالدارجة.',
   'tutor.title': 'أستاذ الألماني متاعك',

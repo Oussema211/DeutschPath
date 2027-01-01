@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "alternatives-au-passif",
+     "video": [{"yt": "IxgY7Css9Fs", "by": "Benjamin - Der Deutschlehrer", "title": {"fr": "Les alternatives au passif : sich lassen, -bar, sein + zu (vidéo en allemand)", "en": "Passive alternatives: sich lassen, -bar, sein + zu (video in German)", "ar": "بدائل المجهول: sich lassen، -bar، sein + zu (فيديو بالألماني)"}}],
+     "links": [{"url": "https://mein-deutschbuch.de/passiversatz/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Passiversatz", "en": "Explained in German: Passiversatz", "ar": "شرح بالألمانية: Passiversatz"}}, {"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-adjectifs/gerundiv", "en": "https://deutsch.lingolia.com/en/grammar/adjectives/gerundiv"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le Gerundiv (zu + participe)", "en": "Rules and exercises: the Gerundiv (zu + participle)", "ar": "قواعد وتمارين (بالفرنسية): الـ Gerundiv"}}],
      "title": {
       "fr": "Les alternatives au passif : sich lassen, -bar, sein + zu",
       "en": "Passive alternatives: sich lassen, -bar, sein + zu",
@@ -375,6 +377,8 @@
     },
     {
      "slug": "passif-d-etat",
+     "video": [{"yt": "3SsifnBMWWk", "by": "meindeutschbuch", "title": {"fr": "Le passif d’état : ist geöffnet / wird geöffnet (vidéo en allemand)", "en": "The state passive: ist geöffnet / wird geöffnet (video in German)", "ar": "مجهول الحالة: ist geöffnet / wird geöffnet (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/passif", "en": "https://deutsch.lingolia.com/en/grammar/verbs/passive"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le passif", "en": "Rules and exercises: the passive", "ar": "قواعد وتمارين (بالفرنسية): المبني للمجهول"}}, {"url": "https://mein-deutschbuch.de/zustandspassiv/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Zustandspassiv", "en": "Explained in German: Zustandspassiv", "ar": "شرح بالألمانية: Zustandspassiv"}}],
      "title": {
       "fr": "Le passif d’état : ist geöffnet / wird geöffnet",
       "en": "The state passive: ist geöffnet / wird geöffnet",
@@ -685,6 +689,8 @@
     },
     {
      "slug": "futur-2-et-suppositions",
+     "video": [{"yt": "bUY7JqtAJik", "by": "lingoni GERMAN", "title": {"fr": "Futur I et II : prévoir et supposer (vidéo en allemand)", "en": "Futur I and II: predicting and assuming (video in German)", "ar": "Futur I و II: تتوقّع وتخمّن (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-temps/futur-anterieur", "en": "https://deutsch.lingolia.com/en/grammar/tenses/future-perfect"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le futur antérieur", "en": "Rules and exercises: the future perfect", "ar": "قواعد وتمارين (بالفرنسية): الـ Futur II"}}, {"url": "https://mein-deutschbuch.de/futur-2/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Futur 2", "en": "Explained in German: Futur 2", "ar": "شرح بالألمانية: Futur 2"}}],
      "title": {
       "fr": "Futur I et II : prévoir et supposer",
       "en": "Futur I and II: predicting and assuming",

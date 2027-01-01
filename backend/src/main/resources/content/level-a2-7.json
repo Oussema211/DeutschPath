@@ -16,6 +16,8 @@
    "lessons": [
     {
      "slug": "deux-complements-datif-accusatif",
+     "video": [{"yt": "q3OPti-yIOY", "by": "Deutsch mit Christiane", "title": {"fr": "Deux compléments : Ich gebe dir das Buch / Ich gebe es dir (vidéo en allemand)", "en": "Two objects: Ich gebe dir das Buch / Ich gebe es dir (video in German)", "ar": "زوز مفاعيل: Ich gebe dir das Buch / Ich gebe es dir (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/transitif-intransitif", "en": "https://deutsch.lingolia.com/en/grammar/verbs/transitive-intransitive"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : verbes transitifs et intransitifs", "en": "Rules and exercises: transitive and intransitive verbs", "ar": "قواعد وتمارين (بالفرنسية): الأفعال المتعدية واللازمة"}}, {"url": "https://mein-deutschbuch.de/dativ-und-akkusativ-ergaenzung/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Dativ- und Akkusativ-Ergänzung", "en": "Explained in German: Dativ- und Akkusativ-Ergänzung", "ar": "شرح بالألمانية: Dativ- und Akkusativ-Ergänzung"}}, {"url": "https://mein-deutschbuch.de/grammatikuebungen-verben-mit-dativ-akkusativ/", "by": "mein-deutschbuch.de", "title": {"fr": "Exercices : Verben mit Dativ und Akkusativ", "en": "Exercises: Verben mit Dativ und Akkusativ", "ar": "تمارين: Verben mit Dativ und Akkusativ"}}],
      "title": {
       "fr": "Deux compléments : Ich gebe dir das Buch / Ich gebe es dir",
       "en": "Two objects: Ich gebe dir das Buch / Ich gebe es dir",
@@ -419,6 +421,8 @@
     },
     {
      "slug": "man-jemand-etwas",
+     "video": [{"yt": "b4rsgxQpOHM", "by": "YourGermanTeacher", "title": {"fr": "man, jemand, niemand, etwas, nichts, alles (vidéo en allemand)", "en": "man, jemand, niemand, etwas, nichts, alles (video in German)", "ar": "man، jemand، niemand، etwas، nichts، alles (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-pronoms/pronoms-indefinis", "en": "https://deutsch.lingolia.com/en/grammar/pronouns/indefinite-pronouns"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les pronoms indéfinis", "en": "Rules and exercises: indefinite pronouns", "ar": "قواعد وتمارين (بالفرنسية): ضمائر التنكير"}}, {"url": "https://mein-deutschbuch.de/indefinitpronomen/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Indefinitpronomen", "en": "Explained in German: Indefinitpronomen", "ar": "شرح بالألمانية: Indefinitpronomen"}}],
      "title": {
       "fr": "man, jemand, niemand, etwas, nichts, alles",
       "en": "man, jemand, niemand, etwas, nichts, alles",
@@ -812,6 +816,8 @@
     },
     {
      "slug": "questions-indirectes-polies",
+     "video": [{"yt": "O7xqL9Aq5ec", "by": "ECAP", "title": {"fr": "Questions polies : Können Sie mir sagen, wo…? (vidéo en allemand)", "en": "Polite questions: Können Sie mir sagen, wo…? (video in German)", "ar": "أسئلة بالذوق: Können Sie mir sagen, wo…؟ (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/propositions-subordonnees/questions-indirectes", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/indirect-questions"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les questions indirectes", "en": "Rules and exercises: indirect questions", "ar": "قواعد وتمارين (بالفرنسية): الأسئلة غير المباشرة"}}, {"url": "https://mein-deutschbuch.de/indirekte-fragesaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Indirekte Fragesätze", "en": "Explained in German: Indirekte Fragesätze", "ar": "شرح بالألمانية: Indirekte Fragesätze"}}],
      "title": {
       "fr": "Questions polies : Können Sie mir sagen, wo…?",
       "en": "Polite questions: Können Sie mir sagen, wo…?",

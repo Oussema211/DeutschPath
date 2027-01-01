@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "relatives-nominatif-accusatif",
+     "video": [{"yt": "lf9xin1dfDk", "by": "Lingster Academy", "title": {"fr": "Les propositions relatives (nominatif, accusatif) (vidéo en allemand)", "en": "Relative clauses (nominative, accusative) (video in German)", "ar": "الجمل الموصولة (نوميناتيف، أكوزاتيف) (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/propositions-subordonnees/relatives", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/relative-clauses"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les relatives", "en": "Rules and exercises: relative clauses", "ar": "قواعد وتمارين (بالفرنسية): جمل الوصل"}}, {"url": "https://mein-deutschbuch.de/relativpronomen-relativsaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Relativpronomen und Relativsätze", "en": "Explained in German: Relativpronomen und Relativsätze", "ar": "شرح بالألمانية: Relativpronomen und Relativsätze"}}],
      "title": {
       "fr": "Les propositions relatives (nominatif, accusatif)",
       "en": "Relative clauses (nominative, accusative)",
@@ -351,6 +353,8 @@
     },
     {
      "slug": "relatives-datif-prepositions",
+     "video": [{"yt": "apc6LqSQU-4", "by": "YourGermanTeacher", "title": {"fr": "Relatives au datif et avec préposition (vidéo en anglais)", "en": "Relative clauses in the dative and with prepositions (video in English)", "ar": "الجمل الموصولة في الداتيف ومع حروف الجرّ (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-pronoms/pronoms-relatifs", "en": "https://deutsch.lingolia.com/en/grammar/pronouns/relative-pronouns"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les pronoms relatifs", "en": "Rules and exercises: relative pronouns", "ar": "قواعد وتمارين (بالفرنسية): ضمائر الوصل"}}, {"url": "https://mein-deutschbuch.de/grammatikuebungen-relativsaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Exercices : Relativsätze", "en": "Exercises: Relativsätze", "ar": "تمارين: Relativsätze"}}],
      "title": {
       "fr": "Relatives au datif et avec préposition",
       "en": "Relative clauses in the dative and with prepositions",
@@ -671,6 +675,8 @@
     },
     {
      "slug": "zu-infinitif-um-zu",
+     "video": [{"yt": "YEaNB3onh9o", "by": "lingoni GERMAN", "title": {"fr": "zu + infinitif, um … zu, damit (vidéo en allemand)", "en": "zu + infinitive, um … zu, damit (video in German)", "ar": "zu + مصدر، um … zu، damit (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/la-phrase/propositions-subordonnees/infinitives", "en": "https://deutsch.lingolia.com/en/grammar/sentence-structure/dependent-clauses/infinitive-clauses"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les propositions infinitives", "en": "Rules and exercises: infinitive clauses", "ar": "قواعد وتمارين (بالفرنسية): جمل المصدر (zu)"}}, {"url": "https://mein-deutschbuch.de/finalsaetze/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Finalsätze", "en": "Explained in German: Finalsätze", "ar": "شرح بالألمانية: Finalsätze"}}],
      "title": {
       "fr": "zu + infinitif, um … zu, damit",
       "en": "zu + infinitive, um … zu, damit",

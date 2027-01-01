@@ -12,6 +12,7 @@
       "lessons": [
         {
           "slug": "ein-kein",
+          "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/noms-et-articles/article", "en": "https://deutsch.lingolia.com/en/grammar/nouns-and-articles/articles-noun-markers"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les articles", "en": "Rules and exercises: articles", "ar": "قواعد وتمارين (بالفرنسية): الأدوات"}}, {"url": "https://learngerman.dw.com/en/ich-habe-kein/l-37382992", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Ich habe kein »", "en": "Video and exercises: “Ich habe kein”", "ar": "فيديو وتمارين: «Ich habe kein»"}}],
           "title": { "fr": "ein, eine, kein, keine", "en": "ein, eine, kein, keine", "ar": "ein، eine، kein، keine" },
           "summary": { "fr": "L’article indéfini et la négation d’un nom.", "en": "The indefinite article and negating a noun.", "ar": "الأداة النكرة ونفي الإسم." },
           "min": 18,
@@ -59,6 +60,7 @@
         },
         {
           "slug": "accusatif",
+          "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-declinaisons", "en": "https://deutsch.lingolia.com/en/grammar/declension"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les 4 cas", "en": "Rules and exercises: the 4 cases", "ar": "قواعد وتمارين (بالفرنسية): الحالات الأربعة"}}, {"url": "https://mein-deutschbuch.de/akkusativ-ergaenzung/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Akkusativ-Ergänzung", "en": "Explained in German: Akkusativ-Ergänzung", "ar": "شرح بالألمانية: Akkusativ-Ergänzung"}}],
           "title": { "fr": "L’accusatif : den, einen, keinen", "en": "The accusative: den, einen, keinen", "ar": "الأكوزاتيف: den، einen، keinen" },
           "summary": { "fr": "Le complément d’objet direct : seul le masculin change.", "en": "The direct object: only the masculine changes.", "ar": "المفعول به: المذكّر برك يتبدّل." },
           "min": 22,
@@ -105,6 +107,7 @@
         },
         {
           "slug": "pluriel",
+          "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/noms-et-articles/pluriel", "en": "https://deutsch.lingolia.com/en/grammar/nouns-and-articles/plural"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le pluriel", "en": "Rules and exercises: plurals", "ar": "قواعد وتمارين (بالفرنسية): الجمع"}}, {"url": "https://mein-deutschbuch.de/pluralbildung/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Pluralbildung", "en": "Explained in German: Pluralbildung", "ar": "شرح بالألمانية: Pluralbildung"}}],
           "title": { "fr": "Le pluriel des noms", "en": "Plural nouns", "ar": "جمع الأسماء" },
           "summary": { "fr": "Les cinq façons de former le pluriel et des indices pour deviner.", "en": "The five ways to form the plural and hints to guess it.", "ar": "الخمس طرق متاع الجمع وعلامات باش تخمّن." },
           "min": 18,

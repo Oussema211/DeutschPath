@@ -16,6 +16,8 @@
    "lessons": [
     {
      "slug": "meteo-et-saisons",
+     "video": [{"yt": "SxFIJZEKu9k", "by": "Hallo Deutschschule", "title": {"fr": "La météo et les saisons (vidéo en allemand)", "en": "Weather and seasons (video in German)", "ar": "الطقس والفصول (فيديو بالألماني)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/jahreszeiten/l-37651758", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Jahreszeiten »", "en": "Video and exercises: “Jahreszeiten”", "ar": "فيديو وتمارين: «Jahreszeiten»"}}, {"url": "https://learngerman.dw.com/en/wie-wird-das-wetter/l-37653197", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Wie wird das wetter »", "en": "Video and exercises: “Wie wird das wetter”", "ar": "فيديو وتمارين: «Wie wird das wetter»"}}],
      "title": {
       "fr": "La météo et les saisons",
       "en": "Weather and seasons",
@@ -470,6 +472,8 @@
     },
     {
      "slug": "en-ville-panneaux",
+     "video": [{"yt": "1oQ0sdXFA7k", "by": "Deutsch mit Spass", "title": {"fr": "En ville : lieux et panneaux (vidéo en allemand)", "en": "In town: places and signs (video in German)", "ar": "في المدينة: البلايص واللافتات (فيديو بالألماني)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/wo-ist-der-bahnhof/l-37594551", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Wo ist der bahnhof »", "en": "Video and exercises: “Wo ist der bahnhof”", "ar": "فيديو وتمارين: «Wo ist der bahnhof»"}}, {"url": "https://learngerman.dw.com/en/mit-bus-und-bahn/l-37595395", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Mit bus und bahn »", "en": "Video and exercises: “Mit bus und bahn”", "ar": "فيديو وتمارين: «Mit bus und bahn»"}}],
      "title": {
       "fr": "En ville : lieux et panneaux",
       "en": "In town: places and signs",
@@ -927,6 +931,8 @@
     },
     {
      "slug": "epeler-et-formulaire",
+     "video": [{"yt": "gboZWjGGT6A", "by": "Deutsch Akademie", "title": {"fr": "Épeler son nom et remplir un formulaire · 1 (vidéo en allemand)", "en": "Spelling your name and filling in a form · 1 (video in German)", "ar": "تهجّي اسمك وتعمّر استمارة · 1 (فيديو بالألماني)"}}, {"yt": "JQWpoAmo0v4", "by": "Five Minute German", "title": {"fr": "Épeler son nom et remplir un formulaire · 2 (vidéo en anglais)", "en": "Spelling your name and filling in a form · 2 (video in English)", "ar": "تهجّي اسمك وتعمّر استمارة · 2 (فيديو بالإنقليزي)"}}],
+     "links": [{"url": "https://learngerman.dw.com/en/adressen/l-37269671", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Adressen »", "en": "Video and exercises: “Adressen”", "ar": "فيديو وتمارين: «Adressen»"}}, {"url": "https://learngerman.dw.com/en/auf-dem-amt/l-37269629", "by": "Deutsche Welle", "title": {"fr": "Vidéo et exercices : « Auf dem amt »", "en": "Video and exercises: “Auf dem amt”", "ar": "فيديو وتمارين: «Auf dem amt»"}}],
      "title": {
       "fr": "Épeler son nom et remplir un formulaire",
       "en": "Spelling your name and filling in a form",

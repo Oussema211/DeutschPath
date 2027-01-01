@@ -27,6 +27,8 @@
    "lessons": [
     {
      "slug": "passif-present",
+     "video": [{"yt": "_ViidT9t-L0", "by": "Frag Amalia", "title": {"fr": "Le passif au présent : wird gemacht (vidéo en allemand)", "en": "The present passive: wird gemacht (video in German)", "ar": "المبني للمجهول في الحاضر: wird gemacht (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/passif", "en": "https://deutsch.lingolia.com/en/grammar/verbs/passive"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le passif", "en": "Rules and exercises: the passive", "ar": "قواعد وتمارين (بالفرنسية): المبني للمجهول"}}, {"url": "https://mein-deutschbuch.de/vorgangspassiv/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Vorgangspassiv", "en": "Explained in German: Vorgangspassiv", "ar": "شرح بالألمانية: Vorgangspassiv"}}],
      "title": {
       "fr": "Le passif au présent : wird gemacht",
       "en": "The present passive: wird gemacht",
@@ -356,6 +358,8 @@
     },
     {
      "slug": "passif-passe-modaux",
+     "video": [{"yt": "4gvMDCjGGoM", "by": "Germany 4Students", "title": {"fr": "Le passif au passé et avec les modaux · 1 (vidéo en anglais)", "en": "The passive in the past and with modals · 1 (video in English)", "ar": "المجهول في الماضي ومع أفعال الإمكانية · 1 (فيديو بالإنقليزي)"}}, {"yt": "rldRWKmh4y4", "by": "DSH4YOU ONLINE", "title": {"fr": "Le passif au passé et avec les modaux · 2 (vidéo en allemand)", "en": "The passive in the past and with modals · 2 (video in German)", "ar": "المجهول في الماضي ومع أفعال الإمكانية · 2 (فيديو بالألماني)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-verbes/passif", "en": "https://deutsch.lingolia.com/en/grammar/verbs/passive"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : le passif", "en": "Rules and exercises: the passive", "ar": "قواعد وتمارين (بالفرنسية): المبني للمجهول"}}, {"url": "https://mein-deutschbuch.de/passiv-formen/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Passivformen", "en": "Explained in German: Passivformen", "ar": "شرح بالألمانية: Passivformen"}}, {"url": "https://mein-deutschbuch.de/grammatikuebungen-passiv/", "by": "mein-deutschbuch.de", "title": {"fr": "Exercices : Passiv", "en": "Exercises: Passiv", "ar": "تمارين: Passiv"}}],
      "title": {
       "fr": "Le passif au passé et avec les modaux",
       "en": "The passive in the past and with modals",
@@ -675,6 +679,8 @@
     },
     {
      "slug": "genitif",
+     "video": [{"yt": "oskcXcv3_1w", "by": "Learn German", "title": {"fr": "Le génitif : des, der et wegen, trotz, während (vidéo en anglais)", "en": "The genitive: des, der and wegen, trotz, während (video in English)", "ar": "الجينيتيف: des، der و wegen، trotz، während (فيديو بالإنقليزي)"}}],
+     "links": [{"url": {"fr": "https://deutsch.lingolia.com/fr/grammaire/les-declinaisons", "en": "https://deutsch.lingolia.com/en/grammar/declension"}, "by": "Lingolia", "title": {"fr": "Règles et exercices : les 4 cas", "en": "Rules and exercises: the 4 cases", "ar": "قواعد وتمارين (بالفرنسية): الحالات الأربعة"}}, {"url": "https://mein-deutschbuch.de/genitiv/", "by": "mein-deutschbuch.de", "title": {"fr": "Explication en allemand : Genitiv", "en": "Explained in German: Genitiv", "ar": "شرح بالألمانية: Genitiv"}}, {"url": "https://mein-deutschbuch.de/grammatikuebungen-genitiv/", "by": "mein-deutschbuch.de", "title": {"fr": "Exercices : Genitiv", "en": "Exercises: Genitiv", "ar": "تمارين: Genitiv"}}],
      "title": {
       "fr": "Le génitif : des, der et wegen, trotz, während",
       "en": "The genitive: des, der and wegen, trotz, während",

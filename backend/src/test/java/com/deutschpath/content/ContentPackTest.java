@@ -71,6 +71,17 @@ class ContentPackTest {
           }
           for (JsonNode v : lesson.path("video")) {
             if (!v.path("yt").asText("").matches("[A-Za-z0-9_-]{11}")) errors.add(where + ": invalid YouTube id");
+            resource(v, where + ".video");
+          }
+          if (!"EXAM".equals(lesson.path("kind").asText()) && lesson.path("video").isEmpty()) errors.add(where + ": no video");
+          if (lesson.path("links").isEmpty()) errors.add(where + ": no links to go further");
+          for (JsonNode v : lesson.path("links")) {
+            resource(v, where + ".links");
+            JsonNode url = v.path("url");
+            for (JsonNode u : url.isObject() ? url : List.of(url)) {
+              if (!u.asText("").matches("https://[!-~]+")) errors.add(where + ": invalid link " + u);
+            }
+            if (url.isObject() && !url.hasNonNull("fr")) errors.add(where + ": localized link without fr");
           }
         }
       }
@@ -78,6 +89,14 @@ class ContentPackTest {
     for (String cefr : levels) if (!levelsWithExam.contains(cefr)) errors.add(cefr + ": level has no EXAM lesson");
     assertThat(lessons).isGreaterThan(0);
     assertThat(errors).as("content pack problems").isEmpty();
+  }
+
+  /** Column limits of lesson_resources. */
+  private void resource(JsonNode v, String where) {
+    localized(v.get("title"), where + ".title");
+    for (JsonNode t : v.path("title")) if (t.asText().length() > 160) errors.add(where + ": title too long");
+    String by = v.path("by").asText("");
+    if (by.isBlank() || by.length() > 40) errors.add(where + ": missing or too long source name");
   }
 
   private void exercise(JsonNode x, String where, int objectives) {
