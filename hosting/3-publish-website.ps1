@@ -20,7 +20,7 @@ try {
   if ($LASTEXITCODE -ne 0) { Stop-Here 'The website did not build. Read the message above.' }
   $env:WRANGLER_HIDE_BANNER = 'true'
   Write-Host 'If a browser page opens, sign in to Cloudflare and click Allow.' -ForegroundColor Yellow
-  pnpm dlx wrangler@4 deploy --var "API_ORIGIN:$api"
+  pnpm dlx --allow-build=esbuild --allow-build=workerd wrangler@4 deploy --var "API_ORIGIN:$api"
   if ($LASTEXITCODE -ne 0) { Stop-Here 'Publishing failed. Read the message above, then run this again.' }
 } finally { Pop-Location }
 New-Item -ItemType Directory -Force $BackupDir | Out-Null

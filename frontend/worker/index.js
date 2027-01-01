@@ -22,8 +22,9 @@ export default {
 
     // Only files that do not exist get here. Pages get the app; a missing script or image gets a
     // real 404, so an old open tab fails clearly after an update instead of loading HTML as code.
-    const wantsPage = (request.headers.get('Accept') || '').includes('text/html');
-    if (request.method === 'GET' && wantsPage) {
+    // Decided by the path, not the Accept header: link previews do not ask for text/html.
+    const isFile = /\.[a-z0-9]+$/i.test(url.pathname);
+    if ((request.method === 'GET' || request.method === 'HEAD') && !isFile) {
       return env.ASSETS.fetch(new Request(new URL('/', url), request));
     }
     return new Response('Not found', { status: 404 });
