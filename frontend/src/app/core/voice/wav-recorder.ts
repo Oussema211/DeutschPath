@@ -31,8 +31,11 @@ export class WavRecorder {
     return typeof navigator !== 'undefined' && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== 'undefined';
   }
 
-  /** Starts recording; stops automatically after `maxSeconds`. Rejects if the microphone is denied. */
-  async start(maxSeconds: number): Promise<void> {
+  /**
+   * Starts recording. After `maxSeconds` it calls `onMax`, which must call `stop()` to get the
+   * recording. Rejects if the microphone is denied.
+   */
+  async start(maxSeconds: number, onMax: () => void): Promise<void> {
     if (this.recording()) return;
     this.stream = await navigator.mediaDevices.getUserMedia({
       audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true },
@@ -55,7 +58,10 @@ export class WavRecorder {
     this.timer = setInterval(() => {
       const s = (performance.now() - this.startedAt) / 1000;
       this.zone.run(() => this.seconds.set(Math.floor(s)));
-      if (s >= maxSeconds) void this.stop();
+      if (s >= maxSeconds) {
+        clearInterval(this.timer);
+        this.zone.run(onMax);
+      }
     }, 200);
   }
 

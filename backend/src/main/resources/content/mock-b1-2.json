@@ -1,0 +1,1054 @@
+{
+ "slug": "b1-2",
+ "cefr": "B1",
+ "title": {
+  "fr": "Examen blanc B1 · n° 2",
+  "en": "B1 mock exam · no. 2",
+  "ar": "امتحان أبيض B1 · رقم 2"
+ },
+ "modules": [
+  {
+   "skill": "LESEN",
+   "minutes": 65,
+   "parts": [
+    {
+     "title": "Teil 1",
+     "instructions": "Lesen Sie den Text und die Aufgaben 1 bis 6. Sind die Aussagen richtig oder falsch?",
+     "options": [
+      {
+       "key": "Richtig",
+       "text": ""
+      },
+      {
+       "key": "Falsch",
+       "text": ""
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Re: Die Hochzeit!",
+       "text": "Lieber Daniel,\n\nentschuldige, dass ich erst jetzt schreibe. Nach der Hochzeit meines Bruders brauchte ich wirklich ein paar Tage Schlaf! Schade, dass du nicht kommen konntest. Ich hoffe, dein Fuß ist inzwischen wieder in Ordnung.\n\nGefeiert haben wir nicht in der Stadt, sondern auf dem Bauernhof meines Onkels, denn in den Saal, den wir zuerst reserviert hatten, hätten nur hundert Leute gepasst. Am Ende waren wir hundertachtzig! Meine Cousins haben zwei Tage lang Tische und Lampen aufgebaut. Alles war fertig, und dann, eine Stunde bevor die Gäste kamen, fiel der Strom aus. Mein Vater war ganz blass. Aber weißt du was? Die Nachbarn brachten Kerzen und einen alten Generator, und es wurde viel schöner, als wir es geplant hatten.\n\nIch musste eine Rede halten, auf Deutsch und auf Arabisch, weil die Braut ja aus Köln kommt. Auf Arabisch war ich nervöser! Bei der Geschichte mit dem Fahrrad im Brunnen haben alle gelacht, nur mein Bruder nicht. Er hat mir aber noch am selben Abend verziehen.\n\nDas Essen hat meine Tante organisiert. Eigentlich wollten wir einen Partyservice bestellen, aber sie war fast beleidigt, als sie davon hörte. Drei Tage lang haben acht Frauen gekocht. Die deutschen Gäste haben so viel gegessen, dass sie danach kaum tanzen konnten.\n\nIm September fliegen die beiden nach Portugal, vorher bekommt meine Schwägerin keinen Urlaub. Und wann besuchst du uns endlich? Im Herbst ist es hier am schönsten, und das Gästezimmer ist frei.\n\nLiebe Grüße\nYoussef"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Daniel war nicht auf der Hochzeit, weil er sich verletzt hatte.",
+       "block": 0,
+       "answer": "Richtig",
+       "evidence": "Ich hoffe, dein Fuß ist inzwischen wieder in Ordnung."
+      },
+      {
+       "question": "Die Feier fand auf dem Land statt, weil der Saal zu teuer war.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "hätten nur hundert Leute gepasst."
+      },
+      {
+       "question": "Wegen des Stromausfalls war der Abend eine Katastrophe.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "und es wurde viel schöner, als wir es geplant hatten."
+      },
+      {
+       "question": "Youssefs Bruder war lange böse wegen der Rede.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "Er hat mir aber noch am selben Abend verziehen."
+      },
+      {
+       "question": "Ein Partyservice lieferte das Essen.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "Drei Tage lang haben acht Frauen gekocht."
+      },
+      {
+       "question": "Das Paar macht die Hochzeitsreise erst später.",
+       "block": 0,
+       "answer": "Richtig",
+       "evidence": "Im September fliegen die beiden nach Portugal"
+      }
+     ]
+    },
+    {
+     "title": "Teil 2",
+     "instructions": "Lesen Sie die beiden Texte aus der Presse und die Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "blocks": [
+      {
+       "title": "Die Bibliothek kommt nach Hause",
+       "text": "Seit Januar klingelt Dirk Sommer bei Menschen, die lange kein Buch mehr in der Hand hatten. Der 46-Jährige fährt mit einem gelben Lastenrad durch Oldenburg und bringt Bücher, Filme und Hörbücher zu Leuten, die nicht mehr selbst in die Bibliothek kommen können.\n\nDie Bestellung funktioniert per Telefon. Viele seiner Kunden haben nämlich keinen Computer oder können die kleine Schrift im Internet nicht lesen. Am Telefon fragt Sommer, was die Leute früher gern gelesen haben, und wählt dann selbst etwas aus. Meistens liegt er richtig. „Einer Dame habe ich einen Krimi gebracht, obwohl sie Liebesromane wollte. Jetzt will sie nur noch Krimis.“\n\nDer Dienst kostet nichts, denn die Stadt und eine Stiftung teilen sich die Ausgaben. Für die Besuche nimmt sich Sommer Zeit, oft trinkt er noch einen Tee mit. Deshalb schafft er nur acht Adressen am Tag. Die Nachfrage ist so groß, dass die Bibliothek gerade ein zweites Rad kauft und drei Freiwillige sucht."
+      },
+      {
+       "title": "Ein Dorf kauft seinen Laden",
+       "text": "Als der letzte Supermarkt in Wiesental schließen wollte, hatten die 620 Einwohner nur zwei Möglichkeiten: jeden Einkauf mit dem Auto im Nachbarort erledigen oder selbst etwas tun. Sie entschieden sich für das Zweite. 210 Familien zahlten je 150 Euro, gründeten einen Verein und übernahmen den Laden.\n\nDas ist jetzt zwei Jahre her. Im Verkauf arbeiten zwei Angestellte und zwanzig Ehrenamtliche, die jeweils ein paar Stunden im Monat helfen. Das Sortiment ist kleiner als früher, dafür kommen Eier, Milch und Gemüse von den Bauern aus der Umgebung. Etwas teurer als im Discounter ist es schon, das gibt Leiterin Petra Wolff offen zu. Gewinn macht der Laden bisher keinen, aber er verliert auch kein Geld mehr.\n\nAm wichtigsten ist den Leuten sowieso etwas anderes: die Kaffeeecke neben der Kasse. „Hier erfährt man alles“, sagt Wolff. Seit Kurzem kann man im Laden auch Pakete abgeben, und einmal in der Woche kommt eine Friseurin. Aus drei anderen Dörfern haben schon Leute angerufen, die das Modell kopieren möchten."
+      }
+     ],
+     "questions": [
+      {
+       "question": "In diesem Text geht es um …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "einen Buchladen mit Lastenrad."
+        },
+        {
+         "key": "b",
+         "text": "einen Lieferdienst der Bibliothek."
+        },
+        {
+         "key": "c",
+         "text": "eine neue Bibliothek in Oldenburg."
+        }
+       ],
+       "answer": "b",
+       "evidence": "bringt Bücher, Filme und Hörbücher zu Leuten, die nicht mehr selbst in die Bibliothek kommen können."
+      },
+      {
+       "question": "Die Kunden bestellen am Telefon, weil …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "viele das Internet nicht benutzen können."
+        },
+        {
+         "key": "b",
+         "text": "Dirk Sommer keinen Computer hat."
+        },
+        {
+         "key": "c",
+         "text": "es im Internet teurer ist."
+        }
+       ],
+       "answer": "a",
+       "evidence": "Viele seiner Kunden haben nämlich keinen Computer"
+      },
+      {
+       "question": "Dirk Sommer besucht nur acht Leute am Tag, weil …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "die Wege zu lang sind."
+        },
+        {
+         "key": "b",
+         "text": "die Stadt nicht mehr bezahlt."
+        },
+        {
+         "key": "c",
+         "text": "er sich mit den Leuten unterhält."
+        }
+       ],
+       "answer": "c",
+       "evidence": "Für die Besuche nimmt sich Sommer Zeit"
+      },
+      {
+       "question": "Die Einwohner von Wiesental …",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "haben gemeinsam Geld für den Laden gegeben."
+        },
+        {
+         "key": "b",
+         "text": "kaufen jetzt im Nachbarort ein."
+        },
+        {
+         "key": "c",
+         "text": "haben einen neuen Supermarkt gebaut."
+        }
+       ],
+       "answer": "a",
+       "evidence": "210 Familien zahlten je 150 Euro"
+      },
+      {
+       "question": "Der Laden …",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "ist billiger als andere Geschäfte."
+        },
+        {
+         "key": "b",
+         "text": "macht viel Gewinn."
+        },
+        {
+         "key": "c",
+         "text": "verkauft Produkte aus der Region."
+        }
+       ],
+       "answer": "c",
+       "evidence": "dafür kommen Eier, Milch und Gemüse von den Bauern aus der Umgebung."
+      },
+      {
+       "question": "Was ist den Kunden besonders wichtig?",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "der Friseur"
+        },
+        {
+         "key": "b",
+         "text": "der Treffpunkt im Laden"
+        },
+        {
+         "key": "c",
+         "text": "der Paketdienst"
+        }
+       ],
+       "answer": "b",
+       "evidence": "die Kaffeeecke neben der Kasse."
+      }
+     ]
+    },
+    {
+     "title": "Teil 3",
+     "instructions": "Lesen Sie die Situationen und die Anzeigen a bis j. Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige. Wählen Sie dort 0. Jede Anzeige passt nur einmal.",
+     "options": [
+      {
+       "key": "a",
+       "text": "Ferienhaus an der Nordsee: Platz für acht Personen, Hunde willkommen, 110 Euro pro Nacht."
+      },
+      {
+       "key": "b",
+       "text": "Hotel Alpenblick: Ruhige Zimmer, Sauna, nur für Gäste ab 16 Jahren."
+      },
+      {
+       "key": "c",
+       "text": "Zeltplatz Waldsee: Günstig und mitten in der Natur, 12 Euro pro Nacht, Zelte kann man mieten."
+      },
+      {
+       "key": "d",
+       "text": "Stadtführung auf Arabisch: Jeden ersten Samstag im Monat, Treffpunkt Marktplatz, 8 Euro."
+      },
+      {
+       "key": "e",
+       "text": "Radtour am Main: Sieben Tage von Ort zu Ort, wir bringen Ihr Gepäck ins nächste Hotel."
+      },
+      {
+       "key": "f",
+       "text": "Sprachreise Wien: Zwei Wochen Deutschkurs am Vormittag, am Nachmittag Kulturprogramm. Ab 18 Jahren."
+      },
+      {
+       "key": "g",
+       "text": "Jugendcamp Ostsee: Segeln und Surfen lernen, für 12- bis 16-Jährige, nur im Juli."
+      },
+      {
+       "key": "h",
+       "text": "Mitfahren statt allein fahren: Jeden Freitag Hamburg nach Berlin, 15 Euro, drei freie Plätze."
+      },
+      {
+       "key": "i",
+       "text": "Busreise Paris: Drei Tage, Hotel mit Frühstück, 199 Euro. Reiseleitung auf Deutsch."
+      },
+      {
+       "key": "j",
+       "text": "Kochurlaub Toskana: Lernen Sie eine Woche lang italienisch kochen, kleine Gruppe."
+      },
+      {
+       "key": "0",
+       "text": "Keine passende Anzeige"
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Situationen",
+       "text": "Verschiedene Personen planen ihre Freizeit und suchen eine passende Anzeige."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Anna möchte mit ihren Eltern, Geschwistern und dem Hund ans Meer.",
+       "block": 0,
+       "answer": "a",
+       "evidence": "Platz für acht Personen, Hunde willkommen"
+      },
+      {
+       "question": "Der 14-jährige Ben möchte in den Sommerferien Wassersport machen.",
+       "block": 0,
+       "answer": "g",
+       "evidence": "Segeln und Surfen lernen, für 12- bis 16-Jährige"
+      },
+      {
+       "question": "Herr Roth möchte eine Woche Rad fahren, kann aber keine schweren Taschen tragen.",
+       "block": 0,
+       "answer": "e",
+       "evidence": "wir bringen Ihr Gepäck ins nächste Hotel."
+      },
+      {
+       "question": "Zwei Studenten haben wenig Geld und wollen ein paar Tage draußen schlafen. Sie haben kein Zelt.",
+       "block": 0,
+       "answer": "c",
+       "evidence": "12 Euro pro Nacht, Zelte kann man mieten."
+      },
+      {
+       "question": "Frau Sassi bekommt Besuch von ihren Eltern. Sie sprechen kein Deutsch und möchten die Stadt kennenlernen.",
+       "block": 0,
+       "answer": "d",
+       "evidence": "Stadtführung auf Arabisch"
+      },
+      {
+       "question": "Familie Klein sucht für die kleinen Kinder ein Hotel mit Spielzimmer.",
+       "block": 0,
+       "answer": "0",
+       "evidence": "Keine passende Anzeige"
+      },
+      {
+       "question": "Marta muss am Freitag nach Berlin und möchte nicht viel bezahlen.",
+       "block": 0,
+       "answer": "h",
+       "evidence": "Jeden Freitag Hamburg nach Berlin, 15 Euro"
+      }
+     ]
+    },
+    {
+     "title": "Teil 4",
+     "instructions": "Lesen Sie die Kommentare. Findet die Person, dass Studierende neben dem Studium arbeiten sollten? Wählen Sie Ja oder Nein.",
+     "options": [
+      {
+       "key": "Ja",
+       "text": ""
+      },
+      {
+       "key": "Nein",
+       "text": ""
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Sollten Studierende nebenbei arbeiten?",
+       "text": "Lena: Ich habe drei Jahre lang gekellnert und trotzdem gute Noten geschrieben. Dabei habe ich gelernt, wie man mit schwierigen Menschen redet. Das steht in keinem Lehrbuch.\n\nProfessor Hahn: In meinen Vorlesungen schlafen jeden Morgen zwei, drei Leute ein, weil sie nachts in einer Bar gearbeitet haben. Wer studiert, hat schon einen Beruf: das Studium.\n\nMurat: Meine Eltern können mich nicht unterstützen, ich habe gar keine Wahl. Aber selbst wenn ich im Lotto gewinnen würde, hätte ich den Job im Labor gern weitergemacht. Dort sehe ich, wofür ich lerne.\n\nFranziska: Alle sagen, Arbeitserfahrung sei so wichtig. Dafür gibt es doch nach dem Abschluss noch vierzig Jahre Zeit! Ich habe wegen meines Jobs ein Jahr länger studiert, das war es nicht wert.\n\nAhmed: Viele warnen vor Stress. Natürlich ist es manchmal viel, aber zehn Stunden in der Woche schafft jeder, der seinen Tag gut plant. Und das erste eigene Geld macht selbstbewusst.\n\nUlrike: Mein Sohn wollte unbedingt Pizza ausfahren. Nach einem Semester hatte er zwei Prüfungen nicht bestanden. Ich finde, der Staat sollte Studierenden so viel Geld geben, dass sie sich auf das Lernen konzentrieren können.\n\nTim: Ich suche als Chef einer kleinen Firma jedes Jahr neue Leute. Ein Lebenslauf mit Einsen, aber ohne einen einzigen Nebenjob macht mich misstrauisch. Man muss doch auch einmal Kisten getragen haben!"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Lena",
+       "block": 0,
+       "answer": "Ja",
+       "evidence": "Ich habe drei Jahre lang gekellnert und trotzdem gute Noten geschrieben."
+      },
+      {
+       "question": "Professor Hahn",
+       "block": 0,
+       "answer": "Nein",
+       "evidence": "Wer studiert, hat schon einen Beruf: das Studium."
+      },
+      {
+       "question": "Murat",
+       "block": 0,
+       "answer": "Ja",
+       "evidence": "Dort sehe ich, wofür ich lerne."
+      },
+      {
+       "question": "Franziska",
+       "block": 0,
+       "answer": "Nein",
+       "evidence": "das war es nicht wert."
+      },
+      {
+       "question": "Ahmed",
+       "block": 0,
+       "answer": "Ja",
+       "evidence": "aber zehn Stunden in der Woche schafft jeder, der seinen Tag gut plant."
+      },
+      {
+       "question": "Ulrike",
+       "block": 0,
+       "answer": "Nein",
+       "evidence": "dass sie sich auf das Lernen konzentrieren können."
+      },
+      {
+       "question": "Tim",
+       "block": 0,
+       "answer": "Ja",
+       "evidence": "ohne einen einzigen Nebenjob macht mich misstrauisch."
+      }
+     ]
+    },
+    {
+     "title": "Teil 5",
+     "instructions": "Sie informieren sich über die Regeln in einem Studentenwohnheim. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "blocks": [
+      {
+       "title": "Hausordnung Wohnheim Nordufer",
+       "text": "Einzug: Den Zimmerschlüssel erhalten Sie montags bis freitags zwischen 9 und 15 Uhr im Büro. Kommen Sie am Wochenende an, vereinbaren Sie bitte mindestens drei Tage vorher einen Termin mit dem Hausmeister.\n\nGäste: Sie dürfen Besuch haben. Bleibt ein Gast länger als drei Nächte, müssen Sie das dem Büro melden. Für längere Besuche können Sie das Gästezimmer im Erdgeschoss für 15 Euro pro Nacht mieten.\n\nKüche: Jede Etage teilt sich eine Küche. Bitte spülen Sie Ihr Geschirr am selben Tag. Der Putzplan hängt an der Küchentür. Wer seinen Dienst nicht macht, zahlt zehn Euro in die Gemeinschaftskasse.\n\nRuhe: Zwischen 22 und 7 Uhr darf keine laute Musik gespielt werden, in der Prüfungszeit schon ab 20 Uhr. Feiern im Gemeinschaftsraum sind möglich, wenn Sie sie eine Woche vorher anmelden.\n\nAuszug: Kündigen Sie schriftlich, drei Monate zum Ende des Semesters. Bohren Sie keine Löcher in die Wände, sonst müssen Sie die Reparatur bezahlen. Fahrräder, die nach dem Auszug im Keller stehen, werden nach vier Wochen verschenkt."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Wer am Samstag einzieht, …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "bekommt den Schlüssel im Büro."
+        },
+        {
+         "key": "b",
+         "text": "muss vorher mit dem Hausmeister sprechen."
+        },
+        {
+         "key": "c",
+         "text": "muss bis Montag warten."
+        }
+       ],
+       "answer": "b",
+       "evidence": "vereinbaren Sie bitte mindestens drei Tage vorher einen Termin mit dem Hausmeister."
+      },
+      {
+       "question": "Ein Freund, der fünf Nächte bleibt, …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "muss im Gästezimmer schlafen."
+        },
+        {
+         "key": "b",
+         "text": "ist verboten."
+        },
+        {
+         "key": "c",
+         "text": "muss gemeldet werden."
+        }
+       ],
+       "answer": "c",
+       "evidence": "Bleibt ein Gast länger als drei Nächte, müssen Sie das dem Büro melden."
+      },
+      {
+       "question": "In der Prüfungszeit …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "muss es am Abend früher leise sein."
+        },
+        {
+         "key": "b",
+         "text": "darf man nicht feiern."
+        },
+        {
+         "key": "c",
+         "text": "ist die Küche geschlossen."
+        }
+       ],
+       "answer": "a",
+       "evidence": "in der Prüfungszeit schon ab 20 Uhr."
+      },
+      {
+       "question": "Beim Auszug …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "muss man die Wände streichen."
+        },
+        {
+         "key": "b",
+         "text": "soll man sein Fahrrad mitnehmen."
+        },
+        {
+         "key": "c",
+         "text": "reicht ein Anruf im Büro."
+        }
+       ],
+       "answer": "b",
+       "evidence": "werden nach vier Wochen verschenkt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "HOEREN",
+   "minutes": 40,
+   "parts": [
+    {
+     "title": "Teil 1",
+     "instructions": "Sie hören fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben.",
+     "blocks": [
+      {
+       "title": "Text 1",
+       "text": "Guten Morgen, Frau Karoui, Möbelhaus Lindner hier. Ihr Kleiderschrank ist endlich angekommen. Wir würden ihn gern am Dienstag zwischen zwölf und sechzehn Uhr liefern. Unser Fahrer ruft Sie eine halbe Stunde vorher an. Eine Bitte: Im Auftrag steht vierter Stock. Gibt es im Haus einen Aufzug? Wenn nicht, schicken wir zwei Kollegen. Sagen Sie uns das bitte heute noch. Und bezahlen können Sie bequem an der Tür, mit Karte oder bar.",
+       "voices": {
+        "": "m"
+       },
+       "audio": "/audio/b1/b1-2-1-eb88dd2c.mp3"
+      },
+      {
+       "title": "Text 2",
+       "text": "Meine Damen und Herren, willkommen an Bord des ICE nach München. Leider fehlt heute der Speisewagen. Kaffee und kleine Snacks bekommen Sie aber am Platz, unser Team kommt gleich zu Ihnen. Wegen einer Baustelle halten wir heute nicht in Fulda. Fahrgäste nach Fulda steigen bitte in Kassel in den Regionalzug auf Gleis vier um. Ihre Fahrkarten gelten dort ebenfalls. München erreichen wir voraussichtlich pünktlich um vierzehn Uhr neunundzwanzig.",
+       "voices": {
+        "": "f"
+       },
+       "audio": "/audio/b1/b1-2-2-63cb58f5.mp3"
+      },
+      {
+       "title": "Text 3",
+       "text": "Hi Nesrine, Paul hier. Du hast gestern deine blaue Jacke bei mir vergessen, und in der Tasche ist ein Schlüssel. Ist das dein Haustürschlüssel? Ich bin bis fünf an der Uni, danach könnte ich dir die Jacke vorbeibringen. Oder du holst sie in der Bibliothek ab, ich sitze im zweiten Stock am Fenster. Ach, und danke für den Kuchen, mein Mitbewohner hat ihn heute Nacht komplett aufgegessen! Ruf mich kurz an.",
+       "voices": {
+        "": "m"
+       },
+       "audio": "/audio/b1/b1-2-3-4b983dcc.mp3"
+      },
+      {
+       "title": "Text 4",
+       "text": "Und hier noch ein Tipp fürs Wochenende: Im Stadtpark findet am Sonntag das internationale Kinderfest statt. Los geht es um elf Uhr. Es gibt Musik aus zwölf Ländern, einen Zauberer und natürlich viel zu essen. Der Eintritt ist frei, nur für das Ponyreiten zahlen Sie drei Euro. Kommen Sie am besten mit dem Bus, denn die Parkplätze am Stadtpark sind an diesem Tag gesperrt. Bei Regen feiern wir in der Sporthalle der Goetheschule.",
+       "voices": {
+        "": "f"
+       },
+       "audio": "/audio/b1/b1-2-4-76fd9503.mp3"
+      },
+      {
+       "title": "Text 5",
+       "text": "Guten Tag, Sie haben die Volkshochschule angerufen. Unser Büro ist zurzeit nicht besetzt. Sie erreichen uns montags, mittwochs und freitags von neun bis dreizehn Uhr, donnerstags auch am Nachmittag bis achtzehn Uhr. Die Anmeldung für die neuen Deutschkurse beginnt am ersten September. Kommen Sie dafür bitte persönlich, denn vor der Anmeldung machen Sie einen kurzen Test. Für alle anderen Kurse können Sie sich im Internet anmelden. Vielen Dank für Ihren Anruf.",
+       "voices": {
+        "": "m"
+       },
+       "audio": "/audio/b1/b1-2-5-e2529974.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Der Schrank kommt am Dienstagvormittag.",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "b",
+       "evidence": "am Dienstag zwischen zwölf und sechzehn Uhr"
+      },
+      {
+       "question": "Was möchte das Möbelhaus wissen?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "wie Frau Karoui bezahlen will"
+        },
+        {
+         "key": "b",
+         "text": "ob es einen Aufzug gibt"
+        },
+        {
+         "key": "c",
+         "text": "in welchem Stock sie wohnt"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Gibt es im Haus einen Aufzug?"
+      },
+      {
+       "question": "Im Zug kann man nichts zu trinken kaufen.",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Kaffee und kleine Snacks bekommen Sie aber am Platz"
+      },
+      {
+       "question": "Wer nach Fulda will, …",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "muss in Kassel den Zug wechseln."
+        },
+        {
+         "key": "b",
+         "text": "braucht eine neue Fahrkarte."
+        },
+        {
+         "key": "c",
+         "text": "kommt später in München an."
+        }
+       ],
+       "answer": "a",
+       "evidence": "steigen bitte in Kassel in den Regionalzug auf Gleis vier um."
+      },
+      {
+       "question": "Nesrine hat bei Paul eine Jacke liegen lassen.",
+       "block": 2,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "a",
+       "evidence": "Du hast gestern deine blaue Jacke bei mir vergessen"
+      },
+      {
+       "question": "Paul …",
+       "block": 2,
+       "options": [
+        {
+         "key": "a",
+         "text": "hat den ganzen Kuchen gegessen."
+        },
+        {
+         "key": "b",
+         "text": "ist nach fünf in der Bibliothek."
+        },
+        {
+         "key": "c",
+         "text": "kann die Jacke am Abend bringen."
+        }
+       ],
+       "answer": "c",
+       "evidence": "danach könnte ich dir die Jacke vorbeibringen."
+      },
+      {
+       "question": "Das Fest fällt bei schlechtem Wetter aus.",
+       "block": 3,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Bei Regen feiern wir in der Sporthalle der Goetheschule."
+      },
+      {
+       "question": "Bezahlen muss man für …",
+       "block": 3,
+       "options": [
+        {
+         "key": "a",
+         "text": "das Reiten."
+        },
+        {
+         "key": "b",
+         "text": "die Musik."
+        },
+        {
+         "key": "c",
+         "text": "den Parkplatz."
+        }
+       ],
+       "answer": "a",
+       "evidence": "nur für das Ponyreiten zahlen Sie drei Euro."
+      },
+      {
+       "question": "Am Donnerstagnachmittag ist jemand im Büro.",
+       "block": 4,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "a",
+       "evidence": "donnerstags auch am Nachmittag bis achtzehn Uhr."
+      },
+      {
+       "question": "Für einen Deutschkurs …",
+       "block": 4,
+       "options": [
+        {
+         "key": "a",
+         "text": "meldet man sich im Internet an."
+        },
+        {
+         "key": "b",
+         "text": "muss man zuerst einen Test machen."
+        },
+        {
+         "key": "c",
+         "text": "muss man vor dem ersten September anrufen."
+        }
+       ],
+       "answer": "b",
+       "evidence": "denn vor der Anmeldung machen Sie einen kurzen Test."
+      }
+     ],
+     "plays": 2
+    },
+    {
+     "title": "Teil 2",
+     "instructions": "Sie sind neu in einem Betrieb und nehmen an einer Einführung teil. Sie hören den Text einmal. Wählen Sie die richtige Lösung a, b oder c.",
+     "blocks": [
+      {
+       "title": "Willkommen im Betrieb",
+       "text": "Guten Morgen zusammen und willkommen bei Feinkost Albrecht! Ich heiße Ralf Timm und leite die Produktion. Bevor Sie Ihre Abteilungen sehen, kommen hier die wichtigsten Informationen.\n\nZuerst die Kleidung: Kittel, Haube und Schuhe bekommen Sie von uns. Gewaschen wird alles hier im Haus, nehmen Sie also bitte nichts mit nach Hause. Schmuck, auch Eheringe, legen Sie vor der Arbeit in Ihren Schrank. Das ist keine Schikane, im letzten Jahr haben wir einen Ohrring in einem Kartoffelsalat gefunden.\n\nDie Frühschicht beginnt um sechs, die Spätschicht um vierzehn Uhr. In den ersten vier Wochen arbeiten Sie alle nur früh, damit Ihre Betreuer Zeit für Sie haben. Die Pause dauert dreißig Minuten. Essen dürfen Sie in der Kantine, die hat sogar eine Terrasse, aber niemals in der Produktion.\n\nWenn Sie krank sind, rufen Sie bitte vor Beginn der Schicht an, und zwar nicht im Personalbüro, sondern direkt bei Ihrem Schichtleiter. Die Nummer steht auf der Rückseite Ihres Ausweises. Eine Krankmeldung vom Arzt brauchen wir ab dem dritten Tag.\n\nUnd jetzt noch etwas Schönes: Jeden Freitag dürfen Sie Produkte mitnehmen, die wir nicht mehr verkaufen können, weil zum Beispiel das Etikett schief ist. Schmecken tun sie trotzdem. Ich selbst habe seit Jahren keinen Salat mehr gekauft. So, wir beginnen den Rundgang im Lager, danach geht es in die Küche. Haben Sie Fragen?",
+       "voices": {
+        "": "m"
+       },
+       "audio": "/audio/b1/b1-2-6-c8471461.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Die Arbeitskleidung …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "muss man selbst kaufen."
+        },
+        {
+         "key": "b",
+         "text": "wäscht man zu Hause."
+        },
+        {
+         "key": "c",
+         "text": "bleibt im Betrieb."
+        }
+       ],
+       "answer": "c",
+       "evidence": "Gewaschen wird alles hier im Haus, nehmen Sie also bitte nichts mit nach Hause."
+      },
+      {
+       "question": "In den ersten vier Wochen …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "arbeiten die Neuen nur morgens."
+        },
+        {
+         "key": "b",
+         "text": "arbeiten die Neuen ohne Pause."
+        },
+        {
+         "key": "c",
+         "text": "wechseln die Neuen die Schichten."
+        }
+       ],
+       "answer": "a",
+       "evidence": "In den ersten vier Wochen arbeiten Sie alle nur früh"
+      },
+      {
+       "question": "Essen darf man …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "in der Produktion."
+        },
+        {
+         "key": "b",
+         "text": "in der Kantine."
+        },
+        {
+         "key": "c",
+         "text": "nur auf der Terrasse."
+        }
+       ],
+       "answer": "b",
+       "evidence": "Essen dürfen Sie in der Kantine"
+      },
+      {
+       "question": "Wer krank ist, ruft …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "im Personalbüro an."
+        },
+        {
+         "key": "b",
+         "text": "beim Arzt an."
+        },
+        {
+         "key": "c",
+         "text": "beim Schichtleiter an."
+        }
+       ],
+       "answer": "c",
+       "evidence": "sondern direkt bei Ihrem Schichtleiter."
+      },
+      {
+       "question": "Freitags bekommen die Mitarbeiter …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Waren mit kleinen Fehlern."
+        },
+        {
+         "key": "b",
+         "text": "einen Salat in der Kantine."
+        },
+        {
+         "key": "c",
+         "text": "zehn Prozent Rabatt."
+        }
+       ],
+       "answer": "a",
+       "evidence": "Produkte mitnehmen, die wir nicht mehr verkaufen können"
+      }
+     ],
+     "plays": 1
+    },
+    {
+     "title": "Teil 3",
+     "instructions": "Sie hören ein Gespräch zwischen zwei Nachbarn im Treppenhaus. Sie hören das Gespräch einmal. Sind die Aussagen richtig oder falsch?",
+     "options": [
+      {
+       "key": "Richtig",
+       "text": ""
+      },
+      {
+       "key": "Falsch",
+       "text": ""
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Im Treppenhaus",
+       "text": "Frau Ebel: Ach, Anis, gut, dass ich Sie treffe! Bei mir liegt seit gestern ein Paket für Sie. Der Bote hat bei Ihnen geklingelt, aber niemand war da.\nAnis: Danke, Frau Ebel! Das sind bestimmt meine Bücher. Ich war gestern bis abends an der Uni, wir hatten eine Prüfung.\nFrau Ebel: Und, wie war es?\nAnis: Ich glaube, ganz gut. Genaues weiß ich erst in drei Wochen. Kann ich Ihnen mit den Taschen helfen? Der Aufzug ist ja schon wieder kaputt.\nFrau Ebel: Gern, mein Rücken macht mir heute Probleme. Der Hausmeister sagt, am Montag kommt jemand. Das hat er letzte Woche allerdings auch gesagt.\nAnis: Haben Sie gehört, dass die Familie im ersten Stock auszieht?\nFrau Ebel: Ja, leider. Die Kinder waren laut, aber ich habe sie gern gehabt. Sie haben ein Haus am Stadtrand gekauft. Wissen Sie schon, wer danach kommt?\nAnis: Vielleicht mein Cousin! Er fängt im April hier eine Ausbildung an und sucht dringend etwas. Ich habe ihm schon die Telefonnummer vom Vermieter gegeben.\nFrau Ebel: Ich spreche auch mit ihm, er hört auf mich. Ist Ihr Cousin denn genauso hilfsbereit wie Sie?\nAnis: Er kann sogar besser kochen. Apropos, am Samstag mache ich Couscous für ein paar Freunde. Möchten Sie nicht auch kommen?\nFrau Ebel: Am Samstag? Da wollte ich eigentlich zu meiner Schwester fahren. Aber die kann ich auch am Sonntag besuchen. Was soll ich mitbringen?\nAnis: Nur sich selbst und gute Laune!",
+       "voices": {
+        "Frau Ebel": "f",
+        "Anis": "m"
+       },
+       "audio": "/audio/b1/b1-2-7-52892deb.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Frau Ebel hat ein Paket für Anis angenommen.",
+       "block": 0,
+       "answer": "Richtig",
+       "evidence": "Bei mir liegt seit gestern ein Paket für Sie."
+      },
+      {
+       "question": "Anis kennt sein Prüfungsergebnis schon.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "Genaues weiß ich erst in drei Wochen."
+      },
+      {
+       "question": "Der Aufzug wird heute repariert.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "Der Hausmeister sagt, am Montag kommt jemand."
+      },
+      {
+       "question": "Die Familie im ersten Stock zieht wegen des Lärms aus.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "Sie haben ein Haus am Stadtrand gekauft."
+      },
+      {
+       "question": "Der Cousin von Anis sucht eine Wohnung.",
+       "block": 0,
+       "answer": "Richtig",
+       "evidence": "Er fängt im April hier eine Ausbildung an und sucht dringend etwas."
+      },
+      {
+       "question": "Frau Ebel möchte mit dem Vermieter reden.",
+       "block": 0,
+       "answer": "Richtig",
+       "evidence": "Ich spreche auch mit ihm, er hört auf mich."
+      },
+      {
+       "question": "Frau Ebel kann am Samstag nicht kommen.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "Aber die kann ich auch am Sonntag besuchen."
+      }
+     ],
+     "plays": 1
+    },
+    {
+     "title": "Teil 4",
+     "instructions": "Sie hören eine Diskussion im Radio. Der Moderator spricht mit Frau Lorenz und Herrn Adam über vegetarisches Essen in der Kantine. Sie hören die Diskussion zweimal. Wer sagt was?",
+     "options": [
+      {
+       "key": "Moderator",
+       "text": ""
+      },
+      {
+       "key": "Frau Lorenz",
+       "text": ""
+      },
+      {
+       "key": "Herr Adam",
+       "text": ""
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Kantine ohne Fleisch?",
+       "text": "Moderator: Willkommen bei „Mittagsthema“! Eine Firma in Münster serviert in ihrer Kantine seit Januar kein Fleisch mehr. Ist das sinnvoll? Bei mir sind die Köchin Birte Lorenz und der Bauarbeiter Jens Adam. Ich gebe zu: Ich habe schon gefrühstückt, mit Wurst. Frau Lorenz, Sie haben die Umstellung selbst organisiert.\nFrau Lorenz: Ja, und in der ersten Woche bekam ich dreißig böse E-Mails. Inzwischen fragen die Leute nach Rezepten. Man muss nur gut würzen, dann vermisst niemand etwas.\nHerr Adam: Ich schon! Wer den ganzen Tag Steine schleppt, wird von Linsen nicht satt. Ich will selbst entscheiden, was auf meinem Teller liegt.\nFrau Lorenz: Linsen haben fast so viel Eiweiß wie Fleisch. Und entscheiden können Sie ja weiterhin, am Abend zu Hause.\nModerator: In Umfragen sagen übrigens viele, dass sie weniger Fleisch essen möchten. Im Supermarkt kaufen sie es dann trotzdem. Warum ist das so?\nHerr Adam: Weil es schmeckt! Aber gut, meine Tochter isst seit einem Jahr vegetarisch, und ich koche für sie mit. Manches davon mag ich inzwischen sogar.\nModerator: Sehen Sie! Spielt denn auch der Preis eine Rolle?\nFrau Lorenz: Und wie. Seit wir kein Fleisch kaufen, kostet das Mittagessen bei uns einen Euro weniger. Dafür kaufen wir Gemüse vom Bauern nebenan.\nHerr Adam: Das finde ich fair. Mein Vorschlag wäre ein anderer: zwei Gerichte, eins mit und eins ohne. Dann gibt es keinen Streit.\nModerator: So machen wir es hier im Sender auch. Das fleischlose Gericht ist allerdings meistens zuerst weg.\nFrau Lorenz: Das überrascht mich nicht. Die Leute probieren gern Neues, man muss ihnen nur Zeit geben.",
+       "voices": {
+        "Moderator": "m",
+        "Frau Lorenz": "f",
+        "Herr Adam": "d"
+       },
+       "audio": "/audio/b1/b1-2-8-cb0af1c6.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Anfangs haben sich viele bei mir beschwert.",
+       "block": 0,
+       "answer": "Frau Lorenz",
+       "evidence": "in der ersten Woche bekam ich dreißig böse E-Mails."
+      },
+      {
+       "question": "Bei schwerer Arbeit reicht Gemüse nicht aus.",
+       "block": 0,
+       "answer": "Herr Adam",
+       "evidence": "Wer den ganzen Tag Steine schleppt, wird von Linsen nicht satt."
+      },
+      {
+       "question": "Viele Menschen kaufen anders ein, als sie es eigentlich wollen.",
+       "block": 0,
+       "answer": "Moderator",
+       "evidence": "Im Supermarkt kaufen sie es dann trotzdem."
+      },
+      {
+       "question": "In meiner Familie gibt es jemanden, der kein Fleisch isst.",
+       "block": 0,
+       "answer": "Herr Adam",
+       "evidence": "meine Tochter isst seit einem Jahr vegetarisch"
+      },
+      {
+       "question": "Das Essen ist durch die Änderung billiger geworden.",
+       "block": 0,
+       "answer": "Frau Lorenz",
+       "evidence": "kostet das Mittagessen bei uns einen Euro weniger."
+      },
+      {
+       "question": "Man sollte immer zwei verschiedene Essen anbieten.",
+       "block": 0,
+       "answer": "Herr Adam",
+       "evidence": "zwei Gerichte, eins mit und eins ohne."
+      },
+      {
+       "question": "An meinem Arbeitsplatz kann man zwischen zwei Gerichten wählen.",
+       "block": 0,
+       "answer": "Moderator",
+       "evidence": "So machen wir es hier im Sender auch."
+      },
+      {
+       "question": "Menschen brauchen Zeit, um sich an neues Essen zu gewöhnen.",
+       "block": 0,
+       "answer": "Frau Lorenz",
+       "evidence": "man muss ihnen nur Zeit geben."
+      }
+     ],
+     "plays": 2
+    }
+   ]
+  },
+  {
+   "skill": "SCHREIBEN",
+   "minutes": 60,
+   "parts": [
+    {
+     "title": "Aufgabe 1: E-Mail an eine Freundin",
+     "instructions": "Sie haben am letzten Wochenende an einem Kochkurs teilgenommen. Ihre Freundin Clara wollte mitkommen, musste aber arbeiten.\n– Beschreiben Sie: Was haben Sie im Kurs gemacht?\n– Begründen Sie: Was hat Ihnen besonders gut oder gar nicht gefallen und warum?\n– Machen Sie einen Vorschlag für ein Treffen.\nSchreiben Sie eine E-Mail (circa 80 Wörter). Schreiben Sie etwas zu allen drei Punkten. Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).",
+     "points": 40,
+     "model": [
+      "Liebe Clara,",
+      "schade, dass du am Samstag arbeiten musstest! Der Kochkurs war toll. Wir waren zehn Leute und haben drei Gerichte aus Indien gekocht: eine Suppe, ein Curry mit Gemüse und einen süßen Nachtisch. Besonders gut hat mir gefallen, dass wir alles selbst machen durften und der Koch viele Tipps gegeben hat. Nur die Küche war zu klein, deshalb war es ziemlich heiß.",
+      "Hast du Lust, das Curry zu probieren? Ich könnte am Freitagabend für dich kochen. Schreib mir, ob dir das passt.",
+      "Liebe Grüße",
+      "Yasmin"
+     ],
+     "words": 80
+    },
+    {
+     "title": "Aufgabe 2: Meinung im Online-Gästebuch",
+     "instructions": "Sie haben im Radio eine Sendung zum Thema „Sollte man Kindern Geld für gute Noten geben?“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:\n„Meine Kinder bekommen für jede Eins fünf Euro. Erwachsene arbeiten ja auch nicht umsonst!“ (Regina)\nSchreiben Sie nun Ihre Meinung zum Thema (circa 80 Wörter).",
+     "points": 40,
+     "model": [
+      "Ich sehe das anders als Regina. Meiner Meinung nach ist die Schule keine Arbeit, für die man bezahlt wird. Kinder sollten lernen, weil sie neugierig sind, und nicht wegen des Geldes.",
+      "Außerdem ist es ungerecht: Ein Kind, das sich viel Mühe gibt und trotzdem nur eine Drei bekommt, geht leer aus. Als ich klein war, haben meine Eltern mich gelobt und mit mir ein Eis gegessen. Darüber habe ich mich mehr gefreut als über Geld.",
+      "Ab und zu ein kleines Geschenk finde ich aber in Ordnung."
+     ],
+     "words": 80
+    },
+    {
+     "title": "Aufgabe 3: E-Mail an den Chef",
+     "instructions": "Sie haben nächste Woche einen wichtigen Arzttermin am Vormittag und können deshalb erst später zur Arbeit kommen.\nSchreiben Sie an Ihren Chef, Herrn Kramer. Bitten Sie höflich um Erlaubnis, nennen Sie den Grund und sagen Sie, wie Sie die Zeit nachholen (circa 40 Wörter). Vergessen Sie nicht die Anrede und den Gruß am Schluss.",
+     "points": 20,
+     "model": [
+      "Sehr geehrter Herr Kramer,",
+      "am nächsten Dienstag habe ich um neun Uhr einen wichtigen Termin beim Arzt. Dürfte ich an diesem Tag deshalb erst um elf Uhr kommen? Die zwei Stunden könnte ich am Mittwochnachmittag nachholen. Vielen Dank für Ihr Verständnis.",
+      "Mit freundlichen Grüßen",
+      "Leila Amri"
+     ],
+     "words": 40
+    }
+   ]
+  },
+  {
+   "skill": "SPRECHEN",
+   "minutes": 15,
+   "parts": [
+    {
+     "title": "Teil 1: Gemeinsam etwas planen",
+     "instructions": "Ihre Lehrerin hört nach diesem Kurs auf. Die Gruppe möchte sich mit einem Ausflug bei ihr bedanken. Sie planen den Ausflug zusammen mit einer anderen Person.\nSprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie so, als ob die andere Person vor Ihnen sitzt.\n– Wohin fahren?\n– Wann und mit welchem Verkehrsmittel?\n– Was mitnehmen?\n– Was als Dankeschön schenken?",
+     "points": 28,
+     "model": [
+      "Was hältst du davon, wenn wir ans Meer fahren?",
+      "Das wäre schön, aber ist das nicht zu weit? Ich würde lieber in die Berge fahren.",
+      "Wir könnten den Zug um neun Uhr nehmen. Für Gruppen gibt es ein günstiges Ticket.",
+      "Jeder bringt etwas zu essen mit, und wir schenken ihr ein Fotoalbum. Was meinst du?"
+     ],
+     "seconds": 90
+    },
+    {
+     "title": "Teil 2: Ein Thema präsentieren",
+     "instructions": "Thema: „Sollte jeder Mensch ein Instrument lernen?“\nPräsentieren Sie das Thema. Sprechen Sie zu allen fünf Punkten:\n– Stellen Sie Ihr Thema vor und erklären Sie den Aufbau.\n– Berichten Sie von Ihren persönlichen Erfahrungen.\n– Berichten Sie von der Situation in Ihrem Heimatland.\n– Nennen Sie Vor- und Nachteile und sagen Sie Ihre Meinung.\n– Beenden Sie die Präsentation und bedanken Sie sich.",
+     "points": 40,
+     "model": [
+      "Mein Thema heute ist: „Sollte jeder Mensch ein Instrument lernen?“ Meine Präsentation hat fünf Teile. Zuerst …",
+      "Ich selbst habe als Kind … gelernt, aber nach einem Jahr aufgehört, weil …",
+      "In Tunesien lernen viele Kinder …, aber Musikunterricht ist oft teuer.",
+      "Musik macht Freude und trainiert das Gedächtnis. Andererseits kostet es viel Zeit und Geld.",
+      "Zusammenfassend finde ich, dass … Ich danke Ihnen für Ihre Aufmerksamkeit."
+     ],
+     "seconds": 120
+    },
+    {
+     "title": "Teil 3: Über ein Thema sprechen",
+     "instructions": "Ihr Partner hat gerade eine Präsentation zum Thema „Sollte man Kleidung nur gebraucht kaufen?“ gehalten. Er hat viele Beispiele genannt, aber die Nachteile fast vergessen.\n– Geben Sie eine Rückmeldung: Wie hat Ihnen die Präsentation gefallen?\n– Stellen Sie eine Frage zum Thema.\n– Sagen Sie kurz, wie Sie selbst darüber denken.",
+     "points": 32,
+     "model": [
+      "Deine Präsentation war sehr lebendig, vor allem die vielen Beispiele haben mir gefallen.",
+      "Mich würde noch interessieren, ob es auch Nachteile gibt. Was ist zum Beispiel mit der Qualität?",
+      "Ich kaufe selbst manchmal gebrauchte Sachen, weil … Aber Schuhe kaufe ich lieber neu."
+     ],
+     "seconds": 60
+    }
+   ]
+  }
+ ]
+}

@@ -74,6 +74,7 @@
 /* Learn layout */
 .lp-learn {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 24px;
 }
 @media (min-width: 64rem) {
@@ -89,23 +90,12 @@
 .lp-learn__main,
 .lp-learn__side {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 20px;
   min-width: 0;
 }
 
 /* No video placeholder */
-.lp-novideo {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 16px 20px;
-  border-radius: var(--radius-md);
-  border: 1.5px dashed var(--line-strong);
-  color: var(--muted);
-  font-size: var(--text-small);
-  background: var(--surface-2);
-}
-
 /* Explanation + examples panels */
 .lp-explain {
   padding: clamp(22px, 3.5vw, 36px);
@@ -181,6 +171,25 @@
 }
 .lp-more .text-sm {
   padding-inline-start: 24px;
+}
+
+/* Exam result by skill */
+.lp-skills {
+  width: min(100%, 360px);
+}
+.lp-skills h3,
+.lp-skills ul {
+  margin: 0 0 8px;
+}
+.lp-skills ul {
+  padding: 0;
+  list-style: none;
+}
+.lp-skills li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
 }
 
 /* Objectives */

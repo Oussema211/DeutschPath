@@ -24,6 +24,7 @@ export const LEGAL: Record<LegalDoc, Record<Locale, LegalText>> = {
           'Ton compte : e-mail, prénom, langue, objectifs, et un mot de passe chiffré de façon irréversible. Avec Google, nous gardons aussi un identifiant Google.',
           'Ton apprentissage : leçons, réponses, scores, mots révisés, erreurs fréquentes, temps d’étude et certificats.',
           'Tes échanges avec l’IA : messages au professeur, textes écrits et leurs corrections, et de courtes notes qui aident le professeur à te suivre.',
+          'Tes examens blancs : réponses, textes écrits, transcription de tes réponses orales, corrections et résultats.',
           'Tes paiements : méthode, montant, référence et capture d’écran envoyée comme preuve.',
         ] },
         { title: 'L’intelligence artificielle', items: [
@@ -60,6 +61,7 @@ export const LEGAL: Record<LegalDoc, Record<Locale, LegalText>> = {
           'Your account: email, first name, language, goals, and a password stored in a form that cannot be reversed. With Google sign-in we also keep a Google identifier.',
           'Your learning: lessons, answers, scores, revised words, frequent mistakes, study time and certificates.',
           'Your exchanges with the AI: messages to the teacher, texts you wrote with their corrections, and short notes that help the teacher follow you.',
+          'Your mock exams: answers, texts you wrote, the transcript of your spoken answers, corrections and results.',
           'Your payments: method, amount, reference and the screenshot you send as proof.',
         ] },
         { title: 'Artificial intelligence', items: [
@@ -96,6 +98,7 @@ export const LEGAL: Record<LegalDoc, Record<Locale, LegalText>> = {
           'الحساب متاعك: الإيميل، الاسم، اللغة، الأهداف، وكلمة السر مشفّرة بطريقة ما تترجّعش. كان دخلت بـ Google نحتفظو زادة بمعرّف Google.',
           'القراية متاعك: الدروس، الأجوبة، النتائج، الكلمات، الغلطات المتكررة، وقت القراية والشهايد.',
           'كلامك مع الذكاء الاصطناعي: الرسائل للأستاذ، النصوص اللي كتبتها مع التصحيح، وملاحظات قصيرة تعاون الأستاذ باش يتبّعك.',
+          'الامتحانات البيضاء: الأجوبة، النصوص اللي كتبتها، نص الأجوبة الشفوية، التصحيح والنتائج.',
           'الخلاص: الطريقة، المبلغ، المرجع والـ capture اللي بعثتها.',
         ] },
         { title: 'الذكاء الاصطناعي', items: [

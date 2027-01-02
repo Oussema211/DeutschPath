@@ -15,6 +15,9 @@ public final class ExerciseDtos {
 
   public record OptionView(UUID id, String label, String side) {}
 
+  /** text is null for a listening clip inside a check: the transcript would give the answers away. */
+  public record PassageView(UUID id, String kind, String title, String text, String audioUrl) {}
+
   public record ExerciseView(
       UUID id,
       String type,
@@ -26,7 +29,8 @@ public final class ExerciseDtos {
       UUID objectiveId,
       List<OptionView> options,
       Integer blankCount,
-      LastAnswer lastAnswer) {}
+      LastAnswer lastAnswer,
+      PassageView passage) {}
 
   /** The student's own latest result on a practice exercise (no answer key). */
   public record LastAnswer(String result, Instant answeredAt) {}
@@ -74,4 +78,7 @@ public final class ExerciseDtos {
       int attemptsUsed,
       Integer maxAttempts,
       List<Feedback> feedback) {}
+
+  /** {@code due}: how many questions are waiting in total, {@code exercises}: this round. */
+  public record Review(int due, List<ExerciseView> exercises) {}
 }

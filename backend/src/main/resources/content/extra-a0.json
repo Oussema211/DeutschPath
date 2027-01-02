@@ -1,0 +1,4225 @@
+{
+ "cefr": "A0",
+ "lessons": {
+  "sons-et-salutations/alphabet-et-sons": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Anna épelle son nom",
+      "en": "Anna spells her name",
+      "ar": "آنّا تهجّي اسمها"
+     },
+     "text": "Lehrer: Guten Tag! Wie heißen Sie?\nAnna: Ich heiße Anna Schön.\nLehrer: Schön? Wie schreibt man das?\nAnna: S, C, H, Ö, N.\nLehrer: Danke, Anna. Das ist ein schöner Name.",
+     "q": [
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Die Frau heißt Anna.",
+        "en": "True or false? Die Frau heißt Anna.",
+        "ar": "صحيح ولا غالط؟ Die Frau heißt Anna."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich heiße Anna Schön. »",
+        "en": "In the text: “Ich heiße Anna Schön.”",
+        "ar": "في النص: «Ich heiße Anna Schön.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quelle lettre y a-t-il dans son nom ?",
+        "en": "Which letter is in her name?",
+        "ar": "شنوّة الحرف اللي في اسمها؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « S, C, H, Ö, N. »",
+        "en": "In the text: “S, C, H, Ö, N.”",
+        "ar": "في النص: «S, C, H, Ö, N.»"
+       },
+       "opts": [
+        "Ö",
+        "Ü",
+        "Ä"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que dit le professeur de ce nom ?",
+        "en": "What does the teacher say about the name?",
+        "ar": "شنوّة يقول الأستاذ على الاسم؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Das ist ein schöner Name. »",
+        "en": "In the text: “Das ist ein schöner Name.”",
+        "ar": "في النص: «Das ist ein schöner Name.»"
+       },
+       "opts": [
+        {
+         "fr": "Il est beau.",
+         "en": "It is beautiful.",
+         "ar": "مزيان."
+        },
+        {
+         "fr": "Il est difficile.",
+         "en": "It is difficult.",
+         "ar": "صعيب."
+        },
+        {
+         "fr": "Il est long.",
+         "en": "It is long.",
+         "ar": "طويل."
+        }
+       ],
+       "ok": 0
+      }
+     ],
+     "voices": {
+      "Lehrer": "m",
+      "Anna": "f"
+     },
+     "audio": "/audio/a0/alphabet-et-sons-1-e70ec547.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Ma classe",
+      "en": "My class",
+      "ar": "القسم متاعي"
+     },
+     "text": "Das ist meine Schule. Die Schule ist groß.\nHier ist ein Buch. Das Buch ist neu.\nDas Mädchen heißt Mia. Mia trinkt Wasser.",
+     "q": [
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Die Schule ist groß.",
+        "en": "True or false? Die Schule ist groß.",
+        "ar": "صحيح ولا غالط؟ Die Schule ist groß."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Die Schule ist groß. »",
+        "en": "In the text: “Die Schule ist groß.”",
+        "ar": "في النص: «Die Schule ist groß.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Das Buch ist alt.",
+        "en": "True or false? Das Buch ist alt.",
+        "ar": "صحيح ولا غالط؟ Das Buch ist alt."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Das Buch ist neu. »",
+        "en": "In the text: “Das Buch ist neu.”",
+        "ar": "في النص: «Das Buch ist neu.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que boit Mia ?",
+        "en": "What does Mia drink?",
+        "ar": "شنوّة تشرب ميا؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Mia trinkt Wasser. »",
+        "en": "In the text: “Mia trinkt Wasser.”",
+        "ar": "في النص: «Mia trinkt Wasser.»"
+       },
+       "opts": [
+        "Wasser",
+        "Tee",
+        "Kaffee"
+       ],
+       "ok": 0
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Buchstabe",
+     "art": "der",
+     "pl": "Buchstaben",
+     "pos": "NOUN",
+     "fr": "lettre (de l’alphabet)",
+     "en": "letter (of the alphabet)",
+     "ar": "حرف",
+     "exDe": "Das ist der Buchstabe Ö."
+    },
+    {
+     "de": "Wort",
+     "art": "das",
+     "pl": "Wörter",
+     "pos": "NOUN",
+     "fr": "mot",
+     "en": "word",
+     "ar": "كلمة",
+     "exDe": "Das Wort ist neu."
+    },
+    {
+     "de": "Junge",
+     "art": "der",
+     "pl": "Jungen",
+     "pos": "NOUN",
+     "fr": "garçon",
+     "en": "boy",
+     "ar": "ولد",
+     "exDe": "Der Junge heißt Max."
+    },
+    {
+     "de": "Apfel",
+     "art": "der",
+     "pl": "Äpfel",
+     "pos": "NOUN",
+     "fr": "pomme",
+     "en": "apple",
+     "ar": "تفّاحة",
+     "exDe": "Der Apfel ist rot."
+    },
+    {
+     "de": "Papier",
+     "art": "das",
+     "pl": "Papiere",
+     "pos": "NOUN",
+     "fr": "papier",
+     "en": "paper",
+     "ar": "كاغذ",
+     "exDe": "Das Papier ist weiß."
+    },
+    {
+     "de": "Fuß",
+     "art": "der",
+     "pl": "Füße",
+     "pos": "NOUN",
+     "fr": "pied",
+     "en": "foot",
+     "ar": "ساق",
+     "exDe": "Mein Fuß ist groß."
+    },
+    {
+     "de": "Tür",
+     "art": "die",
+     "pl": "Türen",
+     "pos": "NOUN",
+     "fr": "porte",
+     "en": "door",
+     "ar": "باب",
+     "exDe": "Die Tür ist zu."
+    },
+    {
+     "de": "hören",
+     "pos": "VERB",
+     "fr": "entendre, écouter",
+     "en": "to hear, to listen",
+     "ar": "تسمع",
+     "exDe": "Ich höre das Wort."
+    }
+   ]
+  },
+  "sons-et-salutations/saluer": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Le matin et le soir",
+      "en": "Morning and evening",
+      "ar": "الصباح والعشيّة"
+     },
+     "text": "Herr Weber: Guten Morgen, Frau Klein!\nFrau Klein: Guten Morgen, Herr Weber! Wie geht es Ihnen?\nHerr Weber: Sehr gut, danke. Und Ihnen?\nFrau Klein: Auch gut, danke.\nHerr Weber: Auf Wiedersehen, Frau Klein!\nFrau Klein: Auf Wiedersehen! Bis morgen!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel moment de la journée est-ce ?",
+        "en": "What time of day is it?",
+        "ar": "في أنا وقت من النهار؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Guten Morgen, Frau Klein! »",
+        "en": "In the text: “Guten Morgen, Frau Klein!”",
+        "ar": "في النص: «Guten Morgen, Frau Klein!»"
+       },
+       "opts": [
+        {
+         "fr": "le soir",
+         "en": "evening",
+         "ar": "العشيّة"
+        },
+        {
+         "fr": "la nuit",
+         "en": "night",
+         "ar": "الليل"
+        },
+        {
+         "fr": "le matin",
+         "en": "morning",
+         "ar": "الصباح"
+        }
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Herr Weber geht es gut.",
+        "en": "True or false? Herr Weber geht es gut.",
+        "ar": "صحيح ولا غالط؟ Herr Weber geht es gut."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sehr gut, danke. »",
+        "en": "In the text: “Sehr gut, danke.”",
+        "ar": "في النص: «Sehr gut, danke.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quand se revoient-ils ?",
+        "en": "When will they see each other again?",
+        "ar": "وقتاش يتقابلو مرّة أخرى؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Bis morgen! »",
+        "en": "In the text: “Bis morgen!”",
+        "ar": "في النص: «Bis morgen!»"
+       },
+       "opts": [
+        {
+         "fr": "demain",
+         "en": "tomorrow",
+         "ar": "غدوة"
+        },
+        {
+         "fr": "lundi",
+         "en": "on Monday",
+         "ar": "نهار الاثنين"
+        },
+        {
+         "fr": "ce soir",
+         "en": "tonight",
+         "ar": "الليلة"
+        }
+       ],
+       "ok": 0
+      }
+     ],
+     "voices": {
+      "Herr Weber": "m",
+      "Frau Klein": "f"
+     },
+     "audio": "/audio/a0/saluer-1-4dca60e9.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Trois messages",
+      "en": "Three messages",
+      "ar": "ثلاثة ميساجات"
+     },
+     "text": "Hallo Tom! Wie geht’s? Bis später! Lisa\nGuten Abend, Frau Koch. Vielen Dank! Ihr Peter Braun\nGute Nacht, Mama! Ich bin müde.",
+     "q": [
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Lisa schreibt an Tom.",
+        "en": "True or false? Lisa schreibt an Tom.",
+        "ar": "صحيح ولا غالط؟ Lisa schreibt an Tom."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Hallo Tom! Wie geht’s? »",
+        "en": "In the text: “Hallo Tom! Wie geht’s?”",
+        "ar": "في النص: «Hallo Tom! Wie geht’s?»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel message est poli et formel ?",
+        "en": "Which message is polite and formal?",
+        "ar": "أنا ميساج رسمي ومؤدّب؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Guten Abend, Frau Koch. Vielen Dank! »",
+        "en": "In the text: “Guten Abend, Frau Koch. Vielen Dank!”",
+        "ar": "في النص: «Guten Abend, Frau Koch. Vielen Dank!»"
+       },
+       "opts": [
+        "Hallo Tom!",
+        "Guten Abend, Frau Koch.",
+        "Gute Nacht, Mama!"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qui est fatigué ?",
+        "en": "Who is tired?",
+        "ar": "شكون تاعب؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Ich bin müde. »",
+        "en": "In the text: “Ich bin müde.”",
+        "ar": "في النص: «Ich bin müde.»"
+       },
+       "opts": [
+        "Peter Braun",
+        "Lisa",
+        {
+         "fr": "l’enfant qui écrit à sa mère",
+         "en": "the child writing to their mother",
+         "ar": "الطفل اللي يكتب لأمّو"
+        }
+       ],
+       "ok": 2
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Hallo!",
+     "pos": "PHRASE",
+     "fr": "Salut !",
+     "en": "Hello!",
+     "ar": "أهلا!",
+     "exDe": "Hallo! Ich bin Sara."
+    },
+    {
+     "de": "Wie geht’s?",
+     "pos": "PHRASE",
+     "fr": "Ça va ?",
+     "en": "How are you?",
+     "ar": "شنيّة أحوالك؟",
+     "exDe": "Hallo Tom, wie geht’s?"
+    },
+    {
+     "de": "Bis später!",
+     "pos": "PHRASE",
+     "fr": "À plus tard !",
+     "en": "See you later!",
+     "ar": "نتقابلو من بعد!",
+     "exDe": "Tschüss, bis später!"
+    },
+    {
+     "de": "Bis morgen!",
+     "pos": "PHRASE",
+     "fr": "À demain !",
+     "en": "See you tomorrow!",
+     "ar": "إلى غدوة!",
+     "exDe": "Auf Wiedersehen, bis morgen!"
+    },
+    {
+     "de": "Willkommen!",
+     "pos": "PHRASE",
+     "fr": "Bienvenue !",
+     "en": "Welcome!",
+     "ar": "مرحبا بيك!",
+     "exDe": "Willkommen in Berlin!"
+    },
+    {
+     "de": "Herr",
+     "art": "der",
+     "pl": "Herren",
+     "pos": "NOUN",
+     "fr": "monsieur",
+     "en": "Mr, gentleman",
+     "ar": "سي، راجل",
+     "exDe": "Guten Tag, Herr Weber!"
+    },
+    {
+     "de": "Frau",
+     "art": "die",
+     "pl": "Frauen",
+     "pos": "NOUN",
+     "fr": "madame, femme",
+     "en": "Mrs, woman",
+     "ar": "مدام، مرا",
+     "exDe": "Frau Klein ist nett."
+    },
+    {
+     "de": "gut",
+     "pos": "ADJECTIVE",
+     "fr": "bon, bien",
+     "en": "good, well",
+     "ar": "باهي",
+     "exDe": "Es geht mir gut."
+    },
+    {
+     "de": "sehr",
+     "pos": "ADVERB",
+     "fr": "très",
+     "en": "very",
+     "ar": "برشا",
+     "exDe": "Sehr gut, danke!"
+    }
+   ]
+  },
+  "sons-et-salutations/se-presenter": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Au cours d’allemand",
+      "en": "In the German course",
+      "ar": "في درس الألمانية"
+     },
+     "text": "Julia: Hallo! Ich heiße Julia. Und du?\nKarim: Ich heiße Karim. Ich komme aus Tunesien.\nJulia: Wohnst du in Berlin?\nKarim: Nein, ich wohne in Köln. Und du?\nJulia: Ich wohne in Berlin. Sprichst du Deutsch?\nKarim: Ja, ein bisschen. Ich spreche Arabisch und Französisch.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "D’où vient Karim ?",
+        "en": "Where is Karim from?",
+        "ar": "منين كريم؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich komme aus Tunesien. »",
+        "en": "In the text: “Ich komme aus Tunesien.”",
+        "ar": "في النص: «Ich komme aus Tunesien.»"
+       },
+       "opts": [
+        "Deutschland",
+        "Tunesien",
+        "Frankreich"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Karim wohnt in Berlin.",
+        "en": "True or false? Karim wohnt in Berlin.",
+        "ar": "صحيح ولا غالط؟ Karim wohnt in Berlin."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein, ich wohne in Köln. »",
+        "en": "In the text: “Nein, ich wohne in Köln.”",
+        "ar": "في النص: «Nein, ich wohne in Köln.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Karim spricht ein bisschen Deutsch.",
+        "en": "True or false? Karim spricht ein bisschen Deutsch.",
+        "ar": "صحيح ولا غالط؟ Karim spricht ein bisschen Deutsch."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, ein bisschen. »",
+        "en": "In the text: “Ja, ein bisschen.”",
+        "ar": "في النص: «Ja, ein bisschen.»"
+       }
+      }
+     ],
+     "voices": {
+      "Karim": "m",
+      "Julia": "f"
+     },
+     "audio": "/audio/a0/se-presenter-1-416a427a.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Le profil de Leila",
+      "en": "Leila’s profile",
+      "ar": "بروفيل ليلى"
+     },
+     "text": "Name: Leila Ben Salah\nIch komme aus Sfax, das ist in Tunesien. Jetzt wohne ich in Hamburg.\nIch spreche Arabisch, Französisch und ein bisschen Deutsch.\nIch lerne Deutsch in einer Schule.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où habite Leila maintenant ?",
+        "en": "Where does Leila live now?",
+        "ar": "وين تسكن ليلى توّة؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Jetzt wohne ich in Hamburg. »",
+        "en": "In the text: “Jetzt wohne ich in Hamburg.”",
+        "ar": "في النص: «Jetzt wohne ich in Hamburg.»"
+       },
+       "opts": [
+        "Hamburg",
+        "Berlin",
+        "Sfax"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Leila spricht kein Französisch.",
+        "en": "True or false? Leila spricht kein Französisch.",
+        "ar": "صحيح ولا غالط؟ Leila spricht kein Französisch."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Ich spreche Arabisch, Französisch und ein bisschen Deutsch. »",
+        "en": "In the text: “Ich spreche Arabisch, Französisch und ein bisschen Deutsch.”",
+        "ar": "في النص: «Ich spreche Arabisch, Französisch und ein bisschen Deutsch.»"
+       }
+      },
+      {
+       "t": "fill",
+       "q": "Leila lernt ___.",
+       "ans": [
+        [
+         "Deutsch"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Ich lerne Deutsch in einer Schule. »",
+        "en": "In the text: “Ich lerne Deutsch in einer Schule.”",
+        "ar": "في النص: «Ich lerne Deutsch in einer Schule.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Person",
+     "art": "die",
+     "pl": "Personen",
+     "pos": "NOUN",
+     "fr": "personne",
+     "en": "person",
+     "ar": "شخص",
+     "exDe": "Eine Person heißt Karim."
+    },
+    {
+     "de": "Mann",
+     "art": "der",
+     "pl": "Männer",
+     "pos": "NOUN",
+     "fr": "homme, mari",
+     "en": "man, husband",
+     "ar": "راجل",
+     "exDe": "Der Mann kommt aus Köln."
+    },
+    {
+     "de": "Freund",
+     "art": "der",
+     "pl": "Freunde",
+     "pos": "NOUN",
+     "fr": "ami",
+     "en": "friend (male)",
+     "ar": "صاحب",
+     "exDe": "Mein Freund heißt Tom."
+    },
+    {
+     "de": "Freundin",
+     "art": "die",
+     "pl": "Freundinnen",
+     "pos": "NOUN",
+     "fr": "amie",
+     "en": "friend (female)",
+     "ar": "صاحبة",
+     "exDe": "Meine Freundin wohnt hier."
+    },
+    {
+     "de": "Stadt",
+     "art": "die",
+     "pl": "Städte",
+     "pos": "NOUN",
+     "fr": "ville",
+     "en": "city, town",
+     "ar": "مدينة",
+     "exDe": "Köln ist eine Stadt."
+    },
+    {
+     "de": "Dorf",
+     "art": "das",
+     "pl": "Dörfer",
+     "pos": "NOUN",
+     "fr": "village",
+     "en": "village",
+     "ar": "قرية",
+     "exDe": "Ich wohne in einem Dorf."
+    },
+    {
+     "de": "Kurs",
+     "art": "der",
+     "pl": "Kurse",
+     "pos": "NOUN",
+     "fr": "cours",
+     "en": "course",
+     "ar": "درس، كور",
+     "exDe": "Der Kurs ist gut."
+    },
+    {
+     "de": "und",
+     "pos": "OTHER",
+     "fr": "et",
+     "en": "and",
+     "ar": "و",
+     "exDe": "Karim und Julia lernen Deutsch."
+    },
+    {
+     "de": "nein",
+     "pos": "OTHER",
+     "fr": "non",
+     "en": "no",
+     "ar": "لا",
+     "exDe": "Nein, ich wohne in Köln."
+    }
+   ]
+  },
+  "nombres-et-temps/nombres-0-20": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Combien ça coûte ?",
+      "en": "How much is it?",
+      "ar": "قدّاش الثمن؟"
+     },
+     "text": "Kunde: Guten Tag! Zwei Brötchen und drei Äpfel, bitte.\nVerkäuferin: Gern. Das macht vier Euro.\nKunde: Und das Wasser?\nVerkäuferin: Das Wasser kostet einen Euro. Zusammen fünf Euro.\nKunde: Hier, bitte. Danke!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien de pommes veut le client ?",
+        "en": "How many apples does the customer want?",
+        "ar": "قدّاش من تفّاحة يحبّ الحريف؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Zwei Brötchen und drei Äpfel, bitte. »",
+        "en": "In the text: “Zwei Brötchen und drei Äpfel, bitte.”",
+        "ar": "في النص: «Zwei Brötchen und drei Äpfel, bitte.»"
+       },
+       "opts": [
+        "zwei",
+        "drei",
+        "vier"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien paie-t-il en tout ?",
+        "en": "How much does he pay in total?",
+        "ar": "قدّاش يخلّص الكل؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Zusammen fünf Euro. »",
+        "en": "In the text: “Zusammen fünf Euro.”",
+        "ar": "في النص: «Zusammen fünf Euro.»"
+       },
+       "opts": [
+        "fünf Euro",
+        "vier Euro",
+        "einen Euro"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Das Wasser kostet zwei Euro.",
+        "en": "True or false? Das Wasser kostet zwei Euro.",
+        "ar": "صحيح ولا غالط؟ Das Wasser kostet zwei Euro."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Das Wasser kostet einen Euro. »",
+        "en": "In the text: “Das Wasser kostet einen Euro.”",
+        "ar": "في النص: «Das Wasser kostet einen Euro.»"
+       }
+      }
+     ],
+     "voices": {
+      "Kunde": "m",
+      "Verkäuferin": "f"
+     },
+     "audio": "/audio/a0/nombres-0-20-1-f935baa4.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Dans la classe",
+      "en": "In the classroom",
+      "ar": "في القسم"
+     },
+     "text": "Im Kurs sind zwölf Personen: sieben Frauen und fünf Männer.\nWir haben zwölf Stühle, sechs Tische und eine Tafel.\nDer Kurs ist von neun bis elf Uhr.",
+     "q": [
+      {
+       "t": "fill",
+       "q": "Im Kurs sind ___ Frauen.",
+       "ans": [
+        [
+         "sieben",
+         "7"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « sieben Frauen und fünf Männer. »",
+        "en": "In the text: “sieben Frauen und fünf Männer.”",
+        "ar": "في النص: «sieben Frauen und fünf Männer.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Es gibt zwölf Tische.",
+        "en": "True or false? Es gibt zwölf Tische.",
+        "ar": "صحيح ولا غالط؟ Es gibt zwölf Tische."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « sechs Tische und eine Tafel. »",
+        "en": "In the text: “sechs Tische und eine Tafel.”",
+        "ar": "في النص: «sechs Tische und eine Tafel.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "À quelle heure finit le cours ?",
+        "en": "When does the course end?",
+        "ar": "وقتاش يكمّل الدرس؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Der Kurs ist von neun bis elf Uhr. »",
+        "en": "In the text: “Der Kurs ist von neun bis elf Uhr.”",
+        "ar": "في النص: «Der Kurs ist von neun bis elf Uhr.»"
+       },
+       "opts": [
+        "um elf Uhr",
+        "um zwölf Uhr",
+        "um neun Uhr"
+       ],
+       "ok": 0
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "null",
+     "pos": "OTHER",
+     "fr": "zéro",
+     "en": "zero",
+     "ar": "صفر",
+     "exDe": "Null, eins, zwei, drei."
+    },
+    {
+     "de": "vier",
+     "pos": "OTHER",
+     "fr": "quatre",
+     "en": "four",
+     "ar": "أربعة",
+     "exDe": "Ich habe vier Bücher."
+    },
+    {
+     "de": "fünf",
+     "pos": "OTHER",
+     "fr": "cinq",
+     "en": "five",
+     "ar": "خمسة",
+     "exDe": "Das kostet fünf Euro."
+    },
+    {
+     "de": "sechs",
+     "pos": "OTHER",
+     "fr": "six",
+     "en": "six",
+     "ar": "ستّة",
+     "exDe": "Es ist sechs Uhr."
+    },
+    {
+     "de": "sieben",
+     "pos": "OTHER",
+     "fr": "sept",
+     "en": "seven",
+     "ar": "سبعة",
+     "exDe": "Sieben Tage sind eine Woche."
+    },
+    {
+     "de": "acht",
+     "pos": "OTHER",
+     "fr": "huit",
+     "en": "eight",
+     "ar": "ثمانية",
+     "exDe": "Der Kurs ist um acht."
+    },
+    {
+     "de": "neun",
+     "pos": "OTHER",
+     "fr": "neuf",
+     "en": "nine",
+     "ar": "تسعة",
+     "exDe": "Neun Kinder sind hier."
+    },
+    {
+     "de": "zehn",
+     "pos": "OTHER",
+     "fr": "dix",
+     "en": "ten",
+     "ar": "عشرة",
+     "exDe": "Ich zähle bis zehn."
+    },
+    {
+     "de": "elf",
+     "pos": "OTHER",
+     "fr": "onze",
+     "en": "eleven",
+     "ar": "حداش",
+     "exDe": "Es ist elf Uhr."
+    },
+    {
+     "de": "Euro",
+     "art": "der",
+     "pl": "Euro",
+     "pos": "NOUN",
+     "fr": "euro",
+     "en": "euro",
+     "ar": "أورو",
+     "exDe": "Das macht zehn Euro."
+    },
+    {
+     "de": "zählen",
+     "pos": "VERB",
+     "fr": "compter",
+     "en": "to count",
+     "ar": "تعدّ",
+     "exDe": "Wir zählen bis zwanzig."
+    },
+    {
+     "de": "Zahl",
+     "art": "die",
+     "pl": "Zahlen",
+     "pos": "NOUN",
+     "fr": "nombre, chiffre",
+     "en": "number",
+     "ar": "رقم",
+     "exDe": "Die Zahl ist groß."
+    }
+   ]
+  },
+  "nombres-et-temps/nombres-21-100-age": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Mon numéro de téléphone",
+      "en": "My phone number",
+      "ar": "نومرو تليفوني"
+     },
+     "text": "Nina: Ali, wie alt bist du?\nAli: Ich bin fünfundzwanzig Jahre alt. Und du?\nNina: Ich bin zweiundzwanzig. Wie ist deine Telefonnummer?\nAli: Null eins sieben, dreißig, vierzig, fünfzig.\nNina: Danke! Ich rufe dich morgen an.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel âge a Ali ?",
+        "en": "How old is Ali?",
+        "ar": "قدّاش عمر علي؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich bin fünfundzwanzig Jahre alt. »",
+        "en": "In the text: “Ich bin fünfundzwanzig Jahre alt.”",
+        "ar": "في النص: «Ich bin fünfundzwanzig Jahre alt.»"
+       },
+       "opts": [
+        "25",
+        "22",
+        "52"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Nina ist zweiundzwanzig.",
+        "en": "True or false? Nina ist zweiundzwanzig.",
+        "ar": "صحيح ولا غالط؟ Nina ist zweiundzwanzig."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich bin zweiundzwanzig. »",
+        "en": "In the text: “Ich bin zweiundzwanzig.”",
+        "ar": "في النص: «Ich bin zweiundzwanzig.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que fera Nina demain ?",
+        "en": "What will Nina do tomorrow?",
+        "ar": "شنوّة باش تعمل نينا غدوة؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich rufe dich morgen an. »",
+        "en": "In the text: “Ich rufe dich morgen an.”",
+        "ar": "في النص: «Ich rufe dich morgen an.»"
+       },
+       "opts": [
+        {
+         "fr": "appeler Ali",
+         "en": "call Ali",
+         "ar": "تكلّم علي"
+        },
+        {
+         "fr": "écrire à Ali",
+         "en": "write to Ali",
+         "ar": "تكتب لعلي"
+        },
+        {
+         "fr": "rendre visite à Ali",
+         "en": "visit Ali",
+         "ar": "تزور علي"
+        }
+       ],
+       "ok": 0
+      }
+     ],
+     "voices": {
+      "Ali": "m",
+      "Nina": "f"
+     },
+     "audio": "/audio/a0/nombres-21-100-age-1-c8af1150.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "La famille Koch",
+      "en": "The Koch family",
+      "ar": "عايلة كوخ"
+     },
+     "text": "Herr Koch ist einundvierzig Jahre alt. Frau Koch ist neununddreißig.\nDie Tochter Emma ist zwölf und der Sohn Paul ist neun.\nDie Oma ist siebzig Jahre alt. Sie wohnt auch hier, Hausnummer vierundachtzig.",
+     "q": [
+      {
+       "t": "fill",
+       "q": "Frau Koch ist ___ Jahre alt.",
+       "ans": [
+        [
+         "neununddreißig",
+         "39"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Frau Koch ist neununddreißig. »",
+        "en": "In the text: “Frau Koch ist neununddreißig.”",
+        "ar": "في النص: «Frau Koch ist neununddreißig.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Die Oma ist siebzig.",
+        "en": "True or false? Die Oma ist siebzig.",
+        "ar": "صحيح ولا غالط؟ Die Oma ist siebzig."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Die Oma ist siebzig Jahre alt. »",
+        "en": "In the text: “Die Oma ist siebzig Jahre alt.”",
+        "ar": "في النص: «Die Oma ist siebzig Jahre alt.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel est le numéro de la maison ?",
+        "en": "What is the house number?",
+        "ar": "شنوّة نومرو الدار؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Hausnummer vierundachtzig. »",
+        "en": "In the text: “Hausnummer vierundachtzig.”",
+        "ar": "في النص: «Hausnummer vierundachtzig.»"
+       },
+       "opts": [
+        "84",
+        "70",
+        "48"
+       ],
+       "ok": 0
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "vierzig",
+     "pos": "OTHER",
+     "fr": "quarante",
+     "en": "forty",
+     "ar": "أربعين",
+     "exDe": "Mein Vater ist vierzig."
+    },
+    {
+     "de": "sechzig",
+     "pos": "OTHER",
+     "fr": "soixante",
+     "en": "sixty",
+     "ar": "ستّين",
+     "exDe": "Das kostet sechzig Euro."
+    },
+    {
+     "de": "siebzig",
+     "pos": "OTHER",
+     "fr": "soixante-dix",
+     "en": "seventy",
+     "ar": "سبعين",
+     "exDe": "Die Oma ist siebzig."
+    },
+    {
+     "de": "achtzig",
+     "pos": "OTHER",
+     "fr": "quatre-vingts",
+     "en": "eighty",
+     "ar": "ثمانين",
+     "exDe": "Hier wohnen achtzig Personen."
+    },
+    {
+     "de": "neunzig",
+     "pos": "OTHER",
+     "fr": "quatre-vingt-dix",
+     "en": "ninety",
+     "ar": "تسعين",
+     "exDe": "Der Opa ist neunzig."
+    },
+    {
+     "de": "tausend",
+     "pos": "OTHER",
+     "fr": "mille",
+     "en": "thousand",
+     "ar": "ألف",
+     "exDe": "Das kostet tausend Euro."
+    },
+    {
+     "de": "Nummer",
+     "art": "die",
+     "pl": "Nummern",
+     "pos": "NOUN",
+     "fr": "numéro",
+     "en": "number",
+     "ar": "نومرو",
+     "exDe": "Meine Nummer ist neu."
+    },
+    {
+     "de": "Alter",
+     "art": "das",
+     "pos": "NOUN",
+     "fr": "âge",
+     "en": "age",
+     "ar": "العمر",
+     "exDe": "Name und Alter, bitte!"
+    },
+    {
+     "de": "ungefähr",
+     "pos": "ADVERB",
+     "fr": "environ",
+     "en": "about, roughly",
+     "ar": "تقريبا",
+     "exDe": "Sie ist ungefähr dreißig."
+    }
+   ]
+  },
+  "nombres-et-temps/jours-mois-dates": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Le cours de la semaine",
+      "en": "This week’s course",
+      "ar": "درس الجمعة"
+     },
+     "text": "Sami: Guten Tag, Frau Berg. Wann ist der Deutschkurs?\nFrau Berg: Der Kurs ist am Montag und am Mittwoch.\nSami: Am Morgen oder am Abend?\nFrau Berg: Am Abend, um achtzehn Uhr.\nSami: Und am Freitag?\nFrau Berg: Nein, am Freitag ist kein Kurs.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quels jours a lieu le cours ?",
+        "en": "On which days is the course?",
+        "ar": "في أنا أيّام الدرس؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Der Kurs ist am Montag und am Mittwoch. »",
+        "en": "In the text: “Der Kurs ist am Montag und am Mittwoch.”",
+        "ar": "في النص: «Der Kurs ist am Montag und am Mittwoch.»"
+       },
+       "opts": [
+        "Montag und Freitag",
+        "Montag und Mittwoch",
+        "Mittwoch und Freitag"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Der Kurs ist am Morgen.",
+        "en": "True or false? Der Kurs ist am Morgen.",
+        "ar": "صحيح ولا غالط؟ Der Kurs ist am Morgen."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Am Abend, um achtzehn Uhr. »",
+        "en": "In the text: “Am Abend, um achtzehn Uhr.”",
+        "ar": "في النص: «Am Abend, um achtzehn Uhr.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "À quelle heure commence-t-il ?",
+        "en": "What time does it start?",
+        "ar": "وقتاش يبدا؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Am Abend, um achtzehn Uhr. »",
+        "en": "In the text: “Am Abend, um achtzehn Uhr.”",
+        "ar": "في النص: «Am Abend, um achtzehn Uhr.»"
+       },
+       "opts": [
+        "8 Uhr",
+        "18 Uhr",
+        "16 Uhr"
+       ],
+       "ok": 1
+      }
+     ],
+     "voices": {
+      "Sami": "m",
+      "Frau Berg": "f"
+     },
+     "audio": "/audio/a0/jours-mois-dates-1-d79227b8.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Le calendrier de Mona",
+      "en": "Mona’s calendar",
+      "ar": "روزنامة منى"
+     },
+     "text": "Montag: Deutschkurs\nDienstag: Arbeit\nDonnerstag: Arzt, 10 Uhr\nSamstag: Geburtstag von Papa!\nSonntag: frei\nMein Geburtstag ist im April. Papa hat im März Geburtstag.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que fait Mona le jeudi ?",
+        "en": "What does Mona do on Thursday?",
+        "ar": "شنوّة تعمل منى نهار الخميس؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Donnerstag: Arzt, 10 Uhr »",
+        "en": "In the text: “Donnerstag: Arzt, 10 Uhr”",
+        "ar": "في النص: «Donnerstag: Arzt, 10 Uhr»"
+       },
+       "opts": [
+        {
+         "fr": "Elle va chez le médecin.",
+         "en": "She goes to the doctor.",
+         "ar": "تمشي للطبيب."
+        },
+        {
+         "fr": "Elle travaille.",
+         "en": "She works.",
+         "ar": "تخدم."
+        },
+        {
+         "fr": "Elle a cours.",
+         "en": "She has a class.",
+         "ar": "عندها درس."
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Am Sonntag hat Mona frei.",
+        "en": "True or false? Am Sonntag hat Mona frei.",
+        "ar": "صحيح ولا غالط؟ Am Sonntag hat Mona frei."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Sonntag: frei »",
+        "en": "In the text: “Sonntag: frei”",
+        "ar": "في النص: «Sonntag: frei»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel mois sommes-nous ?",
+        "en": "Which month is it?",
+        "ar": "في أنا شهر أحنا؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Papa hat im März Geburtstag. … Samstag: Geburtstag von Papa! »",
+        "en": "In the text: “Papa hat im März Geburtstag. … Samstag: Geburtstag von Papa!”",
+        "ar": "في النص: «Papa hat im März Geburtstag. … Samstag: Geburtstag von Papa!»"
+       },
+       "opts": [
+        "Mai",
+        "März",
+        "April"
+       ],
+       "ok": 1
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Dienstag",
+     "art": "der",
+     "pl": "Dienstage",
+     "pos": "NOUN",
+     "fr": "mardi",
+     "en": "Tuesday",
+     "ar": "الثلاثاء",
+     "exDe": "Am Dienstag arbeite ich."
+    },
+    {
+     "de": "Donnerstag",
+     "art": "der",
+     "pl": "Donnerstage",
+     "pos": "NOUN",
+     "fr": "jeudi",
+     "en": "Thursday",
+     "ar": "الخميس",
+     "exDe": "Am Donnerstag habe ich Zeit."
+    },
+    {
+     "de": "Samstag",
+     "art": "der",
+     "pl": "Samstage",
+     "pos": "NOUN",
+     "fr": "samedi",
+     "en": "Saturday",
+     "ar": "السبت",
+     "exDe": "Am Samstag ist kein Kurs."
+    },
+    {
+     "de": "Januar",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "janvier",
+     "en": "January",
+     "ar": "جانفي",
+     "exDe": "Im Januar ist es kalt."
+    },
+    {
+     "de": "März",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "mars",
+     "en": "March",
+     "ar": "مارس",
+     "exDe": "Papa hat im März Geburtstag."
+    },
+    {
+     "de": "April",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "avril",
+     "en": "April",
+     "ar": "أفريل",
+     "exDe": "Der Kurs beginnt im April."
+    },
+    {
+     "de": "Mai",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "mai",
+     "en": "May",
+     "ar": "ماي",
+     "exDe": "Im Mai ist es schön."
+    },
+    {
+     "de": "August",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "août",
+     "en": "August",
+     "ar": "أوت",
+     "exDe": "Im August ist es heiß."
+    },
+    {
+     "de": "Dezember",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "décembre",
+     "en": "December",
+     "ar": "ديسمبر",
+     "exDe": "Der Dezember hat 31 Tage."
+    },
+    {
+     "de": "Morgen",
+     "art": "der",
+     "pl": "Morgen",
+     "pos": "NOUN",
+     "fr": "matin",
+     "en": "morning",
+     "ar": "الصباح",
+     "exDe": "Am Morgen trinke ich Tee."
+    },
+    {
+     "de": "Nachmittag",
+     "art": "der",
+     "pl": "Nachmittage",
+     "pos": "NOUN",
+     "fr": "après-midi",
+     "en": "afternoon",
+     "ar": "بعد الظهر",
+     "exDe": "Am Nachmittag lerne ich."
+    },
+    {
+     "de": "Nacht",
+     "art": "die",
+     "pl": "Nächte",
+     "pos": "NOUN",
+     "fr": "nuit",
+     "en": "night",
+     "ar": "الليل",
+     "exDe": "Die Nacht ist lang."
+    }
+   ]
+  },
+  "premiers-mots-grammaire/articles-der-die-das": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Dans l’appartement",
+      "en": "In the flat",
+      "ar": "في الأبارتمون"
+     },
+     "text": "Das ist meine Wohnung. Die Wohnung ist klein, aber schön.\nHier ist der Tisch. Der Tisch ist neu.\nDa ist das Sofa. Das Sofa ist alt.\nUnd die Lampe? Die Lampe ist kaputt!",
+     "q": [
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Die Wohnung ist groß.",
+        "en": "True or false? Die Wohnung ist groß.",
+        "ar": "صحيح ولا غالط؟ Die Wohnung ist groß."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Die Wohnung ist klein, aber schön. »",
+        "en": "In the text: “Die Wohnung ist klein, aber schön.”",
+        "ar": "في النص: «Die Wohnung ist klein, aber schön.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qu’est-ce qui est neuf ?",
+        "en": "What is new?",
+        "ar": "شنوّة الجديد؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Der Tisch ist neu. »",
+        "en": "In the text: “Der Tisch ist neu.”",
+        "ar": "في النص: «Der Tisch ist neu.»"
+       },
+       "opts": [
+        "der Tisch",
+        "die Lampe",
+        "das Sofa"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qu’est-ce qui est cassé ?",
+        "en": "What is broken?",
+        "ar": "شنوّة المكسّر؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Die Lampe ist kaputt! »",
+        "en": "In the text: “Die Lampe ist kaputt!”",
+        "ar": "في النص: «Die Lampe ist kaputt!»"
+       },
+       "opts": [
+        "der Tisch",
+        "die Lampe",
+        "das Sofa"
+       ],
+       "ok": 1
+      }
+     ],
+     "voices": {
+      "": "f"
+     },
+     "audio": "/audio/a0/articles-der-die-das-1-883ebf39.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "À vendre",
+      "en": "For sale",
+      "ar": "للبيع"
+     },
+     "text": "Der Stuhl kostet 10 Euro. Er ist rot.\nDie Lampe kostet 15 Euro. Sie ist neu.\nDas Bett kostet 80 Euro. Es ist groß.\nDas Telefon kostet 20 Euro. Es ist alt.",
+     "q": [
+      {
+       "t": "fill",
+       "q": "___ Bett kostet 80 Euro.",
+       "ans": [
+        [
+         "Das"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Das Bett kostet 80 Euro. »",
+        "en": "In the text: “Das Bett kostet 80 Euro.”",
+        "ar": "في النص: «Das Bett kostet 80 Euro.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qu’est-ce qui est rouge ?",
+        "en": "What is red?",
+        "ar": "شنوّة الأحمر؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Der Stuhl kostet 10 Euro. Er ist rot. »",
+        "en": "In the text: “Der Stuhl kostet 10 Euro. Er ist rot.”",
+        "ar": "في النص: «Der Stuhl kostet 10 Euro. Er ist rot.»"
+       },
+       "opts": [
+        "das Telefon",
+        "die Lampe",
+        "der Stuhl"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Das Telefon ist neu.",
+        "en": "True or false? Das Telefon ist neu.",
+        "ar": "صحيح ولا غالط؟ Das Telefon ist neu."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Das Telefon kostet 20 Euro. Es ist alt. »",
+        "en": "In the text: “Das Telefon kostet 20 Euro. Es ist alt.”",
+        "ar": "في النص: «Das Telefon kostet 20 Euro. Es ist alt.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Sofa",
+     "art": "das",
+     "pl": "Sofas",
+     "pos": "NOUN",
+     "fr": "canapé",
+     "en": "sofa",
+     "ar": "كنبة",
+     "exDe": "Das Sofa ist alt."
+    },
+    {
+     "de": "Bett",
+     "art": "das",
+     "pl": "Betten",
+     "pos": "NOUN",
+     "fr": "lit",
+     "en": "bed",
+     "ar": "فرش",
+     "exDe": "Das Bett ist groß."
+    },
+    {
+     "de": "Schrank",
+     "art": "der",
+     "pl": "Schränke",
+     "pos": "NOUN",
+     "fr": "armoire",
+     "en": "wardrobe, cupboard",
+     "ar": "خزانة",
+     "exDe": "Der Schrank ist neu."
+    },
+    {
+     "de": "Telefon",
+     "art": "das",
+     "pl": "Telefone",
+     "pos": "NOUN",
+     "fr": "téléphone",
+     "en": "telephone",
+     "ar": "تليفون",
+     "exDe": "Das Telefon ist schwarz."
+    },
+    {
+     "de": "Computer",
+     "art": "der",
+     "pl": "Computer",
+     "pos": "NOUN",
+     "fr": "ordinateur",
+     "en": "computer",
+     "ar": "أورديناتور",
+     "exDe": "Der Computer ist teuer."
+    },
+    {
+     "de": "Bild",
+     "art": "das",
+     "pl": "Bilder",
+     "pos": "NOUN",
+     "fr": "image, tableau",
+     "en": "picture",
+     "ar": "تصويرة، لوحة",
+     "exDe": "Das Bild ist schön."
+    },
+    {
+     "de": "Uhr",
+     "art": "die",
+     "pl": "Uhren",
+     "pos": "NOUN",
+     "fr": "montre, horloge",
+     "en": "watch, clock",
+     "ar": "منقالة",
+     "exDe": "Die Uhr ist klein."
+    },
+    {
+     "de": "Heft",
+     "art": "das",
+     "pl": "Hefte",
+     "pos": "NOUN",
+     "fr": "cahier",
+     "en": "exercise book",
+     "ar": "كرّاسة",
+     "exDe": "Das Heft ist blau."
+    },
+    {
+     "de": "Stift",
+     "art": "der",
+     "pl": "Stifte",
+     "pos": "NOUN",
+     "fr": "stylo, crayon",
+     "en": "pen, pencil",
+     "ar": "ستيلو",
+     "exDe": "Der Stift ist rot."
+    },
+    {
+     "de": "aber",
+     "pos": "OTHER",
+     "fr": "mais",
+     "en": "but",
+     "ar": "أما",
+     "exDe": "Klein, aber schön."
+    }
+   ]
+  },
+  "premiers-mots-grammaire/pronoms-et-sein": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Qui est-ce ?",
+      "en": "Who is that?",
+      "ar": "شكون هذا؟"
+     },
+     "text": "Tim: Wer ist das?\nInes: Das ist Yasmin. Sie ist Studentin.\nTim: Und er?\nInes: Das ist Herr Lang. Er ist Lehrer. Er ist sehr nett.\nTim: Seid ihr zusammen im Kurs?\nInes: Ja, wir sind zusammen hier. Aber heute sind wir müde.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qui est Yasmin ?",
+        "en": "Who is Yasmin?",
+        "ar": "شكون ياسمين؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sie ist Studentin. »",
+        "en": "In the text: “Sie ist Studentin.”",
+        "ar": "في النص: «Sie ist Studentin.»"
+       },
+       "opts": [
+        {
+         "fr": "une professeure",
+         "en": "a teacher",
+         "ar": "أستاذة"
+        },
+        {
+         "fr": "une étudiante",
+         "en": "a student",
+         "ar": "طالبة"
+        },
+        {
+         "fr": "une médecin",
+         "en": "a doctor",
+         "ar": "طبيبة"
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Herr Lang ist nett.",
+        "en": "True or false? Herr Lang ist nett.",
+        "ar": "صحيح ولا غالط؟ Herr Lang ist nett."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Er ist sehr nett. »",
+        "en": "In the text: “Er ist sehr nett.”",
+        "ar": "في النص: «Er ist sehr nett.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Comment vont-ils aujourd’hui ?",
+        "en": "How are they today?",
+        "ar": "كيفاش حالهم اليوم؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Aber heute sind wir müde. »",
+        "en": "In the text: “Aber heute sind wir müde.”",
+        "ar": "في النص: «Aber heute sind wir müde.»"
+       },
+       "opts": [
+        {
+         "fr": "Ils sont contents.",
+         "en": "They are happy.",
+         "ar": "فرحانين."
+        },
+        {
+         "fr": "Ils sont malades.",
+         "en": "They are ill.",
+         "ar": "مرضى."
+        },
+        {
+         "fr": "Ils sont fatigués.",
+         "en": "They are tired.",
+         "ar": "تاعبين."
+        }
+       ],
+       "ok": 2
+      }
+     ],
+     "voices": {
+      "Tim": "m",
+      "Ines": "f"
+     },
+     "audio": "/audio/a0/pronoms-et-sein-1-6a5d1a54.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Notre cours",
+      "en": "Our course",
+      "ar": "الكور متاعنا"
+     },
+     "text": "Ich bin Marta und ich bin aus Spanien. Das sind Omar und Li.\nOmar ist aus Marokko. Er ist Koch. Li ist aus China. Sie ist Ärztin.\nWir sind neu in Deutschland. Die Lehrerin ist aus Bonn. Sie ist lustig.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qui est médecin ?",
+        "en": "Who is a doctor?",
+        "ar": "شكون طبيب؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Li ist aus China. Sie ist Ärztin. »",
+        "en": "In the text: “Li ist aus China. Sie ist Ärztin.”",
+        "ar": "في النص: «Li ist aus China. Sie ist Ärztin.»"
+       },
+       "opts": [
+        "Omar",
+        "Marta",
+        "Li"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Omar ___ Koch.",
+       "ans": [
+        [
+         "ist"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Er ist Koch. »",
+        "en": "In the text: “Er ist Koch.”",
+        "ar": "في النص: «Er ist Koch.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Marta, Omar und Li sind aus Bonn.",
+        "en": "True or false? Marta, Omar und Li sind aus Bonn.",
+        "ar": "صحيح ولا غالط؟ Marta, Omar und Li sind aus Bonn."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Die Lehrerin ist aus Bonn. »",
+        "en": "In the text: “Die Lehrerin ist aus Bonn.”",
+        "ar": "في النص: «Die Lehrerin ist aus Bonn.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Studentin",
+     "art": "die",
+     "pl": "Studentinnen",
+     "pos": "NOUN",
+     "fr": "étudiante",
+     "en": "student (female)",
+     "ar": "طالبة",
+     "exDe": "Yasmin ist Studentin."
+    },
+    {
+     "de": "Lehrerin",
+     "art": "die",
+     "pl": "Lehrerinnen",
+     "pos": "NOUN",
+     "fr": "professeure",
+     "en": "teacher (female)",
+     "ar": "أستاذة",
+     "exDe": "Die Lehrerin ist lustig."
+    },
+    {
+     "de": "Arzt",
+     "art": "der",
+     "pl": "Ärzte",
+     "pos": "NOUN",
+     "fr": "médecin",
+     "en": "doctor (male)",
+     "ar": "طبيب",
+     "exDe": "Der Arzt ist jung."
+    },
+    {
+     "de": "Ärztin",
+     "art": "die",
+     "pl": "Ärztinnen",
+     "pos": "NOUN",
+     "fr": "médecin (femme)",
+     "en": "doctor (female)",
+     "ar": "طبيبة",
+     "exDe": "Li ist Ärztin."
+    },
+    {
+     "de": "Koch",
+     "art": "der",
+     "pl": "Köche",
+     "pos": "NOUN",
+     "fr": "cuisinier",
+     "en": "cook",
+     "ar": "طبّاخ",
+     "exDe": "Omar ist Koch."
+    },
+    {
+     "de": "lustig",
+     "pos": "ADJECTIVE",
+     "fr": "drôle",
+     "en": "funny",
+     "ar": "يضحّك",
+     "exDe": "Der Lehrer ist lustig."
+    },
+    {
+     "de": "glücklich",
+     "pos": "ADJECTIVE",
+     "fr": "heureux",
+     "en": "happy",
+     "ar": "فرحان",
+     "exDe": "Wir sind glücklich."
+    },
+    {
+     "de": "traurig",
+     "pos": "ADJECTIVE",
+     "fr": "triste",
+     "en": "sad",
+     "ar": "حزين",
+     "exDe": "Warum bist du traurig?"
+    },
+    {
+     "de": "zusammen",
+     "pos": "ADVERB",
+     "fr": "ensemble",
+     "en": "together",
+     "ar": "مع بعضنا",
+     "exDe": "Wir lernen zusammen."
+    },
+    {
+     "de": "da",
+     "pos": "ADVERB",
+     "fr": "là",
+     "en": "there",
+     "ar": "غادي، هنا",
+     "exDe": "Da ist Herr Lang."
+    },
+    {
+     "de": "auch",
+     "pos": "ADVERB",
+     "fr": "aussi",
+     "en": "also",
+     "ar": "زادة",
+     "exDe": "Ich bin auch müde."
+    }
+   ]
+  },
+  "premiers-mots-grammaire/questions-w": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Où est la gare ?",
+      "en": "Where is the station?",
+      "ar": "وين المحطّة؟"
+     },
+     "text": "Mann: Entschuldigung, wo ist der Bahnhof?\nFrau: Der Bahnhof ist da. Wohin fahren Sie?\nMann: Ich fahre nach München.\nFrau: Und wann fährt der Zug?\nMann: Um zehn Uhr.\nFrau: Oh, es ist schon zehn vor zehn!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où va l’homme ?",
+        "en": "Where is the man going?",
+        "ar": "وين ماشي الراجل؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich fahre nach München. »",
+        "en": "In the text: “Ich fahre nach München.”",
+        "ar": "في النص: «Ich fahre nach München.»"
+       },
+       "opts": [
+        "nach Berlin",
+        "nach Hamburg",
+        "nach München"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "À quelle heure part le train ?",
+        "en": "What time does the train leave?",
+        "ar": "وقتاش يخرج الترينو؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Um zehn Uhr. »",
+        "en": "In the text: “Um zehn Uhr.”",
+        "ar": "في النص: «Um zehn Uhr.»"
+       },
+       "opts": [
+        "um elf Uhr",
+        "um neun Uhr",
+        "um zehn Uhr"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien de temps reste-t-il ?",
+        "en": "How much time is left?",
+        "ar": "قدّاش مازال وقت؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Oh, es ist schon zehn vor zehn! »",
+        "en": "In the text: “Oh, es ist schon zehn vor zehn!”",
+        "ar": "في النص: «Oh, es ist schon zehn vor zehn!»"
+       },
+       "opts": [
+        {
+         "fr": "cinq minutes",
+         "en": "five minutes",
+         "ar": "خمسة دقايق"
+        },
+        {
+         "fr": "dix minutes",
+         "en": "ten minutes",
+         "ar": "عشرة دقايق"
+        },
+        {
+         "fr": "une heure",
+         "en": "one hour",
+         "ar": "ساعة"
+        }
+       ],
+       "ok": 1
+      }
+     ],
+     "voices": {
+      "Mann": "m",
+      "Frau": "f"
+     },
+     "audio": "/audio/a0/questions-w-1-3e7c5eff.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Questions et réponses",
+      "en": "Questions and answers",
+      "ar": "أسئلة وأجوبة"
+     },
+     "text": "Wer ist das? — Das ist Frau Sommer.\nWas macht sie? — Sie lernt Deutsch.\nWo lernt sie? — In Bonn.\nWarum lernt sie Deutsch? — Sie arbeitet im Krankenhaus.\nWie lange bleibt sie in Bonn? — Ein Jahr.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Pourquoi Mme Sommer apprend-elle l’allemand ?",
+        "en": "Why is Mrs Sommer learning German?",
+        "ar": "علاش مدام زومر تتعلّم في الألمانية؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Sie arbeitet im Krankenhaus. »",
+        "en": "In the text: “Sie arbeitet im Krankenhaus.”",
+        "ar": "في النص: «Sie arbeitet im Krankenhaus.»"
+       },
+       "opts": [
+        {
+         "fr": "pour voyager",
+         "en": "to travel",
+         "ar": "باش تسافر"
+        },
+        {
+         "fr": "pour son travail",
+         "en": "for her job",
+         "ar": "على خاطر خدمتها"
+        },
+        {
+         "fr": "pour ses enfants",
+         "en": "for her children",
+         "ar": "على خاطر صغارها"
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "q": "___ lernt sie? — In Bonn.",
+       "ans": [
+        [
+         "Wo"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Wo lernt sie? — In Bonn. »",
+        "en": "In the text: “Wo lernt sie? — In Bonn.”",
+        "ar": "في النص: «Wo lernt sie? — In Bonn.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Sie bleibt ein Jahr in Bonn.",
+        "en": "True or false? Sie bleibt ein Jahr in Bonn.",
+        "ar": "صحيح ولا غالط؟ Sie bleibt ein Jahr in Bonn."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Wie lange bleibt sie in Bonn? — Ein Jahr. »",
+        "en": "In the text: “Wie lange bleibt sie in Bonn? — Ein Jahr.”",
+        "ar": "في النص: «Wie lange bleibt sie in Bonn? — Ein Jahr.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "wie",
+     "pos": "OTHER",
+     "fr": "comment",
+     "en": "how",
+     "ar": "كيفاش",
+     "exDe": "Wie heißt du?"
+    },
+    {
+     "de": "wohin",
+     "pos": "OTHER",
+     "fr": "où (direction)",
+     "en": "where to",
+     "ar": "لوين",
+     "exDe": "Wohin fährst du?"
+    },
+    {
+     "de": "welche",
+     "pos": "OTHER",
+     "fr": "quel(le)",
+     "en": "which",
+     "ar": "أنا",
+     "exDe": "Welche Nummer hast du?"
+    },
+    {
+     "de": "Antwort",
+     "art": "die",
+     "pl": "Antworten",
+     "pos": "NOUN",
+     "fr": "réponse",
+     "en": "answer",
+     "ar": "جواب",
+     "exDe": "Die Antwort ist richtig."
+    },
+    {
+     "de": "fragen",
+     "pos": "VERB",
+     "fr": "demander",
+     "en": "to ask",
+     "ar": "تسأل",
+     "exDe": "Ich frage die Lehrerin."
+    },
+    {
+     "de": "vielleicht",
+     "pos": "ADVERB",
+     "fr": "peut-être",
+     "en": "maybe",
+     "ar": "ينجّم يكون",
+     "exDe": "Vielleicht kommt er morgen."
+    }
+   ]
+  },
+  "vie-pratique/au-cafe-politesse": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Au café",
+      "en": "At the café",
+      "ar": "في القهوة"
+     },
+     "text": "Kellner: Guten Tag! Was möchten Sie?\nGast: Ich möchte einen Tee, bitte.\nKellner: Mit Zucker?\nGast: Nein, ohne Zucker, aber mit Milch.\nKellner: Möchten Sie auch Kuchen?\nGast: Ja, gern. Apfelkuchen, bitte.\nKellner: Hier, bitte. Zusammen sieben Euro.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Comment veut-elle son thé ?",
+        "en": "How does she want her tea?",
+        "ar": "كيفاش تحبّ التاي متاعها؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein, ohne Zucker, aber mit Milch. »",
+        "en": "In the text: “Nein, ohne Zucker, aber mit Milch.”",
+        "ar": "في النص: «Nein, ohne Zucker, aber mit Milch.»"
+       },
+       "opts": [
+        "mit Milch und Zucker",
+        "mit Milch, ohne Zucker",
+        "mit Zucker, ohne Milch"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que mange-t-elle ?",
+        "en": "What does she eat?",
+        "ar": "شنوّة تاكل؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Apfelkuchen, bitte. »",
+        "en": "In the text: “Apfelkuchen, bitte.”",
+        "ar": "في النص: «Apfelkuchen, bitte.»"
+       },
+       "opts": [
+        "Apfelkuchen",
+        "nichts",
+        "Brot"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Das kostet sechs Euro.",
+        "en": "True or false? Das kostet sechs Euro.",
+        "ar": "صحيح ولا غالط؟ Das kostet sechs Euro."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Zusammen sieben Euro. »",
+        "en": "In the text: “Zusammen sieben Euro.”",
+        "ar": "في النص: «Zusammen sieben Euro.»"
+       }
+      }
+     ],
+     "voices": {
+      "Kellner": "m",
+      "Gast": "f"
+     },
+     "audio": "/audio/a0/au-cafe-politesse-1-ae604bbb.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "La carte",
+      "en": "The menu",
+      "ar": "المينو"
+     },
+     "text": "Café Sonne\nKaffee 2,50 € — Tee 2 € — Wasser 1,50 € — Orangensaft 3 €\nKäsebrot 4 € — Kuchen 3,50 € — Suppe 5 €\nWir haben von 8 bis 18 Uhr geöffnet. Am Montag geschlossen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qu’est-ce qui coûte 3 € ?",
+        "en": "What costs €3?",
+        "ar": "شنوّة بـ3 أورو؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Orangensaft 3 € »",
+        "en": "In the text: “Orangensaft 3 €”",
+        "ar": "في النص: «Orangensaft 3 €»"
+       },
+       "opts": [
+        "Tee",
+        "Orangensaft",
+        "Kuchen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Am Montag ist das Café geschlossen.",
+        "en": "True or false? Am Montag ist das Café geschlossen.",
+        "ar": "صحيح ولا غالط؟ Am Montag ist das Café geschlossen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Am Montag geschlossen. »",
+        "en": "In the text: “Am Montag geschlossen.”",
+        "ar": "في النص: «Am Montag geschlossen.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Un café et une soupe : combien ?",
+        "en": "A coffee and a soup: how much?",
+        "ar": "قهوة وشربة: قدّاش؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Kaffee 2,50 € … Suppe 5 € »",
+        "en": "In the text: “Kaffee 2,50 € … Suppe 5 €”",
+        "ar": "في النص: «Kaffee 2,50 € … Suppe 5 €»"
+       },
+       "opts": [
+        "6,50 €",
+        "7 €",
+        "7,50 €"
+       ],
+       "ok": 2
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Zucker",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "sucre",
+     "en": "sugar",
+     "ar": "سكّر",
+     "exDe": "Ohne Zucker, bitte."
+    },
+    {
+     "de": "Kuchen",
+     "art": "der",
+     "pl": "Kuchen",
+     "pos": "NOUN",
+     "fr": "gâteau",
+     "en": "cake",
+     "ar": "قاتو",
+     "exDe": "Der Kuchen ist gut."
+    },
+    {
+     "de": "Saft",
+     "art": "der",
+     "pl": "Säfte",
+     "pos": "NOUN",
+     "fr": "jus",
+     "en": "juice",
+     "ar": "عصير",
+     "exDe": "Ich möchte einen Saft."
+    },
+    {
+     "de": "Suppe",
+     "art": "die",
+     "pl": "Suppen",
+     "pos": "NOUN",
+     "fr": "soupe",
+     "en": "soup",
+     "ar": "شربة",
+     "exDe": "Die Suppe ist heiß."
+    },
+    {
+     "de": "Käse",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "fromage",
+     "en": "cheese",
+     "ar": "جبن",
+     "exDe": "Ein Brot mit Käse, bitte."
+    },
+    {
+     "de": "Glas",
+     "art": "das",
+     "pl": "Gläser",
+     "pos": "NOUN",
+     "fr": "verre",
+     "en": "glass",
+     "ar": "كاس",
+     "exDe": "Ein Glas Wasser, bitte."
+    },
+    {
+     "de": "Tasse",
+     "art": "die",
+     "pl": "Tassen",
+     "pos": "NOUN",
+     "fr": "tasse",
+     "en": "cup",
+     "ar": "فنجان",
+     "exDe": "Eine Tasse Kaffee, bitte."
+    },
+    {
+     "de": "Kellner",
+     "art": "der",
+     "pl": "Kellner",
+     "pos": "NOUN",
+     "fr": "serveur",
+     "en": "waiter",
+     "ar": "سرفور",
+     "exDe": "Der Kellner ist nett."
+    },
+    {
+     "de": "ohne",
+     "pos": "PREPOSITION",
+     "fr": "sans",
+     "en": "without",
+     "ar": "بلا",
+     "exDe": "Tee ohne Zucker."
+    }
+   ]
+  },
+  "vie-pratique/famille-et-haben": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "La famille de Sonia",
+      "en": "Sonia’s family",
+      "ar": "عايلة صونيا"
+     },
+     "text": "Jan: Hast du Geschwister, Sonia?\nSonia: Ja, ich habe einen Bruder und zwei Schwestern.\nJan: Und hast du Kinder?\nSonia: Nein, ich habe keine Kinder. Und du?\nJan: Ich habe eine Tochter. Sie ist drei Jahre alt.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien de sœurs a Sonia ?",
+        "en": "How many sisters does Sonia have?",
+        "ar": "قدّاش عند صونيا من أخت؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, ich habe einen Bruder und zwei Schwestern. »",
+        "en": "In the text: “Ja, ich habe einen Bruder und zwei Schwestern.”",
+        "ar": "في النص: «Ja, ich habe einen Bruder und zwei Schwestern.»"
+       },
+       "opts": [
+        "zwei",
+        "drei",
+        "eine"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Sonia hat Kinder.",
+        "en": "True or false? Sonia hat Kinder.",
+        "ar": "صحيح ولا غالط؟ Sonia hat Kinder."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein, ich habe keine Kinder. »",
+        "en": "In the text: “Nein, ich habe keine Kinder.”",
+        "ar": "في النص: «Nein, ich habe keine Kinder.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel âge a la fille de Jan ?",
+        "en": "How old is Jan’s daughter?",
+        "ar": "قدّاش عمر بنت يان؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sie ist drei Jahre alt. »",
+        "en": "In the text: “Sie ist drei Jahre alt.”",
+        "ar": "في النص: «Sie ist drei Jahre alt.»"
+       },
+       "opts": [
+        {
+         "fr": "13 ans",
+         "en": "13 years",
+         "ar": "13 سنة"
+        },
+        {
+         "fr": "3 ans",
+         "en": "3 years",
+         "ar": "3 سنين"
+        },
+        {
+         "fr": "2 ans",
+         "en": "2 years",
+         "ar": "عامين"
+        }
+       ],
+       "ok": 1
+      }
+     ],
+     "voices": {
+      "Jan": "m",
+      "Sonia": "f"
+     },
+     "audio": "/audio/a0/famille-et-haben-1-27bcc06e.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Ma famille",
+      "en": "My family",
+      "ar": "عايلتي"
+     },
+     "text": "Ich heiße Adam. Meine Familie ist groß.\nMein Vater heißt Hedi. Er ist Taxifahrer. Meine Mutter heißt Salma. Sie ist Köchin.\nIch habe drei Brüder, aber keine Schwester.\nMeine Großeltern wohnen in Nabeul. Sie haben einen Hund.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que fait la mère d’Adam ?",
+        "en": "What is Adam’s mother’s job?",
+        "ar": "شنوّة تخدم أم آدم؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Sie ist Köchin. »",
+        "en": "In the text: “Sie ist Köchin.”",
+        "ar": "في النص: «Sie ist Köchin.»"
+       },
+       "opts": [
+        "Lehrerin",
+        "Taxifahrerin",
+        "Köchin"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Adam hat drei ___.",
+       "ans": [
+        [
+         "Brüder"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Ich habe drei Brüder, aber keine Schwester. »",
+        "en": "In the text: “Ich habe drei Brüder, aber keine Schwester.”",
+        "ar": "في النص: «Ich habe drei Brüder, aber keine Schwester.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Die Großeltern haben einen Hund.",
+        "en": "True or false? Die Großeltern haben einen Hund.",
+        "ar": "صحيح ولا غالط؟ Die Großeltern haben einen Hund."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Sie haben einen Hund. »",
+        "en": "In the text: “Sie haben einen Hund.”",
+        "ar": "في النص: «Sie haben einen Hund.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Familie",
+     "art": "die",
+     "pl": "Familien",
+     "pos": "NOUN",
+     "fr": "famille",
+     "en": "family",
+     "ar": "عايلة",
+     "exDe": "Meine Familie ist groß."
+    },
+    {
+     "de": "Sohn",
+     "art": "der",
+     "pl": "Söhne",
+     "pos": "NOUN",
+     "fr": "fils",
+     "en": "son",
+     "ar": "ولد (ابن)",
+     "exDe": "Mein Sohn ist neun."
+    },
+    {
+     "de": "Tochter",
+     "art": "die",
+     "pl": "Töchter",
+     "pos": "NOUN",
+     "fr": "fille (enfant)",
+     "en": "daughter",
+     "ar": "بنت (ابنة)",
+     "exDe": "Ich habe eine Tochter."
+    },
+    {
+     "de": "Opa",
+     "art": "der",
+     "pl": "Opas",
+     "pos": "NOUN",
+     "fr": "papi",
+     "en": "grandpa",
+     "ar": "جدّ",
+     "exDe": "Mein Opa ist alt."
+    },
+    {
+     "de": "Oma",
+     "art": "die",
+     "pl": "Omas",
+     "pos": "NOUN",
+     "fr": "mamie",
+     "en": "grandma",
+     "ar": "جدّة",
+     "exDe": "Meine Oma kocht gut."
+    },
+    {
+     "de": "Onkel",
+     "art": "der",
+     "pl": "Onkel",
+     "pos": "NOUN",
+     "fr": "oncle",
+     "en": "uncle",
+     "ar": "عمّ، خال",
+     "exDe": "Mein Onkel heißt Ali."
+    },
+    {
+     "de": "Tante",
+     "art": "die",
+     "pl": "Tanten",
+     "pos": "NOUN",
+     "fr": "tante",
+     "en": "aunt",
+     "ar": "عمّة، خالة",
+     "exDe": "Meine Tante wohnt in Sfax."
+    },
+    {
+     "de": "Baby",
+     "art": "das",
+     "pl": "Babys",
+     "pos": "NOUN",
+     "fr": "bébé",
+     "en": "baby",
+     "ar": "بيبي",
+     "exDe": "Das Baby ist müde."
+    },
+    {
+     "de": "Geschwister (Pl.)",
+     "pos": "PHRASE",
+     "fr": "frères et sœurs",
+     "en": "brothers and sisters",
+     "ar": "خوات",
+     "exDe": "Hast du Geschwister?"
+    },
+    {
+     "de": "Großeltern (Pl.)",
+     "pos": "PHRASE",
+     "fr": "grands-parents",
+     "en": "grandparents",
+     "ar": "الجدود",
+     "exDe": "Die Großeltern wohnen hier."
+    }
+   ]
+  },
+  "moi-et-mon-monde/pays-langues-nationalites": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "À l’auberge de jeunesse",
+      "en": "At the youth hostel",
+      "ar": "في نزل الشباب"
+     },
+     "text": "Pierre: Hallo, woher kommst du?\nMaria: Ich komme aus Italien, aus Rom. Und du?\nPierre: Ich bin Franzose. Ich wohne in Lyon.\nMaria: Dein Deutsch ist gut!\nPierre: Danke! Meine Mutter ist Deutsche. Welche Sprachen sprichst du?\nMaria: Italienisch, Englisch und ein bisschen Deutsch.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "De quel pays vient Maria ?",
+        "en": "Which country is Maria from?",
+        "ar": "منين ماريا؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich komme aus Italien, aus Rom. »",
+        "en": "In the text: “Ich komme aus Italien, aus Rom.”",
+        "ar": "في النص: «Ich komme aus Italien, aus Rom.»"
+       },
+       "opts": [
+        "Italien",
+        "Frankreich",
+        "Spanien"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Pourquoi Pierre parle-t-il bien allemand ?",
+        "en": "Why is Pierre’s German good?",
+        "ar": "علاش بيار يتكلّم ألماني باهي؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Meine Mutter ist Deutsche. »",
+        "en": "In the text: “Meine Mutter ist Deutsche.”",
+        "ar": "في النص: «Meine Mutter ist Deutsche.»"
+       },
+       "opts": [
+        {
+         "fr": "Sa mère est allemande.",
+         "en": "His mother is German.",
+         "ar": "أمّو ألمانية."
+        },
+        {
+         "fr": "Il étudie l’allemand.",
+         "en": "He studies German.",
+         "ar": "يقرا في الألمانية."
+        },
+        {
+         "fr": "Il habite en Allemagne.",
+         "en": "He lives in Germany.",
+         "ar": "يسكن في ألمانيا."
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Maria spricht Französisch.",
+        "en": "True or false? Maria spricht Französisch.",
+        "ar": "صحيح ولا غالط؟ Maria spricht Französisch."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Italienisch, Englisch und ein bisschen Deutsch. »",
+        "en": "In the text: “Italienisch, Englisch und ein bisschen Deutsch.”",
+        "ar": "في النص: «Italienisch, Englisch und ein bisschen Deutsch.»"
+       }
+      }
+     ],
+     "voices": {
+      "Pierre": "m",
+      "Maria": "f"
+     },
+     "audio": "/audio/a0/pays-langues-nationalites-1-6800656a.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "L’allemand en Europe",
+      "en": "German in Europe",
+      "ar": "الألمانية في أوروبا"
+     },
+     "text": "In Deutschland, Österreich und in der Schweiz spricht man Deutsch.\nDie Schweiz hat vier Sprachen: Deutsch, Französisch, Italienisch und Rätoromanisch.\nDie Hauptstadt von Österreich ist Wien. Die Hauptstadt von Deutschland ist Berlin.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien de langues a la Suisse ?",
+        "en": "How many languages does Switzerland have?",
+        "ar": "قدّاش عند سويسرا من لغة؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Die Schweiz hat vier Sprachen »",
+        "en": "In the text: “Die Schweiz hat vier Sprachen”",
+        "ar": "في النص: «Die Schweiz hat vier Sprachen»"
+       },
+       "opts": [
+        "zwei",
+        "drei",
+        "vier"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Die Hauptstadt von Österreich ist ___.",
+       "ans": [
+        [
+         "Wien"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Die Hauptstadt von Österreich ist Wien. »",
+        "en": "In the text: “Die Hauptstadt von Österreich ist Wien.”",
+        "ar": "في النص: «Die Hauptstadt von Österreich ist Wien.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? In Österreich spricht man Deutsch.",
+        "en": "True or false? In Österreich spricht man Deutsch.",
+        "ar": "صحيح ولا غالط؟ In Österreich spricht man Deutsch."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « In Deutschland, Österreich und in der Schweiz spricht man Deutsch. »",
+        "en": "In the text: “In Deutschland, Österreich und in der Schweiz spricht man Deutsch.”",
+        "ar": "في النص: «In Deutschland, Österreich und in der Schweiz spricht man Deutsch.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Österreich",
+     "pos": "OTHER",
+     "fr": "Autriche",
+     "en": "Austria",
+     "ar": "النمسا",
+     "exDe": "Wien ist in Österreich."
+    },
+    {
+     "de": "Italien",
+     "pos": "OTHER",
+     "fr": "Italie",
+     "en": "Italy",
+     "ar": "إيطاليا",
+     "exDe": "Maria kommt aus Italien."
+    },
+    {
+     "de": "Europa",
+     "pos": "OTHER",
+     "fr": "Europe",
+     "en": "Europe",
+     "ar": "أوروبا",
+     "exDe": "Deutschland ist in Europa."
+    },
+    {
+     "de": "Afrika",
+     "pos": "OTHER",
+     "fr": "Afrique",
+     "en": "Africa",
+     "ar": "أفريقيا",
+     "exDe": "Tunesien ist in Afrika."
+    },
+    {
+     "de": "die Schweiz",
+     "pos": "PHRASE",
+     "fr": "la Suisse",
+     "en": "Switzerland",
+     "ar": "سويسرا",
+     "exDe": "Ich wohne in der Schweiz."
+    },
+    {
+     "de": "Deutsche",
+     "art": "der",
+     "pl": "Deutschen",
+     "pos": "NOUN",
+     "fr": "Allemand",
+     "en": "German (man)",
+     "ar": "ألماني",
+     "exDe": "Er ist Deutscher."
+    },
+    {
+     "de": "deutsch",
+     "pos": "ADJECTIVE",
+     "fr": "allemand",
+     "en": "German",
+     "ar": "ألماني",
+     "exDe": "Das ist ein deutsches Buch."
+    },
+    {
+     "de": "Welt",
+     "art": "die",
+     "pos": "NOUN",
+     "fr": "monde",
+     "en": "world",
+     "ar": "العالم",
+     "exDe": "Die Welt ist groß."
+    },
+    {
+     "de": "international",
+     "pos": "ADJECTIVE",
+     "fr": "international",
+     "en": "international",
+     "ar": "دولي",
+     "exDe": "Der Kurs ist international."
+    }
+   ]
+  },
+  "moi-et-mon-monde/loisirs-et-gern": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Que fais-tu le week-end ?",
+      "en": "What do you do at the weekend?",
+      "ar": "شنوّة تعمل في الويكاند؟"
+     },
+     "text": "Max: Nour, was machst du gern am Wochenende?\nNour: Ich koche gern. Und ich höre gern Musik.\nMax: Spielst du auch Fußball?\nNour: Nein, ich spiele nicht gern Fußball. Ich schwimme lieber.\nMax: Ich spiele gern Fußball, aber am liebsten tanze ich!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que n’aime pas faire Nour ?",
+        "en": "What does Nour not like doing?",
+        "ar": "شنوّة ما تحبّش تعمل نور؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein, ich spiele nicht gern Fußball. »",
+        "en": "In the text: “Nein, ich spiele nicht gern Fußball.”",
+        "ar": "في النص: «Nein, ich spiele nicht gern Fußball.»"
+       },
+       "opts": [
+        {
+         "fr": "jouer au football",
+         "en": "playing football",
+         "ar": "تلعب الكورة"
+        },
+        {
+         "fr": "nager",
+         "en": "swimming",
+         "ar": "تعوم"
+        },
+        {
+         "fr": "cuisiner",
+         "en": "cooking",
+         "ar": "تطيّب"
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que préfère Max par-dessus tout ?",
+        "en": "What does Max like best?",
+        "ar": "شنوّة يحبّ ماكس أكثر حاجة؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « aber am liebsten tanze ich! »",
+        "en": "In the text: “aber am liebsten tanze ich!”",
+        "ar": "في النص: «aber am liebsten tanze ich!»"
+       },
+       "opts": [
+        "kochen",
+        "tanzen",
+        "Fußball spielen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Nour hört gern Musik.",
+        "en": "True or false? Nour hört gern Musik.",
+        "ar": "صحيح ولا غالط؟ Nour hört gern Musik."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Und ich höre gern Musik. »",
+        "en": "In the text: “Und ich höre gern Musik.”",
+        "ar": "في النص: «Und ich höre gern Musik.»"
+       }
+      }
+     ],
+     "voices": {
+      "Max": "m",
+      "Nour": "f"
+     },
+     "audio": "/audio/a0/loisirs-et-gern-1-a8e4211d.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "On cherche des amis !",
+      "en": "Looking for friends!",
+      "ar": "نلوّج على أصحاب!"
+     },
+     "text": "Hallo! Ich bin Lena, 24, aus Leipzig. Meine Hobbys sind Lesen und Reisen.\nIch fahre gern Fahrrad, aber ich laufe nicht gern.\nAm Wochenende gehe ich ins Kino. Kommst du mit? Schreib mir!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quels sont les loisirs de Lena ?",
+        "en": "What are Lena’s hobbies?",
+        "ar": "شنيّة هوايات لينا؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Meine Hobbys sind Lesen und Reisen. »",
+        "en": "In the text: “Meine Hobbys sind Lesen und Reisen.”",
+        "ar": "في النص: «Meine Hobbys sind Lesen und Reisen.»"
+       },
+       "opts": [
+        "Tanzen und Reisen",
+        "Lesen und Reisen",
+        "Kochen und Lesen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Lena läuft gern.",
+        "en": "True or false? Lena läuft gern.",
+        "ar": "صحيح ولا غالط؟ Lena läuft gern."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber ich laufe nicht gern. »",
+        "en": "In the text: “aber ich laufe nicht gern.”",
+        "ar": "في النص: «aber ich laufe nicht gern.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où va-t-elle le week-end ?",
+        "en": "Where does she go at the weekend?",
+        "ar": "وين تمشي في الويكاند؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Am Wochenende gehe ich ins Kino. »",
+        "en": "In the text: “Am Wochenende gehe ich ins Kino.”",
+        "ar": "في النص: «Am Wochenende gehe ich ins Kino.»"
+       },
+       "opts": [
+        "ins Café",
+        "nach Leipzig",
+        "ins Kino"
+       ],
+       "ok": 2
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Fußball",
+     "art": "der",
+     "pl": "Fußbälle",
+     "pos": "NOUN",
+     "fr": "football, ballon",
+     "en": "football",
+     "ar": "كورة",
+     "exDe": "Ich spiele gern Fußball."
+    },
+    {
+     "de": "Kino",
+     "art": "das",
+     "pl": "Kinos",
+     "pos": "NOUN",
+     "fr": "cinéma",
+     "en": "cinema",
+     "ar": "سينما",
+     "exDe": "Wir gehen ins Kino."
+    },
+    {
+     "de": "Film",
+     "art": "der",
+     "pl": "Filme",
+     "pos": "NOUN",
+     "fr": "film",
+     "en": "film",
+     "ar": "فيلم",
+     "exDe": "Der Film ist lustig."
+    },
+    {
+     "de": "Sport",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "sport",
+     "en": "sport",
+     "ar": "سبور",
+     "exDe": "Ich mache gern Sport."
+    },
+    {
+     "de": "Spiel",
+     "art": "das",
+     "pl": "Spiele",
+     "pos": "NOUN",
+     "fr": "jeu, match",
+     "en": "game, match",
+     "ar": "لعبة، ماتش",
+     "exDe": "Das Spiel ist heute."
+    },
+    {
+     "de": "laufen",
+     "pos": "VERB",
+     "fr": "courir, marcher",
+     "en": "to run, to walk",
+     "ar": "تجري، تمشي",
+     "exDe": "Ich laufe am Morgen."
+    },
+    {
+     "de": "singen",
+     "pos": "VERB",
+     "fr": "chanter",
+     "en": "to sing",
+     "ar": "تغنّي",
+     "exDe": "Nour singt gern."
+    },
+    {
+     "de": "Fahrrad fahren",
+     "pos": "PHRASE",
+     "fr": "faire du vélo",
+     "en": "to cycle",
+     "ar": "تركب البسكلات",
+     "exDe": "Lena fährt gern Fahrrad."
+    }
+   ]
+  },
+  "moi-et-mon-monde/couleurs-objets-adjectifs": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Au marché aux puces",
+      "en": "At the flea market",
+      "ar": "في النصبة"
+     },
+     "text": "Lisa: Was kostet die Tasche?\nVerkäufer: Die blaue oder die schwarze?\nLisa: Die schwarze.\nVerkäufer: Dreißig Euro.\nLisa: Oh, das ist teuer! Und die blaue?\nVerkäufer: Die ist billig. Nur zehn Euro. Sie ist klein, aber sehr schön.\nLisa: Gut, ich nehme die blaue Tasche.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien coûte le sac noir ?",
+        "en": "How much is the black bag?",
+        "ar": "قدّاش سوم الساك الأكحل؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Dreißig Euro. »",
+        "en": "In the text: “Dreißig Euro.”",
+        "ar": "في النص: «Dreißig Euro.»"
+       },
+       "opts": [
+        "30 Euro",
+        "13 Euro",
+        "10 Euro"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel sac prend-elle ?",
+        "en": "Which bag does she take?",
+        "ar": "أنا ساك تاخذ؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Gut, ich nehme die blaue Tasche. »",
+        "en": "In the text: “Gut, ich nehme die blaue Tasche.”",
+        "ar": "في النص: «Gut, ich nehme die blaue Tasche.»"
+       },
+       "opts": [
+        "die blaue Tasche",
+        "keine Tasche",
+        "die schwarze Tasche"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Die blaue Tasche ist groß.",
+        "en": "True or false? Die blaue Tasche ist groß.",
+        "ar": "صحيح ولا غالط؟ Die blaue Tasche ist groß."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sie ist klein, aber sehr schön. »",
+        "en": "In the text: “Sie ist klein, aber sehr schön.”",
+        "ar": "في النص: «Sie ist klein, aber sehr schön.»"
+       }
+      }
+     ],
+     "voices": {
+      "Lisa": "f",
+      "Verkäufer": "m"
+     },
+     "audio": "/audio/a0/couleurs-objets-adjectifs-1-d4cf0942.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Ma chambre",
+      "en": "My room",
+      "ar": "بيتي"
+     },
+     "text": "Mein Zimmer ist klein und hell. Die Wand ist weiß.\nDer Tisch ist braun und alt. Der Stuhl ist grau.\nDas Bett ist neu. Die Lampe ist gelb, aber sie ist kaputt.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "De quelle couleur est la table ?",
+        "en": "What colour is the table?",
+        "ar": "شنوّة لون الطاولة؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Der Tisch ist braun und alt. »",
+        "en": "In the text: “Der Tisch ist braun und alt.”",
+        "ar": "في النص: «Der Tisch ist braun und alt.»"
+       },
+       "opts": [
+        "grau",
+        "braun",
+        "weiß"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "q": "Die Lampe ist gelb, aber ___.",
+       "ans": [
+        [
+         "kaputt"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Die Lampe ist gelb, aber sie ist kaputt. »",
+        "en": "In the text: “Die Lampe ist gelb, aber sie ist kaputt.”",
+        "ar": "في النص: «Die Lampe ist gelb, aber sie ist kaputt.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Das Zimmer ist klein.",
+        "en": "True or false? Das Zimmer ist klein.",
+        "ar": "صحيح ولا غالط؟ Das Zimmer ist klein."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Mein Zimmer ist klein und hell. »",
+        "en": "In the text: “Mein Zimmer ist klein und hell.”",
+        "ar": "في النص: «Mein Zimmer ist klein und hell.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "braun",
+     "pos": "ADJECTIVE",
+     "fr": "marron, brun",
+     "en": "brown",
+     "ar": "قهوي",
+     "exDe": "Der Tisch ist braun."
+    },
+    {
+     "de": "grau",
+     "pos": "ADJECTIVE",
+     "fr": "gris",
+     "en": "grey",
+     "ar": "رمادي",
+     "exDe": "Der Stuhl ist grau."
+    },
+    {
+     "de": "orange",
+     "pos": "ADJECTIVE",
+     "fr": "orange",
+     "en": "orange",
+     "ar": "برتقالي",
+     "exDe": "Die Tasche ist orange."
+    },
+    {
+     "de": "rosa",
+     "pos": "ADJECTIVE",
+     "fr": "rose",
+     "en": "pink",
+     "ar": "وردي",
+     "exDe": "Das Kleid ist rosa."
+    },
+    {
+     "de": "lang",
+     "pos": "ADJECTIVE",
+     "fr": "long",
+     "en": "long",
+     "ar": "طويل",
+     "exDe": "Der Tisch ist lang."
+    },
+    {
+     "de": "kurz",
+     "pos": "ADJECTIVE",
+     "fr": "court",
+     "en": "short",
+     "ar": "قصير",
+     "exDe": "Der Film ist kurz."
+    },
+    {
+     "de": "schlecht",
+     "pos": "ADJECTIVE",
+     "fr": "mauvais",
+     "en": "bad",
+     "ar": "خايب",
+     "exDe": "Das Wetter ist schlecht."
+    },
+    {
+     "de": "einfach",
+     "pos": "ADJECTIVE",
+     "fr": "simple, facile",
+     "en": "easy, simple",
+     "ar": "ساهل",
+     "exDe": "Die Frage ist einfach."
+    },
+    {
+     "de": "schwierig",
+     "pos": "ADJECTIVE",
+     "fr": "difficile",
+     "en": "difficult",
+     "ar": "صعيب",
+     "exDe": "Deutsch ist nicht schwierig."
+    },
+    {
+     "de": "nur",
+     "pos": "ADVERB",
+     "fr": "seulement",
+     "en": "only",
+     "ar": "كان، فقط",
+     "exDe": "Das kostet nur zehn Euro."
+    }
+   ]
+  },
+  "se-reperer/meteo-et-saisons": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "La météo",
+      "en": "The weather forecast",
+      "ar": "حالة الطقس"
+     },
+     "text": "Guten Morgen! Hier ist das Wetter für heute.\nIn Hamburg regnet es und es ist windig. Es sind zwölf Grad.\nIn Berlin ist es kalt, nur acht Grad.\nIn München scheint die Sonne. Es ist warm: zwanzig Grad.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où pleut-il ?",
+        "en": "Where is it raining?",
+        "ar": "وين تصبّ المطر؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « In Hamburg regnet es und es ist windig. »",
+        "en": "In the text: “In Hamburg regnet es und es ist windig.”",
+        "ar": "في النص: «In Hamburg regnet es und es ist windig.»"
+       },
+       "opts": [
+        "in Hamburg",
+        "in München",
+        "in Berlin"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quelle température fait-il à Munich ?",
+        "en": "What is the temperature in Munich?",
+        "ar": "قدّاش الحرارة في ميونيخ؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Es ist warm: zwanzig Grad. »",
+        "en": "In the text: “Es ist warm: zwanzig Grad.”",
+        "ar": "في النص: «Es ist warm: zwanzig Grad.»"
+       },
+       "opts": [
+        "8 Grad",
+        "20 Grad",
+        "12 Grad"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? In Berlin ist es kalt.",
+        "en": "True or false? In Berlin ist es kalt.",
+        "ar": "صحيح ولا غالط؟ In Berlin ist es kalt."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « In Berlin ist es kalt, nur acht Grad. »",
+        "en": "In the text: “In Berlin ist es kalt, nur acht Grad.”",
+        "ar": "في النص: «In Berlin ist es kalt, nur acht Grad.»"
+       }
+      }
+     ],
+     "voices": {
+      "": "m"
+     },
+     "audio": "/audio/a0/meteo-et-saisons-1-c756cae5.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Les saisons de Sami",
+      "en": "Sami’s seasons",
+      "ar": "فصول سامي"
+     },
+     "text": "In Tunesien ist der Sommer sehr heiß. Im Juli sind es oft 38 Grad.\nJetzt wohne ich in Deutschland. Im Winter ist es kalt und es gibt Schnee.\nDer Schnee ist schön, aber ich mag lieber den Frühling. Da scheint die Sonne und es ist nicht so heiß.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quelle saison préfère Sami ?",
+        "en": "Which season does Sami prefer?",
+        "ar": "أنا فصل يفضّل سامي؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber ich mag lieber den Frühling. »",
+        "en": "In the text: “aber ich mag lieber den Frühling.”",
+        "ar": "في النص: «aber ich mag lieber den Frühling.»"
+       },
+       "opts": [
+        "den Sommer",
+        "den Winter",
+        "den Frühling"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? In Tunesien ist der Sommer kalt.",
+        "en": "True or false? In Tunesien ist der Sommer kalt.",
+        "ar": "صحيح ولا غالط؟ In Tunesien ist der Sommer kalt."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « In Tunesien ist der Sommer sehr heiß. »",
+        "en": "In the text: “In Tunesien ist der Sommer sehr heiß.”",
+        "ar": "في النص: «In Tunesien ist der Sommer sehr heiß.»"
+       }
+      },
+      {
+       "t": "fill",
+       "q": "Im Winter gibt es in Deutschland ___.",
+       "ans": [
+        [
+         "Schnee"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Im Winter ist es kalt und es gibt Schnee. »",
+        "en": "In the text: “Im Winter ist es kalt und es gibt Schnee.”",
+        "ar": "في النص: «Im Winter ist es kalt und es gibt Schnee.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Wind",
+     "art": "der",
+     "pl": "Winde",
+     "pos": "NOUN",
+     "fr": "vent",
+     "en": "wind",
+     "ar": "ريح",
+     "exDe": "Der Wind ist kalt."
+    },
+    {
+     "de": "Wolke",
+     "art": "die",
+     "pl": "Wolken",
+     "pos": "NOUN",
+     "fr": "nuage",
+     "en": "cloud",
+     "ar": "سحابة",
+     "exDe": "Ich sehe eine Wolke."
+    },
+    {
+     "de": "Gewitter",
+     "art": "das",
+     "pl": "Gewitter",
+     "pos": "NOUN",
+     "fr": "orage",
+     "en": "thunderstorm",
+     "ar": "رعد وبرق",
+     "exDe": "Heute Abend kommt ein Gewitter."
+    },
+    {
+     "de": "Himmel",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "ciel",
+     "en": "sky",
+     "ar": "السماء",
+     "exDe": "Der Himmel ist blau."
+    },
+    {
+     "de": "Temperatur",
+     "art": "die",
+     "pl": "Temperaturen",
+     "pos": "NOUN",
+     "fr": "température",
+     "en": "temperature",
+     "ar": "حرارة",
+     "exDe": "Die Temperatur ist 20 Grad."
+    },
+    {
+     "de": "sonnig",
+     "pos": "ADJECTIVE",
+     "fr": "ensoleillé",
+     "en": "sunny",
+     "ar": "شامس",
+     "exDe": "Morgen ist es sonnig."
+    },
+    {
+     "de": "nass",
+     "pos": "ADJECTIVE",
+     "fr": "mouillé",
+     "en": "wet",
+     "ar": "مبلول",
+     "exDe": "Die Straße ist nass."
+    },
+    {
+     "de": "scheinen",
+     "pos": "VERB",
+     "fr": "briller",
+     "en": "to shine",
+     "ar": "تشعل، تضوي",
+     "exDe": "Die Sonne scheint."
+    },
+    {
+     "de": "schneien",
+     "pos": "VERB",
+     "fr": "neiger",
+     "en": "to snow",
+     "ar": "تصبّ الثلج",
+     "exDe": "Im Januar schneit es."
+    },
+    {
+     "de": "Regenschirm",
+     "art": "der",
+     "pl": "Regenschirme",
+     "pos": "NOUN",
+     "fr": "parapluie",
+     "en": "umbrella",
+     "ar": "مطريّة",
+     "exDe": "Wo ist mein Regenschirm?"
+    }
+   ]
+  },
+  "se-reperer/en-ville-panneaux": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Où est la pharmacie ?",
+      "en": "Where is the pharmacy?",
+      "ar": "وين الفارماسي؟"
+     },
+     "text": "Tourist: Entschuldigung, gibt es hier eine Apotheke?\nPassantin: Ja, gehen Sie geradeaus und dann links.\nTourist: Ist die Apotheke jetzt geöffnet?\nPassantin: Ja, bis achtzehn Uhr. Sie ist neben dem Supermarkt.\nTourist: Vielen Dank!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel est le chemin ?",
+        "en": "What is the way?",
+        "ar": "شنيّة الثنيّة؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, gehen Sie geradeaus und dann links. »",
+        "en": "In the text: “Ja, gehen Sie geradeaus und dann links.”",
+        "ar": "في النص: «Ja, gehen Sie geradeaus und dann links.»"
+       },
+       "opts": [
+        "links, dann rechts",
+        "geradeaus, dann links",
+        "geradeaus, dann rechts"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qu’y a-t-il à côté de la pharmacie ?",
+        "en": "What is next to the pharmacy?",
+        "ar": "شنوّة فمّا بحذا الفارماسي؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sie ist neben dem Supermarkt. »",
+        "en": "In the text: “Sie ist neben dem Supermarkt.”",
+        "ar": "في النص: «Sie ist neben dem Supermarkt.»"
+       },
+       "opts": [
+        "der Bahnhof",
+        "der Supermarkt",
+        "die Bank"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Die Apotheke ist geschlossen.",
+        "en": "True or false? Die Apotheke ist geschlossen.",
+        "ar": "صحيح ولا غالط؟ Die Apotheke ist geschlossen."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, bis achtzehn Uhr. »",
+        "en": "In the text: “Ja, bis achtzehn Uhr.”",
+        "ar": "في النص: «Ja, bis achtzehn Uhr.»"
+       }
+      }
+     ],
+     "voices": {
+      "Tourist": "m",
+      "Passantin": "f"
+     },
+     "audio": "/audio/a0/en-ville-panneaux-1-d248d9ee.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Panneaux",
+      "en": "Signs",
+      "ar": "بلايك"
+     },
+     "text": "Museum: geöffnet von 10 bis 17 Uhr. Montag geschlossen.\nRauchen verboten!\nNotausgang: links\nToiletten: erster Stock, rechts\nBitte nicht parken!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où sont les toilettes ?",
+        "en": "Where are the toilets?",
+        "ar": "وين التوالات؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Toiletten: erster Stock, rechts »",
+        "en": "In the text: “Toiletten: erster Stock, rechts”",
+        "ar": "في النص: «Toiletten: erster Stock, rechts»"
+       },
+       "opts": [
+        {
+         "fr": "au rez-de-chaussée",
+         "en": "on the ground floor",
+         "ar": "في الطابق الأرضي"
+        },
+        {
+         "fr": "au premier étage",
+         "en": "on the first floor",
+         "ar": "في الطاق الأوّل"
+        },
+        {
+         "fr": "à gauche",
+         "en": "on the left",
+         "ar": "على اليسار"
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Man darf hier rauchen.",
+        "en": "True or false? Man darf hier rauchen.",
+        "ar": "صحيح ولا غالط؟ Man darf hier rauchen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Rauchen verboten! »",
+        "en": "In the text: “Rauchen verboten!”",
+        "ar": "في النص: «Rauchen verboten!»"
+       }
+      },
+      {
+       "t": "fill",
+       "q": "Das Museum ist am ___ geschlossen.",
+       "ans": [
+        [
+         "Montag"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Montag geschlossen. »",
+        "en": "In the text: “Montag geschlossen.”",
+        "ar": "في النص: «Montag geschlossen.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Supermarkt",
+     "art": "der",
+     "pl": "Supermärkte",
+     "pos": "NOUN",
+     "fr": "supermarché",
+     "en": "supermarket",
+     "ar": "سوبيرمارشي",
+     "exDe": "Der Supermarkt ist links."
+    },
+    {
+     "de": "Bank",
+     "art": "die",
+     "pl": "Banken",
+     "pos": "NOUN",
+     "fr": "banque",
+     "en": "bank",
+     "ar": "بنك",
+     "exDe": "Wo ist die Bank?"
+    },
+    {
+     "de": "Post",
+     "art": "die",
+     "pos": "NOUN",
+     "fr": "poste",
+     "en": "post office",
+     "ar": "البوسطة",
+     "exDe": "Die Post ist geschlossen."
+    },
+    {
+     "de": "Museum",
+     "art": "das",
+     "pl": "Museen",
+     "pos": "NOUN",
+     "fr": "musée",
+     "en": "museum",
+     "ar": "متحف",
+     "exDe": "Das Museum ist groß."
+    },
+    {
+     "de": "Restaurant",
+     "art": "das",
+     "pl": "Restaurants",
+     "pos": "NOUN",
+     "fr": "restaurant",
+     "en": "restaurant",
+     "ar": "مطعم",
+     "exDe": "Das Restaurant ist gut."
+    },
+    {
+     "de": "Hotel",
+     "art": "das",
+     "pl": "Hotels",
+     "pos": "NOUN",
+     "fr": "hôtel",
+     "en": "hotel",
+     "ar": "نزل",
+     "exDe": "Wo ist das Hotel?"
+    },
+    {
+     "de": "Park",
+     "art": "der",
+     "pl": "Parks",
+     "pos": "NOUN",
+     "fr": "parc",
+     "en": "park",
+     "ar": "منتزه",
+     "exDe": "Der Park ist schön."
+    },
+    {
+     "de": "Markt",
+     "art": "der",
+     "pl": "Märkte",
+     "pos": "NOUN",
+     "fr": "marché",
+     "en": "market",
+     "ar": "مرشي",
+     "exDe": "Am Samstag ist Markt."
+    },
+    {
+     "de": "Toilette",
+     "art": "die",
+     "pl": "Toiletten",
+     "pos": "NOUN",
+     "fr": "toilettes",
+     "en": "toilet",
+     "ar": "توالات",
+     "exDe": "Wo ist die Toilette?"
+    },
+    {
+     "de": "Platz",
+     "art": "der",
+     "pl": "Plätze",
+     "pos": "NOUN",
+     "fr": "place",
+     "en": "square, place",
+     "ar": "بلاصة",
+     "exDe": "Der Platz ist groß."
+    },
+    {
+     "de": "neben",
+     "pos": "PREPOSITION",
+     "fr": "à côté de",
+     "en": "next to",
+     "ar": "بحذا",
+     "exDe": "Das Hotel ist neben der Bank."
+    },
+    {
+     "de": "dort",
+     "pos": "ADVERB",
+     "fr": "là-bas",
+     "en": "over there",
+     "ar": "غادي",
+     "exDe": "Dort ist der Park."
+    }
+   ]
+  },
+  "se-reperer/epeler-et-formulaire": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "L’inscription",
+      "en": "Registering",
+      "ar": "التسجيل"
+     },
+     "text": "Sekretärin: Guten Tag. Wie ist Ihr Nachname?\nNabil: Trabelsi.\nSekretärin: Buchstabieren Sie bitte.\nNabil: T, R, A, B, E, L, S, I.\nSekretärin: Danke. Und Ihr Geburtsort?\nNabil: Sousse. Das ist in Tunesien.\nSekretärin: Sind Sie verheiratet?\nNabil: Nein, ich bin ledig.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel est le nom de famille ?",
+        "en": "What is the surname?",
+        "ar": "شنوّة اللقب؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « T, R, A, B, E, L, S, I. »",
+        "en": "In the text: “T, R, A, B, E, L, S, I.”",
+        "ar": "في النص: «T, R, A, B, E, L, S, I.»"
+       },
+       "opts": [
+        "Trabelsi",
+        "Nabil",
+        "Sousse"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où est né Nabil ?",
+        "en": "Where was Nabil born?",
+        "ar": "وين تولد نبيل؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sousse. Das ist in Tunesien. »",
+        "en": "In the text: “Sousse. Das ist in Tunesien.”",
+        "ar": "في النص: «Sousse. Das ist in Tunesien.»"
+       },
+       "opts": [
+        "in Sousse",
+        "in Sfax",
+        "in Tunis"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Nabil ist ledig.",
+        "en": "True or false? Nabil ist ledig.",
+        "ar": "صحيح ولا غالط؟ Nabil ist ledig."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein, ich bin ledig. »",
+        "en": "In the text: “Nein, ich bin ledig.”",
+        "ar": "في النص: «Nein, ich bin ledig.»"
+       }
+      }
+     ],
+     "voices": {
+      "Sekretärin": "f",
+      "Nabil": "m"
+     },
+     "audio": "/audio/a0/epeler-et-formulaire-1-abe52c0b.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Un formulaire",
+      "en": "A form",
+      "ar": "إستمارة"
+     },
+     "text": "Vorname: Amira\nNachname: Jaziri\nGeburtsdatum: 14.05.2001\nGeburtsort: Bizerte\nStaatsangehörigkeit: tunesisch\nAdresse: Gartenstraße 7, 50667 Köln\nE-Mail: amira.jaziri@example.com",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "En quelle année Amira est-elle née ?",
+        "en": "In which year was Amira born?",
+        "ar": "في أنا عام تولدت أميرة؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Geburtsdatum: 14.05.2001 »",
+        "en": "In the text: “Geburtsdatum: 14.05.2001”",
+        "ar": "في النص: «Geburtsdatum: 14.05.2001»"
+       },
+       "opts": [
+        "2014",
+        "2005",
+        "2001"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Amira wohnt in der ___ 7.",
+       "ans": [
+        [
+         "Gartenstraße"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Adresse: Gartenstraße 7, 50667 Köln »",
+        "en": "In the text: “Adresse: Gartenstraße 7, 50667 Köln”",
+        "ar": "في النص: «Adresse: Gartenstraße 7, 50667 Köln»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel est le code postal ?",
+        "en": "What is the postcode?",
+        "ar": "شنوّة الكود بوستال؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Adresse: Gartenstraße 7, 50667 Köln »",
+        "en": "In the text: “Adresse: Gartenstraße 7, 50667 Köln”",
+        "ar": "في النص: «Adresse: Gartenstraße 7, 50667 Köln»"
+       },
+       "opts": [
+        "14052",
+        "50667",
+        "2001"
+       ],
+       "ok": 1
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Adresse",
+     "art": "die",
+     "pl": "Adressen",
+     "pos": "NOUN",
+     "fr": "adresse",
+     "en": "address",
+     "ar": "عنوان",
+     "exDe": "Wie ist Ihre Adresse?"
+    },
+    {
+     "de": "E-Mail",
+     "art": "die",
+     "pl": "E-Mails",
+     "pos": "NOUN",
+     "fr": "e-mail",
+     "en": "e-mail",
+     "ar": "إيمايل",
+     "exDe": "Meine E-Mail ist neu."
+    },
+    {
+     "de": "Hausnummer",
+     "art": "die",
+     "pl": "Hausnummern",
+     "pos": "NOUN",
+     "fr": "numéro (de rue)",
+     "en": "house number",
+     "ar": "نومرو الدار",
+     "exDe": "Die Hausnummer ist 7."
+    },
+    {
+     "de": "Geschlecht",
+     "art": "das",
+     "pl": "Geschlechter",
+     "pos": "NOUN",
+     "fr": "sexe, genre",
+     "en": "sex, gender",
+     "ar": "الجنس",
+     "exDe": "Geschlecht: weiblich."
+    },
+    {
+     "de": "Familienstand",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "situation familiale",
+     "en": "marital status",
+     "ar": "الحالة العائلية",
+     "exDe": "Familienstand: ledig."
+    },
+    {
+     "de": "Datum",
+     "art": "das",
+     "pl": "Daten",
+     "pos": "NOUN",
+     "fr": "date",
+     "en": "date",
+     "ar": "تاريخ",
+     "exDe": "Datum und Unterschrift, bitte."
+    }
+   ]
+  },
+  "examen-a0/examen-final-a0": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Écoute 1 : au cours",
+      "en": "Listening 1: in class",
+      "ar": "سماع 1: في الدرس"
+     },
+     "text": "Herr Roth: Guten Tag! Wie heißen Sie?\nSana: Guten Tag! Ich heiße Sana Mejri.\nHerr Roth: Woher kommen Sie, Frau Mejri?\nSana: Ich komme aus Tunesien, aus Gabès. Jetzt wohne ich in Dresden.\nHerr Roth: Welche Sprachen sprechen Sie?\nSana: Arabisch, Französisch und ein bisschen Deutsch.\nHerr Roth: Gut. Der Kurs ist am Dienstag und am Donnerstag um neun Uhr.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où habite Sana maintenant ?",
+        "en": "Where does Sana live now?",
+        "ar": "وين تسكن سناء توّة؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Jetzt wohne ich in Dresden. »",
+        "en": "In the text: “Jetzt wohne ich in Dresden.”",
+        "ar": "في النص: «Jetzt wohne ich in Dresden.»"
+       },
+       "opts": [
+        "in Gabès",
+        "in Dresden",
+        "in Tunis"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Sana spricht Englisch.",
+        "en": "True or false? Sana spricht Englisch.",
+        "ar": "صحيح ولا غالط؟ Sana spricht Englisch."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Arabisch, Französisch und ein bisschen Deutsch. »",
+        "en": "In the text: “Arabisch, Französisch und ein bisschen Deutsch.”",
+        "ar": "في النص: «Arabisch, Französisch und ein bisschen Deutsch.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quels jours a lieu le cours ?",
+        "en": "On which days is the course?",
+        "ar": "في أنا أيّام الدرس؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Der Kurs ist am Dienstag und am Donnerstag um neun Uhr. »",
+        "en": "In the text: “Der Kurs ist am Dienstag und am Donnerstag um neun Uhr.”",
+        "ar": "في النص: «Der Kurs ist am Dienstag und am Donnerstag um neun Uhr.»"
+       },
+       "opts": [
+        "Montag und Donnerstag",
+        "Dienstag und Donnerstag",
+        "Dienstag und Samstag"
+       ],
+       "ok": 1
+      }
+     ],
+     "voices": {
+      "Herr Roth": "m",
+      "Sana": "f"
+     },
+     "audio": "/audio/a0/examen-final-a0-1-09d08953.mp3"
+    },
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Écoute 2 : au café",
+      "en": "Listening 2: at the café",
+      "ar": "سماع 2: في القهوة"
+     },
+     "text": "Kellnerin: Bitte schön?\nGast: Ich möchte einen Kaffee ohne Milch und ein Käsebrot.\nKellnerin: Gern. Noch etwas?\nGast: Ja, ein Glas Wasser, bitte.\nKellnerin: Das macht neun Euro.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Comment veut-il son café ?",
+        "en": "How does he want his coffee?",
+        "ar": "كيفاش يحبّ قهوتو؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich möchte einen Kaffee ohne Milch und ein Käsebrot. »",
+        "en": "In the text: “Ich möchte einen Kaffee ohne Milch und ein Käsebrot.”",
+        "ar": "في النص: «Ich möchte einen Kaffee ohne Milch und ein Käsebrot.»"
+       },
+       "opts": [
+        "mit Milch",
+        "ohne Zucker",
+        "ohne Milch"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Der Gast möchte auch Wasser.",
+        "en": "True or false? Der Gast möchte auch Wasser.",
+        "ar": "صحيح ولا غالط؟ Der Gast möchte auch Wasser."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, ein Glas Wasser, bitte. »",
+        "en": "In the text: “Ja, ein Glas Wasser, bitte.”",
+        "ar": "في النص: «Ja, ein Glas Wasser, bitte.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien paie-t-il ?",
+        "en": "How much does he pay?",
+        "ar": "قدّاش يخلّص؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Das macht neun Euro. »",
+        "en": "In the text: “Das macht neun Euro.”",
+        "ar": "في النص: «Das macht neun Euro.»"
+       },
+       "opts": [
+        "9 Euro",
+        "10 Euro",
+        "8 Euro"
+       ],
+       "ok": 0
+      }
+     ],
+     "voices": {
+      "Kellnerin": "f",
+      "Gast": "m"
+     },
+     "audio": "/audio/a0/examen-final-a0-2-ddb576cd.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Lecture : un message de Paul",
+      "en": "Reading: a message from Paul",
+      "ar": "قراية: ميساج من باول"
+     },
+     "text": "Hallo Mehdi!\nWie geht’s? Ich bin jetzt in Wien. Die Stadt ist groß und sehr schön.\nMein Hotel ist klein, aber billig. Das Wetter ist schlecht: Es regnet und es sind nur neun Grad.\nMorgen gehe ich ins Museum. Am Sonntag fahre ich nach Hause.\nBis bald! Paul",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Comment est l’hôtel ?",
+        "en": "What is the hotel like?",
+        "ar": "كيفاش النزل؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Mein Hotel ist klein, aber billig. »",
+        "en": "In the text: “Mein Hotel ist klein, aber billig.”",
+        "ar": "في النص: «Mein Hotel ist klein, aber billig.»"
+       },
+       "opts": [
+        "klein und billig",
+        "klein und teuer",
+        "groß und schön"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Das Wetter ist gut.",
+        "en": "True or false? Das Wetter ist gut.",
+        "ar": "صحيح ولا غالط؟ Das Wetter ist gut."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Das Wetter ist schlecht »",
+        "en": "In the text: “Das Wetter ist schlecht”",
+        "ar": "في النص: «Das Wetter ist schlecht»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que fait Paul demain ?",
+        "en": "What is Paul doing tomorrow?",
+        "ar": "شنوّة يعمل باول غدوة؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Morgen gehe ich ins Museum. »",
+        "en": "In the text: “Morgen gehe ich ins Museum.”",
+        "ar": "في النص: «Morgen gehe ich ins Museum.»"
+       },
+       "opts": [
+        {
+         "fr": "Il rentre chez lui.",
+         "en": "He is going home.",
+         "ar": "يروّح للدار."
+        },
+        {
+         "fr": "Il va au cinéma.",
+         "en": "He is going to the cinema.",
+         "ar": "يمشي للسينما."
+        },
+        {
+         "fr": "Il va au musée.",
+         "en": "He is going to the museum.",
+         "ar": "يمشي للمتحف."
+        }
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Paul fährt am ___ nach Hause.",
+       "ans": [
+        [
+         "Sonntag"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Am Sonntag fahre ich nach Hause. »",
+        "en": "In the text: “Am Sonntag fahre ich nach Hause.”",
+        "ar": "في النص: «Am Sonntag fahre ich nach Hause.»"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

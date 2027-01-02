@@ -68,7 +68,7 @@ export class SpeakingPage {
   protected async record(): Promise<void> {
     this.discard();
     try {
-      await this.recorder.start(this.maxSeconds());
+      await this.recorder.start(this.maxSeconds(), () => void this.stop());
     } catch {
       this.toast.error(this.i18n.t('ai.error.mic'));
     }

@@ -95,6 +95,11 @@ class Exercise extends AuditedEntity {
   @Column(name = "error_tag", length = 60)
   String errorTag;
 
+  /** The listening clip or reading text this question is about, if any. */
+  @ManyToOne(fetch = FetchType.LAZY)
+  @JoinColumn(name = "passage_id")
+  Passage passage;
+
   @Column(nullable = false)
   Short points = 1;
 
@@ -117,6 +122,37 @@ class Exercise extends AuditedEntity {
     this.skill = skill;
     this.position = position;
   }
+}
+
+/** A listening clip (german = transcript) or a reading text. Written only by the content importer. */
+@Entity
+@Table(name = "lesson_passages")
+class Passage {
+  @Id UUID id;
+
+  @Column(name = "lesson_id", nullable = false)
+  UUID lessonId;
+
+  @Column(nullable = false, length = 16)
+  String kind;
+
+  @Column(nullable = false, length = 160)
+  String title;
+
+  @Column(nullable = false, columnDefinition = "text")
+  String german;
+
+  @Column(name = "audio_url", length = 300)
+  String audioUrl;
+
+  @Column(nullable = false)
+  Short position;
+
+  @JdbcTypeCode(SqlTypes.JSON)
+  @Column(nullable = false, columnDefinition = "jsonb")
+  Map<String, Map<String, String>> translations = new HashMap<>();
+
+  protected Passage() {}
 }
 
 @Entity

@@ -13,9 +13,11 @@ import type {
   Dashboard,
   Deck,
   Exercise,
+  ExerciseReview,
   Feedback,
   LessonDetail,
   LessonProgressResponse,
+  LessonWord,
   ModuleLessons,
   NotificationItem,
   Profile,
@@ -111,6 +113,10 @@ export class ExerciseApi {
   practice(lessonId: string): Observable<Exercise[]> {
     return this.http.get<Exercise[]>(`${API}/lessons/${encodeURIComponent(lessonId)}/exercises`);
   }
+  /** Due questions from completed lessons, mixed. */
+  review(limit = 15): Observable<ExerciseReview> {
+    return this.http.get<ExerciseReview>(`${API}/exercises/review`, { params: { limit } });
+  }
   submit(exerciseId: string, answer: AnswerPayload): Observable<Feedback> {
     return this.http.post<Feedback>(`${API}/exercises/${encodeURIComponent(exerciseId)}/submit`, {
       answer,
@@ -157,6 +163,9 @@ export class VocabularyApi {
   private readonly http = inject(HttpClient);
   deck(): Observable<Deck> {
     return this.http.get<Deck>(`${API}/vocabulary`);
+  }
+  lessonWords(lessonId: string): Observable<LessonWord[]> {
+    return this.http.get<LessonWord[]>(`${API}/vocabulary/lessons/${encodeURIComponent(lessonId)}`);
   }
   due(limit = 20): Observable<Deck> {
     return this.http.get<Deck>(`${API}/vocabulary/due`, { params: { limit } });

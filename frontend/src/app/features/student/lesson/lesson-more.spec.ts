@@ -34,10 +34,5 @@ describe('lesson "go further" box', () => {
     expect(a.rel).toContain('noopener');
     expect(el.querySelector('.lp-more')!.textContent).toContain('Lingolia');
     expect(el.querySelector('a[href="/app/library?level=B1"]')).toBeTruthy();
-    expect(el.querySelector('.lp-novideo')).toBeTruthy();
-  });
-
-  it('does not announce a missing video on exams', () => {
-    expect(render({ kind: 'EXAM' }).querySelector('.lp-novideo')).toBeNull();
   });
 });

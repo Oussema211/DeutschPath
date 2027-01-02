@@ -17,6 +17,7 @@ import type {
   Exercise,
   Feedback,
   LessonDetail,
+  Passage,
   Resource,
 } from '../../../core/api/models';
 import { I18nService } from '../../../core/i18n/i18n.service';
@@ -34,7 +35,9 @@ import { MarkdownPipe } from '../../../shared/markdown';
 import { PageState } from '../../../shared/page-state';
 import { ExerciseFeedback } from '../exercise/exercise-feedback';
 import { ExercisePlayer } from '../exercise/exercise-player';
+import { LessonWords } from './lesson-words';
 import { MediaPlayer } from './media-player';
+import { PassageView } from './passage-view';
 
 type StepId = 'learn' | 'practice' | 'check';
 
@@ -63,6 +66,8 @@ function scrollToTop(): void {
     ExercisePlayer,
     ExerciseFeedback,
     MediaPlayer,
+    LessonWords,
+    PassageView,
   ],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './lesson-page.html',
@@ -278,6 +283,28 @@ export class LessonPage {
       },
     });
   }
+
+  /** The passage is shown once, above the first of its questions. */
+  protected newPassage(i: number): Passage | null {
+    const list = this.assessment()?.exercises ?? [];
+    const p = list[i]?.passage ?? null;
+    return p && p.id !== list[i - 1]?.passage?.id ? p : null;
+  }
+
+  /** Share of points earned per skill in the last submission (answers awaiting review left out). */
+  protected readonly skillScores = computed(() => {
+    const list = this.assessment()?.exercises ?? [];
+    const sums = new Map<string, { earned: number; max: number }>();
+    for (const f of this.assessmentResult()?.feedback ?? []) {
+      const ex = list.find((e) => e.id === f.exerciseId);
+      if (!ex || f.result === 'PENDING_REVIEW') continue;
+      const s = sums.get(ex.skill) ?? { earned: 0, max: 0 };
+      s.earned += f.score * ex.points;
+      s.max += ex.points;
+      sums.set(ex.skill, s);
+    }
+    return [...sums].map(([skill, s]) => ({ skill, percent: Math.round((s.earned / s.max) * 100) }));
+  });
 
   protected exerciseTitle(exerciseId: string): string {
     return this.assessment()?.exercises.find((e) => e.id === exerciseId)?.prompt ?? '';

@@ -135,23 +135,36 @@ public class WritingCoach {
   // ------------------------------------------------------------------ commands ---------
 
   public Submission correct(UUID userId, String rawText, String rawTask, String explainIn) {
+    return correct(userId, rawText, rawTask, explainIn, null, 600);
+  }
+
+  /** A mock exam text: judged against the level of the exam, not the student's current level. */
+  public Submission correctExam(UUID userId, String rawText, String task, String examCefr, String explainIn) {
+    return correct(userId, rawText, task, explainIn, examCefr, 2000);
+  }
+
+  private Submission correct(
+      UUID userId, String rawText, String rawTask, String explainIn, String examCefr, int maxTask) {
     String text = clean(rawText);
     String task = rawTask == null || rawTask.isBlank() ? null : clean(rawTask);
     if (text.isEmpty()) throw ApiException.badRequest("EMPTY_TEXT", "Write your text first.");
     if (text.length() > props.limits().maxWritingChars()) {
       throw ApiException.badRequest("TEXT_TOO_LONG", "Your text is too long.");
     }
-    if (task != null && task.length() > 600) throw ApiException.badRequest("TASK_TOO_LONG", "The task is too long.");
+    if (task != null && task.length() > maxTask) throw ApiException.badRequest("TASK_TOO_LONG", "The task is too long.");
     if (text.split("\\s+").length < 3) throw ApiException.badRequest("TEXT_TOO_SHORT", "Write at least one full sentence.");
 
     StudentLevels.Learner learner = levels.learner(userId);
+    String cefr = examCefr != null ? examCefr : learner.cefr();
     String lang = StudentLevels.languageCode(explainIn, learner);
-    String key = AiGateway.cacheKey(PROMPT_VERSION, gateway.available() ? "on" : "off", learner.cefr(), lang, task, text);
+    String key = AiGateway.cacheKey(PROMPT_VERSION, gateway.available() ? "on" : "off", cefr, lang, task, text);
 
     Feedback feedback = gateway.cached(key, Duration.ofDays(30)).map(this::fromCache).orElse(null);
     if (feedback == null) {
       String input =
-          "Student CEFR level: " + learner.cefr() + "\n"
+          (examCefr != null
+                  ? "This text is a mock exam answer. Expected CEFR level (judge against it): " + cefr + "\n"
+                  : "Student CEFR level: " + cefr + "\n")
               + "Explanation language: " + StudentLevels.explanationLanguage(lang, learner) + "\n"
               + (task == null ? "Task: none (free writing)\n" : "Task given to the student:\n<<<\n" + task + "\n>>>\n")
               + "Student's text:\n<<<\n" + text + "\n>>>";
@@ -168,11 +181,11 @@ public class WritingCoach {
     if (feedback.isGerman()) {
       jdbc.update(
           "insert into ai_writing_submissions (id, user_id, task, text, cefr, score, feedback, created_at) values (?,?,?,?,?,?,?::jsonb,?)",
-          id, userId, task, text, learner.cefr(), score, write(feedback), Timestamp.from(now));
+          id, userId, task, text, cefr, score, write(feedback), Timestamp.from(now));
       recorder.recordFreePractice(userId, Skill.WRITING, score / 100.0,
           feedback.errors().stream().map(Correction::errorTag).filter(ErrorTagLabels::isKnown).toList());
     }
-    return new Submission(feedback.isGerman() ? id : null, task, text, learner.cefr(), score, feedback, now);
+    return new Submission(feedback.isGerman() ? id : null, task, text, cefr, score, feedback, now);
   }
 
   public List<SubmissionSummary> history(UUID userId) {

@@ -1,0 +1,1054 @@
+{
+ "slug": "b1-1",
+ "cefr": "B1",
+ "title": {
+  "fr": "Examen blanc B1 · n° 1",
+  "en": "B1 mock exam · no. 1",
+  "ar": "امتحان أبيض B1 · رقم 1"
+ },
+ "modules": [
+  {
+   "skill": "LESEN",
+   "minutes": 65,
+   "parts": [
+    {
+     "title": "Teil 1",
+     "instructions": "Lesen Sie den Text und die Aufgaben 1 bis 6. Sind die Aussagen richtig oder falsch?",
+     "options": [
+      {
+       "key": "Richtig",
+       "text": ""
+      },
+      {
+       "key": "Falsch",
+       "text": ""
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Mein erster Monat in Bremen",
+       "text": "Hallo ihr Lieben,\n\nendlich komme ich dazu, meinen Blog weiterzuschreiben. Seit genau vier Wochen lebe ich jetzt in Bremen und es ist so viel passiert!\n\nEigentlich sollte mich am Bahnhof mein neuer Mitbewohner Ole abholen. Ich stand mit zwei Koffern am Gleis und wartete eine halbe Stunde. Er hatte sich im Tag geirrt! Zum Glück hat mir eine ältere Dame erklärt, welche Straßenbahn ich nehmen musste, und ist sogar zwei Haltestellen mitgefahren. Ole war das so peinlich, dass er die ganze erste Woche für mich gekocht hat. Er kocht übrigens hervorragend.\n\nMeine Ausbildung zur Konditorin hat am Montag danach angefangen. Ich muss um vier Uhr aufstehen, das ist wirklich hart. Dafür bin ich um eins fertig und habe den ganzen Nachmittag frei. Meine Chefin ist streng, erklärt aber alles so oft, bis ich es verstanden habe. Nur an das schnelle Sprechen der Kollegen muss ich mich noch gewöhnen. Wenn sie untereinander Witze machen, lache ich manchmal einfach mit.\n\nLetzten Sonntag wollte ich Wäsche waschen, da klingelte sofort der Nachbar: Sonntags darf man die Waschmaschine in unserem Haus nicht benutzen. Ich wusste das nicht und habe mich entschuldigt. Am Abend habe ich ihm ein Stück von meinem ersten Apfelkuchen gebracht, und jetzt grüßt er mich immer als Erster.\n\nHeimweh habe ich natürlich auch, vor allem abends. Meine Mutter wollte mich schon im Oktober besuchen, aber ihr Visum ist noch nicht da. Nun hoffen wir auf Weihnachten.\n\nNächstes Mal erzähle ich euch von meinem Deutschkurs. Bis bald, eure Imen"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Ole kam nicht zum Bahnhof, weil er krank war.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "Er hatte sich im Tag geirrt!"
+      },
+      {
+       "question": "Eine fremde Frau half Imen, den Weg zu finden.",
+       "block": 0,
+       "answer": "Richtig",
+       "evidence": "Zum Glück hat mir eine ältere Dame erklärt, welche Straßenbahn ich nehmen musste"
+      },
+      {
+       "question": "Imen arbeitet bis zum Abend.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "Dafür bin ich um eins fertig und habe den ganzen Nachmittag frei."
+      },
+      {
+       "question": "Imen versteht ihre Kollegen nicht immer.",
+       "block": 0,
+       "answer": "Richtig",
+       "evidence": "Nur an das schnelle Sprechen der Kollegen muss ich mich noch gewöhnen."
+      },
+      {
+       "question": "Der Nachbar ist immer noch böse auf Imen.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "und jetzt grüßt er mich immer als Erster."
+      },
+      {
+       "question": "Imens Mutter war im Oktober in Bremen.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "aber ihr Visum ist noch nicht da."
+      }
+     ]
+    },
+    {
+     "title": "Teil 2",
+     "instructions": "Lesen Sie die beiden Texte aus der Presse und die Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "blocks": [
+      {
+       "title": "Busfahren zum Reden",
+       "text": "Seit dem Frühjahr fährt in der Kleinstadt Ahlen jeden Mittwoch ein ganz besonderer Bus. Er hält an keiner normalen Haltestelle und hat kein Ziel. Wer einsteigt, möchte sich unterhalten. „Plauderbus“ steht vorne auf der Anzeige.\n\nDie Idee hatte der Busfahrer Jürgen Lemke. Ihm war aufgefallen, dass manche älteren Fahrgäste mehrmals am Tag dieselbe Runde fuhren, obwohl sie nirgendwohin mussten. „Eine Frau sagte mir, ich sei der einzige Mensch, mit dem sie heute gesprochen habe. Das ging mir nicht mehr aus dem Kopf.“ Das Busunternehmen stellte ihm einen alten Bus zur Verfügung, in dem man sich an kleinen Tischen gegenübersitzt. Kaffee gibt es kostenlos, Kuchen bringen die Fahrgäste mit.\n\nInzwischen kommen nicht nur Rentner. Auch Studierende, die ihr Deutsch verbessern wollen, und junge Eltern steigen ein. Ab Herbst soll der Bus deshalb auch am Samstag fahren. Dafür sucht Lemke noch einen zweiten Fahrer, der gern zuhört."
+      },
+      {
+       "title": "Schulgarten statt Schulhof",
+       "text": "Wo früher Asphalt war, wachsen heute Tomaten, Kürbisse und Sonnenblumen: Die Schülerinnen und Schüler der Lindenschule haben ihren Pausenhof in einen Garten verwandelt. Begonnen hat das Projekt vor drei Jahren, als es im Sommer auf dem Hof so heiß wurde, dass die Kinder in der Pause im Gebäude bleiben mussten.\n\nJede Klasse ist für ein Beet verantwortlich. In den Ferien übernehmen Eltern und Nachbarn das Gießen, dafür dürfen sie etwas ernten. Den größten Teil des Gemüses verarbeitet jedoch die Schulküche. „Seitdem essen die Kinder viel mehr Salat“, berichtet die Köchin. „Was man selbst gepflanzt hat, lässt man nicht auf dem Teller liegen.“\n\nNicht alle waren von Anfang an begeistert. Einige Eltern fürchteten, dass der Unterricht leidet. Die Direktorin Anja Petri konnte sie überzeugen: In den Beeten wird gemessen, gerechnet und beobachtet, und die Ergebnisse in Biologie sind besser als früher. Im Mai hat die Schule dafür einen Preis der Landesregierung bekommen. Mit dem Geld soll ein Hühnerstall gebaut werden."
+      }
+     ],
+     "questions": [
+      {
+       "question": "In diesem Text geht es um …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "einen Bus, in dem Menschen miteinander sprechen können."
+        },
+        {
+         "key": "b",
+         "text": "eine neue Buslinie in die Nachbarstadt."
+        },
+        {
+         "key": "c",
+         "text": "einen Ausflug für Studierende."
+        }
+       ],
+       "answer": "a",
+       "evidence": "Wer einsteigt, möchte sich unterhalten."
+      },
+      {
+       "question": "Jürgen Lemke kam auf die Idee, weil …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "ältere Leute zu wenig Geld hatten."
+        },
+        {
+         "key": "b",
+         "text": "einige Fahrgäste ohne Ziel mitfuhren."
+        },
+        {
+         "key": "c",
+         "text": "sein alter Bus kaputt war."
+        }
+       ],
+       "answer": "b",
+       "evidence": "dass manche älteren Fahrgäste mehrmals am Tag dieselbe Runde fuhren, obwohl sie nirgendwohin mussten."
+      },
+      {
+       "question": "Ab Herbst …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "muss man für den Kaffee bezahlen."
+        },
+        {
+         "key": "b",
+         "text": "fährt nur noch ein Bus für Studierende."
+        },
+        {
+         "key": "c",
+         "text": "gibt es einen zusätzlichen Fahrtag."
+        }
+       ],
+       "answer": "c",
+       "evidence": "Ab Herbst soll der Bus deshalb auch am Samstag fahren."
+      },
+      {
+       "question": "Der Grund für das Projekt war …",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "ein Wunsch der Köchin."
+        },
+        {
+         "key": "b",
+         "text": "die Hitze auf dem Schulhof."
+        },
+        {
+         "key": "c",
+         "text": "ein Preis der Regierung."
+        }
+       ],
+       "answer": "b",
+       "evidence": "als es im Sommer auf dem Hof so heiß wurde"
+      },
+      {
+       "question": "Das meiste Gemüse …",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "wird in der Schule gegessen."
+        },
+        {
+         "key": "b",
+         "text": "bekommen die Nachbarn."
+        },
+        {
+         "key": "c",
+         "text": "wird auf dem Markt verkauft."
+        }
+       ],
+       "answer": "a",
+       "evidence": "Den größten Teil des Gemüses verarbeitet jedoch die Schulküche."
+      },
+      {
+       "question": "Was sagt der Text über den Unterricht?",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "Er fällt oft aus."
+        },
+        {
+         "key": "b",
+         "text": "Die Eltern finden ihn zu schwer."
+        },
+        {
+         "key": "c",
+         "text": "Die Kinder lernen in Biologie besser."
+        }
+       ],
+       "answer": "c",
+       "evidence": "und die Ergebnisse in Biologie sind besser als früher."
+      }
+     ]
+    },
+    {
+     "title": "Teil 3",
+     "instructions": "Lesen Sie die Situationen und die Anzeigen a bis j. Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige. Wählen Sie dort 0. Jede Anzeige passt nur einmal.",
+     "options": [
+      {
+       "key": "a",
+       "text": "Sprachtandem Nord: Kostenlose Treffen jeden Donnerstag ab 19 Uhr im Café Weltweit. Bring deine Sprache mit, wir finden deinen Partner."
+      },
+      {
+       "key": "b",
+       "text": "Deutsch intensiv: Prüfungskurs B1, Montag bis Freitag 9 bis 13 Uhr, vier Wochen, 480 Euro inklusive Bücher."
+      },
+      {
+       "key": "c",
+       "text": "Fahrradwerkstatt am Park: Wir reparieren Ihr Rad in 24 Stunden. Auch samstags geöffnet."
+      },
+      {
+       "key": "d",
+       "text": "Radküche: Reparieren Sie Ihr Fahrrad selbst! Werkzeug und Hilfe gratis, mittwochs 17 bis 20 Uhr."
+      },
+      {
+       "key": "e",
+       "text": "Kinderparadies: Betreuung für Kinder von 3 bis 6 Jahren, auch abends und am Wochenende."
+      },
+      {
+       "key": "f",
+       "text": "Umzug Blitz: Zwei starke Männer und ein Lkw, ab 59 Euro pro Stunde."
+      },
+      {
+       "key": "g",
+       "text": "Transporter zu vermieten: 45 Euro pro Tag, selbst fahren und sparen. Führerschein Klasse B genügt."
+      },
+      {
+       "key": "h",
+       "text": "Küche Orient: Lernen Sie an einem Abend fünf vegetarische Gerichte. Samstag, 18 Uhr, 35 Euro."
+      },
+      {
+       "key": "i",
+       "text": "Abendschule: Deutsch für die Prüfung B1, dienstags und donnerstags 18.30 bis 20.30 Uhr, zwölf Wochen."
+      },
+      {
+       "key": "j",
+       "text": "Partyservice Basar: Wir liefern warme und kalte Speisen für Ihre Feier ab 20 Personen."
+      },
+      {
+       "key": "0",
+       "text": "Keine passende Anzeige"
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Situationen",
+       "text": "Sie suchen für verschiedene Personen eine passende Anzeige in der Zeitung."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Amir arbeitet jeden Tag bis 17 Uhr und möchte die B1-Prüfung machen.",
+       "block": 0,
+       "answer": "i",
+       "evidence": "Abendschule: Deutsch für die Prüfung B1, dienstags und donnerstags 18.30 bis 20.30 Uhr"
+      },
+      {
+       "question": "Luisa möchte ohne Kosten Arabisch sprechen und dafür beim Deutschen helfen.",
+       "block": 0,
+       "answer": "a",
+       "evidence": "Kostenlose Treffen jeden Donnerstag ab 19 Uhr im Café Weltweit. Bring deine Sprache mit"
+      },
+      {
+       "question": "Pavels Fahrrad ist kaputt. Er möchte lernen, es selbst in Ordnung zu bringen.",
+       "block": 0,
+       "answer": "d",
+       "evidence": "Reparieren Sie Ihr Fahrrad selbst! Werkzeug und Hilfe gratis"
+      },
+      {
+       "question": "Familie Öz feiert mit 40 Gästen und hat keine Zeit zum Kochen.",
+       "block": 0,
+       "answer": "j",
+       "evidence": "Wir liefern warme und kalte Speisen für Ihre Feier ab 20 Personen."
+      },
+      {
+       "question": "Nina zieht um. Sie hat wenig Geld und fährt gern selbst.",
+       "block": 0,
+       "answer": "g",
+       "evidence": "45 Euro pro Tag, selbst fahren und sparen."
+      },
+      {
+       "question": "Herr Weber sucht jemanden, der am Nachmittag mit seinem Hund spazieren geht.",
+       "block": 0,
+       "answer": "0",
+       "evidence": "Keine passende Anzeige"
+      },
+      {
+       "question": "Frau Haddad arbeitet am Samstagabend und braucht jemanden für ihren vierjährigen Sohn.",
+       "block": 0,
+       "answer": "e",
+       "evidence": "Betreuung für Kinder von 3 bis 6 Jahren, auch abends und am Wochenende."
+      }
+     ]
+    },
+    {
+     "title": "Teil 4",
+     "instructions": "Lesen Sie die Kommentare. Ist die Person für ein Handyverbot in der Schule? Wählen Sie Ja oder Nein.",
+     "options": [
+      {
+       "key": "Ja",
+       "text": ""
+      },
+      {
+       "key": "Nein",
+       "text": ""
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Sollen Handys in der Schule verboten werden?",
+       "text": "Martin: Ich unterrichte seit zwanzig Jahren. Früher haben die Kinder in der Pause gespielt und gestritten, heute starren sie stumm auf den Bildschirm. Nichts gegen moderne Technik, aber in der Schule hat sie meiner Ansicht nach nichts verloren.\n\nSophie: Meine Tochter fährt allein mit dem Bus. Wenn er ausfällt, muss sie mich anrufen können. Manche sagen, früher ging es auch ohne. Früher gab es aber auch an jeder Ecke eine Telefonzelle!\n\nKerim: Natürlich stören Handys manchmal. Aber wer etwas nur verbietet, macht es doch erst richtig spannend. Kinder müssen lernen, vernünftig damit umzugehen, und wo sollen sie das tun, wenn nicht in der Schule?\n\nBeate: Mein Sohn hat protestiert, als seine Schule die Handys morgens eingesammelt hat. Nach drei Wochen erzählte er mir, dass er in der Pause jetzt Tischtennis spielt. Ich wünsche mir, dass alle Schulen so mutig sind.\n\nJan: Ich bin 15 und finde, wir werden wie Babys behandelt. Im Unterricht benutzen wir das Gerät als Wörterbuch und für Recherchen. Die Schulcomputer sind nämlich meistens kaputt.\n\nOlga: Als Ärztin sehe ich immer mehr Jugendliche mit Schlafproblemen und Nackenschmerzen. Einige Eltern meinen, man könne dagegen nichts tun. Doch, das kann man: sechs Stunden Pause am Tag wären ein guter Anfang.\n\nDenis: Es kommt ja bestimmt bald ein Gesetz dazu. Ich halte das für übertrieben. Jede Schule soll ihre Regeln mit Lehrern, Eltern und Schülern zusammen finden, statt den Kindern einfach alles wegzunehmen."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Martin",
+       "block": 0,
+       "answer": "Ja",
+       "evidence": "aber in der Schule hat sie meiner Ansicht nach nichts verloren."
+      },
+      {
+       "question": "Sophie",
+       "block": 0,
+       "answer": "Nein",
+       "evidence": "Wenn er ausfällt, muss sie mich anrufen können."
+      },
+      {
+       "question": "Kerim",
+       "block": 0,
+       "answer": "Nein",
+       "evidence": "Kinder müssen lernen, vernünftig damit umzugehen"
+      },
+      {
+       "question": "Beate",
+       "block": 0,
+       "answer": "Ja",
+       "evidence": "Ich wünsche mir, dass alle Schulen so mutig sind."
+      },
+      {
+       "question": "Jan",
+       "block": 0,
+       "answer": "Nein",
+       "evidence": "Im Unterricht benutzen wir das Gerät als Wörterbuch und für Recherchen."
+      },
+      {
+       "question": "Olga",
+       "block": 0,
+       "answer": "Ja",
+       "evidence": "sechs Stunden Pause am Tag wären ein guter Anfang."
+      },
+      {
+       "question": "Denis",
+       "block": 0,
+       "answer": "Nein",
+       "evidence": "statt den Kindern einfach alles wegzunehmen."
+      }
+     ]
+    },
+    {
+     "title": "Teil 5",
+     "instructions": "Sie informieren sich über die Regeln in einem Schwimmbad. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "blocks": [
+      {
+       "title": "Hausordnung Schwimmbad Seeblick",
+       "text": "Eintritt: Die Karten gelten nur am Tag des Kaufs. Wer das Bad verlässt, muss für einen neuen Besuch wieder bezahlen. Kinder unter sieben Jahren dürfen nur in Begleitung eines Erwachsenen ins Bad.\n\nKleidung: Im Wasser ist Badekleidung Pflicht. Auch Badekleidung, die den ganzen Körper bedeckt, ist erlaubt, wenn sie aus Badestoff ist. Duschen Sie bitte vor dem Schwimmen mit Seife.\n\nSchränke: Für die Schränke benötigen Sie eine Münze zu einem Euro, die Sie am Ende zurückbekommen. Schränke, die nach Betriebsschluss noch verschlossen sind, werden vom Personal geöffnet. Den Inhalt können Sie innerhalb von vier Wochen an der Kasse abholen.\n\nEssen und Trinken: Mitgebrachte Speisen dürfen Sie auf der Wiese und im Café-Bereich essen, jedoch nicht am Becken. Glasflaschen sind im ganzen Bad verboten.\n\nSicherheit: Springen ist nur am Sprungturm gestattet, und nur, wenn das Personal ihn geöffnet hat. Bei Gewitter müssen alle Gäste sofort das Außenbecken verlassen. Ein Anspruch auf Rückzahlung des Eintritts besteht in diesem Fall nicht."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Die Eintrittskarte …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "gilt eine ganze Woche."
+        },
+        {
+         "key": "b",
+         "text": "erlaubt es, mehrmals am Tag zu kommen."
+        },
+        {
+         "key": "c",
+         "text": "gilt nur für einen einzigen Besuch."
+        }
+       ],
+       "answer": "c",
+       "evidence": "Wer das Bad verlässt, muss für einen neuen Besuch wieder bezahlen."
+      },
+      {
+       "question": "Wenn man Sachen im Schrank vergisst, …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "kann man sie später an der Kasse bekommen."
+        },
+        {
+         "key": "b",
+         "text": "verliert man sie sofort."
+        },
+        {
+         "key": "c",
+         "text": "muss man das Personal am selben Tag anrufen."
+        }
+       ],
+       "answer": "a",
+       "evidence": "Den Inhalt können Sie innerhalb von vier Wochen an der Kasse abholen."
+      },
+      {
+       "question": "Eigenes Essen …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "ist im ganzen Bad verboten."
+        },
+        {
+         "key": "b",
+         "text": "darf man an bestimmten Orten essen."
+        },
+        {
+         "key": "c",
+         "text": "darf man auch am Becken essen."
+        }
+       ],
+       "answer": "b",
+       "evidence": "Mitgebrachte Speisen dürfen Sie auf der Wiese und im Café-Bereich essen"
+      },
+      {
+       "question": "Bei Gewitter …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "bekommt man sein Geld zurück."
+        },
+        {
+         "key": "b",
+         "text": "darf man nicht im Außenbecken bleiben."
+        },
+        {
+         "key": "c",
+         "text": "schließt das ganze Bad."
+        }
+       ],
+       "answer": "b",
+       "evidence": "Bei Gewitter müssen alle Gäste sofort das Außenbecken verlassen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "HOEREN",
+   "minutes": 40,
+   "parts": [
+    {
+     "title": "Teil 1",
+     "instructions": "Sie hören fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben.",
+     "blocks": [
+      {
+       "title": "Text 1",
+       "text": "Guten Tag, Herr Selmi, hier spricht die Zahnarztpraxis Doktor Engel. Sie haben am Donnerstag um neun Uhr dreißig einen Termin bei uns. Leider ist Frau Doktor Engel an diesem Tag auf einer Fortbildung. Wir könnten Ihnen stattdessen Freitag um elf Uhr anbieten oder den Montag danach um acht. Bitte rufen Sie uns bis morgen Mittag zurück und sagen Sie uns, was Ihnen besser passt. Und denken Sie bitte an Ihre Versichertenkarte, die hatten Sie beim letzten Mal vergessen. Auf Wiederhören.",
+       "voices": {
+        "": "f"
+       },
+       "audio": "/audio/b1/b1-1-1-ece5c6f1.mp3"
+      },
+      {
+       "title": "Text 2",
+       "text": "Und nun das Wetter für morgen, Samstag. Im Norden beginnt der Tag mit dichtem Nebel, der sich bis zum Mittag auflöst. Danach scheint die Sonne bei bis zu achtzehn Grad. Im Süden dagegen regnet es den ganzen Tag, in den Bergen fällt oberhalb von zweitausend Metern sogar Schnee. Autofahrer sollten dort Winterreifen benutzen. Am Sonntag wird es dann überall trocken und deutlich wärmer.",
+       "voices": {
+        "": "m"
+       },
+       "audio": "/audio/b1/b1-1-2-e0bb738f.mp3"
+      },
+      {
+       "title": "Text 3",
+       "text": "Liebe Kundinnen und Kunden, unser Markt schließt in fünfzehn Minuten. Bitte gehen Sie mit Ihren Einkäufen langsam zur Kasse. Heute haben wir noch ein besonderes Angebot für Sie: Alles aus unserer Bäckerei bekommen Sie jetzt zum halben Preis. Wegen des Feiertags bleibt unser Geschäft am Montag geschlossen. Ab Dienstag sind wir wieder wie gewohnt von sieben bis zweiundzwanzig Uhr für Sie da. Wir wünschen Ihnen ein schönes langes Wochenende.",
+       "voices": {
+        "": "f"
+       },
+       "audio": "/audio/b1/b1-1-3-e9af4439.mp3"
+      },
+      {
+       "title": "Text 4",
+       "text": "Hallo Sara, hier ist Felix. Du, wegen heute Abend: Ich komme doch nicht mit dem Auto, mein Bruder braucht es. Ich nehme den Zug und bin um zehn nach sieben am Hauptbahnhof. Kannst du mich dort abholen? Dann müssen wir nicht direkt vor dem Kino warten, der Film fängt ja erst um acht an. Die Karten habe ich schon gekauft, du kannst mir das Geld später geben. Ach ja, und bring einen Schirm mit, es soll regnen. Bis nachher!",
+       "voices": {
+        "": "m"
+       },
+       "audio": "/audio/b1/b1-1-4-c19c4a43.mp3"
+      },
+      {
+       "title": "Text 5",
+       "text": "Achtung, eine Verkehrsmeldung. Auf der A sieben zwischen Hannover und Hildesheim liegen nach einem Unfall Glasflaschen auf der Fahrbahn. Die Autobahn ist in Richtung Süden gesperrt. Die Aufräumarbeiten dauern voraussichtlich bis sechzehn Uhr. Der Stau ist zurzeit neun Kilometer lang. Die Polizei bittet Sie, die Strecke zu meiden und die Bundesstraße zu benutzen. Verletzt wurde bei dem Unfall glücklicherweise niemand.",
+       "voices": {
+        "": "f"
+       },
+       "audio": "/audio/b1/b1-1-5-7f51f6e4.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Der Termin am Donnerstag fällt aus.",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "a",
+       "evidence": "Leider ist Frau Doktor Engel an diesem Tag auf einer Fortbildung."
+      },
+      {
+       "question": "Herr Selmi soll …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "am Freitag um acht kommen."
+        },
+        {
+         "key": "b",
+         "text": "in der Praxis anrufen."
+        },
+        {
+         "key": "c",
+         "text": "eine neue Karte kaufen."
+        }
+       ],
+       "answer": "b",
+       "evidence": "Bitte rufen Sie uns bis morgen Mittag zurück"
+      },
+      {
+       "question": "Im Norden ist es am Nachmittag sonnig.",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "a",
+       "evidence": "Danach scheint die Sonne bei bis zu achtzehn Grad."
+      },
+      {
+       "question": "Am Sonntag …",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "regnet es im Süden weiter."
+        },
+        {
+         "key": "b",
+         "text": "schneit es überall."
+        },
+        {
+         "key": "c",
+         "text": "wird das Wetter im ganzen Land besser."
+        }
+       ],
+       "answer": "c",
+       "evidence": "Am Sonntag wird es dann überall trocken und deutlich wärmer."
+      },
+      {
+       "question": "Am Montag ist der Markt bis 22 Uhr geöffnet.",
+       "block": 2,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Wegen des Feiertags bleibt unser Geschäft am Montag geschlossen."
+      },
+      {
+       "question": "Billiger sind jetzt …",
+       "block": 2,
+       "options": [
+        {
+         "key": "a",
+         "text": "Brot und Kuchen."
+        },
+        {
+         "key": "b",
+         "text": "alle Lebensmittel."
+        },
+        {
+         "key": "c",
+         "text": "Obst und Gemüse."
+        }
+       ],
+       "answer": "a",
+       "evidence": "Alles aus unserer Bäckerei bekommen Sie jetzt zum halben Preis."
+      },
+      {
+       "question": "Felix kommt mit dem Zug.",
+       "block": 3,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "a",
+       "evidence": "Ich nehme den Zug und bin um zehn nach sieben am Hauptbahnhof."
+      },
+      {
+       "question": "Sara soll …",
+       "block": 3,
+       "options": [
+        {
+         "key": "a",
+         "text": "die Kinokarten kaufen."
+        },
+        {
+         "key": "b",
+         "text": "zum Bahnhof kommen."
+        },
+        {
+         "key": "c",
+         "text": "mit dem Auto fahren."
+        }
+       ],
+       "answer": "b",
+       "evidence": "Kannst du mich dort abholen?"
+      },
+      {
+       "question": "Bei dem Unfall wurden mehrere Menschen verletzt.",
+       "block": 4,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Verletzt wurde bei dem Unfall glücklicherweise niemand."
+      },
+      {
+       "question": "Autofahrer sollen …",
+       "block": 4,
+       "options": [
+        {
+         "key": "a",
+         "text": "neun Kilometer langsam fahren."
+        },
+        {
+         "key": "b",
+         "text": "bis 16 Uhr im Auto bleiben."
+        },
+        {
+         "key": "c",
+         "text": "eine andere Straße nehmen."
+        }
+       ],
+       "answer": "c",
+       "evidence": "die Strecke zu meiden und die Bundesstraße zu benutzen."
+      }
+     ],
+     "plays": 2
+    },
+    {
+     "title": "Teil 2",
+     "instructions": "Sie nehmen an einer Führung durch ein Museum teil. Sie hören den Text einmal. Wählen Sie die richtige Lösung a, b oder c.",
+     "blocks": [
+      {
+       "title": "Führung im Spielzeugmuseum",
+       "text": "Herzlich willkommen im Spielzeugmuseum! Mein Name ist Frau Jacobi und ich führe Sie in den nächsten sechzig Minuten durch unser Haus. Vorher ein paar Hinweise. Taschen und Rucksäcke lassen Sie bitte an der Garderobe, die Jacken können Sie mitnehmen, denn im Keller ist es kühl. Fotografieren dürfen Sie überall, aber bitte ohne Blitz, weil das Licht den alten Puppen schadet.\n\nDas Gebäude war übrigens nie eine Spielzeugfabrik, wie viele glauben. Bis neunzehnhundertsechzig wurden hier Schuhe hergestellt. Danach stand es lange leer, bis die Sammlerin Hilde Kranz es gekauft hat. Sie hatte zu Hause einfach keinen Platz mehr für ihre dreitausend Teddybären.\n\nWir beginnen im ersten Stock mit den Puppen. Das älteste Stück ist über zweihundert Jahre alt. Im zweiten Stock sehen Sie die Eisenbahnen. Dort dürfen die Kinder auch selbst spielen, und erfahrungsgemäß bleiben die Väter dort am längsten. Ganz zum Schluss gehen wir in den Keller, wo eine alte Werkstatt aufgebaut ist. Jeden Sonntag zeigt ein Meister, wie man einen Holzkreisel macht. Heute ist leider erst Samstag, aber Sie können an der Kasse eine Karte für morgen reservieren.\n\nNach der Führung haben Sie freie Zeit. Unser Café im Hof schließt allerdings schon um siebzehn Uhr. Wenn Sie etwas kaufen möchten, gehen Sie in den Laden am Ausgang. Mit Ihrer Eintrittskarte bekommen Sie dort zehn Prozent Rabatt. So, dann folgen Sie mir bitte zur Treppe.",
+       "voices": {
+        "": "f"
+       },
+       "audio": "/audio/b1/b1-1-6-3c321c3b.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Was sollen die Besucher an der Garderobe lassen?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "ihre Jacken"
+        },
+        {
+         "key": "b",
+         "text": "ihre Taschen"
+        },
+        {
+         "key": "c",
+         "text": "ihre Kameras"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Taschen und Rucksäcke lassen Sie bitte an der Garderobe"
+      },
+      {
+       "question": "Was war früher in dem Gebäude?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "eine Spielzeugfabrik"
+        },
+        {
+         "key": "b",
+         "text": "eine Schuhfabrik"
+        },
+        {
+         "key": "c",
+         "text": "das Wohnhaus von Hilde Kranz"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Bis neunzehnhundertsechzig wurden hier Schuhe hergestellt."
+      },
+      {
+       "question": "Wo dürfen Kinder selbst spielen?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "bei den Puppen"
+        },
+        {
+         "key": "b",
+         "text": "in der Werkstatt"
+        },
+        {
+         "key": "c",
+         "text": "bei den Eisenbahnen"
+        }
+       ],
+       "answer": "c",
+       "evidence": "Im zweiten Stock sehen Sie die Eisenbahnen. Dort dürfen die Kinder auch selbst spielen"
+      },
+      {
+       "question": "Was findet am Sonntag statt?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "eine Vorführung in der Werkstatt"
+        },
+        {
+         "key": "b",
+         "text": "eine kostenlose Führung"
+        },
+        {
+         "key": "c",
+         "text": "ein Verkauf von alten Puppen"
+        }
+       ],
+       "answer": "a",
+       "evidence": "Jeden Sonntag zeigt ein Meister, wie man einen Holzkreisel macht."
+      },
+      {
+       "question": "Was bekommt man mit der Eintrittskarte?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "einen Kaffee im Hof"
+        },
+        {
+         "key": "b",
+         "text": "eine Karte für morgen"
+        },
+        {
+         "key": "c",
+         "text": "einen günstigeren Preis im Laden"
+        }
+       ],
+       "answer": "c",
+       "evidence": "Mit Ihrer Eintrittskarte bekommen Sie dort zehn Prozent Rabatt."
+      }
+     ],
+     "plays": 1
+    },
+    {
+     "title": "Teil 3",
+     "instructions": "Sie hören ein Gespräch zwischen zwei Bekannten an der Bushaltestelle. Sie hören das Gespräch einmal. Sind die Aussagen richtig oder falsch?",
+     "options": [
+      {
+       "key": "Richtig",
+       "text": ""
+      },
+      {
+       "key": "Falsch",
+       "text": ""
+      }
+     ],
+     "blocks": [
+      {
+       "title": "An der Bushaltestelle",
+       "text": "Herr Lang: Meriem! Das ist ja eine Überraschung. Wir haben uns bestimmt zwei Jahre nicht gesehen.\nMeriem: Herr Lang! Stimmt, seit dem Ende des Deutschkurses nicht mehr. Unterrichten Sie noch?\nHerr Lang: Nein, ich bin seit dem Sommer in Rente. Am Anfang habe ich mich gelangweilt, aber jetzt lerne ich selbst etwas Neues: Arabisch!\nMeriem: Im Ernst? Wie läuft es denn?\nHerr Lang: Furchtbar. Jetzt weiß ich endlich, wie ihr euch mit dem Dativ gefühlt habt. Und was machen Sie? Wollten Sie nicht Krankenschwester werden?\nMeriem: Das wollte ich, ja. Aber während des Praktikums habe ich gemerkt, dass ich kein Blut sehen kann. Jetzt mache ich eine Ausbildung zur Optikerin, schon im zweiten Jahr.\nHerr Lang: Das passt doch wunderbar. Und wohnen Sie noch in dieser dunklen Wohnung am Bahnhof?\nMeriem: Zum Glück nicht. Ich bin mit meiner Schwester zusammengezogen, in die Gartenstraße. Die Wohnung ist klein, aber wir haben einen Balkon.\nHerr Lang: In der Gartenstraße? Da wohnt auch meine Tochter! Fahren Sie jetzt nach Hause?\nMeriem: Nein, ich muss zum Rathaus. Ich will mich für den Einbürgerungstest anmelden.\nHerr Lang: Den schaffen Sie sicher. Wenn Sie vorher üben möchten, rufen Sie mich an. Ich habe ja jetzt Zeit, und Sie könnten mir dafür bei den arabischen Buchstaben helfen.\nMeriem: Abgemacht! Oh, da kommt mein Bus. Haben Sie noch dieselbe Nummer?\nHerr Lang: Immer noch dieselbe. Viel Erfolg!",
+       "voices": {
+        "Herr Lang": "m",
+        "Meriem": "f"
+       },
+       "audio": "/audio/b1/b1-1-7-a6908cf3.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Meriem und Herr Lang kennen sich aus einem Sprachkurs.",
+       "block": 0,
+       "answer": "Richtig",
+       "evidence": "seit dem Ende des Deutschkurses nicht mehr."
+      },
+      {
+       "question": "Herr Lang arbeitet noch als Lehrer.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "Nein, ich bin seit dem Sommer in Rente."
+      },
+      {
+       "question": "Herr Lang findet Arabisch leicht.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "Wie läuft es denn? Furchtbar."
+      },
+      {
+       "question": "Meriem wird Krankenschwester.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "Jetzt mache ich eine Ausbildung zur Optikerin"
+      },
+      {
+       "question": "Meriem wohnt mit ihrer Schwester zusammen.",
+       "block": 0,
+       "answer": "Richtig",
+       "evidence": "Ich bin mit meiner Schwester zusammengezogen"
+      },
+      {
+       "question": "Meriem ist auf dem Weg nach Hause.",
+       "block": 0,
+       "answer": "Falsch",
+       "evidence": "Nein, ich muss zum Rathaus."
+      },
+      {
+       "question": "Die beiden wollen sich gegenseitig beim Lernen helfen.",
+       "block": 0,
+       "answer": "Richtig",
+       "evidence": "Sie könnten mir dafür bei den arabischen Buchstaben helfen."
+      }
+     ],
+     "plays": 1
+    },
+    {
+     "title": "Teil 4",
+     "instructions": "Sie hören eine Diskussion im Radio. Die Moderatorin spricht mit Frau Busch und Herrn Nasri über das Leben ohne Auto. Sie hören die Diskussion zweimal. Wer sagt was?",
+     "options": [
+      {
+       "key": "Moderatorin",
+       "text": ""
+      },
+      {
+       "key": "Frau Busch",
+       "text": ""
+      },
+      {
+       "key": "Herr Nasri",
+       "text": ""
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Leben ohne Auto",
+       "text": "Moderatorin: Guten Abend! Kann man heute ohne eigenes Auto leben? Darüber spreche ich mit Erika Busch, Lehrerin aus einem Dorf bei Kassel, und Sami Nasri, Koch in Berlin. Ich selbst habe mein Auto letztes Jahr verkauft und ärgere mich nur, wenn es regnet. Herr Nasri, wie ist es bei Ihnen?\nHerr Nasri: Ich hatte noch nie eins. In Berlin würde ich länger einen Parkplatz suchen, als ich mit der U-Bahn fahre. Nur nachts nach der Arbeit ist es manchmal schwierig, dann fahren kaum Bahnen.\nFrau Busch: Sehen Sie, und bei uns fahren auch am Tag kaum welche! Der erste Bus kommt um acht, da hat mein Unterricht schon begonnen. Ich hätte gern eine Alternative, aber es gibt keine.\nModeratorin: Haben Sie schon einmal über eine Fahrgemeinschaft nachgedacht?\nFrau Busch: Das mache ich sogar. Zwei Kollegen steigen unterwegs ein, und wir teilen die Kosten. Das klappt gut, solange keiner krank wird.\nHerr Nasri: Für mich ist auch das Geld ein Grund. Ein Auto kostet doch mindestens dreihundert Euro im Monat. Davon mache ich lieber zweimal im Jahr Urlaub.\nModeratorin: Und wie transportieren Sie schwere Dinge, zum Beispiel einen Schrank?\nHerr Nasri: Dann leihe ich mir für ein paar Stunden ein Auto. Das kommt vielleicht dreimal im Jahr vor.\nFrau Busch: In der Stadt würde ich es genauso machen. Auf dem Land müsste die Politik zuerst mehr Busse bezahlen. Erst danach darf man den Leuten sagen, dass sie ihr Auto verkaufen sollen.\nModeratorin: Viele Hörer schreiben uns, dass Elektroautos die Lösung sind. Ich bin da skeptisch, denn im Stau steht man damit auch.\nHerr Nasri: Genau! Wir brauchen nicht andere Autos, sondern weniger. Dann hätten Kinder auch wieder Platz zum Spielen auf der Straße.",
+       "voices": {
+        "Moderatorin": "h",
+        "Frau Busch": "f",
+        "Herr Nasri": "m"
+       },
+       "audio": "/audio/b1/b1-1-8-b3c7622c.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Ich besitze seit letztem Jahr kein Auto mehr.",
+       "block": 0,
+       "answer": "Moderatorin",
+       "evidence": "Ich selbst habe mein Auto letztes Jahr verkauft"
+      },
+      {
+       "question": "In der Nacht ist es ohne Auto manchmal problematisch.",
+       "block": 0,
+       "answer": "Herr Nasri",
+       "evidence": "Nur nachts nach der Arbeit ist es manchmal schwierig"
+      },
+      {
+       "question": "Öffentliche Verkehrsmittel fahren für meine Arbeit zu spät.",
+       "block": 0,
+       "answer": "Frau Busch",
+       "evidence": "Der erste Bus kommt um acht, da hat mein Unterricht schon begonnen."
+      },
+      {
+       "question": "Ich fahre zusammen mit anderen zur Arbeit.",
+       "block": 0,
+       "answer": "Frau Busch",
+       "evidence": "Zwei Kollegen steigen unterwegs ein, und wir teilen die Kosten."
+      },
+      {
+       "question": "Ich gebe mein Geld lieber für Reisen aus.",
+       "block": 0,
+       "answer": "Herr Nasri",
+       "evidence": "Davon mache ich lieber zweimal im Jahr Urlaub."
+      },
+      {
+       "question": "Zuerst muss es auf dem Land bessere Verbindungen geben.",
+       "block": 0,
+       "answer": "Frau Busch",
+       "evidence": "Auf dem Land müsste die Politik zuerst mehr Busse bezahlen."
+      },
+      {
+       "question": "Elektroautos lösen das Problem meiner Meinung nach nicht.",
+       "block": 0,
+       "answer": "Moderatorin",
+       "evidence": "Ich bin da skeptisch, denn im Stau steht man damit auch."
+      },
+      {
+       "question": "Mit weniger Verkehr wäre mehr Platz für Kinder.",
+       "block": 0,
+       "answer": "Herr Nasri",
+       "evidence": "Dann hätten Kinder auch wieder Platz zum Spielen auf der Straße."
+      }
+     ],
+     "plays": 2
+    }
+   ]
+  },
+  {
+   "skill": "SCHREIBEN",
+   "minutes": 60,
+   "parts": [
+    {
+     "title": "Aufgabe 1: E-Mail an einen Freund",
+     "instructions": "Sie haben vor einer Woche eine Wohnung in Deutschland bezogen. Ein Freund konnte beim Umzug nicht helfen, weil er krank war.\n– Beschreiben Sie: Wie ist die neue Wohnung?\n– Begründen Sie: Was gefällt Ihnen dort am besten und warum?\n– Machen Sie einen Vorschlag für ein Treffen.\nSchreiben Sie eine E-Mail (circa 80 Wörter). Schreiben Sie etwas zu allen drei Punkten. Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).",
+     "points": 40,
+     "model": [
+      "Lieber Jonas,",
+      "wie geht es dir? Ich hoffe, du bist wieder gesund. Seit einer Woche wohne ich in meiner neuen Wohnung. Sie liegt im dritten Stock und hat zwei helle Zimmer, eine kleine Küche und ein Bad. Am besten gefällt mir der Balkon, weil ich dort morgens in der Sonne frühstücken kann. Leider fehlen noch ein paar Möbel, aber es ist schon sehr gemütlich.",
+      "Hast du am Samstagabend Zeit? Dann zeige ich dir die Wohnung und koche Couscous für uns. Sag mir bitte bis Donnerstag Bescheid.",
+      "Viele Grüße",
+      "Mariem"
+     ],
+     "words": 80
+    },
+    {
+     "title": "Aufgabe 2: Meinung im Online-Gästebuch",
+     "instructions": "Sie haben im Fernsehen eine Diskussion zum Thema „Sollten Geschäfte auch am Sonntag öffnen?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:\n„Sonntags will ich in Ruhe einkaufen, unter der Woche habe ich keine Zeit. Die Geschäfte sollten jeden Tag öffnen!“ (Torsten)\nSchreiben Sie nun Ihre Meinung zum Thema (circa 80 Wörter).",
+     "points": 40,
+     "model": [
+      "Ich verstehe Torsten gut, denn viele Menschen arbeiten von Montag bis Samstag und haben wenig Zeit. Trotzdem bin ich dagegen, dass alle Geschäfte am Sonntag öffnen.",
+      "Erstens brauchen auch Verkäuferinnen und Verkäufer einen freien Tag, den sie mit ihrer Familie verbringen können. Zweitens ist ein ruhiger Tag gut für alle. In meinem Heimatland sind viele Läden auch sonntags geöffnet, und deshalb hat mein Onkel, der einen Laden hat, fast nie frei.",
+      "Ein guter Kompromiss wäre, dass nur Bäckereien und kleine Lebensmittelläden für ein paar Stunden öffnen."
+     ],
+     "words": 80
+    },
+    {
+     "title": "Aufgabe 3: E-Mail an die Kursleiterin",
+     "instructions": "Ihre Kursleiterin, Frau Wolter, hat Sie zu einem persönlichen Gespräch über Ihre Prüfung eingeladen. Zu dem Termin können Sie aber nicht kommen.\nSchreiben Sie an Frau Wolter. Entschuldigen Sie sich höflich und berichten Sie, warum Sie nicht kommen können (circa 40 Wörter). Vergessen Sie nicht die Anrede und den Gruß am Schluss.",
+     "points": 20,
+     "model": [
+      "Sehr geehrte Frau Wolter,",
+      "vielen Dank für die Einladung zum Gespräch. Leider kann ich am Mittwoch nicht kommen, weil ich um diese Zeit einen wichtigen Termin bei der Ausländerbehörde habe. Ich bitte um Entschuldigung. Hätten Sie vielleicht am Donnerstag nach dem Unterricht Zeit?",
+      "Mit freundlichen Grüßen",
+      "Sami Dridi"
+     ],
+     "words": 40
+    }
+   ]
+  },
+  {
+   "skill": "SPRECHEN",
+   "minutes": 15,
+   "parts": [
+    {
+     "title": "Teil 1: Gemeinsam etwas planen",
+     "instructions": "Ein Freund aus Ihrem Deutschkurs hat bald Geburtstag. Sie wollen zusammen mit einer anderen Person eine Überraschungsfeier planen.\nSprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie so, als ob die andere Person vor Ihnen sitzt.\n– Wann und wo feiern?\n– Was essen und trinken?\n– Welches Geschenk?\n– Wer macht was?",
+     "points": 28,
+     "model": [
+      "Ich habe eine Idee: Wir könnten am Samstag bei mir feiern, was meinst du?",
+      "Das ist ein guter Vorschlag, aber am Samstag muss er vielleicht arbeiten. Wie wäre es mit Sonntagnachmittag?",
+      "Ich backe einen Kuchen, und du kümmerst dich um die Getränke, einverstanden?",
+      "Gut, dann machen wir es so: …"
+     ],
+     "seconds": 90
+    },
+    {
+     "title": "Teil 2: Ein Thema präsentieren",
+     "instructions": "Thema: „Braucht man im Urlaub das Internet?“\nPräsentieren Sie das Thema. Sprechen Sie zu allen fünf Punkten:\n– Stellen Sie Ihr Thema vor und erklären Sie den Aufbau.\n– Berichten Sie von Ihren persönlichen Erfahrungen.\n– Berichten Sie von der Situation in Ihrem Heimatland.\n– Nennen Sie Vor- und Nachteile und sagen Sie Ihre Meinung.\n– Beenden Sie die Präsentation und bedanken Sie sich.",
+     "points": 40,
+     "model": [
+      "Ich möchte heute über das Thema „Braucht man im Urlaub das Internet?“ sprechen. Zuerst erzähle ich von meinen Erfahrungen, …",
+      "Letzten Sommer war ich in …, und dort hatte ich eine Woche lang kein Netz. Am Anfang …",
+      "In meinem Heimatland ist es üblich, dass …",
+      "Ein Vorteil ist, dass … Ein Nachteil ist aber, dass … Meiner Meinung nach …",
+      "Damit komme ich zum Ende. Vielen Dank fürs Zuhören. Haben Sie Fragen?"
+     ],
+     "seconds": 120
+    },
+    {
+     "title": "Teil 3: Über ein Thema sprechen",
+     "instructions": "Ihre Partnerin hat gerade eine Präsentation zum Thema „Soll man Haustiere in der Wohnung halten?“ gehalten. Sie war gut, aber ein Beispiel haben Sie nicht verstanden.\n– Geben Sie eine Rückmeldung: Wie hat Ihnen die Präsentation gefallen? Was war neu oder interessant?\n– Stellen Sie eine Frage zum Thema.\n– Sagen Sie kurz, wie Sie selbst darüber denken.",
+     "points": 32,
+     "model": [
+      "Vielen Dank für deine Präsentation. Sie hat mir gut gefallen, besonders interessant fand ich, dass …",
+      "Eine Frage habe ich noch: Kannst du noch einmal erklären, warum …?",
+      "Ich sehe das ähnlich / etwas anders, denn …"
+     ],
+     "seconds": 60
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1144 @@
+{
+ "slug": "b2-1",
+ "cefr": "B2",
+ "title": {
+  "fr": "Examen blanc B2 · n° 1",
+  "en": "B2 mock exam · no. 1",
+  "ar": "امتحان أبيض B2 · رقم 1"
+ },
+ "modules": [
+  {
+   "skill": "LESEN",
+   "minutes": 65,
+   "parts": [
+    {
+     "title": "Teil 1",
+     "instructions": "Sie lesen in einem Forum, wie vier Menschen über das Arbeiten von zu Hause denken. Auf welche Person treffen die Aussagen zu? Die Personen können mehrmals gewählt werden.",
+     "options": [
+      {
+       "key": "a",
+       "text": "Nadja"
+      },
+      {
+       "key": "b",
+       "text": "Thorsten"
+      },
+      {
+       "key": "c",
+       "text": "Ilse"
+      },
+      {
+       "key": "d",
+       "text": "Karim"
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Homeoffice: Segen oder Fluch?",
+       "text": "a) Nadja: Als mein Arbeitgeber vor vier Jahren das Büro halbierte und uns nach Hause schickte, war ich begeistert. Anderthalb Stunden Fahrt täglich fielen weg, ich konnte meine Tochter von der Kita abholen und nach dem Abendessen weiterarbeiten. Genau darin liegt allerdings die Tücke. Irgendwann beantwortete ich um halb elf noch Mails, und niemand hatte mich dazu gezwungen. Inzwischen klappe ich den Rechner um sechs zu und stelle ihn in den Schrank. Wirklich in den Schrank, sonst funktioniert es nicht. Zurück ins Großraumbüro möchte ich trotzdem um keinen Preis.\n\nb) Thorsten: Ich leite ein Team von zwölf Leuten und gebe zu, dass ich anfangs misstrauisch war. Arbeiten die überhaupt, wenn ich sie nicht sehe? Die Zahlen haben mich eines Besseren belehrt, wir sind sogar produktiver geworden. Was mir Sorgen macht, sind die Neuen. Wie man mit einem schwierigen Kunden umgeht, lernt man nicht aus einem Handbuch, sondern weil man zufällig danebensitzt, wenn die Kollegin telefoniert. Deshalb verlange ich im ersten halben Jahr drei Tage Anwesenheit pro Woche. Das hat mir keine Freunde gemacht.\n\nc) Ilse: Bei uns in der Pflege stellt sich die Frage gar nicht, und das sollte man in dieser Debatte einmal erwähnen. Ich kann niemanden per Videokonferenz waschen. Wenn im Radio wieder über die „neue Arbeitswelt“ geschwärmt wird, fühle ich mich schlicht vergessen. Missgönnen will ich es keinem. Aber vielleicht könnte man uns, die jeden Tag hinmüssen, wenigstens mehr Urlaubstage geben, sozusagen als Ausgleich für die Fahrzeit.\n\nd) Karim: Ich bin vor zwei Jahren für meine Stelle nach Nürnberg gezogen und kannte dort niemanden. Dass die Firma ausschließlich von zu Hause arbeitet, hielt ich zunächst für einen Vorteil. Nach drei Monaten sprach ich mit der Zimmerpflanze. Heute miete ich einen Schreibtisch in einer Bürogemeinschaft, was mich zwar 180 Euro im Monat kostet, mir aber zwei gute Freunde und ein deutlich besseres Deutsch eingebracht hat. Die Technik war nie das Problem, es war die Stille."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Wer musste seine ursprüngliche Meinung aufgrund von Ergebnissen ändern?",
+       "block": 0,
+       "answer": "b",
+       "evidence": "Die Zahlen haben mich eines Besseren belehrt"
+      },
+      {
+       "question": "Wer hat eine feste Gewohnheit eingeführt, um Arbeit und Freizeit zu trennen?",
+       "block": 0,
+       "answer": "a",
+       "evidence": "Inzwischen klappe ich den Rechner um sechs zu und stelle ihn in den Schrank."
+      },
+      {
+       "question": "Wer gibt eigenes Geld aus, um nicht allein zu arbeiten?",
+       "block": 0,
+       "answer": "d",
+       "evidence": "Heute miete ich einen Schreibtisch in einer Bürogemeinschaft"
+      },
+      {
+       "question": "Wer weist darauf hin, dass das Thema viele Berufe nicht betrifft?",
+       "block": 0,
+       "answer": "c",
+       "evidence": "Ich kann niemanden per Videokonferenz waschen."
+      },
+      {
+       "question": "Wer hält persönliche Anwesenheit für das Lernen am Arbeitsplatz für nötig?",
+       "block": 0,
+       "answer": "b",
+       "evidence": "sondern weil man zufällig danebensitzt, wenn die Kollegin telefoniert."
+      },
+      {
+       "question": "Wer schlägt eine Entschädigung für bestimmte Beschäftigte vor?",
+       "block": 0,
+       "answer": "c",
+       "evidence": "wenigstens mehr Urlaubstage geben"
+      },
+      {
+       "question": "Wer hat durch das Homeoffice mehr Zeit für die Familie gewonnen?",
+       "block": 0,
+       "answer": "a",
+       "evidence": "ich konnte meine Tochter von der Kita abholen"
+      },
+      {
+       "question": "Wer hat sich mit einer Entscheidung unbeliebt gemacht?",
+       "block": 0,
+       "answer": "b",
+       "evidence": "Das hat mir keine Freunde gemacht."
+      },
+      {
+       "question": "Wer litt unter der Einsamkeit?",
+       "block": 0,
+       "answer": "d",
+       "evidence": "Nach drei Monaten sprach ich mit der Zimmerpflanze."
+      }
+     ]
+    },
+    {
+     "title": "Teil 2",
+     "instructions": "Sie lesen in einer Zeitschrift einen Artikel über Stadtbäume. Welche Sätze passen in die Lücken? Zwei Sätze passen nicht.",
+     "options": [
+      {
+       "key": "a",
+       "text": "Das liegt vor allem daran, dass ihre Wurzeln kaum Platz haben."
+      },
+      {
+       "key": "b",
+       "text": "Dafür bekommen sie ein Schild mit ihrem Namen am Stamm."
+      },
+      {
+       "key": "c",
+       "text": "Trotzdem werden jedes Jahr mehr Bäume gefällt als gepflanzt."
+      },
+      {
+       "key": "d",
+       "text": "Dort wachsen die Kandidaten unter verschärften Bedingungen."
+      },
+      {
+       "key": "e",
+       "text": "Ein einziger alter Baum leistet dabei so viel wie mehrere Klimaanlagen."
+      },
+      {
+       "key": "f",
+       "text": "Sie stammen ursprünglich aus wärmeren Regionen."
+      },
+      {
+       "key": "g",
+       "text": "Deshalb dürfen Hunde im Park nur noch an der Leine laufen."
+      },
+      {
+       "key": "h",
+       "text": "Die Blätter werden anschließend als Tierfutter verkauft."
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Kandidaten für den heißen Sommer",
+       "text": "An einem Julinachmittag zeigt das Thermometer auf dem Rathausplatz 41 Grad, im Schatten der alten Linde nebenan sind es acht Grad weniger. Bäume kühlen die Luft, indem sie Wasser verdunsten. [1] Für Städte, in denen die Sommer immer heißer werden, sind sie daher unverzichtbar.\n\nAusgerechnet den Bäumen selbst geht es jedoch schlecht. Ein Straßenbaum wird im Durchschnitt nur halb so alt wie sein Verwandter im Wald. [2] Hinzu kommen Streusalz im Winter, Abgase und immer längere Trockenzeiten. In vielen Städten ist die Bilanz ernüchternd. [3] Ein junger Baum braucht außerdem Jahrzehnte, bis er die Leistung eines alten erreicht.\n\nFachleute suchen deshalb nach Arten, die mit dem künftigen Klima zurechtkommen. In einer Versuchsanlage bei Würzburg stehen dreißig verschiedene Sorten in Reih und Glied. [4] Im Sommer werden sie absichtlich nicht gegossen, im Winter dem Frost ausgesetzt. Besonders gut schlagen sich bislang Hopfenbuche und Silberlinde. [5] Kritiker geben zu bedenken, dass heimische Insekten mit fremden Bäumen wenig anfangen können. Deshalb wird meist gemischt gepflanzt.\n\nOhne Hilfe der Bevölkerung geht es aber nicht. In Leverbach kann jeder die Patenschaft für einen jungen Baum übernehmen. Die Paten verpflichten sich, ihn in Trockenzeiten zweimal wöchentlich zu gießen. [6] Über siebenhundert Menschen machen bereits mit, und angeblich wird unter den Nachbarn streng kontrolliert, wer seine Gießkanne vergisst."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Lücke 1",
+       "block": 0,
+       "answer": "e",
+       "evidence": "Bäume kühlen die Luft, indem sie Wasser verdunsten."
+      },
+      {
+       "question": "Lücke 2",
+       "block": 0,
+       "answer": "a",
+       "evidence": "Ein Straßenbaum wird im Durchschnitt nur halb so alt wie sein Verwandter im Wald."
+      },
+      {
+       "question": "Lücke 3",
+       "block": 0,
+       "answer": "c",
+       "evidence": "In vielen Städten ist die Bilanz ernüchternd."
+      },
+      {
+       "question": "Lücke 4",
+       "block": 0,
+       "answer": "d",
+       "evidence": "Im Sommer werden sie absichtlich nicht gegossen, im Winter dem Frost ausgesetzt."
+      },
+      {
+       "question": "Lücke 5",
+       "block": 0,
+       "answer": "f",
+       "evidence": "dass heimische Insekten mit fremden Bäumen wenig anfangen können."
+      },
+      {
+       "question": "Lücke 6",
+       "block": 0,
+       "answer": "b",
+       "evidence": "Die Paten verpflichten sich, ihn in Trockenzeiten zweimal wöchentlich zu gießen."
+      }
+     ]
+    },
+    {
+     "title": "Teil 3",
+     "instructions": "Sie lesen in einer Zeitung einen Artikel über das Warten. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "blocks": [
+      {
+       "title": "Die Kunst des Wartens",
+       "text": "Der Flughafen einer amerikanischen Großstadt erhielt einst, so erzählt man es gern in Managerseminaren, massenhaft Beschwerden über die Gepäckausgabe. Die Reisenden fanden, sie müssten zu lange auf ihre Koffer warten. Man stellte mehr Personal ein, die Wartezeit sank auf acht Minuten, die Beschwerden blieben. Daraufhin verlegte man das Gepäckband ans andere Ende des Gebäudes. Die Passagiere liefen nun sechs Minuten und warteten zwei. Niemand beklagte sich mehr.\n\nOb sich die Geschichte genau so zugetragen hat, sei dahingestellt. Was sie veranschaulicht, ist gut belegt: Nicht die Dauer des Wartens quält uns, sondern die Leere. Wer beschäftigt ist, schätzt dieselbe Zeitspanne deutlich kürzer ein. Ebenso entscheidend ist, ob wir wissen, woran wir sind. Zehn angekündigte Minuten erscheinen erträglicher als fünf ungewisse. Die Anzeigetafel an der Bushaltestelle beschleunigt keinen einzigen Bus, und doch gehört sie zu den beliebtesten Erfindungen des Nahverkehrs.\n\nDass Warten auch eine Frage der Macht ist, wird seltener ausgesprochen. Wer wichtig ist, lässt warten; wer wenig zählt, sitzt auf dem Flur. Die Soziologin Gesa Hinrichs hat monatelang die Wartezimmer von Behörden beobachtet. Am meisten habe sie überrascht, wie sehr sich Menschen dort verändern. „Nach einer Stunde senken sie die Stimme. Nach zwei entschuldigen sie sich, wenn sie aufgerufen werden.“ Die Ämter könnten das mit einfachen Mitteln ändern, meint sie, etwa durch verbindliche Termine. Oft fehle es nicht am Geld, sondern am Bewusstsein.\n\nGleichzeitig droht das Warten zu verschwinden. Sobald irgendwo eine Lücke entsteht, an der Ampel, im Aufzug, greifen wir zum Telefon. Manche Forscher sehen darin einen Verlust. Wenn der Geist nichts zu tun habe, beginne er zu wandern, und gerade dabei kämen Menschen auf ungewöhnliche Ideen. In Experimenten erwiesen sich Versuchspersonen, die zuvor eine eintönige Aufgabe erledigt hatten, als einfallsreicher.\n\nDie Autorin dieser Zeilen hat es ausprobiert und eine Woche lang an jeder Haltestelle das Handy in der Tasche gelassen. Am ersten Tag war es unerträglich. Am dritten fiel ihr auf, dass der Kioskbesitzer jeden Morgen seine Tauben zählt. Am fünften kam ihr die Idee zu diesem Artikel."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Was soll die Geschichte vom Flughafen zeigen?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Mehr Personal löst die meisten Probleme."
+        },
+        {
+         "key": "b",
+         "text": "Wer etwas zu tun hat, empfindet Wartezeit weniger."
+        },
+        {
+         "key": "c",
+         "text": "Reisende beschweren sich grundsätzlich gern."
+        }
+       ],
+       "answer": "b",
+       "evidence": "Nicht die Dauer des Wartens quält uns, sondern die Leere."
+      },
+      {
+       "question": "Anzeigetafeln an Haltestellen sind beliebt, weil sie …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "den Wartenden Gewissheit geben."
+        },
+        {
+         "key": "b",
+         "text": "die Busse schneller machen."
+        },
+        {
+         "key": "c",
+         "text": "die Leute unterhalten."
+        }
+       ],
+       "answer": "a",
+       "evidence": "Zehn angekündigte Minuten erscheinen erträglicher als fünf ungewisse."
+      },
+      {
+       "question": "Was hat Gesa Hinrichs in Behörden beobachtet?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Die Menschen werden mit der Zeit aggressiver."
+        },
+        {
+         "key": "b",
+         "text": "Die Angestellten arbeiten absichtlich langsam."
+        },
+        {
+         "key": "c",
+         "text": "Die Wartenden treten immer unsicherer auf."
+        }
+       ],
+       "answer": "c",
+       "evidence": "Nach zwei entschuldigen sie sich, wenn sie aufgerufen werden."
+      },
+      {
+       "question": "Die Behörden könnten nach Ansicht der Soziologin …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "erst mit mehr Geld etwas verbessern."
+        },
+        {
+         "key": "b",
+         "text": "leicht etwas an der Situation ändern."
+        },
+        {
+         "key": "c",
+         "text": "auf Termine ganz verzichten."
+        }
+       ],
+       "answer": "b",
+       "evidence": "Die Ämter könnten das mit einfachen Mitteln ändern"
+      },
+      {
+       "question": "Welche Folge hat es laut manchen Forschern, dass wir nicht mehr warten?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Wir werden ungeduldiger."
+        },
+        {
+         "key": "b",
+         "text": "Wir arbeiten effizienter."
+        },
+        {
+         "key": "c",
+         "text": "Wir haben weniger originelle Einfälle."
+        }
+       ],
+       "answer": "c",
+       "evidence": "und gerade dabei kämen Menschen auf ungewöhnliche Ideen."
+      },
+      {
+       "question": "Welches Fazit zieht die Autorin aus ihrem Versuch?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Ohne Handy hat sie mehr wahrgenommen."
+        },
+        {
+         "key": "b",
+         "text": "Sie hält den Versuch für gescheitert."
+        },
+        {
+         "key": "c",
+         "text": "Sie möchte nie wieder ein Handy benutzen."
+        }
+       ],
+       "answer": "a",
+       "evidence": "fiel ihr auf, dass der Kioskbesitzer jeden Morgen seine Tauben zählt."
+      }
+     ]
+    },
+    {
+     "title": "Teil 4",
+     "instructions": "Sie lesen Meinungsäußerungen zum Thema „Trinkgeld“. Welche Überschrift passt zu welcher Äußerung? Zwei Überschriften passen nicht.",
+     "options": [
+      {
+       "key": "a",
+       "text": "Trinkgeld verdeckt zu niedrige Löhne"
+      },
+      {
+       "key": "b",
+       "text": "Ein Zeichen persönlicher Anerkennung"
+      },
+      {
+       "key": "c",
+       "text": "Die Küche geht oft leer aus"
+      },
+      {
+       "key": "d",
+       "text": "Kartenzahlung macht Gäste geiziger"
+      },
+      {
+       "key": "e",
+       "text": "Im Ausland lauern Missverständnisse"
+      },
+      {
+       "key": "f",
+       "text": "Automatische Vorschläge setzen Gäste unter Druck"
+      },
+      {
+       "key": "g",
+       "text": "Trinkgeld sollte versteuert werden"
+      },
+      {
+       "key": "h",
+       "text": "Kinder sollten kein Trinkgeld geben"
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Leserbriefe zum Thema Trinkgeld",
+       "text": "1) Wenn ich nach einem schönen Abend aufrunde, dann nicht, weil ich muss. Ich will der Kellnerin sagen: Sie haben bemerkt, dass meine Mutter schlecht hört, und sich zu ihr hinuntergebeugt. So etwas steht auf keiner Rechnung. (Roland, Ulm)\n\n2) Neuerdings dreht man mir beim Bäcker ein Gerät hin: zehn, fünfzehn oder zwanzig Prozent? Für ein Brötchen, das ich selbst aus dem Regal genommen habe! Hinter mir stehen sechs Leute und schauen zu. Den Knopf „kein Trinkgeld“ muss man suchen. (Vera, Essen)\n\n3) Alle reden von Großzügigkeit. Dabei sollte ein Mensch, der vierzig Stunden arbeitet, von seinem Gehalt leben können und nicht von meiner Laune. Solange wir brav aufrunden, hat kein Wirt einen Grund, anständig zu zahlen. (Mirko, Jena)\n\n4) Ich koche seit achtzehn Jahren. Wenn es den Gästen schmeckt, bekommt das Lächeln und die Münzen derjenige, der den Teller trägt. Bei uns wird inzwischen geteilt, aber das mussten wir erst durchsetzen, und in den meisten Häusern ist es bis heute anders. (Slim, Mainz)\n\n5) In Tokio ist mir ein Kellner zwei Straßen weit nachgelaufen, um mir mein „vergessenes“ Geld zurückzugeben. Ein Jahr später in New York hat mich eine Bedienung gefragt, was sie falsch gemacht habe. Seitdem lese ich vor jeder Reise nach. (Hedwig, Trier)\n\n6) Seit in unserem Café kaum noch jemand bar bezahlt, hat sich mein Trinkgeld fast halbiert. Das ist kein böser Wille, die Leute halten einfach ihr Handy hin und sind weg. Früher blieb das Kleingeld auf dem Tisch liegen. (Jule, Kiel)"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Äußerung 1: Roland",
+       "block": 0,
+       "answer": "b",
+       "evidence": "Ich will der Kellnerin sagen: Sie haben bemerkt, dass meine Mutter schlecht hört"
+      },
+      {
+       "question": "Äußerung 2: Vera",
+       "block": 0,
+       "answer": "f",
+       "evidence": "Den Knopf „kein Trinkgeld“ muss man suchen."
+      },
+      {
+       "question": "Äußerung 3: Mirko",
+       "block": 0,
+       "answer": "a",
+       "evidence": "Solange wir brav aufrunden, hat kein Wirt einen Grund, anständig zu zahlen."
+      },
+      {
+       "question": "Äußerung 4: Slim",
+       "block": 0,
+       "answer": "c",
+       "evidence": "bekommt das Lächeln und die Münzen derjenige, der den Teller trägt."
+      },
+      {
+       "question": "Äußerung 5: Hedwig",
+       "block": 0,
+       "answer": "e",
+       "evidence": "um mir mein „vergessenes“ Geld zurückzugeben."
+      },
+      {
+       "question": "Äußerung 6: Jule",
+       "block": 0,
+       "answer": "d",
+       "evidence": "Seit in unserem Café kaum noch jemand bar bezahlt, hat sich mein Trinkgeld fast halbiert."
+      }
+     ]
+    },
+    {
+     "title": "Teil 5",
+     "instructions": "Sie möchten ein Auto über einen Verein mitbenutzen und lesen die Nutzungsbedingungen. Welche Überschrift passt zu welchem Paragrafen? Vier Überschriften passen nicht.",
+     "options": [
+      {
+       "key": "a",
+       "text": "Verhalten bei einem Unfall"
+      },
+      {
+       "key": "b",
+       "text": "Kündigung der Mitgliedschaft"
+      },
+      {
+       "key": "c",
+       "text": "Rückgabe des Fahrzeugs"
+      },
+      {
+       "key": "d",
+       "text": "Kosten für Kraftstoff"
+      },
+      {
+       "key": "e",
+       "text": "Mindestalter der Mitglieder"
+      },
+      {
+       "key": "f",
+       "text": "Weitergabe an andere Personen"
+      },
+      {
+       "key": "g",
+       "text": "Transport von Tieren"
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Nutzungsbedingungen des Vereins „Gemeinsam fahren“",
+       "text": "§ 1\nDas Fahrzeug ist spätestens zum gebuchten Zeitpunkt auf dem vereinbarten Stellplatz abzustellen. Ist absehbar, dass dies nicht gelingt, ist die Buchung rechtzeitig zu verlängern, sofern das Fahrzeug nicht bereits für ein anderes Mitglied reserviert wurde. Bei verspäteter Ankunft wird eine Gebühr von 10 Euro je angefangene halbe Stunde erhoben. Persönliche Gegenstände und Abfälle sind zu entfernen.\n\n§ 2\nAm Steuer dürfen grundsätzlich nur Mitglieder sitzen. Ausnahmen gelten für Haushaltsangehörige, die dem Verein vorab schriftlich benannt wurden und im Besitz einer gültigen Fahrerlaubnis sind. Überlässt ein Mitglied das Fahrzeug unbefugten Dritten, haftet es in vollem Umfang für alle entstehenden Schäden und kann vom Verein ausgeschlossen werden.\n\n§ 3\nSinkt der Tankinhalt unter ein Viertel, ist das Mitglied verpflichtet, auf eigene Rechnung nachzutanken. Gegen Vorlage des Belegs wird der Betrag mit der nächsten Monatsrechnung verrechnet. Ohne Beleg ist eine Erstattung ausgeschlossen. In den Kilometerpreisen sind diese Ausgaben bereits enthalten."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Paragraf 1",
+       "block": 0,
+       "answer": "c",
+       "evidence": "Das Fahrzeug ist spätestens zum gebuchten Zeitpunkt auf dem vereinbarten Stellplatz abzustellen."
+      },
+      {
+       "question": "Paragraf 2",
+       "block": 0,
+       "answer": "f",
+       "evidence": "Überlässt ein Mitglied das Fahrzeug unbefugten Dritten"
+      },
+      {
+       "question": "Paragraf 3",
+       "block": 0,
+       "answer": "d",
+       "evidence": "ist das Mitglied verpflichtet, auf eigene Rechnung nachzutanken."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "HOEREN",
+   "minutes": 40,
+   "parts": [
+    {
+     "title": "Teil 1",
+     "instructions": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben.",
+     "blocks": [
+      {
+       "title": "Text 1",
+       "text": "Kollege: Frau Dorn, haben Sie kurz Zeit? Es geht um die Messe in Leipzig. Ich war ja als Vertreter unserer Abteilung eingeplant, aber ausgerechnet an diesem Wochenende heiratet meine Schwester.\nChefin: Das hätten Sie mir ruhig früher sagen können, der Stand ist längst gebucht.\nKollege: Ich weiß, der Termin wurde kurzfristig vorverlegt. Herr Yilmaz wäre aber bereit, für mich einzuspringen. Ich würde ihm alles vorbereiten, auch die Präsentation.\nChefin: Gut, damit kann ich leben. Aber setzen Sie sich noch diese Woche mit ihm zusammen. Und gratulieren Sie Ihrer Schwester.",
+       "voices": {
+        "Kollege": "m",
+        "Chefin": "f"
+       },
+       "audio": "/audio/b2/b2-1-1-4488f4e4.mp3"
+      },
+      {
+       "title": "Text 2",
+       "text": "Und hier unser Veranstaltungstipp. Das Stadttheater probiert etwas Neues aus: An jedem ersten Dienstag im Monat bestimmen die Besucher selbst, was sie für die Karte zahlen. Man sieht also zuerst das Stück und entscheidet danach. Die Intendantin hofft, damit Menschen zu erreichen, die noch nie im Theater waren. In anderen Städten gaben die Besucher im Schnitt übrigens kaum weniger aus als üblich. Reservieren kann man nur telefonisch, im Internet werden diese Karten nicht angeboten.",
+       "voices": {
+        "": "f"
+       },
+       "audio": "/audio/b2/b2-1-2-15c0582f.mp3"
+      },
+      {
+       "title": "Text 3",
+       "text": "Mann: Na, wie war dein Italienischkurs? Du wolltest doch nach drei Wochen schon aufgeben.\nFrau: Stimmt, am Anfang kam ich überhaupt nicht mit. Die anderen hatten alle schon Vorkenntnisse. Ich habe dann mit der Lehrerin gesprochen und bin in die Gruppe am Mittwoch gewechselt.\nMann: Und dort läuft es besser?\nFrau: Viel besser. Der Kurs ist zwar lauter und chaotischer, aber ich traue mich zu sprechen. Nächsten Sommer will ich in Bologna alles auf Italienisch bestellen, notfalls auch das Falsche.",
+       "voices": {
+        "Mann": "m",
+        "Frau": "f"
+       },
+       "audio": "/audio/b2/b2-1-3-8ace68b4.mp3"
+      },
+      {
+       "title": "Text 4",
+       "text": "Liebe Hörerinnen und Hörer, viele von Ihnen haben uns nach der gestrigen Sendung über Schlaf geschrieben. Deshalb noch einmal zur Klarstellung: Unser Gast hat nicht behauptet, dass jeder Mensch acht Stunden braucht. Der Bedarf ist individuell verschieden. Ausschlaggebend ist vielmehr, ob man sich tagsüber wach fühlt. Wer allerdings über mehr als drei Monate hinweg schlecht schläft, sollte das ärztlich abklären lassen. Die ganze Sendung können Sie in unserer App nachhören.",
+       "voices": {
+        "": "m"
+       },
+       "audio": "/audio/b2/b2-1-4-50af0f10.mp3"
+      },
+      {
+       "title": "Text 5",
+       "text": "Vermieterin: Herr Gharbi, Sie wollten mich sprechen?\nMieter: Ja, es geht um die Nebenkosten. Ich soll dreihundertzwanzig Euro nachzahlen, obwohl ich den halben Winter in Tunesien war.\nVermieterin: Das hat mich auch gewundert. Deshalb habe ich beim Ableseservice nachgefragt. Die haben offenbar Ihren Zähler mit dem der Nachbarwohnung vertauscht.\nMieter: Dann muss ich also gar nichts bezahlen?\nVermieterin: Doch, aber voraussichtlich deutlich weniger. Warten Sie die korrigierte Abrechnung ab, sie kommt spätestens in zwei Wochen. Bis dahin überweisen Sie bitte nichts.",
+       "voices": {
+        "Vermieterin": "f",
+        "Mieter": "m"
+       },
+       "audio": "/audio/b2/b2-1-5-05959364.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Der Kollege möchte nicht zur Messe fahren.",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "a",
+       "evidence": "aber ausgerechnet an diesem Wochenende heiratet meine Schwester."
+      },
+      {
+       "question": "Die Chefin …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "lehnt den Vorschlag ab."
+        },
+        {
+         "key": "b",
+         "text": "ist mit einer Vertretung einverstanden."
+        },
+        {
+         "key": "c",
+         "text": "will selbst nach Leipzig fahren."
+        }
+       ],
+       "answer": "b",
+       "evidence": "Gut, damit kann ich leben."
+      },
+      {
+       "question": "Die Besucher zahlen am Dienstag erst nach der Vorstellung.",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "a",
+       "evidence": "Man sieht also zuerst das Stück und entscheidet danach."
+      },
+      {
+       "question": "Das Theater will mit der Aktion …",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "mehr Geld einnehmen."
+        },
+        {
+         "key": "b",
+         "text": "den Kartenverkauf im Internet fördern."
+        },
+        {
+         "key": "c",
+         "text": "ein neues Publikum gewinnen."
+        }
+       ],
+       "answer": "c",
+       "evidence": "damit Menschen zu erreichen, die noch nie im Theater waren."
+      },
+      {
+       "question": "Die Frau hat den Kurs abgebrochen.",
+       "block": 2,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "b",
+       "evidence": "und bin in die Gruppe am Mittwoch gewechselt."
+      },
+      {
+       "question": "Warum gefällt ihr die neue Gruppe?",
+       "block": 2,
+       "options": [
+        {
+         "key": "a",
+         "text": "Sie hat dort den Mut zu sprechen."
+        },
+        {
+         "key": "b",
+         "text": "Dort ist es ruhiger."
+        },
+        {
+         "key": "c",
+         "text": "Die Lehrerin ist strenger."
+        }
+       ],
+       "answer": "a",
+       "evidence": "aber ich traue mich zu sprechen."
+      },
+      {
+       "question": "Der Sprecher korrigiert ein Missverständnis.",
+       "block": 3,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "a",
+       "evidence": "Deshalb noch einmal zur Klarstellung"
+      },
+      {
+       "question": "Man sollte zum Arzt gehen, wenn man …",
+       "block": 3,
+       "options": [
+        {
+         "key": "a",
+         "text": "weniger als acht Stunden schläft."
+        },
+        {
+         "key": "b",
+         "text": "über längere Zeit schlecht schläft."
+        },
+        {
+         "key": "c",
+         "text": "am Tag müde wird."
+        }
+       ],
+       "answer": "b",
+       "evidence": "Wer allerdings über mehr als drei Monate hinweg schlecht schläft, sollte das ärztlich abklären lassen."
+      },
+      {
+       "question": "Die Abrechnung war fehlerhaft.",
+       "block": 4,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "a",
+       "evidence": "Die haben offenbar Ihren Zähler mit dem der Nachbarwohnung vertauscht."
+      },
+      {
+       "question": "Was soll Herr Gharbi jetzt tun?",
+       "block": 4,
+       "options": [
+        {
+         "key": "a",
+         "text": "320 Euro überweisen"
+        },
+        {
+         "key": "b",
+         "text": "beim Ableseservice anrufen"
+        },
+        {
+         "key": "c",
+         "text": "auf eine neue Rechnung warten"
+        }
+       ],
+       "answer": "c",
+       "evidence": "Warten Sie die korrigierte Abrechnung ab"
+      }
+     ],
+     "plays": 1
+    },
+    {
+     "title": "Teil 2",
+     "instructions": "Sie hören im Radio ein Interview mit einer Wissenschaftlerin. Sie hören den Text zweimal. Wählen Sie die richtige Lösung a, b oder c.",
+     "blocks": [
+      {
+       "title": "Interview: Warum wir vergessen",
+       "text": "Moderator: Wo liegt der Schlüssel, wie heißt noch mal der Nachbar? Vergessen ärgert uns. Die Gedächtnisforscherin Doktor Friederike Albrecht findet, wir sollten dankbar dafür sein. Frau Albrecht, warum denn das?\nDr. Albrecht: Weil ein Gedächtnis, das alles behält, unbrauchbar wäre. Stellen Sie sich vor, Sie suchen Ihr Auto und erinnern sich an jeden einzelnen Parkplatz der letzten zehn Jahre. Vergessen räumt auf, damit das Wichtige auffindbar bleibt.\nModerator: Trotzdem haben viele Menschen Angst, wenn ihnen ein Wort nicht einfällt.\nDr. Albrecht: Meist unbegründet. Wenn mir der Name einer Schauspielerin abends unter der Dusche wieder einfällt, war er nie weg, ich kam nur nicht an ihn heran. Sorgen sollte man sich eher machen, wenn jemand vergisst, wofür ein Schlüssel überhaupt gut ist.\nModerator: Schadet es unserem Gedächtnis, dass wir alles im Telefon speichern?\nDr. Albrecht: Da bin ich gelassener als manche Kollegen. Menschen haben immer schon Wissen ausgelagert, auf Papier, in Kalender oder an den Ehepartner. Problematisch ist etwas anderes: Wer pausenlos unterbrochen wird, nimmt Dinge gar nicht erst richtig auf. Was nie hineinkam, kann man auch nicht vergessen.\nModerator: In Ihrer neuesten Studie haben Sie ältere Menschen untersucht, die eine Sprache lernen. Mit welchem Ergebnis?\nDr. Albrecht: Die Teilnehmer waren im Schnitt einundsiebzig. Sie lernten Vokabeln langsamer als die Zwanzigjährigen, das hatten wir erwartet. Überraschend war, dass sie nach einem halben Jahr fast genauso viel behalten hatten. Wir vermuten, es liegt daran, dass sie regelmäßiger geübt haben, aber beweisen können wir das noch nicht.\nModerator: Haben Sie einen Tipp, der wirklich funktioniert?\nDr. Albrecht: Erzählen Sie weiter, was Sie behalten wollen, am besten noch am selben Tag. Wer etwas mit eigenen Worten erklärt, muss es ordnen, und Ordnung bleibt hängen. Teure Gehirntrainingsprogramme können Sie sich dagegen sparen. Man wird dadurch vor allem besser in Gehirntrainingsprogrammen.\nModerator: Und was vergessen Sie selbst?\nDr. Albrecht: Geburtstage, zum Leidwesen meiner Familie. Meine Tochter schickt mir inzwischen eine Woche vorher eine Erinnerung mit Geschenkvorschlag.",
+       "voices": {
+        "Moderator": "m",
+        "Dr. Albrecht": "f"
+       },
+       "audio": "/audio/b2/b2-1-6-0834f7e7.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Warum findet Frau Albrecht das Vergessen nützlich?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Es hilft, Wesentliches schneller zu finden."
+        },
+        {
+         "key": "b",
+         "text": "Man ärgert sich danach weniger."
+        },
+        {
+         "key": "c",
+         "text": "Man schläft dadurch besser."
+        }
+       ],
+       "answer": "a",
+       "evidence": "Vergessen räumt auf, damit das Wichtige auffindbar bleibt."
+      },
+      {
+       "question": "Wenn einem ein Name nicht einfällt, …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "ist das ein Zeichen von Krankheit."
+        },
+        {
+         "key": "b",
+         "text": "hat man ihn endgültig vergessen."
+        },
+        {
+         "key": "c",
+         "text": "ist das meistens harmlos."
+        }
+       ],
+       "answer": "c",
+       "evidence": "war er nie weg, ich kam nur nicht an ihn heran."
+      },
+      {
+       "question": "Was schadet dem Gedächtnis ihrer Meinung nach wirklich?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "das Speichern im Telefon"
+        },
+        {
+         "key": "b",
+         "text": "ständige Unterbrechungen"
+        },
+        {
+         "key": "c",
+         "text": "das Benutzen von Kalendern"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Wer pausenlos unterbrochen wird, nimmt Dinge gar nicht erst richtig auf."
+      },
+      {
+       "question": "Was war an der Studie überraschend?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Die Älteren hatten später fast gleich viel behalten."
+        },
+        {
+         "key": "b",
+         "text": "Die Älteren lernten schneller."
+        },
+        {
+         "key": "c",
+         "text": "Die Jüngeren übten regelmäßiger."
+        }
+       ],
+       "answer": "a",
+       "evidence": "dass sie nach einem halben Jahr fast genauso viel behalten hatten."
+      },
+      {
+       "question": "Was empfiehlt sie, um sich etwas zu merken?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "ein Trainingsprogramm zu kaufen"
+        },
+        {
+         "key": "b",
+         "text": "alles mehrmals aufzuschreiben"
+        },
+        {
+         "key": "c",
+         "text": "anderen davon zu erzählen"
+        }
+       ],
+       "answer": "c",
+       "evidence": "Erzählen Sie weiter, was Sie behalten wollen"
+      },
+      {
+       "question": "Was erfährt man über Frau Albrecht?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Sie vergisst nie etwas."
+        },
+        {
+         "key": "b",
+         "text": "Ihre Tochter hilft ihr beim Erinnern."
+        },
+        {
+         "key": "c",
+         "text": "Sie feiert keine Geburtstage."
+        }
+       ],
+       "answer": "b",
+       "evidence": "Meine Tochter schickt mir inzwischen eine Woche vorher eine Erinnerung"
+      }
+     ],
+     "plays": 2
+    },
+    {
+     "title": "Teil 3",
+     "instructions": "Sie hören im Radio ein Gespräch. Der Moderator spricht mit Frau Jost und Herrn Mbeki über das Leben auf dem Land. Sie hören das Gespräch einmal. Wer sagt was?",
+     "options": [
+      {
+       "key": "Moderator",
+       "text": ""
+      },
+      {
+       "key": "Frau Jost",
+       "text": ""
+      },
+      {
+       "key": "Herr Mbeki",
+       "text": ""
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Zurück aufs Land?",
+       "text": "Moderator: Jahrzehntelang zogen junge Menschen in die Städte. Nun scheint sich der Trend umzukehren. Sabine Jost ist Bürgermeisterin einer kleinen Gemeinde in der Eifel, Daniel Mbeki ist mit seiner Familie aus Frankfurt dorthin gezogen. Ich selbst bin auf einem Bauernhof groß geworden und mit achtzehn geflohen, das sage ich lieber gleich dazu.\nFrau Jost: Das tun viele, und das ist auch in Ordnung. Mir kommt es darauf an, dass sie mit dreißig wiederkommen wollen. Dafür müssen Schule, Arzt und schnelles Internet vorhanden sein. Ohne diese drei Dinge brauchen wir über Idylle gar nicht zu reden.\nHerr Mbeki: Bei uns gab das Internet tatsächlich den Ausschlag. Ich bin Softwareentwickler, meine Kollegen merken überhaupt nicht, ob ich im Hochhaus sitze oder neben einer Schafweide.\nModerator: Wurden Sie denn gut aufgenommen? Man hört ja immer wieder, auf dem Dorf bleibe man zwanzig Jahre lang der Zugezogene.\nHerr Mbeki: Am ersten Wochenende stand die Feuerwehr vor der Tür. Nicht, weil es brannte, sie suchten neue Mitglieder. Ich habe Ja gesagt, ohne nachzudenken. Im Nachhinein war das die beste Entscheidung überhaupt.\nFrau Jost: So einfach ist es nicht immer, das will ich nicht verschweigen. Wer nur zum Schlafen kommt und sich nirgends blicken lässt, findet auch keinen Anschluss. Das gilt allerdings für beide Seiten.\nModerator: In manchen Orten steigen inzwischen die Preise, weil Städter die alten Häuser aufkaufen. Ist das nicht ein Problem?\nFrau Jost: Doch. Deshalb verkaufen wir Bauland der Gemeinde nur noch an Leute, die selbst darin wohnen wollen. Ferienhäuser, die elf Monate leer stehen, helfen uns nicht.\nHerr Mbeki: Ich vermisse schon manches, das indische Restaurant zum Beispiel oder das Kino um die Ecke. Aber wenn ich sehe, wie selbstständig meine Söhne hier geworden sind, relativiert sich das.",
+       "voices": {
+        "Moderator": "m",
+        "Frau Jost": "f",
+        "Herr Mbeki": "d"
+       },
+       "audio": "/audio/b2/b2-1-7-3483feb8.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Ich bin auf dem Land aufgewachsen.",
+       "block": 0,
+       "answer": "Moderator",
+       "evidence": "Ich selbst bin auf einem Bauernhof groß geworden"
+      },
+      {
+       "question": "Ohne grundlegende Infrastruktur hat das Dorf keine Chance.",
+       "block": 0,
+       "answer": "Frau Jost",
+       "evidence": "Dafür müssen Schule, Arzt und schnelles Internet vorhanden sein."
+      },
+      {
+       "question": "Ein freiwilliges Engagement hat mir die Integration erleichtert.",
+       "block": 0,
+       "answer": "Herr Mbeki",
+       "evidence": "Im Nachhinein war das die beste Entscheidung überhaupt."
+      },
+      {
+       "question": "Neue Einwohner und Einheimische müssen sich gleichermaßen bemühen.",
+       "block": 0,
+       "answer": "Frau Jost",
+       "evidence": "Das gilt allerdings für beide Seiten."
+      },
+      {
+       "question": "Der Zuzug aus der Stadt kann Wohnen auf dem Land verteuern.",
+       "block": 0,
+       "answer": "Moderator",
+       "evidence": "In manchen Orten steigen inzwischen die Preise"
+      },
+      {
+       "question": "Die Entwicklung meiner Kinder entschädigt mich für das, was fehlt.",
+       "block": 0,
+       "answer": "Herr Mbeki",
+       "evidence": "wie selbstständig meine Söhne hier geworden sind, relativiert sich das."
+      }
+     ],
+     "plays": 1
+    },
+    {
+     "title": "Teil 4",
+     "instructions": "Sie hören einen kurzen Vortrag. Die Referentin spricht über das Thema Lebensmittelverschwendung. Sie hören den Vortrag zweimal. Wählen Sie die richtige Lösung a, b oder c.",
+     "blocks": [
+      {
+       "title": "Vortrag: Zu gut für die Tonne",
+       "text": "Guten Abend, meine Damen und Herren, ich freue mich, dass trotz des Fußballspiels so viele gekommen sind. Mein Name ist Katharina Veit, ich bin von Haus aus Lebensmittelchemikerin und arbeite seit sechs Jahren für einen Verein, der Abfälle vermeiden hilft.\n\nBeginnen möchte ich mit einer Frage: Wo, glauben Sie, werden in Deutschland die meisten Lebensmittel weggeworfen? Die meisten tippen auf Supermärkte oder Restaurants. Tatsächlich entsteht mehr als die Hälfte der Abfälle in privaten Haushalten, also bei Ihnen und bei mir. An der Spitze stehen Obst und Gemüse, gefolgt von Brot.\n\nWarum tun wir das? Bösen Willen kann man niemandem unterstellen. In Befragungen nennen die Leute vor allem einen Grund: Sie kaufen zu viel, weil sie ohne Plan einkaufen. Dazu kommt ein Missverständnis. Das Mindesthaltbarkeitsdatum ist kein Verfallsdatum. Ein Joghurt ist oft noch Wochen danach einwandfrei. Verlassen Sie sich auf Augen, Nase und Zunge. Eine Ausnahme mache ich nur bei Hackfleisch und rohem Fisch, da gilt das aufgedruckte Datum ohne Wenn und Aber.\n\nWas also tun? Viele erwarten von mir jetzt Ermahnungen. Ich halte mehr von Gewohnheiten. In unserem Projekt haben hundertzwanzig Familien drei Monate lang aufgeschrieben, was sie wegwerfen. Allein durch das Aufschreiben ging die Menge um fast ein Viertel zurück, ohne dass wir einen einzigen Ratschlag erteilt hätten.\n\nBesonders bewährt hat sich außerdem etwas ganz Einfaches: eine Kiste im Kühlschrank mit der Aufschrift „Iss mich zuerst“. Kinder lieben sie übrigens. Weniger erfolgreich waren dagegen die Apps, die an ablaufende Produkte erinnern sollten. Nach zwei Wochen hatte sie fast jeder wieder gelöscht.\n\nAuch die Politik ist gefragt. In Frankreich dürfen große Supermärkte Unverkauftes nicht einfach wegwerfen, sie müssen es spenden. Ob sich das auf Deutschland übertragen lässt, ist umstritten, denn viele Märkte spenden hier bereits freiwillig, und den Hilfsorganisationen fehlen eher Fahrer als Lebensmittel.\n\nZum Schluss eine Einladung. Am Ausgang steht ein Buffet. Alles darauf sollte heute Morgen entsorgt werden. Probieren Sie, und wenn es Ihnen schmeckt, nehmen Sie bitte auch etwas mit, sonst stehe ich morgen vor genau dem Problem, über das ich gerade gesprochen habe.",
+       "voices": {
+        "": "f"
+       },
+       "audio": "/audio/b2/b2-1-8-5f03f42f.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Was ist Katharina Veit von Beruf?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Köchin"
+        },
+        {
+         "key": "b",
+         "text": "Chemikerin"
+        },
+        {
+         "key": "c",
+         "text": "Politikerin"
+        }
+       ],
+       "answer": "b",
+       "evidence": "ich bin von Haus aus Lebensmittelchemikerin"
+      },
+      {
+       "question": "Wo entstehen die meisten Lebensmittelabfälle?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "in Restaurants"
+        },
+        {
+         "key": "b",
+         "text": "in Supermärkten"
+        },
+        {
+         "key": "c",
+         "text": "zu Hause"
+        }
+       ],
+       "answer": "c",
+       "evidence": "Tatsächlich entsteht mehr als die Hälfte der Abfälle in privaten Haushalten"
+      },
+      {
+       "question": "Was ist laut Befragungen der Hauptgrund?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "unüberlegtes Einkaufen"
+        },
+        {
+         "key": "b",
+         "text": "schlechte Qualität"
+        },
+        {
+         "key": "c",
+         "text": "zu große Packungen"
+        }
+       ],
+       "answer": "a",
+       "evidence": "Sie kaufen zu viel, weil sie ohne Plan einkaufen."
+      },
+      {
+       "question": "Bei welchen Produkten muss man das Datum unbedingt beachten?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "bei Joghurt"
+        },
+        {
+         "key": "b",
+         "text": "bei Brot"
+        },
+        {
+         "key": "c",
+         "text": "bei Hackfleisch"
+        }
+       ],
+       "answer": "c",
+       "evidence": "Eine Ausnahme mache ich nur bei Hackfleisch und rohem Fisch"
+      },
+      {
+       "question": "Was bewirkte das Aufschreiben in den Familien?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Es führte zu Streit."
+        },
+        {
+         "key": "b",
+         "text": "Sie warfen deutlich weniger weg."
+        },
+        {
+         "key": "c",
+         "text": "Es hatte keine Wirkung."
+        }
+       ],
+       "answer": "b",
+       "evidence": "ging die Menge um fast ein Viertel zurück"
+      },
+      {
+       "question": "Was hat sich nicht bewährt?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Erinnerungen per App"
+        },
+        {
+         "key": "b",
+         "text": "eine besondere Kiste im Kühlschrank"
+        },
+        {
+         "key": "c",
+         "text": "das Notieren der Abfälle"
+        }
+       ],
+       "answer": "a",
+       "evidence": "Weniger erfolgreich waren dagegen die Apps"
+      },
+      {
+       "question": "Was sagt sie über ein Gesetz wie in Frankreich?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Es wird bald auch in Deutschland gelten."
+        },
+        {
+         "key": "b",
+         "text": "Die Supermärkte sind dafür."
+        },
+        {
+         "key": "c",
+         "text": "Der Nutzen für Deutschland ist fraglich."
+        }
+       ],
+       "answer": "c",
+       "evidence": "Ob sich das auf Deutschland übertragen lässt, ist umstritten"
+      },
+      {
+       "question": "Worum bittet sie das Publikum am Ende?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Geld zu spenden"
+        },
+        {
+         "key": "b",
+         "text": "Essen vom Buffet mitzunehmen"
+        },
+        {
+         "key": "c",
+         "text": "am Ausgang Fragen zu stellen"
+        }
+       ],
+       "answer": "b",
+       "evidence": "nehmen Sie bitte auch etwas mit"
+      }
+     ],
+     "plays": 2
+    }
+   ]
+  },
+  {
+   "skill": "SCHREIBEN",
+   "minutes": 75,
+   "parts": [
+    {
+     "title": "Aufgabe 1: Forumsbeitrag",
+     "instructions": "Sie schreiben einen Forumsbeitrag zum Thema „Kostenlose öffentliche Verkehrsmittel“.\n– Äußern Sie Ihre Meinung zu kostenlosen Bussen und Bahnen.\n– Begründen Sie, warum viele Menschen trotzdem mit dem Auto fahren.\n– Nennen Sie andere Möglichkeiten, den Verkehr in Städten zu verringern.\n– Nennen Sie Vorteile dieser anderen Möglichkeiten.\nDenken Sie an eine Einleitung und einen Schluss. Bei der Bewertung wird darauf geachtet, wie genau die Inhaltspunkte bearbeitet sind, wie korrekt der Text ist und wie gut die Sätze und Abschnitte sprachlich miteinander verknüpft sind. Schreiben Sie mindestens 150 Wörter.",
+     "points": 60,
+     "model": [
+      "In vielen Städten wird zurzeit darüber diskutiert, ob Busse und Bahnen kostenlos sein sollten. Auf den ersten Blick klingt das verlockend, denn davon würden vor allem Menschen mit geringem Einkommen profitieren. Ich bin dennoch skeptisch, ob der Preis allein das Problem löst.",
+      "Meiner Erfahrung nach fahren viele Menschen nicht deshalb mit dem Auto, weil die Fahrkarte zu teuer ist, sondern weil der Bus zu selten kommt, unpünktlich ist oder abends gar nicht mehr fährt. Wer Kinder zur Schule bringt und danach einkaufen muss, kann darauf nicht verzichten.",
+      "Sinnvoller wäre es daher, das Angebot auszubauen und sichere Radwege anzulegen. Außerdem könnten Firmen ihren Beschäftigten erlauben, an einigen Tagen zu Hause zu arbeiten. Der Vorteil dieser Maßnahmen liegt auf der Hand: Die Straßen werden leerer, die Luft wird besser, und wer Rad fährt, tut zugleich etwas für seine Gesundheit.",
+      "Zusammenfassend lässt sich sagen, dass günstige Tickets hilfreich sind, aber nur in Verbindung mit einem zuverlässigen Netz. Erst dann werden die Menschen ihr Auto freiwillig stehen lassen."
+     ],
+     "words": 150
+    },
+    {
+     "title": "Aufgabe 2: Nachricht an die Vorgesetzte",
+     "instructions": "Sie machen ein Praktikum bei einer Firma in Deutschland. Für ein wichtiges Projekt sollten Sie bis Freitag einen Bericht abgeben. Das schaffen Sie nicht. Schreiben Sie eine Nachricht an Ihre Vorgesetzte, Frau Hansen.\n– Bitten Sie um Verständnis für Ihre Situation.\n– Erklären Sie, warum der Bericht noch nicht fertig ist.\n– Machen Sie einen Vorschlag, wie es weitergehen kann.\n– Zeigen Sie Verständnis für die Arbeitssituation von Frau Hansen.\nÜberlegen Sie sich eine passende Reihenfolge für die Inhaltspunkte. Vergessen Sie nicht Anrede und Gruß. Schreiben Sie mindestens 100 Wörter.",
+     "points": 40,
+     "model": [
+      "Sehr geehrte Frau Hansen,",
+      "leider muss ich Ihnen mitteilen, dass ich den Bericht nicht wie vereinbart bis Freitag abgeben kann. Dafür möchte ich Sie um Verständnis bitten.",
+      "Der Grund ist, dass mir die Zahlen aus der Abteilung Einkauf erst gestern zugeschickt wurden und einige davon offenbar fehlerhaft sind. Ohne diese Angaben wäre die Auswertung nicht zuverlässig.",
+      "Mir ist bewusst, dass Sie den Bericht dringend für die Sitzung am Dienstag benötigen und selbst unter großem Zeitdruck stehen. Daher schlage ich vor, Ihnen am Freitag eine vorläufige Fassung mit den wichtigsten Ergebnissen zu schicken. Die vollständige Version würden Sie am Montagvormittag erhalten.",
+      "Wäre diese Lösung für Sie akzeptabel? Für Rückfragen stehe ich Ihnen jederzeit gern zur Verfügung.",
+      "Mit freundlichen Grüßen",
+      "Amine Jaziri"
+     ],
+     "words": 100
+    }
+   ]
+  },
+  {
+   "skill": "SPRECHEN",
+   "minutes": 15,
+   "parts": [
+    {
+     "title": "Teil 1: Vortrag halten",
+     "instructions": "Sie nehmen an einem Seminar teil und sollen dort einen kurzen Vortrag halten. Thema: „Fremdsprachen lernen im Erwachsenenalter“.\n– Beschreiben Sie mehrere Formen des Sprachenlernens, zum Beispiel Kurs, App oder Auslandsaufenthalt.\n– Beschreiben Sie eine Form genauer.\n– Nennen Sie Vor- und Nachteile und bewerten Sie diese.\nDer Vortrag soll eine Einleitung, einen Hauptteil und einen Schluss haben.",
+     "points": 50,
+     "model": [
+      "Ich möchte heute darüber sprechen, wie Erwachsene Sprachen lernen können. Zunächst gebe ich einen Überblick, dann gehe ich auf eine Form näher ein, und abschließend nenne ich Vor- und Nachteile.",
+      "Grundsätzlich lassen sich drei Formen unterscheiden: …",
+      "Näher eingehen möchte ich auf …, weil ich damit selbst Erfahrungen gemacht habe.",
+      "Dafür spricht, dass … Dagegen lässt sich einwenden, dass …",
+      "Zusammenfassend würde ich sagen, … Vielen Dank für Ihre Aufmerksamkeit."
+     ],
+     "seconds": 120
+    },
+    {
+     "title": "Teil 2: Diskussion führen",
+     "instructions": "Sie sind Teilnehmende eines Debattierclubs und diskutieren über die Frage: „Sollten Smartphones bei der Arbeit verboten werden?“\nIhre Partnerin ist für ein Verbot. Sie sagt: „Ohne Handy arbeiten alle konzentrierter, und niemand wird mehr abgelenkt.“\n– Tauschen Sie Ihren Standpunkt und Ihre Argumente aus.\n– Reagieren Sie auf das Argument Ihrer Partnerin.\n– Fassen Sie am Ende zusammen: Sind Sie dafür oder dagegen?",
+     "points": 50,
+     "model": [
+      "Ihr Argument kann ich nachvollziehen, allerdings sehe ich das etwas anders.",
+      "Gegen ein Verbot spricht meiner Ansicht nach vor allem, dass …",
+      "Natürlich stimmt es, dass … Man darf aber nicht vergessen, dass …",
+      "Ein denkbarer Kompromiss wäre, dass …",
+      "Alles in allem bin ich gegen ein vollständiges Verbot, weil …"
+     ],
+     "seconds": 120
+    }
+   ]
+  }
+ ]
+}

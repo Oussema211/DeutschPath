@@ -10,6 +10,8 @@ import org.springframework.data.jpa.repository.Query;
 
 interface VocabularyItemRepository extends JpaRepository<VocabularyItem, UUID> {
   List<VocabularyItem> findByLessonId(UUID lessonId);
+
+  List<VocabularyItem> findByLessonIdOrderByPositionAsc(UUID lessonId);
 }
 
 interface VocabularyReviewRepository extends JpaRepository<VocabularyReview, UUID> {

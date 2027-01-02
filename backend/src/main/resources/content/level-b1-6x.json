@@ -1,0 +1,6116 @@
+{
+ "cefr": "B1",
+ "modules": [
+  {
+   "slug": "vocabulaire-travail-et-demarches",
+   "title": {
+    "fr": "Vocabulaire B1 · École, travail et démarches",
+    "en": "B1 vocabulary · School, work and paperwork",
+    "ar": "كلمات B1 · المدرسة والخدمة والأوراق"
+   },
+   "description": {
+    "fr": "École, bureau, banque, administrations et urgences : environ 250 mots pour s’en sortir en Allemagne.",
+    "en": "School, office, bank, authorities and emergencies: about 250 words to get by in Germany.",
+    "ar": "المدرسة، البيرو، البنك، الإدارات والطوارئ: تقريبا 250 كلمة باش تدبّر راسك في ألمانيا."
+   },
+   "lessons": [
+    {
+     "slug": "schule-und-lernen",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "L’école et l’apprentissage",
+      "en": "School and learning",
+      "ar": "المدرسة والتعلّم"
+     },
+     "summary": {
+      "fr": "45 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "45 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "45 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nL’école dépend du **Bundesland**. Après l’école primaire (**Grundschule**, 4 ans, 6 à Berlin et au Brandebourg), les enfants vont au **Gymnasium**, à la **Realschule** ou à la **Gesamtschule**. Les notes vont de **1 (sehr gut)** à **6 (ungenügend)** : un 1 est excellent !\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nSchool depends on the **Bundesland**. After primary school (**Grundschule**, 4 years, 6 in Berlin and Brandenburg) children go to a **Gymnasium**, **Realschule** or **Gesamtschule**. Marks run from **1 (sehr gut)** to **6 (ungenügend)**: a 1 is excellent!\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nالمدرسة تتبدّل حسب **Bundesland**. بعد الابتدائي (**Grundschule**، 4 سنين، و6 في برلين وبراندنبورغ) الصغار يمشيو لـ **Gymnasium** ولا **Realschule** ولا **Gesamtschule**. الأعداد من **1 (sehr gut)** لـ **6 (ungenügend)**: الـ 1 هو الأحسن!\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : l’école et l’apprentissage",
+        "en": "Understand and use the words of the topic: school and learning",
+        "ar": "تفهم وتستعمل كلمات الموضوع: المدرسة والتعلّم"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "In welche Klasse gehst du?",
+       "fr": "Tu es en quelle classe ?",
+       "en": "What year are you in?",
+       "ar": "في أي قسم تقرا؟"
+      },
+      {
+       "de": "Ich habe die Prüfung bestanden!",
+       "fr": "J’ai réussi l’examen !",
+       "en": "I passed the exam!",
+       "ar": "نجحت في الامتحان!"
+      },
+      {
+       "de": "Könnten Sie das bitte noch einmal erklären?",
+       "fr": "Pourriez-vous l’expliquer encore une fois ?",
+       "en": "Could you explain that again, please?",
+       "ar": "تنجّم تعاود تفسّر؟"
+      },
+      {
+       "de": "Mathe fällt mir leicht, aber Chemie ist schwer.",
+       "fr": "Les maths sont faciles pour moi, mais la chimie est difficile.",
+       "en": "I find maths easy, but chemistry is hard.",
+       "ar": "المات ساهلة عليّ أما الكيمياء صعيبة."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Grundschule",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Grundschulen",
+       "fr": "école primaire",
+       "en": "primary school",
+       "ar": "مدرسة ابتدائية",
+       "exDe": "Mein Sohn geht in die Grundschule."
+      },
+      {
+       "de": "Gymnasium",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Gymnasien",
+       "fr": "lycée (général)",
+       "en": "grammar school",
+       "ar": "ليسي",
+       "exDe": "Sie besucht das Gymnasium."
+      },
+      {
+       "de": "Kindergarten",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Kindergärten",
+       "fr": "maternelle",
+       "en": "nursery school",
+       "ar": "روضة",
+       "exDe": "Der Kindergarten öffnet um sieben."
+      },
+      {
+       "de": "Klassenzimmer",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Klassenzimmer",
+       "fr": "salle de classe",
+       "en": "classroom",
+       "ar": "القسم",
+       "exDe": "Das Klassenzimmer ist hell."
+      },
+      {
+       "de": "Stundenplan",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Stundenpläne",
+       "fr": "emploi du temps",
+       "en": "timetable",
+       "ar": "جدول أوقات",
+       "exDe": "Im Stundenplan steht Mathe."
+      },
+      {
+       "de": "Referat",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Referate",
+       "fr": "exposé",
+       "en": "presentation",
+       "ar": "إكسبوزي",
+       "exDe": "Ich halte ein Referat über Tunis."
+      },
+      {
+       "de": "Test",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Tests",
+       "fr": "test",
+       "en": "test",
+       "ar": "تيست",
+       "exDe": "Morgen schreiben wir einen Test."
+      },
+      {
+       "de": "Wörterbuch",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Wörterbücher",
+       "fr": "dictionnaire",
+       "en": "dictionary",
+       "ar": "قاموس",
+       "exDe": "Schau im Wörterbuch nach!"
+      },
+      {
+       "de": "Lineal",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Lineale",
+       "fr": "règle (outil)",
+       "en": "ruler",
+       "ar": "مسطرة",
+       "exDe": "Zeichne die Linie mit dem Lineal."
+      },
+      {
+       "de": "Radiergummi",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Radiergummis",
+       "fr": "gomme",
+       "en": "rubber, eraser",
+       "ar": "ممحاة",
+       "exDe": "Leihst du mir den Radiergummi?"
+      },
+      {
+       "de": "Schere",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Scheren",
+       "fr": "ciseaux",
+       "en": "scissors",
+       "ar": "مقصّ",
+       "exDe": "Die Schere schneidet nicht gut."
+      },
+      {
+       "de": "Kleber",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Kleber",
+       "fr": "colle",
+       "en": "glue",
+       "ar": "كولا",
+       "exDe": "Wo ist der Kleber?"
+      },
+      {
+       "de": "Chemie",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "chimie",
+       "en": "chemistry",
+       "ar": "كيمياء",
+       "exDe": "Chemie ist mein Lieblingsfach."
+      },
+      {
+       "de": "Physik",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "physique",
+       "en": "physics",
+       "ar": "فيزياء",
+       "exDe": "In Physik habe ich eine Zwei."
+      },
+      {
+       "de": "Biologie",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "biologie",
+       "en": "biology",
+       "ar": "علوم",
+       "exDe": "Biologie ist spannend."
+      },
+      {
+       "de": "Erdkunde",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "géographie",
+       "en": "geography",
+       "ar": "جغرافيا",
+       "exDe": "In Erdkunde lernen wir Flüsse."
+      },
+      {
+       "de": "Lieblingsfach",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Lieblingsfächer",
+       "fr": "matière préférée",
+       "en": "favourite subject",
+       "ar": "المادة المفضّلة",
+       "exDe": "Kunst ist ihr Lieblingsfach."
+      },
+      {
+       "de": "Rechtschreibung",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "orthographe",
+       "en": "spelling",
+       "ar": "إملاء",
+       "exDe": "Meine Rechtschreibung ist schlecht."
+      },
+      {
+       "de": "Gehirn",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Gehirne",
+       "fr": "cerveau",
+       "en": "brain",
+       "ar": "مخّ",
+       "exDe": "Das Gehirn braucht Schlaf."
+      },
+      {
+       "de": "Wissen",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "savoir",
+       "en": "knowledge",
+       "ar": "معرفة",
+       "exDe": "Ihr Wissen ist beeindruckend."
+      },
+      {
+       "de": "Lücke",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Lücken",
+       "fr": "lacune, trou",
+       "en": "gap",
+       "ar": "فراغ، نقص",
+       "exDe": "Füll die Lücken aus!"
+      },
+      {
+       "de": "Anstrengung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Anstrengungen",
+       "fr": "effort",
+       "en": "effort",
+       "ar": "مجهود",
+       "exDe": "Die Anstrengung hat sich gelohnt."
+      },
+      {
+       "de": "Fortschritt",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Fortschritte",
+       "fr": "progrès",
+       "en": "progress",
+       "ar": "تقدّم",
+       "exDe": "Du machst große Fortschritte."
+      },
+      {
+       "de": "Schulabschluss",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Schulabschlüsse",
+       "fr": "diplôme de fin d’études",
+       "en": "school-leaving certificate",
+       "ar": "شهادة ختم الدراسة",
+       "exDe": "Ohne Schulabschluss ist es schwer."
+      },
+      {
+       "de": "Lehrling",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Lehrlinge",
+       "fr": "apprenti",
+       "en": "apprentice",
+       "ar": "صانع يتعلّم",
+       "exDe": "Der Lehrling lernt viel vom Meister."
+      },
+      {
+       "de": "Schreibblock",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Schreibblöcke",
+       "fr": "bloc-notes",
+       "en": "writing pad",
+       "ar": "بلوك نوت",
+       "exDe": "Ich brauche einen Schreibblock."
+      },
+      {
+       "de": "rechnen",
+       "pos": "VERB",
+       "fr": "calculer",
+       "en": "to calculate",
+       "ar": "يحسب",
+       "exDe": "Er kann schnell rechnen."
+      },
+      {
+       "de": "zeichnen",
+       "pos": "VERB",
+       "fr": "dessiner",
+       "en": "to draw",
+       "ar": "يصوّر",
+       "exDe": "Das Kind zeichnet ein Haus."
+      },
+      {
+       "de": "nachschlagen",
+       "pos": "VERB",
+       "fr": "chercher (dans un livre)",
+       "en": "to look up",
+       "ar": "يلوّج (في كتاب)",
+       "exDe": "Ich schlage das Wort nach."
+      },
+      {
+       "de": "abschreiben",
+       "pos": "VERB",
+       "fr": "copier",
+       "en": "to copy",
+       "ar": "ينقل",
+       "exDe": "Du darfst nicht abschreiben!"
+      },
+      {
+       "de": "markieren",
+       "pos": "VERB",
+       "fr": "surligner",
+       "en": "to highlight",
+       "ar": "يعلّم على",
+       "exDe": "Ich markiere die wichtigen Wörter."
+      },
+      {
+       "de": "ankreuzen",
+       "pos": "VERB",
+       "fr": "cocher",
+       "en": "to tick",
+       "ar": "يحطّ علامة",
+       "exDe": "Kreuzen Sie die richtige Antwort an."
+      },
+      {
+       "de": "unterstreichen",
+       "pos": "VERB",
+       "fr": "souligner",
+       "en": "to underline",
+       "ar": "يسطّر على",
+       "exDe": "Unterstreich das Verb!"
+      },
+      {
+       "de": "loben für",
+       "pos": "VERB",
+       "fr": "féliciter pour",
+       "en": "to praise for",
+       "ar": "يشكر على",
+       "exDe": "Sie lobt ihn für seine Arbeit."
+      },
+      {
+       "de": "schwänzen",
+       "pos": "VERB",
+       "fr": "sécher (les cours)",
+       "en": "to skip (school)",
+       "ar": "يغيب بلا عذر",
+       "exDe": "Er hat die Schule geschwänzt."
+      },
+      {
+       "de": "fehlen wegen",
+       "pos": "VERB",
+       "fr": "être absent pour",
+       "en": "to be absent because of",
+       "ar": "يغيب بسبب",
+       "exDe": "Sie fehlt wegen Krankheit."
+      },
+      {
+       "de": "beherrschen",
+       "pos": "VERB",
+       "fr": "maîtriser",
+       "en": "to master",
+       "ar": "يتقن",
+       "exDe": "Sie beherrscht drei Sprachen."
+      },
+      {
+       "de": "ausgezeichnet",
+       "pos": "ADJECTIVE",
+       "fr": "excellent",
+       "en": "excellent",
+       "ar": "ممتاز",
+       "exDe": "Dein Deutsch ist ausgezeichnet."
+      },
+      {
+       "de": "befriedigend",
+       "pos": "ADJECTIVE",
+       "fr": "satisfaisant",
+       "en": "satisfactory",
+       "ar": "متوسّط",
+       "exDe": "Die Note ist befriedigend."
+      },
+      {
+       "de": "ausreichend",
+       "pos": "ADJECTIVE",
+       "fr": "suffisant",
+       "en": "sufficient",
+       "ar": "كافي",
+       "exDe": "Das Ergebnis ist ausreichend."
+      },
+      {
+       "de": "mündlich",
+       "pos": "ADJECTIVE",
+       "fr": "oral",
+       "en": "oral",
+       "ar": "شفوي",
+       "exDe": "Die mündliche Prüfung ist morgen."
+      },
+      {
+       "de": "mühsam",
+       "pos": "ADJECTIVE",
+       "fr": "pénible",
+       "en": "laborious",
+       "ar": "متعب",
+       "exDe": "Der Anfang war mühsam."
+      },
+      {
+       "de": "aufmerksam",
+       "pos": "ADJECTIVE",
+       "fr": "attentif",
+       "en": "attentive",
+       "ar": "منتبه",
+       "exDe": "Die Kinder hören aufmerksam zu."
+      },
+      {
+       "de": "wirksam",
+       "pos": "ADJECTIVE",
+       "fr": "efficace",
+       "en": "effective",
+       "ar": "فعّال",
+       "exDe": "Diese Methode ist wirksam."
+      },
+      {
+       "de": "auswendig",
+       "pos": "ADVERB",
+       "fr": "par cœur",
+       "en": "by heart",
+       "ar": "بالحفظ",
+       "exDe": "Ich kann das Gedicht auswendig."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "die Lücke",
+         {
+          "fr": "lacune, trou",
+          "en": "gap",
+          "ar": "فراغ، نقص"
+         }
+        ],
+        [
+         "befriedigend",
+         {
+          "fr": "satisfaisant",
+          "en": "satisfactory",
+          "ar": "متوسّط"
+         }
+        ],
+        [
+         "nachschlagen",
+         {
+          "fr": "chercher (dans un livre)",
+          "en": "to look up",
+          "ar": "يلوّج (في كتاب)"
+         }
+        ],
+        [
+         "das Wissen",
+         {
+          "fr": "savoir",
+          "en": "knowledge",
+          "ar": "معرفة"
+         }
+        ],
+        [
+         "mündlich",
+         {
+          "fr": "oral",
+          "en": "oral",
+          "ar": "شفوي"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "ausreichend",
+         {
+          "fr": "suffisant",
+          "en": "sufficient",
+          "ar": "كافي"
+         }
+        ],
+        [
+         "der Stundenplan",
+         {
+          "fr": "emploi du temps",
+          "en": "timetable",
+          "ar": "جدول أوقات"
+         }
+        ],
+        [
+         "das Klassenzimmer",
+         {
+          "fr": "salle de classe",
+          "en": "classroom",
+          "ar": "القسم"
+         }
+        ],
+        [
+         "loben für",
+         {
+          "fr": "féliciter pour",
+          "en": "to praise for",
+          "ar": "يشكر على"
+         }
+        ],
+        [
+         "zeichnen",
+         {
+          "fr": "dessiner",
+          "en": "to draw",
+          "ar": "يصوّر"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "fehlen wegen",
+         {
+          "fr": "être absent pour",
+          "en": "to be absent because of",
+          "ar": "يغيب بسبب"
+         }
+        ],
+        [
+         "der Fortschritt",
+         {
+          "fr": "progrès",
+          "en": "progress",
+          "ar": "تقدّم"
+         }
+        ],
+        [
+         "die Grundschule",
+         {
+          "fr": "école primaire",
+          "en": "primary school",
+          "ar": "مدرسة ابتدائية"
+         }
+        ],
+        [
+         "die Rechtschreibung",
+         {
+          "fr": "orthographe",
+          "en": "spelling",
+          "ar": "إملاء"
+         }
+        ],
+        [
+         "das Lineal",
+         {
+          "fr": "règle (outil)",
+          "en": "ruler",
+          "ar": "مسطرة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "___ ist mein Lieblingsfach. (chimie)",
+        "en": "___ ist mein Lieblingsfach. (chemistry)",
+        "ar": "___ ist mein Lieblingsfach. (كيمياء)"
+       },
+       "ans": [
+        [
+         "Chemie"
+        ]
+       ],
+       "why": {
+        "fr": "die Chemie = chimie. Chemie ist mein Lieblingsfach.",
+        "en": "die Chemie = chemistry. Chemie ist mein Lieblingsfach.",
+        "ar": "die Chemie = كيمياء. Chemie ist mein Lieblingsfach."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "___ ist spannend. (biologie)",
+        "en": "___ ist spannend. (biology)",
+        "ar": "___ ist spannend. (علوم)"
+       },
+       "ans": [
+        [
+         "Biologie"
+        ]
+       ],
+       "why": {
+        "fr": "die Biologie = biologie. Biologie ist spannend.",
+        "en": "die Biologie = biology. Biologie ist spannend.",
+        "ar": "die Biologie = علوم. Biologie ist spannend."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Morgen schreiben wir einen ___. (test)",
+        "en": "Morgen schreiben wir einen ___. (test)",
+        "ar": "Morgen schreiben wir einen ___. (تيست)"
+       },
+       "ans": [
+        [
+         "Test"
+        ]
+       ],
+       "why": {
+        "fr": "der Test = test. Morgen schreiben wir einen Test.",
+        "en": "der Test = test. Morgen schreiben wir einen Test.",
+        "ar": "der Test = تيست. Morgen schreiben wir einen Test."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "In ___ lernen wir Flüsse. (géographie)",
+        "en": "In ___ lernen wir Flüsse. (geography)",
+        "ar": "In ___ lernen wir Flüsse. (جغرافيا)"
+       },
+       "ans": [
+        [
+         "Erdkunde"
+        ]
+       ],
+       "why": {
+        "fr": "die Erdkunde = géographie. In Erdkunde lernen wir Flüsse.",
+        "en": "die Erdkunde = geography. In Erdkunde lernen wir Flüsse.",
+        "ar": "die Erdkunde = جغرافيا. In Erdkunde lernen wir Flüsse."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Das ___ braucht Schlaf. (cerveau)",
+        "en": "Das ___ braucht Schlaf. (brain)",
+        "ar": "Das ___ braucht Schlaf. (مخّ)"
+       },
+       "ans": [
+        [
+         "Gehirn"
+        ]
+       ],
+       "why": {
+        "fr": "das Gehirn = cerveau. Das Gehirn braucht Schlaf.",
+        "en": "das Gehirn = brain. Das Gehirn braucht Schlaf.",
+        "ar": "das Gehirn = مخّ. Das Gehirn braucht Schlaf."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Ohne ___ ist es schwer. (diplôme de fin d’études)",
+        "en": "Ohne ___ ist es schwer. (school-leaving certificate)",
+        "ar": "Ohne ___ ist es schwer. (شهادة ختم الدراسة)"
+       },
+       "ans": [
+        [
+         "Schulabschluss"
+        ]
+       ],
+       "why": {
+        "fr": "der Schulabschluss = diplôme de fin d’études. Ohne Schulabschluss ist es schwer.",
+        "en": "der Schulabschluss = school-leaving certificate. Ohne Schulabschluss ist es schwer.",
+        "ar": "der Schulabschluss = شهادة ختم الدراسة. Ohne Schulabschluss ist es schwer."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Deine jüngere Cousine will Deutsch lernen und fragt dich um Rat. Schreib ihr: Wie hast du gelernt, was hat dir geholfen, und welchen Fehler soll sie vermeiden? (ca. 80 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Réunion parents-professeurs",
+        "en": "Parents’ evening",
+        "ar": "اجتماع الأولياء"
+       },
+       "text": "Lehrer: Guten Abend, Frau Mansour. Schön, dass Sie gekommen sind. Rayan macht mir große Freude.\nFrau Mansour: Wirklich? Zu Hause sagt er immer, die Schule sei langweilig.\nLehrer: Vielleicht, weil er sich unterfordert fühlt. In Mathematik ist er meistens als Erster fertig und stört dann seine Nachbarn.\nFrau Mansour: Das tut mir leid. Und in Deutsch?\nLehrer: Mündlich ist er ausgezeichnet. Nur die Rechtschreibung macht ihm noch Probleme, vor allem die Großschreibung.\nFrau Mansour: Ich kann ihm dabei kaum helfen, mein eigenes Deutsch ist nicht perfekt.\nLehrer: Das müssen Sie auch nicht. Wichtig ist, dass er jeden Tag zwanzig Minuten liest, egal was, auch Comics.\nFrau Mansour: Und was ist mit Arabisch? Meine Nachbarin meint, das verwirrt ihn nur.\nLehrer: Im Gegenteil! Sprechen Sie ruhig weiter Arabisch mit ihm. Zwei Sprachen sind ein Geschenk.\nFrau Mansour: Da bin ich beruhigt. Glauben Sie, er schafft das Gymnasium?\nLehrer: Wenn er so weitermacht, bekommt er von mir eine klare Empfehlung.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Warum stört Rayan manchmal im Unterricht?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « In Mathematik ist er meistens als Erster fertig und stört dann seine Nachbarn. »",
+          "en": "In the text: “In Mathematik ist er meistens als Erster fertig und stört dann seine Nachbarn.”",
+          "ar": "في النص: «In Mathematik ist er meistens als Erster fertig und stört dann seine Nachbarn.»"
+         },
+         "opts": [
+          "Er streitet mit dem Lehrer.",
+          "Er versteht die Aufgaben nicht.",
+          "Er ist zu schnell fertig."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Was soll Rayan zu Hause tun?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Wichtig ist, dass er jeden Tag zwanzig Minuten liest »",
+          "en": "In the text: “Wichtig ist, dass er jeden Tag zwanzig Minuten liest”",
+          "ar": "في النص: «Wichtig ist, dass er jeden Tag zwanzig Minuten liest»"
+         },
+         "opts": [
+          "Mathematik üben",
+          "nur Deutsch sprechen",
+          "täglich lesen"
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Was denkt der Lehrer über Arabisch zu Hause?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Im Gegenteil! Sprechen Sie ruhig weiter Arabisch mit ihm. »",
+          "en": "In the text: “Im Gegenteil! Sprechen Sie ruhig weiter Arabisch mit ihm.”",
+          "ar": "في النص: «Im Gegenteil! Sprechen Sie ruhig weiter Arabisch mit ihm.»"
+         },
+         "opts": [
+          "Es ist ihm egal.",
+          "Er findet es gut.",
+          "Es verwirrt das Kind."
+         ],
+         "ok": 1
+        }
+       ],
+       "voices": {
+        "Lehrer": "m",
+        "Frau Mansour": "f"
+       },
+       "audio": "/audio/b1/schule-und-lernen-1-ca176048.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "Apprendre : ce qui marche vraiment",
+        "en": "Learning: what really works",
+        "ar": "التعلّم: شنوّة اللي ينفع بالحق"
+       },
+       "text": "Zweimal durchgelesen, bunt markiert, fertig? So lernen viele, und so vergessen viele. Forscher haben in zahlreichen Studien verglichen, welche Methoden wirklich etwas bringen. Das Ergebnis überrascht: Markieren und wiederholtes Lesen gehören zu den schwächsten.\n\nDeutlich besser ist es, sich selbst abzufragen. Wer das Buch zuklappt und versucht, den Inhalt aus dem Gedächtnis aufzuschreiben, behält nach einer Woche weit mehr. Es fühlt sich zwar mühsamer an, doch genau diese Anstrengung macht das Wissen fest. Ebenso wirksam sind Pausen zwischen den Wiederholungen: viermal zwanzig Minuten an verschiedenen Tagen schlagen achtzig Minuten am Stück.\n\nUnd die berühmten „Lerntypen“, also Menschen, die angeblich nur durch Hören oder nur durch Sehen lernen? Dafür gibt es kaum Belege. Besser ist es, abzuwechseln: lesen, hören, sprechen, schreiben. Ein letzter Tipp kostet gar nichts: genug schlafen. Im Schlaf sortiert das Gehirn, was es am Tag aufgenommen hat.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Welche Methode ist laut Text wenig wirksam?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Markieren und wiederholtes Lesen gehören zu den schwächsten. »",
+          "en": "In the text: “Markieren und wiederholtes Lesen gehören zu den schwächsten.”",
+          "ar": "في النص: «Markieren und wiederholtes Lesen gehören zu den schwächsten.»"
+         },
+         "opts": [
+          "Texte markieren",
+          "sich selbst Fragen stellen",
+          "Pausen machen"
+         ],
+         "ok": 0
+        },
+        {
+         "t": "mc",
+         "q": "Wie lernt man am besten achtzig Minuten?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « viermal zwanzig Minuten an verschiedenen Tagen schlagen achtzig Minuten am Stück. »",
+          "en": "In the text: “viermal zwanzig Minuten an verschiedenen Tagen schlagen achtzig Minuten am Stück.”",
+          "ar": "في النص: «viermal zwanzig Minuten an verschiedenen Tagen schlagen achtzig Minuten am Stück.»"
+         },
+         "opts": [
+          "auf mehrere Tage verteilt",
+          "ohne Pause an einem Tag",
+          "kurz vor dem Schlafen"
+         ],
+         "ok": 0
+        },
+        {
+         "t": "tf",
+         "ok": false,
+         "q": {
+          "fr": "Vrai ou faux ? Dass es „Lerntypen“ gibt, ist gut bewiesen.",
+          "en": "True or false? Dass es „Lerntypen“ gibt, ist gut bewiesen.",
+          "ar": "صحيح ولا غالط؟ Dass es „Lerntypen“ gibt, ist gut bewiesen."
+         },
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Dafür gibt es kaum Belege. »",
+          "en": "In the text: “Dafür gibt es kaum Belege.”",
+          "ar": "في النص: «Dafür gibt es kaum Belege.»"
+         }
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « schwänzen » ?",
+         "en": "What does “schwänzen” mean?",
+         "ar": "شنوّة معناها «schwänzen»؟"
+        },
+        "opts": [
+         {
+          "fr": "calculer",
+          "en": "to calculate",
+          "ar": "يحسب"
+         },
+         {
+          "fr": "maîtriser",
+          "en": "to master",
+          "ar": "يتقن"
+         },
+         {
+          "fr": "sécher (les cours)",
+          "en": "to skip (school)",
+          "ar": "يغيب بلا عذر"
+         },
+         {
+          "fr": "souligner",
+          "en": "to underline",
+          "ar": "يسطّر على"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "schwänzen = sécher (les cours). Er hat die Schule geschwänzt.",
+         "en": "schwänzen = to skip (school). Er hat die Schule geschwänzt.",
+         "ar": "schwänzen = يغيب بلا عذر. Er hat die Schule geschwänzt."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « das Lieblingsfach » ?",
+         "en": "What does “das Lieblingsfach” mean?",
+         "ar": "شنوّة معناها «das Lieblingsfach»؟"
+        },
+        "opts": [
+         {
+          "fr": "école primaire",
+          "en": "primary school",
+          "ar": "مدرسة ابتدائية"
+         },
+         {
+          "fr": "biologie",
+          "en": "biology",
+          "ar": "علوم"
+         },
+         {
+          "fr": "savoir",
+          "en": "knowledge",
+          "ar": "معرفة"
+         },
+         {
+          "fr": "matière préférée",
+          "en": "favourite subject",
+          "ar": "المادة المفضّلة"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "das Lieblingsfach = matière préférée. Kunst ist ihr Lieblingsfach.",
+         "en": "das Lieblingsfach = favourite subject. Kunst ist ihr Lieblingsfach.",
+         "ar": "das Lieblingsfach = المادة المفضّلة. Kunst ist ihr Lieblingsfach."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « abschreiben » ?",
+         "en": "What does “abschreiben” mean?",
+         "ar": "شنوّة معناها «abschreiben»؟"
+        },
+        "opts": [
+         {
+          "fr": "copier",
+          "en": "to copy",
+          "ar": "ينقل"
+         },
+         {
+          "fr": "calculer",
+          "en": "to calculate",
+          "ar": "يحسب"
+         },
+         {
+          "fr": "surligner",
+          "en": "to highlight",
+          "ar": "يعلّم على"
+         },
+         {
+          "fr": "dessiner",
+          "en": "to draw",
+          "ar": "يصوّر"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "abschreiben = copier. Du darfst nicht abschreiben!",
+         "en": "abschreiben = to copy. Du darfst nicht abschreiben!",
+         "ar": "abschreiben = ينقل. Du darfst nicht abschreiben!"
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Kleber » ?",
+         "en": "What does “der Kleber” mean?",
+         "ar": "شنوّة معناها «der Kleber»؟"
+        },
+        "opts": [
+         {
+          "fr": "dictionnaire",
+          "en": "dictionary",
+          "ar": "قاموس"
+         },
+         {
+          "fr": "gomme",
+          "en": "rubber, eraser",
+          "ar": "ممحاة"
+         },
+         {
+          "fr": "lacune, trou",
+          "en": "gap",
+          "ar": "فراغ، نقص"
+         },
+         {
+          "fr": "colle",
+          "en": "glue",
+          "ar": "كولا"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "der Kleber = colle. Wo ist der Kleber?",
+         "en": "der Kleber = glue. Wo ist der Kleber?",
+         "ar": "der Kleber = كولا. Wo ist der Kleber?"
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « ausgezeichnet » ?",
+         "en": "What does “ausgezeichnet” mean?",
+         "ar": "شنوّة معناها «ausgezeichnet»؟"
+        },
+        "opts": [
+         {
+          "fr": "efficace",
+          "en": "effective",
+          "ar": "فعّال"
+         },
+         {
+          "fr": "excellent",
+          "en": "excellent",
+          "ar": "ممتاز"
+         },
+         {
+          "fr": "oral",
+          "en": "oral",
+          "ar": "شفوي"
+         },
+         {
+          "fr": "attentif",
+          "en": "attentive",
+          "ar": "منتبه"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "ausgezeichnet = excellent. Dein Deutsch ist ausgezeichnet.",
+         "en": "ausgezeichnet = excellent. Dein Deutsch ist ausgezeichnet.",
+         "ar": "ausgezeichnet = ممتاز. Dein Deutsch ist ausgezeichnet."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Schau im ___ nach! (dictionnaire)",
+         "en": "Schau im ___ nach! (dictionary)",
+         "ar": "Schau im ___ nach! (قاموس)"
+        },
+        "ans": [
+         [
+          "Wörterbuch"
+         ]
+        ],
+        "why": {
+         "fr": "das Wörterbuch = dictionnaire. Schau im Wörterbuch nach!",
+         "en": "das Wörterbuch = dictionary. Schau im Wörterbuch nach!",
+         "ar": "das Wörterbuch = قاموس. Schau im Wörterbuch nach!"
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Die ___ schneidet nicht gut. (ciseaux)",
+         "en": "Die ___ schneidet nicht gut. (scissors)",
+         "ar": "Die ___ schneidet nicht gut. (مقصّ)"
+        },
+        "ans": [
+         [
+          "Schere"
+         ]
+        ],
+        "why": {
+         "fr": "die Schere = ciseaux. Die Schere schneidet nicht gut.",
+         "en": "die Schere = scissors. Die Schere schneidet nicht gut.",
+         "ar": "die Schere = مقصّ. Die Schere schneidet nicht gut."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der ___ lernt viel vom Meister. (apprenti)",
+         "en": "Der ___ lernt viel vom Meister. (apprentice)",
+         "ar": "Der ___ lernt viel vom Meister. (صانع يتعلّم)"
+        },
+        "ans": [
+         [
+          "Lehrling"
+         ]
+        ],
+        "why": {
+         "fr": "der Lehrling = apprenti. Der Lehrling lernt viel vom Meister.",
+         "en": "der Lehrling = apprentice. Der Lehrling lernt viel vom Meister.",
+         "ar": "der Lehrling = صانع يتعلّم. Der Lehrling lernt viel vom Meister."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Ich halte ein ___ über Tunis. (exposé)",
+         "en": "Ich halte ein ___ über Tunis. (presentation)",
+         "ar": "Ich halte ein ___ über Tunis. (إكسبوزي)"
+        },
+        "ans": [
+         [
+          "Referat"
+         ]
+        ],
+        "why": {
+         "fr": "das Referat = exposé. Ich halte ein Referat über Tunis.",
+         "en": "das Referat = presentation. Ich halte ein Referat über Tunis.",
+         "ar": "das Referat = إكسبوزي. Ich halte ein Referat über Tunis."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Sie besucht das ___. (lycée (général))",
+         "en": "Sie besucht das ___. (grammar school)",
+         "ar": "Sie besucht das ___. (ليسي)"
+        },
+        "ans": [
+         [
+          "Gymnasium"
+         ]
+        ],
+        "why": {
+         "fr": "das Gymnasium = lycée (général). Sie besucht das Gymnasium.",
+         "en": "das Gymnasium = grammar school. Sie besucht das Gymnasium.",
+         "ar": "das Gymnasium = ليسي. Sie besucht das Gymnasium."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "im-buero",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "Au bureau",
+      "en": "At the office",
+      "ar": "في البيرو"
+     },
+     "summary": {
+      "fr": "44 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "44 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "44 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nAu travail, la ponctualité compte : arriver à 9 h 05 pour une réunion à 9 h se remarque. Si tu es malade, préviens **avant** le début du travail. L’après-midi, on souhaite **Schönen Feierabend!**, et la pause de midi se salue souvent par un simple **Mahlzeit!**\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nAt work punctuality matters: arriving at 9:05 for a 9:00 meeting gets noticed. If you are ill, tell them **before** work starts. In the afternoon people wish each other **Schönen Feierabend!**, and at lunchtime a simple **Mahlzeit!**\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nفي الخدمة الوقت مهمّ: توصل 9:05 لاجتماع 9:00، يلاحظوها. كان مرضت، أعلم **قبل** ما تبدا الخدمة. العشية يقولو **Schönen Feierabend!**، ووقت الفطور يقولو برك **Mahlzeit!**\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : au bureau",
+        "en": "Understand and use the words of the topic: at the office",
+        "ar": "تفهم وتستعمل كلمات الموضوع: في البيرو"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich bin gerade in einer Besprechung.",
+       "fr": "Je suis en réunion.",
+       "en": "I’m in a meeting right now.",
+       "ar": "أنا توّة في اجتماع."
+      },
+      {
+       "de": "Kann ich Ihnen etwas ausrichten?",
+       "fr": "Puis-je transmettre un message ?",
+       "en": "Can I take a message?",
+       "ar": "تحبّ نوصّللهم حاجة؟"
+      },
+      {
+       "de": "Bis wann brauchen Sie den Bericht?",
+       "fr": "Pour quand avez-vous besoin du rapport ?",
+       "en": "When do you need the report by?",
+       "ar": "لوقتاش تحتاج التقرير؟"
+      },
+      {
+       "de": "Ich kümmere mich sofort darum.",
+       "fr": "Je m’en occupe tout de suite.",
+       "en": "I’ll take care of it right away.",
+       "ar": "توّة نتلهى بيها."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Arbeitsplatz",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Arbeitsplätze",
+       "fr": "poste de travail, emploi",
+       "en": "workplace, job",
+       "ar": "بلاصة الخدمة",
+       "exDe": "Mein Arbeitsplatz ist am Fenster."
+      },
+      {
+       "de": "Ansprechpartner",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Ansprechpartner",
+       "fr": "interlocuteur",
+       "en": "contact person",
+       "ar": "الشخص اللي تكلّمو",
+       "exDe": "Wer ist mein Ansprechpartner?"
+      },
+      {
+       "de": "Gleitzeit",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "horaires flexibles",
+       "en": "flexitime",
+       "ar": "أوقات مرنة",
+       "exDe": "Wir arbeiten in Gleitzeit."
+      },
+      {
+       "de": "Aushilfe",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Aushilfen",
+       "fr": "remplaçant, extra",
+       "en": "temporary help",
+       "ar": "معاون وقتي",
+       "exDe": "Wir suchen eine Aushilfe."
+      },
+      {
+       "de": "Sitzung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Sitzungen",
+       "fr": "réunion, séance",
+       "en": "meeting",
+       "ar": "اجتماع",
+       "exDe": "Die Sitzung dauert eine Stunde."
+      },
+      {
+       "de": "Kopierer",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Kopierer",
+       "fr": "photocopieuse",
+       "en": "photocopier",
+       "ar": "فوتوكوبيز",
+       "exDe": "Der Kopierer ist kaputt."
+      },
+      {
+       "de": "Postfach",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Postfächer",
+       "fr": "boîte mail, boîte postale",
+       "en": "inbox, PO box",
+       "ar": "صندوق البريد",
+       "exDe": "Mein Postfach ist voll."
+      },
+      {
+       "de": "Umschlag",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Umschläge",
+       "fr": "enveloppe",
+       "en": "envelope",
+       "ar": "جواب (ظرف)",
+       "exDe": "Steck den Brief in den Umschlag."
+      },
+      {
+       "de": "Stempel",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Stempel",
+       "fr": "tampon",
+       "en": "stamp",
+       "ar": "طابع",
+       "exDe": "Hier fehlt der Stempel."
+      },
+      {
+       "de": "Mappe",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Mappen",
+       "fr": "pochette, chemise",
+       "en": "folder",
+       "ar": "شميز",
+       "exDe": "Die Unterlagen sind in der Mappe."
+      },
+      {
+       "de": "Aktenordner",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Aktenordner",
+       "fr": "classeur",
+       "en": "file",
+       "ar": "كلاسور",
+       "exDe": "Der Aktenordner steht im Regal."
+      },
+      {
+       "de": "Notiz",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Notizen",
+       "fr": "note",
+       "en": "note",
+       "ar": "ملاحظة مكتوبة",
+       "exDe": "Ich mache mir Notizen."
+      },
+      {
+       "de": "Entwurf",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Entwürfe",
+       "fr": "brouillon, ébauche",
+       "en": "draft",
+       "ar": "مسودّة",
+       "exDe": "Das ist nur ein Entwurf."
+      },
+      {
+       "de": "Anweisung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Anweisungen",
+       "fr": "consigne",
+       "en": "instruction",
+       "ar": "تعليمات",
+       "exDe": "Folgen Sie den Anweisungen."
+      },
+      {
+       "de": "Dienst",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Dienste",
+       "fr": "service",
+       "en": "duty, service",
+       "ar": "خدمة، دوام",
+       "exDe": "Ich habe heute keinen Dienst."
+      },
+      {
+       "de": "Dienstreise",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Dienstreisen",
+       "fr": "voyage d’affaires",
+       "en": "business trip",
+       "ar": "سفرة خدمة",
+       "exDe": "Sie ist auf Dienstreise."
+      },
+      {
+       "de": "Vertretung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Vertretungen",
+       "fr": "remplacement",
+       "en": "substitute",
+       "ar": "تعويض",
+       "exDe": "Wer macht deine Vertretung?"
+      },
+      {
+       "de": "Beförderung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Beförderungen",
+       "fr": "promotion",
+       "en": "promotion",
+       "ar": "ترقية",
+       "exDe": "Herzlichen Glückwunsch zur Beförderung!"
+      },
+      {
+       "de": "Einkommen",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Einkommen",
+       "fr": "revenu",
+       "en": "income",
+       "ar": "دخل",
+       "exDe": "Sein Einkommen ist gestiegen."
+      },
+      {
+       "de": "Verantwortung",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "responsabilité",
+       "en": "responsibility",
+       "ar": "مسؤولية",
+       "exDe": "Sie trägt viel Verantwortung."
+      },
+      {
+       "de": "Ersatz",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "remplacement",
+       "en": "replacement",
+       "ar": "تعويض، بديل",
+       "exDe": "Wir brauchen schnell Ersatz."
+      },
+      {
+       "de": "Lob",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "éloge",
+       "en": "praise",
+       "ar": "شكر",
+       "exDe": "Ein Lob vom Chef motiviert."
+      },
+      {
+       "de": "Kritik",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Kritiken",
+       "fr": "critique",
+       "en": "criticism",
+       "ar": "نقد",
+       "exDe": "Die Kritik war fair."
+      },
+      {
+       "de": "einarbeiten",
+       "pos": "VERB",
+       "fr": "former (au poste)",
+       "en": "to train (on the job)",
+       "ar": "يعلّم الخدمة",
+       "exDe": "Jonas arbeitet den Neuen ein."
+      },
+      {
+       "de": "ausrichten",
+       "pos": "VERB",
+       "fr": "transmettre (un message)",
+       "en": "to pass on (a message)",
+       "ar": "يوصّل خبر",
+       "exDe": "Soll ich ihm etwas ausrichten?"
+      },
+      {
+       "de": "kopieren",
+       "pos": "VERB",
+       "fr": "copier",
+       "en": "to copy",
+       "ar": "ينسخ",
+       "exDe": "Kopieren Sie bitte den Vertrag."
+      },
+      {
+       "de": "ordnen",
+       "pos": "VERB",
+       "fr": "classer, ranger",
+       "en": "to put in order",
+       "ar": "يرتّب",
+       "exDe": "Ich ordne die Papiere."
+      },
+      {
+       "de": "ablegen",
+       "pos": "VERB",
+       "fr": "classer, déposer",
+       "en": "to file",
+       "ar": "يرتّب في الدوسي",
+       "exDe": "Leg die Rechnung bitte ab."
+      },
+      {
+       "de": "tippen",
+       "pos": "VERB",
+       "fr": "taper",
+       "en": "to type",
+       "ar": "يكتب في الكلافي",
+       "exDe": "Sie tippt sehr schnell."
+      },
+      {
+       "de": "sich erkundigen",
+       "pos": "VERB",
+       "fr": "se renseigner",
+       "en": "to enquire",
+       "ar": "يستفسر",
+       "exDe": "Ich erkundige mich nach dem Preis."
+      },
+      {
+       "de": "nachholen",
+       "pos": "VERB",
+       "fr": "rattraper",
+       "en": "to catch up on",
+       "ar": "يعوّض",
+       "exDe": "Ich hole die Stunden nach."
+      },
+      {
+       "de": "einteilen",
+       "pos": "VERB",
+       "fr": "répartir, organiser",
+       "en": "to divide up",
+       "ar": "يقسّم",
+       "exDe": "Ich teile mir die Arbeit ein."
+      },
+      {
+       "de": "sich abwechseln",
+       "pos": "VERB",
+       "fr": "alterner",
+       "en": "to take turns",
+       "ar": "يتداولو",
+       "exDe": "Wir wechseln uns beim Kochen ab."
+      },
+      {
+       "de": "vertreten",
+       "pos": "VERB",
+       "fr": "remplacer, représenter",
+       "en": "to stand in for",
+       "ar": "يعوّض، يمثّل",
+       "exDe": "Ich vertrete heute meine Kollegin."
+      },
+      {
+       "de": "befördern",
+       "pos": "VERB",
+       "fr": "promouvoir, transporter",
+       "en": "to promote, to transport",
+       "ar": "يرقّي، ينقل",
+       "exDe": "Er wurde zum Leiter befördert."
+      },
+      {
+       "de": "verschicken",
+       "pos": "VERB",
+       "fr": "expédier",
+       "en": "to send out",
+       "ar": "يبعث",
+       "exDe": "Wir verschicken heute die Einladungen."
+      },
+      {
+       "de": "sich beteiligen an",
+       "pos": "VERB",
+       "fr": "participer à",
+       "en": "to take part in",
+       "ar": "يشارك في",
+       "exDe": "Alle beteiligen sich am Geschenk."
+      },
+      {
+       "de": "anwesend",
+       "pos": "ADJECTIVE",
+       "fr": "présent",
+       "en": "present",
+       "ar": "حاضر",
+       "exDe": "Alle Kollegen sind anwesend."
+      },
+      {
+       "de": "abwesend",
+       "pos": "ADJECTIVE",
+       "fr": "absent",
+       "en": "absent",
+       "ar": "غايب",
+       "exDe": "Der Chef ist heute abwesend."
+      },
+      {
+       "de": "zuständig",
+       "pos": "ADJECTIVE",
+       "fr": "compétent, responsable",
+       "en": "responsible, in charge",
+       "ar": "مكلّف",
+       "exDe": "Dafür bin ich nicht zuständig."
+      },
+      {
+       "de": "dienstlich",
+       "pos": "ADJECTIVE",
+       "fr": "professionnel",
+       "en": "on business",
+       "ar": "متاع خدمة",
+       "exDe": "Das ist mein dienstliches Handy."
+      },
+      {
+       "de": "eilig",
+       "pos": "ADJECTIVE",
+       "fr": "urgent, pressé",
+       "en": "urgent, in a hurry",
+       "ar": "مزروب",
+       "exDe": "Haben Sie es eilig?"
+      },
+      {
+       "de": "beruflich",
+       "pos": "ADJECTIVE",
+       "fr": "professionnel",
+       "en": "professional",
+       "ar": "مهني",
+       "exDe": "Was machen Sie beruflich?"
+      },
+      {
+       "de": "kollegial",
+       "pos": "ADJECTIVE",
+       "fr": "solidaire, confraternel",
+       "en": "cooperative",
+       "ar": "متعاون",
+       "exDe": "Die Stimmung ist sehr kollegial."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "die Sitzung",
+         {
+          "fr": "réunion, séance",
+          "en": "meeting",
+          "ar": "اجتماع"
+         }
+        ],
+        [
+         "der Ersatz",
+         {
+          "fr": "remplacement",
+          "en": "replacement",
+          "ar": "تعويض، بديل"
+         }
+        ],
+        [
+         "verschicken",
+         {
+          "fr": "expédier",
+          "en": "to send out",
+          "ar": "يبعث"
+         }
+        ],
+        [
+         "nachholen",
+         {
+          "fr": "rattraper",
+          "en": "to catch up on",
+          "ar": "يعوّض"
+         }
+        ],
+        [
+         "eilig",
+         {
+          "fr": "urgent, pressé",
+          "en": "urgent, in a hurry",
+          "ar": "مزروب"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "der Aktenordner",
+         {
+          "fr": "classeur",
+          "en": "file",
+          "ar": "كلاسور"
+         }
+        ],
+        [
+         "ordnen",
+         {
+          "fr": "classer, ranger",
+          "en": "to put in order",
+          "ar": "يرتّب"
+         }
+        ],
+        [
+         "dienstlich",
+         {
+          "fr": "professionnel",
+          "en": "on business",
+          "ar": "متاع خدمة"
+         }
+        ],
+        [
+         "beruflich",
+         {
+          "fr": "professionnel",
+          "en": "professional",
+          "ar": "مهني"
+         }
+        ],
+        [
+         "die Dienstreise",
+         {
+          "fr": "voyage d’affaires",
+          "en": "business trip",
+          "ar": "سفرة خدمة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "die Kritik",
+         {
+          "fr": "critique",
+          "en": "criticism",
+          "ar": "نقد"
+         }
+        ],
+        [
+         "befördern",
+         {
+          "fr": "promouvoir, transporter",
+          "en": "to promote, to transport",
+          "ar": "يرقّي، ينقل"
+         }
+        ],
+        [
+         "ausrichten",
+         {
+          "fr": "transmettre (un message)",
+          "en": "to pass on (a message)",
+          "ar": "يوصّل خبر"
+         }
+        ],
+        [
+         "das Lob",
+         {
+          "fr": "éloge",
+          "en": "praise",
+          "ar": "شكر"
+         }
+        ],
+        [
+         "einarbeiten",
+         {
+          "fr": "former (au poste)",
+          "en": "to train (on the job)",
+          "ar": "يعلّم الخدمة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die Stimmung ist sehr ___. (solidaire, confraternel)",
+        "en": "Die Stimmung ist sehr ___. (cooperative)",
+        "ar": "Die Stimmung ist sehr ___. (متعاون)"
+       },
+       "ans": [
+        [
+         "kollegial"
+        ]
+       ],
+       "why": {
+        "fr": "kollegial = solidaire, confraternel. Die Stimmung ist sehr kollegial.",
+        "en": "kollegial = cooperative. Die Stimmung ist sehr kollegial.",
+        "ar": "kollegial = متعاون. Die Stimmung ist sehr kollegial."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Sie trägt viel ___. (responsabilité)",
+        "en": "Sie trägt viel ___. (responsibility)",
+        "ar": "Sie trägt viel ___. (مسؤولية)"
+       },
+       "ans": [
+        [
+         "Verantwortung"
+        ]
+       ],
+       "why": {
+        "fr": "die Verantwortung = responsabilité. Sie trägt viel Verantwortung.",
+        "en": "die Verantwortung = responsibility. Sie trägt viel Verantwortung.",
+        "ar": "die Verantwortung = مسؤولية. Sie trägt viel Verantwortung."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Mein ___ ist voll. (boîte mail, boîte postale)",
+        "en": "Mein ___ ist voll. (inbox, PO box)",
+        "ar": "Mein ___ ist voll. (صندوق البريد)"
+       },
+       "ans": [
+        [
+         "Postfach"
+        ]
+       ],
+       "why": {
+        "fr": "das Postfach = boîte mail, boîte postale. Mein Postfach ist voll.",
+        "en": "das Postfach = inbox, PO box. Mein Postfach ist voll.",
+        "ar": "das Postfach = صندوق البريد. Mein Postfach ist voll."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Wer ist mein ___? (interlocuteur)",
+        "en": "Wer ist mein ___? (contact person)",
+        "ar": "Wer ist mein ___? (الشخص اللي تكلّمو)"
+       },
+       "ans": [
+        [
+         "Ansprechpartner"
+        ]
+       ],
+       "why": {
+        "fr": "der Ansprechpartner = interlocuteur. Wer ist mein Ansprechpartner?",
+        "en": "der Ansprechpartner = contact person. Wer ist mein Ansprechpartner?",
+        "ar": "der Ansprechpartner = الشخص اللي تكلّمو. Wer ist mein Ansprechpartner?"
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Sein ___ ist gestiegen. (revenu)",
+        "en": "Sein ___ ist gestiegen. (income)",
+        "ar": "Sein ___ ist gestiegen. (دخل)"
+       },
+       "ans": [
+        [
+         "Einkommen"
+        ]
+       ],
+       "why": {
+        "fr": "das Einkommen = revenu. Sein Einkommen ist gestiegen.",
+        "en": "das Einkommen = income. Sein Einkommen ist gestiegen.",
+        "ar": "das Einkommen = دخل. Sein Einkommen ist gestiegen."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Hier fehlt der ___. (tampon)",
+        "en": "Hier fehlt der ___. (stamp)",
+        "ar": "Hier fehlt der ___. (طابع)"
+       },
+       "ans": [
+        [
+         "Stempel"
+        ]
+       ],
+       "why": {
+        "fr": "der Stempel = tampon. Hier fehlt der Stempel.",
+        "en": "der Stempel = stamp. Hier fehlt der Stempel.",
+        "ar": "der Stempel = طابع. Hier fehlt der Stempel."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Du kannst nächsten Freitag nicht arbeiten, weil du einen Termin beim Konsulat hast. Schreib deiner Chefin: Bitte um einen freien Tag, erklär den Grund und schlag vor, wie du die Zeit nachholst. (ca. 60 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Le premier jour au travail",
+        "en": "The first day at work",
+        "ar": "أول نهار في الخدمة"
+       },
+       "text": "Frau Seidel: Herzlich willkommen, Herr Ayari! Ich bin Ihre Ansprechpartnerin für die ersten Wochen. Haben Sie gut hergefunden?\nHamza: Ja, danke. Ich war sogar zwanzig Minuten zu früh.\nFrau Seidel: Das gefällt mir. Hier ist Ihr Dienstausweis, damit öffnen Sie alle Türen. Bitte nicht verlieren, der Ersatz kostet dreißig Euro.\nHamza: Ich passe auf. Gibt es feste Arbeitszeiten?\nFrau Seidel: Wir haben Gleitzeit. Anwesend sein müssen Sie zwischen zehn und fünfzehn Uhr, den Rest teilen Sie sich selbst ein. Nur montags um neun haben wir Teambesprechung.\nHamza: Und wo finde ich meinen Arbeitsplatz?\nFrau Seidel: Im zweiten Stock, neben dem Kopierer. Ihr Kollege Jonas sitzt Ihnen gegenüber, er arbeitet Sie in das Programm ein.\nHamza: Wunderbar. Und mittags?\nFrau Seidel: Die meisten essen in der Kantine. Übrigens: Neue bringen hier an einem der ersten Freitage einen Kuchen mit. Das ist keine Pflicht, aber es hat noch keinem geschadet.\nHamza: Dann backt meine Frau Makroudh. Davon hat sicher noch niemand hier gehört!",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Wann muss Hamza auf jeden Fall im Büro sein?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Anwesend sein müssen Sie zwischen zehn und fünfzehn Uhr »",
+          "en": "In the text: “Anwesend sein müssen Sie zwischen zehn und fünfzehn Uhr”",
+          "ar": "في النص: «Anwesend sein müssen Sie zwischen zehn und fünfzehn Uhr»"
+         },
+         "opts": [
+          "den ganzen Tag ab neun",
+          "nur montags",
+          "von zehn bis fünfzehn Uhr"
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Wer hilft Hamza mit dem Computerprogramm?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Ihr Kollege Jonas sitzt Ihnen gegenüber, er arbeitet Sie in das Programm ein. »",
+          "en": "In the text: “Ihr Kollege Jonas sitzt Ihnen gegenüber, er arbeitet Sie in das Programm ein.”",
+          "ar": "في النص: «Ihr Kollege Jonas sitzt Ihnen gegenüber, er arbeitet Sie in das Programm ein.»"
+         },
+         "opts": [
+          "Jonas",
+          "Frau Seidel",
+          "seine Frau"
+         ],
+         "ok": 0
+        },
+        {
+         "t": "tf",
+         "ok": false,
+         "q": {
+          "fr": "Vrai ou faux ? Der Kuchen ist Pflicht.",
+          "en": "True or false? Der Kuchen ist Pflicht.",
+          "ar": "صحيح ولا غالط؟ Der Kuchen ist Pflicht."
+         },
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Das ist keine Pflicht, aber es hat noch keinem geschadet. »",
+          "en": "In the text: “Das ist keine Pflicht, aber es hat noch keinem geschadet.”",
+          "ar": "في النص: «Das ist keine Pflicht, aber es hat noch keinem geschadet.»"
+         }
+        }
+       ],
+       "voices": {
+        "Frau Seidel": "f",
+        "Hamza": "m"
+       },
+       "audio": "/audio/b1/im-buero-1-25d3beef.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "Trop d’e-mails !",
+        "en": "Too many emails!",
+        "ar": "برشا إيمايلات!"
+       },
+       "text": "121 Nachrichten fand Projektleiterin Miriam Scholz nach drei Tagen Urlaub in ihrem Postfach. „Neun davon waren wirklich wichtig“, erinnert sie sich. So geht es vielen: Büroangestellte verbringen Studien zufolge etwa ein Viertel ihrer Arbeitszeit mit dem Lesen und Beantworten von E-Mails. Jede Unterbrechung kostet zudem Konzentration, denn danach dauert es mehrere Minuten, bis man wieder bei der Sache ist.\n\nMiriams Firma hat reagiert und drei einfache Regeln eingeführt. Erstens: Der Betreff sagt genau, worum es geht und bis wann eine Antwort nötig ist. Zweitens: In Kopie kommt nur, wer die Information tatsächlich braucht. Drittens: Nach 18 Uhr werden keine Mails mehr zugestellt, sie erscheinen erst am nächsten Morgen.\n\nEinige Kollegen protestierten zunächst gegen die dritte Regel. Nach zwei Monaten wollte sie aber niemand mehr abschaffen. Miriam selbst öffnet ihr Postfach nur noch dreimal am Tag. „Und wenn etwas brennt“, sagt sie, „gibt es ja noch eine alte Erfindung: das Telefon.“",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Warum sind Unterbrechungen ein Problem?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « denn danach dauert es mehrere Minuten, bis man wieder bei der Sache ist. »",
+          "en": "In the text: “denn danach dauert es mehrere Minuten, bis man wieder bei der Sache ist.”",
+          "ar": "في النص: «denn danach dauert es mehrere Minuten, bis man wieder bei der Sache ist.»"
+         },
+         "opts": [
+          "Man muss länger Urlaub machen.",
+          "Man vergisst die Antwort.",
+          "Man braucht Zeit, um sich wieder zu konzentrieren."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Was passiert mit Mails am Abend?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « sie erscheinen erst am nächsten Morgen. »",
+          "en": "In the text: “sie erscheinen erst am nächsten Morgen.”",
+          "ar": "في النص: «sie erscheinen erst am nächsten Morgen.»"
+         },
+         "opts": [
+          "Sie werden gelöscht.",
+          "Sie kommen erst am Morgen an.",
+          "Der Chef beantwortet sie."
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Was meint Miriam mit dem letzten Satz?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « „Und wenn etwas brennt“, sagt sie, „gibt es ja noch eine alte Erfindung: das Telefon.“ »",
+          "en": "In the text: “„Und wenn etwas brennt“, sagt sie, „gibt es ja noch eine alte Erfindung: das Telefon.“”",
+          "ar": "في النص: «„Und wenn etwas brennt“, sagt sie, „gibt es ja noch eine alte Erfindung: das Telefon.“»"
+         },
+         "opts": [
+          "Bei Feuer soll man das Büro verlassen.",
+          "In dringenden Fällen soll man anrufen.",
+          "Telefone sind veraltet."
+         ],
+         "ok": 1
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Dienst » ?",
+         "en": "What does “der Dienst” mean?",
+         "ar": "شنوّة معناها «der Dienst»؟"
+        },
+        "opts": [
+         {
+          "fr": "service",
+          "en": "duty, service",
+          "ar": "خدمة، دوام"
+         },
+         {
+          "fr": "remplacement",
+          "en": "replacement",
+          "ar": "تعويض، بديل"
+         },
+         {
+          "fr": "enveloppe",
+          "en": "envelope",
+          "ar": "جواب (ظرف)"
+         },
+         {
+          "fr": "revenu",
+          "en": "income",
+          "ar": "دخل"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "der Dienst = service. Ich habe heute keinen Dienst.",
+         "en": "der Dienst = duty, service. Ich habe heute keinen Dienst.",
+         "ar": "der Dienst = خدمة، دوام. Ich habe heute keinen Dienst."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « sich erkundigen » ?",
+         "en": "What does “sich erkundigen” mean?",
+         "ar": "شنوّة معناها «sich erkundigen»؟"
+        },
+        "opts": [
+         {
+          "fr": "alterner",
+          "en": "to take turns",
+          "ar": "يتداولو"
+         },
+         {
+          "fr": "promouvoir, transporter",
+          "en": "to promote, to transport",
+          "ar": "يرقّي، ينقل"
+         },
+         {
+          "fr": "se renseigner",
+          "en": "to enquire",
+          "ar": "يستفسر"
+         },
+         {
+          "fr": "remplacer, représenter",
+          "en": "to stand in for",
+          "ar": "يعوّض، يمثّل"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "sich erkundigen = se renseigner. Ich erkundige mich nach dem Preis.",
+         "en": "sich erkundigen = to enquire. Ich erkundige mich nach dem Preis.",
+         "ar": "sich erkundigen = يستفسر. Ich erkundige mich nach dem Preis."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Entwurf » ?",
+         "en": "What does “der Entwurf” mean?",
+         "ar": "شنوّة معناها «der Entwurf»؟"
+        },
+        "opts": [
+         {
+          "fr": "service",
+          "en": "duty, service",
+          "ar": "خدمة، دوام"
+         },
+         {
+          "fr": "horaires flexibles",
+          "en": "flexitime",
+          "ar": "أوقات مرنة"
+         },
+         {
+          "fr": "brouillon, ébauche",
+          "en": "draft",
+          "ar": "مسودّة"
+         },
+         {
+          "fr": "critique",
+          "en": "criticism",
+          "ar": "نقد"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "der Entwurf = brouillon, ébauche. Das ist nur ein Entwurf.",
+         "en": "der Entwurf = draft. Das ist nur ein Entwurf.",
+         "ar": "der Entwurf = مسودّة. Das ist nur ein Entwurf."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « einteilen » ?",
+         "en": "What does “einteilen” mean?",
+         "ar": "شنوّة معناها «einteilen»؟"
+        },
+        "opts": [
+         {
+          "fr": "taper",
+          "en": "to type",
+          "ar": "يكتب في الكلافي"
+         },
+         {
+          "fr": "copier",
+          "en": "to copy",
+          "ar": "ينسخ"
+         },
+         {
+          "fr": "classer, ranger",
+          "en": "to put in order",
+          "ar": "يرتّب"
+         },
+         {
+          "fr": "répartir, organiser",
+          "en": "to divide up",
+          "ar": "يقسّم"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "einteilen = répartir, organiser. Ich teile mir die Arbeit ein.",
+         "en": "einteilen = to divide up. Ich teile mir die Arbeit ein.",
+         "ar": "einteilen = يقسّم. Ich teile mir die Arbeit ein."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « kopieren » ?",
+         "en": "What does “kopieren” mean?",
+         "ar": "شنوّة معناها «kopieren»؟"
+        },
+        "opts": [
+         {
+          "fr": "promouvoir, transporter",
+          "en": "to promote, to transport",
+          "ar": "يرقّي، ينقل"
+         },
+         {
+          "fr": "classer, déposer",
+          "en": "to file",
+          "ar": "يرتّب في الدوسي"
+         },
+         {
+          "fr": "copier",
+          "en": "to copy",
+          "ar": "ينسخ"
+         },
+         {
+          "fr": "transmettre (un message)",
+          "en": "to pass on (a message)",
+          "ar": "يوصّل خبر"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "kopieren = copier. Kopieren Sie bitte den Vertrag.",
+         "en": "kopieren = to copy. Kopieren Sie bitte den Vertrag.",
+         "ar": "kopieren = ينسخ. Kopieren Sie bitte den Vertrag."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Steck den Brief in den ___. (enveloppe)",
+         "en": "Steck den Brief in den ___. (envelope)",
+         "ar": "Steck den Brief in den ___. (جواب (ظرف))"
+        },
+        "ans": [
+         [
+          "Umschlag"
+         ]
+        ],
+        "why": {
+         "fr": "der Umschlag = enveloppe. Steck den Brief in den Umschlag.",
+         "en": "der Umschlag = envelope. Steck den Brief in den Umschlag.",
+         "ar": "der Umschlag = جواب (ظرف). Steck den Brief in den Umschlag."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Dafür bin ich nicht ___. (compétent, responsable)",
+         "en": "Dafür bin ich nicht ___. (responsible, in charge)",
+         "ar": "Dafür bin ich nicht ___. (مكلّف)"
+        },
+        "ans": [
+         [
+          "zuständig"
+         ]
+        ],
+        "why": {
+         "fr": "zuständig = compétent, responsable. Dafür bin ich nicht zuständig.",
+         "en": "zuständig = responsible, in charge. Dafür bin ich nicht zuständig.",
+         "ar": "zuständig = مكلّف. Dafür bin ich nicht zuständig."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Wir arbeiten in ___. (horaires flexibles)",
+         "en": "Wir arbeiten in ___. (flexitime)",
+         "ar": "Wir arbeiten in ___. (أوقات مرنة)"
+        },
+        "ans": [
+         [
+          "Gleitzeit"
+         ]
+        ],
+        "why": {
+         "fr": "die Gleitzeit = horaires flexibles. Wir arbeiten in Gleitzeit.",
+         "en": "die Gleitzeit = flexitime. Wir arbeiten in Gleitzeit.",
+         "ar": "die Gleitzeit = أوقات مرنة. Wir arbeiten in Gleitzeit."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Mein ___ ist am Fenster. (poste de travail, emploi)",
+         "en": "Mein ___ ist am Fenster. (workplace, job)",
+         "ar": "Mein ___ ist am Fenster. (بلاصة الخدمة)"
+        },
+        "ans": [
+         [
+          "Arbeitsplatz"
+         ]
+        ],
+        "why": {
+         "fr": "der Arbeitsplatz = poste de travail, emploi. Mein Arbeitsplatz ist am Fenster.",
+         "en": "der Arbeitsplatz = workplace, job. Mein Arbeitsplatz ist am Fenster.",
+         "ar": "der Arbeitsplatz = بلاصة الخدمة. Mein Arbeitsplatz ist am Fenster."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Die Unterlagen sind in der ___. (pochette, chemise)",
+         "en": "Die Unterlagen sind in der ___. (folder)",
+         "ar": "Die Unterlagen sind in der ___. (شميز)"
+        },
+        "ans": [
+         [
+          "Mappe"
+         ]
+        ],
+        "why": {
+         "fr": "die Mappe = pochette, chemise. Die Unterlagen sind in der Mappe.",
+         "en": "die Mappe = folder. Die Unterlagen sind in der Mappe.",
+         "ar": "die Mappe = شميز. Die Unterlagen sind in der Mappe."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "geld-und-bank",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "L’argent et la banque",
+      "en": "Money and banking",
+      "ar": "الفلوس والبنك"
+     },
+     "summary": {
+      "fr": "46 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "46 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "46 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nPour recevoir un salaire, il te faut un **Girokonto** avec un **IBAN**. Le loyer et l’assurance se paient souvent par **Lastschrift** (prélèvement) ou **Dauerauftrag** (virement permanent). Ne donne jamais ta **PIN** ou ta **TAN** au téléphone : une vraie banque ne les demande pas.\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nTo receive a salary you need a **Girokonto** with an **IBAN**. Rent and insurance are often paid by **Lastschrift** (direct debit) or **Dauerauftrag** (standing order). Never give your **PIN** or **TAN** over the phone: a real bank does not ask for them.\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nباش تقبض شهرية لازمك **Girokonto** فيه **IBAN**. الكراء والتأمين عادة يتخلّصو بـ **Lastschrift** (اقتطاع) ولا **Dauerauftrag** (تحويل ثابت). ما تعطي حتى مرّة **PIN** ولا **TAN** في التليفون: البنك الحقيقي ما يطلبهمش.\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : l’argent et la banque",
+        "en": "Understand and use the words of the topic: money and banking",
+        "ar": "تفهم وتستعمل كلمات الموضوع: الفلوس والبنك"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich möchte ein Konto eröffnen.",
+       "fr": "Je voudrais ouvrir un compte.",
+       "en": "I’d like to open an account.",
+       "ar": "نحبّ نحلّ كونت."
+      },
+      {
+       "de": "Kann ich mit Karte zahlen?",
+       "fr": "Puis-je payer par carte ?",
+       "en": "Can I pay by card?",
+       "ar": "ننجّم نخلّص بالكارطة؟"
+      },
+      {
+       "de": "Ich bin gerade knapp bei Kasse.",
+       "fr": "Je suis un peu à court d’argent.",
+       "en": "I’m a bit short of money.",
+       "ar": "الفلوس ناقصة عندي توّة."
+      },
+      {
+       "de": "Das kann ich mir nicht leisten.",
+       "fr": "Je ne peux pas me le permettre.",
+       "en": "I can’t afford that.",
+       "ar": "ما نقدرش عليها."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Girokonto",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Girokonten",
+       "fr": "compte courant",
+       "en": "current account",
+       "ar": "كونت جاري",
+       "exDe": "Mein Gehalt kommt auf das Girokonto."
+      },
+      {
+       "de": "Kontoauszug",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Kontoauszüge",
+       "fr": "relevé de compte",
+       "en": "bank statement",
+       "ar": "كشف حساب",
+       "exDe": "Drucken Sie den Kontoauszug aus."
+      },
+      {
+       "de": "Geheimzahl",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Geheimzahlen",
+       "fr": "code secret",
+       "en": "PIN",
+       "ar": "كود سرّي",
+       "exDe": "Ich habe meine Geheimzahl vergessen."
+      },
+      {
+       "de": "Münze",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Münzen",
+       "fr": "pièce (de monnaie)",
+       "en": "coin",
+       "ar": "صرف",
+       "exDe": "Der Automat nimmt nur Münzen."
+      },
+      {
+       "de": "Schein",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Scheine",
+       "fr": "billet (de banque), certificat",
+       "en": "banknote",
+       "ar": "ورقة فلوس",
+       "exDe": "Können Sie den Schein wechseln?"
+      },
+      {
+       "de": "Kleingeld",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "petite monnaie",
+       "en": "small change",
+       "ar": "صرف",
+       "exDe": "Hast du Kleingeld?"
+      },
+      {
+       "de": "Sparkasse",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Sparkassen",
+       "fr": "caisse d’épargne",
+       "en": "savings bank",
+       "ar": "صندوق توفير",
+       "exDe": "Die Sparkasse ist um die Ecke."
+      },
+      {
+       "de": "Sparbuch",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Sparbücher",
+       "fr": "livret d’épargne",
+       "en": "savings book",
+       "ar": "دفتر توفير",
+       "exDe": "Oma hat noch ein Sparbuch."
+      },
+      {
+       "de": "Kredit",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Kredite",
+       "fr": "crédit",
+       "en": "loan",
+       "ar": "كريدي",
+       "exDe": "Sie haben einen Kredit aufgenommen."
+      },
+      {
+       "de": "Zins",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Zinsen",
+       "fr": "intérêt",
+       "en": "interest",
+       "ar": "فايدة",
+       "exDe": "Die Zinsen sind gestiegen."
+      },
+      {
+       "de": "Schulden (Pl.)",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "dettes",
+       "en": "debts",
+       "ar": "ديون",
+       "exDe": "Er hat Schulden bei der Bank."
+      },
+      {
+       "de": "Rate",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Raten",
+       "fr": "mensualité",
+       "en": "instalment",
+       "ar": "قسط",
+       "exDe": "Ich zahle das Auto in Raten."
+      },
+      {
+       "de": "Ausgabe",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Ausgaben",
+       "fr": "dépense",
+       "en": "expense",
+       "ar": "مصروف",
+       "exDe": "Unsere Ausgaben sind zu hoch."
+      },
+      {
+       "de": "Einnahme",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Einnahmen",
+       "fr": "recette",
+       "en": "income, takings",
+       "ar": "مدخول",
+       "exDe": "Die Einnahmen reichen nicht."
+      },
+      {
+       "de": "Steuererklärung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Steuererklärungen",
+       "fr": "déclaration d’impôts",
+       "en": "tax return",
+       "ar": "تصريح بالأداءات",
+       "exDe": "Ich mache meine Steuererklärung."
+      },
+      {
+       "de": "Kindergeld",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "allocations familiales",
+       "en": "child benefit",
+       "ar": "منحة الصغار",
+       "exDe": "Für jedes Kind gibt es Kindergeld."
+      },
+      {
+       "de": "Taschengeld",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "argent de poche",
+       "en": "pocket money",
+       "ar": "مصروف الجيب",
+       "exDe": "Mein Sohn bekommt zehn Euro Taschengeld."
+      },
+      {
+       "de": "Vermögen",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Vermögen",
+       "fr": "fortune, patrimoine",
+       "en": "fortune",
+       "ar": "ثروة",
+       "exDe": "Er hat ein Vermögen geerbt."
+      },
+      {
+       "de": "Erbe",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "héritage",
+       "en": "inheritance",
+       "ar": "ورث",
+       "exDe": "Sie streiten um das Erbe."
+      },
+      {
+       "de": "Betrag",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Beträge",
+       "fr": "montant",
+       "en": "amount",
+       "ar": "مبلغ",
+       "exDe": "Überweisen Sie den Betrag bis Freitag."
+      },
+      {
+       "de": "Mehrwertsteuer",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "TVA",
+       "en": "VAT",
+       "ar": "TVA",
+       "exDe": "Der Preis ist inklusive Mehrwertsteuer."
+      },
+      {
+       "de": "Quittung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Quittungen",
+       "fr": "reçu",
+       "en": "receipt",
+       "ar": "وصل",
+       "exDe": "Ich brauche eine Quittung."
+      },
+      {
+       "de": "Anbieter",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Anbieter",
+       "fr": "fournisseur",
+       "en": "provider",
+       "ar": "مزوّد",
+       "exDe": "Ich wechsle den Anbieter."
+      },
+      {
+       "de": "Anschaffung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Anschaffungen",
+       "fr": "acquisition, achat",
+       "en": "purchase",
+       "ar": "شرية كبيرة",
+       "exDe": "Das war eine teure Anschaffung."
+      },
+      {
+       "de": "Kleinigkeit",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Kleinigkeiten",
+       "fr": "broutille, petite chose",
+       "en": "trifle",
+       "ar": "حاجة صغيرة",
+       "exDe": "Das ist doch nur eine Kleinigkeit."
+      },
+      {
+       "de": "Haushaltsplan",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Haushaltspläne",
+       "fr": "budget du ménage",
+       "en": "household budget",
+       "ar": "ميزانية الدار",
+       "exDe": "Wir machen einen Haushaltsplan."
+      },
+      {
+       "de": "abbuchen",
+       "pos": "VERB",
+       "fr": "débiter",
+       "en": "to debit",
+       "ar": "يقتطع من الكونت",
+       "exDe": "Die Miete wird am Ersten abgebucht."
+      },
+      {
+       "de": "überziehen",
+       "pos": "VERB",
+       "fr": "mettre à découvert",
+       "en": "to overdraw",
+       "ar": "يفوت الرصيد",
+       "exDe": "Ich habe mein Konto überzogen."
+      },
+      {
+       "de": "sparen auf",
+       "pos": "VERB",
+       "fr": "économiser pour",
+       "en": "to save for",
+       "ar": "يوفّر باش يشري",
+       "exDe": "Wir sparen auf ein neues Auto."
+      },
+      {
+       "de": "zurückzahlen",
+       "pos": "VERB",
+       "fr": "rembourser",
+       "en": "to pay back",
+       "ar": "يرجّع الفلوس",
+       "exDe": "Ich zahle dir das Geld morgen zurück."
+      },
+      {
+       "de": "erben",
+       "pos": "VERB",
+       "fr": "hériter",
+       "en": "to inherit",
+       "ar": "يورث",
+       "exDe": "Sie hat ein Haus geerbt."
+      },
+      {
+       "de": "schulden",
+       "pos": "VERB",
+       "fr": "devoir (argent)",
+       "en": "to owe",
+       "ar": "يتسالو",
+       "exDe": "Du schuldest mir zehn Euro."
+      },
+      {
+       "de": "versichern",
+       "pos": "VERB",
+       "fr": "assurer",
+       "en": "to insure",
+       "ar": "يأمّن",
+       "exDe": "Das Auto ist gut versichert."
+      },
+      {
+       "de": "betrügen",
+       "pos": "VERB",
+       "fr": "escroquer, tromper",
+       "en": "to cheat",
+       "ar": "يغشّ",
+       "exDe": "Man hat mich betrogen."
+      },
+      {
+       "de": "ausreichen",
+       "pos": "VERB",
+       "fr": "suffire",
+       "en": "to be enough",
+       "ar": "يكفي",
+       "exDe": "Das Geld reicht nicht aus."
+      },
+      {
+       "de": "zurücklegen",
+       "pos": "VERB",
+       "fr": "mettre de côté",
+       "en": "to put aside",
+       "ar": "يخبّي على جنب",
+       "exDe": "Jeden Monat lege ich etwas zurück."
+      },
+      {
+       "de": "abziehen",
+       "pos": "VERB",
+       "fr": "déduire",
+       "en": "to deduct",
+       "ar": "ينقّص",
+       "exDe": "Die Steuern werden abgezogen."
+      },
+      {
+       "de": "zusammenrechnen",
+       "pos": "VERB",
+       "fr": "additionner",
+       "en": "to add up",
+       "ar": "يجمّع الحساب",
+       "exDe": "Rechne mal alles zusammen!"
+      },
+      {
+       "de": "sich verrechnen",
+       "pos": "VERB",
+       "fr": "se tromper dans un calcul",
+       "en": "to miscalculate",
+       "ar": "يغلط في الحساب",
+       "exDe": "Sie haben sich verrechnet."
+      },
+      {
+       "de": "pleite",
+       "pos": "ADJECTIVE",
+       "fr": "fauché, en faillite",
+       "en": "broke",
+       "ar": "مفلّس",
+       "exDe": "Am Monatsende bin ich immer pleite."
+      },
+      {
+       "de": "sparsam",
+       "pos": "ADJECTIVE",
+       "fr": "économe",
+       "en": "thrifty",
+       "ar": "مقتصد",
+       "exDe": "Sie lebt sehr sparsam."
+      },
+      {
+       "de": "wertvoll",
+       "pos": "ADJECTIVE",
+       "fr": "précieux",
+       "en": "valuable",
+       "ar": "قيّم",
+       "exDe": "Die Uhr ist wertvoll."
+      },
+      {
+       "de": "wertlos",
+       "pos": "ADJECTIVE",
+       "fr": "sans valeur",
+       "en": "worthless",
+       "ar": "ما يسوى شي",
+       "exDe": "Das alte Geld ist wertlos."
+      },
+      {
+       "de": "gebührenfrei",
+       "pos": "ADJECTIVE",
+       "fr": "sans frais",
+       "en": "free of charge",
+       "ar": "من غير عمولة",
+       "exDe": "Das Konto ist gebührenfrei."
+      },
+      {
+       "de": "finanziell",
+       "pos": "ADJECTIVE",
+       "fr": "financier",
+       "en": "financial",
+       "ar": "مالي",
+       "exDe": "Finanziell geht es uns gut."
+      },
+      {
+       "de": "steuerfrei",
+       "pos": "ADJECTIVE",
+       "fr": "exonéré d’impôt",
+       "en": "tax-free",
+       "ar": "معفي من الأداء",
+       "exDe": "Das Trinkgeld ist steuerfrei."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "finanziell",
+         {
+          "fr": "financier",
+          "en": "financial",
+          "ar": "مالي"
+         }
+        ],
+        [
+         "die Rate",
+         {
+          "fr": "mensualité",
+          "en": "instalment",
+          "ar": "قسط"
+         }
+        ],
+        [
+         "gebührenfrei",
+         {
+          "fr": "sans frais",
+          "en": "free of charge",
+          "ar": "من غير عمولة"
+         }
+        ],
+        [
+         "erben",
+         {
+          "fr": "hériter",
+          "en": "to inherit",
+          "ar": "يورث"
+         }
+        ],
+        [
+         "die Quittung",
+         {
+          "fr": "reçu",
+          "en": "receipt",
+          "ar": "وصل"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "der Anbieter",
+         {
+          "fr": "fournisseur",
+          "en": "provider",
+          "ar": "مزوّد"
+         }
+        ],
+        [
+         "zurückzahlen",
+         {
+          "fr": "rembourser",
+          "en": "to pay back",
+          "ar": "يرجّع الفلوس"
+         }
+        ],
+        [
+         "die Ausgabe",
+         {
+          "fr": "dépense",
+          "en": "expense",
+          "ar": "مصروف"
+         }
+        ],
+        [
+         "betrügen",
+         {
+          "fr": "escroquer, tromper",
+          "en": "to cheat",
+          "ar": "يغشّ"
+         }
+        ],
+        [
+         "das Taschengeld",
+         {
+          "fr": "argent de poche",
+          "en": "pocket money",
+          "ar": "مصروف الجيب"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "der Haushaltsplan",
+         {
+          "fr": "budget du ménage",
+          "en": "household budget",
+          "ar": "ميزانية الدار"
+         }
+        ],
+        [
+         "der Schein",
+         {
+          "fr": "billet (de banque), certificat",
+          "en": "banknote",
+          "ar": "ورقة فلوس"
+         }
+        ],
+        [
+         "sich verrechnen",
+         {
+          "fr": "se tromper dans un calcul",
+          "en": "to miscalculate",
+          "ar": "يغلط في الحساب"
+         }
+        ],
+        [
+         "zusammenrechnen",
+         {
+          "fr": "additionner",
+          "en": "to add up",
+          "ar": "يجمّع الحساب"
+         }
+        ],
+        [
+         "wertlos",
+         {
+          "fr": "sans valeur",
+          "en": "worthless",
+          "ar": "ما يسوى شي"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Drucken Sie den ___ aus. (relevé de compte)",
+        "en": "Drucken Sie den ___ aus. (bank statement)",
+        "ar": "Drucken Sie den ___ aus. (كشف حساب)"
+       },
+       "ans": [
+        [
+         "Kontoauszug"
+        ]
+       ],
+       "why": {
+        "fr": "der Kontoauszug = relevé de compte. Drucken Sie den Kontoauszug aus.",
+        "en": "der Kontoauszug = bank statement. Drucken Sie den Kontoauszug aus.",
+        "ar": "der Kontoauszug = كشف حساب. Drucken Sie den Kontoauszug aus."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Oma hat noch ein ___. (livret d’épargne)",
+        "en": "Oma hat noch ein ___. (savings book)",
+        "ar": "Oma hat noch ein ___. (دفتر توفير)"
+       },
+       "ans": [
+        [
+         "Sparbuch"
+        ]
+       ],
+       "why": {
+        "fr": "das Sparbuch = livret d’épargne. Oma hat noch ein Sparbuch.",
+        "en": "das Sparbuch = savings book. Oma hat noch ein Sparbuch.",
+        "ar": "das Sparbuch = دفتر توفير. Oma hat noch ein Sparbuch."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Ich mache meine ___. (déclaration d’impôts)",
+        "en": "Ich mache meine ___. (tax return)",
+        "ar": "Ich mache meine ___. (تصريح بالأداءات)"
+       },
+       "ans": [
+        [
+         "Steuererklärung"
+        ]
+       ],
+       "why": {
+        "fr": "die Steuererklärung = déclaration d’impôts. Ich mache meine Steuererklärung.",
+        "en": "die Steuererklärung = tax return. Ich mache meine Steuererklärung.",
+        "ar": "die Steuererklärung = تصريح بالأداءات. Ich mache meine Steuererklärung."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Sie lebt sehr ___. (économe)",
+        "en": "Sie lebt sehr ___. (thrifty)",
+        "ar": "Sie lebt sehr ___. (مقتصد)"
+       },
+       "ans": [
+        [
+         "sparsam"
+        ]
+       ],
+       "why": {
+        "fr": "sparsam = économe. Sie lebt sehr sparsam.",
+        "en": "sparsam = thrifty. Sie lebt sehr sparsam.",
+        "ar": "sparsam = مقتصد. Sie lebt sehr sparsam."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Für jedes Kind gibt es ___. (allocations familiales)",
+        "en": "Für jedes Kind gibt es ___. (child benefit)",
+        "ar": "Für jedes Kind gibt es ___. (منحة الصغار)"
+       },
+       "ans": [
+        [
+         "Kindergeld"
+        ]
+       ],
+       "why": {
+        "fr": "das Kindergeld = allocations familiales. Für jedes Kind gibt es Kindergeld.",
+        "en": "das Kindergeld = child benefit. Für jedes Kind gibt es Kindergeld.",
+        "ar": "das Kindergeld = منحة الصغار. Für jedes Kind gibt es Kindergeld."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die Uhr ist ___. (précieux)",
+        "en": "Die Uhr ist ___. (valuable)",
+        "ar": "Die Uhr ist ___. (قيّم)"
+       },
+       "ans": [
+        [
+         "wertvoll"
+        ]
+       ],
+       "why": {
+        "fr": "wertvoll = précieux. Die Uhr ist wertvoll.",
+        "en": "wertvoll = valuable. Die Uhr ist wertvoll.",
+        "ar": "wertvoll = قيّم. Die Uhr ist wertvoll."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Von deinem Konto wurden zweimal 49 Euro für ein Abonnement abgebucht, das du schon gekündigt hast. Schreib an die Firma: Beschreib das Problem, fordere das Geld zurück und nenne eine Frist. (ca. 60 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Ouvrir un compte",
+        "en": "Opening an account",
+        "ar": "تحلّ كونت"
+       },
+       "text": "Beraterin: Nehmen Sie Platz. Sie möchten ein Girokonto eröffnen?\nHerr Trabelsi: Genau. Ich fange nächsten Monat eine Ausbildung an und mein Chef braucht meine Kontonummer.\nBeraterin: Dann passt unser Konto für junge Leute. Bis zum siebenundzwanzigsten Geburtstag zahlen Sie keine Gebühren.\nHerr Trabelsi: Ich bin dreiundzwanzig, perfekt. Was brauchen Sie von mir?\nBeraterin: Ihren Reisepass mit Visum und die Meldebescheinigung. Die Karte und die Geheimzahl kommen getrennt per Post, in etwa einer Woche.\nHerr Trabelsi: Warum getrennt?\nBeraterin: Aus Sicherheitsgründen. Falls ein Brief gestohlen wird, kann niemand etwas damit anfangen. Und schreiben Sie die Geheimzahl bitte niemals auf die Karte!\nHerr Trabelsi: Keine Sorge. Kann ich auch Geld nach Tunesien überweisen?\nBeraterin: Das geht, allerdings kostet eine Überweisung ins Ausland außerhalb der EU mindestens zwölf Euro. Vergleichen Sie ruhig mit anderen Anbietern.\nHerr Trabelsi: Danke, das ist ehrlich von Ihnen. Und darf ich das Konto überziehen?\nBeraterin: Am Anfang nicht. Glauben Sie mir, das ist auch besser so, die Zinsen dafür sind hoch.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Warum zahlt Herr Trabelsi keine Gebühren?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Bis zum siebenundzwanzigsten Geburtstag zahlen Sie keine Gebühren. »",
+          "en": "In the text: “Bis zum siebenundzwanzigsten Geburtstag zahlen Sie keine Gebühren.”",
+          "ar": "في النص: «Bis zum siebenundzwanzigsten Geburtstag zahlen Sie keine Gebühren.»"
+         },
+         "opts": [
+          "Sein Chef bezahlt sie.",
+          "Er ist jünger als 27.",
+          "Er verdient wenig."
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Warum kommen Karte und Geheimzahl getrennt?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Falls ein Brief gestohlen wird, kann niemand etwas damit anfangen. »",
+          "en": "In the text: “Falls ein Brief gestohlen wird, kann niemand etwas damit anfangen.”",
+          "ar": "في النص: «Falls ein Brief gestohlen wird, kann niemand etwas damit anfangen.»"
+         },
+         "opts": [
+          "weil die Post langsam ist",
+          "weil die Karte teuer ist",
+          "damit Diebe sie nicht benutzen können"
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Was rät die Beraterin bei Überweisungen nach Tunesien?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Vergleichen Sie ruhig mit anderen Anbietern. »",
+          "en": "In the text: “Vergleichen Sie ruhig mit anderen Anbietern.”",
+          "ar": "في النص: «Vergleichen Sie ruhig mit anderen Anbietern.»"
+         },
+         "opts": [
+          "nichts zu überweisen",
+          "Angebote zu vergleichen",
+          "Bargeld zu schicken"
+         ],
+         "ok": 1
+        }
+       ],
+       "voices": {
+        "Beraterin": "f",
+        "Herr Trabelsi": "m"
+       },
+       "audio": "/audio/b1/geld-und-bank-1-ef2dd73f.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "La méthode des enveloppes",
+        "en": "The envelope method",
+        "ar": "طريقة الظروف"
+       },
+       "text": "Am Zwanzigsten war das Konto leer, und zwar jeden Monat. „Dabei verdiene ich gar nicht schlecht“, sagt der Krankenpfleger Tobias Reh aus Ulm. Schuld waren keine großen Anschaffungen, sondern Kleinigkeiten: der Kaffee am Bahnhof, zwei Streamingdienste, ein Taxi, weil es regnete.\n\nDann zeigte ihm seine Großmutter, wie sie früher gespart hatte. Am Monatsanfang hob sie Bargeld ab und verteilte es auf Umschläge: Lebensmittel, Kleidung, Freizeit, Geschenke. War ein Umschlag leer, war Schluss. Tobias probierte es aus und war verblüfft. „Mit Karte merkt man nicht, was man ausgibt. Wenn der letzte Zwanziger weg ist, merkt man es sehr wohl.“\n\nNach einem halben Jahr hat er 1 100 Euro zurückgelegt, eine Reserve für den Fall, dass die Waschmaschine kaputtgeht. Finanzberater empfehlen, zwei bis drei Monatsgehälter als Notgroschen zu haben. Und noch etwas hat Tobias geändert: Bevor er etwas kauft, das mehr als fünfzig Euro kostet, schläft er eine Nacht darüber. „Die Hälfte will ich am Morgen gar nicht mehr.“",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Warum hatte Tobias nie genug Geld?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Schuld waren keine großen Anschaffungen, sondern Kleinigkeiten »",
+          "en": "In the text: “Schuld waren keine großen Anschaffungen, sondern Kleinigkeiten”",
+          "ar": "في النص: «Schuld waren keine großen Anschaffungen, sondern Kleinigkeiten»"
+         },
+         "opts": [
+          "Er kaufte ein Auto.",
+          "Er verdiente zu wenig.",
+          "Er gab viel für kleine Dinge aus."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Was ist der Vorteil von Bargeld für ihn?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « „Mit Karte merkt man nicht, was man ausgibt. »",
+          "en": "In the text: “„Mit Karte merkt man nicht, was man ausgibt.”",
+          "ar": "في النص: «„Mit Karte merkt man nicht, was man ausgibt.»"
+         },
+         "opts": [
+          "Er sieht, wie viel er ausgibt.",
+          "Er bekommt Rabatt.",
+          "Es ist sicherer."
+         ],
+         "ok": 0
+        },
+        {
+         "t": "tf",
+         "ok": true,
+         "q": {
+          "fr": "Vrai ou faux ? Vor größeren Käufen wartet Tobias bis zum nächsten Tag.",
+          "en": "True or false? Vor größeren Käufen wartet Tobias bis zum nächsten Tag.",
+          "ar": "صحيح ولا غالط؟ Vor größeren Käufen wartet Tobias bis zum nächsten Tag."
+         },
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « schläft er eine Nacht darüber. »",
+          "en": "In the text: “schläft er eine Nacht darüber.”",
+          "ar": "في النص: «schläft er eine Nacht darüber.»"
+         }
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « das Kleingeld » ?",
+         "en": "What does “das Kleingeld” mean?",
+         "ar": "شنوّة معناها «das Kleingeld»؟"
+        },
+        "opts": [
+         {
+          "fr": "montant",
+          "en": "amount",
+          "ar": "مبلغ"
+         },
+         {
+          "fr": "petite monnaie",
+          "en": "small change",
+          "ar": "صرف"
+         },
+         {
+          "fr": "compte courant",
+          "en": "current account",
+          "ar": "كونت جاري"
+         },
+         {
+          "fr": "mensualité",
+          "en": "instalment",
+          "ar": "قسط"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "das Kleingeld = petite monnaie. Hast du Kleingeld?",
+         "en": "das Kleingeld = small change. Hast du Kleingeld?",
+         "ar": "das Kleingeld = صرف. Hast du Kleingeld?"
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « zurücklegen » ?",
+         "en": "What does “zurücklegen” mean?",
+         "ar": "شنوّة معناها «zurücklegen»؟"
+        },
+        "opts": [
+         {
+          "fr": "suffire",
+          "en": "to be enough",
+          "ar": "يكفي"
+         },
+         {
+          "fr": "assurer",
+          "en": "to insure",
+          "ar": "يأمّن"
+         },
+         {
+          "fr": "mettre de côté",
+          "en": "to put aside",
+          "ar": "يخبّي على جنب"
+         },
+         {
+          "fr": "déduire",
+          "en": "to deduct",
+          "ar": "ينقّص"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "zurücklegen = mettre de côté. Jeden Monat lege ich etwas zurück.",
+         "en": "zurücklegen = to put aside. Jeden Monat lege ich etwas zurück.",
+         "ar": "zurücklegen = يخبّي على جنب. Jeden Monat lege ich etwas zurück."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Schulden (Pl.) » ?",
+         "en": "What does “die Schulden (Pl.)” mean?",
+         "ar": "شنوّة معناها «die Schulden (Pl.)»؟"
+        },
+        "opts": [
+         {
+          "fr": "dettes",
+          "en": "debts",
+          "ar": "ديون"
+         },
+         {
+          "fr": "recette",
+          "en": "income, takings",
+          "ar": "مدخول"
+         },
+         {
+          "fr": "intérêt",
+          "en": "interest",
+          "ar": "فايدة"
+         },
+         {
+          "fr": "dépense",
+          "en": "expense",
+          "ar": "مصروف"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "die Schulden (Pl.) = dettes. Er hat Schulden bei der Bank.",
+         "en": "die Schulden (Pl.) = debts. Er hat Schulden bei der Bank.",
+         "ar": "die Schulden (Pl.) = ديون. Er hat Schulden bei der Bank."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « das Erbe » ?",
+         "en": "What does “das Erbe” mean?",
+         "ar": "شنوّة معناها «das Erbe»؟"
+        },
+        "opts": [
+         {
+          "fr": "déclaration d’impôts",
+          "en": "tax return",
+          "ar": "تصريح بالأداءات"
+         },
+         {
+          "fr": "caisse d’épargne",
+          "en": "savings bank",
+          "ar": "صندوق توفير"
+         },
+         {
+          "fr": "dettes",
+          "en": "debts",
+          "ar": "ديون"
+         },
+         {
+          "fr": "héritage",
+          "en": "inheritance",
+          "ar": "ورث"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "das Erbe = héritage. Sie streiten um das Erbe.",
+         "en": "das Erbe = inheritance. Sie streiten um das Erbe.",
+         "ar": "das Erbe = ورث. Sie streiten um das Erbe."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Geheimzahl » ?",
+         "en": "What does “die Geheimzahl” mean?",
+         "ar": "شنوّة معناها «die Geheimzahl»؟"
+        },
+        "opts": [
+         {
+          "fr": "recette",
+          "en": "income, takings",
+          "ar": "مدخول"
+         },
+         {
+          "fr": "montant",
+          "en": "amount",
+          "ar": "مبلغ"
+         },
+         {
+          "fr": "billet (de banque), certificat",
+          "en": "banknote",
+          "ar": "ورقة فلوس"
+         },
+         {
+          "fr": "code secret",
+          "en": "PIN",
+          "ar": "كود سرّي"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "die Geheimzahl = code secret. Ich habe meine Geheimzahl vergessen.",
+         "en": "die Geheimzahl = PIN. Ich habe meine Geheimzahl vergessen.",
+         "ar": "die Geheimzahl = كود سرّي. Ich habe meine Geheimzahl vergessen."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der Preis ist inklusive ___. (TVA)",
+         "en": "Der Preis ist inklusive ___. (VAT)",
+         "ar": "Der Preis ist inklusive ___. (TVA)"
+        },
+        "ans": [
+         [
+          "Mehrwertsteuer"
+         ]
+        ],
+        "why": {
+         "fr": "die Mehrwertsteuer = TVA. Der Preis ist inklusive Mehrwertsteuer.",
+         "en": "die Mehrwertsteuer = VAT. Der Preis ist inklusive Mehrwertsteuer.",
+         "ar": "die Mehrwertsteuer = TVA. Der Preis ist inklusive Mehrwertsteuer."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Am Monatsende bin ich immer ___. (fauché, en faillite)",
+         "en": "Am Monatsende bin ich immer ___. (broke)",
+         "ar": "Am Monatsende bin ich immer ___. (مفلّس)"
+        },
+        "ans": [
+         [
+          "pleite"
+         ]
+        ],
+        "why": {
+         "fr": "pleite = fauché, en faillite. Am Monatsende bin ich immer pleite.",
+         "en": "pleite = broke. Am Monatsende bin ich immer pleite.",
+         "ar": "pleite = مفلّس. Am Monatsende bin ich immer pleite."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Die ___ ist um die Ecke. (caisse d’épargne)",
+         "en": "Die ___ ist um die Ecke. (savings bank)",
+         "ar": "Die ___ ist um die Ecke. (صندوق توفير)"
+        },
+        "ans": [
+         [
+          "Sparkasse"
+         ]
+        ],
+        "why": {
+         "fr": "die Sparkasse = caisse d’épargne. Die Sparkasse ist um die Ecke.",
+         "en": "die Sparkasse = savings bank. Die Sparkasse ist um die Ecke.",
+         "ar": "die Sparkasse = صندوق توفير. Die Sparkasse ist um die Ecke."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Das Trinkgeld ist ___. (exonéré d’impôt)",
+         "en": "Das Trinkgeld ist ___. (tax-free)",
+         "ar": "Das Trinkgeld ist ___. (معفي من الأداء)"
+        },
+        "ans": [
+         [
+          "steuerfrei"
+         ]
+        ],
+        "why": {
+         "fr": "steuerfrei = exonéré d’impôt. Das Trinkgeld ist steuerfrei.",
+         "en": "steuerfrei = tax-free. Das Trinkgeld ist steuerfrei.",
+         "ar": "steuerfrei = معفي من الأداء. Das Trinkgeld ist steuerfrei."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Er hat ein ___ geerbt. (fortune, patrimoine)",
+         "en": "Er hat ein ___ geerbt. (fortune)",
+         "ar": "Er hat ein ___ geerbt. (ثروة)"
+        },
+        "ans": [
+         [
+          "Vermögen"
+         ]
+        ],
+        "why": {
+         "fr": "das Vermögen = fortune, patrimoine. Er hat ein Vermögen geerbt.",
+         "en": "das Vermögen = fortune. Er hat ein Vermögen geerbt.",
+         "ar": "das Vermögen = ثروة. Er hat ein Vermögen geerbt."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "aemter-und-dokumente",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "Administrations et documents",
+      "en": "Authorities and documents",
+      "ar": "الإدارات والوثائق"
+     },
+     "summary": {
+      "fr": "44 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "44 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "44 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nAprès ton arrivée, tu dois t’inscrire au **Bürgeramt** sous deux semaines (**Anmeldung**), avec ton passeport et la **Wohnungsgeberbestätigung** signée par le propriétaire. Prends rendez-vous en ligne très tôt. Pour le titre de séjour, c’est l’**Ausländerbehörde**. Fais une copie de chaque document.\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nAfter arriving you must register at the **Bürgeramt** within two weeks (**Anmeldung**), with your passport and the **Wohnungsgeberbestätigung** signed by your landlord. Book online very early. For the residence permit it is the **Ausländerbehörde**. Keep a copy of every document.\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nبعد ما توصل لازم تسجّل في **Bürgeramt** في ظرف جمعتين (**Anmeldung**)، بالباسبور و**Wohnungsgeberbestätigung** مصحّحة من مول الدار. خوذ رونديفو أونلاين بكري برشا. لبطاقة الإقامة تمشي لـ **Ausländerbehörde**. ديما اعمل كوبي من كل وثيقة.\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : administrations et documents",
+        "en": "Understand and use the words of the topic: authorities and documents",
+        "ar": "تفهم وتستعمل كلمات الموضوع: الإدارات والوثائق"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Welche Unterlagen muss ich mitbringen?",
+       "fr": "Quels documents dois-je apporter ?",
+       "en": "Which documents do I need to bring?",
+       "ar": "شنيّة الأوراق اللي لازم نجيبها؟"
+      },
+      {
+       "de": "Muss die Urkunde übersetzt werden?",
+       "fr": "L’acte doit-il être traduit ?",
+       "en": "Does the certificate have to be translated?",
+       "ar": "لازم المضمون يتترجم؟"
+      },
+      {
+       "de": "Hier fehlt noch Ihre Unterschrift.",
+       "fr": "Il manque encore votre signature.",
+       "en": "Your signature is still missing.",
+       "ar": "مازال ناقص إمضاك."
+      },
+      {
+       "de": "Wann kann ich den Ausweis abholen?",
+       "fr": "Quand puis-je venir chercher la carte ?",
+       "en": "When can I collect the card?",
+       "ar": "وقتاش ننجّم نجي ناخذ البطاقة؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Bürgeramt",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Bürgerämter",
+       "fr": "mairie (bureau des citoyens)",
+       "en": "citizens’ office",
+       "ar": "مكتب البلدية",
+       "exDe": "Ich habe einen Termin beim Bürgeramt."
+      },
+      {
+       "de": "Ausländerbehörde",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Ausländerbehörden",
+       "fr": "service des étrangers",
+       "en": "immigration office",
+       "ar": "إدارة الأجانب",
+       "exDe": "Die Ausländerbehörde ist im Rathaus."
+      },
+      {
+       "de": "Botschaft",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Botschaften",
+       "fr": "ambassade, message",
+       "en": "embassy, message",
+       "ar": "سفارة، رسالة",
+       "exDe": "Die Botschaft ist freitags geschlossen."
+      },
+      {
+       "de": "Konsulat",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Konsulate",
+       "fr": "consulat",
+       "en": "consulate",
+       "ar": "قنصلية",
+       "exDe": "Ich muss zum Konsulat."
+      },
+      {
+       "de": "Beamte",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Beamten",
+       "fr": "fonctionnaire",
+       "en": "civil servant",
+       "ar": "موظّف عمومي",
+       "exDe": "Der Beamte war sehr freundlich."
+      },
+      {
+       "de": "Urkunde",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Urkunden",
+       "fr": "acte, certificat",
+       "en": "certificate, deed",
+       "ar": "مضمون، شهادة",
+       "exDe": "Die Urkunde muss übersetzt werden."
+      },
+      {
+       "de": "Geburtsurkunde",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Geburtsurkunden",
+       "fr": "acte de naissance",
+       "en": "birth certificate",
+       "ar": "مضمون ولادة",
+       "exDe": "Bringen Sie die Geburtsurkunde mit."
+      },
+      {
+       "de": "Genehmigung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Genehmigungen",
+       "fr": "autorisation",
+       "en": "permit",
+       "ar": "رخصة",
+       "exDe": "Dafür brauchen Sie eine Genehmigung."
+      },
+      {
+       "de": "Bescheinigung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Bescheinigungen",
+       "fr": "attestation",
+       "en": "certificate",
+       "ar": "شهادة",
+       "exDe": "Ich brauche eine Bescheinigung für den Chef."
+      },
+      {
+       "de": "Wohnsitz",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Wohnsitze",
+       "fr": "domicile",
+       "en": "place of residence",
+       "ar": "مقرّ السكنى",
+       "exDe": "Mein Wohnsitz ist in Köln."
+      },
+      {
+       "de": "Anschrift",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Anschriften",
+       "fr": "adresse",
+       "en": "address",
+       "ar": "عنوان",
+       "exDe": "Tragen Sie Ihre Anschrift ein."
+      },
+      {
+       "de": "Familienname",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Familiennamen",
+       "fr": "nom de famille",
+       "en": "surname",
+       "ar": "اللقب",
+       "exDe": "Wie ist Ihr Familienname?"
+      },
+      {
+       "de": "Geburtsname",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Geburtsnamen",
+       "fr": "nom de naissance",
+       "en": "birth name",
+       "ar": "اللقب عند الولادة",
+       "exDe": "Ihr Geburtsname ist Meier."
+      },
+      {
+       "de": "Nationalität",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Nationalitäten",
+       "fr": "nationalité",
+       "en": "nationality",
+       "ar": "جنسية",
+       "exDe": "Welche Nationalität haben Sie?"
+      },
+      {
+       "de": "Original",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Originale",
+       "fr": "original",
+       "en": "original",
+       "ar": "الأصل",
+       "exDe": "Bitte das Original mitbringen."
+      },
+      {
+       "de": "Verlust",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Verluste",
+       "fr": "perte",
+       "en": "loss",
+       "ar": "ضياع، خسارة",
+       "exDe": "Melden Sie den Verlust sofort."
+      },
+      {
+       "de": "Portemonnaie",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Portemonnaies",
+       "fr": "porte-monnaie",
+       "en": "wallet",
+       "ar": "ستوش",
+       "exDe": "Mein Portemonnaie ist weg!"
+      },
+      {
+       "de": "Wartenummer",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Wartenummern",
+       "fr": "numéro d’attente",
+       "en": "queue number",
+       "ar": "نمرو الصفّ",
+       "exDe": "Ziehen Sie eine Wartenummer."
+      },
+      {
+       "de": "Öffnungszeit",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Öffnungszeiten",
+       "fr": "horaire d’ouverture",
+       "en": "opening hours",
+       "ar": "أوقات الخدمة",
+       "exDe": "Die Öffnungszeiten stehen an der Tür."
+      },
+      {
+       "de": "Sozialamt",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Sozialämter",
+       "fr": "service social",
+       "en": "social services",
+       "ar": "الشؤون الاجتماعية",
+       "exDe": "Das Sozialamt hilft Familien."
+      },
+      {
+       "de": "Jobcenter",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Jobcenter",
+       "fr": "agence pour l’emploi",
+       "en": "job centre",
+       "ar": "مكتب التشغيل",
+       "exDe": "Das Jobcenter bezahlt den Kurs."
+      },
+      {
+       "de": "Integrationskurs",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Integrationskurse",
+       "fr": "cours d’intégration",
+       "en": "integration course",
+       "ar": "دورة اندماج",
+       "exDe": "Der Integrationskurs hat 700 Stunden."
+      },
+      {
+       "de": "Einreise",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Einreisen",
+       "fr": "entrée (pays)",
+       "en": "entry (country)",
+       "ar": "الدخول للبلاد",
+       "exDe": "Bei der Einreise zeigen Sie den Pass."
+      },
+      {
+       "de": "Ausreise",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Ausreisen",
+       "fr": "sortie (pays)",
+       "en": "departure (country)",
+       "ar": "الخروج من البلاد",
+       "exDe": "Die Ausreise war problemlos."
+      },
+      {
+       "de": "Asyl",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "asile",
+       "en": "asylum",
+       "ar": "لجوء",
+       "exDe": "Die Familie hat Asyl beantragt."
+      },
+      {
+       "de": "Briefkasten",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Briefkästen",
+       "fr": "boîte aux lettres",
+       "en": "letterbox",
+       "ar": "صندوق الجوابات",
+       "exDe": "Der Brief liegt im Briefkasten."
+      },
+      {
+       "de": "Einschreiben",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Einschreiben",
+       "fr": "lettre recommandée",
+       "en": "registered letter",
+       "ar": "جواب مضمون",
+       "exDe": "Schicken Sie die Kündigung als Einschreiben."
+      },
+      {
+       "de": "eintragen",
+       "pos": "VERB",
+       "fr": "inscrire, saisir",
+       "en": "to enter, to register",
+       "ar": "يقيّد",
+       "exDe": "Tragen Sie hier Ihren Namen ein."
+      },
+      {
+       "de": "sich abmelden",
+       "pos": "VERB",
+       "fr": "se désinscrire",
+       "en": "to deregister",
+       "ar": "يلغي التسجيل",
+       "exDe": "Vor dem Umzug muss ich mich abmelden."
+      },
+      {
+       "de": "sich ummelden",
+       "pos": "VERB",
+       "fr": "changer d’adresse (admin.)",
+       "en": "to change one’s registration",
+       "ar": "يبدّل العنوان",
+       "exDe": "Nach dem Umzug meldet man sich um."
+      },
+      {
+       "de": "beglaubigen",
+       "pos": "VERB",
+       "fr": "certifier conforme",
+       "en": "to certify",
+       "ar": "يعرّف بالإمضاء",
+       "exDe": "Die Kopie muss beglaubigt sein."
+      },
+      {
+       "de": "vorlegen",
+       "pos": "VERB",
+       "fr": "présenter (un document)",
+       "en": "to present",
+       "ar": "يقدّم (وثيقة)",
+       "exDe": "Legen Sie bitte Ihren Ausweis vor."
+      },
+      {
+       "de": "ausstellen",
+       "pos": "VERB",
+       "fr": "délivrer, exposer",
+       "en": "to issue, to exhibit",
+       "ar": "يسلّم، يعرض",
+       "exDe": "Die Behörde stellt den Pass aus."
+      },
+      {
+       "de": "nachreichen",
+       "pos": "VERB",
+       "fr": "fournir plus tard",
+       "en": "to hand in later",
+       "ar": "يكمّل الأوراق من بعد",
+       "exDe": "Sie können das Zeugnis nachreichen."
+      },
+      {
+       "de": "einreisen",
+       "pos": "VERB",
+       "fr": "entrer (dans un pays)",
+       "en": "to enter (a country)",
+       "ar": "يدخل للبلاد",
+       "exDe": "Mit dem Visum darf man einreisen."
+      },
+      {
+       "de": "verwalten",
+       "pos": "VERB",
+       "fr": "gérer, administrer",
+       "en": "to administer",
+       "ar": "يسيّر",
+       "exDe": "Sie verwaltet drei Häuser."
+      },
+      {
+       "de": "behördlich",
+       "pos": "ADJECTIVE",
+       "fr": "administratif",
+       "en": "official",
+       "ar": "إداري",
+       "exDe": "Das ist eine behördliche Regel."
+      },
+      {
+       "de": "minderjährig",
+       "pos": "ADJECTIVE",
+       "fr": "mineur",
+       "en": "under age",
+       "ar": "قاصر",
+       "exDe": "Ihre Tochter ist minderjährig."
+      },
+      {
+       "de": "volljährig",
+       "pos": "ADJECTIVE",
+       "fr": "majeur",
+       "en": "of age",
+       "ar": "راشد",
+       "exDe": "Mit achtzehn ist man volljährig."
+      },
+      {
+       "de": "schwerhörig",
+       "pos": "ADJECTIVE",
+       "fr": "malentendant",
+       "en": "hard of hearing",
+       "ar": "سمعو ثقيل",
+       "exDe": "Der Herr ist etwas schwerhörig."
+      },
+      {
+       "de": "vollständig",
+       "pos": "ADJECTIVE",
+       "fr": "complet",
+       "en": "complete",
+       "ar": "كامل",
+       "exDe": "Ihre Unterlagen sind vollständig."
+      },
+      {
+       "de": "vorläufig",
+       "pos": "ADJECTIVE",
+       "fr": "provisoire",
+       "en": "provisional",
+       "ar": "وقتي",
+       "exDe": "Das ist ein vorläufiger Ausweis."
+      },
+      {
+       "de": "erforderlich",
+       "pos": "ADJECTIVE",
+       "fr": "nécessaire, requis",
+       "en": "required",
+       "ar": "لازم",
+       "exDe": "Eine Anmeldung ist erforderlich."
+      },
+      {
+       "de": "bürokratisch",
+       "pos": "ADJECTIVE",
+       "fr": "bureaucratique",
+       "en": "bureaucratic",
+       "ar": "بيروقراطي",
+       "exDe": "Das Verfahren ist sehr bürokratisch."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "sich ummelden",
+         {
+          "fr": "changer d’adresse (admin.)",
+          "en": "to change one’s registration",
+          "ar": "يبدّل العنوان"
+         }
+        ],
+        [
+         "erforderlich",
+         {
+          "fr": "nécessaire, requis",
+          "en": "required",
+          "ar": "لازم"
+         }
+        ],
+        [
+         "volljährig",
+         {
+          "fr": "majeur",
+          "en": "of age",
+          "ar": "راشد"
+         }
+        ],
+        [
+         "ausstellen",
+         {
+          "fr": "délivrer, exposer",
+          "en": "to issue, to exhibit",
+          "ar": "يسلّم، يعرض"
+         }
+        ],
+        [
+         "beglaubigen",
+         {
+          "fr": "certifier conforme",
+          "en": "to certify",
+          "ar": "يعرّف بالإمضاء"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "der Integrationskurs",
+         {
+          "fr": "cours d’intégration",
+          "en": "integration course",
+          "ar": "دورة اندماج"
+         }
+        ],
+        [
+         "der Briefkasten",
+         {
+          "fr": "boîte aux lettres",
+          "en": "letterbox",
+          "ar": "صندوق الجوابات"
+         }
+        ],
+        [
+         "behördlich",
+         {
+          "fr": "administratif",
+          "en": "official",
+          "ar": "إداري"
+         }
+        ],
+        [
+         "vorlegen",
+         {
+          "fr": "présenter (un document)",
+          "en": "to present",
+          "ar": "يقدّم (وثيقة)"
+         }
+        ],
+        [
+         "die Geburtsurkunde",
+         {
+          "fr": "acte de naissance",
+          "en": "birth certificate",
+          "ar": "مضمون ولادة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "einreisen",
+         {
+          "fr": "entrer (dans un pays)",
+          "en": "to enter (a country)",
+          "ar": "يدخل للبلاد"
+         }
+        ],
+        [
+         "bürokratisch",
+         {
+          "fr": "bureaucratique",
+          "en": "bureaucratic",
+          "ar": "بيروقراطي"
+         }
+        ],
+        [
+         "vorläufig",
+         {
+          "fr": "provisoire",
+          "en": "provisional",
+          "ar": "وقتي"
+         }
+        ],
+        [
+         "der Familienname",
+         {
+          "fr": "nom de famille",
+          "en": "surname",
+          "ar": "اللقب"
+         }
+        ],
+        [
+         "die Öffnungszeit",
+         {
+          "fr": "horaire d’ouverture",
+          "en": "opening hours",
+          "ar": "أوقات الخدمة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Ich habe einen Termin beim ___. (mairie (bureau des citoyens))",
+        "en": "Ich habe einen Termin beim ___. (citizens’ office)",
+        "ar": "Ich habe einen Termin beim ___. (مكتب البلدية)"
+       },
+       "ans": [
+        [
+         "Bürgeramt"
+        ]
+       ],
+       "why": {
+        "fr": "das Bürgeramt = mairie (bureau des citoyens). Ich habe einen Termin beim Bürgeramt.",
+        "en": "das Bürgeramt = citizens’ office. Ich habe einen Termin beim Bürgeramt.",
+        "ar": "das Bürgeramt = مكتب البلدية. Ich habe einen Termin beim Bürgeramt."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Ich muss zum ___. (consulat)",
+        "en": "Ich muss zum ___. (consulate)",
+        "ar": "Ich muss zum ___. (قنصلية)"
+       },
+       "ans": [
+        [
+         "Konsulat"
+        ]
+       ],
+       "why": {
+        "fr": "das Konsulat = consulat. Ich muss zum Konsulat.",
+        "en": "das Konsulat = consulate. Ich muss zum Konsulat.",
+        "ar": "das Konsulat = قنصلية. Ich muss zum Konsulat."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Ihre Tochter ist ___. (mineur)",
+        "en": "Ihre Tochter ist ___. (under age)",
+        "ar": "Ihre Tochter ist ___. (قاصر)"
+       },
+       "ans": [
+        [
+         "minderjährig"
+        ]
+       ],
+       "why": {
+        "fr": "minderjährig = mineur. Ihre Tochter ist minderjährig.",
+        "en": "minderjährig = under age. Ihre Tochter ist minderjährig.",
+        "ar": "minderjährig = قاصر. Ihre Tochter ist minderjährig."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der ___ war sehr freundlich. (fonctionnaire)",
+        "en": "Der ___ war sehr freundlich. (civil servant)",
+        "ar": "Der ___ war sehr freundlich. (موظّف عمومي)"
+       },
+       "ans": [
+        [
+         "Beamte"
+        ]
+       ],
+       "why": {
+        "fr": "der Beamte = fonctionnaire. Der Beamte war sehr freundlich.",
+        "en": "der Beamte = civil servant. Der Beamte war sehr freundlich.",
+        "ar": "der Beamte = موظّف عمومي. Der Beamte war sehr freundlich."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Sie können das Zeugnis ___. (fournir plus tard)",
+        "en": "Sie können das Zeugnis ___. (to hand in later)",
+        "ar": "Sie können das Zeugnis ___. (يكمّل الأوراق من بعد)"
+       },
+       "ans": [
+        [
+         "nachreichen"
+        ]
+       ],
+       "why": {
+        "fr": "nachreichen = fournir plus tard. Sie können das Zeugnis nachreichen.",
+        "en": "nachreichen = to hand in later. Sie können das Zeugnis nachreichen.",
+        "ar": "nachreichen = يكمّل الأوراق من بعد. Sie können das Zeugnis nachreichen."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Welche ___ haben Sie? (nationalité)",
+        "en": "Welche ___ haben Sie? (nationality)",
+        "ar": "Welche ___ haben Sie? (جنسية)"
+       },
+       "ans": [
+        [
+         "Nationalität"
+        ]
+       ],
+       "why": {
+        "fr": "die Nationalität = nationalité. Welche Nationalität haben Sie?",
+        "en": "die Nationalität = nationality. Welche Nationalität haben Sie?",
+        "ar": "die Nationalität = جنسية. Welche Nationalität haben Sie?"
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Dein Aufenthaltstitel läuft in zwei Monaten ab, aber online gibt es keine freien Termine. Schreib eine höfliche E-Mail an die Ausländerbehörde: Erklär die Situation, bitte um einen Termin und frag nach den nötigen Unterlagen. (ca. 80 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Au bureau des citoyens",
+        "en": "At the citizens’ office",
+        "ar": "في البلدية"
+       },
+       "text": "Beamter: Nummer hundertvierzehn, bitte! Guten Tag, was kann ich für Sie tun?\nFrau Gharbi: Guten Tag. Ich bin vor zehn Tagen eingezogen und möchte mich anmelden.\nBeamter: Prima, dann sind Sie noch rechtzeitig. Ihren Pass, bitte, und das ausgefüllte Formular.\nFrau Gharbi: Hier. Bei Punkt sieben war ich unsicher: „frühere Anschrift“. Meinen Sie die in Tunesien?\nBeamter: Richtig, tragen Sie dort die tunesische Adresse ein. Haben Sie die Bestätigung des Vermieters dabei?\nFrau Gharbi: Ich habe den Mietvertrag mitgebracht.\nBeamter: Der reicht leider nicht. Wir brauchen das Formular mit der Unterschrift des Vermieters.\nFrau Gharbi: Oh je, muss ich dann noch einmal einen Termin machen? Der nächste ist erst in fünf Wochen!\nBeamter: Nein, nein. Wenn Ihr Vermieter es Ihnen heute noch schickt, kommen Sie bis sechzehn Uhr direkt zu mir, ohne Nummer.\nFrau Gharbi: Das ist sehr freundlich. Ich rufe ihn sofort an.\nBeamter: Und füllen Sie bitte auch das Feld „Religion“ aus. Das ist für die Kirchensteuer wichtig.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was fehlt Frau Gharbi?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Wir brauchen das Formular mit der Unterschrift des Vermieters. »",
+          "en": "In the text: “Wir brauchen das Formular mit der Unterschrift des Vermieters.”",
+          "ar": "في النص: «Wir brauchen das Formular mit der Unterschrift des Vermieters.»"
+         },
+         "opts": [
+          "der Mietvertrag",
+          "ein Formular mit der Unterschrift des Vermieters",
+          "der Pass"
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Welche Lösung schlägt der Beamte vor?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « kommen Sie bis sechzehn Uhr direkt zu mir, ohne Nummer. »",
+          "en": "In the text: “kommen Sie bis sechzehn Uhr direkt zu mir, ohne Nummer.”",
+          "ar": "في النص: «kommen Sie bis sechzehn Uhr direkt zu mir, ohne Nummer.»"
+         },
+         "opts": [
+          "Sie soll in fünf Wochen wiederkommen.",
+          "Er ruft den Vermieter an.",
+          "Sie kann am selben Tag ohne Termin zurückkommen."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "tf",
+         "ok": true,
+         "q": {
+          "fr": "Vrai ou faux ? Frau Gharbi hat früher in Tunesien gewohnt.",
+          "en": "True or false? Frau Gharbi hat früher in Tunesien gewohnt.",
+          "ar": "صحيح ولا غالط؟ Frau Gharbi hat früher in Tunesien gewohnt."
+         },
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « tragen Sie dort die tunesische Adresse ein. »",
+          "en": "In the text: “tragen Sie dort die tunesische Adresse ein.”",
+          "ar": "في النص: «tragen Sie dort die tunesische Adresse ein.»"
+         }
+        }
+       ],
+       "voices": {
+        "Beamter": "m",
+        "Frau Gharbi": "f"
+       },
+       "audio": "/audio/b1/aemter-und-dokumente-1-418a5219.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "Un passeport au fond de la mer",
+        "en": "A passport at the bottom of the sea",
+        "ar": "باسبور في قاع البحر"
+       },
+       "text": "Drei Tage vor dem Rückflug nach Frankfurt fiel Studentin Ines beim Tretbootfahren die Tasche ins Wasser. Darin: Portemonnaie, Handy und der Reisepass mit dem deutschen Visum. „Ich habe geschrien, als wäre ich selbst hineingefallen“, erzählt sie heute lachend.\n\nWas tun in so einem Fall? Ines machte intuitiv vieles richtig. Zuerst ging sie zur Polizei und ließ sich den Verlust schriftlich bestätigen. Ohne dieses Papier hilft einem kaum eine Behörde weiter. Danach beantragte sie in Tunis einen neuen Pass. Weil sie Kopien aller Dokumente in ihrem E-Mail-Postfach gespeichert hatte, ging es schneller als befürchtet. Für das Visum musste sie allerdings noch einmal zur Botschaft und den Flug um zweieinhalb Wochen verschieben.\n\nIhre Universität zeigte Verständnis und verlängerte die Frist für eine Hausarbeit. „Am teuersten war die neue Buchung“, sagt Ines. Seitdem hat sie eine eiserne Regel: Originale bleiben im Hotel, an den Strand kommt nur eine Kopie. Und Tretboot fährt sie grundsätzlich nur noch mit leeren Händen.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was machte Ines zuerst?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Zuerst ging sie zur Polizei und ließ sich den Verlust schriftlich bestätigen. »",
+          "en": "In the text: “Zuerst ging sie zur Polizei und ließ sich den Verlust schriftlich bestätigen.”",
+          "ar": "في النص: «Zuerst ging sie zur Polizei und ließ sich den Verlust schriftlich bestätigen.»"
+         },
+         "opts": [
+          "Sie buchte einen neuen Flug.",
+          "Sie ging zur Botschaft.",
+          "Sie meldete den Verlust bei der Polizei."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Was half ihr beim Antrag?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Weil sie Kopien aller Dokumente in ihrem E-Mail-Postfach gespeichert hatte »",
+          "en": "In the text: “Weil sie Kopien aller Dokumente in ihrem E-Mail-Postfach gespeichert hatte”",
+          "ar": "في النص: «Weil sie Kopien aller Dokumente in ihrem E-Mail-Postfach gespeichert hatte»"
+         },
+         "opts": [
+          "digitale Kopien ihrer Papiere",
+          "ein Brief der Universität",
+          "ein Freund in der Botschaft"
+         ],
+         "ok": 0
+        },
+        {
+         "t": "tf",
+         "ok": false,
+         "q": {
+          "fr": "Vrai ou faux ? Ines konnte ihren Flug wie geplant nehmen.",
+          "en": "True or false? Ines konnte ihren Flug wie geplant nehmen.",
+          "ar": "صحيح ولا غالط؟ Ines konnte ihren Flug wie geplant nehmen."
+         },
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « den Flug um zweieinhalb Wochen verschieben. »",
+          "en": "In the text: “den Flug um zweieinhalb Wochen verschieben.”",
+          "ar": "في النص: «den Flug um zweieinhalb Wochen verschieben.»"
+         }
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « vollständig » ?",
+         "en": "What does “vollständig” mean?",
+         "ar": "شنوّة معناها «vollständig»؟"
+        },
+        "opts": [
+         {
+          "fr": "complet",
+          "en": "complete",
+          "ar": "كامل"
+         },
+         {
+          "fr": "nécessaire, requis",
+          "en": "required",
+          "ar": "لازم"
+         },
+         {
+          "fr": "provisoire",
+          "en": "provisional",
+          "ar": "وقتي"
+         },
+         {
+          "fr": "majeur",
+          "en": "of age",
+          "ar": "راشد"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "vollständig = complet. Ihre Unterlagen sind vollständig.",
+         "en": "vollständig = complete. Ihre Unterlagen sind vollständig.",
+         "ar": "vollständig = كامل. Ihre Unterlagen sind vollständig."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Wohnsitz » ?",
+         "en": "What does “der Wohnsitz” mean?",
+         "ar": "شنوّة معناها «der Wohnsitz»؟"
+        },
+        "opts": [
+         {
+          "fr": "cours d’intégration",
+          "en": "integration course",
+          "ar": "دورة اندماج"
+         },
+         {
+          "fr": "agence pour l’emploi",
+          "en": "job centre",
+          "ar": "مكتب التشغيل"
+         },
+         {
+          "fr": "consulat",
+          "en": "consulate",
+          "ar": "قنصلية"
+         },
+         {
+          "fr": "domicile",
+          "en": "place of residence",
+          "ar": "مقرّ السكنى"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "der Wohnsitz = domicile. Mein Wohnsitz ist in Köln.",
+         "en": "der Wohnsitz = place of residence. Mein Wohnsitz ist in Köln.",
+         "ar": "der Wohnsitz = مقرّ السكنى. Mein Wohnsitz ist in Köln."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Geburtsname » ?",
+         "en": "What does “der Geburtsname” mean?",
+         "ar": "شنوّة معناها «der Geburtsname»؟"
+        },
+        "opts": [
+         {
+          "fr": "original",
+          "en": "original",
+          "ar": "الأصل"
+         },
+         {
+          "fr": "porte-monnaie",
+          "en": "wallet",
+          "ar": "ستوش"
+         },
+         {
+          "fr": "nom de naissance",
+          "en": "birth name",
+          "ar": "اللقب عند الولادة"
+         },
+         {
+          "fr": "ambassade, message",
+          "en": "embassy, message",
+          "ar": "سفارة، رسالة"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "der Geburtsname = nom de naissance. Ihr Geburtsname ist Meier.",
+         "en": "der Geburtsname = birth name. Ihr Geburtsname ist Meier.",
+         "ar": "der Geburtsname = اللقب عند الولادة. Ihr Geburtsname ist Meier."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Einreise » ?",
+         "en": "What does “die Einreise” mean?",
+         "ar": "شنوّة معناها «die Einreise»؟"
+        },
+        "opts": [
+         {
+          "fr": "nationalité",
+          "en": "nationality",
+          "ar": "جنسية"
+         },
+         {
+          "fr": "entrée (pays)",
+          "en": "entry (country)",
+          "ar": "الدخول للبلاد"
+         },
+         {
+          "fr": "horaire d’ouverture",
+          "en": "opening hours",
+          "ar": "أوقات الخدمة"
+         },
+         {
+          "fr": "ambassade, message",
+          "en": "embassy, message",
+          "ar": "سفارة، رسالة"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "die Einreise = entrée (pays). Bei der Einreise zeigen Sie den Pass.",
+         "en": "die Einreise = entry (country). Bei der Einreise zeigen Sie den Pass.",
+         "ar": "die Einreise = الدخول للبلاد. Bei der Einreise zeigen Sie den Pass."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Wartenummer » ?",
+         "en": "What does “die Wartenummer” mean?",
+         "ar": "شنوّة معناها «die Wartenummer»؟"
+        },
+        "opts": [
+         {
+          "fr": "nom de famille",
+          "en": "surname",
+          "ar": "اللقب"
+         },
+         {
+          "fr": "numéro d’attente",
+          "en": "queue number",
+          "ar": "نمرو الصفّ"
+         },
+         {
+          "fr": "horaire d’ouverture",
+          "en": "opening hours",
+          "ar": "أوقات الخدمة"
+         },
+         {
+          "fr": "entrée (pays)",
+          "en": "entry (country)",
+          "ar": "الدخول للبلاد"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "die Wartenummer = numéro d’attente. Ziehen Sie eine Wartenummer.",
+         "en": "die Wartenummer = queue number. Ziehen Sie eine Wartenummer.",
+         "ar": "die Wartenummer = نمرو الصفّ. Ziehen Sie eine Wartenummer."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Dafür brauchen Sie eine ___. (autorisation)",
+         "en": "Dafür brauchen Sie eine ___. (permit)",
+         "ar": "Dafür brauchen Sie eine ___. (رخصة)"
+        },
+        "ans": [
+         [
+          "Genehmigung"
+         ]
+        ],
+        "why": {
+         "fr": "die Genehmigung = autorisation. Dafür brauchen Sie eine Genehmigung.",
+         "en": "die Genehmigung = permit. Dafür brauchen Sie eine Genehmigung.",
+         "ar": "die Genehmigung = رخصة. Dafür brauchen Sie eine Genehmigung."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Das ___ bezahlt den Kurs. (agence pour l’emploi)",
+         "en": "Das ___ bezahlt den Kurs. (job centre)",
+         "ar": "Das ___ bezahlt den Kurs. (مكتب التشغيل)"
+        },
+        "ans": [
+         [
+          "Jobcenter"
+         ]
+        ],
+        "why": {
+         "fr": "das Jobcenter = agence pour l’emploi. Das Jobcenter bezahlt den Kurs.",
+         "en": "das Jobcenter = job centre. Das Jobcenter bezahlt den Kurs.",
+         "ar": "das Jobcenter = مكتب التشغيل. Das Jobcenter bezahlt den Kurs."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Schicken Sie die Kündigung als ___. (lettre recommandée)",
+         "en": "Schicken Sie die Kündigung als ___. (registered letter)",
+         "ar": "Schicken Sie die Kündigung als ___. (جواب مضمون)"
+        },
+        "ans": [
+         [
+          "Einschreiben"
+         ]
+        ],
+        "why": {
+         "fr": "das Einschreiben = lettre recommandée. Schicken Sie die Kündigung als Einschreiben.",
+         "en": "das Einschreiben = registered letter. Schicken Sie die Kündigung als Einschreiben.",
+         "ar": "das Einschreiben = جواب مضمون. Schicken Sie die Kündigung als Einschreiben."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Mein ___ ist weg! (porte-monnaie)",
+         "en": "Mein ___ ist weg! (wallet)",
+         "ar": "Mein ___ ist weg! (ستوش)"
+        },
+        "ans": [
+         [
+          "Portemonnaie"
+         ]
+        ],
+        "why": {
+         "fr": "das Portemonnaie = porte-monnaie. Mein Portemonnaie ist weg!",
+         "en": "das Portemonnaie = wallet. Mein Portemonnaie ist weg!",
+         "ar": "das Portemonnaie = ستوش. Mein Portemonnaie ist weg!"
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der Herr ist etwas ___. (malentendant)",
+         "en": "Der Herr ist etwas ___. (hard of hearing)",
+         "ar": "Der Herr ist etwas ___. (سمعو ثقيل)"
+        },
+        "ans": [
+         [
+          "schwerhörig"
+         ]
+        ],
+        "why": {
+         "fr": "schwerhörig = malentendant. Der Herr ist etwas schwerhörig.",
+         "en": "schwerhörig = hard of hearing. Der Herr ist etwas schwerhörig.",
+         "ar": "schwerhörig = سمعو ثقيل. Der Herr ist etwas schwerhörig."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "notfall-und-sicherheit",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "Urgences et sécurité",
+      "en": "Emergencies and safety",
+      "ar": "الطوارئ والأمان"
+     },
+     "summary": {
+      "fr": "48 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "48 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "48 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nRetiens deux numéros : **112** (pompiers et secours, partout en Europe) et **110** (police). Au téléphone, réponds aux **5 W** : **Wo? Was? Wie viele? Welche Verletzungen? Warten!** Ne raccroche pas avant qu’on te le dise. Une **Haftpflichtversicherung** (responsabilité civile, souvent autour de 50 à 80 € par an) est très conseillée.\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nRemember two numbers: **112** (fire and ambulance, everywhere in Europe) and **110** (police). On the phone answer the **5 Ws**: **Wo? Was? Wie viele? Welche Verletzungen? Warten!** Don’t hang up until they tell you to. A **Haftpflichtversicherung** (liability insurance, often around €50–80 a year) is strongly advised.\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nاحفظ زوز نوامر: **112** (الحماية والإسعاف في أوروبا الكل) و**110** (البوليسية). في التليفون جاوب على **5 W**: **Wo? Was? Wie viele? Welche Verletzungen? Warten!** ما تسكّرش حتى يقولولك. **Haftpflichtversicherung** (تأمين المسؤولية، عادة بين 50 و80 أورو في العام) منصوح بيها برشا.\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : urgences et sécurité",
+        "en": "Understand and use the words of the topic: emergencies and safety",
+        "ar": "تفهم وتستعمل كلمات الموضوع: الطوارئ والأمان"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Rufen Sie einen Krankenwagen!",
+       "fr": "Appelez une ambulance !",
+       "en": "Call an ambulance!",
+       "ar": "كلّمو الأمبيلونس!"
+      },
+      {
+       "de": "Mir wurde das Handy gestohlen.",
+       "fr": "On m’a volé mon téléphone.",
+       "en": "My phone has been stolen.",
+       "ar": "سرقولي التليفون."
+      },
+      {
+       "de": "Es brennt im dritten Stock!",
+       "fr": "Il y a le feu au troisième étage !",
+       "en": "There’s a fire on the third floor!",
+       "ar": "فمّا نار في الطابق الثالث!"
+      },
+      {
+       "de": "Haben Sie etwas gesehen?",
+       "fr": "Avez-vous vu quelque chose ?",
+       "en": "Did you see anything?",
+       "ar": "شفت حاجة؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Notruf",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Notrufe",
+       "fr": "appel d’urgence",
+       "en": "emergency call",
+       "ar": "نداء طوارئ",
+       "exDe": "Der Notruf ist kostenlos."
+      },
+      {
+       "de": "Feuerwehr",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Feuerwehren",
+       "fr": "pompiers",
+       "en": "fire brigade",
+       "ar": "الحماية المدنية",
+       "exDe": "Die Feuerwehr war schnell da."
+      },
+      {
+       "de": "Rettung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Rettungen",
+       "fr": "sauvetage",
+       "en": "rescue",
+       "ar": "إنقاذ",
+       "exDe": "Die Rettung kam in letzter Minute."
+      },
+      {
+       "de": "Notausgang",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Notausgänge",
+       "fr": "issue de secours",
+       "en": "emergency exit",
+       "ar": "مخرج الطوارئ",
+       "exDe": "Der Notausgang ist rechts."
+      },
+      {
+       "de": "Feuerlöscher",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Feuerlöscher",
+       "fr": "extincteur",
+       "en": "fire extinguisher",
+       "ar": "مطفأة",
+       "exDe": "Der Feuerlöscher hängt im Flur."
+      },
+      {
+       "de": "Rauchmelder",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Rauchmelder",
+       "fr": "détecteur de fumée",
+       "en": "smoke detector",
+       "ar": "كاشف الدخّان",
+       "exDe": "Der Rauchmelder piept."
+      },
+      {
+       "de": "Brand",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Brände",
+       "fr": "incendie",
+       "en": "fire",
+       "ar": "حريقة",
+       "exDe": "Der Brand entstand in der Küche."
+      },
+      {
+       "de": "Rauch",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "fumée",
+       "en": "smoke",
+       "ar": "دخّان",
+       "exDe": "Aus dem Fenster kam Rauch."
+      },
+      {
+       "de": "Verletzte",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Verletzten",
+       "fr": "blessé",
+       "en": "injured person",
+       "ar": "مجروح",
+       "exDe": "Der Verletzte liegt auf der Straße."
+      },
+      {
+       "de": "Opfer",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Opfer",
+       "fr": "victime",
+       "en": "victim",
+       "ar": "ضحيّة",
+       "exDe": "Das Opfer konnte fliehen."
+      },
+      {
+       "de": "Diebstahl",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Diebstähle",
+       "fr": "vol",
+       "en": "theft",
+       "ar": "سرقة",
+       "exDe": "Ich möchte einen Diebstahl melden."
+      },
+      {
+       "de": "Einbruch",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Einbrüche",
+       "fr": "cambriolage",
+       "en": "burglary",
+       "ar": "خلعان",
+       "exDe": "Im Urlaub gab es einen Einbruch."
+      },
+      {
+       "de": "Einbrecher",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Einbrecher",
+       "fr": "cambrioleur",
+       "en": "burglar",
+       "ar": "سارق (يخلع)",
+       "exDe": "Der Einbrecher kam durchs Fenster."
+      },
+      {
+       "de": "Betrüger",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Betrüger",
+       "fr": "escroc",
+       "en": "fraudster",
+       "ar": "متحيّل",
+       "exDe": "Der Betrüger wurde gefasst."
+      },
+      {
+       "de": "Trick",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Tricks",
+       "fr": "ruse, astuce",
+       "en": "trick",
+       "ar": "حيلة",
+       "exDe": "Das ist ein alter Trick."
+      },
+      {
+       "de": "Gefängnis",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Gefängnisse",
+       "fr": "prison",
+       "en": "prison",
+       "ar": "حبس",
+       "exDe": "Er sitzt im Gefängnis."
+      },
+      {
+       "de": "Streifenwagen",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Streifenwagen",
+       "fr": "voiture de police",
+       "en": "patrol car",
+       "ar": "كرهبة بوليسية",
+       "exDe": "Ein Streifenwagen hielt vor dem Haus."
+      },
+      {
+       "de": "Alarmanlage",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Alarmanlagen",
+       "fr": "alarme",
+       "en": "alarm system",
+       "ar": "نظام إنذار",
+       "exDe": "Die Alarmanlage ist an."
+      },
+      {
+       "de": "Alarm",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Alarme",
+       "fr": "alarme",
+       "en": "alarm",
+       "ar": "إنذار",
+       "exDe": "Plötzlich ging der Alarm los."
+      },
+      {
+       "de": "Erste Hilfe",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "premiers secours",
+       "en": "first aid",
+       "ar": "إسعافات أولية",
+       "exDe": "Jeder sollte Erste Hilfe lernen."
+      },
+      {
+       "de": "Bewusstsein",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "conscience",
+       "en": "consciousness",
+       "ar": "وعي",
+       "exDe": "Er hat das Bewusstsein verloren."
+      },
+      {
+       "de": "Haftpflichtversicherung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Haftpflichtversicherungen",
+       "fr": "assurance responsabilité civile",
+       "en": "liability insurance",
+       "ar": "تأمين مسؤولية مدنية",
+       "exDe": "Haben Sie eine Haftpflichtversicherung?"
+      },
+      {
+       "de": "Hochwasser",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Hochwasser",
+       "fr": "inondation, crue",
+       "en": "flood",
+       "ar": "فيضان",
+       "exDe": "Das Hochwasser zerstörte die Brücke."
+      },
+      {
+       "de": "Erdbeben",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Erdbeben",
+       "fr": "tremblement de terre",
+       "en": "earthquake",
+       "ar": "زلزال",
+       "exDe": "Das Erdbeben dauerte nur Sekunden."
+      },
+      {
+       "de": "Fundbüro",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Fundbüros",
+       "fr": "bureau des objets trouvés",
+       "en": "lost property office",
+       "ar": "مكتب الأشياء الضايعة",
+       "exDe": "Vielleicht ist die Tasche im Fundbüro."
+      },
+      {
+       "de": "Sicherheit",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Sicherheiten",
+       "fr": "sécurité",
+       "en": "safety",
+       "ar": "أمان",
+       "exDe": "Sicherheit geht vor!"
+      },
+      {
+       "de": "Gurt",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Gurte",
+       "fr": "ceinture (de sécurité)",
+       "en": "seat belt",
+       "ar": "حزام الأمان",
+       "exDe": "Leg bitte den Gurt an!"
+      },
+      {
+       "de": "Gift",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Gifte",
+       "fr": "poison",
+       "en": "poison",
+       "ar": "سمّ",
+       "exDe": "Vorsicht, das ist Gift!"
+      },
+      {
+       "de": "stürzen",
+       "pos": "VERB",
+       "fr": "tomber, chuter",
+       "en": "to fall",
+       "ar": "يطيح",
+       "exDe": "Er ist mit dem Rad gestürzt."
+      },
+      {
+       "de": "ertrinken",
+       "pos": "VERB",
+       "fr": "se noyer",
+       "en": "to drown",
+       "ar": "يغرق",
+       "exDe": "Das Kind wäre fast ertrunken."
+      },
+      {
+       "de": "zusammenstoßen",
+       "pos": "VERB",
+       "fr": "entrer en collision",
+       "en": "to collide",
+       "ar": "يتصادم",
+       "exDe": "Zwei Autos sind zusammengestoßen."
+      },
+      {
+       "de": "zittern",
+       "pos": "VERB",
+       "fr": "trembler",
+       "en": "to tremble",
+       "ar": "يرعش",
+       "exDe": "Sie zittert vor Kälte."
+      },
+      {
+       "de": "klauen",
+       "pos": "VERB",
+       "fr": "piquer, voler (fam.)",
+       "en": "to nick, to steal",
+       "ar": "يسرق (عامية)",
+       "exDe": "Jemand hat mein Rad geklaut!"
+      },
+      {
+       "de": "festnehmen",
+       "pos": "VERB",
+       "fr": "arrêter (police)",
+       "en": "to arrest",
+       "ar": "يشدّ (البوليسية)",
+       "exDe": "Die Polizei hat den Täter festgenommen."
+      },
+      {
+       "de": "verhaften",
+       "pos": "VERB",
+       "fr": "arrêter",
+       "en": "to arrest",
+       "ar": "يوقّف",
+       "exDe": "Zwei Männer wurden verhaftet."
+      },
+      {
+       "de": "fliehen vor",
+       "pos": "VERB",
+       "fr": "fuir devant",
+       "en": "to flee from",
+       "ar": "يهرب من",
+       "exDe": "Sie flohen vor dem Feuer."
+      },
+      {
+       "de": "winken",
+       "pos": "VERB",
+       "fr": "faire signe",
+       "en": "to wave",
+       "ar": "يشاور بيدّو",
+       "exDe": "Er winkt dem Taxi."
+      },
+      {
+       "de": "zudecken",
+       "pos": "VERB",
+       "fr": "couvrir",
+       "en": "to cover",
+       "ar": "يغطّي",
+       "exDe": "Deck das Kind gut zu!"
+      },
+      {
+       "de": "verhindern",
+       "pos": "VERB",
+       "fr": "empêcher",
+       "en": "to prevent",
+       "ar": "يمنع",
+       "exDe": "Das konnte niemand verhindern."
+      },
+      {
+       "de": "schützen vor",
+       "pos": "VERB",
+       "fr": "protéger de",
+       "en": "to protect from",
+       "ar": "يحمي من",
+       "exDe": "Die Creme schützt vor Sonne."
+      },
+      {
+       "de": "sichern",
+       "pos": "VERB",
+       "fr": "sécuriser",
+       "en": "to secure",
+       "ar": "يأمّن",
+       "exDe": "Sichern Sie zuerst die Unfallstelle."
+      },
+      {
+       "de": "hereinfallen auf",
+       "pos": "VERB",
+       "fr": "se faire avoir par",
+       "en": "to fall for",
+       "ar": "يطيح في الحيلة",
+       "exDe": "Fall nicht darauf herein!"
+      },
+      {
+       "de": "gefährlich",
+       "pos": "ADJECTIVE",
+       "fr": "dangereux",
+       "en": "dangerous",
+       "ar": "خطير",
+       "exDe": "Die Straße ist gefährlich."
+      },
+      {
+       "de": "leichtsinnig",
+       "pos": "ADJECTIVE",
+       "fr": "imprudent",
+       "en": "careless",
+       "ar": "متهوّر",
+       "exDe": "Das war sehr leichtsinnig."
+      },
+      {
+       "de": "bewusstlos",
+       "pos": "ADJECTIVE",
+       "fr": "inconscient",
+       "en": "unconscious",
+       "ar": "غايب على الوعي",
+       "exDe": "Der Mann ist bewusstlos."
+      },
+      {
+       "de": "tot",
+       "pos": "ADJECTIVE",
+       "fr": "mort",
+       "en": "dead",
+       "ar": "ميّت",
+       "exDe": "Der Vogel ist tot."
+      },
+      {
+       "de": "schuldig",
+       "pos": "ADJECTIVE",
+       "fr": "coupable",
+       "en": "guilty",
+       "ar": "مذنب",
+       "exDe": "Das Gericht hält ihn für schuldig."
+      },
+      {
+       "de": "unschuldig",
+       "pos": "ADJECTIVE",
+       "fr": "innocent",
+       "en": "innocent",
+       "ar": "بريء",
+       "exDe": "Ich bin unschuldig!"
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "die Erste Hilfe",
+         {
+          "fr": "premiers secours",
+          "en": "first aid",
+          "ar": "إسعافات أولية"
+         }
+        ],
+        [
+         "zittern",
+         {
+          "fr": "trembler",
+          "en": "to tremble",
+          "ar": "يرعش"
+         }
+        ],
+        [
+         "der Trick",
+         {
+          "fr": "ruse, astuce",
+          "en": "trick",
+          "ar": "حيلة"
+         }
+        ],
+        [
+         "klauen",
+         {
+          "fr": "piquer, voler (fam.)",
+          "en": "to nick, to steal",
+          "ar": "يسرق (عامية)"
+         }
+        ],
+        [
+         "schuldig",
+         {
+          "fr": "coupable",
+          "en": "guilty",
+          "ar": "مذنب"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "das Hochwasser",
+         {
+          "fr": "inondation, crue",
+          "en": "flood",
+          "ar": "فيضان"
+         }
+        ],
+        [
+         "schützen vor",
+         {
+          "fr": "protéger de",
+          "en": "to protect from",
+          "ar": "يحمي من"
+         }
+        ],
+        [
+         "der Verletzte",
+         {
+          "fr": "blessé",
+          "en": "injured person",
+          "ar": "مجروح"
+         }
+        ],
+        [
+         "winken",
+         {
+          "fr": "faire signe",
+          "en": "to wave",
+          "ar": "يشاور بيدّو"
+         }
+        ],
+        [
+         "stürzen",
+         {
+          "fr": "tomber, chuter",
+          "en": "to fall",
+          "ar": "يطيح"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "zudecken",
+         {
+          "fr": "couvrir",
+          "en": "to cover",
+          "ar": "يغطّي"
+         }
+        ],
+        [
+         "ertrinken",
+         {
+          "fr": "se noyer",
+          "en": "to drown",
+          "ar": "يغرق"
+         }
+        ],
+        [
+         "sichern",
+         {
+          "fr": "sécuriser",
+          "en": "to secure",
+          "ar": "يأمّن"
+         }
+        ],
+        [
+         "festnehmen",
+         {
+          "fr": "arrêter (police)",
+          "en": "to arrest",
+          "ar": "يشدّ (البوليسية)"
+         }
+        ],
+        [
+         "der Betrüger",
+         {
+          "fr": "escroc",
+          "en": "fraudster",
+          "ar": "متحيّل"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Das ___ dauerte nur Sekunden. (tremblement de terre)",
+        "en": "Das ___ dauerte nur Sekunden. (earthquake)",
+        "ar": "Das ___ dauerte nur Sekunden. (زلزال)"
+       },
+       "ans": [
+        [
+         "Erdbeben"
+        ]
+       ],
+       "why": {
+        "fr": "das Erdbeben = tremblement de terre. Das Erdbeben dauerte nur Sekunden.",
+        "en": "das Erdbeben = earthquake. Das Erdbeben dauerte nur Sekunden.",
+        "ar": "das Erdbeben = زلزال. Das Erdbeben dauerte nur Sekunden."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die ___ war schnell da. (pompiers)",
+        "en": "Die ___ war schnell da. (fire brigade)",
+        "ar": "Die ___ war schnell da. (الحماية المدنية)"
+       },
+       "ans": [
+        [
+         "Feuerwehr"
+        ]
+       ],
+       "why": {
+        "fr": "die Feuerwehr = pompiers. Die Feuerwehr war schnell da.",
+        "en": "die Feuerwehr = fire brigade. Die Feuerwehr war schnell da.",
+        "ar": "die Feuerwehr = الحماية المدنية. Die Feuerwehr war schnell da."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Im Urlaub gab es einen ___. (cambriolage)",
+        "en": "Im Urlaub gab es einen ___. (burglary)",
+        "ar": "Im Urlaub gab es einen ___. (خلعان)"
+       },
+       "ans": [
+        [
+         "Einbruch"
+        ]
+       ],
+       "why": {
+        "fr": "der Einbruch = cambriolage. Im Urlaub gab es einen Einbruch.",
+        "en": "der Einbruch = burglary. Im Urlaub gab es einen Einbruch.",
+        "ar": "der Einbruch = خلعان. Im Urlaub gab es einen Einbruch."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Ein ___ hielt vor dem Haus. (voiture de police)",
+        "en": "Ein ___ hielt vor dem Haus. (patrol car)",
+        "ar": "Ein ___ hielt vor dem Haus. (كرهبة بوليسية)"
+       },
+       "ans": [
+        [
+         "Streifenwagen"
+        ]
+       ],
+       "why": {
+        "fr": "der Streifenwagen = voiture de police. Ein Streifenwagen hielt vor dem Haus.",
+        "en": "der Streifenwagen = patrol car. Ein Streifenwagen hielt vor dem Haus.",
+        "ar": "der Streifenwagen = كرهبة بوليسية. Ein Streifenwagen hielt vor dem Haus."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Aus dem Fenster kam ___. (fumée)",
+        "en": "Aus dem Fenster kam ___. (smoke)",
+        "ar": "Aus dem Fenster kam ___. (دخّان)"
+       },
+       "ans": [
+        [
+         "Rauch"
+        ]
+       ],
+       "why": {
+        "fr": "der Rauch = fumée. Aus dem Fenster kam Rauch.",
+        "en": "der Rauch = smoke. Aus dem Fenster kam Rauch.",
+        "ar": "der Rauch = دخّان. Aus dem Fenster kam Rauch."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die ___ kam in letzter Minute. (sauvetage)",
+        "en": "Die ___ kam in letzter Minute. (rescue)",
+        "ar": "Die ___ kam in letzter Minute. (إنقاذ)"
+       },
+       "ans": [
+        [
+         "Rettung"
+        ]
+       ],
+       "why": {
+        "fr": "die Rettung = sauvetage. Die Rettung kam in letzter Minute.",
+        "en": "die Rettung = rescue. Die Rettung kam in letzter Minute.",
+        "ar": "die Rettung = إنقاذ. Die Rettung kam in letzter Minute."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Gestern hast du auf der Straße einen kleinen Unfall gesehen. Schreib deiner Freundin: Was ist passiert, wer hat geholfen, und wie hast du dich dabei gefühlt? Benutze die Vergangenheit. (ca. 80 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Appel au 112",
+        "en": "Calling 112",
+        "ar": "مكالمة 112"
+       },
+       "text": "Leitstelle: Notruf Feuerwehr und Rettungsdienst. Wo genau ist der Notfall?\nAnruferin: Am Stadtpark, Ecke Lindenstraße und Kanalweg. Ein Radfahrer ist gestürzt!\nLeitstelle: Was ist passiert?\nAnruferin: Ein Autofahrer hat die Tür aufgemacht, ohne zu gucken. Der Mann ist direkt dagegen gefahren.\nLeitstelle: Wie viele Verletzte gibt es?\nAnruferin: Nur ihn. Er blutet am Kopf und sein Arm sieht komisch aus. Er trug keinen Helm.\nLeitstelle: Ist er bei Bewusstsein? Antwortet er Ihnen?\nAnruferin: Ja, aber er ist ganz blass und zittert.\nLeitstelle: Der Rettungswagen ist unterwegs und in sechs Minuten da. Bewegen Sie ihn nicht. Haben Sie eine Jacke oder Decke?\nAnruferin: Ja, meine Jacke.\nLeitstelle: Decken Sie ihn zu und sprechen Sie ruhig mit ihm. Drücken Sie ein sauberes Tuch leicht auf die Wunde. Jemand soll an der Straße stehen und winken.\nAnruferin: Das macht der Autofahrer. Soll ich auflegen?\nLeitstelle: Nein, bleiben Sie am Telefon, bis die Kollegen bei Ihnen sind. Sie machen das sehr gut.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Wie kam es zu dem Unfall?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Ein Autofahrer hat die Tür aufgemacht, ohne zu gucken. »",
+          "en": "In the text: “Ein Autofahrer hat die Tür aufgemacht, ohne zu gucken.”",
+          "ar": "في النص: «Ein Autofahrer hat die Tür aufgemacht, ohne zu gucken.»"
+         },
+         "opts": [
+          "Ein Auto überholte.",
+          "Der Radfahrer fuhr bei Rot.",
+          "Jemand öffnete eine Autotür."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Was soll die Anruferin tun?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Decken Sie ihn zu und sprechen Sie ruhig mit ihm. »",
+          "en": "In the text: “Decken Sie ihn zu und sprechen Sie ruhig mit ihm.”",
+          "ar": "في النص: «Decken Sie ihn zu und sprechen Sie ruhig mit ihm.»"
+         },
+         "opts": [
+          "den Mann warm halten und beruhigen",
+          "ihn zum Arzt fahren",
+          "ihm Wasser geben"
+         ],
+         "ok": 0
+        },
+        {
+         "t": "mc",
+         "q": "Was macht der Autofahrer?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Jemand soll an der Straße stehen und winken. Das macht der Autofahrer. »",
+          "en": "In the text: “Jemand soll an der Straße stehen und winken. Das macht der Autofahrer.”",
+          "ar": "في النص: «Jemand soll an der Straße stehen und winken. Das macht der Autofahrer.»"
+         },
+         "opts": [
+          "Er telefoniert.",
+          "Er zeigt dem Rettungswagen den Weg.",
+          "Er fährt weg."
+         ],
+         "ok": 1
+        }
+       ],
+       "voices": {
+        "Leitstelle": "m",
+        "Anruferin": "f"
+       },
+       "audio": "/audio/b1/notfall-und-sicherheit-1-fa2b77d5.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "La combine du petit-fils",
+        "en": "The grandchild trick",
+        "ar": "حيلة الحفيد"
+       },
+       "text": "„Oma, ich hatte einen schrecklichen Unfall, ich brauche sofort Geld!“ Als bei Hildegard Voss, 84, das Telefon klingelte, klang die weinende Stimme tatsächlich wie ihre Enkelin. Gleich darauf meldete sich ein angeblicher Polizist: Nur eine Kaution von 20 000 Euro könne das Gefängnis verhindern. Ein Kollege hole das Geld in einer Stunde ab.\n\nMit solchen Schockanrufen erbeuten Betrüger in Deutschland jedes Jahr viele Millionen Euro. Ihr Trick ist immer derselbe: Sie machen Angst, erzeugen Zeitdruck und verbieten ihren Opfern, mit anderen zu sprechen.\n\nFrau Voss fiel nicht darauf herein. Sie sagte, sie müsse schnell die Brille holen, legte auf und wählte die Nummer ihrer Enkelin, die gesund in der Vorlesung saß. Dann rief sie die echte Polizei an. Als der Geldbote klingelte, warteten im Wohnzimmer bereits zwei Beamte bei Kaffee und Kuchen. Die Polizei rät: niemals Geld an Unbekannte übergeben, sofort auflegen und die Verwandten unter der bekannten Nummer zurückrufen. „Die echte Polizei“, betont Kommissarin Evelyn Karsch, „verlangt am Telefon niemals Geld.“",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was wollte der Anrufer?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Nur eine Kaution von 20 000 Euro könne das Gefängnis verhindern. »",
+          "en": "In the text: “Nur eine Kaution von 20 000 Euro könne das Gefängnis verhindern.”",
+          "ar": "في النص: «Nur eine Kaution von 20 000 Euro könne das Gefängnis verhindern.»"
+         },
+         "opts": [
+          "die Adresse der Enkelin",
+          "viel Geld von der alten Dame",
+          "einen Arzt"
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Wie prüfte Frau Voss die Geschichte?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « legte auf und wählte die Nummer ihrer Enkelin »",
+          "en": "In the text: “legte auf und wählte die Nummer ihrer Enkelin”",
+          "ar": "في النص: «legte auf und wählte die Nummer ihrer Enkelin»"
+         },
+         "opts": [
+          "Sie ging zur Bank.",
+          "Sie rief ihre Enkelin selbst an.",
+          "Sie fragte den Kollegen."
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Was geschah am Ende?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « warteten im Wohnzimmer bereits zwei Beamte bei Kaffee und Kuchen. »",
+          "en": "In the text: “warteten im Wohnzimmer bereits zwei Beamte bei Kaffee und Kuchen.”",
+          "ar": "في النص: «warteten im Wohnzimmer bereits zwei Beamte bei Kaffee und Kuchen.»"
+         },
+         "opts": [
+          "Niemand kam.",
+          "Die Polizei wartete auf den Täter.",
+          "Frau Voss verlor ihr Geld."
+         ],
+         "ok": 1
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « verhindern » ?",
+         "en": "What does “verhindern” mean?",
+         "ar": "شنوّة معناها «verhindern»؟"
+        },
+        "opts": [
+         {
+          "fr": "sécuriser",
+          "en": "to secure",
+          "ar": "يأمّن"
+         },
+         {
+          "fr": "se faire avoir par",
+          "en": "to fall for",
+          "ar": "يطيح في الحيلة"
+         },
+         {
+          "fr": "empêcher",
+          "en": "to prevent",
+          "ar": "يمنع"
+         },
+         {
+          "fr": "se noyer",
+          "en": "to drown",
+          "ar": "يغرق"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "verhindern = empêcher. Das konnte niemand verhindern.",
+         "en": "verhindern = to prevent. Das konnte niemand verhindern.",
+         "ar": "verhindern = يمنع. Das konnte niemand verhindern."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « tot » ?",
+         "en": "What does “tot” mean?",
+         "ar": "شنوّة معناها «tot»؟"
+        },
+        "opts": [
+         {
+          "fr": "mort",
+          "en": "dead",
+          "ar": "ميّت"
+         },
+         {
+          "fr": "inconscient",
+          "en": "unconscious",
+          "ar": "غايب على الوعي"
+         },
+         {
+          "fr": "innocent",
+          "en": "innocent",
+          "ar": "بريء"
+         },
+         {
+          "fr": "coupable",
+          "en": "guilty",
+          "ar": "مذنب"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "tot = mort. Der Vogel ist tot.",
+         "en": "tot = dead. Der Vogel ist tot.",
+         "ar": "tot = ميّت. Der Vogel ist tot."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « das Gift » ?",
+         "en": "What does “das Gift” mean?",
+         "ar": "شنوّة معناها «das Gift»؟"
+        },
+        "opts": [
+         {
+          "fr": "poison",
+          "en": "poison",
+          "ar": "سمّ"
+         },
+         {
+          "fr": "victime",
+          "en": "victim",
+          "ar": "ضحيّة"
+         },
+         {
+          "fr": "premiers secours",
+          "en": "first aid",
+          "ar": "إسعافات أولية"
+         },
+         {
+          "fr": "ruse, astuce",
+          "en": "trick",
+          "ar": "حيلة"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "das Gift = poison. Vorsicht, das ist Gift!",
+         "en": "das Gift = poison. Vorsicht, das ist Gift!",
+         "ar": "das Gift = سمّ. Vorsicht, das ist Gift!"
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « verhaften » ?",
+         "en": "What does “verhaften” mean?",
+         "ar": "شنوّة معناها «verhaften»؟"
+        },
+        "opts": [
+         {
+          "fr": "arrêter",
+          "en": "to arrest",
+          "ar": "يوقّف"
+         },
+         {
+          "fr": "tomber, chuter",
+          "en": "to fall",
+          "ar": "يطيح"
+         },
+         {
+          "fr": "sécuriser",
+          "en": "to secure",
+          "ar": "يأمّن"
+         },
+         {
+          "fr": "trembler",
+          "en": "to tremble",
+          "ar": "يرعش"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "verhaften = arrêter. Zwei Männer wurden verhaftet.",
+         "en": "verhaften = to arrest. Zwei Männer wurden verhaftet.",
+         "ar": "verhaften = يوقّف. Zwei Männer wurden verhaftet."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « bewusstlos » ?",
+         "en": "What does “bewusstlos” mean?",
+         "ar": "شنوّة معناها «bewusstlos»؟"
+        },
+        "opts": [
+         {
+          "fr": "innocent",
+          "en": "innocent",
+          "ar": "بريء"
+         },
+         {
+          "fr": "coupable",
+          "en": "guilty",
+          "ar": "مذنب"
+         },
+         {
+          "fr": "imprudent",
+          "en": "careless",
+          "ar": "متهوّر"
+         },
+         {
+          "fr": "inconscient",
+          "en": "unconscious",
+          "ar": "غايب على الوعي"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "bewusstlos = inconscient. Der Mann ist bewusstlos.",
+         "en": "bewusstlos = unconscious. Der Mann ist bewusstlos.",
+         "ar": "bewusstlos = غايب على الوعي. Der Mann ist bewusstlos."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der ___ ist kostenlos. (appel d’urgence)",
+         "en": "Der ___ ist kostenlos. (emergency call)",
+         "ar": "Der ___ ist kostenlos. (نداء طوارئ)"
+        },
+        "ans": [
+         [
+          "Notruf"
+         ]
+        ],
+        "why": {
+         "fr": "der Notruf = appel d’urgence. Der Notruf ist kostenlos.",
+         "en": "der Notruf = emergency call. Der Notruf ist kostenlos.",
+         "ar": "der Notruf = نداء طوارئ. Der Notruf ist kostenlos."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Er hat das ___ verloren. (conscience)",
+         "en": "Er hat das ___ verloren. (consciousness)",
+         "ar": "Er hat das ___ verloren. (وعي)"
+        },
+        "ans": [
+         [
+          "Bewusstsein"
+         ]
+        ],
+        "why": {
+         "fr": "das Bewusstsein = conscience. Er hat das Bewusstsein verloren.",
+         "en": "das Bewusstsein = consciousness. Er hat das Bewusstsein verloren.",
+         "ar": "das Bewusstsein = وعي. Er hat das Bewusstsein verloren."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Haben Sie eine ___? (assurance responsabilité civile)",
+         "en": "Haben Sie eine ___? (liability insurance)",
+         "ar": "Haben Sie eine ___? (تأمين مسؤولية مدنية)"
+        },
+        "ans": [
+         [
+          "Haftpflichtversicherung"
+         ]
+        ],
+        "why": {
+         "fr": "die Haftpflichtversicherung = assurance responsabilité civile. Haben Sie eine Haftpflichtversicherung?",
+         "en": "die Haftpflichtversicherung = liability insurance. Haben Sie eine Haftpflichtversicherung?",
+         "ar": "die Haftpflichtversicherung = تأمين مسؤولية مدنية. Haben Sie eine Haftpflichtversicherung?"
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der ___ ist rechts. (issue de secours)",
+         "en": "Der ___ ist rechts. (emergency exit)",
+         "ar": "Der ___ ist rechts. (مخرج الطوارئ)"
+        },
+        "ans": [
+         [
+          "Notausgang"
+         ]
+        ],
+        "why": {
+         "fr": "der Notausgang = issue de secours. Der Notausgang ist rechts.",
+         "en": "der Notausgang = emergency exit. Der Notausgang ist rechts.",
+         "ar": "der Notausgang = مخرج الطوارئ. Der Notausgang ist rechts."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Das war sehr ___. (imprudent)",
+         "en": "Das war sehr ___. (careless)",
+         "ar": "Das war sehr ___. (متهوّر)"
+        },
+        "ans": [
+         [
+          "leichtsinnig"
+         ]
+        ],
+        "why": {
+         "fr": "leichtsinnig = imprudent. Das war sehr leichtsinnig.",
+         "en": "leichtsinnig = careless. Das war sehr leichtsinnig.",
+         "ar": "leichtsinnig = متهوّر. Das war sehr leichtsinnig."
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

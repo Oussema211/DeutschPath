@@ -53,6 +53,12 @@ public class VocabularyController {
     return new Deck(service.due(me, limit), service.stats(me));
   }
 
+  @GetMapping("/lessons/{lessonId}")
+  @Operation(summary = "Words taught by one lesson (must be unlocked)")
+  public List<VocabularyService.Word> lessonWords(@PathVariable UUID lessonId) {
+    return service.wordsOf(currentUser.id(), lessonId);
+  }
+
   @PostMapping("/review")
   @Operation(summary = "Rate a card (AGAIN, HARD, GOOD, EASY); schedules the next review")
   public ReviewResult review(@Valid @RequestBody ReviewRequest req) {

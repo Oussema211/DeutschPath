@@ -124,6 +124,11 @@ public class LessonAccessService implements LessonStateProvider {
     return course;
   }
 
+  /** Throws unless the student's trial or subscription is active. */
+  public void requireAccess(UUID userId) {
+    billing.requireAccess(userId);
+  }
+
   /** Marks a lesson as started (idempotent). */
   @Transactional
   public LessonProgress start(UUID userId, UUID lessonId) {

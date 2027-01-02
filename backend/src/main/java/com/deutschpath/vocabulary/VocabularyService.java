@@ -1,6 +1,7 @@
 package com.deutschpath.vocabulary;
 
 import com.deutschpath.common.error.ApiException;
+import com.deutschpath.progress.LessonAccessService;
 import com.deutschpath.progress.ProgressEvents;
 import java.time.Clock;
 import java.time.Instant;
@@ -25,6 +26,7 @@ public class VocabularyService {
   private final VocabularyReviewRepository reviews;
   private final RevisionSessionRepository sessions;
   private final ApplicationEventPublisher events;
+  private final LessonAccessService access;
   private final Clock clock;
 
   public VocabularyService(
@@ -32,11 +34,13 @@ public class VocabularyService {
       VocabularyReviewRepository reviews,
       RevisionSessionRepository sessions,
       ApplicationEventPublisher events,
+      LessonAccessService access,
       Clock clock) {
     this.items = items;
     this.reviews = reviews;
     this.sessions = sessions;
     this.events = events;
+    this.access = access;
     this.clock = clock;
   }
 
@@ -59,21 +63,41 @@ public class VocabularyService {
       int reviewCount,
       boolean learned) {}
 
+  public record Word(
+      UUID id, String german, String article, String plural, String partOfSpeech, String translationFr,
+      String translationAr, String translationEn, String exampleDe, String exampleTranslation) {}
+
   public record Stats(long total, long due, long learned, Instant nextDueAt) {}
 
   public record ReviewResult(UUID itemId, Instant nextDueAt, int intervalDays, Stats stats) {}
 
   public record SessionView(UUID id, String type, Instant startedAt, Instant completedAt, int itemsReviewed, int itemsCorrect) {}
 
+  static final int NEW_WORDS_PER_DAY = 20;
+
   @EventListener
   @Transactional
   public void onLessonCompleted(ProgressEvents.LessonCompleted e) {
     Instant now = Instant.now(clock);
-    for (VocabularyItem item : items.findByLessonId(e.lessonId())) {
+    int added = 0;
+    for (VocabularyItem item : items.findByLessonIdOrderByPositionAsc(e.lessonId())) {
       if (!reviews.existsByUserIdAndItemId(e.userId(), item.id)) {
-        reviews.save(new VocabularyReview(e.userId(), item.id, now));
+        // Long lists (theme lessons have about 50 words) arrive over several days.
+        Instant due = now.plus(java.time.Duration.ofDays(added++ / NEW_WORDS_PER_DAY));
+        reviews.save(new VocabularyReview(e.userId(), item.id, due));
       }
     }
+  }
+
+  /** Words of one lesson, shown before the student practises them (403/404 when it is locked). */
+  @Transactional(readOnly = true)
+  public List<Word> wordsOf(UUID userId, UUID lessonId) {
+    access.requireUnlocked(userId, lessonId);
+    return items.findByLessonIdOrderByPositionAsc(lessonId).stream()
+        .map(i -> new Word(i.id, i.german, i.article, i.plural, i.partOfSpeech, i.translationFr, i.translationAr,
+            i.translationEn, i.exampleDe,
+            com.deutschpath.common.i18n.ContentLang.pick(i.exampleTranslation, i.translations, "exampleTranslation")))
+        .toList();
   }
 
   @Transactional(readOnly = true)

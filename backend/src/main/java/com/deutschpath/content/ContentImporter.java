@@ -48,6 +48,7 @@ import org.springframework.transaction.support.TransactionTemplate;
 public class ContentImporter {
   private static final Logger log = LoggerFactory.getLogger(ContentImporter.class);
   static final String SOURCE = "pack";
+  private static final int MINUTES_PER_PASSAGE = 5;
   private static final List<String> TRANSLATED = List.of("en", "ar");
 
   private final JdbcTemplate jdbc;
@@ -128,7 +129,33 @@ public class ContentImporter {
     }
     List<JsonNode> out = new ArrayList<>(byCefr.values());
     out.sort(Comparator.comparingInt(l -> l.path("position").asInt()));
+    mergeExtras(byCefr);
     return out;
+  }
+
+  /**
+   * extra-*.json adds passages (listening, reading) and words to lessons of the level files, by
+   * "module-slug/lesson-slug". A key without a lesson is an error: its content would be lost.
+   */
+  private void mergeExtras(Map<String, ObjectNode> byCefr) throws IOException {
+    Resource[] files = new PathMatchingResourcePatternResolver().getResources("classpath:content/extra-*.json");
+    Arrays.sort(files, Comparator.comparing(r -> String.valueOf(r.getFilename())));
+    for (Resource r : files) {
+      JsonNode extra = read(r);
+      Map<String, ObjectNode> lessons = new HashMap<>();
+      for (JsonNode m : byCefr.get(text(extra, "cefr")).path("modules")) {
+        for (JsonNode l : m.path("lessons")) lessons.put(text(m, "slug") + "/" + text(l, "slug"), (ObjectNode) l);
+      }
+      for (var e : extra.path("lessons").properties()) {
+        ObjectNode lesson = lessons.get(e.getKey());
+        if (lesson == null) throw new IllegalArgumentException(r.getFilename() + ": no lesson " + e.getKey());
+        for (String field : List.of("passages", "vocab")) {
+          if (!e.getValue().has(field)) continue;
+          ((com.fasterxml.jackson.databind.node.ArrayNode) lesson.withArray(field)).addAll(
+              (com.fasterxml.jackson.databind.node.ArrayNode) e.getValue().get(field));
+        }
+      }
+    }
   }
 
   private JsonNode read(Resource r) throws IOException {
@@ -209,7 +236,29 @@ public class ContentImporter {
         jdbc.update("insert into lesson_prerequisites (lesson_id, prerequisite_id) values (?, ?)", order.get(i), order.get(i - 1));
       }
     }
+    if (stats.updated > 0) addNewWordsToDecks();
     return stats;
+  }
+
+  /**
+   * Words enter a deck when their lesson is completed, so words added to a lesson later would never
+   * reach students who had already finished it. They get them too, 15 more per day, not all at once.
+   */
+  private void addNewWordsToDecks() {
+    jdbc.update(
+        """
+        insert into vocabulary_reviews (user_id, item_id, due_at)
+        select user_id, item_id, now() + ((n - 1) / 15) * interval '1 day'
+        from (
+          select p.user_id, v.id as item_id,
+                 row_number() over (partition by p.user_id order by p.completed_at, v.position, v.id) as n
+          from lesson_progress p
+          join vocabulary_items v on v.lesson_id = p.lesson_id
+          where p.status = 'COMPLETED'
+            and not exists (select 1 from vocabulary_reviews r where r.user_id = p.user_id and r.item_id = v.id)
+        ) missing
+        on conflict (user_id, item_id) do nothing
+        """);
   }
 
   /** @return true if the lesson was (re)written */
@@ -235,7 +284,8 @@ public class ContentImporter {
           kind = excluded.kind, content_source = excluded.content_source,
           content_checksum = excluded.content_checksum, updated_at = now()
         """,
-        lessonId, moduleId, text(l, "slug"), title.fr, summary.fr, explain.fr, l.path("min").asInt(15), position,
+        lessonId, moduleId, text(l, "slug"), title.fr, summary.fr, explain.fr,
+        l.path("min").asInt(15) + MINUTES_PER_PASSAGE * l.path("passages").size(), position,
         tr(Map.of("title", title, "summary", summary, "explanation", explain)), kind, SOURCE, checksum);
 
     // Objectives (referenced by exercises as "obj": 1-based index).
@@ -306,6 +356,7 @@ public class ContentImporter {
 
     // Vocabulary (stable ids keep each student's spaced-repetition state).
     Set<UUID> keepVocab = new HashSet<>();
+    int wPos = 0;
     for (JsonNode w : l.path("vocab")) {
       UUID vid = id("vocab", path, text(w, "de"));
       keepVocab.add(vid);
@@ -314,27 +365,49 @@ public class ContentImporter {
           """
           insert into vocabulary_items (id, lesson_id, german, article, plural, part_of_speech, translation_fr,
                                         translation_ar, translation_en, example_de, example_translation, cefr_level,
-                                        is_sample, translations)
-          values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, false, ?::jsonb)
+                                        position, is_sample, translations)
+          values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, false, ?::jsonb)
           on conflict (id) do update set article = excluded.article, plural = excluded.plural,
             part_of_speech = excluded.part_of_speech, translation_fr = excluded.translation_fr,
             translation_ar = excluded.translation_ar, translation_en = excluded.translation_en,
             example_de = excluded.example_de, example_translation = excluded.example_translation,
-            cefr_level = excluded.cefr_level, translations = excluded.translations
+            cefr_level = excluded.cefr_level, position = excluded.position, translations = excluded.translations
           """,
           vid, lessonId, text(w, "de"), w.path("art").asText(null), w.path("pl").asText(null),
           w.path("pos").asText("NOUN"), text(w, "fr"), w.path("ar").asText(null), w.path("en").asText(null),
-          w.path("exDe").asText(null), exTr.fr, cefr, tr(Map.of("exampleTranslation", exTr)));
+          w.path("exDe").asText(null), exTr.fr, cefr, ++wPos, tr(Map.of("exampleTranslation", exTr)));
     }
     deleteMissing("vocabulary_items", "lesson_id", lessonId, keepVocab);
+
+    // Passages: listening clips and reading texts. Their questions follow the lesson's own practice
+    // exercises, or the exam's own questions.
+    boolean exam = "EXAM".equals(kind);
+    Set<UUID> keepPassages = new HashSet<>();
+    int pPos = 0;
+    for (JsonNode p : l.path("passages")) {
+      pPos++;
+      UUID pid = id("passage", path, String.valueOf(pPos));
+      keepPassages.add(pid);
+      Loc t = loc(p.get("title"));
+      jdbc.update(
+          """
+          insert into lesson_passages (id, lesson_id, kind, title, german, audio_url, position, translations)
+          values (?, ?, ?, ?, ?, ?, ?, ?::jsonb)
+          on conflict (id) do update set kind = excluded.kind, title = excluded.title, german = excluded.german,
+            audio_url = excluded.audio_url, position = excluded.position, translations = excluded.translations
+          """,
+          pid, lessonId, text(p, "kind"), t.fr, text(p, "text"), p.path("audio").asText(null), pPos,
+          tr(Map.of("title", t)));
+    }
 
     // Practice exercises.
     Set<UUID> keepExercises = new HashSet<>();
     int xPos = 0;
     for (JsonNode x : l.path("practice")) {
       xPos++;
-      keepExercises.add(upsertExercise(id("exercise", path, "p" + xPos), lessonId, null, xPos, x, objectiveIds));
+      keepExercises.add(upsertExercise(id("exercise", path, "p" + xPos), lessonId, null, xPos, x, objectiveIds, null));
     }
+    if (!exam) importPassageQuestions(path, l, lessonId, null, xPos, objectiveIds, keepExercises);
 
     // Lesson check (assessment).
     JsonNode check = l.get("check");
@@ -353,19 +426,37 @@ public class ContentImporter {
       int qPos = 0;
       for (JsonNode x : check.path("q")) {
         qPos++;
-        keepExercises.add(upsertExercise(id("exercise", path, "c" + qPos), null, assessmentId, qPos, x, objectiveIds));
+        keepExercises.add(upsertExercise(id("exercise", path, "c" + qPos), null, assessmentId, qPos, x, objectiveIds, null));
       }
+      if (exam) importPassageQuestions(path, l, null, assessmentId, qPos, objectiveIds, keepExercises);
     }
     List<UUID> existing = jdbc.query(
         "select id from exercises where lesson_id = ? or assessment_id = ?", (rs, i) -> rs.getObject(1, UUID.class),
         lessonId, assessmentId);
     for (UUID e : existing) if (!keepExercises.contains(e)) jdbc.update("delete from exercises where id = ?", e);
+    deleteMissing("lesson_passages", "lesson_id", lessonId, keepPassages);
     return true;
+  }
+
+  /** Ids depend on the passage and question numbers only, so adding practice exercises never moves them. */
+  private void importPassageQuestions(
+      String path, JsonNode lesson, UUID lessonId, UUID assessmentId, int position, List<UUID> objectives, Set<UUID> keep) {
+    int p = 0;
+    for (JsonNode passage : lesson.path("passages")) {
+      p++;
+      UUID passageId = id("passage", path, String.valueOf(p));
+      int q = 0;
+      for (JsonNode x : passage.path("q")) {
+        q++;
+        keep.add(upsertExercise(
+            id("exercise", path, "t" + p + "q" + q), lessonId, assessmentId, ++position, x, objectives, passageId));
+      }
+    }
   }
 
   // ------------------------------------------------------------------ exercises -------
 
-  private UUID upsertExercise(UUID id, UUID lessonId, UUID assessmentId, int position, JsonNode x, List<UUID> objectives) {
+  private UUID upsertExercise(UUID id, UUID lessonId, UUID assessmentId, int position, JsonNode x, List<UUID> objectives, UUID passageId) {
     String type = switch (x.path("t").asText()) {
       case "mc" -> "MULTIPLE_CHOICE";
       case "tf" -> "TRUE_FALSE";
@@ -379,7 +470,8 @@ public class ContentImporter {
     Loc q = loc(x.get("q"));
     Loc why = loc(x.get("why"));
     Loc hint = loc(x.get("hint"));
-    int obj = x.path("obj").asInt(1);
+    // Comprehension questions have no objective: they must not count towards a grammar objective.
+    int obj = x.path("obj").asInt(passageId == null ? 1 : 0);
     UUID objectiveId = obj >= 1 && obj <= objectives.size() ? objectives.get(obj - 1) : null;
 
     ObjectNode config = json.createObjectNode();
@@ -409,17 +501,17 @@ public class ContentImporter {
     jdbc.update(
         """
         insert into exercises (id, lesson_id, assessment_id, type, prompt, instructions, config, explanation,
-                               objective_id, skill, error_tag, points, position, translations)
-        values (?, ?, ?, ?, ?, ?, ?::jsonb, ?, ?, ?, ?, ?, ?, ?::jsonb)
+                               objective_id, skill, error_tag, points, position, translations, passage_id)
+        values (?, ?, ?, ?, ?, ?, ?::jsonb, ?, ?, ?, ?, ?, ?, ?::jsonb, ?)
         on conflict (id) do update set type = excluded.type, prompt = excluded.prompt,
           instructions = excluded.instructions, config = excluded.config, explanation = excluded.explanation,
           objective_id = excluded.objective_id, skill = excluded.skill, error_tag = excluded.error_tag,
           points = excluded.points, position = excluded.position, translations = excluded.translations,
-          updated_at = now()
+          passage_id = excluded.passage_id, updated_at = now()
         """,
         id, lessonId, assessmentId, type, q.fr, hint.fr, config.toString(), why.fr, objectiveId,
         x.path("skill").asText("GRAMMAR"), x.path("tag").asText(null), x.path("pts").asInt(1), position,
-        tr(Map.of("prompt", q, "explanation", why, "instructions", hint)));
+        tr(Map.of("prompt", q, "explanation", why, "instructions", hint)), passageId);
 
     // Options are rewritten with stable ids (answers reference the exercise, not the option).
     jdbc.update("delete from exercise_options where exercise_id = ?", id);

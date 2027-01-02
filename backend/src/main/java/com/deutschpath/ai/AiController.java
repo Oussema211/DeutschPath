@@ -53,7 +53,7 @@ public class AiController {
     this.props = props;
   }
 
-  static final String LANG = "fr|en|ar|de";
+  public static final String LANG = "fr|en|ar|de";
 
   public record Status(
       boolean available, List<AiGateway.Remaining> remaining, int speakingSecondsLeft, int maxRecordingSeconds, int maxWritingChars) {}
@@ -122,7 +122,7 @@ public class AiController {
   }
 
   /** Reads at most {@code max} bytes; larger bodies are rejected without buffering them. */
-  static byte[] readBounded(HttpServletRequest request, int max) {
+  public static byte[] readBounded(HttpServletRequest request, int max) {
     long declared = request.getContentLengthLong();
     if (declared > max) throw ApiException.badRequest("AUDIO_TOO_LARGE", "The recording is too large.");
     try (InputStream in = request.getInputStream()) {

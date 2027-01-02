@@ -1,0 +1,1144 @@
+{
+ "slug": "b2-2",
+ "cefr": "B2",
+ "title": {
+  "fr": "Examen blanc B2 · n° 2",
+  "en": "B2 mock exam · no. 2",
+  "ar": "امتحان أبيض B2 · رقم 2"
+ },
+ "modules": [
+  {
+   "skill": "LESEN",
+   "minutes": 65,
+   "parts": [
+    {
+     "title": "Teil 1",
+     "instructions": "Sie lesen in einem Forum, wie vier Menschen über ein Leben mit weniger Besitz denken. Auf welche Person treffen die Aussagen zu? Die Personen können mehrmals gewählt werden.",
+     "options": [
+      {
+       "key": "a",
+       "text": "Jasper"
+      },
+      {
+       "key": "b",
+       "text": "Renate"
+      },
+      {
+       "key": "c",
+       "text": "Houda"
+      },
+      {
+       "key": "d",
+       "text": "Viktor"
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Weniger besitzen, besser leben?",
+       "text": "a) Jasper: Angefangen hat alles mit einem Wasserschaden im Keller. Vierzehn Kisten waren ruiniert, und als ich der Versicherung auflisten sollte, was darin gewesen war, fiel mir zu neun davon nichts ein. Daraufhin habe ich ein Jahr lang jeden Tag einen Gegenstand weggegeben. Meine Freunde hielten mich für verrückt, meine Freundin zog vorübergehend zu ihrer Schwester. Heute passt mein Haushalt in einen Kleinbus. Ich bilde mir nicht ein, deshalb ein besserer Mensch zu sein, aber ich suche nie mehr etwas.\n\nb) Renate: Ich bin Jahrgang 1948. Bei uns zu Hause wurde Geschenkpapier gebügelt, und aus Vaters Mantel wurde meiner. Wenn mir heute junge Leute in teuren Turnschuhen das Verzichten beibringen wollen, muss ich schmunzeln. Verzicht ist nur dann schick, wenn man ihn sich aussuchen kann. Meine gut gefüllte Vorratskammer jedenfalls gebe ich nicht her, und wer bei mir klingelt, geht nie mit leeren Händen.\n\nc) Houda: Als ich mit zwanzig Kilo Gepäck nach Deutschland kam, war ich unfreiwillig Minimalistin. Drei Jahre lang habe ich nichts gekauft, was ich nicht hätte tragen können, weil ich nicht wusste, ob ich bleibe. An dem Tag, an dem ich mir ein schweres, völlig unpraktisches Bücherregal bestellte, habe ich geweint. Dinge können auch heißen: Hier gehöre ich hin. Meinen Studierenden im Fach Design sage ich allerdings immer: Entwerft nichts, was man nach zwei Jahren wegwirft.\n\nd) Viktor: Ich leite ein Gebrauchtwarenkaufhaus und bekomme die Folgen der Aufräumwelle täglich zu spüren. Säckeweise wird billige Kleidung angeliefert, die niemand mehr haben will, und die Leute fahren erleichtert nach Hause, um Platz für Neues zu schaffen. Ausmisten allein ändert gar nichts. Mein Vorschlag wäre eine Leihstelle in jedem Viertel: Bohrmaschine, Zelt, Waffeleisen. Bei uns läuft ein solcher Versuch seit März, und er wird besser angenommen, als ich zu hoffen gewagt hatte."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Wer verbindet Besitz mit dem Gefühl, angekommen zu sein?",
+       "block": 0,
+       "answer": "c",
+       "evidence": "Dinge können auch heißen: Hier gehöre ich hin."
+      },
+      {
+       "question": "Wer wurde durch ein Missgeschick zum Nachdenken gebracht?",
+       "block": 0,
+       "answer": "a",
+       "evidence": "Angefangen hat alles mit einem Wasserschaden im Keller."
+      },
+      {
+       "question": "Wer findet, dass Verzicht für arme Menschen nichts Modernes ist?",
+       "block": 0,
+       "answer": "b",
+       "evidence": "Verzicht ist nur dann schick, wenn man ihn sich aussuchen kann."
+      },
+      {
+       "question": "Wer schlägt vor, Gegenstände gemeinsam zu nutzen?",
+       "block": 0,
+       "answer": "d",
+       "evidence": "Mein Vorschlag wäre eine Leihstelle in jedem Viertel"
+      },
+      {
+       "question": "Wer stieß mit dem eigenen Verhalten im Umfeld auf Unverständnis?",
+       "block": 0,
+       "answer": "a",
+       "evidence": "Meine Freunde hielten mich für verrückt"
+      },
+      {
+       "question": "Wer kritisiert, dass Aufräumen oft nur zu neuen Einkäufen führt?",
+       "block": 0,
+       "answer": "d",
+       "evidence": "um Platz für Neues zu schaffen."
+      },
+      {
+       "question": "Wer legt Wert auf Großzügigkeit gegenüber Gästen?",
+       "block": 0,
+       "answer": "b",
+       "evidence": "wer bei mir klingelt, geht nie mit leeren Händen."
+      },
+      {
+       "question": "Wer setzt sich beruflich für langlebige Produkte ein?",
+       "block": 0,
+       "answer": "c",
+       "evidence": "Entwerft nichts, was man nach zwei Jahren wegwirft."
+      },
+      {
+       "question": "Wer wurde von einem Erfolg positiv überrascht?",
+       "block": 0,
+       "answer": "d",
+       "evidence": "er wird besser angenommen, als ich zu hoffen gewagt hatte."
+      }
+     ]
+    },
+    {
+     "title": "Teil 2",
+     "instructions": "Sie lesen in einer Zeitschrift einen Artikel über Gebärdensprache. Welche Sätze passen in die Lücken? Zwei Sätze passen nicht.",
+     "options": [
+      {
+       "key": "a",
+       "text": "Auch sie besitzt eine eigene Grammatik und sogar Dialekte."
+      },
+      {
+       "key": "b",
+       "text": "Viele Eltern entscheiden sich deshalb für eine Brille."
+      },
+      {
+       "key": "c",
+       "text": "Wer das vergisst, kann leicht missverstanden werden."
+      },
+      {
+       "key": "d",
+       "text": "Erst seit 2002 ist sie in Deutschland gesetzlich anerkannt."
+      },
+      {
+       "key": "e",
+       "text": "Die Folge: Auf einen Termin wartet man mitunter wochenlang."
+      },
+      {
+       "key": "f",
+       "text": "Inzwischen muss sie Interessierte auf eine Warteliste setzen."
+      },
+      {
+       "key": "g",
+       "text": "Die Konzerte fanden ohne Publikum statt."
+      },
+      {
+       "key": "h",
+       "text": "Denn die Mundbewegungen verraten nur einen Teil der Laute."
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Mit den Händen reden",
+       "text": "In der Sporthalle von Kirchheim ist es auffallend still, obwohl sich gerade vierzig Menschen angeregt unterhalten. Die Gebärdensprache, lange als bloße Zeichenhilfe belächelt, ist eine vollwertige Sprache. [1] In München bezeichnet man etwa den Sonntag mit einer anderen Bewegung als in Hamburg.\n\nDer Weg zur Gleichberechtigung war lang. Über hundert Jahre lang wurde gehörlosen Kindern in der Schule das Gebärden verboten, sie sollten von den Lippen ablesen. Das ist jedoch selbst für Geübte mühsam. [2] Der Rest muss aus dem Zusammenhang erraten werden. Die Gehörlosen kämpften jahrzehntelang für ihre Sprache. [3] Seither besteht zum Beispiel bei Behörden ein Anspruch auf Übersetzung.\n\nIn der Praxis hapert es allerdings noch. Bundesweit fehlen ausgebildete Dolmetscherinnen und Dolmetscher. [4] Besonders bei Arztbesuchen kann das gefährlich werden.\n\nUmso erfreulicher ist das wachsende Interesse unter Hörenden. Steffi Brandt, selbst seit ihrer Geburt gehörlos, leitet den Kurs in Kirchheim. Vor fünf Jahren meldeten sich gerade einmal sechs Personen an. [5] Am meisten überrascht ihre Schüler, dass nicht nur die Hände sprechen. Mit hochgezogenen Augenbrauen wird aus einer Aussage eine Frage, und die Mimik entscheidet, ob etwas ernst oder ironisch gemeint ist. [6] Ein Teilnehmer wollte neulich seine Schwiegermutter loben und hatte dabei die Stirn in Falten gelegt. Gelacht haben am Ende alle, auch die Schwiegermutter."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Lücke 1",
+       "block": 0,
+       "answer": "a",
+       "evidence": "In München bezeichnet man etwa den Sonntag mit einer anderen Bewegung als in Hamburg."
+      },
+      {
+       "question": "Lücke 2",
+       "block": 0,
+       "answer": "h",
+       "evidence": "Der Rest muss aus dem Zusammenhang erraten werden."
+      },
+      {
+       "question": "Lücke 3",
+       "block": 0,
+       "answer": "d",
+       "evidence": "Seither besteht zum Beispiel bei Behörden ein Anspruch auf Übersetzung."
+      },
+      {
+       "question": "Lücke 4",
+       "block": 0,
+       "answer": "e",
+       "evidence": "Bundesweit fehlen ausgebildete Dolmetscherinnen und Dolmetscher."
+      },
+      {
+       "question": "Lücke 5",
+       "block": 0,
+       "answer": "f",
+       "evidence": "Vor fünf Jahren meldeten sich gerade einmal sechs Personen an."
+      },
+      {
+       "question": "Lücke 6",
+       "block": 0,
+       "answer": "c",
+       "evidence": "die Mimik entscheidet, ob etwas ernst oder ironisch gemeint ist."
+      }
+     ]
+    },
+    {
+     "title": "Teil 3",
+     "instructions": "Sie lesen in einer Zeitung einen Artikel über Nachtarbeit. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+     "blocks": [
+      {
+       "title": "Wenn die anderen schlafen",
+       "text": "Um 3.40 Uhr, sagt Lokführerin Carina Behm, sei der Mensch ein anderer. Die Hände werden kalt, die Gedanken zäh, und ein Scherz, der um Mitternacht noch komisch war, löst nur noch Achselzucken aus. Seit elf Jahren fährt sie Güterzüge durch die Nacht, Autos nach Bremerhaven, Kies nach Cottbus. Millionen Menschen in Deutschland arbeiten zumindest gelegentlich nachts. Wer tagsüber frische Brötchen, leere Mülleimer und pünktliche Pakete vorfindet, verdankt sie ihnen, ohne je darüber nachzudenken.\n\nDass Nachtarbeit auf Dauer belastet, ist medizinisch kaum umstritten. Die innere Uhr richtet sich nach dem Licht und lässt sich nur begrenzt verstellen. Wer morgens um sieben ins Bett geht, schläft im Schnitt ein bis zwei Stunden weniger und weniger tief. Häufiger als früher empfehlen Arbeitsmediziner deshalb, die Nachtschichten nicht wochenlang am Stück zu leisten, sondern höchstens drei hintereinander und danach ausreichend freie Tage einzuplanen.\n\nInteressanterweise wollen viele Betroffene davon nichts wissen. Ein Krankenhaus im Münsterland führte kürzere Nachtblöcke ein und erntete Protest. Die Pflegekräfte hatten ihr Familienleben um die langen Blöcke herum organisiert, und einige fürchteten, Zuschläge einzubüßen. Erst als die Leitung die Beschäftigten selbst Dienstpläne entwerfen ließ, kehrte Ruhe ein. Herausgekommen sind vier verschiedene Modelle, unter denen jeder wählen kann. Der Krankenstand ist seither leicht gesunken.\n\nFür Carina Behm ist das Geld nicht ausschlaggebend. Tagsüber zu fahren hat sie probiert und nach vier Monaten aufgegeben, zu viele Halte, zu viele Anrufe. Sie schätzt die Ruhe und den Blick auf schlafende Dörfer, in denen immer irgendwo ein einzelnes Fenster leuchtet. Den Preis dafür kennt sie. Auf Geburtstagen ist sie diejenige, die um acht Uhr abends geht, und ihre letzte Beziehung, sagt sie trocken, habe im Wesentlichen aus Zetteln am Kühlschrank bestanden.\n\nOb wir all das, was nachts geschieht, wirklich brauchen? Eine Paketfirma bot ihren Kunden testweise an, auf die Lieferung am nächsten Morgen zu verzichten und dafür zwei Tage zu warten. Mehr als zwei Drittel waren einverstanden, ohne Rabatt. Offenbar hatte sie bloß noch nie jemand gefragt."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Was sagt der Text am Anfang über Nachtarbeiter?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Sie haben meist besonders viel Humor."
+        },
+        {
+         "key": "b",
+         "text": "Ihre Leistung wird kaum wahrgenommen."
+        },
+        {
+         "key": "c",
+         "text": "Ihre Zahl geht zurück."
+        }
+       ],
+       "answer": "b",
+       "evidence": "verdankt sie ihnen, ohne je darüber nachzudenken."
+      },
+      {
+       "question": "Was empfehlen Arbeitsmediziner?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "nur wenige Nachtschichten nacheinander"
+        },
+        {
+         "key": "b",
+         "text": "ganz auf Nachtarbeit zu verzichten"
+        },
+        {
+         "key": "c",
+         "text": "mehrere Wochen am Stück nachts zu arbeiten"
+        }
+       ],
+       "answer": "a",
+       "evidence": "sondern höchstens drei hintereinander"
+      },
+      {
+       "question": "Warum protestierten die Pflegekräfte?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Sie mussten mehr Nächte arbeiten."
+        },
+        {
+         "key": "b",
+         "text": "Sie wollten keine freien Tage."
+        },
+        {
+         "key": "c",
+         "text": "Die Änderung passte nicht zu ihrem Alltag."
+        }
+       ],
+       "answer": "c",
+       "evidence": "Die Pflegekräfte hatten ihr Familienleben um die langen Blöcke herum organisiert"
+      },
+      {
+       "question": "Wie wurde der Konflikt gelöst?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "durch höhere Zuschläge"
+        },
+        {
+         "key": "b",
+         "text": "durch die Beteiligung der Beschäftigten"
+        },
+        {
+         "key": "c",
+         "text": "durch die Rückkehr zum alten System"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Erst als die Leitung die Beschäftigten selbst Dienstpläne entwerfen ließ, kehrte Ruhe ein."
+      },
+      {
+       "question": "Carina Behm arbeitet nachts, weil sie …",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "die Stille mag."
+        },
+        {
+         "key": "b",
+         "text": "mehr verdienen möchte."
+        },
+        {
+         "key": "c",
+         "text": "tagsüber ihre Familie sehen will."
+        }
+       ],
+       "answer": "a",
+       "evidence": "Sie schätzt die Ruhe und den Blick auf schlafende Dörfer"
+      },
+      {
+       "question": "Was zeigt das Beispiel der Paketfirma?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Kunden warten nur gegen Rabatt länger."
+        },
+        {
+         "key": "b",
+         "text": "Schnelle Lieferungen sind unverzichtbar."
+        },
+        {
+         "key": "c",
+         "text": "Viele Kunden brauchen die Eile gar nicht."
+        }
+       ],
+       "answer": "c",
+       "evidence": "Mehr als zwei Drittel waren einverstanden, ohne Rabatt."
+      }
+     ]
+    },
+    {
+     "title": "Teil 4",
+     "instructions": "Sie lesen Meinungsäußerungen zum Thema „Duzen oder Siezen?“. Welche Überschrift passt zu welcher Äußerung? Zwei Überschriften passen nicht.",
+     "options": [
+      {
+       "key": "a",
+       "text": "Abstand kann auch schützen"
+      },
+      {
+       "key": "b",
+       "text": "Das Du erleichtert offene Kritik"
+      },
+      {
+       "key": "c",
+       "text": "Ein Problem für Deutschlernende"
+      },
+      {
+       "key": "d",
+       "text": "Die Anrede sollte man selbst bestimmen dürfen"
+      },
+      {
+       "key": "e",
+       "text": "Werbung nutzt das Du zum Verkaufen"
+      },
+      {
+       "key": "f",
+       "text": "Kinder sollten Lehrer siezen"
+      },
+      {
+       "key": "g",
+       "text": "Der Wechsel zum Du als besonderer Moment"
+      },
+      {
+       "key": "h",
+       "text": "Im Norden siezt man häufiger"
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Leserbriefe zum Thema Anrede",
+       "text": "1) In unserer Firma duzen sich alle, vom Lehrling bis zum Vorstand. Anfangs kam mir das aufgesetzt vor. Aber seit ich „Markus, da liegst du falsch“ sagen kann statt „Herr Direktor, dürfte ich anmerken“, sparen wir uns viele Umwege. (Ebru, Hannover)\n\n2) „Hol dir deinen neuen Kredit!“ steht an der Bushaltestelle. Seit wann ist meine Bank meine Freundin? Die Vertraulichkeit ist doch gespielt. Man will mir etwas andrehen und hofft, dass ich unter Freunden nicht so genau ins Kleingedruckte schaue. (Lothar, Gera)\n\n3) Mit meinem Nachbarn war ich zweiundzwanzig Jahre per Sie. An seinem siebzigsten Geburtstag hob er das Glas und sagte: „Ich bin der Heinrich.“ Ich hatte Tränen in den Augen. Wer jeden sofort duzt, weiß gar nicht, was ihm entgeht. (Gudrun, Passau)\n\n4) Ich arbeite bei der Polizei. Im Streit sagt es sich leichter „du Idiot“ als „Sie Idiot“. Das klingt nach einem Witz, aber die Höflichkeitsform hält im Einsatz manches auf, bevor es eskaliert. (Torben, Rostock)\n\n5) Auf Arabisch sage ich zu jedem „du“, auch zum Minister. Im Deutschen überlege ich bei jeder Begegnung: älter, jünger, Kollegin, Chef? Einmal habe ich aus Unsicherheit drei Minuten lang Sätze ganz ohne Anrede gebaut. Sehr anstrengend! (Bilel, Dresden)\n\n6) Im Café fragte mich ein Zwanzigjähriger: „Was willst du trinken?“ Mich stört nicht das Du, mich stört, dass mich niemand gefragt hat. Eine kleine Frage, „Wollen wir uns duzen?“, und alles wäre gut gewesen. (Marlies, Bonn)"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Äußerung 1: Ebru",
+       "block": 0,
+       "answer": "b",
+       "evidence": "Aber seit ich „Markus, da liegst du falsch“ sagen kann"
+      },
+      {
+       "question": "Äußerung 2: Lothar",
+       "block": 0,
+       "answer": "e",
+       "evidence": "Man will mir etwas andrehen"
+      },
+      {
+       "question": "Äußerung 3: Gudrun",
+       "block": 0,
+       "answer": "g",
+       "evidence": "Ich hatte Tränen in den Augen."
+      },
+      {
+       "question": "Äußerung 4: Torben",
+       "block": 0,
+       "answer": "a",
+       "evidence": "die Höflichkeitsform hält im Einsatz manches auf, bevor es eskaliert."
+      },
+      {
+       "question": "Äußerung 5: Bilel",
+       "block": 0,
+       "answer": "c",
+       "evidence": "Im Deutschen überlege ich bei jeder Begegnung"
+      },
+      {
+       "question": "Äußerung 6: Marlies",
+       "block": 0,
+       "answer": "d",
+       "evidence": "mich stört, dass mich niemand gefragt hat."
+      }
+     ]
+    },
+    {
+     "title": "Teil 5",
+     "instructions": "Sie möchten an einer Hochschule studieren und lesen die Ordnung der Bibliothek. Welche Überschrift passt zu welchem Paragrafen? Vier Überschriften passen nicht.",
+     "options": [
+      {
+       "key": "a",
+       "text": "Ausleihe und Verlängerung"
+      },
+      {
+       "key": "b",
+       "text": "Öffnungszeiten"
+      },
+      {
+       "key": "c",
+       "text": "Ersatz bei Verlust oder Beschädigung"
+      },
+      {
+       "key": "d",
+       "text": "Anmeldung und Ausweis"
+      },
+      {
+       "key": "e",
+       "text": "Verhalten in den Lesesälen"
+      },
+      {
+       "key": "f",
+       "text": "Fernleihe aus anderen Bibliotheken"
+      },
+      {
+       "key": "g",
+       "text": "Kopien und Urheberrecht"
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Benutzungsordnung der Hochschulbibliothek",
+       "text": "§ 1\nZur Nutzung ist berechtigt, wer an der Hochschule eingeschrieben oder beschäftigt ist. Andere Personen können auf Antrag zugelassen werden, sofern sie ihren Wohnsitz in der Stadt nachweisen. Die Karte ist nicht übertragbar und bei jedem Besuch mitzuführen. Änderungen der Anschrift sind unverzüglich mitzuteilen.\n\n§ 2\nBücher werden in der Regel für vier Wochen ausgegeben. Die Frist kann bis zu zweimal online verlängert werden, es sei denn, der Titel wurde von jemand anderem vorgemerkt. Wird die Frist überschritten, fallen pro Tag und Band 0,50 Euro an. Zeitschriften und Nachschlagewerke verbleiben grundsätzlich im Haus.\n\n§ 3\nWer Medien mit Markierungen versieht, verschmutzt oder nicht zurückgibt, ist verpflichtet, ein gleichwertiges Exemplar zu beschaffen oder den Wert zu erstatten. Bereits vorhandene Mängel sind dem Personal vor dem Mitnehmen anzuzeigen, andernfalls wird vermutet, dass sie während der Nutzung entstanden sind."
+      }
+     ],
+     "questions": [
+      {
+       "question": "Paragraf 1",
+       "block": 0,
+       "answer": "d",
+       "evidence": "Die Karte ist nicht übertragbar und bei jedem Besuch mitzuführen."
+      },
+      {
+       "question": "Paragraf 2",
+       "block": 0,
+       "answer": "a",
+       "evidence": "Bücher werden in der Regel für vier Wochen ausgegeben."
+      },
+      {
+       "question": "Paragraf 3",
+       "block": 0,
+       "answer": "c",
+       "evidence": "ist verpflichtet, ein gleichwertiges Exemplar zu beschaffen oder den Wert zu erstatten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "skill": "HOEREN",
+   "minutes": 40,
+   "parts": [
+    {
+     "title": "Teil 1",
+     "instructions": "Sie hören fünf Gespräche und Äußerungen. Sie hören jeden Text einmal. Zu jedem Text lösen Sie zwei Aufgaben.",
+     "blocks": [
+      {
+       "title": "Text 1",
+       "text": "Arzt: Frau Trabelsi, die Blutwerte sind in Ordnung, da kann ich Sie beruhigen. Ihre Müdigkeit dürfte eine andere Ursache haben. Wie viel trinken Sie denn am Tag?\nPatientin: Kaffee oder Wasser? Im Büro vergesse ich das Wasser meistens.\nArzt: Das dachte ich mir. Ich verschreibe Ihnen deshalb nichts, sondern bitte Sie, zwei Wochen lang aufzuschreiben, wann Sie schlafen und was Sie trinken.\nPatientin: Und wenn es nicht besser wird?\nArzt: Dann überweise ich Sie an eine Kollegin. Lassen Sie sich vorne gleich einen Termin in zwei Wochen geben.",
+       "voices": {
+        "Arzt": "m",
+        "Patientin": "f"
+       },
+       "audio": "/audio/b2/b2-2-1-bdf5182e.mp3"
+      },
+      {
+       "title": "Text 2",
+       "text": "Und nun zum Sport. Die Handballerinnen aus Bad Salzheim haben das Endspiel um den Landespokal knapp verloren. Dabei hatten sie bis zehn Minuten vor Schluss noch mit fünf Toren geführt. Trainerin Ivana Petrovic nahm die Niederlage gelassen. Ihr Team sei vor zwei Jahren noch in der untersten Liga gewesen und dürfe stolz sein. Gefeiert wird trotzdem: Am Samstag lädt der Verein zum Sommerfest, bei dem jeder einmal auf die Torfrau werfen darf.",
+       "voices": {
+        "": "m"
+       },
+       "audio": "/audio/b2/b2-2-2-113528b5.mp3"
+      },
+      {
+       "title": "Text 3",
+       "text": "Tochter: Papa, ich habe mich entschieden. Ich nehme den Studienplatz in Leipzig nicht an.\nVater: Wie bitte? Du hast doch ein ganzes Jahr darauf gewartet!\nTochter: Ich weiß. Aber die Tischlerei, in der ich das Praktikum gemacht habe, bietet mir einen Ausbildungsplatz an. Ich war noch nie so zufrieden wie in diesen acht Wochen.\nVater: Und Architektur?\nTochter: Die läuft mir nicht weg. Mit einer abgeschlossenen Ausbildung wäre ich hinterher sogar im Vorteil.\nVater: Hm. Ehrlich gesagt, als ich so alt war wie du, hätte ich mich das nicht getraut. Meine Unterstützung hast du.",
+       "voices": {
+        "Tochter": "f",
+        "Vater": "m"
+       },
+       "audio": "/audio/b2/b2-2-3-562e1129.mp3"
+      },
+      {
+       "title": "Text 4",
+       "text": "Achtung, eine Durchsage für alle Besucherinnen und Besucher des Messegeländes. Der Vortrag über erneuerbare Energien, der um fünfzehn Uhr in Halle vier stattfinden sollte, wird wegen des großen Andrangs in den Kongresssaal im ersten Obergeschoss verlegt und beginnt zwanzig Minuten später. Bereits erworbene Karten behalten ihre Gültigkeit. Wer keinen Platz mehr findet, kann den Vortrag auf der Leinwand im Foyer mitverfolgen. Der Zugang dort ist kostenfrei.",
+       "voices": {
+        "": "f"
+       },
+       "audio": "/audio/b2/b2-2-4-8b36b929.mp3"
+      },
+      {
+       "title": "Text 5",
+       "text": "Kundin: Guten Tag, ich habe diesen Staubsauger vor fünf Monaten bei Ihnen gekauft, und jetzt geht er mitten im Saugen aus.\nVerkäufer: Haben Sie den Filter schon gereinigt? Daran liegt es in acht von zehn Fällen.\nKundin: Zweimal. Es hilft genau zehn Minuten.\nVerkäufer: Dann schicken wir ihn ein. Das dauert ungefähr drei Wochen, und für die Zeit kann ich Ihnen ein Leihgerät mitgeben.\nKundin: Und die Kosten? Ich habe nämlich die Rechnung nicht mehr, nur den Kontoauszug.\nVerkäufer: Der genügt als Nachweis. Für Sie ist das Ganze kostenlos.",
+       "voices": {
+        "Kundin": "f",
+        "Verkäufer": "m"
+       },
+       "audio": "/audio/b2/b2-2-5-85d66957.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Die Patientin bekommt ein Medikament.",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Ich verschreibe Ihnen deshalb nichts"
+      },
+      {
+       "question": "Was soll Frau Trabelsi als Nächstes tun?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "zu einer anderen Ärztin gehen"
+        },
+        {
+         "key": "b",
+         "text": "ihre Gewohnheiten notieren"
+        },
+        {
+         "key": "c",
+         "text": "auf Kaffee verzichten"
+        }
+       ],
+       "answer": "b",
+       "evidence": "zwei Wochen lang aufzuschreiben, wann Sie schlafen und was Sie trinken."
+      },
+      {
+       "question": "Bad Salzheim lag lange Zeit vorne.",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "a",
+       "evidence": "Dabei hatten sie bis zehn Minuten vor Schluss noch mit fünf Toren geführt."
+      },
+      {
+       "question": "Die Trainerin …",
+       "block": 1,
+       "options": [
+        {
+         "key": "a",
+         "text": "ist über die Niederlage wütend."
+        },
+        {
+         "key": "b",
+         "text": "verlässt den Verein."
+        },
+        {
+         "key": "c",
+         "text": "ist mit der Entwicklung zufrieden."
+        }
+       ],
+       "answer": "c",
+       "evidence": "Ihr Team sei vor zwei Jahren noch in der untersten Liga gewesen und dürfe stolz sein."
+      },
+      {
+       "question": "Die Tochter hat keinen Studienplatz bekommen.",
+       "block": 2,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Ich nehme den Studienplatz in Leipzig nicht an."
+      },
+      {
+       "question": "Wie reagiert der Vater am Ende?",
+       "block": 2,
+       "options": [
+        {
+         "key": "a",
+         "text": "Er akzeptiert ihre Entscheidung."
+        },
+        {
+         "key": "b",
+         "text": "Er besteht auf dem Studium."
+        },
+        {
+         "key": "c",
+         "text": "Er will mit der Tischlerei sprechen."
+        }
+       ],
+       "answer": "a",
+       "evidence": "Meine Unterstützung hast du."
+      },
+      {
+       "question": "Der Vortrag wird verschoben, weil die Referentin Verspätung hat.",
+       "block": 3,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "b",
+       "evidence": "wird wegen des großen Andrangs in den Kongresssaal im ersten Obergeschoss verlegt"
+      },
+      {
+       "question": "Besucher ohne Platz …",
+       "block": 3,
+       "options": [
+        {
+         "key": "a",
+         "text": "bekommen ihr Geld zurück."
+        },
+        {
+         "key": "b",
+         "text": "können den Vortrag im Foyer sehen."
+        },
+        {
+         "key": "c",
+         "text": "müssen neue Karten kaufen."
+        }
+       ],
+       "answer": "b",
+       "evidence": "kann den Vortrag auf der Leinwand im Foyer mitverfolgen."
+      },
+      {
+       "question": "Die Kundin hat den Filter noch nicht gereinigt.",
+       "block": 4,
+       "options": [
+        {
+         "key": "a",
+         "text": "Richtig"
+        },
+        {
+         "key": "b",
+         "text": "Falsch"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Zweimal. Es hilft genau zehn Minuten."
+      },
+      {
+       "question": "Was bietet der Verkäufer an?",
+       "block": 4,
+       "options": [
+        {
+         "key": "a",
+         "text": "ein neues Gerät"
+        },
+        {
+         "key": "b",
+         "text": "das Geld zurückzuzahlen"
+        },
+        {
+         "key": "c",
+         "text": "eine kostenlose Reparatur"
+        }
+       ],
+       "answer": "c",
+       "evidence": "Dann schicken wir ihn ein."
+      }
+     ],
+     "plays": 1
+    },
+    {
+     "title": "Teil 2",
+     "instructions": "Sie hören im Radio ein Interview mit einem Wissenschaftler. Sie hören den Text zweimal. Wählen Sie die richtige Lösung a, b oder c.",
+     "blocks": [
+      {
+       "title": "Interview: Der Klang der Städte",
+       "text": "Moderatorin: Presslufthämmer, Straßenbahnen, Lachen aus dem Biergarten: Jede Stadt hat ihren eigenen Klang. Professor Arne Hellwig zeichnet ihn auf und erforscht ihn. Herr Hellwig, wie klingt Lärm für jemanden, der beruflich zuhört?\nProfessor Hellwig: Zunächst einmal gibt es Lärm gar nicht, jedenfalls nicht für ein Messgerät. Das zeigt nur die Lautstärke an. Ob daraus Lärm wird, entscheidet der Mensch. Ein Wasserfall ist lauter als eine Hauptstraße, und trotzdem machen wir daneben Picknick.\nModeratorin: Woran liegt das?\nProfessor Hellwig: Vor allem an der Kontrolle. Die eigene Musik stört uns nie, die des Nachbarn sofort. In einer Untersuchung haben wir Anwohnern rechtzeitig mitgeteilt, wann eine Baustelle laut wird und warum. Der Pegel blieb derselbe, die Beschwerden gingen um vierzig Prozent zurück.\nModeratorin: Heißt das, man soll Lärm einfach besser erklären, statt ihn zu senken?\nProfessor Hellwig: Um Himmels willen, nein! Dauerhafter Verkehrslärm macht krank, auch wenn man glaubt, sich daran gewöhnt zu haben. Der Körper gewöhnt sich nämlich nicht. Nachts steigt der Blutdruck bei jedem vorbeifahrenden Lastwagen, selbst wenn der Schläfer davon nichts mitbekommt.\nModeratorin: Was können Städte tun?\nProfessor Hellwig: Am schnellsten wirkt langsameres Fahren. Tempo dreißig empfinden Menschen als deutlich leiser, und es kostet fast nichts außer ein paar Schildern. Schallschutzwände dagegen sind teuer und schieben das Geräusch oft nur ein Haus weiter.\nModeratorin: Sie wollen die Stadt aber gar nicht stumm machen, oder?\nProfessor Hellwig: Keineswegs. Als in einem Frühjahr kaum Autos fuhren, bekamen wir begeisterte Nachrichten: Man höre plötzlich die Glocken, die Kinder, die Amseln. Stille ist nicht das Ziel. Ich wünsche mir, dass man sich auf der Straße unterhalten kann, ohne zu schreien. Das wäre für mich eine gut klingende Stadt.\nModeratorin: Welches Geräusch möchten Sie unbedingt für die Nachwelt erhalten?\nProfessor Hellwig: Das Rattern der alten Anzeigetafeln im Bahnhof, wenn die Buchstaben umklappten. Zum Glück habe ich am vorletzten Tag noch eine Aufnahme gemacht. Meine Kinder verstehen nicht, warum ich dabei jedes Mal Fernweh bekomme.",
+       "voices": {
+        "Moderatorin": "f",
+        "Professor Hellwig": "m"
+       },
+       "audio": "/audio/b2/b2-2-6-c12a1c36.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Wann wird ein Geräusch laut Professor Hellwig zu Lärm?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "wenn es eine bestimmte Lautstärke erreicht"
+        },
+        {
+         "key": "b",
+         "text": "wenn Menschen es als störend empfinden"
+        },
+        {
+         "key": "c",
+         "text": "wenn es aus der Natur kommt"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Ob daraus Lärm wird, entscheidet der Mensch."
+      },
+      {
+       "question": "Warum gab es an der Baustelle weniger Beschwerden?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Die Anwohner waren vorher informiert worden."
+        },
+        {
+         "key": "b",
+         "text": "Die Maschinen waren leiser."
+        },
+        {
+         "key": "c",
+         "text": "Es wurde nur tagsüber gearbeitet."
+        }
+       ],
+       "answer": "a",
+       "evidence": "rechtzeitig mitgeteilt, wann eine Baustelle laut wird und warum."
+      },
+      {
+       "question": "Was sagt er über die Gewöhnung an Verkehrslärm?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Nach einiger Zeit schadet er nicht mehr."
+        },
+        {
+         "key": "b",
+         "text": "Nur laute Schläfer sind betroffen."
+        },
+        {
+         "key": "c",
+         "text": "Der Körper reagiert trotzdem darauf."
+        }
+       ],
+       "answer": "c",
+       "evidence": "Der Körper gewöhnt sich nämlich nicht."
+      },
+      {
+       "question": "Welche Maßnahme hält er für besonders sinnvoll?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "hohe Schallschutzwände"
+        },
+        {
+         "key": "b",
+         "text": "eine niedrigere Geschwindigkeit"
+        },
+        {
+         "key": "c",
+         "text": "neue Straßen außerhalb der Stadt"
+        }
+       ],
+       "answer": "b",
+       "evidence": "Am schnellsten wirkt langsameres Fahren."
+      },
+      {
+       "question": "Wie stellt er sich eine ideale Stadt vor?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Man kann draußen normal miteinander reden."
+        },
+        {
+         "key": "b",
+         "text": "Es ist vollkommen still."
+        },
+        {
+         "key": "c",
+         "text": "Es fahren keine Autos mehr."
+        }
+       ],
+       "answer": "a",
+       "evidence": "dass man sich auf der Straße unterhalten kann, ohne zu schreien."
+      },
+      {
+       "question": "Was verbindet er mit den alten Anzeigetafeln?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Ärger über Verspätungen"
+        },
+        {
+         "key": "b",
+         "text": "Erinnerungen an seine Kinder"
+        },
+        {
+         "key": "c",
+         "text": "Lust auf Reisen"
+        }
+       ],
+       "answer": "c",
+       "evidence": "warum ich dabei jedes Mal Fernweh bekomme."
+      }
+     ],
+     "plays": 2
+    },
+    {
+     "title": "Teil 3",
+     "instructions": "Sie hören im Radio ein Gespräch. Die Moderatorin spricht mit Herrn Falk und Frau Sander über Noten in der Schule. Sie hören das Gespräch einmal. Wer sagt was?",
+     "options": [
+      {
+       "key": "Moderatorin",
+       "text": ""
+      },
+      {
+       "key": "Herr Falk",
+       "text": ""
+      },
+      {
+       "key": "Frau Sander",
+       "text": ""
+      }
+     ],
+     "blocks": [
+      {
+       "title": "Schule ohne Noten?",
+       "text": "Moderatorin: Eine Gesamtschule in Freiburg verzichtet bis zur achten Klasse auf Noten. Fortschritt oder Wohlfühlpädagogik? Zu Gast sind der Schulleiter Konrad Falk und die Unternehmerin Dagmar Sander. Ich oute mich gleich: In Chemie hatte ich eine glatte Fünf, und die hat mir die Freude an dem Fach endgültig genommen.\nHerr Falk: Da sprechen Sie vielen aus der Seele. Eine Zahl sagt einem Kind nicht, was es besser machen kann. Wir schreiben stattdessen zweimal im Jahr einen ausführlichen Brief an jedes Kind. Das kostet meine Lehrkräfte allerdings etliche Wochenenden, das gebe ich offen zu.\nFrau Sander: Den Aufwand will ich gern anerkennen. Aber ich bekomme jedes Jahr dreihundert Bewerbungen auf zwölf Ausbildungsplätze. Dreihundert Briefe kann ich beim besten Willen nicht lesen. Ich brauche etwas, das sich vergleichen lässt.\nHerr Falk: Ab der neunten Klasse gibt es ja auch bei uns Noten. Unsere Absolventen schneiden in den Abschlussprüfungen übrigens keineswegs schlechter ab als andere.\nModeratorin: Studien zeigen, dass dieselbe Arbeit von verschiedenen Lehrern sehr unterschiedlich benotet wird. Wie gerecht ist das System denn überhaupt?\nFrau Sander: Vollkommen gerecht ist es nicht, das behauptet auch niemand. Deshalb machen wir zusätzlich einen eigenen Test und laden Leute ein, die nicht nur Einsen haben. Meine beste Mechanikerin hatte in Deutsch eine Vier.\nHerr Falk: Dann sind wir ja gar nicht so weit auseinander! Mir geht es darum, dass Kinder nicht mit zehn Jahren glauben, sie seien eine Vier.\nModeratorin: Und wie reagieren eigentlich die Eltern? Man sollte meinen, sie seien erleichtert.\nHerr Falk: Im Gegenteil, am Anfang sind es gerade die Eltern, die nervös werden. Manche rechnen unsere Briefe heimlich in Noten um.\nFrau Sander: Das kann ich verstehen, das hätte ich bei meinen Söhnen wohl auch getan. Kinder müssen schließlich lernen, mit Enttäuschungen umzugehen. Im Berufsleben wird man ständig bewertet.",
+       "voices": {
+        "Moderatorin": "h",
+        "Herr Falk": "m",
+        "Frau Sander": "f"
+       },
+       "audio": "/audio/b2/b2-2-7-5a9f9b5a.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Eine schlechte Note hat mir ein Fach verleidet.",
+       "block": 0,
+       "answer": "Moderatorin",
+       "evidence": "und die hat mir die Freude an dem Fach endgültig genommen."
+      },
+      {
+       "question": "Unsere Form der Rückmeldung bedeutet viel zusätzliche Arbeit.",
+       "block": 0,
+       "answer": "Herr Falk",
+       "evidence": "Das kostet meine Lehrkräfte allerdings etliche Wochenenden"
+      },
+      {
+       "question": "Ich bin auf vergleichbare Informationen angewiesen.",
+       "block": 0,
+       "answer": "Frau Sander",
+       "evidence": "Ich brauche etwas, das sich vergleichen lässt."
+      },
+      {
+       "question": "Die Bewertung hängt stark davon ab, wer korrigiert.",
+       "block": 0,
+       "answer": "Moderatorin",
+       "evidence": "dass dieselbe Arbeit von verschiedenen Lehrern sehr unterschiedlich benotet wird."
+      },
+      {
+       "question": "Kinder dürfen ihren eigenen Wert nicht mit einer Zahl gleichsetzen.",
+       "block": 0,
+       "answer": "Herr Falk",
+       "evidence": "dass Kinder nicht mit zehn Jahren glauben, sie seien eine Vier."
+      },
+      {
+       "question": "Bewertungen bereiten auf die Arbeitswelt vor.",
+       "block": 0,
+       "answer": "Frau Sander",
+       "evidence": "Im Berufsleben wird man ständig bewertet."
+      }
+     ],
+     "plays": 1
+    },
+    {
+     "title": "Teil 4",
+     "instructions": "Sie hören einen kurzen Vortrag. Der Referent spricht über das Thema Ehrenamt. Sie hören den Vortrag zweimal. Wählen Sie die richtige Lösung a, b oder c.",
+     "blocks": [
+      {
+       "title": "Vortrag: Ehrenamt im Wandel",
+       "text": "Meine sehr verehrten Damen und Herren, herzlichen Dank für die Einladung. Mein Name ist Ulrich Tamm. Viele Jahre habe ich als Journalist über Vereine berichtet, bis ich gemerkt habe, dass ich selber in keinem einzigen Mitglied war. Heute berate ich Organisationen, die Freiwillige suchen.\n\nOft höre ich, niemand wolle sich mehr engagieren. Die Zahlen sprechen eine andere Sprache. Millionen Menschen in Deutschland sind freiwillig tätig, in Sportvereinen, bei der Feuerwehr, in Kirchen und Moscheen, in der Nachbarschaftshilfe. Nicht die Bereitschaft ist zurückgegangen, geändert hat sich die Form.\n\nFrüher trat man mit sechzehn in einen Verein ein und blieb, bis man zu Grabe getragen wurde. Heute ziehen Menschen häufiger um, wechseln die Stelle und wissen nicht, was in zwei Jahren ist. Sie wollen durchaus helfen, aber für einen überschaubaren Zeitraum. Wer ihnen im ersten Gespräch ein Vorstandsamt auf Lebenszeit anbietet, sieht sie nie wieder.\n\nWas also funktioniert? Ich nenne Ihnen ein Beispiel. Ein Tierheim in Niedersachsen fand jahrelang keine Helfer. Dann änderte man einen einzigen Satz auf der Internetseite. Statt „Wir suchen Ehrenamtliche“ stand dort: „Wer geht am Samstag zwei Stunden mit Bruno spazieren?“, dazu ein Foto von Bruno. Innerhalb einer Woche meldeten sich neunzig Personen. Bruno soll danach ziemlich erschöpft gewesen sein.\n\nKonkrete Aufgaben also, ein klares Ende und, das wird oft unterschätzt, ein Dankeschön. Damit meine ich keine Urkunde. In Befragungen wünschen sich Freiwillige vor allem, dass man ihnen zeigt, was ihre Arbeit bewirkt hat. Geld nennen die wenigsten.\n\nGerade deshalb sehe ich eine Entwicklung mit Sorge. Mancherorts übernehmen Freiwillige Aufgaben, für die eigentlich Personal eingestellt werden müsste, etwa in Pflegeheimen. Ehrenamtliche sollen vorlesen, zuhören, spazieren gehen. Sie dürfen keine Lücken füllen, die durch Sparmaßnahmen entstanden sind. Hier muss der Staat seiner Verantwortung nachkommen.\n\nErwähnen möchte ich auch, dass ein Ehrenamt ein Türöffner sein kann. Viele Zugewanderte haben mir erzählt, sie hätten in der Fahrradwerkstatt oder beim Fußballtraining mehr Deutsch gelernt als in manchem Kurs, und nebenbei Freunde gefunden.\n\nFalls Sie jetzt neugierig geworden sind: Draußen hängt eine Liste mit dreißig Aufgaben, keine dauert länger als drei Stunden. Ich selbst habe mich heute Morgen bei Nummer zwölf eingetragen. Ich lese am Mittwoch im Seniorenheim aus der Zeitung vor. Die Sportseite zuerst, das ist Bedingung.",
+       "voices": {
+        "": "m"
+       },
+       "audio": "/audio/b2/b2-2-8-4a0766c9.mp3"
+      }
+     ],
+     "questions": [
+      {
+       "question": "Was macht Ulrich Tamm heute beruflich?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Er schreibt für eine Zeitung."
+        },
+        {
+         "key": "b",
+         "text": "Er berät Organisationen."
+        },
+        {
+         "key": "c",
+         "text": "Er leitet einen Sportverein."
+        }
+       ],
+       "answer": "b",
+       "evidence": "Heute berate ich Organisationen, die Freiwillige suchen."
+      },
+      {
+       "question": "Was sagt er über die Hilfsbereitschaft?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Sie ist nicht geringer geworden."
+        },
+        {
+         "key": "b",
+         "text": "Sie nimmt stark ab."
+        },
+        {
+         "key": "c",
+         "text": "Sie ist nur auf dem Land groß."
+        }
+       ],
+       "answer": "a",
+       "evidence": "Nicht die Bereitschaft ist zurückgegangen"
+      },
+      {
+       "question": "Was wollen viele Freiwillige heute?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "ein Amt im Vorstand"
+        },
+        {
+         "key": "b",
+         "text": "eine lebenslange Mitgliedschaft"
+        },
+        {
+         "key": "c",
+         "text": "ein zeitlich begrenztes Engagement"
+        }
+       ],
+       "answer": "c",
+       "evidence": "aber für einen überschaubaren Zeitraum."
+      },
+      {
+       "question": "Warum hatte das Tierheim plötzlich Erfolg?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Es bezahlte die Helfer."
+        },
+        {
+         "key": "b",
+         "text": "Es beschrieb eine konkrete Aufgabe."
+        },
+        {
+         "key": "c",
+         "text": "Es nahm mehr Hunde auf."
+        }
+       ],
+       "answer": "b",
+       "evidence": "„Wer geht am Samstag zwei Stunden mit Bruno spazieren?“"
+      },
+      {
+       "question": "Was ist Freiwilligen laut Befragungen besonders wichtig?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "das Ergebnis ihrer Arbeit zu sehen"
+        },
+        {
+         "key": "b",
+         "text": "eine Urkunde zu bekommen"
+        },
+        {
+         "key": "c",
+         "text": "etwas Geld zu verdienen"
+        }
+       ],
+       "answer": "a",
+       "evidence": "dass man ihnen zeigt, was ihre Arbeit bewirkt hat."
+      },
+      {
+       "question": "Welche Entwicklung kritisiert er?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Ehrenamtliche lesen zu wenig vor."
+        },
+        {
+         "key": "b",
+         "text": "Der Staat bezahlt zu viele Freiwillige."
+        },
+        {
+         "key": "c",
+         "text": "Freiwillige ersetzen bezahltes Personal."
+        }
+       ],
+       "answer": "c",
+       "evidence": "für die eigentlich Personal eingestellt werden müsste"
+      },
+      {
+       "question": "Welchen Vorteil hat das Ehrenamt für Zugewanderte?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Sie bekommen leichter eine Wohnung."
+        },
+        {
+         "key": "b",
+         "text": "Sie lernen die Sprache und finden Anschluss."
+        },
+        {
+         "key": "c",
+         "text": "Sie brauchen keinen Kurs zu bezahlen."
+        }
+       ],
+       "answer": "b",
+       "evidence": "und nebenbei Freunde gefunden."
+      },
+      {
+       "question": "Was hat Ulrich Tamm am Morgen getan?",
+       "block": 0,
+       "options": [
+        {
+         "key": "a",
+         "text": "Er hat sich für eine Aufgabe gemeldet."
+        },
+        {
+         "key": "b",
+         "text": "Er hat im Seniorenheim vorgelesen."
+        },
+        {
+         "key": "c",
+         "text": "Er hat eine Liste geschrieben."
+        }
+       ],
+       "answer": "a",
+       "evidence": "Ich selbst habe mich heute Morgen bei Nummer zwölf eingetragen."
+      }
+     ],
+     "plays": 2
+    }
+   ]
+  },
+  {
+   "skill": "SCHREIBEN",
+   "minutes": 75,
+   "parts": [
+    {
+     "title": "Aufgabe 1: Forumsbeitrag",
+     "instructions": "Sie schreiben einen Forumsbeitrag zum Thema „Kurze Urlaubsreisen mit dem Flugzeug“.\n– Äußern Sie Ihre Meinung dazu, für ein Wochenende zu fliegen.\n– Begründen Sie, warum solche Reisen bei vielen beliebt sind.\n– Nennen Sie andere Möglichkeiten, sich am Wochenende zu erholen.\n– Nennen Sie Vorteile dieser anderen Möglichkeiten.\nDenken Sie an eine Einleitung und einen Schluss. Bei der Bewertung wird darauf geachtet, wie genau die Inhaltspunkte bearbeitet sind, wie korrekt der Text ist und wie gut die Sätze und Abschnitte sprachlich miteinander verknüpft sind. Schreiben Sie mindestens 150 Wörter.",
+     "points": 60,
+     "model": [
+      "Freitagabend in den Flieger, Sonntagnacht zurück: Solche Kurzreisen sind für viele inzwischen selbstverständlich. Ich halte sie für problematisch, auch wenn ich den Wunsch dahinter gut nachvollziehen kann.",
+      "Beliebt sind diese Flüge vor allem deshalb, weil sie oft weniger kosten als eine Bahnfahrt durch Deutschland. Hinzu kommt, dass viele Beschäftigte nur wenige freie Tage haben und trotzdem etwas erleben möchten. In sozialen Netzwerken sieht man ständig Bilder aus Rom oder Lissabon, was den Wunsch noch verstärkt.",
+      "Dabei kann man sich auch in der Nähe hervorragend erholen. Eine Wanderung, ein Besuch bei Freunden oder eine Übernachtung an einem See in der Region sind nur einige Beispiele. Der größte Vorteil besteht darin, dass man nicht stundenlang am Flughafen wartet und tatsächlich ausgeruht zurückkommt. Außerdem schont man das Klima und den eigenen Geldbeutel.",
+      "Abschließend möchte ich betonen, dass ich das Fliegen nicht grundsätzlich ablehne. Wer seine Familie im Ausland besucht, hat oft keine Alternative. Für zwei Tage Sightseeing halte ich es jedoch für übertrieben."
+     ],
+     "words": 150
+    },
+    {
+     "title": "Aufgabe 2: Nachricht an den Vorgesetzten",
+     "instructions": "Sie arbeiten seit sechs Monaten in einer Firma in Deutschland. Nächste Woche sollten Sie eine Kundengruppe durch den Betrieb führen. An diesem Tag findet jedoch Ihre Deutschprüfung statt. Schreiben Sie eine Nachricht an Ihren Vorgesetzten, Herrn Bergmann.\n– Erklären Sie, warum Sie die Führung nicht übernehmen können.\n– Bitten Sie um Verständnis.\n– Machen Sie einen Vorschlag für eine Lösung.\n– Zeigen Sie, dass Ihnen die Bedeutung des Termins bewusst ist.\nÜberlegen Sie sich eine passende Reihenfolge für die Inhaltspunkte. Vergessen Sie nicht Anrede und Gruß. Schreiben Sie mindestens 100 Wörter.",
+     "points": 40,
+     "model": [
+      "Sehr geehrter Herr Bergmann,",
+      "am kommenden Donnerstag sollte ich die Kundengruppe aus Österreich durch unseren Betrieb führen. Bedauerlicherweise findet genau an diesem Tag meine B2-Prüfung statt, deren Termin mir erst gestern mitgeteilt wurde und den ich nicht verschieben kann.",
+      "Mir ist durchaus bewusst, wie wichtig dieser Besuch für die Firma ist. Es tut mir deshalb sehr leid, Ihnen Umstände zu bereiten, und ich bitte Sie herzlich um Verständnis.",
+      "Ich habe bereits mit Frau Winter gesprochen. Sie wäre bereit, die Führung zu übernehmen. Selbstverständlich würde ich sie gründlich einarbeiten und ihr alle Unterlagen vorbereiten. Alternativ könnte die Gruppe am Freitag kommen, dann stünde ich selbst zur Verfügung.",
+      "Bitte lassen Sie mich wissen, welche Lösung Sie bevorzugen.",
+      "Mit freundlichen Grüßen",
+      "Hedi Mansouri"
+     ],
+     "words": 100
+    }
+   ]
+  },
+  {
+   "skill": "SPRECHEN",
+   "minutes": 15,
+   "parts": [
+    {
+     "title": "Teil 1: Vortrag halten",
+     "instructions": "Sie nehmen an einem Seminar teil und sollen dort einen kurzen Vortrag halten. Thema: „Wohnformen für junge Erwachsene“.\n– Beschreiben Sie mehrere Wohnformen, zum Beispiel bei den Eltern, in einer Wohngemeinschaft oder allein.\n– Beschreiben Sie eine Form genauer.\n– Nennen Sie Vor- und Nachteile und bewerten Sie diese.\nDer Vortrag soll eine Einleitung, einen Hauptteil und einen Schluss haben.",
+     "points": 50,
+     "model": [
+      "In meinem Vortrag geht es um die Frage, wie junge Erwachsene heute wohnen. Ich habe ihn in drei Teile gegliedert: …",
+      "Während in meiner Heimat viele junge Leute bis zur Hochzeit bei den Eltern leben, ziehen sie in Deutschland oft schon mit zwanzig aus.",
+      "Besonders interessant finde ich die Wohngemeinschaft. Darunter versteht man …",
+      "Ein wesentlicher Vorteil besteht darin, dass … Nachteilig ist hingegen, dass …",
+      "Meines Erachtens hängt die richtige Wahl davon ab, ob … Damit bin ich am Ende meines Vortrags."
+     ],
+     "seconds": 120
+    },
+    {
+     "title": "Teil 2: Diskussion führen",
+     "instructions": "Sie sind Teilnehmende eines Debattierclubs und diskutieren über die Frage: „Sollte jeder junge Mensch ein soziales Pflichtjahr machen?“\nIhr Partner ist dafür. Er sagt: „Ein Jahr im Krankenhaus oder im Seniorenheim würde jedem guttun und die Gesellschaft zusammenhalten.“\n– Tauschen Sie Ihren Standpunkt und Ihre Argumente aus.\n– Reagieren Sie auf das Argument Ihres Partners.\n– Fassen Sie am Ende zusammen: Sind Sie dafür oder dagegen?",
+     "points": 50,
+     "model": [
+      "Ich stimme Ihnen insofern zu, als viele Jugendliche dabei wertvolle Erfahrungen sammeln würden.",
+      "Zu bedenken ist jedoch, dass eine Pflicht …",
+      "Was halten Sie von einer freiwilligen Lösung, bei der …?",
+      "Sie haben recht, was den Zusammenhalt betrifft. Entscheidend scheint mir aber, dass …",
+      "Zusammenfassend bin ich dafür / dagegen, vorausgesetzt, dass …"
+     ],
+     "seconds": 120
+    }
+   ]
+  }
+ ]
+}

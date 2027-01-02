@@ -18,6 +18,7 @@ import { Skeleton } from '../design-system/skeleton/skeleton';
   styles: `
     :host {
       display: grid;
+      grid-template-columns: minmax(0, 1fr);
       gap: 24px;
     }
   `,

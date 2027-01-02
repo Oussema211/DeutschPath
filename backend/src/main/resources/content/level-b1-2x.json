@@ -1,0 +1,6322 @@
+{
+ "cefr": "B1",
+ "modules": [
+  {
+   "slug": "vocabulaire-vie-quotidienne",
+   "title": {
+    "fr": "Vocabulaire B1 · La vie de tous les jours",
+    "en": "B1 vocabulary · Everyday life",
+    "ar": "كلمات B1 · الحياة اليومية"
+   },
+   "description": {
+    "fr": "Santé, maison, cuisine, vêtements et famille : environ 250 mots avec écoute, lecture et écriture.",
+    "en": "Health, home, cooking, clothes and family: about 250 words with listening, reading and writing.",
+    "ar": "الصحة، الدار، الطبخ، اللبسة والعايلة: تقريبا 250 كلمة مع سماع وقراية وكتابة."
+   },
+   "lessons": [
+    {
+     "slug": "koerper-und-krankheit",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "Le corps et la maladie",
+      "en": "The body and illness",
+      "ar": "البدن والمرض"
+     },
+     "summary": {
+      "fr": "51 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "51 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "51 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nEn Allemagne, on va d’abord chez son **Hausarzt** (médecin traitant), qui donne si besoin une **Überweisung** pour un spécialiste. Apporte toujours ta carte d’assurance. Pour une urgence vitale, appelle le **112** ; la nuit et le week-end, le **116 117** aide pour les cas non vitaux.\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nIn Germany you first see your **Hausarzt** (family doctor), who gives you an **Überweisung** (referral) for a specialist if needed. Always bring your insurance card. In a life-threatening emergency call **112**; at night and on weekends, **116 117** helps with non-vital cases.\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nفي ألمانيا تمشي الأول لـ **Hausarzt** (طبيب العايلة)، وهو يعطيك **Überweisung** لطبيب مختصّ كان يلزم. ديما هزّ معاك كارت الضمان. في حالة خطر على الحياة كلّم **112**؛ في الليل والويكاند **116 117** للحالات اللي موش خطيرة.\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : le corps et la maladie",
+        "en": "Understand and use the words of the topic: the body and illness",
+        "ar": "تفهم وتستعمل كلمات الموضوع: البدن والمرض"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich habe seit gestern starke Kopfschmerzen.",
+       "fr": "J’ai de forts maux de tête depuis hier.",
+       "en": "I have had a bad headache since yesterday.",
+       "ar": "عندي وجيعة راس قوية من البارح."
+      },
+      {
+       "de": "Wie oft soll ich die Tabletten nehmen?",
+       "fr": "Combien de fois dois-je prendre les comprimés ?",
+       "en": "How often should I take the tablets?",
+       "ar": "قدّاش من مرّة لازمني ناخذ الحرابش؟"
+      },
+      {
+       "de": "Ich bin gegen Penizillin allergisch.",
+       "fr": "Je suis allergique à la pénicilline.",
+       "en": "I am allergic to penicillin.",
+       "ar": "عندي حساسية من البينيسيلين."
+      },
+      {
+       "de": "Können Sie mich krankschreiben?",
+       "fr": "Pouvez-vous me faire un arrêt de travail ?",
+       "en": "Can you write me a sick note?",
+       "ar": "تنجّم تعطيني شهادة مرضية؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Schulter",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Schultern",
+       "fr": "épaule",
+       "en": "shoulder",
+       "ar": "كتف",
+       "exDe": "Meine Schulter tut weh."
+      },
+      {
+       "de": "Nacken",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Nacken",
+       "fr": "nuque",
+       "en": "neck (back)",
+       "ar": "الرقبة من تالي",
+       "exDe": "Der Nacken ist steif."
+      },
+      {
+       "de": "Knie",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Knie",
+       "fr": "genou",
+       "en": "knee",
+       "ar": "ركبة",
+       "exDe": "Ich habe mir das Knie verletzt."
+      },
+      {
+       "de": "Ellbogen",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Ellbogen",
+       "fr": "coude",
+       "en": "elbow",
+       "ar": "كوع",
+       "exDe": "Er stützt den Ellbogen auf."
+      },
+      {
+       "de": "Finger",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Finger",
+       "fr": "doigt",
+       "en": "finger",
+       "ar": "صبع",
+       "exDe": "Ich habe mir in den Finger geschnitten."
+      },
+      {
+       "de": "Zeh",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Zehen",
+       "fr": "orteil",
+       "en": "toe",
+       "ar": "صبع الساق",
+       "exDe": "Mein Zeh ist gebrochen."
+      },
+      {
+       "de": "Haut",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "peau",
+       "en": "skin",
+       "ar": "جلدة",
+       "exDe": "Die Haut ist sehr trocken."
+      },
+      {
+       "de": "Knochen",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Knochen",
+       "fr": "os",
+       "en": "bone",
+       "ar": "عظم",
+       "exDe": "Der Knochen ist nicht gebrochen."
+      },
+      {
+       "de": "Muskel",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Muskeln",
+       "fr": "muscle",
+       "en": "muscle",
+       "ar": "عضلة",
+       "exDe": "Sport stärkt die Muskeln."
+      },
+      {
+       "de": "Blut",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "sang",
+       "en": "blood",
+       "ar": "دم",
+       "exDe": "Ich kann kein Blut sehen."
+      },
+      {
+       "de": "Herz",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Herzen",
+       "fr": "cœur",
+       "en": "heart",
+       "ar": "قلب",
+       "exDe": "Mein Herz schlägt schnell."
+      },
+      {
+       "de": "Lunge",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Lungen",
+       "fr": "poumon",
+       "en": "lung",
+       "ar": "رئة",
+       "exDe": "Rauchen schadet der Lunge."
+      },
+      {
+       "de": "Magen",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Mägen",
+       "fr": "estomac",
+       "en": "stomach",
+       "ar": "معدة",
+       "exDe": "Kaffee ist schlecht für meinen Magen."
+      },
+      {
+       "de": "Gesicht",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Gesichter",
+       "fr": "visage",
+       "en": "face",
+       "ar": "وجه",
+       "exDe": "Wasch dir das Gesicht!"
+      },
+      {
+       "de": "Stirn",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Stirnen",
+       "fr": "front",
+       "en": "forehead",
+       "ar": "جبين",
+       "exDe": "Deine Stirn ist heiß."
+      },
+      {
+       "de": "Kinn",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Kinne",
+       "fr": "menton",
+       "en": "chin",
+       "ar": "ذقن",
+       "exDe": "Er hat ein spitzes Kinn."
+      },
+      {
+       "de": "Lippe",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Lippen",
+       "fr": "lèvre",
+       "en": "lip",
+       "ar": "شفّة",
+       "exDe": "Meine Lippen sind trocken."
+      },
+      {
+       "de": "Zunge",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Zungen",
+       "fr": "langue (organe)",
+       "en": "tongue",
+       "ar": "لسان",
+       "exDe": "Zeigen Sie bitte die Zunge."
+      },
+      {
+       "de": "Entzündung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Entzündungen",
+       "fr": "inflammation",
+       "en": "inflammation",
+       "ar": "التهاب",
+       "exDe": "Das ist eine Entzündung."
+      },
+      {
+       "de": "Wunde",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Wunden",
+       "fr": "plaie",
+       "en": "wound",
+       "ar": "جرح",
+       "exDe": "Die Wunde heilt gut."
+      },
+      {
+       "de": "Pflaster",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Pflaster",
+       "fr": "pansement",
+       "en": "plaster",
+       "ar": "بنسمون",
+       "exDe": "Hast du ein Pflaster?"
+      },
+      {
+       "de": "Salbe",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Salben",
+       "fr": "pommade",
+       "en": "ointment",
+       "ar": "بوماضة",
+       "exDe": "Die Salbe hilft gegen Schmerzen."
+      },
+      {
+       "de": "Spritze",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Spritzen",
+       "fr": "piqûre, seringue",
+       "en": "injection",
+       "ar": "زريقة",
+       "exDe": "Ich habe Angst vor Spritzen."
+      },
+      {
+       "de": "Impfung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Impfungen",
+       "fr": "vaccin",
+       "en": "vaccination",
+       "ar": "تلقيح",
+       "exDe": "Die Impfung ist kostenlos."
+      },
+      {
+       "de": "Allergie",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Allergien",
+       "fr": "allergie",
+       "en": "allergy",
+       "ar": "حساسية",
+       "exDe": "Ich habe eine Allergie gegen Nüsse."
+      },
+      {
+       "de": "Nebenwirkung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Nebenwirkungen",
+       "fr": "effet secondaire",
+       "en": "side effect",
+       "ar": "أعراض جانبية",
+       "exDe": "Hat das Medikament Nebenwirkungen?"
+      },
+      {
+       "de": "Hustensaft",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Hustensäfte",
+       "fr": "sirop contre la toux",
+       "en": "cough syrup",
+       "ar": "سيرو متاع الكحّة",
+       "exDe": "Der Hustensaft schmeckt süß."
+      },
+      {
+       "de": "Zahnarzt",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Zahnärzte",
+       "fr": "dentiste",
+       "en": "dentist",
+       "ar": "طبيب السنان",
+       "exDe": "Ich muss zum Zahnarzt."
+      },
+      {
+       "de": "Krankenwagen",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Krankenwagen",
+       "fr": "ambulance",
+       "en": "ambulance",
+       "ar": "أمبيلونس",
+       "exDe": "Rufen Sie einen Krankenwagen!"
+      },
+      {
+       "de": "Untersuchung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Untersuchungen",
+       "fr": "examen médical",
+       "en": "examination",
+       "ar": "فحص",
+       "exDe": "Die Untersuchung dauert zehn Minuten."
+      },
+      {
+       "de": "Behandlung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Behandlungen",
+       "fr": "traitement",
+       "en": "treatment",
+       "ar": "علاج",
+       "exDe": "Die Behandlung war erfolgreich."
+      },
+      {
+       "de": "Wartezimmer",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Wartezimmer",
+       "fr": "salle d’attente",
+       "en": "waiting room",
+       "ar": "بيت الانتظار",
+       "exDe": "Das Wartezimmer ist voll."
+      },
+      {
+       "de": "atmen",
+       "pos": "VERB",
+       "fr": "respirer",
+       "en": "to breathe",
+       "ar": "يتنفّس",
+       "exDe": "Atmen Sie tief ein!"
+      },
+      {
+       "de": "schwitzen",
+       "pos": "VERB",
+       "fr": "transpirer",
+       "en": "to sweat",
+       "ar": "يعرق",
+       "exDe": "Ich schwitze beim Sport."
+      },
+      {
+       "de": "bluten",
+       "pos": "VERB",
+       "fr": "saigner",
+       "en": "to bleed",
+       "ar": "ينزف",
+       "exDe": "Deine Nase blutet."
+      },
+      {
+       "de": "husten",
+       "pos": "VERB",
+       "fr": "tousser",
+       "en": "to cough",
+       "ar": "يكحّ",
+       "exDe": "Er hustet die ganze Nacht."
+      },
+      {
+       "de": "niesen",
+       "pos": "VERB",
+       "fr": "éternuer",
+       "en": "to sneeze",
+       "ar": "يعطس",
+       "exDe": "Ich muss ständig niesen."
+      },
+      {
+       "de": "heilen",
+       "pos": "VERB",
+       "fr": "guérir",
+       "en": "to heal",
+       "ar": "يبرا، يداوي",
+       "exDe": "Die Wunde heilt schnell."
+      },
+      {
+       "de": "verschreiben",
+       "pos": "VERB",
+       "fr": "prescrire",
+       "en": "to prescribe",
+       "ar": "يكتب دوا",
+       "exDe": "Der Arzt verschreibt mir Tabletten."
+      },
+      {
+       "de": "impfen",
+       "pos": "VERB",
+       "fr": "vacciner",
+       "en": "to vaccinate",
+       "ar": "يلقّح",
+       "exDe": "Ich lasse mich impfen."
+      },
+      {
+       "de": "messen",
+       "pos": "VERB",
+       "fr": "mesurer",
+       "en": "to measure",
+       "ar": "يقيس",
+       "exDe": "Wir messen die Temperatur."
+      },
+      {
+       "de": "schlucken",
+       "pos": "VERB",
+       "fr": "avaler",
+       "en": "to swallow",
+       "ar": "يبلع",
+       "exDe": "Ich kann kaum schlucken."
+      },
+      {
+       "de": "brechen",
+       "pos": "VERB",
+       "fr": "casser, vomir",
+       "en": "to break",
+       "ar": "يكسّر",
+       "exDe": "Ich habe mir den Arm gebrochen."
+      },
+      {
+       "de": "sich anstecken",
+       "pos": "VERB",
+       "fr": "attraper (une maladie)",
+       "en": "to catch (an illness)",
+       "ar": "يتعدى (بمرض)",
+       "exDe": "Ich habe mich bei ihm angesteckt."
+      },
+      {
+       "de": "ansteckend",
+       "pos": "ADJECTIVE",
+       "fr": "contagieux",
+       "en": "contagious",
+       "ar": "يعدي",
+       "exDe": "Grippe ist ansteckend."
+      },
+      {
+       "de": "allergisch",
+       "pos": "ADJECTIVE",
+       "fr": "allergique",
+       "en": "allergic",
+       "ar": "عندو حساسية",
+       "exDe": "Ich bin gegen Katzen allergisch."
+      },
+      {
+       "de": "schwindelig",
+       "pos": "ADJECTIVE",
+       "fr": "pris de vertige",
+       "en": "dizzy",
+       "ar": "دايخ",
+       "exDe": "Mir ist schwindelig."
+      },
+      {
+       "de": "blass",
+       "pos": "ADJECTIVE",
+       "fr": "pâle",
+       "en": "pale",
+       "ar": "وجهو أصفر",
+       "exDe": "Du siehst blass aus."
+      },
+      {
+       "de": "schwach",
+       "pos": "ADJECTIVE",
+       "fr": "faible",
+       "en": "weak",
+       "ar": "ضعيف",
+       "exDe": "Ich fühle mich noch schwach."
+      },
+      {
+       "de": "blind",
+       "pos": "ADJECTIVE",
+       "fr": "aveugle",
+       "en": "blind",
+       "ar": "ما يشوفش",
+       "exDe": "Mein Opa ist fast blind."
+      },
+      {
+       "de": "schwanger",
+       "pos": "ADJECTIVE",
+       "fr": "enceinte",
+       "en": "pregnant",
+       "ar": "حبلة",
+       "exDe": "Sie ist im fünften Monat schwanger."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "allergisch",
+         {
+          "fr": "allergique",
+          "en": "allergic",
+          "ar": "عندو حساسية"
+         }
+        ],
+        [
+         "das Wartezimmer",
+         {
+          "fr": "salle d’attente",
+          "en": "waiting room",
+          "ar": "بيت الانتظار"
+         }
+        ],
+        [
+         "brechen",
+         {
+          "fr": "casser, vomir",
+          "en": "to break",
+          "ar": "يكسّر"
+         }
+        ],
+        [
+         "niesen",
+         {
+          "fr": "éternuer",
+          "en": "to sneeze",
+          "ar": "يعطس"
+         }
+        ],
+        [
+         "schwach",
+         {
+          "fr": "faible",
+          "en": "weak",
+          "ar": "ضعيف"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "atmen",
+         {
+          "fr": "respirer",
+          "en": "to breathe",
+          "ar": "يتنفّس"
+         }
+        ],
+        [
+         "messen",
+         {
+          "fr": "mesurer",
+          "en": "to measure",
+          "ar": "يقيس"
+         }
+        ],
+        [
+         "der Hustensaft",
+         {
+          "fr": "sirop contre la toux",
+          "en": "cough syrup",
+          "ar": "سيرو متاع الكحّة"
+         }
+        ],
+        [
+         "die Lippe",
+         {
+          "fr": "lèvre",
+          "en": "lip",
+          "ar": "شفّة"
+         }
+        ],
+        [
+         "schwitzen",
+         {
+          "fr": "transpirer",
+          "en": "to sweat",
+          "ar": "يعرق"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "der Zahnarzt",
+         {
+          "fr": "dentiste",
+          "en": "dentist",
+          "ar": "طبيب السنان"
+         }
+        ],
+        [
+         "impfen",
+         {
+          "fr": "vacciner",
+          "en": "to vaccinate",
+          "ar": "يلقّح"
+         }
+        ],
+        [
+         "die Spritze",
+         {
+          "fr": "piqûre, seringue",
+          "en": "injection",
+          "ar": "زريقة"
+         }
+        ],
+        [
+         "die Impfung",
+         {
+          "fr": "vaccin",
+          "en": "vaccination",
+          "ar": "تلقيح"
+         }
+        ],
+        [
+         "die Salbe",
+         {
+          "fr": "pommade",
+          "en": "ointment",
+          "ar": "بوماضة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Mein Opa ist fast ___. (aveugle)",
+        "en": "Mein Opa ist fast ___. (blind)",
+        "ar": "Mein Opa ist fast ___. (ما يشوفش)"
+       },
+       "ans": [
+        [
+         "blind"
+        ]
+       ],
+       "why": {
+        "fr": "blind = aveugle. Mein Opa ist fast blind.",
+        "en": "blind = blind. Mein Opa ist fast blind.",
+        "ar": "blind = ما يشوفش. Mein Opa ist fast blind."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Mein ___ schlägt schnell. (cœur)",
+        "en": "Mein ___ schlägt schnell. (heart)",
+        "ar": "Mein ___ schlägt schnell. (قلب)"
+       },
+       "ans": [
+        [
+         "Herz"
+        ]
+       ],
+       "why": {
+        "fr": "das Herz = cœur. Mein Herz schlägt schnell.",
+        "en": "das Herz = heart. Mein Herz schlägt schnell.",
+        "ar": "das Herz = قلب. Mein Herz schlägt schnell."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die ___ heilt gut. (plaie)",
+        "en": "Die ___ heilt gut. (wound)",
+        "ar": "Die ___ heilt gut. (جرح)"
+       },
+       "ans": [
+        [
+         "Wunde"
+        ]
+       ],
+       "why": {
+        "fr": "die Wunde = plaie. Die Wunde heilt gut.",
+        "en": "die Wunde = wound. Die Wunde heilt gut.",
+        "ar": "die Wunde = جرح. Die Wunde heilt gut."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Hast du ein ___? (pansement)",
+        "en": "Hast du ein ___? (plaster)",
+        "ar": "Hast du ein ___? (بنسمون)"
+       },
+       "ans": [
+        [
+         "Pflaster"
+        ]
+       ],
+       "why": {
+        "fr": "das Pflaster = pansement. Hast du ein Pflaster?",
+        "en": "das Pflaster = plaster. Hast du ein Pflaster?",
+        "ar": "das Pflaster = بنسمون. Hast du ein Pflaster?"
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Das ist eine ___. (inflammation)",
+        "en": "Das ist eine ___. (inflammation)",
+        "ar": "Das ist eine ___. (التهاب)"
+       },
+       "ans": [
+        [
+         "Entzündung"
+        ]
+       ],
+       "why": {
+        "fr": "die Entzündung = inflammation. Das ist eine Entzündung.",
+        "en": "die Entzündung = inflammation. Das ist eine Entzündung.",
+        "ar": "die Entzündung = التهاب. Das ist eine Entzündung."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Ich kann kein ___ sehen. (sang)",
+        "en": "Ich kann kein ___ sehen. (blood)",
+        "ar": "Ich kann kein ___ sehen. (دم)"
+       },
+       "ans": [
+        [
+         "Blut"
+        ]
+       ],
+       "why": {
+        "fr": "das Blut = sang. Ich kann kein Blut sehen.",
+        "en": "das Blut = blood. Ich kann kein Blut sehen.",
+        "ar": "das Blut = دم. Ich kann kein Blut sehen."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Deine Freundin Maja hat dich zum Wandern eingeladen, aber du bist krank. Schreib ihr eine E-Mail: Erklär, was dir fehlt, erzähl, was der Arzt gesagt hat, und schlag einen neuen Termin vor. (ca. 80 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Chez le médecin",
+        "en": "At the doctor’s",
+        "ar": "عند الطبيب"
+       },
+       "text": "Ärztin: Guten Tag, Herr Dridi. Was führt Sie zu mir?\nHerr Dridi: Seit drei Tagen habe ich Halsschmerzen und mir ist ständig schwindelig. Gestern Abend hatte ich auch Schüttelfrost.\nÄrztin: Haben Sie die Temperatur gemessen?\nHerr Dridi: Ja, neununddreißig Komma zwei. Und beim Schlucken tut es richtig weh.\nÄrztin: Machen Sie bitte den Mund weit auf. Ja, die Mandeln sind stark entzündet. Ich verschreibe Ihnen ein Antibiotikum. Nehmen Sie es dreimal täglich nach dem Essen, und zwar sieben Tage lang.\nHerr Dridi: Auch wenn es mir schon nach drei Tagen besser geht?\nÄrztin: Gerade dann! Wer zu früh aufhört, wird oft wieder krank. Trinken Sie viel Tee und bleiben Sie im Bett.\nHerr Dridi: Darf ich am Freitag arbeiten? Ich bin Koch.\nÄrztin: Auf keinen Fall, das ist ansteckend. Ich schreibe Sie bis einschließlich Sonntag krank. Kommen Sie am Montag zur Kontrolle.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was hat Herr Dridi?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Ja, die Mandeln sind stark entzündet. »",
+          "en": "In the text: “Ja, die Mandeln sind stark entzündet.”",
+          "ar": "في النص: «Ja, die Mandeln sind stark entzündet.»"
+         },
+         "opts": [
+          "eine Allergie",
+          "Magenschmerzen",
+          "entzündete Mandeln"
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Wie lange soll er das Medikament nehmen?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « und zwar sieben Tage lang. »",
+          "en": "In the text: “und zwar sieben Tage lang.”",
+          "ar": "في النص: «und zwar sieben Tage lang.»"
+         },
+         "opts": [
+          "bis es ihm besser geht",
+          "drei Tage",
+          "eine Woche"
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Warum darf er nicht arbeiten?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Auf keinen Fall, das ist ansteckend. »",
+          "en": "In the text: “Auf keinen Fall, das ist ansteckend.”",
+          "ar": "في النص: «Auf keinen Fall, das ist ansteckend.»"
+         },
+         "opts": [
+          "Er hat Urlaub.",
+          "Er könnte andere anstecken.",
+          "Das Restaurant ist geschlossen."
+         ],
+         "ok": 1
+        }
+       ],
+       "voices": {
+        "Ärztin": "f",
+        "Herr Dridi": "m"
+       },
+       "audio": "/audio/b1/koerper-und-krankheit-1-3ba372e4.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "Mal de dos : le mal du siècle",
+        "en": "Back pain",
+        "ar": "وجيعة الظهر"
+       },
+       "text": "Fast jeder kennt sie: Rückenschmerzen. In Deutschland gehören sie zu den häufigsten Gründen für eine Krankmeldung. Viele Betroffene machen dann genau das Falsche, sie legen sich ins Bett. „Schonung schwächt die Muskeln“, erklärt die Physiotherapeutin Katja Brand. Sie empfiehlt stattdessen, sich vorsichtig zu bewegen: spazieren gehen, schwimmen oder leichte Übungen machen.\n\nOft sitzt das Problem aber nicht im Rücken, sondern im Alltag. Wer acht Stunden am Computer sitzt, sollte jede halbe Stunde kurz aufstehen. Auch Stress spielt eine Rolle, denn unter Druck spannen wir unbewusst Nacken und Schultern an.\n\nWann muss man zum Arzt? Wenn die Schmerzen länger als sechs Wochen dauern, in das Bein ausstrahlen oder wenn man ein taubes Gefühl im Fuß hat. Eine Operation ist nur selten nötig. „Die meisten Rückenschmerzen verschwinden von allein“, sagt Brand, „aber nur, wenn man nicht auf sie wartet.“",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was ist laut Katja Brand ein Fehler?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Viele Betroffene machen dann genau das Falsche, sie legen sich ins Bett. »",
+          "en": "In the text: “Viele Betroffene machen dann genau das Falsche, sie legen sich ins Bett.”",
+          "ar": "في النص: «Viele Betroffene machen dann genau das Falsche, sie legen sich ins Bett.»"
+         },
+         "opts": [
+          "spazieren zu gehen",
+          "nur im Bett zu liegen",
+          "zu schwimmen"
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Was hat Stress mit dem Rücken zu tun?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « denn unter Druck spannen wir unbewusst Nacken und Schultern an. »",
+          "en": "In the text: “denn unter Druck spannen wir unbewusst Nacken und Schultern an.”",
+          "ar": "في النص: «denn unter Druck spannen wir unbewusst Nacken und Schultern an.»"
+         },
+         "opts": [
+          "Man bewegt sich zu viel.",
+          "Man spannt die Muskeln an.",
+          "Man schläft zu lange."
+         ],
+         "ok": 1
+        },
+        {
+         "t": "tf",
+         "ok": false,
+         "q": {
+          "fr": "Vrai ou faux ? Bei Rückenschmerzen braucht man meistens eine Operation.",
+          "en": "True or false? Bei Rückenschmerzen braucht man meistens eine Operation.",
+          "ar": "صحيح ولا غالط؟ Bei Rückenschmerzen braucht man meistens eine Operation."
+         },
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Eine Operation ist nur selten nötig. »",
+          "en": "In the text: “Eine Operation ist nur selten nötig.”",
+          "ar": "في النص: «Eine Operation ist nur selten nötig.»"
+         }
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « das Knie » ?",
+         "en": "What does “das Knie” mean?",
+         "ar": "شنوّة معناها «das Knie»؟"
+        },
+        "opts": [
+         {
+          "fr": "orteil",
+          "en": "toe",
+          "ar": "صبع الساق"
+         },
+         {
+          "fr": "ambulance",
+          "en": "ambulance",
+          "ar": "أمبيلونس"
+         },
+         {
+          "fr": "vaccin",
+          "en": "vaccination",
+          "ar": "تلقيح"
+         },
+         {
+          "fr": "genou",
+          "en": "knee",
+          "ar": "ركبة"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "das Knie = genou. Ich habe mir das Knie verletzt.",
+         "en": "das Knie = knee. Ich habe mir das Knie verletzt.",
+         "ar": "das Knie = ركبة. Ich habe mir das Knie verletzt."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Schulter » ?",
+         "en": "What does “die Schulter” mean?",
+         "ar": "شنوّة معناها «die Schulter»؟"
+        },
+        "opts": [
+         {
+          "fr": "muscle",
+          "en": "muscle",
+          "ar": "عضلة"
+         },
+         {
+          "fr": "épaule",
+          "en": "shoulder",
+          "ar": "كتف"
+         },
+         {
+          "fr": "plaie",
+          "en": "wound",
+          "ar": "جرح"
+         },
+         {
+          "fr": "inflammation",
+          "en": "inflammation",
+          "ar": "التهاب"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "die Schulter = épaule. Meine Schulter tut weh.",
+         "en": "die Schulter = shoulder. Meine Schulter tut weh.",
+         "ar": "die Schulter = كتف. Meine Schulter tut weh."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Finger » ?",
+         "en": "What does “der Finger” mean?",
+         "ar": "شنوّة معناها «der Finger»؟"
+        },
+        "opts": [
+         {
+          "fr": "visage",
+          "en": "face",
+          "ar": "وجه"
+         },
+         {
+          "fr": "doigt",
+          "en": "finger",
+          "ar": "صبع"
+         },
+         {
+          "fr": "peau",
+          "en": "skin",
+          "ar": "جلدة"
+         },
+         {
+          "fr": "allergie",
+          "en": "allergy",
+          "ar": "حساسية"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "der Finger = doigt. Ich habe mir in den Finger geschnitten.",
+         "en": "der Finger = finger. Ich habe mir in den Finger geschnitten.",
+         "ar": "der Finger = صبع. Ich habe mir in den Finger geschnitten."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « heilen » ?",
+         "en": "What does “heilen” mean?",
+         "ar": "شنوّة معناها «heilen»؟"
+        },
+        "opts": [
+         {
+          "fr": "avaler",
+          "en": "to swallow",
+          "ar": "يبلع"
+         },
+         {
+          "fr": "guérir",
+          "en": "to heal",
+          "ar": "يبرا، يداوي"
+         },
+         {
+          "fr": "prescrire",
+          "en": "to prescribe",
+          "ar": "يكتب دوا"
+         },
+         {
+          "fr": "tousser",
+          "en": "to cough",
+          "ar": "يكحّ"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "heilen = guérir. Die Wunde heilt schnell.",
+         "en": "heilen = to heal. Die Wunde heilt schnell.",
+         "ar": "heilen = يبرا، يداوي. Die Wunde heilt schnell."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « das Kinn » ?",
+         "en": "What does “das Kinn” mean?",
+         "ar": "شنوّة معناها «das Kinn»؟"
+        },
+        "opts": [
+         {
+          "fr": "menton",
+          "en": "chin",
+          "ar": "ذقن"
+         },
+         {
+          "fr": "allergie",
+          "en": "allergy",
+          "ar": "حساسية"
+         },
+         {
+          "fr": "ambulance",
+          "en": "ambulance",
+          "ar": "أمبيلونس"
+         },
+         {
+          "fr": "examen médical",
+          "en": "examination",
+          "ar": "فحص"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "das Kinn = menton. Er hat ein spitzes Kinn.",
+         "en": "das Kinn = chin. Er hat ein spitzes Kinn.",
+         "ar": "das Kinn = ذقن. Er hat ein spitzes Kinn."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Mir ist ___. (pris de vertige)",
+         "en": "Mir ist ___. (dizzy)",
+         "ar": "Mir ist ___. (دايخ)"
+        },
+        "ans": [
+         [
+          "schwindelig"
+         ]
+        ],
+        "why": {
+         "fr": "schwindelig = pris de vertige. Mir ist schwindelig.",
+         "en": "schwindelig = dizzy. Mir ist schwindelig.",
+         "ar": "schwindelig = دايخ. Mir ist schwindelig."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Zeigen Sie bitte die ___. (langue (organe))",
+         "en": "Zeigen Sie bitte die ___. (tongue)",
+         "ar": "Zeigen Sie bitte die ___. (لسان)"
+        },
+        "ans": [
+         [
+          "Zunge"
+         ]
+        ],
+        "why": {
+         "fr": "die Zunge = langue (organe). Zeigen Sie bitte die Zunge.",
+         "en": "die Zunge = tongue. Zeigen Sie bitte die Zunge.",
+         "ar": "die Zunge = لسان. Zeigen Sie bitte die Zunge."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der ___ ist steif. (nuque)",
+         "en": "Der ___ ist steif. (neck (back))",
+         "ar": "Der ___ ist steif. (الرقبة من تالي)"
+        },
+        "ans": [
+         [
+          "Nacken"
+         ]
+        ],
+        "why": {
+         "fr": "der Nacken = nuque. Der Nacken ist steif.",
+         "en": "der Nacken = neck (back). Der Nacken ist steif.",
+         "ar": "der Nacken = الرقبة من تالي. Der Nacken ist steif."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Du siehst ___ aus. (pâle)",
+         "en": "Du siehst ___ aus. (pale)",
+         "ar": "Du siehst ___ aus. (وجهو أصفر)"
+        },
+        "ans": [
+         [
+          "blass"
+         ]
+        ],
+        "why": {
+         "fr": "blass = pâle. Du siehst blass aus.",
+         "en": "blass = pale. Du siehst blass aus.",
+         "ar": "blass = وجهو أصفر. Du siehst blass aus."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der ___ ist nicht gebrochen. (os)",
+         "en": "Der ___ ist nicht gebrochen. (bone)",
+         "ar": "Der ___ ist nicht gebrochen. (عظم)"
+        },
+        "ans": [
+         [
+          "Knochen"
+         ]
+        ],
+        "why": {
+         "fr": "der Knochen = os. Der Knochen ist nicht gebrochen.",
+         "en": "der Knochen = bone. Der Knochen ist nicht gebrochen.",
+         "ar": "der Knochen = عظم. Der Knochen ist nicht gebrochen."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "wohnen-und-haushalt",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "La maison et le ménage",
+      "en": "House and housework",
+      "ar": "الدار وشغل الدار"
+     },
+     "summary": {
+      "fr": "47 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "47 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "47 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nDans beaucoup d’immeubles allemands, les voisins nettoient l’escalier à tour de rôle : c’est la **Kehrwoche** ou le **Putzplan**. Après 22 heures, c’est la **Nachtruhe** : pas de musique forte ni de perceuse. Le dimanche aussi, on évite le bruit.\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nIn many German buildings neighbours take turns cleaning the stairs: the **Kehrwoche** or **Putzplan**. After 10 pm it is **Nachtruhe**: no loud music or drilling. Noise is avoided on Sundays too.\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nفي برشا عمارات في ألمانيا الجيران ينظّفو الدروج بالدالة: **Kehrwoche** ولا **Putzplan**. بعد العشرة متاع الليل **Nachtruhe**: لا موسيقى قوية لا ثقب. ونهار الأحد زادة يتجنّبو الحسّ.\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : la maison et le ménage",
+        "en": "Understand and use the words of the topic: house and housework",
+        "ar": "تفهم وتستعمل كلمات الموضوع: الدار وشغل الدار"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Der Wasserhahn tropft seit einer Woche.",
+       "fr": "Le robinet goutte depuis une semaine.",
+       "en": "The tap has been dripping for a week.",
+       "ar": "السبّالة تقطّر من جمعة."
+      },
+      {
+       "de": "Könnten Sie bitte jemanden vorbeischicken?",
+       "fr": "Pourriez-vous envoyer quelqu’un ?",
+       "en": "Could you please send someone round?",
+       "ar": "تنجّمش تبعث شكون؟"
+      },
+      {
+       "de": "Wer ist diese Woche mit dem Putzen dran?",
+       "fr": "Qui est de ménage cette semaine ?",
+       "en": "Whose turn is it to clean this week?",
+       "ar": "شكون عليه الدور في التنظيف هالجمعة؟"
+      },
+      {
+       "de": "Das geht so nicht weiter!",
+       "fr": "Ça ne peut pas continuer comme ça !",
+       "en": "This can’t go on like this!",
+       "ar": "هكا ما عادش ينجّم يكمّل!"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Wasserhahn",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Wasserhähne",
+       "fr": "robinet",
+       "en": "tap",
+       "ar": "سبّالة",
+       "exDe": "Der Wasserhahn tropft."
+      },
+      {
+       "de": "Spülbecken",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Spülbecken",
+       "fr": "évier",
+       "en": "sink",
+       "ar": "لافابو الكوجينة",
+       "exDe": "Das Spülbecken ist voll."
+      },
+      {
+       "de": "Spülmaschine",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Spülmaschinen",
+       "fr": "lave-vaisselle",
+       "en": "dishwasher",
+       "ar": "ماكينة الماعون",
+       "exDe": "Räumst du die Spülmaschine aus?"
+      },
+      {
+       "de": "Topf",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Töpfe",
+       "fr": "casserole",
+       "en": "pot",
+       "ar": "طنجرة",
+       "exDe": "Der Topf ist noch heiß."
+      },
+      {
+       "de": "Pfanne",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Pfannen",
+       "fr": "poêle",
+       "en": "pan",
+       "ar": "مقلة",
+       "exDe": "Brat das Ei in der Pfanne."
+      },
+      {
+       "de": "Deckel",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Deckel",
+       "fr": "couvercle",
+       "en": "lid",
+       "ar": "مغطى",
+       "exDe": "Wo ist der Deckel vom Topf?"
+      },
+      {
+       "de": "Schüssel",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Schüsseln",
+       "fr": "saladier, bol",
+       "en": "bowl",
+       "ar": "صحفة",
+       "exDe": "Der Salat ist in der Schüssel."
+      },
+      {
+       "de": "Schublade",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Schubladen",
+       "fr": "tiroir",
+       "en": "drawer",
+       "ar": "مجرّ",
+       "exDe": "Das Besteck ist in der Schublade."
+      },
+      {
+       "de": "Besteck",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "couverts",
+       "en": "cutlery",
+       "ar": "مغارف وفراشط",
+       "exDe": "Leg bitte das Besteck auf den Tisch."
+      },
+      {
+       "de": "Geschirr",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "vaisselle",
+       "en": "dishes",
+       "ar": "ماعون",
+       "exDe": "Wer spült das Geschirr?"
+      },
+      {
+       "de": "Backofen",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Backöfen",
+       "fr": "four",
+       "en": "oven",
+       "ar": "فور",
+       "exDe": "Der Kuchen ist im Backofen."
+      },
+      {
+       "de": "Staubsauger",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Staubsauger",
+       "fr": "aspirateur",
+       "en": "vacuum cleaner",
+       "ar": "أسبيراتور",
+       "exDe": "Der Staubsauger ist laut."
+      },
+      {
+       "de": "Staub",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "poussière",
+       "en": "dust",
+       "ar": "غبار",
+       "exDe": "Auf dem Regal liegt Staub."
+      },
+      {
+       "de": "Besen",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Besen",
+       "fr": "balai",
+       "en": "broom",
+       "ar": "مصلحة",
+       "exDe": "Nimm den Besen!"
+      },
+      {
+       "de": "Eimer",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Eimer",
+       "fr": "seau",
+       "en": "bucket",
+       "ar": "سطل",
+       "exDe": "Der Eimer ist voll Wasser."
+      },
+      {
+       "de": "Lappen",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Lappen",
+       "fr": "chiffon",
+       "en": "cloth, rag",
+       "ar": "شوليقة",
+       "exDe": "Wisch das mit dem Lappen weg."
+      },
+      {
+       "de": "Waschmittel",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Waschmittel",
+       "fr": "lessive",
+       "en": "detergent",
+       "ar": "صابون الغسيل",
+       "exDe": "Das Waschmittel ist leer."
+      },
+      {
+       "de": "Bügeleisen",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Bügeleisen",
+       "fr": "fer à repasser",
+       "en": "iron",
+       "ar": "حديدة",
+       "exDe": "Das Bügeleisen ist heiß."
+      },
+      {
+       "de": "Handtuch",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Handtücher",
+       "fr": "serviette (de toilette)",
+       "en": "towel",
+       "ar": "منشفة",
+       "exDe": "Im Bad hängt ein Handtuch."
+      },
+      {
+       "de": "Bettwäsche",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "draps",
+       "en": "bed linen",
+       "ar": "ملاحف",
+       "exDe": "Ich wechsle die Bettwäsche."
+      },
+      {
+       "de": "Kopfkissen",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Kopfkissen",
+       "fr": "oreiller",
+       "en": "pillow",
+       "ar": "مخدّة",
+       "exDe": "Mein Kopfkissen ist zu weich."
+      },
+      {
+       "de": "Sessel",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Sessel",
+       "fr": "fauteuil",
+       "en": "armchair",
+       "ar": "فوتاي",
+       "exDe": "Opa schläft im Sessel."
+      },
+      {
+       "de": "Vorhang",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Vorhänge",
+       "fr": "rideau",
+       "en": "curtain",
+       "ar": "ريدو",
+       "exDe": "Zieh bitte den Vorhang zu."
+      },
+      {
+       "de": "Dachgeschoss",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Dachgeschosse",
+       "fr": "dernier étage, combles",
+       "en": "top floor",
+       "ar": "الطابق الفوقاني",
+       "exDe": "Wir wohnen im Dachgeschoss."
+      },
+      {
+       "de": "Altbau",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Altbauten",
+       "fr": "immeuble ancien",
+       "en": "old building",
+       "ar": "بناية قديمة",
+       "exDe": "Im Altbau sind die Decken hoch."
+      },
+      {
+       "de": "Nachtruhe",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "repos nocturne",
+       "en": "night-time quiet",
+       "ar": "هدوء الليل",
+       "exDe": "Ab zehn Uhr ist Nachtruhe."
+      },
+      {
+       "de": "Leiter",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Leitern",
+       "fr": "échelle",
+       "en": "ladder",
+       "ar": "سلّوم",
+       "exDe": "Halt bitte die Leiter fest!"
+      },
+      {
+       "de": "Hammer",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Hämmer",
+       "fr": "marteau",
+       "en": "hammer",
+       "ar": "مطرقة",
+       "exDe": "Ich brauche einen Hammer."
+      },
+      {
+       "de": "Nagel",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Nägel",
+       "fr": "clou, ongle",
+       "en": "nail",
+       "ar": "مسمار، ظفر",
+       "exDe": "Der Nagel hält das Bild."
+      },
+      {
+       "de": "Schraube",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Schrauben",
+       "fr": "vis",
+       "en": "screw",
+       "ar": "فيس",
+       "exDe": "Hier fehlt eine Schraube."
+      },
+      {
+       "de": "Werkzeug",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Werkzeuge",
+       "fr": "outil",
+       "en": "tool",
+       "ar": "أداة",
+       "exDe": "Das Werkzeug ist im Keller."
+      },
+      {
+       "de": "Steckdose",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Steckdosen",
+       "fr": "prise électrique",
+       "en": "socket",
+       "ar": "بريز",
+       "exDe": "Wo ist hier eine Steckdose?"
+      },
+      {
+       "de": "Glühbirne",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Glühbirnen",
+       "fr": "ampoule",
+       "en": "light bulb",
+       "ar": "أمبولة",
+       "exDe": "Die Glühbirne ist kaputt."
+      },
+      {
+       "de": "saugen",
+       "pos": "VERB",
+       "fr": "passer l’aspirateur",
+       "en": "to vacuum",
+       "ar": "يعدّي الأسبيراتور",
+       "exDe": "Ich sauge das Wohnzimmer."
+      },
+      {
+       "de": "wischen",
+       "pos": "VERB",
+       "fr": "essuyer, passer la serpillière",
+       "en": "to wipe, to mop",
+       "ar": "يمسح",
+       "exDe": "Er wischt den Boden."
+      },
+      {
+       "de": "fegen",
+       "pos": "VERB",
+       "fr": "balayer",
+       "en": "to sweep",
+       "ar": "يكنس",
+       "exDe": "Ich fege den Hof."
+      },
+      {
+       "de": "abwaschen",
+       "pos": "VERB",
+       "fr": "faire la vaisselle",
+       "en": "to wash up",
+       "ar": "يغسل الماعون",
+       "exDe": "Heute waschen wir zusammen ab."
+      },
+      {
+       "de": "abtrocknen",
+       "pos": "VERB",
+       "fr": "essuyer, sécher",
+       "en": "to dry (dishes)",
+       "ar": "ينشّف",
+       "exDe": "Trocknest du bitte ab?"
+      },
+      {
+       "de": "tropfen",
+       "pos": "VERB",
+       "fr": "goutter",
+       "en": "to drip",
+       "ar": "يقطّر",
+       "exDe": "Der Hahn tropft die ganze Nacht."
+      },
+      {
+       "de": "heizen",
+       "pos": "VERB",
+       "fr": "chauffer",
+       "en": "to heat",
+       "ar": "يسخّن",
+       "exDe": "Wir heizen mit Gas."
+      },
+      {
+       "de": "lüften",
+       "pos": "VERB",
+       "fr": "aérer",
+       "en": "to air",
+       "ar": "يهوّي",
+       "exDe": "Man muss jeden Tag lüften."
+      },
+      {
+       "de": "einrichten",
+       "pos": "VERB",
+       "fr": "aménager, meubler",
+       "en": "to furnish",
+       "ar": "يفرش الدار",
+       "exDe": "Wir richten die Wohnung ein."
+      },
+      {
+       "de": "bohren",
+       "pos": "VERB",
+       "fr": "percer",
+       "en": "to drill",
+       "ar": "يثقب",
+       "exDe": "Sonntags darf man nicht bohren."
+      },
+      {
+       "de": "ordentlich",
+       "pos": "ADJECTIVE",
+       "fr": "rangé, soigneux",
+       "en": "tidy",
+       "ar": "منظّم",
+       "exDe": "Dein Zimmer ist sehr ordentlich."
+      },
+      {
+       "de": "schmal",
+       "pos": "ADJECTIVE",
+       "fr": "étroit",
+       "en": "narrow",
+       "ar": "ضيّق",
+       "exDe": "Der Flur ist schmal."
+      },
+      {
+       "de": "breit",
+       "pos": "ADJECTIVE",
+       "fr": "large",
+       "en": "wide",
+       "ar": "عريض",
+       "exDe": "Das Bett ist zwei Meter breit."
+      },
+      {
+       "de": "geräumig",
+       "pos": "ADJECTIVE",
+       "fr": "spacieux",
+       "en": "spacious",
+       "ar": "واسع",
+       "exDe": "Die Küche ist geräumig."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "der Hammer",
+         {
+          "fr": "marteau",
+          "en": "hammer",
+          "ar": "مطرقة"
+         }
+        ],
+        [
+         "abtrocknen",
+         {
+          "fr": "essuyer, sécher",
+          "en": "to dry (dishes)",
+          "ar": "ينشّف"
+         }
+        ],
+        [
+         "tropfen",
+         {
+          "fr": "goutter",
+          "en": "to drip",
+          "ar": "يقطّر"
+         }
+        ],
+        [
+         "der Nagel",
+         {
+          "fr": "clou, ongle",
+          "en": "nail",
+          "ar": "مسمار، ظفر"
+         }
+        ],
+        [
+         "der Lappen",
+         {
+          "fr": "chiffon",
+          "en": "cloth, rag",
+          "ar": "شوليقة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "der Wasserhahn",
+         {
+          "fr": "robinet",
+          "en": "tap",
+          "ar": "سبّالة"
+         }
+        ],
+        [
+         "die Pfanne",
+         {
+          "fr": "poêle",
+          "en": "pan",
+          "ar": "مقلة"
+         }
+        ],
+        [
+         "das Dachgeschoss",
+         {
+          "fr": "dernier étage, combles",
+          "en": "top floor",
+          "ar": "الطابق الفوقاني"
+         }
+        ],
+        [
+         "der Deckel",
+         {
+          "fr": "couvercle",
+          "en": "lid",
+          "ar": "مغطى"
+         }
+        ],
+        [
+         "die Glühbirne",
+         {
+          "fr": "ampoule",
+          "en": "light bulb",
+          "ar": "أمبولة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "breit",
+         {
+          "fr": "large",
+          "en": "wide",
+          "ar": "عريض"
+         }
+        ],
+        [
+         "das Spülbecken",
+         {
+          "fr": "évier",
+          "en": "sink",
+          "ar": "لافابو الكوجينة"
+         }
+        ],
+        [
+         "der Altbau",
+         {
+          "fr": "immeuble ancien",
+          "en": "old building",
+          "ar": "بناية قديمة"
+         }
+        ],
+        [
+         "das Werkzeug",
+         {
+          "fr": "outil",
+          "en": "tool",
+          "ar": "أداة"
+         }
+        ],
+        [
+         "der Staubsauger",
+         {
+          "fr": "aspirateur",
+          "en": "vacuum cleaner",
+          "ar": "أسبيراتور"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Opa schläft im ___. (fauteuil)",
+        "en": "Opa schläft im ___. (armchair)",
+        "ar": "Opa schläft im ___. (فوتاي)"
+       },
+       "ans": [
+        [
+         "Sessel"
+        ]
+       ],
+       "why": {
+        "fr": "der Sessel = fauteuil. Opa schläft im Sessel.",
+        "en": "der Sessel = armchair. Opa schläft im Sessel.",
+        "ar": "der Sessel = فوتاي. Opa schläft im Sessel."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Das Besteck ist in der ___. (tiroir)",
+        "en": "Das Besteck ist in der ___. (drawer)",
+        "ar": "Das Besteck ist in der ___. (مجرّ)"
+       },
+       "ans": [
+        [
+         "Schublade"
+        ]
+       ],
+       "why": {
+        "fr": "die Schublade = tiroir. Das Besteck ist in der Schublade.",
+        "en": "die Schublade = drawer. Das Besteck ist in der Schublade.",
+        "ar": "die Schublade = مجرّ. Das Besteck ist in der Schublade."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Ich wechsle die ___. (draps)",
+        "en": "Ich wechsle die ___. (bed linen)",
+        "ar": "Ich wechsle die ___. (ملاحف)"
+       },
+       "ans": [
+        [
+         "Bettwäsche"
+        ]
+       ],
+       "why": {
+        "fr": "die Bettwäsche = draps. Ich wechsle die Bettwäsche.",
+        "en": "die Bettwäsche = bed linen. Ich wechsle die Bettwäsche.",
+        "ar": "die Bettwäsche = ملاحف. Ich wechsle die Bettwäsche."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Dein Zimmer ist sehr ___. (rangé, soigneux)",
+        "en": "Dein Zimmer ist sehr ___. (tidy)",
+        "ar": "Dein Zimmer ist sehr ___. (منظّم)"
+       },
+       "ans": [
+        [
+         "ordentlich"
+        ]
+       ],
+       "why": {
+        "fr": "ordentlich = rangé, soigneux. Dein Zimmer ist sehr ordentlich.",
+        "en": "ordentlich = tidy. Dein Zimmer ist sehr ordentlich.",
+        "ar": "ordentlich = منظّم. Dein Zimmer ist sehr ordentlich."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Hier fehlt eine ___. (vis)",
+        "en": "Hier fehlt eine ___. (screw)",
+        "ar": "Hier fehlt eine ___. (فيس)"
+       },
+       "ans": [
+        [
+         "Schraube"
+        ]
+       ],
+       "why": {
+        "fr": "die Schraube = vis. Hier fehlt eine Schraube.",
+        "en": "die Schraube = screw. Hier fehlt eine Schraube.",
+        "ar": "die Schraube = فيس. Hier fehlt eine Schraube."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der Salat ist in der ___. (saladier, bol)",
+        "en": "Der Salat ist in der ___. (bowl)",
+        "ar": "Der Salat ist in der ___. (صحفة)"
+       },
+       "ans": [
+        [
+         "Schüssel"
+        ]
+       ],
+       "why": {
+        "fr": "die Schüssel = saladier, bol. Der Salat ist in der Schüssel.",
+        "en": "die Schüssel = bowl. Der Salat ist in der Schüssel.",
+        "ar": "die Schüssel = صحفة. Der Salat ist in der Schüssel."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "In deiner Wohnung funktioniert die Heizung nicht. Schreib eine E-Mail an deine Vermieterin Frau Böhm: Beschreib das Problem, sag, seit wann es besteht, und bitte um eine schnelle Reparatur. (ca. 60 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Réunion de colocation",
+        "en": "Flat-share meeting",
+        "ar": "اجتماع الكولوكاسيون"
+       },
+       "text": "Nora: So, wir müssen reden. Im Spülbecken steht seit Montag schmutziges Geschirr!\nTimo: Das ist nicht von mir. Ich habe meine Pfanne gestern abgewaschen.\nFarah: Die Töpfe sind von mir, tut mir leid. Ich hatte zwei Prüfungen.\nNora: Verstehe ich, aber wir brauchen klare Regeln. Außerdem hat seit drei Wochen niemand gesaugt. Unter dem Sofa wohnt schon der Staub!\nTimo: Ich schlage einen Putzplan vor. Jede Woche macht einer das Bad, einer die Küche und einer den Flur.\nFarah: Und wer bringt den Müll runter?\nTimo: Wer die Küche macht. Und wer es vergisst, kocht am Sonntag für alle.\nNora: Das gefällt mir! Aber bitte nicht wieder deine angebrannten Nudeln, Timo.\nFarah: Dann schreibe ich den Plan und hänge ihn an den Kühlschrank.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Wem gehört das schmutzige Geschirr?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Die Töpfe sind von mir, tut mir leid. »",
+          "en": "In the text: “Die Töpfe sind von mir, tut mir leid.”",
+          "ar": "في النص: «Die Töpfe sind von mir, tut mir leid.»"
+         },
+         "opts": [
+          "Farah",
+          "Timo",
+          "Nora"
+         ],
+         "ok": 0
+        },
+        {
+         "t": "mc",
+         "q": "Was passiert, wenn jemand seine Aufgabe vergisst?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Und wer es vergisst, kocht am Sonntag für alle. »",
+          "en": "In the text: “Und wer es vergisst, kocht am Sonntag für alle.”",
+          "ar": "في النص: «Und wer es vergisst, kocht am Sonntag für alle.»"
+         },
+         "opts": [
+          "Er muss ausziehen.",
+          "Er muss Geld bezahlen.",
+          "Er muss für die anderen kochen."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "tf",
+         "ok": true,
+         "q": {
+          "fr": "Vrai ou faux ? Timo kann nicht gut kochen.",
+          "en": "True or false? Timo kann nicht gut kochen.",
+          "ar": "صحيح ولا غالط؟ Timo kann nicht gut kochen."
+         },
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Aber bitte nicht wieder deine angebrannten Nudeln, Timo. »",
+          "en": "In the text: “Aber bitte nicht wieder deine angebrannten Nudeln, Timo.”",
+          "ar": "في النص: «Aber bitte nicht wieder deine angebrannten Nudeln, Timo.»"
+         }
+        }
+       ],
+       "voices": {
+        "Nora": "f",
+        "Timo": "m",
+        "Farah": "f"
+       },
+       "audio": "/audio/b1/wohnen-und-haushalt-1-d82f6d4f.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "Vivre dans 20 mètres carrés",
+        "en": "Living in 20 square metres",
+        "ar": "تسكن في 20 ميترو"
+       },
+       "text": "Sie sind klein, haben Räder und kosten weniger als ein Mittelklassewagen: sogenannte Tiny Houses. Lehrerin Sabine Krohn, 52, hat vor zwei Jahren ihre Vierzimmerwohnung aufgegeben und lebt seitdem auf 21 Quadratmetern. „Am schwersten war das Aussortieren“, erzählt sie. Zwei Drittel ihrer Sachen hat sie verschenkt oder verkauft. Behalten hat sie nur, was sie wirklich benutzt.\n\nIhr Bett liegt unter dem Dach, man erreicht es über eine schmale Leiter. Unter der Treppe verstecken sich Schubladen, und der Esstisch lässt sich an die Wand klappen. Geheizt wird mit einem kleinen Ofen. Die Stromrechnung beträgt im Monat kaum dreißig Euro.\n\nNicht alles ist romantisch: Im Winter friert manchmal die Wasserleitung ein, und für Gäste gibt es keinen Platz. Auch einen Stellplatz zu finden, ist kompliziert, denn in vielen Gemeinden ist dauerhaftes Wohnen auf Rädern nicht erlaubt. Sabine bereut trotzdem nichts: „Ich putze in zehn Minuten die ganze Wohnung. Den Rest des Tages gehört mir die Welt.“",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was fiel Sabine Krohn am schwersten?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « „Am schwersten war das Aussortieren“ »",
+          "en": "In the text: “„Am schwersten war das Aussortieren“”",
+          "ar": "في النص: «„Am schwersten war das Aussortieren“»"
+         },
+         "opts": [
+          "in der Höhe zu schlafen",
+          "sich von Dingen zu trennen",
+          "eine Leiter zu bauen"
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Welches Problem gibt es mit den Gemeinden?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « denn in vielen Gemeinden ist dauerhaftes Wohnen auf Rädern nicht erlaubt. »",
+          "en": "In the text: “denn in vielen Gemeinden ist dauerhaftes Wohnen auf Rädern nicht erlaubt.”",
+          "ar": "في النص: «denn in vielen Gemeinden ist dauerhaftes Wohnen auf Rädern nicht erlaubt.»"
+         },
+         "opts": [
+          "Die Häuser sind zu teuer.",
+          "Man darf dort oft nicht dauerhaft so wohnen.",
+          "Es gibt keinen Strom."
+         ],
+         "ok": 1
+        },
+        {
+         "t": "tf",
+         "ok": false,
+         "q": {
+          "fr": "Vrai ou faux ? Sabine möchte in ihre alte Wohnung zurück.",
+          "en": "True or false? Sabine möchte in ihre alte Wohnung zurück.",
+          "ar": "صحيح ولا غالط؟ Sabine möchte in ihre alte Wohnung zurück."
+         },
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Sabine bereut trotzdem nichts »",
+          "en": "In the text: “Sabine bereut trotzdem nichts”",
+          "ar": "في النص: «Sabine bereut trotzdem nichts»"
+         }
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « das Waschmittel » ?",
+         "en": "What does “das Waschmittel” mean?",
+         "ar": "شنوّة معناها «das Waschmittel»؟"
+        },
+        "opts": [
+         {
+          "fr": "dernier étage, combles",
+          "en": "top floor",
+          "ar": "الطابق الفوقاني"
+         },
+         {
+          "fr": "outil",
+          "en": "tool",
+          "ar": "أداة"
+         },
+         {
+          "fr": "ampoule",
+          "en": "light bulb",
+          "ar": "أمبولة"
+         },
+         {
+          "fr": "lessive",
+          "en": "detergent",
+          "ar": "صابون الغسيل"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "das Waschmittel = lessive. Das Waschmittel ist leer.",
+         "en": "das Waschmittel = detergent. Das Waschmittel ist leer.",
+         "ar": "das Waschmittel = صابون الغسيل. Das Waschmittel ist leer."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « geräumig » ?",
+         "en": "What does “geräumig” mean?",
+         "ar": "شنوّة معناها «geräumig»؟"
+        },
+        "opts": [
+         {
+          "fr": "étroit",
+          "en": "narrow",
+          "ar": "ضيّق"
+         },
+         {
+          "fr": "large",
+          "en": "wide",
+          "ar": "عريض"
+         },
+         {
+          "fr": "rangé, soigneux",
+          "en": "tidy",
+          "ar": "منظّم"
+         },
+         {
+          "fr": "spacieux",
+          "en": "spacious",
+          "ar": "واسع"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "geräumig = spacieux. Die Küche ist geräumig.",
+         "en": "geräumig = spacious. Die Küche ist geräumig.",
+         "ar": "geräumig = واسع. Die Küche ist geräumig."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Nachtruhe » ?",
+         "en": "What does “die Nachtruhe” mean?",
+         "ar": "شنوّة معناها «die Nachtruhe»؟"
+        },
+        "opts": [
+         {
+          "fr": "clou, ongle",
+          "en": "nail",
+          "ar": "مسمار، ظفر"
+         },
+         {
+          "fr": "seau",
+          "en": "bucket",
+          "ar": "سطل"
+         },
+         {
+          "fr": "prise électrique",
+          "en": "socket",
+          "ar": "بريز"
+         },
+         {
+          "fr": "repos nocturne",
+          "en": "night-time quiet",
+          "ar": "هدوء الليل"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "die Nachtruhe = repos nocturne. Ab zehn Uhr ist Nachtruhe.",
+         "en": "die Nachtruhe = night-time quiet. Ab zehn Uhr ist Nachtruhe.",
+         "ar": "die Nachtruhe = هدوء الليل. Ab zehn Uhr ist Nachtruhe."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Spülmaschine » ?",
+         "en": "What does “die Spülmaschine” mean?",
+         "ar": "شنوّة معناها «die Spülmaschine»؟"
+        },
+        "opts": [
+         {
+          "fr": "échelle",
+          "en": "ladder",
+          "ar": "سلّوم"
+         },
+         {
+          "fr": "lave-vaisselle",
+          "en": "dishwasher",
+          "ar": "ماكينة الماعون"
+         },
+         {
+          "fr": "oreiller",
+          "en": "pillow",
+          "ar": "مخدّة"
+         },
+         {
+          "fr": "vis",
+          "en": "screw",
+          "ar": "فيس"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "die Spülmaschine = lave-vaisselle. Räumst du die Spülmaschine aus?",
+         "en": "die Spülmaschine = dishwasher. Räumst du die Spülmaschine aus?",
+         "ar": "die Spülmaschine = ماكينة الماعون. Räumst du die Spülmaschine aus?"
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Topf » ?",
+         "en": "What does “der Topf” mean?",
+         "ar": "شنوّة معناها «der Topf»؟"
+        },
+        "opts": [
+         {
+          "fr": "casserole",
+          "en": "pot",
+          "ar": "طنجرة"
+         },
+         {
+          "fr": "seau",
+          "en": "bucket",
+          "ar": "سطل"
+         },
+         {
+          "fr": "four",
+          "en": "oven",
+          "ar": "فور"
+         },
+         {
+          "fr": "vaisselle",
+          "en": "dishes",
+          "ar": "ماعون"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "der Topf = casserole. Der Topf ist noch heiß.",
+         "en": "der Topf = pot. Der Topf ist noch heiß.",
+         "ar": "der Topf = طنجرة. Der Topf ist noch heiß."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Wir ___ mit Gas. (chauffer)",
+         "en": "Wir ___ mit Gas. (to heat)",
+         "ar": "Wir ___ mit Gas. (يسخّن)"
+        },
+        "ans": [
+         [
+          "heizen"
+         ]
+        ],
+        "why": {
+         "fr": "heizen = chauffer. Wir heizen mit Gas.",
+         "en": "heizen = to heat. Wir heizen mit Gas.",
+         "ar": "heizen = يسخّن. Wir heizen mit Gas."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der ___ ist voll Wasser. (seau)",
+         "en": "Der ___ ist voll Wasser. (bucket)",
+         "ar": "Der ___ ist voll Wasser. (سطل)"
+        },
+        "ans": [
+         [
+          "Eimer"
+         ]
+        ],
+        "why": {
+         "fr": "der Eimer = seau. Der Eimer ist voll Wasser.",
+         "en": "der Eimer = bucket. Der Eimer ist voll Wasser.",
+         "ar": "der Eimer = سطل. Der Eimer ist voll Wasser."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Im Bad hängt ein ___. (serviette (de toilette))",
+         "en": "Im Bad hängt ein ___. (towel)",
+         "ar": "Im Bad hängt ein ___. (منشفة)"
+        },
+        "ans": [
+         [
+          "Handtuch"
+         ]
+        ],
+        "why": {
+         "fr": "das Handtuch = serviette (de toilette). Im Bad hängt ein Handtuch.",
+         "en": "das Handtuch = towel. Im Bad hängt ein Handtuch.",
+         "ar": "das Handtuch = منشفة. Im Bad hängt ein Handtuch."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Auf dem Regal liegt ___. (poussière)",
+         "en": "Auf dem Regal liegt ___. (dust)",
+         "ar": "Auf dem Regal liegt ___. (غبار)"
+        },
+        "ans": [
+         [
+          "Staub"
+         ]
+        ],
+        "why": {
+         "fr": "der Staub = poussière. Auf dem Regal liegt Staub.",
+         "en": "der Staub = dust. Auf dem Regal liegt Staub.",
+         "ar": "der Staub = غبار. Auf dem Regal liegt Staub."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Man muss jeden Tag ___. (aérer)",
+         "en": "Man muss jeden Tag ___. (to air)",
+         "ar": "Man muss jeden Tag ___. (يهوّي)"
+        },
+        "ans": [
+         [
+          "lüften"
+         ]
+        ],
+        "why": {
+         "fr": "lüften = aérer. Man muss jeden Tag lüften.",
+         "en": "lüften = to air. Man muss jeden Tag lüften.",
+         "ar": "lüften = يهوّي. Man muss jeden Tag lüften."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "kochen-und-ernaehrung",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "Cuisiner et se nourrir",
+      "en": "Cooking and nutrition",
+      "ar": "الطبخ والتغذية"
+     },
+     "summary": {
+      "fr": "51 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "51 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "51 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nSur les emballages allemands, cherche **mit/ohne Schweinefleisch**, **halal**, **vegetarisch** ou **vegan**. **Mindestens haltbar bis** n’est pas une date limite : le produit est souvent encore bon après. **Zu verbrauchen bis**, sur la viande par exemple, est à respecter.\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nOn German packaging look for **mit/ohne Schweinefleisch**, **halal**, **vegetarisch** or **vegan**. **Mindestens haltbar bis** is a best-before date: the product is often still good afterwards. **Zu verbrauchen bis**, on meat for example, must be respected.\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nفي التغليف الألماني لوّج على **mit/ohne Schweinefleisch** و**halal** و**vegetarisch** ولا **vegan**. **Mindestens haltbar bis** موش تاريخ نهائي: المنتوج يبقى باهي أحيانا من بعد. أما **Zu verbrauchen bis**، مثلا على اللحم، لازم تحترمو.\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : cuisiner et se nourrir",
+        "en": "Understand and use the words of the topic: cooking and nutrition",
+        "ar": "تفهم وتستعمل كلمات الموضوع: الطبخ والتغذية"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ist da Schweinefleisch drin?",
+       "fr": "Est-ce qu’il y a du porc dedans ?",
+       "en": "Is there pork in it?",
+       "ar": "فيه لحم الحلّوف؟"
+      },
+      {
+       "de": "Ich vertrage keine Milch.",
+       "fr": "Je ne supporte pas le lait.",
+       "en": "I can’t tolerate milk.",
+       "ar": "الحليب ما يواتينيش."
+      },
+      {
+       "de": "Wie bereitet man das zu?",
+       "fr": "Comment est-ce qu’on prépare ça ?",
+       "en": "How do you prepare this?",
+       "ar": "كيفاش يتحضّر هذا؟"
+      },
+      {
+       "de": "Es schmeckt hervorragend!",
+       "fr": "C’est excellent !",
+       "en": "It tastes excellent!",
+       "ar": "بنين برشا!"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Zutat",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Zutaten",
+       "fr": "ingrédient",
+       "en": "ingredient",
+       "ar": "مكوّن",
+       "exDe": "Welche Zutaten brauchen wir?"
+      },
+      {
+       "de": "Gericht",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Gerichte",
+       "fr": "plat",
+       "en": "dish",
+       "ar": "طبق",
+       "exDe": "Das ist ein typisches Gericht."
+      },
+      {
+       "de": "Knoblauch",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "ail",
+       "en": "garlic",
+       "ar": "ثوم",
+       "exDe": "Ich mag viel Knoblauch."
+      },
+      {
+       "de": "Paprika",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Paprikas",
+       "fr": "poivron",
+       "en": "bell pepper",
+       "ar": "فلفل",
+       "exDe": "Schneide die Paprika klein."
+      },
+      {
+       "de": "Karotte",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Karotten",
+       "fr": "carotte",
+       "en": "carrot",
+       "ar": "سفنّارية",
+       "exDe": "Kaninchen mögen Karotten."
+      },
+      {
+       "de": "Kohl",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "chou",
+       "en": "cabbage",
+       "ar": "كرنب",
+       "exDe": "Kohl ist ein Wintergemüse."
+      },
+      {
+       "de": "Spinat",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "épinards",
+       "en": "spinach",
+       "ar": "سبناخ",
+       "exDe": "Spinat enthält Eisen."
+      },
+      {
+       "de": "Bohne",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Bohnen",
+       "fr": "haricot",
+       "en": "bean",
+       "ar": "لوبية",
+       "exDe": "Die Bohnen müssen lange kochen."
+      },
+      {
+       "de": "Linse",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Linsen",
+       "fr": "lentille",
+       "en": "lentil",
+       "ar": "عدس",
+       "exDe": "Heute gibt es Linsensuppe."
+      },
+      {
+       "de": "Erbse",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Erbsen",
+       "fr": "petit pois",
+       "en": "pea",
+       "ar": "جلبانة",
+       "exDe": "Erbsen sind grün."
+      },
+      {
+       "de": "Nuss",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Nüsse",
+       "fr": "noix",
+       "en": "nut",
+       "ar": "لوز وجوز",
+       "exDe": "Ich esse gern Nüsse."
+      },
+      {
+       "de": "Traube",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Trauben",
+       "fr": "raisin",
+       "en": "grape",
+       "ar": "عنب",
+       "exDe": "Die Trauben sind süß."
+      },
+      {
+       "de": "Birne",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Birnen",
+       "fr": "poire",
+       "en": "pear",
+       "ar": "إنجاص",
+       "exDe": "Die Birne ist reif."
+      },
+      {
+       "de": "Kirsche",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Kirschen",
+       "fr": "cerise",
+       "en": "cherry",
+       "ar": "حبّ الملوك",
+       "exDe": "Im Juni gibt es Kirschen."
+      },
+      {
+       "de": "Pfirsich",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Pfirsiche",
+       "fr": "pêche",
+       "en": "peach",
+       "ar": "خوخ",
+       "exDe": "Der Pfirsich ist saftig."
+      },
+      {
+       "de": "Melone",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Melonen",
+       "fr": "melon, pastèque",
+       "en": "melon",
+       "ar": "بطّيخ، دلّاع",
+       "exDe": "Im Sommer essen wir Melone."
+      },
+      {
+       "de": "Gewürz",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Gewürze",
+       "fr": "épice",
+       "en": "spice",
+       "ar": "بهارات",
+       "exDe": "Das Gewürz kommt aus Indien."
+      },
+      {
+       "de": "Pfeffer",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "poivre",
+       "en": "pepper",
+       "ar": "فلفل أكحل",
+       "exDe": "Noch etwas Pfeffer?"
+      },
+      {
+       "de": "Essig",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "vinaigre",
+       "en": "vinegar",
+       "ar": "خلّ",
+       "exDe": "Essig und Öl stehen auf dem Tisch."
+      },
+      {
+       "de": "Soße",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Soßen",
+       "fr": "sauce",
+       "en": "sauce",
+       "ar": "صلصة",
+       "exDe": "Die Soße ist zu dick."
+      },
+      {
+       "de": "Sahne",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "crème",
+       "en": "cream",
+       "ar": "كريمة",
+       "exDe": "Kaffee mit Sahne, bitte."
+      },
+      {
+       "de": "Teig",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Teige",
+       "fr": "pâte",
+       "en": "dough",
+       "ar": "عجينة",
+       "exDe": "Der Teig muss ruhen."
+      },
+      {
+       "de": "Lammfleisch",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "viande d’agneau",
+       "en": "lamb",
+       "ar": "لحم علّوش",
+       "exDe": "Zum Couscous gibt es Lammfleisch."
+      },
+      {
+       "de": "Geflügel",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "volaille",
+       "en": "poultry",
+       "ar": "دجاج وبيبي",
+       "exDe": "Geflügel ist mager."
+      },
+      {
+       "de": "Eiweiß",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "protéine, blanc d’œuf",
+       "en": "protein, egg white",
+       "ar": "بروتين، بياض العظم",
+       "exDe": "Fisch enthält viel Eiweiß."
+      },
+      {
+       "de": "Fett",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Fette",
+       "fr": "graisse",
+       "en": "fat",
+       "ar": "شحم",
+       "exDe": "Chips enthalten viel Fett."
+      },
+      {
+       "de": "Vitamin",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Vitamine",
+       "fr": "vitamine",
+       "en": "vitamin",
+       "ar": "فيتامين",
+       "exDe": "Orangen haben viel Vitamin C."
+      },
+      {
+       "de": "Ernährung",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "alimentation",
+       "en": "nutrition, diet",
+       "ar": "تغذية",
+       "exDe": "Gesunde Ernährung ist wichtig."
+      },
+      {
+       "de": "Diät",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Diäten",
+       "fr": "régime",
+       "en": "diet",
+       "ar": "ريجيم",
+       "exDe": "Sie macht eine Diät."
+      },
+      {
+       "de": "Fertiggericht",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Fertiggerichte",
+       "fr": "plat préparé",
+       "en": "ready meal",
+       "ar": "ماكلة حاضرة",
+       "exDe": "Fertiggerichte sind oft salzig."
+      },
+      {
+       "de": "Portion",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Portionen",
+       "fr": "portion",
+       "en": "portion",
+       "ar": "بورسيون",
+       "exDe": "Eine kleine Portion, bitte."
+      },
+      {
+       "de": "Scheibe",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Scheiben",
+       "fr": "tranche",
+       "en": "slice",
+       "ar": "شريحة",
+       "exDe": "Zwei Scheiben Brot, bitte."
+      },
+      {
+       "de": "Geschmack",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Geschmäcke",
+       "fr": "goût",
+       "en": "taste",
+       "ar": "طعم، ذوق",
+       "exDe": "Das ist nicht mein Geschmack."
+      },
+      {
+       "de": "Imbiss",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Imbisse",
+       "fr": "snack-bar, en-cas",
+       "en": "snack bar, snack",
+       "ar": "كسكروت",
+       "exDe": "Am Imbiss gibt es Falafel."
+      },
+      {
+       "de": "schälen",
+       "pos": "VERB",
+       "fr": "éplucher",
+       "en": "to peel",
+       "ar": "يقشّر",
+       "exDe": "Ich schäle die Kartoffeln."
+      },
+      {
+       "de": "hacken",
+       "pos": "VERB",
+       "fr": "hacher",
+       "en": "to chop",
+       "ar": "يفرم",
+       "exDe": "Zwiebeln fein hacken."
+      },
+      {
+       "de": "braten",
+       "pos": "VERB",
+       "fr": "poêler, rôtir",
+       "en": "to fry, to roast",
+       "ar": "يقلي",
+       "exDe": "Das Fleisch fünf Minuten braten."
+      },
+      {
+       "de": "würzen",
+       "pos": "VERB",
+       "fr": "assaisonner",
+       "en": "to season",
+       "ar": "يحطّ البهارات",
+       "exDe": "Mit Salz und Pfeffer würzen."
+      },
+      {
+       "de": "umrühren",
+       "pos": "VERB",
+       "fr": "remuer",
+       "en": "to stir",
+       "ar": "يحرّك",
+       "exDe": "Bitte gut umrühren!"
+      },
+      {
+       "de": "erhitzen",
+       "pos": "VERB",
+       "fr": "faire chauffer",
+       "en": "to heat up",
+       "ar": "يسخّن",
+       "exDe": "Das Öl in der Pfanne erhitzen."
+      },
+      {
+       "de": "kühlen",
+       "pos": "VERB",
+       "fr": "refroidir",
+       "en": "to cool",
+       "ar": "يبرّد",
+       "exDe": "Der Saft muss gekühlt werden."
+      },
+      {
+       "de": "zubereiten",
+       "pos": "VERB",
+       "fr": "préparer (un plat)",
+       "en": "to prepare",
+       "ar": "يحضّر (ماكلة)",
+       "exDe": "Sie bereitet das Essen zu."
+      },
+      {
+       "de": "satt werden",
+       "pos": "VERB",
+       "fr": "manger à sa faim",
+       "en": "to get full",
+       "ar": "يشبع",
+       "exDe": "Davon werde ich nicht satt."
+      },
+      {
+       "de": "scharf",
+       "pos": "ADJECTIVE",
+       "fr": "épicé, tranchant",
+       "en": "spicy, sharp",
+       "ar": "حارّ",
+       "exDe": "Harissa ist sehr scharf."
+      },
+      {
+       "de": "süß",
+       "pos": "ADJECTIVE",
+       "fr": "sucré, mignon",
+       "en": "sweet, cute",
+       "ar": "حلو",
+       "exDe": "Der Tee ist zu süß."
+      },
+      {
+       "de": "salzig",
+       "pos": "ADJECTIVE",
+       "fr": "salé",
+       "en": "salty",
+       "ar": "مالح",
+       "exDe": "Die Suppe ist salzig."
+      },
+      {
+       "de": "sauer",
+       "pos": "ADJECTIVE",
+       "fr": "acide, fâché",
+       "en": "sour, angry",
+       "ar": "قارص",
+       "exDe": "Zitronen sind sauer."
+      },
+      {
+       "de": "bitter",
+       "pos": "ADJECTIVE",
+       "fr": "amer",
+       "en": "bitter",
+       "ar": "مرّ",
+       "exDe": "Der Kaffee schmeckt bitter."
+      },
+      {
+       "de": "roh",
+       "pos": "ADJECTIVE",
+       "fr": "cru",
+       "en": "raw",
+       "ar": "نيّ",
+       "exDe": "Der Fisch ist noch roh."
+      },
+      {
+       "de": "satt",
+       "pos": "ADJECTIVE",
+       "fr": "rassasié",
+       "en": "full",
+       "ar": "شبعان",
+       "exDe": "Danke, ich bin satt."
+      },
+      {
+       "de": "haltbar",
+       "pos": "ADJECTIVE",
+       "fr": "qui se conserve",
+       "en": "non-perishable",
+       "ar": "يتحفظ",
+       "exDe": "Die Milch ist bis Mai haltbar."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "süß",
+         {
+          "fr": "sucré, mignon",
+          "en": "sweet, cute",
+          "ar": "حلو"
+         }
+        ],
+        [
+         "das Fertiggericht",
+         {
+          "fr": "plat préparé",
+          "en": "ready meal",
+          "ar": "ماكلة حاضرة"
+         }
+        ],
+        [
+         "schälen",
+         {
+          "fr": "éplucher",
+          "en": "to peel",
+          "ar": "يقشّر"
+         }
+        ],
+        [
+         "der Teig",
+         {
+          "fr": "pâte",
+          "en": "dough",
+          "ar": "عجينة"
+         }
+        ],
+        [
+         "die Erbse",
+         {
+          "fr": "petit pois",
+          "en": "pea",
+          "ar": "جلبانة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "die Karotte",
+         {
+          "fr": "carotte",
+          "en": "carrot",
+          "ar": "سفنّارية"
+         }
+        ],
+        [
+         "die Bohne",
+         {
+          "fr": "haricot",
+          "en": "bean",
+          "ar": "لوبية"
+         }
+        ],
+        [
+         "erhitzen",
+         {
+          "fr": "faire chauffer",
+          "en": "to heat up",
+          "ar": "يسخّن"
+         }
+        ],
+        [
+         "kühlen",
+         {
+          "fr": "refroidir",
+          "en": "to cool",
+          "ar": "يبرّد"
+         }
+        ],
+        [
+         "die Paprika",
+         {
+          "fr": "poivron",
+          "en": "bell pepper",
+          "ar": "فلفل"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "die Sahne",
+         {
+          "fr": "crème",
+          "en": "cream",
+          "ar": "كريمة"
+         }
+        ],
+        [
+         "die Kirsche",
+         {
+          "fr": "cerise",
+          "en": "cherry",
+          "ar": "حبّ الملوك"
+         }
+        ],
+        [
+         "roh",
+         {
+          "fr": "cru",
+          "en": "raw",
+          "ar": "نيّ"
+         }
+        ],
+        [
+         "das Geflügel",
+         {
+          "fr": "volaille",
+          "en": "poultry",
+          "ar": "دجاج وبيبي"
+         }
+        ],
+        [
+         "die Nuss",
+         {
+          "fr": "noix",
+          "en": "nut",
+          "ar": "لوز وجوز"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der ___ ist saftig. (pêche)",
+        "en": "Der ___ ist saftig. (peach)",
+        "ar": "Der ___ ist saftig. (خوخ)"
+       },
+       "ans": [
+        [
+         "Pfirsich"
+        ]
+       ],
+       "why": {
+        "fr": "der Pfirsich = pêche. Der Pfirsich ist saftig.",
+        "en": "der Pfirsich = peach. Der Pfirsich ist saftig.",
+        "ar": "der Pfirsich = خوخ. Der Pfirsich ist saftig."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Ich mag viel ___. (ail)",
+        "en": "Ich mag viel ___. (garlic)",
+        "ar": "Ich mag viel ___. (ثوم)"
+       },
+       "ans": [
+        [
+         "Knoblauch"
+        ]
+       ],
+       "why": {
+        "fr": "der Knoblauch = ail. Ich mag viel Knoblauch.",
+        "en": "der Knoblauch = garlic. Ich mag viel Knoblauch.",
+        "ar": "der Knoblauch = ثوم. Ich mag viel Knoblauch."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Am ___ gibt es Falafel. (snack-bar, en-cas)",
+        "en": "Am ___ gibt es Falafel. (snack bar, snack)",
+        "ar": "Am ___ gibt es Falafel. (كسكروت)"
+       },
+       "ans": [
+        [
+         "Imbiss"
+        ]
+       ],
+       "why": {
+        "fr": "der Imbiss = snack-bar, en-cas. Am Imbiss gibt es Falafel.",
+        "en": "der Imbiss = snack bar, snack. Am Imbiss gibt es Falafel.",
+        "ar": "der Imbiss = كسكروت. Am Imbiss gibt es Falafel."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die Suppe ist ___. (salé)",
+        "en": "Die Suppe ist ___. (salty)",
+        "ar": "Die Suppe ist ___. (مالح)"
+       },
+       "ans": [
+        [
+         "salzig"
+        ]
+       ],
+       "why": {
+        "fr": "salzig = salé. Die Suppe ist salzig.",
+        "en": "salzig = salty. Die Suppe ist salzig.",
+        "ar": "salzig = مالح. Die Suppe ist salzig."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Zitronen sind ___. (acide, fâché)",
+        "en": "Zitronen sind ___. (sour, angry)",
+        "ar": "Zitronen sind ___. (قارص)"
+       },
+       "ans": [
+        [
+         "sauer"
+        ]
+       ],
+       "why": {
+        "fr": "sauer = acide, fâché. Zitronen sind sauer.",
+        "en": "sauer = sour, angry. Zitronen sind sauer.",
+        "ar": "sauer = قارص. Zitronen sind sauer."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Gesunde ___ ist wichtig. (alimentation)",
+        "en": "Gesunde ___ ist wichtig. (nutrition, diet)",
+        "ar": "Gesunde ___ ist wichtig. (تغذية)"
+       },
+       "ans": [
+        [
+         "Ernährung"
+        ]
+       ],
+       "why": {
+        "fr": "die Ernährung = alimentation. Gesunde Ernährung ist wichtig.",
+        "en": "die Ernährung = nutrition, diet. Gesunde Ernährung ist wichtig.",
+        "ar": "die Ernährung = تغذية. Gesunde Ernährung ist wichtig."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Ein deutscher Freund möchte ein Gericht aus deiner Heimat kochen. Schreib ihm das Rezept in einer E-Mail: Welche Zutaten braucht er, was macht er zuerst, was danach, und wann isst man dieses Gericht? (ca. 80 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Recette à la radio : la chakchouka",
+        "en": "Recipe on the radio: shakshuka",
+        "ar": "وصفة في الراديو: الشكشوكة"
+       },
+       "text": "Moderatorin: Heute kocht Küchenchef Nizar mit uns eine Schakschuka. Was brauchen wir dafür?\nKoch: Nur einfache Zutaten: zwei Zwiebeln, drei Knoblauchzehen, zwei Paprika, eine Dose Tomaten, vier Eier und Gewürze.\nModeratorin: Und wie geht es los?\nKoch: Die Zwiebeln fein hacken und in Olivenöl goldbraun braten. Dann Knoblauch und Paprika dazugeben. Nach fünf Minuten kommen die Tomaten und ein Löffel Harissa hinein.\nModeratorin: Harissa? Ist das nicht furchtbar scharf?\nKoch: Für deutsche Gäste nehme ich einen halben Löffel! Jetzt alles fünfzehn Minuten bei mittlerer Hitze köcheln lassen. Dann mit dem Löffel vier kleine Löcher machen und die Eier hineinschlagen.\nModeratorin: Muss man noch umrühren?\nKoch: Auf keinen Fall! Deckel drauf und fünf Minuten warten. Das Eiweiß soll fest sein, das Eigelb noch weich. Dazu isst man frisches Brot, und zwar ohne Besteck, direkt aus der Pfanne.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Wann kommen die Tomaten in die Pfanne?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Dann Knoblauch und Paprika dazugeben. Nach fünf Minuten kommen die Tomaten »",
+          "en": "In the text: “Dann Knoblauch und Paprika dazugeben. Nach fünf Minuten kommen die Tomaten”",
+          "ar": "في النص: «Dann Knoblauch und Paprika dazugeben. Nach fünf Minuten kommen die Tomaten»"
+         },
+         "opts": [
+          "nach Zwiebeln, Knoblauch und Paprika",
+          "ganz am Anfang",
+          "nach den Eiern"
+         ],
+         "ok": 0
+        },
+        {
+         "t": "mc",
+         "q": "Was darf man nicht machen, wenn die Eier in der Pfanne sind?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Muss man noch umrühren? Auf keinen Fall! »",
+          "en": "In the text: “Muss man noch umrühren? Auf keinen Fall!”",
+          "ar": "في النص: «Muss man noch umrühren? Auf keinen Fall!»"
+         },
+         "opts": [
+          "warten",
+          "umrühren",
+          "den Deckel benutzen"
+         ],
+         "ok": 1
+        },
+        {
+         "t": "tf",
+         "ok": true,
+         "q": {
+          "fr": "Vrai ou faux ? Nizar kocht für Deutsche weniger scharf.",
+          "en": "True or false? Nizar kocht für Deutsche weniger scharf.",
+          "ar": "صحيح ولا غالط؟ Nizar kocht für Deutsche weniger scharf."
+         },
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Für deutsche Gäste nehme ich einen halben Löffel! »",
+          "en": "In the text: “Für deutsche Gäste nehme ich einen halben Löffel!”",
+          "ar": "في النص: «Für deutsche Gäste nehme ich einen halben Löffel!»"
+         }
+        }
+       ],
+       "voices": {
+        "Moderatorin": "f",
+        "Koch": "m"
+       },
+       "audio": "/audio/b1/kochen-und-ernaehrung-1-f39d20b7.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "Trop de sucre ?",
+        "en": "Too much sugar?",
+        "ar": "برشا سكّر؟"
+       },
+       "text": "Ein Glas Cola, ein Fruchtjoghurt und ein Schokoriegel: Damit hat man die empfohlene Tagesmenge an Zucker schon überschritten. Die Weltgesundheitsorganisation rät Erwachsenen, höchstens fünfzig Gramm pro Tag zu essen, besser nur fünfundzwanzig. In Deutschland sind es im Durchschnitt deutlich mehr.\n\nDas Problem ist der versteckte Zucker. Er steckt in Ketchup, in Fertiggerichten, sogar in Wurst und Brot. Auf der Packung steht oft nicht „Zucker“, sondern Glukosesirup, Dextrose oder Maltose. Ernährungsberaterin Jule Ott gibt einen einfachen Rat: „Lesen Sie die Zutatenliste. Was vorne steht, ist am meisten enthalten.“\n\nGanz auf Süßes zu verzichten, hält sie für unrealistisch. Besser sei es, sich langsam umzugewöhnen: den Naturjoghurt mit frischen Früchten selbst mischen, den Tee jede Woche etwas weniger süßen. „Nach einem Monat schmeckt Ihnen die alte Menge nicht mehr“, verspricht sie. Und Honig? Der ist zwar natürlich, für den Körper macht das aber kaum einen Unterschied.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was meint der Text mit „verstecktem Zucker“?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Er steckt in Ketchup, in Fertiggerichten, sogar in Wurst und Brot. »",
+          "en": "In the text: “Er steckt in Ketchup, in Fertiggerichten, sogar in Wurst und Brot.”",
+          "ar": "في النص: «Er steckt in Ketchup, in Fertiggerichten, sogar in Wurst und Brot.»"
+         },
+         "opts": [
+          "Zucker in Obst",
+          "Zucker in Produkten, in denen man ihn nicht erwartet",
+          "Zucker in Honig"
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Welchen Rat gibt Jule Ott?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Besser sei es, sich langsam umzugewöhnen »",
+          "en": "In the text: “Besser sei es, sich langsam umzugewöhnen”",
+          "ar": "في النص: «Besser sei es, sich langsam umzugewöhnen»"
+         },
+         "opts": [
+          "nie wieder Süßes zu essen",
+          "den Zucker langsam zu reduzieren",
+          "Honig statt Zucker zu nehmen"
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Was steht am Anfang der Zutatenliste?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « „Lesen Sie die Zutatenliste. Was vorne steht, ist am meisten enthalten.“ »",
+          "en": "In the text: “„Lesen Sie die Zutatenliste. Was vorne steht, ist am meisten enthalten.“”",
+          "ar": "في النص: «„Lesen Sie die Zutatenliste. Was vorne steht, ist am meisten enthalten.“»"
+         },
+         "opts": [
+          "das, was am meisten enthalten ist",
+          "das Gesündeste",
+          "das Teuerste"
+         ],
+         "ok": 0
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « umrühren » ?",
+         "en": "What does “umrühren” mean?",
+         "ar": "شنوّة معناها «umrühren»؟"
+        },
+        "opts": [
+         {
+          "fr": "refroidir",
+          "en": "to cool",
+          "ar": "يبرّد"
+         },
+         {
+          "fr": "poêler, rôtir",
+          "en": "to fry, to roast",
+          "ar": "يقلي"
+         },
+         {
+          "fr": "remuer",
+          "en": "to stir",
+          "ar": "يحرّك"
+         },
+         {
+          "fr": "faire chauffer",
+          "en": "to heat up",
+          "ar": "يسخّن"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "umrühren = remuer. Bitte gut umrühren!",
+         "en": "umrühren = to stir. Bitte gut umrühren!",
+         "ar": "umrühren = يحرّك. Bitte gut umrühren!"
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Diät » ?",
+         "en": "What does “die Diät” mean?",
+         "ar": "شنوّة معناها «die Diät»؟"
+        },
+        "opts": [
+         {
+          "fr": "tranche",
+          "en": "slice",
+          "ar": "شريحة"
+         },
+         {
+          "fr": "régime",
+          "en": "diet",
+          "ar": "ريجيم"
+         },
+         {
+          "fr": "graisse",
+          "en": "fat",
+          "ar": "شحم"
+         },
+         {
+          "fr": "protéine, blanc d’œuf",
+          "en": "protein, egg white",
+          "ar": "بروتين، بياض العظم"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "die Diät = régime. Sie macht eine Diät.",
+         "en": "die Diät = diet. Sie macht eine Diät.",
+         "ar": "die Diät = ريجيم. Sie macht eine Diät."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Portion » ?",
+         "en": "What does “die Portion” mean?",
+         "ar": "شنوّة معناها «die Portion»؟"
+        },
+        "opts": [
+         {
+          "fr": "portion",
+          "en": "portion",
+          "ar": "بورسيون"
+         },
+         {
+          "fr": "pêche",
+          "en": "peach",
+          "ar": "خوخ"
+         },
+         {
+          "fr": "noix",
+          "en": "nut",
+          "ar": "لوز وجوز"
+         },
+         {
+          "fr": "vinaigre",
+          "en": "vinegar",
+          "ar": "خلّ"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "die Portion = portion. Eine kleine Portion, bitte.",
+         "en": "die Portion = portion. Eine kleine Portion, bitte.",
+         "ar": "die Portion = بورسيون. Eine kleine Portion, bitte."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « das Gewürz » ?",
+         "en": "What does “das Gewürz” mean?",
+         "ar": "شنوّة معناها «das Gewürz»؟"
+        },
+        "opts": [
+         {
+          "fr": "plat",
+          "en": "dish",
+          "ar": "طبق"
+         },
+         {
+          "fr": "poivron",
+          "en": "bell pepper",
+          "ar": "فلفل"
+         },
+         {
+          "fr": "épinards",
+          "en": "spinach",
+          "ar": "سبناخ"
+         },
+         {
+          "fr": "épice",
+          "en": "spice",
+          "ar": "بهارات"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "das Gewürz = épice. Das Gewürz kommt aus Indien.",
+         "en": "das Gewürz = spice. Das Gewürz kommt aus Indien.",
+         "ar": "das Gewürz = بهارات. Das Gewürz kommt aus Indien."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Traube » ?",
+         "en": "What does “die Traube” mean?",
+         "ar": "شنوّة معناها «die Traube»؟"
+        },
+        "opts": [
+         {
+          "fr": "poivron",
+          "en": "bell pepper",
+          "ar": "فلفل"
+         },
+         {
+          "fr": "melon, pastèque",
+          "en": "melon",
+          "ar": "بطّيخ، دلّاع"
+         },
+         {
+          "fr": "raisin",
+          "en": "grape",
+          "ar": "عنب"
+         },
+         {
+          "fr": "ingrédient",
+          "en": "ingredient",
+          "ar": "مكوّن"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "die Traube = raisin. Die Trauben sind süß.",
+         "en": "die Traube = grape. Die Trauben sind süß.",
+         "ar": "die Traube = عنب. Die Trauben sind süß."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Zwiebeln fein ___. (hacher)",
+         "en": "Zwiebeln fein ___. (to chop)",
+         "ar": "Zwiebeln fein ___. (يفرم)"
+        },
+        "ans": [
+         [
+          "hacken"
+         ]
+        ],
+        "why": {
+         "fr": "hacken = hacher. Zwiebeln fein hacken.",
+         "en": "hacken = to chop. Zwiebeln fein hacken.",
+         "ar": "hacken = يفرم. Zwiebeln fein hacken."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Das Fleisch fünf Minuten ___. (poêler, rôtir)",
+         "en": "Das Fleisch fünf Minuten ___. (to fry, to roast)",
+         "ar": "Das Fleisch fünf Minuten ___. (يقلي)"
+        },
+        "ans": [
+         [
+          "braten"
+         ]
+        ],
+        "why": {
+         "fr": "braten = poêler, rôtir. Das Fleisch fünf Minuten braten.",
+         "en": "braten = to fry, to roast. Das Fleisch fünf Minuten braten.",
+         "ar": "braten = يقلي. Das Fleisch fünf Minuten braten."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Die Milch ist bis Mai ___. (qui se conserve)",
+         "en": "Die Milch ist bis Mai ___. (non-perishable)",
+         "ar": "Die Milch ist bis Mai ___. (يتحفظ)"
+        },
+        "ans": [
+         [
+          "haltbar"
+         ]
+        ],
+        "why": {
+         "fr": "haltbar = qui se conserve. Die Milch ist bis Mai haltbar.",
+         "en": "haltbar = non-perishable. Die Milch ist bis Mai haltbar.",
+         "ar": "haltbar = يتحفظ. Die Milch ist bis Mai haltbar."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Die ___ ist reif. (poire)",
+         "en": "Die ___ ist reif. (pear)",
+         "ar": "Die ___ ist reif. (إنجاص)"
+        },
+        "ans": [
+         [
+          "Birne"
+         ]
+        ],
+        "why": {
+         "fr": "die Birne = poire. Die Birne ist reif.",
+         "en": "die Birne = pear. Die Birne ist reif.",
+         "ar": "die Birne = إنجاص. Die Birne ist reif."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Die ___ ist zu dick. (sauce)",
+         "en": "Die ___ ist zu dick. (sauce)",
+         "ar": "Die ___ ist zu dick. (صلصة)"
+        },
+        "ans": [
+         [
+          "Soße"
+         ]
+        ],
+        "why": {
+         "fr": "die Soße = sauce. Die Soße ist zu dick.",
+         "en": "die Soße = sauce. Die Soße ist zu dick.",
+         "ar": "die Soße = صلصة. Die Soße ist zu dick."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "kleidung-und-einkaufen",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "Vêtements et achats",
+      "en": "Clothes and shopping",
+      "ar": "اللبسة والشري"
+     },
+     "summary": {
+      "fr": "48 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "48 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "48 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nUn achat **en magasin** ne donne pas droit à un remboursement si l’article n’a pas de défaut : c’est la boutique qui décide (**Umtausch**). **En ligne**, tu as 14 jours pour changer d’avis (**Widerrufsrecht**). Garde toujours le **Kassenbon**.\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nWith goods bought **in a shop** there is no right to a refund unless they are faulty: it is up to the shop (**Umtausch**). **Online**, you have 14 days to change your mind (**Widerrufsrecht**). Always keep the **Kassenbon** (receipt).\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nكي تشري **من الحانوت** ما عندكش حقّ ترجّع فلوسك كان السلعة ما فيهاش عيب: الحانوت هو اللي يقرّر (**Umtausch**). **أونلاين** عندك 14 يوم باش تبدّل رايك (**Widerrufsrecht**). ديما خلّي عندك **Kassenbon**.\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : vêtements et achats",
+        "en": "Understand and use the words of the topic: clothes and shopping",
+        "ar": "تفهم وتستعمل كلمات الموضوع: اللبسة والشري"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Haben Sie das auch eine Nummer größer?",
+       "fr": "L’avez-vous une taille au-dessus ?",
+       "en": "Do you have this one size bigger?",
+       "ar": "عندكم منّو نمرو أكبر؟"
+      },
+      {
+       "de": "Kann ich das umtauschen?",
+       "fr": "Puis-je l’échanger ?",
+       "en": "Can I exchange this?",
+       "ar": "ننجّم نبدّلو؟"
+      },
+      {
+       "de": "Ich schaue mich nur um.",
+       "fr": "Je regarde seulement.",
+       "en": "I’m just looking.",
+       "ar": "نتفرّج برك."
+      },
+      {
+       "de": "Das Hemd sitzt nicht richtig.",
+       "fr": "La chemise ne tombe pas bien.",
+       "en": "The shirt doesn’t fit properly.",
+       "ar": "السورية ما جاتش مليح."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Ärmel",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Ärmel",
+       "fr": "manche",
+       "en": "sleeve",
+       "ar": "كمّ",
+       "exDe": "Die Ärmel sind zu lang."
+      },
+      {
+       "de": "Kragen",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Kragen",
+       "fr": "col",
+       "en": "collar",
+       "ar": "كول",
+       "exDe": "Der Kragen ist schmutzig."
+      },
+      {
+       "de": "Kapuze",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Kapuzen",
+       "fr": "capuche",
+       "en": "hood",
+       "ar": "قبّوسة",
+       "exDe": "Die Jacke hat eine Kapuze."
+      },
+      {
+       "de": "Reißverschluss",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Reißverschlüsse",
+       "fr": "fermeture éclair",
+       "en": "zip",
+       "ar": "سوستة",
+       "exDe": "Der Reißverschluss klemmt."
+      },
+      {
+       "de": "Strumpfhose",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Strumpfhosen",
+       "fr": "collant",
+       "en": "tights",
+       "ar": "كولون",
+       "exDe": "Im Winter trage ich eine Strumpfhose."
+      },
+      {
+       "de": "Unterwäsche",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "sous-vêtements",
+       "en": "underwear",
+       "ar": "لبسة داخلية",
+       "exDe": "Unterwäsche kann man nicht umtauschen."
+      },
+      {
+       "de": "Schlafanzug",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Schlafanzüge",
+       "fr": "pyjama",
+       "en": "pyjamas",
+       "ar": "بيجامة",
+       "exDe": "Er ist noch im Schlafanzug."
+      },
+      {
+       "de": "Bademantel",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Bademäntel",
+       "fr": "peignoir",
+       "en": "bathrobe",
+       "ar": "روب دو شومبر",
+       "exDe": "Der Bademantel hängt im Bad."
+      },
+      {
+       "de": "Badeanzug",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Badeanzüge",
+       "fr": "maillot de bain",
+       "en": "swimsuit",
+       "ar": "مايو",
+       "exDe": "Vergiss den Badeanzug nicht!"
+      },
+      {
+       "de": "Sandale",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Sandalen",
+       "fr": "sandale",
+       "en": "sandal",
+       "ar": "صندال",
+       "exDe": "Im Sommer trage ich Sandalen."
+      },
+      {
+       "de": "Turnschuh",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Turnschuhe",
+       "fr": "basket",
+       "en": "trainer",
+       "ar": "سبادري",
+       "exDe": "Ich brauche neue Turnschuhe."
+      },
+      {
+       "de": "Tuch",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Tücher",
+       "fr": "foulard, tissu",
+       "en": "scarf, cloth",
+       "ar": "فولارة",
+       "exDe": "Sie trägt ein buntes Tuch."
+      },
+      {
+       "de": "Schal",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Schals",
+       "fr": "écharpe",
+       "en": "scarf",
+       "ar": "كشكول",
+       "exDe": "Der Schal ist warm."
+      },
+      {
+       "de": "Ring",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Ringe",
+       "fr": "bague",
+       "en": "ring",
+       "ar": "خاتم",
+       "exDe": "Der Ring ist aus Gold."
+      },
+      {
+       "de": "Ohrring",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Ohrringe",
+       "fr": "boucle d’oreille",
+       "en": "earring",
+       "ar": "علّوق",
+       "exDe": "Sie hat einen Ohrring verloren."
+      },
+      {
+       "de": "Halskette",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Halsketten",
+       "fr": "collier",
+       "en": "necklace",
+       "ar": "شركة",
+       "exDe": "Die Halskette war teuer."
+      },
+      {
+       "de": "Sonnenbrille",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Sonnenbrillen",
+       "fr": "lunettes de soleil",
+       "en": "sunglasses",
+       "ar": "مرايات الشمس",
+       "exDe": "Setz die Sonnenbrille auf!"
+      },
+      {
+       "de": "Baumwolle",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "coton",
+       "en": "cotton",
+       "ar": "قطن",
+       "exDe": "Das Hemd ist aus Baumwolle."
+      },
+      {
+       "de": "Wolle",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "laine",
+       "en": "wool",
+       "ar": "صوف",
+       "exDe": "Der Pullover ist aus Wolle."
+      },
+      {
+       "de": "Leder",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "cuir",
+       "en": "leather",
+       "ar": "جلد",
+       "exDe": "Die Tasche ist aus Leder."
+      },
+      {
+       "de": "Seide",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "soie",
+       "en": "silk",
+       "ar": "حرير",
+       "exDe": "Seide ist sehr leicht."
+      },
+      {
+       "de": "Muster",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Muster",
+       "fr": "motif, modèle",
+       "en": "pattern",
+       "ar": "رسم (على قماش)",
+       "exDe": "Das Muster gefällt mir nicht."
+      },
+      {
+       "de": "Streifen",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Streifen",
+       "fr": "rayure",
+       "en": "stripe",
+       "ar": "رايّة",
+       "exDe": "Ein Hemd mit blauen Streifen."
+      },
+      {
+       "de": "Mode",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Moden",
+       "fr": "mode",
+       "en": "fashion",
+       "ar": "موضة",
+       "exDe": "Das ist gerade in Mode."
+      },
+      {
+       "de": "Marke",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Marken",
+       "fr": "marque",
+       "en": "brand",
+       "ar": "ماركة",
+       "exDe": "Welche Marke ist das?"
+      },
+      {
+       "de": "Schaufenster",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Schaufenster",
+       "fr": "vitrine",
+       "en": "shop window",
+       "ar": "فيترينة",
+       "exDe": "Das Kleid hängt im Schaufenster."
+      },
+      {
+       "de": "Kaufhaus",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Kaufhäuser",
+       "fr": "grand magasin",
+       "en": "department store",
+       "ar": "مغازة كبيرة",
+       "exDe": "Das Kaufhaus schließt um acht."
+      },
+      {
+       "de": "Einkaufszentrum",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Einkaufszentren",
+       "fr": "centre commercial",
+       "en": "shopping centre",
+       "ar": "مركز تجاري",
+       "exDe": "Im Einkaufszentrum ist es voll."
+      },
+      {
+       "de": "Kasse",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Kassen",
+       "fr": "caisse",
+       "en": "till, checkout",
+       "ar": "كيسة",
+       "exDe": "Bitte zahlen Sie an der Kasse."
+      },
+      {
+       "de": "Kassenbon",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Kassenbons",
+       "fr": "ticket de caisse",
+       "en": "receipt",
+       "ar": "تيكي الكيسة",
+       "exDe": "Haben Sie den Kassenbon noch?"
+      },
+      {
+       "de": "Schlange",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Schlangen",
+       "fr": "file d’attente, serpent",
+       "en": "queue, snake",
+       "ar": "صفّ، حنش",
+       "exDe": "Die Schlange ist sehr lang."
+      },
+      {
+       "de": "Schlussverkauf",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Schlussverkäufe",
+       "fr": "soldes",
+       "en": "sale",
+       "ar": "صولد",
+       "exDe": "Im Schlussverkauf ist alles billiger."
+      },
+      {
+       "de": "Sonderangebot",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Sonderangebote",
+       "fr": "promotion",
+       "en": "special offer",
+       "ar": "بروموسيون",
+       "exDe": "Das war ein Sonderangebot."
+      },
+      {
+       "de": "Flohmarkt",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Flohmärkte",
+       "fr": "marché aux puces",
+       "en": "flea market",
+       "ar": "فريب، سوق القديم",
+       "exDe": "Auf dem Flohmarkt finde ich schöne Sachen."
+      },
+      {
+       "de": "Garderobe",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Garderoben",
+       "fr": "vestiaire, portemanteau",
+       "en": "cloakroom",
+       "ar": "فستيار",
+       "exDe": "Die Mäntel sind an der Garderobe."
+      },
+      {
+       "de": "passen zu",
+       "pos": "VERB",
+       "fr": "aller avec",
+       "en": "to go with",
+       "ar": "يجي مع",
+       "exDe": "Die Schuhe passen zur Tasche."
+      },
+      {
+       "de": "sich umziehen",
+       "pos": "VERB",
+       "fr": "se changer",
+       "en": "to get changed",
+       "ar": "يبدّل حوايجو",
+       "exDe": "Ich ziehe mich schnell um."
+      },
+      {
+       "de": "anhaben",
+       "pos": "VERB",
+       "fr": "porter (vêtement)",
+       "en": "to have on",
+       "ar": "لابس",
+       "exDe": "Was hast du heute an?"
+      },
+      {
+       "de": "aussuchen",
+       "pos": "VERB",
+       "fr": "choisir",
+       "en": "to pick out",
+       "ar": "يختار",
+       "exDe": "Such dir etwas aus!"
+      },
+      {
+       "de": "sich umschauen",
+       "pos": "VERB",
+       "fr": "regarder autour de soi",
+       "en": "to look around",
+       "ar": "يتفرّج",
+       "exDe": "Ich schaue mich nur um."
+      },
+      {
+       "de": "einwickeln",
+       "pos": "VERB",
+       "fr": "emballer",
+       "en": "to wrap",
+       "ar": "يغلّف",
+       "exDe": "Soll ich das Geschenk einwickeln?"
+      },
+      {
+       "de": "bunt",
+       "pos": "ADJECTIVE",
+       "fr": "multicolore",
+       "en": "colourful",
+       "ar": "ملوّن",
+       "exDe": "Sie mag bunte Kleider."
+      },
+      {
+       "de": "einfarbig",
+       "pos": "ADJECTIVE",
+       "fr": "uni",
+       "en": "plain",
+       "ar": "لون واحد",
+       "exDe": "Ich suche ein einfarbiges Hemd."
+      },
+      {
+       "de": "gestreift",
+       "pos": "ADJECTIVE",
+       "fr": "rayé",
+       "en": "striped",
+       "ar": "مخطّط",
+       "exDe": "Die gestreifte Bluse gefällt mir."
+      },
+      {
+       "de": "kariert",
+       "pos": "ADJECTIVE",
+       "fr": "à carreaux",
+       "en": "checked",
+       "ar": "كاروات",
+       "exDe": "Er trägt ein kariertes Hemd."
+      },
+      {
+       "de": "wasserdicht",
+       "pos": "ADJECTIVE",
+       "fr": "imperméable",
+       "en": "waterproof",
+       "ar": "ما يعدّيش الما",
+       "exDe": "Die Jacke ist wasserdicht."
+      },
+      {
+       "de": "preiswert",
+       "pos": "ADJECTIVE",
+       "fr": "bon marché",
+       "en": "good value",
+       "ar": "سومو باهي",
+       "exDe": "Das ist wirklich preiswert."
+      },
+      {
+       "de": "altmodisch",
+       "pos": "ADJECTIVE",
+       "fr": "démodé",
+       "en": "old-fashioned",
+       "ar": "قديم (موضتو فاتت)",
+       "exDe": "Der Hut ist altmodisch."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "der Flohmarkt",
+         {
+          "fr": "marché aux puces",
+          "en": "flea market",
+          "ar": "فريب، سوق القديم"
+         }
+        ],
+        [
+         "kariert",
+         {
+          "fr": "à carreaux",
+          "en": "checked",
+          "ar": "كاروات"
+         }
+        ],
+        [
+         "die Schlange",
+         {
+          "fr": "file d’attente, serpent",
+          "en": "queue, snake",
+          "ar": "صفّ، حنش"
+         }
+        ],
+        [
+         "der Bademantel",
+         {
+          "fr": "peignoir",
+          "en": "bathrobe",
+          "ar": "روب دو شومبر"
+         }
+        ],
+        [
+         "die Unterwäsche",
+         {
+          "fr": "sous-vêtements",
+          "en": "underwear",
+          "ar": "لبسة داخلية"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "das Sonderangebot",
+         {
+          "fr": "promotion",
+          "en": "special offer",
+          "ar": "بروموسيون"
+         }
+        ],
+        [
+         "sich umziehen",
+         {
+          "fr": "se changer",
+          "en": "to get changed",
+          "ar": "يبدّل حوايجو"
+         }
+        ],
+        [
+         "einfarbig",
+         {
+          "fr": "uni",
+          "en": "plain",
+          "ar": "لون واحد"
+         }
+        ],
+        [
+         "der Kragen",
+         {
+          "fr": "col",
+          "en": "collar",
+          "ar": "كول"
+         }
+        ],
+        [
+         "der Ärmel",
+         {
+          "fr": "manche",
+          "en": "sleeve",
+          "ar": "كمّ"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "das Einkaufszentrum",
+         {
+          "fr": "centre commercial",
+          "en": "shopping centre",
+          "ar": "مركز تجاري"
+         }
+        ],
+        [
+         "der Schal",
+         {
+          "fr": "écharpe",
+          "en": "scarf",
+          "ar": "كشكول"
+         }
+        ],
+        [
+         "das Leder",
+         {
+          "fr": "cuir",
+          "en": "leather",
+          "ar": "جلد"
+         }
+        ],
+        [
+         "die Kasse",
+         {
+          "fr": "caisse",
+          "en": "till, checkout",
+          "ar": "كيسة"
+         }
+        ],
+        [
+         "einwickeln",
+         {
+          "fr": "emballer",
+          "en": "to wrap",
+          "ar": "يغلّف"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "___ ist sehr leicht. (soie)",
+        "en": "___ ist sehr leicht. (silk)",
+        "ar": "___ ist sehr leicht. (حرير)"
+       },
+       "ans": [
+        [
+         "Seide"
+        ]
+       ],
+       "why": {
+        "fr": "die Seide = soie. Seide ist sehr leicht.",
+        "en": "die Seide = silk. Seide ist sehr leicht.",
+        "ar": "die Seide = حرير. Seide ist sehr leicht."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Ein Hemd mit blauen ___. (rayure)",
+        "en": "Ein Hemd mit blauen ___. (stripe)",
+        "ar": "Ein Hemd mit blauen ___. (رايّة)"
+       },
+       "ans": [
+        [
+         "Streifen"
+        ]
+       ],
+       "why": {
+        "fr": "der Streifen = rayure. Ein Hemd mit blauen Streifen.",
+        "en": "der Streifen = stripe. Ein Hemd mit blauen Streifen.",
+        "ar": "der Streifen = رايّة. Ein Hemd mit blauen Streifen."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Welche ___ ist das? (marque)",
+        "en": "Welche ___ ist das? (brand)",
+        "ar": "Welche ___ ist das? (ماركة)"
+       },
+       "ans": [
+        [
+         "Marke"
+        ]
+       ],
+       "why": {
+        "fr": "die Marke = marque. Welche Marke ist das?",
+        "en": "die Marke = brand. Welche Marke ist das?",
+        "ar": "die Marke = ماركة. Welche Marke ist das?"
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der Hut ist ___. (démodé)",
+        "en": "Der Hut ist ___. (old-fashioned)",
+        "ar": "Der Hut ist ___. (قديم (موضتو فاتت))"
+       },
+       "ans": [
+        [
+         "altmodisch"
+        ]
+       ],
+       "why": {
+        "fr": "altmodisch = démodé. Der Hut ist altmodisch.",
+        "en": "altmodisch = old-fashioned. Der Hut ist altmodisch.",
+        "ar": "altmodisch = قديم (موضتو فاتت). Der Hut ist altmodisch."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der Pullover ist aus ___. (laine)",
+        "en": "Der Pullover ist aus ___. (wool)",
+        "ar": "Der Pullover ist aus ___. (صوف)"
+       },
+       "ans": [
+        [
+         "Wolle"
+        ]
+       ],
+       "why": {
+        "fr": "die Wolle = laine. Der Pullover ist aus Wolle.",
+        "en": "die Wolle = wool. Der Pullover ist aus Wolle.",
+        "ar": "die Wolle = صوف. Der Pullover ist aus Wolle."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Setz die ___ auf! (lunettes de soleil)",
+        "en": "Setz die ___ auf! (sunglasses)",
+        "ar": "Setz die ___ auf! (مرايات الشمس)"
+       },
+       "ans": [
+        [
+         "Sonnenbrille"
+        ]
+       ],
+       "why": {
+        "fr": "die Sonnenbrille = lunettes de soleil. Setz die Sonnenbrille auf!",
+        "en": "die Sonnenbrille = sunglasses. Setz die Sonnenbrille auf!",
+        "ar": "die Sonnenbrille = مرايات الشمس. Setz die Sonnenbrille auf!"
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Du hast im Internet eine Jacke bestellt, aber sie hat ein Loch und die falsche Größe. Schreib an den Kundenservice: Was ist passiert, was möchtest du, und bis wann erwartest du eine Antwort? (ca. 60 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Au rayon manteaux",
+        "en": "In the coat department",
+        "ar": "في جناح المونتوات"
+       },
+       "text": "Verkäufer: Kann ich Ihnen helfen?\nKundin: Ja, ich suche einen Wintermantel. Ich komme aus Gabès und habe den deutschen Winter unterschätzt!\nVerkäufer: Dann empfehle ich diesen hier. Er ist wasserdicht, innen gefüttert und hat eine Kapuze.\nKundin: Er ist schön, aber die Ärmel sind zu kurz.\nVerkäufer: Moment, ich hole Ihnen Größe vierzig. … Bitte schön. Der sitzt perfekt!\nKundin: Stimmt. Was kostet er?\nVerkäufer: Eigentlich zweihundertzwanzig Euro. Aber er ist im Schlussverkauf, minus dreißig Prozent.\nKundin: Also hundertvierundfünfzig. Gibt es ihn auch in Dunkelblau?\nVerkäufer: In dieser Größe leider nur noch in Schwarz.\nKundin: Na gut, Schwarz passt zu allem. Kann ich ihn umtauschen, falls mein Mann ihn nicht mag?\nVerkäufer: Innerhalb von zwei Wochen mit Kassenbon. Geld zurück gibt es bei reduzierter Ware aber nicht, nur einen Gutschein.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was ist am ersten Mantel nicht gut?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Er ist schön, aber die Ärmel sind zu kurz. »",
+          "en": "In the text: “Er ist schön, aber die Ärmel sind zu kurz.”",
+          "ar": "في النص: «Er ist schön, aber die Ärmel sind zu kurz.»"
+         },
+         "opts": [
+          "Er ist zu dünn.",
+          "Er hat keine Kapuze.",
+          "Die Ärmel sind zu kurz."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Wie viel bezahlt die Kundin?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Also hundertvierundfünfzig. »",
+          "en": "In the text: “Also hundertvierundfünfzig.”",
+          "ar": "في النص: «Also hundertvierundfünfzig.»"
+         },
+         "opts": [
+          "30 Euro",
+          "154 Euro",
+          "220 Euro"
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Was bekommt sie, wenn sie den Mantel zurückbringt?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Geld zurück gibt es bei reduzierter Ware aber nicht, nur einen Gutschein. »",
+          "en": "In the text: “Geld zurück gibt es bei reduzierter Ware aber nicht, nur einen Gutschein.”",
+          "ar": "في النص: «Geld zurück gibt es bei reduzierter Ware aber nicht, nur einen Gutschein.»"
+         },
+         "opts": [
+          "nichts",
+          "ihr Geld",
+          "einen Gutschein"
+         ],
+         "ok": 2
+        }
+       ],
+       "voices": {
+        "Verkäufer": "m",
+        "Kundin": "f"
+       },
+       "audio": "/audio/b1/kleidung-und-einkaufen-1-18bb578a.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "Le prix d’un T-shirt",
+        "en": "The price of a T-shirt",
+        "ar": "سوم التيشيرت"
+       },
+       "text": "Ein T-Shirt für vier Euro: Wie ist das möglich? Bevor es im Laden hängt, hat es oft mehr als 15 000 Kilometer hinter sich. Die Baumwolle wächst zum Beispiel in Indien, für ein einziges Hemd braucht man rund 2 500 Liter Wasser. In einer Fabrik in Bangladesch wird der Stoff zugeschnitten und genäht. Vom Preis erhält die Näherin nur ein paar Cent.\n\nViele Kunden haben inzwischen ein schlechtes Gewissen, kaufen aber trotzdem weiter. Jeder Deutsche kauft im Jahr etwa sechzig neue Kleidungsstücke, viele davon werden kaum getragen. Die Studentin Lina Vogt hat deshalb ein Experiment gemacht: ein Jahr lang nichts Neues. „Ich habe in Secondhandläden gestöbert, mit Freundinnen getauscht und endlich nähen gelernt“, erzählt sie. Rund 700 Euro habe sie gespart.\n\nMuss man ganz auf Mode verzichten? Nein, sagt Lina. „Kauft weniger, aber besser. Und fragt euch an der Kasse: Werde ich das mindestens dreißigmal anziehen?“",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was erfährt man über die Näherin?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Vom Preis erhält die Näherin nur ein paar Cent. »",
+          "en": "In the text: “Vom Preis erhält die Näherin nur ein paar Cent.”",
+          "ar": "في النص: «Vom Preis erhält die Näherin nur ein paar Cent.»"
+         },
+         "opts": [
+          "Sie kauft teure Kleidung.",
+          "Sie arbeitet in Deutschland.",
+          "Sie verdient sehr wenig an dem T-Shirt."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Was hat Lina ein Jahr lang nicht gemacht?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « ein Jahr lang nichts Neues. »",
+          "en": "In the text: “ein Jahr lang nichts Neues.”",
+          "ar": "في النص: «ein Jahr lang nichts Neues.»"
+         },
+         "opts": [
+          "getauscht",
+          "neue Kleidung gekauft",
+          "genäht"
+         ],
+         "ok": 1
+        },
+        {
+         "t": "tf",
+         "ok": false,
+         "q": {
+          "fr": "Vrai ou faux ? Lina findet, man soll gar keine Mode mehr kaufen.",
+          "en": "True or false? Lina findet, man soll gar keine Mode mehr kaufen.",
+          "ar": "صحيح ولا غالط؟ Lina findet, man soll gar keine Mode mehr kaufen."
+         },
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Muss man ganz auf Mode verzichten? Nein, sagt Lina. »",
+          "en": "In the text: “Muss man ganz auf Mode verzichten? Nein, sagt Lina.”",
+          "ar": "في النص: «Muss man ganz auf Mode verzichten? Nein, sagt Lina.»"
+         }
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Schlussverkauf » ?",
+         "en": "What does “der Schlussverkauf” mean?",
+         "ar": "شنوّة معناها «der Schlussverkauf»؟"
+        },
+        "opts": [
+         {
+          "fr": "écharpe",
+          "en": "scarf",
+          "ar": "كشكول"
+         },
+         {
+          "fr": "maillot de bain",
+          "en": "swimsuit",
+          "ar": "مايو"
+         },
+         {
+          "fr": "soldes",
+          "en": "sale",
+          "ar": "صولد"
+         },
+         {
+          "fr": "soie",
+          "en": "silk",
+          "ar": "حرير"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "der Schlussverkauf = soldes. Im Schlussverkauf ist alles billiger.",
+         "en": "der Schlussverkauf = sale. Im Schlussverkauf ist alles billiger.",
+         "ar": "der Schlussverkauf = صولد. Im Schlussverkauf ist alles billiger."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « anhaben » ?",
+         "en": "What does “anhaben” mean?",
+         "ar": "شنوّة معناها «anhaben»؟"
+        },
+        "opts": [
+         {
+          "fr": "aller avec",
+          "en": "to go with",
+          "ar": "يجي مع"
+         },
+         {
+          "fr": "choisir",
+          "en": "to pick out",
+          "ar": "يختار"
+         },
+         {
+          "fr": "regarder autour de soi",
+          "en": "to look around",
+          "ar": "يتفرّج"
+         },
+         {
+          "fr": "porter (vêtement)",
+          "en": "to have on",
+          "ar": "لابس"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "anhaben = porter (vêtement). Was hast du heute an?",
+         "en": "anhaben = to have on. Was hast du heute an?",
+         "ar": "anhaben = لابس. Was hast du heute an?"
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Schlafanzug » ?",
+         "en": "What does “der Schlafanzug” mean?",
+         "ar": "شنوّة معناها «der Schlafanzug»؟"
+        },
+        "opts": [
+         {
+          "fr": "marché aux puces",
+          "en": "flea market",
+          "ar": "فريب، سوق القديم"
+         },
+         {
+          "fr": "ticket de caisse",
+          "en": "receipt",
+          "ar": "تيكي الكيسة"
+         },
+         {
+          "fr": "vitrine",
+          "en": "shop window",
+          "ar": "فيترينة"
+         },
+         {
+          "fr": "pyjama",
+          "en": "pyjamas",
+          "ar": "بيجامة"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "der Schlafanzug = pyjama. Er ist noch im Schlafanzug.",
+         "en": "der Schlafanzug = pyjamas. Er ist noch im Schlafanzug.",
+         "ar": "der Schlafanzug = بيجامة. Er ist noch im Schlafanzug."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Ring » ?",
+         "en": "What does “der Ring” mean?",
+         "ar": "شنوّة معناها «der Ring»؟"
+        },
+        "opts": [
+         {
+          "fr": "cuir",
+          "en": "leather",
+          "ar": "جلد"
+         },
+         {
+          "fr": "écharpe",
+          "en": "scarf",
+          "ar": "كشكول"
+         },
+         {
+          "fr": "laine",
+          "en": "wool",
+          "ar": "صوف"
+         },
+         {
+          "fr": "bague",
+          "en": "ring",
+          "ar": "خاتم"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "der Ring = bague. Der Ring ist aus Gold.",
+         "en": "der Ring = ring. Der Ring ist aus Gold.",
+         "ar": "der Ring = خاتم. Der Ring ist aus Gold."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « das Schaufenster » ?",
+         "en": "What does “das Schaufenster” mean?",
+         "ar": "شنوّة معناها «das Schaufenster»؟"
+        },
+        "opts": [
+         {
+          "fr": "collant",
+          "en": "tights",
+          "ar": "كولون"
+         },
+         {
+          "fr": "sous-vêtements",
+          "en": "underwear",
+          "ar": "لبسة داخلية"
+         },
+         {
+          "fr": "vitrine",
+          "en": "shop window",
+          "ar": "فيترينة"
+         },
+         {
+          "fr": "marque",
+          "en": "brand",
+          "ar": "ماركة"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "das Schaufenster = vitrine. Das Kleid hängt im Schaufenster.",
+         "en": "das Schaufenster = shop window. Das Kleid hängt im Schaufenster.",
+         "ar": "das Schaufenster = فيترينة. Das Kleid hängt im Schaufenster."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Die Jacke hat eine ___. (capuche)",
+         "en": "Die Jacke hat eine ___. (hood)",
+         "ar": "Die Jacke hat eine ___. (قبّوسة)"
+        },
+        "ans": [
+         [
+          "Kapuze"
+         ]
+        ],
+        "why": {
+         "fr": "die Kapuze = capuche. Die Jacke hat eine Kapuze.",
+         "en": "die Kapuze = hood. Die Jacke hat eine Kapuze.",
+         "ar": "die Kapuze = قبّوسة. Die Jacke hat eine Kapuze."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Sie hat einen ___ verloren. (boucle d’oreille)",
+         "en": "Sie hat einen ___ verloren. (earring)",
+         "ar": "Sie hat einen ___ verloren. (علّوق)"
+        },
+        "ans": [
+         [
+          "Ohrring"
+         ]
+        ],
+        "why": {
+         "fr": "der Ohrring = boucle d’oreille. Sie hat einen Ohrring verloren.",
+         "en": "der Ohrring = earring. Sie hat einen Ohrring verloren.",
+         "ar": "der Ohrring = علّوق. Sie hat einen Ohrring verloren."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Haben Sie den ___ noch? (ticket de caisse)",
+         "en": "Haben Sie den ___ noch? (receipt)",
+         "ar": "Haben Sie den ___ noch? (تيكي الكيسة)"
+        },
+        "ans": [
+         [
+          "Kassenbon"
+         ]
+        ],
+        "why": {
+         "fr": "der Kassenbon = ticket de caisse. Haben Sie den Kassenbon noch?",
+         "en": "der Kassenbon = receipt. Haben Sie den Kassenbon noch?",
+         "ar": "der Kassenbon = تيكي الكيسة. Haben Sie den Kassenbon noch?"
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Das Hemd ist aus ___. (coton)",
+         "en": "Das Hemd ist aus ___. (cotton)",
+         "ar": "Das Hemd ist aus ___. (قطن)"
+        },
+        "ans": [
+         [
+          "Baumwolle"
+         ]
+        ],
+        "why": {
+         "fr": "die Baumwolle = coton. Das Hemd ist aus Baumwolle.",
+         "en": "die Baumwolle = cotton. Das Hemd ist aus Baumwolle.",
+         "ar": "die Baumwolle = قطن. Das Hemd ist aus Baumwolle."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der ___ klemmt. (fermeture éclair)",
+         "en": "Der ___ klemmt. (zip)",
+         "ar": "Der ___ klemmt. (سوستة)"
+        },
+        "ans": [
+         [
+          "Reißverschluss"
+         ]
+        ],
+        "why": {
+         "fr": "der Reißverschluss = fermeture éclair. Der Reißverschluss klemmt.",
+         "en": "der Reißverschluss = zip. Der Reißverschluss klemmt.",
+         "ar": "der Reißverschluss = سوستة. Der Reißverschluss klemmt."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "familie-und-beziehungen",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "Famille et relations",
+      "en": "Family and relationships",
+      "ar": "العايلة والعلاقات"
+     },
+     "summary": {
+      "fr": "48 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "48 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "48 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nEn Allemagne, beaucoup de couples vivent ensemble sans être mariés, et les enfants quittent souvent la maison vers 23 ou 24 ans. Poser des questions directes sur le mariage, le salaire ou la religion peut gêner. On dit d’abord **Sie** ; c’est en général la personne la plus âgée qui propose le **du**.\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nIn Germany many couples live together unmarried, and children often leave home at around 23 or 24. Direct questions about marriage, salary or religion can be embarrassing. Start with **Sie**; usually the older person offers **du**.\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nفي ألمانيا برشا كوبلات يعيشو مع بعضهم من غير عرس، والصغار يخرجو من الدار في عمر 23 ولا 24. الأسئلة المباشرة على العرس ولا الشهرية ولا الدين تنجّم تحرج. ابدا بـ **Sie**؛ عادة الكبير هو اللي يقترح **du**.\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : famille et relations",
+        "en": "Understand and use the words of the topic: family and relationships",
+        "ar": "تفهم وتستعمل كلمات الموضوع: العايلة والعلاقات"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Wir können uns gern duzen.",
+       "fr": "On peut se tutoyer.",
+       "en": "We can use the informal “du”.",
+       "ar": "ننجّمو نحكيو بـ du."
+      },
+      {
+       "de": "Ich verstehe mich gut mit meiner Schwiegermutter.",
+       "fr": "Je m’entends bien avec ma belle-mère.",
+       "en": "I get on well with my mother-in-law.",
+       "ar": "متفاهم مع حماتي."
+      },
+      {
+       "de": "Wir haben uns aus den Augen verloren.",
+       "fr": "Nous nous sommes perdus de vue.",
+       "en": "We lost touch.",
+       "ar": "ضاعت بيناتنا الأخبار."
+      },
+      {
+       "de": "Darf ich dir meine Verlobte vorstellen?",
+       "fr": "Puis-je te présenter ma fiancée ?",
+       "en": "May I introduce my fiancée?",
+       "ar": "نقدّملك خطيبتي؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Schwiegermutter",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Schwiegermütter",
+       "fr": "belle-mère",
+       "en": "mother-in-law",
+       "ar": "حماة",
+       "exDe": "Meine Schwiegermutter kocht gut."
+      },
+      {
+       "de": "Schwiegertochter",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Schwiegertöchter",
+       "fr": "belle-fille (bru)",
+       "en": "daughter-in-law",
+       "ar": "كنّة",
+       "exDe": "Ihre Schwiegertochter ist Ärztin."
+      },
+      {
+       "de": "Schwager",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Schwäger",
+       "fr": "beau-frère",
+       "en": "brother-in-law",
+       "ar": "سلف، نسيب",
+       "exDe": "Mein Schwager hilft beim Umzug."
+      },
+      {
+       "de": "Schwägerin",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Schwägerinnen",
+       "fr": "belle-sœur",
+       "en": "sister-in-law",
+       "ar": "سلفة، لوزة",
+       "exDe": "Meine Schwägerin wohnt in Bonn."
+      },
+      {
+       "de": "Neffe",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Neffen",
+       "fr": "neveu",
+       "en": "nephew",
+       "ar": "ولد الأخ/الأخت",
+       "exDe": "Mein Neffe ist drei Jahre alt."
+      },
+      {
+       "de": "Nichte",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Nichten",
+       "fr": "nièce",
+       "en": "niece",
+       "ar": "بنت الأخ/الأخت",
+       "exDe": "Ich passe auf meine Nichte auf."
+      },
+      {
+       "de": "Stiefvater",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Stiefväter",
+       "fr": "beau-père (remariage)",
+       "en": "stepfather",
+       "ar": "راجل الأم",
+       "exDe": "Er mag seinen Stiefvater."
+      },
+      {
+       "de": "Zwilling",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Zwillinge",
+       "fr": "jumeau",
+       "en": "twin",
+       "ar": "توأم",
+       "exDe": "Die Zwillinge sehen gleich aus."
+      },
+      {
+       "de": "Einzelkind",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Einzelkinder",
+       "fr": "enfant unique",
+       "en": "only child",
+       "ar": "وحيد والديه",
+       "exDe": "Ich bin ein Einzelkind."
+      },
+      {
+       "de": "Säugling",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Säuglinge",
+       "fr": "nourrisson",
+       "en": "infant",
+       "ar": "رضيع",
+       "exDe": "Der Säugling schläft viel."
+      },
+      {
+       "de": "Single",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Singles",
+       "fr": "célibataire",
+       "en": "single person",
+       "ar": "سيليباتار",
+       "exDe": "Er ist seit Jahren Single."
+      },
+      {
+       "de": "Paar",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Paare",
+       "fr": "couple, paire",
+       "en": "couple, pair",
+       "ar": "كوبل، زوج",
+       "exDe": "Die beiden sind ein Paar."
+      },
+      {
+       "de": "Partner",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Partner",
+       "fr": "partenaire, conjoint",
+       "en": "partner",
+       "ar": "شريك",
+       "exDe": "Sie lebt mit ihrem Partner zusammen."
+      },
+      {
+       "de": "Beziehung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Beziehungen",
+       "fr": "relation",
+       "en": "relationship",
+       "ar": "علاقة",
+       "exDe": "Sie führen eine gute Beziehung."
+      },
+      {
+       "de": "Liebe",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "amour",
+       "en": "love",
+       "ar": "الحبّ",
+       "exDe": "Es war Liebe auf den ersten Blick."
+      },
+      {
+       "de": "Ehe",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Ehen",
+       "fr": "mariage (union)",
+       "en": "marriage",
+       "ar": "الزواج",
+       "exDe": "Ihre Ehe ist glücklich."
+      },
+      {
+       "de": "Scheidung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Scheidungen",
+       "fr": "divorce",
+       "en": "divorce",
+       "ar": "طلاق",
+       "exDe": "Die Scheidung war schwierig."
+      },
+      {
+       "de": "Trennung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Trennungen",
+       "fr": "séparation",
+       "en": "separation",
+       "ar": "فراق",
+       "exDe": "Nach der Trennung zog sie um."
+      },
+      {
+       "de": "Verlobung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Verlobungen",
+       "fr": "fiançailles",
+       "en": "engagement",
+       "ar": "خطبة",
+       "exDe": "Wir feiern unsere Verlobung."
+      },
+      {
+       "de": "Bräutigam",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Bräutigame",
+       "fr": "marié",
+       "en": "groom",
+       "ar": "عريس",
+       "exDe": "Der Bräutigam ist nervös."
+      },
+      {
+       "de": "Braut",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Bräute",
+       "fr": "mariée",
+       "en": "bride",
+       "ar": "عروسة",
+       "exDe": "Die Braut trägt Weiß."
+      },
+      {
+       "de": "Standesamt",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Standesämter",
+       "fr": "bureau d’état civil",
+       "en": "registry office",
+       "ar": "البلدية (الحالة المدنية)",
+       "exDe": "Wir heiraten auf dem Standesamt."
+      },
+      {
+       "de": "Erziehung",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "éducation (des enfants)",
+       "en": "upbringing",
+       "ar": "تربية",
+       "exDe": "Die Erziehung ist Aufgabe beider Eltern."
+      },
+      {
+       "de": "Gewohnheit",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Gewohnheiten",
+       "fr": "habitude",
+       "en": "habit",
+       "ar": "عادة",
+       "exDe": "Das ist eine alte Gewohnheit."
+      },
+      {
+       "de": "Verhältnis",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Verhältnisse",
+       "fr": "rapport, relation",
+       "en": "relationship",
+       "ar": "علاقة",
+       "exDe": "Ich habe ein gutes Verhältnis zu ihr."
+      },
+      {
+       "de": "Respekt",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "respect",
+       "en": "respect",
+       "ar": "احترام",
+       "exDe": "Respekt ist das Wichtigste."
+      },
+      {
+       "de": "Kuss",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Küsse",
+       "fr": "baiser",
+       "en": "kiss",
+       "ar": "بوسة",
+       "exDe": "Gib mir einen Kuss!"
+      },
+      {
+       "de": "Umarmung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Umarmungen",
+       "fr": "étreinte",
+       "en": "hug",
+       "ar": "تعنيقة",
+       "exDe": "Eine Umarmung tut gut."
+      },
+      {
+       "de": "Spielplatz",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Spielplätze",
+       "fr": "aire de jeux",
+       "en": "playground",
+       "ar": "بلاصة لعب الصغار",
+       "exDe": "Die Kinder sind auf dem Spielplatz."
+      },
+      {
+       "de": "erziehen",
+       "pos": "VERB",
+       "fr": "éduquer, élever",
+       "en": "to bring up",
+       "ar": "يربّي",
+       "exDe": "Sie erziehen ihre Kinder zweisprachig."
+      },
+      {
+       "de": "sich verstehen mit",
+       "pos": "VERB",
+       "fr": "s’entendre avec",
+       "en": "to get on with",
+       "ar": "يتفاهم مع",
+       "exDe": "Ich verstehe mich gut mit ihm."
+      },
+      {
+       "de": "sich scheiden lassen",
+       "pos": "VERB",
+       "fr": "divorcer",
+       "en": "to get divorced",
+       "ar": "يطلّق",
+       "exDe": "Sie lassen sich scheiden."
+      },
+      {
+       "de": "sich verloben",
+       "pos": "VERB",
+       "fr": "se fiancer",
+       "en": "to get engaged",
+       "ar": "يخطب",
+       "exDe": "Wir haben uns im Mai verlobt."
+      },
+      {
+       "de": "sich versöhnen",
+       "pos": "VERB",
+       "fr": "se réconcilier",
+       "en": "to make up",
+       "ar": "يتصالح",
+       "exDe": "Die Brüder haben sich versöhnt."
+      },
+      {
+       "de": "küssen",
+       "pos": "VERB",
+       "fr": "embrasser",
+       "en": "to kiss",
+       "ar": "يبوس",
+       "exDe": "Er küsst seine Tochter."
+      },
+      {
+       "de": "ähneln",
+       "pos": "VERB",
+       "fr": "ressembler à",
+       "en": "to resemble",
+       "ar": "يشبه",
+       "exDe": "Sie ähnelt ihrer Mutter."
+      },
+      {
+       "de": "verwöhnen",
+       "pos": "VERB",
+       "fr": "gâter",
+       "en": "to spoil",
+       "ar": "يفشّش",
+       "exDe": "Oma verwöhnt die Enkel."
+      },
+      {
+       "de": "duzen",
+       "pos": "VERB",
+       "fr": "tutoyer",
+       "en": "to address with du",
+       "ar": "يحكي بـ du",
+       "exDe": "Hier duzen sich alle."
+      },
+      {
+       "de": "siezen",
+       "pos": "VERB",
+       "fr": "vouvoyer",
+       "en": "to address with Sie",
+       "ar": "يحكي بـ Sie",
+       "exDe": "Den Chef siezen wir."
+      },
+      {
+       "de": "begleiten",
+       "pos": "VERB",
+       "fr": "accompagner",
+       "en": "to accompany",
+       "ar": "يرافق",
+       "exDe": "Ich begleite dich nach Hause."
+      },
+      {
+       "de": "ignorieren",
+       "pos": "VERB",
+       "fr": "ignorer",
+       "en": "to ignore",
+       "ar": "يتجاهل",
+       "exDe": "Sie hat mich ignoriert."
+      },
+      {
+       "de": "verliebt",
+       "pos": "ADJECTIVE",
+       "fr": "amoureux",
+       "en": "in love",
+       "ar": "مغروم",
+       "exDe": "Er ist bis über beide Ohren verliebt."
+      },
+      {
+       "de": "verlobt",
+       "pos": "ADJECTIVE",
+       "fr": "fiancé",
+       "en": "engaged",
+       "ar": "مخطوب",
+       "exDe": "Sie sind seit Juni verlobt."
+      },
+      {
+       "de": "geschieden",
+       "pos": "ADJECTIVE",
+       "fr": "divorcé",
+       "en": "divorced",
+       "ar": "مطلّق",
+       "exDe": "Meine Eltern sind geschieden."
+      },
+      {
+       "de": "verwitwet",
+       "pos": "ADJECTIVE",
+       "fr": "veuf",
+       "en": "widowed",
+       "ar": "أرمل",
+       "exDe": "Meine Oma ist verwitwet."
+      },
+      {
+       "de": "treu",
+       "pos": "ADJECTIVE",
+       "fr": "fidèle",
+       "en": "faithful",
+       "ar": "وفيّ",
+       "exDe": "Ein Hund ist ein treuer Freund."
+      },
+      {
+       "de": "eifersüchtig",
+       "pos": "ADJECTIVE",
+       "fr": "jaloux",
+       "en": "jealous",
+       "ar": "غيّار",
+       "exDe": "Sei nicht so eifersüchtig!"
+      },
+      {
+       "de": "vertraut",
+       "pos": "ADJECTIVE",
+       "fr": "familier",
+       "en": "familiar",
+       "ar": "مألوف",
+       "exDe": "Das Gesicht ist mir vertraut."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "verlobt",
+         {
+          "fr": "fiancé",
+          "en": "engaged",
+          "ar": "مخطوب"
+         }
+        ],
+        [
+         "die Schwiegermutter",
+         {
+          "fr": "belle-mère",
+          "en": "mother-in-law",
+          "ar": "حماة"
+         }
+        ],
+        [
+         "ähneln",
+         {
+          "fr": "ressembler à",
+          "en": "to resemble",
+          "ar": "يشبه"
+         }
+        ],
+        [
+         "der Partner",
+         {
+          "fr": "partenaire, conjoint",
+          "en": "partner",
+          "ar": "شريك"
+         }
+        ],
+        [
+         "die Schwiegertochter",
+         {
+          "fr": "belle-fille (bru)",
+          "en": "daughter-in-law",
+          "ar": "كنّة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "der Kuss",
+         {
+          "fr": "baiser",
+          "en": "kiss",
+          "ar": "بوسة"
+         }
+        ],
+        [
+         "der Single",
+         {
+          "fr": "célibataire",
+          "en": "single person",
+          "ar": "سيليباتار"
+         }
+        ],
+        [
+         "das Verhältnis",
+         {
+          "fr": "rapport, relation",
+          "en": "relationship",
+          "ar": "علاقة"
+         }
+        ],
+        [
+         "siezen",
+         {
+          "fr": "vouvoyer",
+          "en": "to address with Sie",
+          "ar": "يحكي بـ Sie"
+         }
+        ],
+        [
+         "der Spielplatz",
+         {
+          "fr": "aire de jeux",
+          "en": "playground",
+          "ar": "بلاصة لعب الصغار"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "die Trennung",
+         {
+          "fr": "séparation",
+          "en": "separation",
+          "ar": "فراق"
+         }
+        ],
+        [
+         "treu",
+         {
+          "fr": "fidèle",
+          "en": "faithful",
+          "ar": "وفيّ"
+         }
+        ],
+        [
+         "der Zwilling",
+         {
+          "fr": "jumeau",
+          "en": "twin",
+          "ar": "توأم"
+         }
+        ],
+        [
+         "duzen",
+         {
+          "fr": "tutoyer",
+          "en": "to address with du",
+          "ar": "يحكي بـ du"
+         }
+        ],
+        [
+         "verwöhnen",
+         {
+          "fr": "gâter",
+          "en": "to spoil",
+          "ar": "يفشّش"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Ich passe auf meine ___ auf. (nièce)",
+        "en": "Ich passe auf meine ___ auf. (niece)",
+        "ar": "Ich passe auf meine ___ auf. (بنت الأخ/الأخت)"
+       },
+       "ans": [
+        [
+         "Nichte"
+        ]
+       ],
+       "why": {
+        "fr": "die Nichte = nièce. Ich passe auf meine Nichte auf.",
+        "en": "die Nichte = niece. Ich passe auf meine Nichte auf.",
+        "ar": "die Nichte = بنت الأخ/الأخت. Ich passe auf meine Nichte auf."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der ___ schläft viel. (nourrisson)",
+        "en": "Der ___ schläft viel. (infant)",
+        "ar": "Der ___ schläft viel. (رضيع)"
+       },
+       "ans": [
+        [
+         "Säugling"
+        ]
+       ],
+       "why": {
+        "fr": "der Säugling = nourrisson. Der Säugling schläft viel.",
+        "en": "der Säugling = infant. Der Säugling schläft viel.",
+        "ar": "der Säugling = رضيع. Der Säugling schläft viel."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Mein ___ hilft beim Umzug. (beau-frère)",
+        "en": "Mein ___ hilft beim Umzug. (brother-in-law)",
+        "ar": "Mein ___ hilft beim Umzug. (سلف، نسيب)"
+       },
+       "ans": [
+        [
+         "Schwager"
+        ]
+       ],
+       "why": {
+        "fr": "der Schwager = beau-frère. Mein Schwager hilft beim Umzug.",
+        "en": "der Schwager = brother-in-law. Mein Schwager hilft beim Umzug.",
+        "ar": "der Schwager = سلف، نسيب. Mein Schwager hilft beim Umzug."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Mein ___ ist drei Jahre alt. (neveu)",
+        "en": "Mein ___ ist drei Jahre alt. (nephew)",
+        "ar": "Mein ___ ist drei Jahre alt. (ولد الأخ/الأخت)"
+       },
+       "ans": [
+        [
+         "Neffe"
+        ]
+       ],
+       "why": {
+        "fr": "der Neffe = neveu. Mein Neffe ist drei Jahre alt.",
+        "en": "der Neffe = nephew. Mein Neffe ist drei Jahre alt.",
+        "ar": "der Neffe = ولد الأخ/الأخت. Mein Neffe ist drei Jahre alt."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der ___ ist nervös. (marié)",
+        "en": "Der ___ ist nervös. (groom)",
+        "ar": "Der ___ ist nervös. (عريس)"
+       },
+       "ans": [
+        [
+         "Bräutigam"
+        ]
+       ],
+       "why": {
+        "fr": "der Bräutigam = marié. Der Bräutigam ist nervös.",
+        "en": "der Bräutigam = groom. Der Bräutigam ist nervös.",
+        "ar": "der Bräutigam = عريس. Der Bräutigam ist nervös."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Es war ___ auf den ersten Blick. (amour)",
+        "en": "Es war ___ auf den ersten Blick. (love)",
+        "ar": "Es war ___ auf den ersten Blick. (الحبّ)"
+       },
+       "ans": [
+        [
+         "Liebe"
+        ]
+       ],
+       "why": {
+        "fr": "die Liebe = amour. Es war Liebe auf den ersten Blick.",
+        "en": "die Liebe = love. Es war Liebe auf den ersten Blick.",
+        "ar": "die Liebe = الحبّ. Es war Liebe auf den ersten Blick."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Dein deutscher Freund Jan ist zur Hochzeit deiner Schwester in Tunesien eingeladen und hat viele Fragen. Schreib ihm: Wie feiert ihr, was soll er anziehen und was kann er schenken? (ca. 80 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Deux familles, un mariage",
+        "en": "Two families, one wedding",
+        "ar": "زوز عايلات وعرس"
+       },
+       "text": "Podcasterin: Heute sind Johanna und Aymen bei mir. Ihr habt euch in Leipzig kennengelernt?\nAymen: Ja, in der Mensa. Ich habe ihr aus Versehen Suppe über die Jacke geschüttet.\nJohanna: Und dann hat er sich so lange entschuldigt, bis ich lachen musste!\nPodcasterin: Wie haben eure Eltern reagiert?\nJohanna: Meine waren zuerst skeptisch, vor allem mein Vater. Aber als Aymen mit ihm das Dach repariert hat, war das Eis gebrochen.\nAymen: Meine Mutter hatte Angst, dass ich nie mehr nach Hause komme. Jetzt telefoniert sie öfter mit Johanna als mit mir.\nPodcasterin: Und die Hochzeit?\nJohanna: Zweimal! Erst das Standesamt in Leipzig, zwanzig Gäste, fertig nach einer Stunde. Dann drei Tage in Kairouan mit vierhundert Leuten.\nAymen: Ihr Onkel Bernd hat bis vier Uhr morgens getanzt.\nPodcasterin: Streitet ihr auch?\nJohanna: Klar, meistens über Pünktlichkeit. Aber wir haben eine Regel: Wir gehen nie im Streit schlafen.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was machte Johannas Vater mit Aymen?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Aber als Aymen mit ihm das Dach repariert hat, war das Eis gebrochen. »",
+          "en": "In the text: “Aber als Aymen mit ihm das Dach repariert hat, war das Eis gebrochen.”",
+          "ar": "في النص: «Aber als Aymen mit ihm das Dach repariert hat, war das Eis gebrochen.»"
+         },
+         "opts": [
+          "Sie tanzten.",
+          "Sie kochten Suppe.",
+          "Sie reparierten zusammen etwas."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Wie war die Feier in Tunesien?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Dann drei Tage in Kairouan mit vierhundert Leuten. »",
+          "en": "In the text: “Dann drei Tage in Kairouan mit vierhundert Leuten.”",
+          "ar": "في النص: «Dann drei Tage in Kairouan mit vierhundert Leuten.»"
+         },
+         "opts": [
+          "groß und lang",
+          "klein und kurz",
+          "Sie fand nicht statt."
+         ],
+         "ok": 0
+        },
+        {
+         "t": "mc",
+         "q": "Worüber streiten die beiden meistens?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Klar, meistens über Pünktlichkeit. »",
+          "en": "In the text: “Klar, meistens über Pünktlichkeit.”",
+          "ar": "في النص: «Klar, meistens über Pünktlichkeit.»"
+         },
+         "opts": [
+          "über die Eltern",
+          "über Pünktlichkeit",
+          "über Geld"
+         ],
+         "ok": 1
+        }
+       ],
+       "voices": {
+        "Podcasterin": "f",
+        "Aymen": "m",
+        "Johanna": "f"
+       },
+       "audio": "/audio/b1/familie-und-beziehungen-1-968820ad.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "Familles recomposées",
+        "en": "Patchwork families",
+        "ar": "عايلات جديدة"
+       },
+       "text": "Wenn Emil seine Familie zeichnet, reicht ihm ein Blatt Papier nicht. Der Zehnjährige hat eine Mutter und einen Stiefvater, einen Vater und dessen Freundin, zwei Halbgeschwister und acht Großeltern. „An Weihnachten ist das praktisch“, sagt er und grinst.\n\nPatchworkfamilien sind in Deutschland keine Seltenheit mehr: Etwa jede zehnte Familie mit Kindern lebt so. Leicht ist der Anfang selten. Emils Mutter Silke erinnert sich: „Emil hat meinen neuen Partner ein halbes Jahr ignoriert. Heute weiß ich: Das war normal. Kinder brauchen Zeit, und niemand darf den leiblichen Vater ersetzen wollen.“\n\nGeholfen haben feste Gewohnheiten. Jeden Sonntag frühstücken alle gemeinsam, und jedes Kind hat einmal pro Woche einen Abend allein mit einem Elternteil. Die geschiedenen Eltern haben außerdem vereinbart, vor den Kindern nie schlecht übereinander zu reden. „Verliebt sind wir nicht mehr“, sagt der Vater, „aber Eltern bleiben wir ein Leben lang.“",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Warum braucht Emil viel Papier?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « zwei Halbgeschwister und acht Großeltern. »",
+          "en": "In the text: “zwei Halbgeschwister und acht Großeltern.”",
+          "ar": "في النص: «zwei Halbgeschwister und acht Großeltern.»"
+         },
+         "opts": [
+          "Er hat eine große Familie.",
+          "Er zeichnet viele Geschenke.",
+          "Er kann nicht gut zeichnen."
+         ],
+         "ok": 0
+        },
+        {
+         "t": "mc",
+         "q": "Was hat der Familie geholfen?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Geholfen haben feste Gewohnheiten. »",
+          "en": "In the text: “Geholfen haben feste Gewohnheiten.”",
+          "ar": "في النص: «Geholfen haben feste Gewohnheiten.»"
+         },
+         "opts": [
+          "regelmäßige gemeinsame Zeiten",
+          "ein Umzug",
+          "viele Geschenke"
+         ],
+         "ok": 0
+        },
+        {
+         "t": "tf",
+         "ok": true,
+         "q": {
+          "fr": "Vrai ou faux ? Die getrennten Eltern reden vor den Kindern respektvoll.",
+          "en": "True or false? Die getrennten Eltern reden vor den Kindern respektvoll.",
+          "ar": "صحيح ولا غالط؟ Die getrennten Eltern reden vor den Kindern respektvoll."
+         },
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « vor den Kindern nie schlecht übereinander zu reden. »",
+          "en": "In the text: “vor den Kindern nie schlecht übereinander zu reden.”",
+          "ar": "في النص: «vor den Kindern nie schlecht übereinander zu reden.»"
+         }
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Gewohnheit » ?",
+         "en": "What does “die Gewohnheit” mean?",
+         "ar": "شنوّة معناها «die Gewohnheit»؟"
+        },
+        "opts": [
+         {
+          "fr": "éducation (des enfants)",
+          "en": "upbringing",
+          "ar": "تربية"
+         },
+         {
+          "fr": "partenaire, conjoint",
+          "en": "partner",
+          "ar": "شريك"
+         },
+         {
+          "fr": "beau-frère",
+          "en": "brother-in-law",
+          "ar": "سلف، نسيب"
+         },
+         {
+          "fr": "habitude",
+          "en": "habit",
+          "ar": "عادة"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "die Gewohnheit = habitude. Das ist eine alte Gewohnheit.",
+         "en": "die Gewohnheit = habit. Das ist eine alte Gewohnheit.",
+         "ar": "die Gewohnheit = عادة. Das ist eine alte Gewohnheit."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Ehe » ?",
+         "en": "What does “die Ehe” mean?",
+         "ar": "شنوّة معناها «die Ehe»؟"
+        },
+        "opts": [
+         {
+          "fr": "séparation",
+          "en": "separation",
+          "ar": "فراق"
+         },
+         {
+          "fr": "mariage (union)",
+          "en": "marriage",
+          "ar": "الزواج"
+         },
+         {
+          "fr": "beau-père (remariage)",
+          "en": "stepfather",
+          "ar": "راجل الأم"
+         },
+         {
+          "fr": "éducation (des enfants)",
+          "en": "upbringing",
+          "ar": "تربية"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "die Ehe = mariage (union). Ihre Ehe ist glücklich.",
+         "en": "die Ehe = marriage. Ihre Ehe ist glücklich.",
+         "ar": "die Ehe = الزواج. Ihre Ehe ist glücklich."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Schwägerin » ?",
+         "en": "What does “die Schwägerin” mean?",
+         "ar": "شنوّة معناها «die Schwägerin»؟"
+        },
+        "opts": [
+         {
+          "fr": "bureau d’état civil",
+          "en": "registry office",
+          "ar": "البلدية (الحالة المدنية)"
+         },
+         {
+          "fr": "belle-sœur",
+          "en": "sister-in-law",
+          "ar": "سلفة، لوزة"
+         },
+         {
+          "fr": "beau-père (remariage)",
+          "en": "stepfather",
+          "ar": "راجل الأم"
+         },
+         {
+          "fr": "mariée",
+          "en": "bride",
+          "ar": "عروسة"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "die Schwägerin = belle-sœur. Meine Schwägerin wohnt in Bonn.",
+         "en": "die Schwägerin = sister-in-law. Meine Schwägerin wohnt in Bonn.",
+         "ar": "die Schwägerin = سلفة، لوزة. Meine Schwägerin wohnt in Bonn."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « sich scheiden lassen » ?",
+         "en": "What does “sich scheiden lassen” mean?",
+         "ar": "شنوّة معناها «sich scheiden lassen»؟"
+        },
+        "opts": [
+         {
+          "fr": "accompagner",
+          "en": "to accompany",
+          "ar": "يرافق"
+         },
+         {
+          "fr": "vouvoyer",
+          "en": "to address with Sie",
+          "ar": "يحكي بـ Sie"
+         },
+         {
+          "fr": "ignorer",
+          "en": "to ignore",
+          "ar": "يتجاهل"
+         },
+         {
+          "fr": "divorcer",
+          "en": "to get divorced",
+          "ar": "يطلّق"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "sich scheiden lassen = divorcer. Sie lassen sich scheiden.",
+         "en": "sich scheiden lassen = to get divorced. Sie lassen sich scheiden.",
+         "ar": "sich scheiden lassen = يطلّق. Sie lassen sich scheiden."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Erziehung » ?",
+         "en": "What does “die Erziehung” mean?",
+         "ar": "شنوّة معناها «die Erziehung»؟"
+        },
+        "opts": [
+         {
+          "fr": "éducation (des enfants)",
+          "en": "upbringing",
+          "ar": "تربية"
+         },
+         {
+          "fr": "aire de jeux",
+          "en": "playground",
+          "ar": "بلاصة لعب الصغار"
+         },
+         {
+          "fr": "belle-fille (bru)",
+          "en": "daughter-in-law",
+          "ar": "كنّة"
+         },
+         {
+          "fr": "jumeau",
+          "en": "twin",
+          "ar": "توأم"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "die Erziehung = éducation (des enfants). Die Erziehung ist Aufgabe beider Eltern.",
+         "en": "die Erziehung = upbringing. Die Erziehung ist Aufgabe beider Eltern.",
+         "ar": "die Erziehung = تربية. Die Erziehung ist Aufgabe beider Eltern."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Wir feiern unsere ___. (fiançailles)",
+         "en": "Wir feiern unsere ___. (engagement)",
+         "ar": "Wir feiern unsere ___. (خطبة)"
+        },
+        "ans": [
+         [
+          "Verlobung"
+         ]
+        ],
+        "why": {
+         "fr": "die Verlobung = fiançailles. Wir feiern unsere Verlobung.",
+         "en": "die Verlobung = engagement. Wir feiern unsere Verlobung.",
+         "ar": "die Verlobung = خطبة. Wir feiern unsere Verlobung."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Sei nicht so ___! (jaloux)",
+         "en": "Sei nicht so ___! (jealous)",
+         "ar": "Sei nicht so ___! (غيّار)"
+        },
+        "ans": [
+         [
+          "eifersüchtig"
+         ]
+        ],
+        "why": {
+         "fr": "eifersüchtig = jaloux. Sei nicht so eifersüchtig!",
+         "en": "eifersüchtig = jealous. Sei nicht so eifersüchtig!",
+         "ar": "eifersüchtig = غيّار. Sei nicht so eifersüchtig!"
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Ich bin ein ___. (enfant unique)",
+         "en": "Ich bin ein ___. (only child)",
+         "ar": "Ich bin ein ___. (وحيد والديه)"
+        },
+        "ans": [
+         [
+          "Einzelkind"
+         ]
+        ],
+        "why": {
+         "fr": "das Einzelkind = enfant unique. Ich bin ein Einzelkind.",
+         "en": "das Einzelkind = only child. Ich bin ein Einzelkind.",
+         "ar": "das Einzelkind = وحيد والديه. Ich bin ein Einzelkind."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Die ___ trägt Weiß. (mariée)",
+         "en": "Die ___ trägt Weiß. (bride)",
+         "ar": "Die ___ trägt Weiß. (عروسة)"
+        },
+        "ans": [
+         [
+          "Braut"
+         ]
+        ],
+        "why": {
+         "fr": "die Braut = mariée. Die Braut trägt Weiß.",
+         "en": "die Braut = bride. Die Braut trägt Weiß.",
+         "ar": "die Braut = عروسة. Die Braut trägt Weiß."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "___ ist das Wichtigste. (respect)",
+         "en": "___ ist das Wichtigste. (respect)",
+         "ar": "___ ist das Wichtigste. (احترام)"
+        },
+        "ans": [
+         [
+          "Respekt"
+         ]
+        ],
+        "why": {
+         "fr": "der Respekt = respect. Respekt ist das Wichtigste.",
+         "en": "der Respekt = respect. Respekt ist das Wichtigste.",
+         "ar": "der Respekt = احترام. Respekt ist das Wichtigste."
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

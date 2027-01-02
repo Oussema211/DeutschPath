@@ -47,6 +47,7 @@ public class DataExportController {
     SECTIONS.put("certificates", "select cefr_code, holder_name, score_percent, code, issued_at from certificates where user_id = ?");
     SECTIONS.put("placementTests", "select status, result, started_at, completed_at from placement_attempts where user_id = ?");
     SECTIONS.put("writing", "select task, text, cefr, score, feedback, created_at from ai_writing_submissions where user_id = ? order by created_at");
+    SECTIONS.put("mockExams", "select exam, skill, started_at, submitted_at, answers, evaluations, score, self_assessed from mock_exam_sittings where user_id = ? order by started_at");
     SECTIONS.put("teacherConversations", "select c.title, m.role, m.content, m.created_at from tutor_messages m join tutor_conversations c on c.id = m.conversation_id where c.user_id = ? order by m.created_at");
     SECTIONS.put("teacherNotes", "select notes, updated_at from tutor_memory where user_id = ?");
     SECTIONS.put("subscription", "select trial_ends_at, paid_until from subscriptions where user_id = ?");

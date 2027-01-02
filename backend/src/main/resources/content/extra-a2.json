@@ -1,0 +1,6094 @@
+{
+ "cefr": "A2",
+ "lessons": {
+  "parler-du-passe/praeteritum-sein-haben-modaux": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Quand j’étais enfant",
+      "en": "When I was a child",
+      "ar": "كي كنت صغير"
+     },
+     "text": "Enkelin: Opa, wie war dein Leben als Kind?\nOpa: Anders als heute! Wir hatten keinen Fernseher und kein Telefon.\nEnkelin: War das nicht langweilig?\nOpa: Nein, wir waren immer draußen. Ich hatte vier Brüder. Aber wir mussten auch arbeiten. Nach der Schule musste ich die Kühe füttern.\nEnkelin: Konntest du nicht spielen?\nOpa: Doch, am Sonntag durften wir den ganzen Tag spielen. Ich wollte damals Pilot werden.\nEnkelin: Und warum bist du Bäcker geworden?\nOpa: Mein Vater hatte eine Bäckerei. Ich sollte ihm helfen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was musste der Opa nach der Schule machen?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nach der Schule musste ich die Kühe füttern. »",
+        "en": "In the text: “Nach der Schule musste ich die Kühe füttern.”",
+        "ar": "في النص: «Nach der Schule musste ich die Kühe füttern.»"
+       },
+       "opts": [
+        "in der Bäckerei arbeiten",
+        "die Tiere füttern",
+        "Hausaufgaben machen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Was wollte der Opa werden?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich wollte damals Pilot werden. »",
+        "en": "In the text: “Ich wollte damals Pilot werden.”",
+        "ar": "في النص: «Ich wollte damals Pilot werden.»"
+       },
+       "opts": [
+        "Pilot",
+        "Bäcker",
+        "Lehrer"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Der Opa hatte keine Geschwister.",
+        "en": "True or false? Der Opa hatte keine Geschwister.",
+        "ar": "صحيح ولا غالط؟ Der Opa hatte keine Geschwister."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich hatte vier Brüder. »",
+        "en": "In the text: “Ich hatte vier Brüder.”",
+        "ar": "في النص: «Ich hatte vier Brüder.»"
+       }
+      }
+     ],
+     "voices": {
+      "Enkelin": "f",
+      "Opa": "m"
+     },
+     "audio": "/audio/a2/praeteritum-sein-haben-modaux-1-8b36bccb.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Mes premiers jours en Allemagne",
+      "en": "My first days in Germany",
+      "ar": "أيّامي الأولى في ألمانيا"
+     },
+     "text": "Meine ersten Tage in Deutschland waren nicht einfach. Es war Januar und sehr kalt. Ich hatte nur eine dünne Jacke. In der ersten Woche konnte ich fast nichts verstehen, denn alle Leute sprachen so schnell. Im Supermarkt wollte ich Milch kaufen, aber zu Hause war es Joghurt! Zum Glück hatte ich eine nette Nachbarin. Mit ihr konnte ich langsam sprechen und sie musste oft lachen. Nach drei Monaten war alles besser. Ich hatte Freunde und durfte endlich arbeiten.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum waren die ersten Tage schwierig?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « In der ersten Woche konnte ich fast nichts verstehen »",
+        "en": "In the text: “In der ersten Woche konnte ich fast nichts verstehen”",
+        "ar": "في النص: «In der ersten Woche konnte ich fast nichts verstehen»"
+       },
+       "opts": [
+        "Es war kalt und er verstand die Leute nicht.",
+        "Die Nachbarn waren unfreundlich.",
+        "Er hatte keine Wohnung."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Was hat er im Supermarkt falsch gekauft?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber zu Hause war es Joghurt! »",
+        "en": "In the text: “aber zu Hause war es Joghurt!”",
+        "ar": "في النص: «aber zu Hause war es Joghurt!»"
+       },
+       "opts": [
+        "Brot",
+        "Joghurt",
+        "Milch"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Nach drei Monaten hatte er Freunde.",
+        "en": "True or false? Nach drei Monaten hatte er Freunde.",
+        "ar": "صحيح ولا غالط؟ Nach drei Monaten hatte er Freunde."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Ich hatte Freunde und durfte endlich arbeiten. »",
+        "en": "In the text: “Ich hatte Freunde und durfte endlich arbeiten.”",
+        "ar": "في النص: «Ich hatte Freunde und durfte endlich arbeiten.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Leben",
+     "art": "das",
+     "pl": "Leben",
+     "pos": "NOUN",
+     "fr": "vie",
+     "en": "life",
+     "ar": "حياة",
+     "exDe": "Mein Leben war anders."
+    },
+    {
+     "de": "Fernseher",
+     "art": "der",
+     "pl": "Fernseher",
+     "pos": "NOUN",
+     "fr": "télévision (appareil)",
+     "en": "television",
+     "ar": "تلفزة",
+     "exDe": "Wir hatten keinen Fernseher."
+    },
+    {
+     "de": "draußen",
+     "pos": "ADVERB",
+     "fr": "dehors",
+     "en": "outside",
+     "ar": "البرّة",
+     "exDe": "Die Kinder waren draußen."
+    },
+    {
+     "de": "drinnen",
+     "pos": "ADVERB",
+     "fr": "à l’intérieur",
+     "en": "inside",
+     "ar": "الداخل",
+     "exDe": "Bei Regen bleiben wir drinnen."
+    },
+    {
+     "de": "anders",
+     "pos": "ADVERB",
+     "fr": "différent",
+     "en": "different",
+     "ar": "غير، مختلف",
+     "exDe": "Früher war alles anders."
+    },
+    {
+     "de": "dünn",
+     "pos": "ADJECTIVE",
+     "fr": "mince, fin",
+     "en": "thin",
+     "ar": "رقيق",
+     "exDe": "Die Jacke ist zu dünn."
+    },
+    {
+     "de": "dick",
+     "pos": "ADJECTIVE",
+     "fr": "gros, épais",
+     "en": "thick, fat",
+     "ar": "خشين",
+     "exDe": "Ich brauche eine dicke Jacke."
+    },
+    {
+     "de": "zum Glück",
+     "pos": "PHRASE",
+     "fr": "heureusement",
+     "en": "luckily",
+     "ar": "الحمد لله، بالزهر",
+     "exDe": "Zum Glück war er zu Hause."
+    },
+    {
+     "de": "Kuh",
+     "art": "die",
+     "pl": "Kühe",
+     "pos": "NOUN",
+     "fr": "vache",
+     "en": "cow",
+     "ar": "بقرة",
+     "exDe": "Die Kühe sind auf dem Land."
+    },
+    {
+     "de": "füttern",
+     "pos": "VERB",
+     "fr": "nourrir (un animal)",
+     "en": "to feed",
+     "ar": "يعلف، يوكّل",
+     "exDe": "Ich füttere die Katze."
+    },
+    {
+     "de": "Bäcker",
+     "art": "der",
+     "pl": "Bäcker",
+     "pos": "NOUN",
+     "fr": "boulanger",
+     "en": "baker",
+     "ar": "خبّاز",
+     "exDe": "Mein Vater war Bäcker."
+    },
+    {
+     "de": "Joghurt",
+     "art": "der",
+     "pl": "Joghurts",
+     "pos": "NOUN",
+     "fr": "yaourt",
+     "en": "yoghurt",
+     "ar": "ياغرت",
+     "exDe": "Ich esse jeden Tag Joghurt."
+    }
+   ]
+  },
+  "parler-du-passe/perfekt-particules": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "L’ordinateur en panne",
+      "en": "The broken computer",
+      "ar": "الأورديناتور المكسّر"
+     },
+     "text": "Kunde: Guten Tag. Ich habe meinen Laptop letzte Woche abgegeben. Haben Sie ihn schon repariert?\nTechnikerin: Moment. Ja, wir haben gestern angefangen. Sie haben Kaffee verschüttet, oder?\nKunde: Ja, leider. Ich habe telefoniert und nicht aufgepasst.\nTechnikerin: Wir haben die Tastatur ausgetauscht. Aber ein paar Dateien haben wir verloren.\nKunde: Oh nein! Ich habe meine Fotos nicht gespeichert.\nTechnikerin: Keine Sorge, die Fotos haben wir gerettet. Das kostet neunzig Euro.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum war der Laptop kaputt?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sie haben Kaffee verschüttet, oder? »",
+        "en": "In the text: “Sie haben Kaffee verschüttet, oder?”",
+        "ar": "في النص: «Sie haben Kaffee verschüttet, oder?»"
+       },
+       "opts": [
+        "Der Laptop war zu alt.",
+        "Der Kunde hat Kaffee verschüttet.",
+        "Der Laptop ist heruntergefallen."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Was hat die Technikerin ausgetauscht?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Wir haben die Tastatur ausgetauscht. »",
+        "en": "In the text: “Wir haben die Tastatur ausgetauscht.”",
+        "ar": "في النص: «Wir haben die Tastatur ausgetauscht.»"
+       },
+       "opts": [
+        "die Tastatur",
+        "die Kamera",
+        "den Bildschirm"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Die Fotos sind verloren.",
+        "en": "True or false? Die Fotos sind verloren.",
+        "ar": "صحيح ولا غالط؟ Die Fotos sind verloren."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « die Fotos haben wir gerettet. »",
+        "en": "In the text: “die Fotos haben wir gerettet.”",
+        "ar": "في النص: «die Fotos haben wir gerettet.»"
+       }
+      }
+     ],
+     "voices": {
+      "Kunde": "m",
+      "Technikerin": "f"
+     },
+     "audio": "/audio/a2/perfekt-particules-1-bb3088c9.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Un vol manqué",
+      "en": "A missed flight",
+      "ar": "طيّارة فاتت"
+     },
+     "text": "Gestern hat Frau Aydin ihren Flug nach Istanbul verpasst. Was ist passiert? Sie ist pünktlich aufgestanden und hat ihren Koffer eingepackt. Dann hat sie ein Taxi bestellt, aber das Taxi ist nicht gekommen. Sie hat den Bus genommen, aber sie ist in die falsche Richtung gefahren. Am Flughafen hat sie mit einer Mitarbeiterin diskutiert, aber das Flugzeug ist ohne sie abgeflogen. Am Ende hat sie ein neues Ticket bezahlt und ihre Mutter angerufen: „Ich komme erst morgen!“",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was war das erste Problem?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber das Taxi ist nicht gekommen. »",
+        "en": "In the text: “aber das Taxi ist nicht gekommen.”",
+        "ar": "في النص: «aber das Taxi ist nicht gekommen.»"
+       },
+       "opts": [
+        "Sie hat den Koffer vergessen.",
+        "Sie ist zu spät aufgestanden.",
+        "Das Taxi kam nicht."
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Das Flugzeug ist ohne sie ___.",
+       "ans": [
+        [
+         "abgeflogen"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber das Flugzeug ist ohne sie abgeflogen. »",
+        "en": "In the text: “aber das Flugzeug ist ohne sie abgeflogen.”",
+        "ar": "في النص: «aber das Flugzeug ist ohne sie abgeflogen.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": "Wann fliegt Frau Aydin nach Istanbul?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Ich komme erst morgen! »",
+        "en": "In the text: “Ich komme erst morgen!”",
+        "ar": "في النص: «Ich komme erst morgen!»"
+       },
+       "opts": [
+        "am selben Abend",
+        "gar nicht",
+        "am nächsten Tag"
+       ],
+       "ok": 2
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "abgeben",
+     "pos": "VERB",
+     "fr": "remettre, déposer",
+     "en": "to hand in",
+     "ar": "يسلّم",
+     "exDe": "Ich habe das Formular abgegeben."
+    },
+    {
+     "de": "austauschen",
+     "pos": "VERB",
+     "fr": "échanger, remplacer",
+     "en": "to replace",
+     "ar": "يبدّل",
+     "exDe": "Wir tauschen die Batterie aus."
+    },
+    {
+     "de": "einpacken",
+     "pos": "VERB",
+     "fr": "emballer, faire (sa valise)",
+     "en": "to pack",
+     "ar": "يلمّ حوايجو",
+     "exDe": "Ich habe den Koffer eingepackt."
+    },
+    {
+     "de": "auspacken",
+     "pos": "VERB",
+     "fr": "déballer",
+     "en": "to unpack",
+     "ar": "يفتح الفاليجة",
+     "exDe": "Sie packt die Geschenke aus."
+    },
+    {
+     "de": "speichern",
+     "pos": "VERB",
+     "fr": "enregistrer",
+     "en": "to save (data)",
+     "ar": "يسجّل (في الأورديناتور)",
+     "exDe": "Hast du die Datei gespeichert?"
+    },
+    {
+     "de": "retten",
+     "pos": "VERB",
+     "fr": "sauver",
+     "en": "to rescue",
+     "ar": "ينقذ",
+     "exDe": "Der Arzt hat ihn gerettet."
+    },
+    {
+     "de": "telefonieren",
+     "pos": "VERB",
+     "fr": "téléphoner",
+     "en": "to phone",
+     "ar": "يتكلّم في التليفون",
+     "exDe": "Sie telefoniert mit ihrer Mutter."
+    },
+    {
+     "de": "bemerken",
+     "pos": "VERB",
+     "fr": "remarquer",
+     "en": "to notice",
+     "ar": "يلاحظ",
+     "exDe": "Ich habe den Fehler bemerkt."
+    },
+    {
+     "de": "abfliegen",
+     "pos": "VERB",
+     "fr": "décoller",
+     "en": "to take off",
+     "ar": "تطير الطيّارة",
+     "exDe": "Das Flugzeug ist abgeflogen."
+    },
+    {
+     "de": "Datei",
+     "art": "die",
+     "pl": "Dateien",
+     "pos": "NOUN",
+     "fr": "fichier",
+     "en": "file",
+     "ar": "فيشي",
+     "exDe": "Die Datei ist zu groß."
+    },
+    {
+     "de": "Bildschirm",
+     "art": "der",
+     "pl": "Bildschirme",
+     "pos": "NOUN",
+     "fr": "écran",
+     "en": "screen",
+     "ar": "شاشة",
+     "exDe": "Der Bildschirm ist schwarz."
+    },
+    {
+     "de": "Tastatur",
+     "art": "die",
+     "pl": "Tastaturen",
+     "pos": "NOUN",
+     "fr": "clavier",
+     "en": "keyboard",
+     "ar": "كلافيي",
+     "exDe": "Die Tastatur ist neu."
+    },
+    {
+     "de": "Flug",
+     "art": "der",
+     "pl": "Flüge",
+     "pos": "NOUN",
+     "fr": "vol",
+     "en": "flight",
+     "ar": "رحلة طيّارة",
+     "exDe": "Der Flug dauert drei Stunden."
+    },
+    {
+     "de": "Sorge",
+     "art": "die",
+     "pl": "Sorgen",
+     "pos": "NOUN",
+     "fr": "souci",
+     "en": "worry",
+     "ar": "همّ، خوف",
+     "exDe": "Keine Sorge, alles ist gut!"
+    },
+    {
+     "de": "ein paar",
+     "pos": "PHRASE",
+     "fr": "quelques",
+     "en": "a few",
+     "ar": "شويّة",
+     "exDe": "Ich habe ein paar Fragen."
+    }
+   ]
+  },
+  "parler-du-passe/raconter-son-week-end": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Lundi au bureau",
+      "en": "Monday at the office",
+      "ar": "الاثنين في البيرو"
+     },
+     "text": "Anja: Na, Mourad, wie war dein Wochenende?\nMourad: Super! Am Samstag habe ich mit Freunden eine Radtour gemacht. Zuerst war das Wetter schön, aber dann hat es stark geregnet.\nAnja: Oh je! Seid ihr nass geworden?\nMourad: Total! Wir haben in einem Café gewartet und Karten gespielt. Am Ende sind wir mit dem Zug zurückgefahren. Und du?\nAnja: Ich war bei meiner Schwester. Sie hat ein Baby bekommen! Am Sonntag war ich so müde, dass ich nur geschlafen habe.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wie sind Mourad und seine Freunde zurückgefahren?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Am Ende sind wir mit dem Zug zurückgefahren. »",
+        "en": "In the text: “Am Ende sind wir mit dem Zug zurückgefahren.”",
+        "ar": "في النص: «Am Ende sind wir mit dem Zug zurückgefahren.»"
+       },
+       "opts": [
+        "mit dem Fahrrad",
+        "mit dem Zug",
+        "mit dem Bus"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Warum hat Anja ihre Schwester besucht?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sie hat ein Baby bekommen! »",
+        "en": "In the text: “Sie hat ein Baby bekommen!”",
+        "ar": "في النص: «Sie hat ein Baby bekommen!»"
+       },
+       "opts": [
+        "Sie hat ein Baby.",
+        "Sie ist krank.",
+        "Sie hat Geburtstag."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Am Samstag war das Wetter den ganzen Tag gut.",
+        "en": "True or false? Am Samstag war das Wetter den ganzen Tag gut.",
+        "ar": "صحيح ولا غالط؟ Am Samstag war das Wetter den ganzen Tag gut."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « aber dann hat es stark geregnet. »",
+        "en": "In the text: “aber dann hat es stark geregnet.”",
+        "ar": "في النص: «aber dann hat es stark geregnet.»"
+       }
+      }
+     ],
+     "voices": {
+      "Anja": "f",
+      "Mourad": "m"
+     },
+     "audio": "/audio/a2/raconter-son-week-end-1-548e1d4c.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Blog : un week-end à Hambourg",
+      "en": "Blog: a weekend in Hamburg",
+      "ar": "بلوق: ويكاند في هامبورغ"
+     },
+     "text": "Hamburg in zwei Tagen? Das geht! Am Freitagabend sind wir angekommen und gleich ins Bett gegangen. Am Samstag haben wir zuerst den Hafen besichtigt. Die großen Schiffe haben mir sehr gefallen. Danach haben wir ein Fischbrötchen gegessen, typisch Hamburg! Am Abend wollten wir ein Musical sehen, aber es gab keine Karten mehr. Also sind wir am Fluss spazieren gegangen. Am Sonntag sind wir früh aufgestanden und haben den berühmten Fischmarkt besucht. Er beginnt schon um fünf Uhr! Es war ein tolles Wochenende, aber viel zu kurz.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was haben sie am Samstag zuerst gemacht?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Am Samstag haben wir zuerst den Hafen besichtigt. »",
+        "en": "In the text: “Am Samstag haben wir zuerst den Hafen besichtigt.”",
+        "ar": "في النص: «Am Samstag haben wir zuerst den Hafen besichtigt.»"
+       },
+       "opts": [
+        "ein Musical gesehen",
+        "den Hafen besichtigt",
+        "den Fischmarkt besucht"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Warum haben sie das Musical nicht gesehen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber es gab keine Karten mehr. »",
+        "en": "In the text: “aber es gab keine Karten mehr.”",
+        "ar": "في النص: «aber es gab keine Karten mehr.»"
+       },
+       "opts": [
+        "Es war zu teuer.",
+        "Sie waren zu müde.",
+        "Alle Karten waren verkauft."
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Der Fischmarkt fängt sehr früh an.",
+        "en": "True or false? Der Fischmarkt fängt sehr früh an.",
+        "ar": "صحيح ولا غالط؟ Der Fischmarkt fängt sehr früh an."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Er beginnt schon um fünf Uhr! »",
+        "en": "In the text: “Er beginnt schon um fünf Uhr!”",
+        "ar": "في النص: «Er beginnt schon um fünf Uhr!»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Hafen",
+     "art": "der",
+     "pl": "Häfen",
+     "pos": "NOUN",
+     "fr": "port",
+     "en": "harbour",
+     "ar": "مرسى",
+     "exDe": "Der Hafen ist riesig."
+    },
+    {
+     "de": "Radtour",
+     "art": "die",
+     "pl": "Radtouren",
+     "pos": "NOUN",
+     "fr": "balade à vélo",
+     "en": "bike tour",
+     "ar": "دورة بالبسكلات",
+     "exDe": "Wir machen eine Radtour."
+    },
+    {
+     "de": "toll",
+     "pos": "ADJECTIVE",
+     "fr": "génial",
+     "en": "great",
+     "ar": "هايل",
+     "exDe": "Das Wochenende war toll!"
+    },
+    {
+     "de": "berühmt",
+     "pos": "ADJECTIVE",
+     "fr": "célèbre",
+     "en": "famous",
+     "ar": "مشهور",
+     "exDe": "Der Fischmarkt ist berühmt."
+    },
+    {
+     "de": "typisch",
+     "pos": "ADJECTIVE",
+     "fr": "typique",
+     "en": "typical",
+     "ar": "تيبيك",
+     "exDe": "Das ist typisch deutsch."
+    },
+    {
+     "de": "stark",
+     "pos": "ADJECTIVE",
+     "fr": "fort",
+     "en": "strong, heavy",
+     "ar": "قوي",
+     "exDe": "Es hat stark geregnet."
+    },
+    {
+     "de": "also",
+     "pos": "ADVERB",
+     "fr": "donc, alors",
+     "en": "so",
+     "ar": "معناها، إذن",
+     "exDe": "Also sind wir nach Hause gegangen."
+    },
+    {
+     "de": "mehrmals",
+     "pos": "ADVERB",
+     "fr": "plusieurs fois",
+     "en": "several times",
+     "ar": "برشا مرّات",
+     "exDe": "Ich war mehrmals in Hamburg."
+    },
+    {
+     "de": "plötzlich",
+     "pos": "ADVERB",
+     "fr": "soudain",
+     "en": "suddenly",
+     "ar": "فجأة",
+     "exDe": "Plötzlich war es dunkel."
+    },
+    {
+     "de": "grillen",
+     "pos": "VERB",
+     "fr": "faire un barbecue",
+     "en": "to barbecue",
+     "ar": "يشوي",
+     "exDe": "Am Sonntag haben wir gegrillt."
+    },
+    {
+     "de": "wandern",
+     "pos": "VERB",
+     "fr": "faire de la randonnée",
+     "en": "to hike",
+     "ar": "يعمل رندوني",
+     "exDe": "Wir sind in den Bergen gewandert."
+    },
+    {
+     "de": "sich erholen",
+     "pos": "VERB",
+     "fr": "se reposer, récupérer",
+     "en": "to recover, relax",
+     "ar": "يرتاح",
+     "exDe": "Am Sonntag habe ich mich erholt."
+    },
+    {
+     "de": "Erlebnis",
+     "art": "das",
+     "pl": "Erlebnisse",
+     "pos": "NOUN",
+     "fr": "expérience vécue",
+     "en": "experience",
+     "ar": "تجربة عشتها",
+     "exDe": "Das war ein schönes Erlebnis."
+    },
+    {
+     "de": "Ausstellung",
+     "art": "die",
+     "pl": "Ausstellungen",
+     "pos": "NOUN",
+     "fr": "exposition",
+     "en": "exhibition",
+     "ar": "معرض",
+     "exDe": "Die Ausstellung war interessant."
+    }
+   ]
+  },
+  "relier-ses-idees/weil-et-dass": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Pourquoi l’allemand ?",
+      "en": "Why German?",
+      "ar": "علاش الألمانية؟"
+     },
+     "text": "Moderator: Ines, warum lernst du Deutsch?\nInes: Weil ich in Deutschland als Ärztin arbeiten möchte.\nModerator: Findest du, dass Deutsch schwer ist?\nInes: Am Anfang ja, weil die Artikel verrückt sind! Aber ich glaube, dass man alles lernen kann, wenn man jeden Tag übt.\nModerator: Was hilft dir am meisten?\nInes: Ich höre Podcasts, weil ich so die Aussprache lerne. Und es ist toll, dass meine Freunde mich nicht korrigieren, sondern einfach mit mir sprechen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum lernt Ines Deutsch?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Weil ich in Deutschland als Ärztin arbeiten möchte. »",
+        "en": "In the text: “Weil ich in Deutschland als Ärztin arbeiten möchte.”",
+        "ar": "في النص: «Weil ich in Deutschland als Ärztin arbeiten möchte.»"
+       },
+       "opts": [
+        "Sie studiert Sprachen.",
+        "Sie möchte in Deutschland arbeiten.",
+        "Ihre Freunde sind Deutsche."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Warum hört sie Podcasts?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « weil ich so die Aussprache lerne. »",
+        "en": "In the text: “weil ich so die Aussprache lerne.”",
+        "ar": "في النص: «weil ich so die Aussprache lerne.»"
+       },
+       "opts": [
+        "weil sie keine Zeit hat",
+        "weil sie die Aussprache lernen will",
+        "weil die Artikel schwer sind"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Die Freunde von Ines korrigieren sie immer.",
+        "en": "True or false? Die Freunde von Ines korrigieren sie immer.",
+        "ar": "صحيح ولا غالط؟ Die Freunde von Ines korrigieren sie immer."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « dass meine Freunde mich nicht korrigieren »",
+        "en": "In the text: “dass meine Freunde mich nicht korrigieren”",
+        "ar": "في النص: «dass meine Freunde mich nicht korrigieren»"
+       }
+      }
+     ],
+     "voices": {
+      "Moderator": "m",
+      "Ines": "f"
+     },
+     "audio": "/audio/a2/weil-et-dass-1-519e19a9.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Lettre à la rubrique conseils",
+      "en": "Letter to the advice column",
+      "ar": "جواب لركن النصايح"
+     },
+     "text": "Liebe Frau Rat,\nich bin traurig, weil meine beste Freundin nicht mehr mit mir spricht. Letzte Woche hatte sie Geburtstag, aber ich bin nicht gekommen, weil ich bis spät gearbeitet habe. Ich habe auch vergessen, dass ich sie anrufen wollte. Jetzt denkt sie, dass sie mir egal ist. Das ist nicht wahr! Was soll ich tun?\nNadia, 28\n\nLiebe Nadia,\nich finde, dass Sie schnell mit ihr sprechen müssen. Sagen Sie ihr, dass es Ihnen leidtut. Schreiben Sie keine Nachricht, weil ein Gespräch besser ist. Vielleicht können Sie sie zum Essen einladen?",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum ist Nadias Freundin böse?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Letzte Woche hatte sie Geburtstag, aber ich bin nicht gekommen »",
+        "en": "In the text: “Letzte Woche hatte sie Geburtstag, aber ich bin nicht gekommen”",
+        "ar": "في النص: «Letzte Woche hatte sie Geburtstag, aber ich bin nicht gekommen»"
+       },
+       "opts": [
+        "Nadia hat eine neue Freundin.",
+        "Nadia hat eine Nachricht geschrieben.",
+        "Nadia war nicht auf der Geburtstagsfeier."
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": "Welchen Rat bekommt Nadia?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Schreiben Sie keine Nachricht, weil ein Gespräch besser ist. »",
+        "en": "In the text: “Schreiben Sie keine Nachricht, weil ein Gespräch besser ist.”",
+        "ar": "في النص: «Schreiben Sie keine Nachricht, weil ein Gespräch besser ist.»"
+       },
+       "opts": [
+        "ein Geschenk kaufen",
+        "persönlich mit der Freundin sprechen",
+        "eine Nachricht schreiben"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Nadia hat den Anruf vergessen.",
+        "en": "True or false? Nadia hat den Anruf vergessen.",
+        "ar": "صحيح ولا غالط؟ Nadia hat den Anruf vergessen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Ich habe auch vergessen, dass ich sie anrufen wollte. »",
+        "en": "In the text: “Ich habe auch vergessen, dass ich sie anrufen wollte.”",
+        "ar": "في النص: «Ich habe auch vergessen, dass ich sie anrufen wollte.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Aussprache",
+     "art": "die",
+     "pos": "NOUN",
+     "fr": "prononciation",
+     "en": "pronunciation",
+     "ar": "النطق",
+     "exDe": "Deine Aussprache ist gut."
+    },
+    {
+     "de": "Gespräch",
+     "art": "das",
+     "pl": "Gespräche",
+     "pos": "NOUN",
+     "fr": "conversation",
+     "en": "conversation",
+     "ar": "حديث",
+     "exDe": "Das Gespräch war wichtig."
+    },
+    {
+     "de": "korrigieren",
+     "pos": "VERB",
+     "fr": "corriger",
+     "en": "to correct",
+     "ar": "يصلّح (غلطة)",
+     "exDe": "Bitte korrigieren Sie mich!"
+    },
+    {
+     "de": "wahr",
+     "pos": "ADJECTIVE",
+     "fr": "vrai",
+     "en": "true",
+     "ar": "صحيح",
+     "exDe": "Das ist nicht wahr!"
+    },
+    {
+     "de": "böse",
+     "pos": "ADJECTIVE",
+     "fr": "fâché, méchant",
+     "en": "angry, evil",
+     "ar": "متغشّش",
+     "exDe": "Bist du mir böse?"
+    },
+    {
+     "de": "froh",
+     "pos": "ADJECTIVE",
+     "fr": "content",
+     "en": "glad",
+     "ar": "فرحان",
+     "exDe": "Ich bin froh, dass du da bist."
+    },
+    {
+     "de": "schade",
+     "pos": "ADJECTIVE",
+     "fr": "dommage",
+     "en": "a pity",
+     "ar": "خسارة",
+     "exDe": "Es ist schade, dass du gehst."
+    },
+    {
+     "de": "sicher",
+     "pos": "ADJECTIVE",
+     "fr": "sûr",
+     "en": "sure, safe",
+     "ar": "متأكّد، آمن",
+     "exDe": "Ich bin sicher, dass er kommt."
+    },
+    {
+     "de": "beste",
+     "pos": "ADJECTIVE",
+     "fr": "meilleur(e)",
+     "en": "best",
+     "ar": "أحسن",
+     "exDe": "Sie ist meine beste Freundin."
+    },
+    {
+     "de": "Es tut mir leid, dass …",
+     "pos": "PHRASE",
+     "fr": "Je suis désolé que …",
+     "en": "I am sorry that …",
+     "ar": "سامحني على خاطر …",
+     "exDe": "Es tut mir leid, dass ich zu spät bin."
+    },
+    {
+     "de": "am meisten",
+     "pos": "PHRASE",
+     "fr": "le plus",
+     "en": "most",
+     "ar": "أكثر حاجة",
+     "exDe": "Das hilft mir am meisten."
+    },
+    {
+     "de": "Zweifel",
+     "art": "der",
+     "pl": "Zweifel",
+     "pos": "NOUN",
+     "fr": "doute",
+     "en": "doubt",
+     "ar": "شكّ",
+     "exDe": "Ich habe keinen Zweifel."
+    }
+   ]
+  },
+  "relier-ses-idees/wenn-et-ob": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Pique-nique ou pas ?",
+      "en": "Picnic or not?",
+      "ar": "بيك نيك ولا لا؟"
+     },
+     "text": "Jule: Khaled, weißt du, ob es morgen regnet?\nKhaled: Keine Ahnung. Wenn es regnet, gehen wir einfach ins Museum.\nJule: Gut. Und wenn die Sonne scheint, machen wir ein Picknick am See.\nKhaled: Weißt du, ob Marco auch kommt?\nJule: Er hat gesagt, dass er kommt, wenn er nicht arbeiten muss.\nKhaled: Dann frage ich ihn heute Abend. Ich möchte wissen, ob er seinen Grill mitbringen kann.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was machen sie, wenn es regnet?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Wenn es regnet, gehen wir einfach ins Museum. »",
+        "en": "In the text: “Wenn es regnet, gehen wir einfach ins Museum.”",
+        "ar": "في النص: «Wenn es regnet, gehen wir einfach ins Museum.»"
+       },
+       "opts": [
+        "Sie bleiben zu Hause.",
+        "Sie gehen ins Museum.",
+        "Sie machen ein Picknick."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Wann kommt Marco mit?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « dass er kommt, wenn er nicht arbeiten muss. »",
+        "en": "In the text: “dass er kommt, wenn er nicht arbeiten muss.”",
+        "ar": "في النص: «dass er kommt, wenn er nicht arbeiten muss.»"
+       },
+       "opts": [
+        "wenn er frei hat",
+        "wenn Khaled ihn abholt",
+        "wenn es nicht regnet"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Khaled möchte, dass Marco einen Grill mitbringt.",
+        "en": "True or false? Khaled möchte, dass Marco einen Grill mitbringt.",
+        "ar": "صحيح ولا غالط؟ Khaled möchte, dass Marco einen Grill mitbringt."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich möchte wissen, ob er seinen Grill mitbringen kann. »",
+        "en": "In the text: “Ich möchte wissen, ob er seinen Grill mitbringen kann.”",
+        "ar": "في النص: «Ich möchte wissen, ob er seinen Grill mitbringen kann.»"
+       }
+      }
+     ],
+     "voices": {
+      "Jule": "f",
+      "Khaled": "m"
+     },
+     "audio": "/audio/a2/wenn-et-ob-1-720be19b.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Questions fréquentes : la salle de sport",
+      "en": "FAQ: the gym",
+      "ar": "أسئلة متكرّرة: قاعة السبور"
+     },
+     "text": "Was mache ich, wenn ich krank bin? — Wenn Sie länger als vier Wochen krank sind, müssen Sie in dieser Zeit nicht bezahlen. Schicken Sie uns bitte ein Attest vom Arzt.\nKann ich das Studio testen? — Ja. Wenn Sie nicht sicher sind, ob das Studio zu Ihnen passt, können Sie eine Woche kostenlos trainieren.\nGibt es einen Rabatt? — Wenn Sie Student oder Studentin sind, bezahlen Sie 20 Prozent weniger.\nWas passiert, wenn ich meine Karte verliere? — Die neue Karte kostet 10 Euro.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wer muss vier Wochen lang nicht bezahlen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Wenn Sie länger als vier Wochen krank sind, müssen Sie in dieser Zeit nicht bezahlen. »",
+        "en": "In the text: “Wenn Sie länger als vier Wochen krank sind, müssen Sie in dieser Zeit nicht bezahlen.”",
+        "ar": "في النص: «Wenn Sie länger als vier Wochen krank sind, müssen Sie in dieser Zeit nicht bezahlen.»"
+       },
+       "opts": [
+        "wer studiert",
+        "wer in den Urlaub fährt",
+        "wer lange krank ist und ein Attest hat"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": "Was kann man machen, wenn man nicht sicher ist?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « können Sie eine Woche kostenlos trainieren. »",
+        "en": "In the text: “können Sie eine Woche kostenlos trainieren.”",
+        "ar": "في النص: «können Sie eine Woche kostenlos trainieren.»"
+       },
+       "opts": [
+        "eine Woche gratis trainieren",
+        "10 Euro bezahlen",
+        "mit dem Arzt sprechen"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Studenten bezahlen weniger.",
+        "en": "True or false? Studenten bezahlen weniger.",
+        "ar": "صحيح ولا غالط؟ Studenten bezahlen weniger."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Wenn Sie Student oder Studentin sind, bezahlen Sie 20 Prozent weniger. »",
+        "en": "In the text: “Wenn Sie Student oder Studentin sind, bezahlen Sie 20 Prozent weniger.”",
+        "ar": "في النص: «Wenn Sie Student oder Studentin sind, bezahlen Sie 20 Prozent weniger.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Picknick",
+     "art": "das",
+     "pl": "Picknicks",
+     "pos": "NOUN",
+     "fr": "pique-nique",
+     "en": "picnic",
+     "ar": "بيك نيك",
+     "exDe": "Wir machen ein Picknick."
+    },
+    {
+     "de": "Grill",
+     "art": "der",
+     "pl": "Grills",
+     "pos": "NOUN",
+     "fr": "barbecue",
+     "en": "barbecue, grill",
+     "ar": "شوّاية",
+     "exDe": "Bring bitte den Grill mit!"
+    },
+    {
+     "de": "Attest",
+     "art": "das",
+     "pl": "Atteste",
+     "pos": "NOUN",
+     "fr": "certificat médical",
+     "en": "medical certificate",
+     "ar": "شهادة طبّية",
+     "exDe": "Der Arzt schreibt ein Attest."
+    },
+    {
+     "de": "Rabatt",
+     "art": "der",
+     "pl": "Rabatte",
+     "pos": "NOUN",
+     "fr": "réduction",
+     "en": "discount",
+     "ar": "تخفيض",
+     "exDe": "Studenten bekommen Rabatt."
+    },
+    {
+     "de": "Prozent",
+     "art": "das",
+     "pl": "Prozente",
+     "pos": "NOUN",
+     "fr": "pour cent",
+     "en": "per cent",
+     "ar": "في الميّة",
+     "exDe": "Das sind 20 Prozent."
+    },
+    {
+     "de": "trainieren",
+     "pos": "VERB",
+     "fr": "s’entraîner",
+     "en": "to train",
+     "ar": "يتمرّن",
+     "exDe": "Sie trainiert dreimal pro Woche."
+    },
+    {
+     "de": "testen",
+     "pos": "VERB",
+     "fr": "essayer, tester",
+     "en": "to test",
+     "ar": "يجرّب",
+     "exDe": "Sie können das Studio testen."
+    },
+    {
+     "de": "fragen nach",
+     "pos": "VERB",
+     "fr": "demander (qch)",
+     "en": "to ask about",
+     "ar": "يسأل على",
+     "exDe": "Er fragt nach dem Preis."
+    },
+    {
+     "de": "klappen",
+     "pos": "VERB",
+     "fr": "marcher, réussir",
+     "en": "to work out",
+     "ar": "تمشي، تنجح",
+     "exDe": "Wenn alles klappt, komme ich."
+    },
+    {
+     "de": "immer wenn",
+     "pos": "ADVERB",
+     "fr": "chaque fois que",
+     "en": "whenever",
+     "ar": "كل ما",
+     "exDe": "Immer wenn ich koche, rufst du an!"
+    },
+    {
+     "de": "länger als",
+     "pos": "ADJECTIVE",
+     "fr": "plus long(temps) que",
+     "en": "longer than",
+     "ar": "أطول من",
+     "exDe": "Es dauert länger als eine Stunde."
+    }
+   ]
+  },
+  "relier-ses-idees/deshalb-trotzdem-denn": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Le marathon",
+      "en": "The marathon",
+      "ar": "الماراتون"
+     },
+     "text": "Reporter: Katja, Sie sind heute Ihren ersten Marathon gelaufen. Glückwunsch!\nKatja: Danke! Es war sehr heiß, trotzdem bin ich nicht stehen geblieben.\nReporter: Wie haben Sie trainiert?\nKatja: Ich habe zwei Kinder und arbeite, deshalb hatte ich wenig Zeit. Ich bin nicht abends gelaufen, sondern morgens um fünf.\nReporter: Und was machen Sie jetzt?\nKatja: Ich esse eine große Pizza, denn ich habe wirklich Hunger!",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum hatte Katja wenig Zeit?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich habe zwei Kinder und arbeite, deshalb hatte ich wenig Zeit. »",
+        "en": "In the text: “Ich habe zwei Kinder und arbeite, deshalb hatte ich wenig Zeit.”",
+        "ar": "في النص: «Ich habe zwei Kinder und arbeite, deshalb hatte ich wenig Zeit.»"
+       },
+       "opts": [
+        "wegen einer Krankheit",
+        "wegen des Wetters",
+        "wegen ihrer Kinder und ihrer Arbeit"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": "Wann hat sie trainiert?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich bin nicht abends gelaufen, sondern morgens um fünf. »",
+        "en": "In the text: “Ich bin nicht abends gelaufen, sondern morgens um fünf.”",
+        "ar": "في النص: «Ich bin nicht abends gelaufen, sondern morgens um fünf.»"
+       },
+       "opts": [
+        "am Abend",
+        "am Wochenende",
+        "früh am Morgen"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Katja hat beim Marathon Pausen gemacht.",
+        "en": "True or false? Katja hat beim Marathon Pausen gemacht.",
+        "ar": "صحيح ولا غالط؟ Katja hat beim Marathon Pausen gemacht."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Es war sehr heiß, trotzdem bin ich nicht stehen geblieben. »",
+        "en": "In the text: “Es war sehr heiß, trotzdem bin ich nicht stehen geblieben.”",
+        "ar": "في النص: «Es war sehr heiß, trotzdem bin ich nicht stehen geblieben.»"
+       }
+      }
+     ],
+     "voices": {
+      "Reporter": "m",
+      "Katja": "f"
+     },
+     "audio": "/audio/a2/deshalb-trotzdem-denn-1-168dce0e.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Vivre sans voiture",
+      "en": "Living without a car",
+      "ar": "العيشة بلا كرهبة"
+     },
+     "text": "Familie Berger hat kein Auto mehr. Benzin war zu teuer, deshalb haben sie ihr Auto verkauft. Sie fahren jetzt nicht mit dem Bus, sondern meistens mit dem Fahrrad. „Am Anfang war es hart, denn wir waren sehr bequem“, sagt Herr Berger. Im Winter ist es manchmal kalt und glatt, trotzdem fahren die Kinder mit dem Rad zur Schule. Für große Einkäufe leihen sie sich ein Auto, denn das kostet nur 30 Euro im Monat. Sie sparen viel Geld, deshalb können sie dieses Jahr eine lange Reise machen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum hat die Familie das Auto verkauft?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Benzin war zu teuer, deshalb haben sie ihr Auto verkauft. »",
+        "en": "In the text: “Benzin war zu teuer, deshalb haben sie ihr Auto verkauft.”",
+        "ar": "في النص: «Benzin war zu teuer, deshalb haben sie ihr Auto verkauft.»"
+       },
+       "opts": [
+        "Das Benzin kostete zu viel.",
+        "Das Auto war kaputt.",
+        "Sie mögen keine Autos."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Was machen sie, wenn sie viel einkaufen müssen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Für große Einkäufe leihen sie sich ein Auto »",
+        "en": "In the text: “Für große Einkäufe leihen sie sich ein Auto”",
+        "ar": "في النص: «Für große Einkäufe leihen sie sich ein Auto»"
+       },
+       "opts": [
+        "Sie bestellen im Internet.",
+        "Sie fahren mit dem Bus.",
+        "Sie leihen ein Auto."
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Im Winter ist es glatt, ___ fahren die Kinder mit dem Rad.",
+       "ans": [
+        [
+         "trotzdem"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « trotzdem fahren die Kinder mit dem Rad zur Schule. »",
+        "en": "In the text: “trotzdem fahren die Kinder mit dem Rad zur Schule.”",
+        "ar": "في النص: «trotzdem fahren die Kinder mit dem Rad zur Schule.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Benzin",
+     "art": "das",
+     "pos": "NOUN",
+     "fr": "essence",
+     "en": "petrol",
+     "ar": "إيسانس",
+     "exDe": "Das Benzin ist teuer."
+    },
+    {
+     "de": "Hunger",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "faim",
+     "en": "hunger",
+     "ar": "جوع",
+     "exDe": "Ich habe großen Hunger."
+    },
+    {
+     "de": "Durst",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "soif",
+     "en": "thirst",
+     "ar": "عطش",
+     "exDe": "Hast du Durst?"
+    },
+    {
+     "de": "stehen bleiben",
+     "pos": "VERB",
+     "fr": "s’arrêter",
+     "en": "to stop (walking)",
+     "ar": "يوقف",
+     "exDe": "Er ist plötzlich stehen geblieben."
+    },
+    {
+     "de": "rennen",
+     "pos": "VERB",
+     "fr": "courir",
+     "en": "to run",
+     "ar": "يجري",
+     "exDe": "Wir rennen zum Bus."
+    },
+    {
+     "de": "hart",
+     "pos": "ADJECTIVE",
+     "fr": "dur",
+     "en": "hard",
+     "ar": "صعيب، قاسي",
+     "exDe": "Das Training war hart."
+    },
+    {
+     "de": "bequem",
+     "pos": "ADJECTIVE",
+     "fr": "confortable, paresseux",
+     "en": "comfortable, lazy",
+     "ar": "مرتاح",
+     "exDe": "Das Sofa ist bequem."
+    },
+    {
+     "de": "glatt",
+     "pos": "ADJECTIVE",
+     "fr": "glissant, lisse",
+     "en": "slippery, smooth",
+     "ar": "يزلق",
+     "exDe": "Die Straße ist glatt."
+    },
+    {
+     "de": "wirklich",
+     "pos": "ADVERB",
+     "fr": "vraiment",
+     "en": "really",
+     "ar": "بالحق",
+     "exDe": "Ich habe wirklich Hunger."
+    },
+    {
+     "de": "darum",
+     "pos": "ADVERB",
+     "fr": "c’est pourquoi",
+     "en": "that is why",
+     "ar": "على هاكا",
+     "exDe": "Ich bin krank, darum bleibe ich hier."
+    },
+    {
+     "de": "Einkauf",
+     "art": "der",
+     "pl": "Einkäufe",
+     "pos": "NOUN",
+     "fr": "achats, courses",
+     "en": "shopping",
+     "ar": "قضية",
+     "exDe": "Der Einkauf war teuer."
+    },
+    {
+     "de": "Krankheit",
+     "art": "die",
+     "pl": "Krankheiten",
+     "pos": "NOUN",
+     "fr": "maladie",
+     "en": "illness",
+     "ar": "مرض",
+     "exDe": "Die Krankheit ist nicht schlimm."
+    },
+    {
+     "de": "Training",
+     "art": "das",
+     "pl": "Trainings",
+     "pos": "NOUN",
+     "fr": "entraînement",
+     "en": "training",
+     "ar": "تمرين",
+     "exDe": "Das Training beginnt um sieben."
+    }
+   ]
+  },
+  "decrire-et-comparer/adjectifs-apres-der": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Aux objets trouvés",
+      "en": "At the lost property office",
+      "ar": "في مكتب الحاجات الضايعة"
+     },
+     "text": "Beamter: Sie haben etwas verloren?\nFrau Kraus: Ja, meinen Regenschirm. Ich war am Montag in der alten Straßenbahn, Linie drei.\nBeamter: Wir haben hier viele Schirme. Ist es der schwarze?\nFrau Kraus: Nein, der rote mit den weißen Punkten.\nBeamter: Der hier mit dem kaputten Griff?\nFrau Kraus: Ja, genau der! Und haben Sie auch den kleinen Handschuh? Den linken?\nBeamter: Tut mir leid, nur den blauen Schirm und die braune Mütze da.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Welcher Schirm gehört Frau Kraus?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein, der rote mit den weißen Punkten. »",
+        "en": "In the text: “Nein, der rote mit den weißen Punkten.”",
+        "ar": "في النص: «Nein, der rote mit den weißen Punkten.»"
+       },
+       "opts": [
+        "der blaue",
+        "der rote mit weißen Punkten",
+        "der schwarze"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Was fehlt Frau Kraus noch?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Und haben Sie auch den kleinen Handschuh? »",
+        "en": "In the text: “Und haben Sie auch den kleinen Handschuh?”",
+        "ar": "في النص: «Und haben Sie auch den kleinen Handschuh?»"
+       },
+       "opts": [
+        "eine Brille",
+        "eine Mütze",
+        "ein Handschuh"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Der Griff vom Schirm ist kaputt.",
+        "en": "True or false? Der Griff vom Schirm ist kaputt.",
+        "ar": "صحيح ولا غالط؟ Der Griff vom Schirm ist kaputt."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Der hier mit dem kaputten Griff? … Ja, genau der! »",
+        "en": "In the text: “Der hier mit dem kaputten Griff? … Ja, genau der!”",
+        "ar": "في النص: «Der hier mit dem kaputten Griff? … Ja, genau der!»"
+       }
+      }
+     ],
+     "voices": {
+      "Beamter": "m",
+      "Frau Kraus": "f"
+     },
+     "audio": "/audio/a2/adjectifs-apres-der-1-1aa6fb22.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Quel appartement choisir ?",
+      "en": "Which flat should we choose?",
+      "ar": "أنا أبارتمون نختارو؟"
+     },
+     "text": "Liebe Lena, hilf uns bitte! Wir haben gestern zwei Wohnungen gesehen. Die erste Wohnung liegt im modernen Zentrum. Das große Wohnzimmer ist toll, aber die laute Straße gefällt mir nicht. Die zweite Wohnung ist im grünen Norden der Stadt. Das alte Haus hat einen schönen Garten und die neuen Nachbarn sind sympathisch. Nur das winzige Bad ist ein Problem. Der lange Weg zur Arbeit stört mich nicht, ich lese gern im Zug. Thomas möchte die teure Wohnung im Zentrum, ich nicht. Was meinst du? Deine Ina",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was gefällt Ina an der ersten Wohnung nicht?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber die laute Straße gefällt mir nicht. »",
+        "en": "In the text: “aber die laute Straße gefällt mir nicht.”",
+        "ar": "في النص: «aber die laute Straße gefällt mir nicht.»"
+       },
+       "opts": [
+        "das winzige Bad",
+        "das große Wohnzimmer",
+        "die laute Straße"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": "Welche Wohnung möchte Ina?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Thomas möchte die teure Wohnung im Zentrum, ich nicht. »",
+        "en": "In the text: “Thomas möchte die teure Wohnung im Zentrum, ich nicht.”",
+        "ar": "في النص: «Thomas möchte die teure Wohnung im Zentrum, ich nicht.»"
+       },
+       "opts": [
+        "die im Norden",
+        "die im Zentrum",
+        "keine von beiden"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "q": "Die neuen ___ sind sympathisch.",
+       "ans": [
+        [
+         "Nachbarn"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « die neuen Nachbarn sind sympathisch. »",
+        "en": "In the text: “die neuen Nachbarn sind sympathisch.”",
+        "ar": "في النص: «die neuen Nachbarn sind sympathisch.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Handschuh",
+     "art": "der",
+     "pl": "Handschuhe",
+     "pos": "NOUN",
+     "fr": "gant",
+     "en": "glove",
+     "ar": "لقونس",
+     "exDe": "Ich habe einen Handschuh verloren."
+    },
+    {
+     "de": "Mütze",
+     "art": "die",
+     "pl": "Mützen",
+     "pos": "NOUN",
+     "fr": "bonnet",
+     "en": "woolly hat",
+     "ar": "بونّي",
+     "exDe": "Die braune Mütze ist warm."
+    },
+    {
+     "de": "Schirm",
+     "art": "der",
+     "pl": "Schirme",
+     "pos": "NOUN",
+     "fr": "parapluie",
+     "en": "umbrella",
+     "ar": "مطريّة",
+     "exDe": "Der rote Schirm gehört mir."
+    },
+    {
+     "de": "Punkt",
+     "art": "der",
+     "pl": "Punkte",
+     "pos": "NOUN",
+     "fr": "point",
+     "en": "dot, point",
+     "ar": "نقطة",
+     "exDe": "Der Rock hat weiße Punkte."
+    },
+    {
+     "de": "Norden",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "nord",
+     "en": "north",
+     "ar": "الشمال",
+     "exDe": "Wir wohnen im Norden."
+    },
+    {
+     "de": "Süden",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "sud",
+     "en": "south",
+     "ar": "الجنوب",
+     "exDe": "Im Süden ist es wärmer."
+    },
+    {
+     "de": "Westen",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "ouest",
+     "en": "west",
+     "ar": "الغرب",
+     "exDe": "Köln liegt im Westen."
+    },
+    {
+     "de": "Osten",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "est",
+     "en": "east",
+     "ar": "الشرق",
+     "exDe": "Dresden liegt im Osten."
+    },
+    {
+     "de": "modern",
+     "pos": "ADJECTIVE",
+     "fr": "moderne",
+     "en": "modern",
+     "ar": "عصري",
+     "exDe": "Das moderne Haus gefällt mir."
+    },
+    {
+     "de": "sympathisch",
+     "pos": "ADJECTIVE",
+     "fr": "sympathique",
+     "en": "likeable",
+     "ar": "ظريف",
+     "exDe": "Der neue Kollege ist sympathisch."
+    },
+    {
+     "de": "winzig",
+     "pos": "ADJECTIVE",
+     "fr": "minuscule",
+     "en": "tiny",
+     "ar": "صغير برشا",
+     "exDe": "Das Bad ist winzig."
+    },
+    {
+     "de": "interessant",
+     "pos": "ADJECTIVE",
+     "fr": "intéressant",
+     "en": "interesting",
+     "ar": "يشدّ",
+     "exDe": "Das interessante Buch ist weg."
+    },
+    {
+     "de": "letzte",
+     "pos": "ADJECTIVE",
+     "fr": "dernier",
+     "en": "last",
+     "ar": "آخر",
+     "exDe": "Das ist der letzte Bus."
+    }
+   ]
+  },
+  "decrire-et-comparer/adjectifs-apres-ein": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Chercher un chien",
+      "en": "Looking for a dog",
+      "ar": "نلوّجو على كلب"
+     },
+     "text": "Herr Jaber: Guten Tag, wir suchen einen kleinen Hund für unsere Familie.\nFrau Simon: Das Tierheim ist voll! Hier ist Bello, ein ruhiger Hund mit langen Ohren. Er ist schon neun.\nHerr Jaber: Hm, meine Kinder möchten einen jungen Hund.\nFrau Simon: Dann ist Mia richtig: eine lustige Hündin, erst ein Jahr alt. Sie braucht aber einen großen Garten.\nHerr Jaber: Wir haben leider nur einen kleinen Balkon.\nFrau Simon: Ein ehrlicher Rat: Dann nehmen Sie lieber eine Katze!",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wie ist Bello?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « ein ruhiger Hund mit langen Ohren. Er ist schon neun. »",
+        "en": "In the text: “ein ruhiger Hund mit langen Ohren. Er ist schon neun.”",
+        "ar": "في النص: «ein ruhiger Hund mit langen Ohren. Er ist schon neun.»"
+       },
+       "opts": [
+        "jung und lustig",
+        "klein und laut",
+        "alt und ruhig"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": "Warum passt Mia nicht zur Familie?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sie braucht aber einen großen Garten. … Wir haben leider nur einen kleinen Balkon. »",
+        "en": "In the text: “Sie braucht aber einen großen Garten. … Wir haben leider nur einen kleinen Balkon.”",
+        "ar": "في النص: «Sie braucht aber einen großen Garten. … Wir haben leider nur einen kleinen Balkon.»"
+       },
+       "opts": [
+        "Mia ist zu alt.",
+        "Mia mag keine Kinder.",
+        "Die Familie hat keinen Garten."
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Frau Simon empfiehlt am Ende eine Katze.",
+        "en": "True or false? Frau Simon empfiehlt am Ende eine Katze.",
+        "ar": "صحيح ولا غالط؟ Frau Simon empfiehlt am Ende eine Katze."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Dann nehmen Sie lieber eine Katze! »",
+        "en": "In the text: “Dann nehmen Sie lieber eine Katze!”",
+        "ar": "في النص: «Dann nehmen Sie lieber eine Katze!»"
+       }
+      }
+     ],
+     "voices": {
+      "Frau Simon": "f",
+      "Herr Jaber": "m"
+     },
+     "audio": "/audio/a2/adjectifs-apres-ein-1-952f3a37.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Petites annonces",
+      "en": "Classified ads",
+      "ar": "إعلانات صغيرة"
+     },
+     "text": "Verkaufe ein rotes Kinderfahrrad, zwei Jahre alt, mit neuem Licht. Nur ein kleiner Kratzer. 60 Euro.\nSuche einen gebrauchten Kühlschrank, nicht größer als 1,40 m. Ich kann ihn mit einem großen Auto abholen.\nNette Studentin (23) gibt Nachhilfe in Mathematik. Ich habe viel Geduld und eine gute Methode. 15 Euro pro Stunde, die erste Stunde ist kostenlos.\nSchwarze Katze mit einem weißen Fuß weggelaufen! Sie trägt ein blaues Halsband. Eine kleine Belohnung für ehrliche Finder.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was ist am Fahrrad nicht perfekt?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Nur ein kleiner Kratzer. »",
+        "en": "In the text: “Nur ein kleiner Kratzer.”",
+        "ar": "في النص: «Nur ein kleiner Kratzer.»"
+       },
+       "opts": [
+        "Es hat einen Kratzer.",
+        "Das Licht ist kaputt.",
+        "Es ist zu groß."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Was kostet die erste Stunde Nachhilfe?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « die erste Stunde ist kostenlos. »",
+        "en": "In the text: “die erste Stunde ist kostenlos.”",
+        "ar": "في النص: «die erste Stunde ist kostenlos.»"
+       },
+       "opts": [
+        "nichts",
+        "23 Euro",
+        "15 Euro"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "q": "Die Katze trägt ein ___ Halsband.",
+       "ans": [
+        [
+         "blaues"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Sie trägt ein blaues Halsband. »",
+        "en": "In the text: “Sie trägt ein blaues Halsband.”",
+        "ar": "في النص: «Sie trägt ein blaues Halsband.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Tierheim",
+     "art": "das",
+     "pl": "Tierheime",
+     "pos": "NOUN",
+     "fr": "refuge pour animaux",
+     "en": "animal shelter",
+     "ar": "ملجأ الحيوانات",
+     "exDe": "Der Hund ist aus dem Tierheim."
+    },
+    {
+     "de": "Nachhilfe",
+     "art": "die",
+     "pos": "NOUN",
+     "fr": "cours particuliers",
+     "en": "private tuition",
+     "ar": "درس خصوصي",
+     "exDe": "Er braucht Nachhilfe in Mathe."
+    },
+    {
+     "de": "Kratzer",
+     "art": "der",
+     "pl": "Kratzer",
+     "pos": "NOUN",
+     "fr": "rayure",
+     "en": "scratch",
+     "ar": "خدشة",
+     "exDe": "Das Auto hat einen Kratzer."
+    },
+    {
+     "de": "Methode",
+     "art": "die",
+     "pl": "Methoden",
+     "pos": "NOUN",
+     "fr": "méthode",
+     "en": "method",
+     "ar": "طريقة",
+     "exDe": "Das ist eine gute Methode."
+    },
+    {
+     "de": "gebraucht",
+     "pos": "ADJECTIVE",
+     "fr": "d’occasion",
+     "en": "second-hand",
+     "ar": "مستعمل",
+     "exDe": "Ich suche ein gebrauchtes Auto."
+    },
+    {
+     "de": "ehrlich",
+     "pos": "ADJECTIVE",
+     "fr": "honnête",
+     "en": "honest",
+     "ar": "صريح، أمين",
+     "exDe": "Er ist ein ehrlicher Mann."
+    },
+    {
+     "de": "perfekt",
+     "pos": "ADJECTIVE",
+     "fr": "parfait",
+     "en": "perfect",
+     "ar": "كامل",
+     "exDe": "Das ist ein perfekter Tag!"
+    },
+    {
+     "de": "fremd",
+     "pos": "ADJECTIVE",
+     "fr": "étranger, inconnu",
+     "en": "foreign, unknown",
+     "ar": "غريب",
+     "exDe": "Eine fremde Frau hat mir geholfen."
+    },
+    {
+     "de": "weich",
+     "pos": "ADJECTIVE",
+     "fr": "doux, mou",
+     "en": "soft",
+     "ar": "رطب",
+     "exDe": "Ich mag ein weiches Bett."
+    },
+    {
+     "de": "schmutzig",
+     "pos": "ADJECTIVE",
+     "fr": "sale",
+     "en": "dirty",
+     "ar": "مسّخ",
+     "exDe": "Er trägt schmutzige Schuhe."
+    },
+    {
+     "de": "sauber",
+     "pos": "ADJECTIVE",
+     "fr": "propre",
+     "en": "clean",
+     "ar": "نظيف",
+     "exDe": "Hier ist ein sauberes Glas."
+    },
+    {
+     "de": "weglaufen",
+     "pos": "VERB",
+     "fr": "s’enfuir",
+     "en": "to run away",
+     "ar": "يهرب",
+     "exDe": "Die Katze ist weggelaufen."
+    },
+    {
+     "de": "Schuh",
+     "art": "der",
+     "pl": "Schuhe",
+     "pos": "NOUN",
+     "fr": "chaussure",
+     "en": "shoe",
+     "ar": "صبّاط",
+     "exDe": "Ich brauche neue Schuhe."
+    }
+   ]
+  },
+  "decrire-et-comparer/comparatif-superlatif": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Quel téléphone acheter ?",
+      "en": "Which phone should I buy?",
+      "ar": "أنا تليفون نشري؟"
+     },
+     "text": "Kundin: Welches Handy ist besser, das hier oder das da?\nVerkäufer: Das linke ist billiger, aber die Kamera vom rechten ist viel besser.\nKundin: Und die Batterie?\nVerkäufer: Die hält beim linken länger, fast zwei Tage. Am schnellsten ist aber dieses neue Modell hier.\nKundin: Und am teuersten, oder?\nVerkäufer: Ja, doppelt so teuer wie das linke.\nKundin: Dann nehme ich das linke. Eine gute Batterie ist mir wichtiger als schöne Fotos.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was ist der Vorteil vom rechten Handy?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « aber die Kamera vom rechten ist viel besser. »",
+        "en": "In the text: “aber die Kamera vom rechten ist viel besser.”",
+        "ar": "في النص: «aber die Kamera vom rechten ist viel besser.»"
+       },
+       "opts": [
+        "die bessere Batterie",
+        "der kleinere Preis",
+        "die bessere Kamera"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": "Warum nimmt die Kundin das linke Handy?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Eine gute Batterie ist mir wichtiger als schöne Fotos. »",
+        "en": "In the text: “Eine gute Batterie ist mir wichtiger als schöne Fotos.”",
+        "ar": "في النص: «Eine gute Batterie ist mir wichtiger als schöne Fotos.»"
+       },
+       "opts": [
+        "wegen der Batterie",
+        "wegen der Fotos",
+        "weil es neu ist"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Das neue Modell ist das teuerste.",
+        "en": "True or false? Das neue Modell ist das teuerste.",
+        "ar": "صحيح ولا غالط؟ Das neue Modell ist das teuerste."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Und am teuersten, oder? … Ja, doppelt so teuer wie das linke. »",
+        "en": "In the text: “Und am teuersten, oder? … Ja, doppelt so teuer wie das linke.”",
+        "ar": "في النص: «Und am teuersten, oder? … Ja, doppelt so teuer wie das linke.»"
+       }
+      }
+     ],
+     "voices": {
+      "Kundin": "f",
+      "Verkäufer": "m"
+     },
+     "audio": "/audio/a2/comparatif-superlatif-1-180495a3.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Records d’Allemagne",
+      "en": "German records",
+      "ar": "أرقام قياسية في ألمانيا"
+     },
+     "text": "Wussten Sie das? Berlin ist die größte Stadt in Deutschland, dort leben mehr als 3,5 Millionen Menschen. Hamburg ist kleiner als Berlin, aber größer als München. Der höchste Berg heißt Zugspitze und ist fast 3000 Meter hoch. Der längste Fluss in Deutschland ist der Rhein. Das beliebteste Haustier ist die Katze: Es gibt mehr Katzen als Hunde. Und was trinken die Deutschen am liebsten? Nicht Bier, sondern Kaffee!",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Welche Stadt ist größer als München, aber kleiner als Berlin?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Hamburg ist kleiner als Berlin, aber größer als München. »",
+        "en": "In the text: “Hamburg ist kleiner als Berlin, aber größer als München.”",
+        "ar": "في النص: «Hamburg ist kleiner als Berlin, aber größer als München.»"
+       },
+       "opts": [
+        "Köln",
+        "Hamburg",
+        "Zugspitze"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Was trinken die Deutschen am liebsten?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Nicht Bier, sondern Kaffee! »",
+        "en": "In the text: “Nicht Bier, sondern Kaffee!”",
+        "ar": "في النص: «Nicht Bier, sondern Kaffee!»"
+       },
+       "opts": [
+        "Kaffee",
+        "Wasser",
+        "Bier"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? In Deutschland gibt es mehr Hunde als Katzen.",
+        "en": "True or false? In Deutschland gibt es mehr Hunde als Katzen.",
+        "ar": "صحيح ولا غالط؟ In Deutschland gibt es mehr Hunde als Katzen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Es gibt mehr Katzen als Hunde. »",
+        "en": "In the text: “Es gibt mehr Katzen als Hunde.”",
+        "ar": "في النص: «Es gibt mehr Katzen als Hunde.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Batterie",
+     "art": "die",
+     "pl": "Batterien",
+     "pos": "NOUN",
+     "fr": "pile, batterie",
+     "en": "battery",
+     "ar": "بطّارية",
+     "exDe": "Die Batterie ist leer."
+    },
+    {
+     "de": "Modell",
+     "art": "das",
+     "pl": "Modelle",
+     "pos": "NOUN",
+     "fr": "modèle",
+     "en": "model",
+     "ar": "موديل",
+     "exDe": "Das ist das neueste Modell."
+    },
+    {
+     "de": "Meter",
+     "art": "der",
+     "pl": "Meter",
+     "pos": "NOUN",
+     "fr": "mètre",
+     "en": "metre",
+     "ar": "متر",
+     "exDe": "Der Berg ist 3000 Meter hoch."
+    },
+    {
+     "de": "Million",
+     "art": "die",
+     "pl": "Millionen",
+     "pos": "NOUN",
+     "fr": "million",
+     "en": "million",
+     "ar": "مليون",
+     "exDe": "Die Stadt hat eine Million Menschen."
+    },
+    {
+     "de": "hoch",
+     "pos": "ADJECTIVE",
+     "fr": "haut",
+     "en": "high",
+     "ar": "عالي",
+     "exDe": "Der Berg ist sehr hoch."
+    },
+    {
+     "de": "beliebt",
+     "pos": "ADJECTIVE",
+     "fr": "populaire, apprécié",
+     "en": "popular",
+     "ar": "محبوب",
+     "exDe": "Die Katze ist sehr beliebt."
+    },
+    {
+     "de": "praktisch",
+     "pos": "ADJECTIVE",
+     "fr": "pratique",
+     "en": "practical",
+     "ar": "عملي",
+     "exDe": "Ein Rucksack ist praktischer als ein Koffer."
+    },
+    {
+     "de": "weniger",
+     "pos": "ADJECTIVE",
+     "fr": "moins",
+     "en": "less, fewer",
+     "ar": "أقلّ",
+     "exDe": "Er arbeitet weniger als ich."
+    },
+    {
+     "de": "doppelt",
+     "pos": "ADVERB",
+     "fr": "double, deux fois",
+     "en": "double, twice",
+     "ar": "الضعف",
+     "exDe": "Das ist doppelt so teuer."
+    },
+    {
+     "de": "genauso … wie",
+     "pos": "OTHER",
+     "fr": "aussi … que",
+     "en": "just as … as",
+     "ar": "كيف كيف … كيما",
+     "exDe": "Er ist genauso groß wie ich."
+    },
+    {
+     "de": "vergleichen",
+     "pos": "VERB",
+     "fr": "comparer",
+     "en": "to compare",
+     "ar": "يقارن",
+     "exDe": "Vergleichen Sie die Preise!"
+    },
+    {
+     "de": "leben",
+     "pos": "VERB",
+     "fr": "vivre",
+     "en": "to live",
+     "ar": "يعيش",
+     "exDe": "Sie leben in Hamburg."
+    },
+    {
+     "de": "am besten",
+     "pos": "PHRASE",
+     "fr": "le mieux",
+     "en": "best",
+     "ar": "الأحسن",
+     "exDe": "Am besten fragst du den Arzt."
+    }
+   ]
+  },
+  "datif-et-espace/verbes-au-datif": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Au service client",
+      "en": "At customer services",
+      "ar": "في خدمة الحرفاء"
+     },
+     "text": "Mitarbeiterin: Guten Tag, kann ich Ihnen helfen?\nHerr Wagner: Ja. Diese Schuhe passen mir nicht, sie tun mir weh.\nMitarbeiterin: Gefällt Ihnen das Modell? Ich kann Ihnen eine Nummer größer geben.\nHerr Wagner: Es gehört meinem Sohn, äh, ich meine: Er hat mir die Schuhe geschenkt. Ehrlich gesagt, die Farbe gefällt mir auch nicht.\nMitarbeiterin: Kein Problem. Antwortet Ihr Sohn Ihnen schnell? Ich brauche die Rechnung.\nHerr Wagner: Ich schreibe ihm gleich. Ich danke Ihnen!",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was ist das Problem mit den Schuhen?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Diese Schuhe passen mir nicht, sie tun mir weh. »",
+        "en": "In the text: “Diese Schuhe passen mir nicht, sie tun mir weh.”",
+        "ar": "في النص: «Diese Schuhe passen mir nicht, sie tun mir weh.»"
+       },
+       "opts": [
+        "Sie sind kaputt.",
+        "Sie sind zu klein.",
+        "Sie sind zu teuer."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Was braucht die Mitarbeiterin?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich brauche die Rechnung. »",
+        "en": "In the text: “Ich brauche die Rechnung.”",
+        "ar": "في النص: «Ich brauche die Rechnung.»"
+       },
+       "opts": [
+        "das Geld",
+        "die Adresse",
+        "die Rechnung"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Die Farbe gefällt Herrn Wagner.",
+        "en": "True or false? Die Farbe gefällt Herrn Wagner.",
+        "ar": "صحيح ولا غالط؟ Die Farbe gefällt Herrn Wagner."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « die Farbe gefällt mir auch nicht. »",
+        "en": "In the text: “die Farbe gefällt mir auch nicht.”",
+        "ar": "في النص: «die Farbe gefällt mir auch nicht.»"
+       }
+      }
+     ],
+     "voices": {
+      "Herr Wagner": "m",
+      "Mitarbeiterin": "f"
+     },
+     "audio": "/audio/a2/verbes-au-datif-1-03897b96.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Remerciements",
+      "en": "A thank-you note",
+      "ar": "كلمة شكر"
+     },
+     "text": "Liebe Familie Novak,\nwir möchten Ihnen herzlich danken! Die zwei Wochen in Ihrem Haus haben uns sehr gut gefallen. Den Kindern hat vor allem der Garten gefallen, und mir hat Ihr Apfelkuchen am besten geschmeckt! Als unser Auto kaputt war, hat Ihr Nachbar uns sofort geholfen. Bitte danken Sie ihm auch von uns. Leider fehlt unserer Tochter ihr Teddybär. Er gehört ihr seit ihrer Geburt. Haben Sie ihn vielleicht gesehen? Nächstes Jahr müssen Sie uns besuchen, Tunesien gefällt Ihnen bestimmt!\nIhre Familie Ben Amor",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wer hat bei dem Problem mit dem Auto geholfen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Als unser Auto kaputt war, hat Ihr Nachbar uns sofort geholfen. »",
+        "en": "In the text: “Als unser Auto kaputt war, hat Ihr Nachbar uns sofort geholfen.”",
+        "ar": "في النص: «Als unser Auto kaputt war, hat Ihr Nachbar uns sofort geholfen.»"
+       },
+       "opts": [
+        "der Nachbar",
+        "Familie Novak",
+        "eine Werkstatt"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Was vermisst die Tochter?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Leider fehlt unserer Tochter ihr Teddybär. »",
+        "en": "In the text: “Leider fehlt unserer Tochter ihr Teddybär.”",
+        "ar": "في النص: «Leider fehlt unserer Tochter ihr Teddybär.»"
+       },
+       "opts": [
+        "ihre Jacke",
+        "ihren Teddybär",
+        "den Garten"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "q": "Den Kindern hat vor allem der Garten ___.",
+       "ans": [
+        [
+         "gefallen"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Den Kindern hat vor allem der Garten gefallen »",
+        "en": "In the text: “Den Kindern hat vor allem der Garten gefallen”",
+        "ar": "في النص: «Den Kindern hat vor allem der Garten gefallen»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "fehlen",
+     "pos": "VERB",
+     "fr": "manquer",
+     "en": "to be missing",
+     "ar": "ينقص",
+     "exDe": "Mir fehlt ein Schuh."
+    },
+    {
+     "de": "folgen",
+     "pos": "VERB",
+     "fr": "suivre",
+     "en": "to follow",
+     "ar": "يتبع",
+     "exDe": "Folgen Sie mir bitte!"
+    },
+    {
+     "de": "schaden",
+     "pos": "VERB",
+     "fr": "nuire",
+     "en": "to harm",
+     "ar": "يضرّ",
+     "exDe": "Rauchen schadet der Gesundheit."
+    },
+    {
+     "de": "vertrauen",
+     "pos": "VERB",
+     "fr": "faire confiance",
+     "en": "to trust",
+     "ar": "يثيق",
+     "exDe": "Ich vertraue meinem Bruder."
+    },
+    {
+     "de": "Gesundheit",
+     "art": "die",
+     "pos": "NOUN",
+     "fr": "santé",
+     "en": "health",
+     "ar": "الصحّة",
+     "exDe": "Sport ist gut für die Gesundheit."
+    },
+    {
+     "de": "Geburt",
+     "art": "die",
+     "pl": "Geburten",
+     "pos": "NOUN",
+     "fr": "naissance",
+     "en": "birth",
+     "ar": "ولادة",
+     "exDe": "Seit der Geburt wohnt er hier."
+    },
+    {
+     "de": "Werkstatt",
+     "art": "die",
+     "pl": "Werkstätten",
+     "pos": "NOUN",
+     "fr": "garage, atelier",
+     "en": "garage, workshop",
+     "ar": "قراج، ورشة",
+     "exDe": "Das Auto ist in der Werkstatt."
+    },
+    {
+     "de": "Teddybär",
+     "art": "der",
+     "pl": "Teddybären",
+     "pos": "NOUN",
+     "fr": "nounours",
+     "en": "teddy bear",
+     "ar": "دبدوب",
+     "exDe": "Der Teddybär gehört Mia."
+    },
+    {
+     "de": "bestimmt",
+     "pos": "ADVERB",
+     "fr": "sûrement",
+     "en": "certainly",
+     "ar": "أكيد",
+     "exDe": "Das gefällt dir bestimmt."
+    },
+    {
+     "de": "vor allem",
+     "pos": "ADVERB",
+     "fr": "surtout",
+     "en": "above all",
+     "ar": "خاصّة",
+     "exDe": "Mir gefällt vor allem der Garten."
+    },
+    {
+     "de": "Ehrlich gesagt",
+     "pos": "PHRASE",
+     "fr": "À vrai dire",
+     "en": "To be honest",
+     "ar": "بصراحة",
+     "exDe": "Ehrlich gesagt, es schmeckt mir nicht."
+    }
+   ]
+  },
+  "datif-et-espace/prepositions-wo-wohin": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "On emménage",
+      "en": "Moving in",
+      "ar": "نسكنو في الدار الجديدة"
+     },
+     "text": "Ahmed: Wohin soll ich den Teppich legen?\nSabine: Leg ihn bitte ins Wohnzimmer, vor das Sofa.\nAhmed: Und das Regal?\nSabine: Stell es neben die Tür. Nein, warte: zwischen die zwei Fenster!\nAhmed: Der Spiegel steht noch im Flur. Sollen wir ihn an die Wand hängen?\nSabine: Ja, über die Kommode. Wo ist eigentlich die Katze?\nAhmed: Sie liegt im Karton mit deinen Pullovern und schläft!",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wohin kommt das Regal?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « zwischen die zwei Fenster! »",
+        "en": "In the text: “zwischen die zwei Fenster!”",
+        "ar": "في النص: «zwischen die zwei Fenster!»"
+       },
+       "opts": [
+        "zwischen die Fenster",
+        "vor das Sofa",
+        "neben die Tür"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Wo ist die Katze?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sie liegt im Karton mit deinen Pullovern und schläft! »",
+        "en": "In the text: “Sie liegt im Karton mit deinen Pullovern und schläft!”",
+        "ar": "في النص: «Sie liegt im Karton mit deinen Pullovern und schläft!»"
+       },
+       "opts": [
+        "unter der Kommode",
+        "in einem Karton",
+        "auf dem Sofa"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Der Spiegel ist jetzt noch im Flur.",
+        "en": "True or false? Der Spiegel ist jetzt noch im Flur.",
+        "ar": "صحيح ولا غالط؟ Der Spiegel ist jetzt noch im Flur."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Der Spiegel steht noch im Flur. »",
+        "en": "In the text: “Der Spiegel steht noch im Flur.”",
+        "ar": "في النص: «Der Spiegel steht noch im Flur.»"
+       }
+      }
+     ],
+     "voices": {
+      "Sabine": "f",
+      "Ahmed": "m"
+     },
+     "audio": "/audio/a2/prepositions-wo-wohin-1-1b946b28.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "La chambre de Julian",
+      "en": "Julian’s room",
+      "ar": "بيت جوليان"
+     },
+     "text": "Die Mutter von Julian ist böse. Seine Hose liegt auf dem Boden, unter dem Bett stehen drei leere Flaschen und an der Lampe hängt eine Socke. „Räum auf!“, sagt sie. Julian legt die Hose in den Schrank, stellt die Flaschen in die Küche und hängt seine Jacke an den Haken. Die Bücher stellt er ins Regal. Fertig! Aber wo ist sein Handy? Es liegt nicht auf dem Schreibtisch und auch nicht hinter dem Kissen. Da klingelt es: im Kühlschrank!",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wo stehen die Flaschen am Anfang?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « unter dem Bett stehen drei leere Flaschen »",
+        "en": "In the text: “unter dem Bett stehen drei leere Flaschen”",
+        "ar": "في النص: «unter dem Bett stehen drei leere Flaschen»"
+       },
+       "opts": [
+        "in der Küche",
+        "unter dem Bett",
+        "im Regal"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "q": "Julian hängt seine Jacke an ___ Haken.",
+       "ans": [
+        [
+         "den"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « hängt seine Jacke an den Haken. »",
+        "en": "In the text: “hängt seine Jacke an den Haken.”",
+        "ar": "في النص: «hängt seine Jacke an den Haken.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": "Wo ist das Handy?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Da klingelt es: im Kühlschrank! »",
+        "en": "In the text: “Da klingelt es: im Kühlschrank!”",
+        "ar": "في النص: «Da klingelt es: im Kühlschrank!»"
+       },
+       "opts": [
+        "im Kühlschrank",
+        "auf dem Schreibtisch",
+        "hinter dem Kissen"
+       ],
+       "ok": 0
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Teppich",
+     "art": "der",
+     "pl": "Teppiche",
+     "pos": "NOUN",
+     "fr": "tapis",
+     "en": "carpet",
+     "ar": "زربية",
+     "exDe": "Der Teppich liegt im Wohnzimmer."
+    },
+    {
+     "de": "Regal",
+     "art": "das",
+     "pl": "Regale",
+     "pos": "NOUN",
+     "fr": "étagère",
+     "en": "shelf",
+     "ar": "إيتاجير",
+     "exDe": "Das Regal steht an der Wand."
+    },
+    {
+     "de": "Spiegel",
+     "art": "der",
+     "pl": "Spiegel",
+     "pos": "NOUN",
+     "fr": "miroir",
+     "en": "mirror",
+     "ar": "مراية",
+     "exDe": "Der Spiegel hängt im Bad."
+    },
+    {
+     "de": "Flur",
+     "art": "der",
+     "pl": "Flure",
+     "pos": "NOUN",
+     "fr": "couloir",
+     "en": "hallway",
+     "ar": "كولوار",
+     "exDe": "Die Schuhe stehen im Flur."
+    },
+    {
+     "de": "Boden",
+     "art": "der",
+     "pl": "Böden",
+     "pos": "NOUN",
+     "fr": "sol",
+     "en": "floor",
+     "ar": "القاعة",
+     "exDe": "Die Hose liegt auf dem Boden."
+    },
+    {
+     "de": "Decke",
+     "art": "die",
+     "pl": "Decken",
+     "pos": "NOUN",
+     "fr": "plafond, couverture",
+     "en": "ceiling, blanket",
+     "ar": "سقف، زاورة",
+     "exDe": "Die Lampe hängt an der Decke."
+    },
+    {
+     "de": "Kissen",
+     "art": "das",
+     "pl": "Kissen",
+     "pos": "NOUN",
+     "fr": "coussin, oreiller",
+     "en": "pillow, cushion",
+     "ar": "مخدّة",
+     "exDe": "Das Kissen ist weich."
+    },
+    {
+     "de": "Socke",
+     "art": "die",
+     "pl": "Socken",
+     "pos": "NOUN",
+     "fr": "chaussette",
+     "en": "sock",
+     "ar": "كلسيطة",
+     "exDe": "Wo ist meine Socke?"
+    },
+    {
+     "de": "zwischen",
+     "pos": "PREPOSITION",
+     "fr": "entre",
+     "en": "between",
+     "ar": "بين",
+     "exDe": "Der Tisch steht zwischen den Fenstern."
+    },
+    {
+     "de": "hinter",
+     "pos": "PREPOSITION",
+     "fr": "derrière",
+     "en": "behind",
+     "ar": "ورا",
+     "exDe": "Das Auto steht hinter dem Haus."
+    },
+    {
+     "de": "vor",
+     "pos": "PREPOSITION",
+     "fr": "devant, avant",
+     "en": "in front of, before",
+     "ar": "قدّام، قبل",
+     "exDe": "Ich warte vor dem Kino."
+    },
+    {
+     "de": "unter",
+     "pos": "PREPOSITION",
+     "fr": "sous",
+     "en": "under",
+     "ar": "تحت",
+     "exDe": "Die Katze ist unter dem Bett."
+    },
+    {
+     "de": "über",
+     "pos": "PREPOSITION",
+     "fr": "au-dessus de",
+     "en": "above",
+     "ar": "فوق",
+     "exDe": "Das Bild hängt über dem Sofa."
+    },
+    {
+     "de": "sitzen",
+     "pos": "VERB",
+     "fr": "être assis",
+     "en": "to sit",
+     "ar": "قاعد",
+     "exDe": "Er sitzt auf dem Stuhl."
+    },
+    {
+     "de": "klingeln",
+     "pos": "VERB",
+     "fr": "sonner",
+     "en": "to ring",
+     "ar": "يصوني",
+     "exDe": "Das Telefon klingelt."
+    }
+   ]
+  },
+  "datif-et-espace/verbes-reflechis": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Chez le coach de vie",
+      "en": "With the life coach",
+      "ar": "مع كوتش الحياة"
+     },
+     "text": "Coach: Herr Brand, wie fühlen Sie sich heute?\nHerr Brand: Nicht gut. Ich ärgere mich jeden Tag über meinen Chef und kann mich nicht konzentrieren.\nCoach: Wann entspannen Sie sich?\nHerr Brand: Nie! Nach der Arbeit muss ich mich um den Haushalt kümmern.\nCoach: Sie müssen sich mehr bewegen. Treffen Sie sich auch mit Freunden?\nHerr Brand: Selten. Aber ich erinnere mich: Früher habe ich gern getanzt.\nCoach: Dann melden Sie sich zu einem Tanzkurs an!",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Über wen ärgert sich Herr Brand?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich ärgere mich jeden Tag über meinen Chef »",
+        "en": "In the text: “Ich ärgere mich jeden Tag über meinen Chef”",
+        "ar": "في النص: «Ich ärgere mich jeden Tag über meinen Chef»"
+       },
+       "opts": [
+        "über seinen Chef",
+        "über den Coach",
+        "über seine Freunde"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Was soll er machen?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Dann melden Sie sich zu einem Tanzkurs an! »",
+        "en": "In the text: “Dann melden Sie sich zu einem Tanzkurs an!”",
+        "ar": "في النص: «Dann melden Sie sich zu einem Tanzkurs an!»"
+       },
+       "opts": [
+        "einen Tanzkurs besuchen",
+        "mehr schlafen",
+        "die Arbeit wechseln"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Herr Brand trifft oft Freunde.",
+        "en": "True or false? Herr Brand trifft oft Freunde.",
+        "ar": "صحيح ولا غالط؟ Herr Brand trifft oft Freunde."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Selten. »",
+        "en": "In the text: “Selten.”",
+        "ar": "في النص: «Selten.»"
+       }
+      }
+     ],
+     "voices": {
+      "Coach": "f",
+      "Herr Brand": "m"
+     },
+     "audio": "/audio/a2/verbes-reflechis-1-7166776e.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Comment ils se sont rencontrés",
+      "en": "How they met",
+      "ar": "كيفاش تعارفو"
+     },
+     "text": "Emma und Nizar haben sich in der Bibliothek kennengelernt. Nizar hat sich neben Emma gesetzt, weil alle anderen Plätze besetzt waren. Er hat sich erkältet und musste immer niesen. Emma hat sich zuerst geärgert, aber dann hat sie ihm Taschentücher gegeben. Nizar hat sich bedankt und sie haben sich lange unterhalten. Eine Woche später haben sie sich wieder getroffen. Sie haben sich schnell verliebt und letztes Jahr haben sie sich verlobt. Im Sommer wollen sie heiraten und freuen sich schon sehr!",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum hat sich Nizar neben Emma gesetzt?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « weil alle anderen Plätze besetzt waren. »",
+        "en": "In the text: “weil alle anderen Plätze besetzt waren.”",
+        "ar": "في النص: «weil alle anderen Plätze besetzt waren.»"
+       },
+       "opts": [
+        "Er hat sie schon gekannt.",
+        "Er wollte ein Taschentuch.",
+        "Es gab keinen anderen Platz."
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Emma hat ___ zuerst geärgert.",
+       "ans": [
+        [
+         "sich"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Emma hat sich zuerst geärgert »",
+        "en": "In the text: “Emma hat sich zuerst geärgert”",
+        "ar": "في النص: «Emma hat sich zuerst geärgert»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": "Was machen Emma und Nizar im Sommer?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Im Sommer wollen sie heiraten »",
+        "en": "In the text: “Im Sommer wollen sie heiraten”",
+        "ar": "في النص: «Im Sommer wollen sie heiraten»"
+       },
+       "opts": [
+        "Sie verloben sich.",
+        "Sie heiraten.",
+        "Sie lernen für die Prüfung."
+       ],
+       "ok": 1
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "sich ärgern",
+     "pos": "VERB",
+     "fr": "s’énerver, se fâcher",
+     "en": "to be annoyed",
+     "ar": "يتغشّش",
+     "exDe": "Ich ärgere mich über den Lärm."
+    },
+    {
+     "de": "sich erinnern",
+     "pos": "VERB",
+     "fr": "se souvenir",
+     "en": "to remember",
+     "ar": "يتفكّر",
+     "exDe": "Ich erinnere mich gut an dich."
+    },
+    {
+     "de": "sich konzentrieren",
+     "pos": "VERB",
+     "fr": "se concentrer",
+     "en": "to concentrate",
+     "ar": "يركّز",
+     "exDe": "Ich kann mich nicht konzentrieren."
+    },
+    {
+     "de": "sich entspannen",
+     "pos": "VERB",
+     "fr": "se détendre",
+     "en": "to relax",
+     "ar": "يرتخي",
+     "exDe": "Abends entspanne ich mich."
+    },
+    {
+     "de": "sich bewegen",
+     "pos": "VERB",
+     "fr": "bouger",
+     "en": "to move, exercise",
+     "ar": "يتحرّك",
+     "exDe": "Du musst dich mehr bewegen."
+    },
+    {
+     "de": "sich bedanken",
+     "pos": "VERB",
+     "fr": "remercier",
+     "en": "to say thank you",
+     "ar": "يشكر",
+     "exDe": "Er hat sich bei Emma bedankt."
+    },
+    {
+     "de": "sich verlieben",
+     "pos": "VERB",
+     "fr": "tomber amoureux",
+     "en": "to fall in love",
+     "ar": "يحبّ (يطيح في الحبّ)",
+     "exDe": "Sie hat sich verliebt."
+    },
+    {
+     "de": "sich erkälten",
+     "pos": "VERB",
+     "fr": "attraper froid",
+     "en": "to catch a cold",
+     "ar": "ياخذ برد",
+     "exDe": "Zieh eine Jacke an, sonst erkältest du dich!"
+    },
+    {
+     "de": "sich verspäten",
+     "pos": "VERB",
+     "fr": "être en retard",
+     "en": "to be late",
+     "ar": "يعطّل",
+     "exDe": "Der Zug verspätet sich."
+    },
+    {
+     "de": "sich langweilen",
+     "pos": "VERB",
+     "fr": "s’ennuyer",
+     "en": "to be bored",
+     "ar": "يقلق",
+     "exDe": "Die Kinder langweilen sich."
+    },
+    {
+     "de": "sich verletzen",
+     "pos": "VERB",
+     "fr": "se blesser",
+     "en": "to hurt oneself",
+     "ar": "يتجرح",
+     "exDe": "Er hat sich am Bein verletzt."
+    },
+    {
+     "de": "Taschentuch",
+     "art": "das",
+     "pl": "Taschentücher",
+     "pos": "NOUN",
+     "fr": "mouchoir",
+     "en": "tissue",
+     "ar": "موشوار",
+     "exDe": "Hast du ein Taschentuch?"
+    },
+    {
+     "de": "Haushalt",
+     "art": "der",
+     "pl": "Haushalte",
+     "pos": "NOUN",
+     "fr": "ménage, tâches ménagères",
+     "en": "household",
+     "ar": "شغل الدار",
+     "exDe": "Er macht den Haushalt."
+    },
+    {
+     "de": "Lärm",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "bruit",
+     "en": "noise",
+     "ar": "حسّ، صداع",
+     "exDe": "Der Lärm stört mich."
+    }
+   ]
+  },
+  "voyages-et-loisirs/voyager-et-reserver": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Réserver un hôtel",
+      "en": "Booking a hotel",
+      "ar": "حجز نزل"
+     },
+     "text": "Rezeption: Hotel Seeblick, guten Tag!\nHerr Mejri: Guten Tag. Ich möchte ein Doppelzimmer vom zwölften bis zum fünfzehnten Juni reservieren.\nRezeption: Mit Blick auf den See oder auf den Hof? Der Blick auf den See kostet zwanzig Euro mehr.\nHerr Mejri: Dann lieber auf den Hof. Ist das Frühstück inklusive?\nRezeption: Ja, von sieben bis zehn Uhr. Ihr Ausweis und eine Kreditkarte sind nötig.\nHerr Mejri: Kann ich spät ankommen? Mein Flug landet erst um zweiundzwanzig Uhr.\nRezeption: Kein Problem, die Rezeption ist rund um die Uhr besetzt.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wie viele Nächte bleibt Herr Mejri?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich möchte ein Doppelzimmer vom zwölften bis zum fünfzehnten Juni reservieren. »",
+        "en": "In the text: “Ich möchte ein Doppelzimmer vom zwölften bis zum fünfzehnten Juni reservieren.”",
+        "ar": "في النص: «Ich möchte ein Doppelzimmer vom zwölften bis zum fünfzehnten Juni reservieren.»"
+       },
+       "opts": [
+        "zwei",
+        "fünf",
+        "drei"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": "Welches Zimmer nimmt er?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Dann lieber auf den Hof. »",
+        "en": "In the text: “Dann lieber auf den Hof.”",
+        "ar": "في النص: «Dann lieber auf den Hof.»"
+       },
+       "opts": [
+        "mit Blick auf den See",
+        "ein Einzelzimmer",
+        "mit Blick auf den Hof"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Das Frühstück ist im Preis.",
+        "en": "True or false? Das Frühstück ist im Preis.",
+        "ar": "صحيح ولا غالط؟ Das Frühstück ist im Preis."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ist das Frühstück inklusive? … Ja, von sieben bis zehn Uhr. »",
+        "en": "In the text: “Ist das Frühstück inklusive? … Ja, von sieben bis zehn Uhr.”",
+        "ar": "في النص: «Ist das Frühstück inklusive? … Ja, von sieben bis zehn Uhr.»"
+       }
+      }
+     ],
+     "voices": {
+      "Rezeption": "f",
+      "Herr Mejri": "m"
+     },
+     "audio": "/audio/a2/voyager-et-reserver-1-c77166c3.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Avis sur un hôtel",
+      "en": "A hotel review",
+      "ar": "رأي في نزل"
+     },
+     "text": "Hotel Krone, 3 von 5 Sternen\nWir waren vier Nächte hier. Positiv: Das Hotel liegt direkt am Bahnhof, das Personal ist sehr hilfsbereit und die Betten sind bequem. Negativ: Die Klimaanlage war kaputt und bei 32 Grad konnten wir kaum schlafen. Die Rezeption hat uns am zweiten Tag einen Ventilator gegeben. Beim Frühstück gab es wenig Auswahl, aber das Brot war frisch. WLAN funktioniert nur in der Halle. Für den Preis ist das Hotel in Ordnung, im Sommer würde ich aber ein anderes suchen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was war das größte Problem?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Die Klimaanlage war kaputt und bei 32 Grad konnten wir kaum schlafen. »",
+        "en": "In the text: “Die Klimaanlage war kaputt und bei 32 Grad konnten wir kaum schlafen.”",
+        "ar": "في النص: «Die Klimaanlage war kaputt und bei 32 Grad konnten wir kaum schlafen.»"
+       },
+       "opts": [
+        "das unfreundliche Personal",
+        "die harten Betten",
+        "die kaputte Klimaanlage"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Man hat im Zimmer WLAN.",
+        "en": "True or false? Man hat im Zimmer WLAN.",
+        "ar": "صحيح ولا غالط؟ Man hat im Zimmer WLAN."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « WLAN funktioniert nur in der Halle. »",
+        "en": "In the text: “WLAN funktioniert nur in der Halle.”",
+        "ar": "في النص: «WLAN funktioniert nur in der Halle.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": "Was war beim Frühstück gut?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber das Brot war frisch. »",
+        "en": "In the text: “aber das Brot war frisch.”",
+        "ar": "في النص: «aber das Brot war frisch.»"
+       },
+       "opts": [
+        "das frische Brot",
+        "der Kaffee",
+        "die große Auswahl"
+       ],
+       "ok": 0
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Einzelzimmer",
+     "art": "das",
+     "pl": "Einzelzimmer",
+     "pos": "NOUN",
+     "fr": "chambre simple",
+     "en": "single room",
+     "ar": "بيت لواحد",
+     "exDe": "Ich nehme ein Einzelzimmer."
+    },
+    {
+     "de": "Blick",
+     "art": "der",
+     "pl": "Blicke",
+     "pos": "NOUN",
+     "fr": "vue",
+     "en": "view",
+     "ar": "منظر",
+     "exDe": "Das Zimmer hat Blick auf den See."
+    },
+    {
+     "de": "Übernachtung",
+     "art": "die",
+     "pl": "Übernachtungen",
+     "pos": "NOUN",
+     "fr": "nuitée",
+     "en": "overnight stay",
+     "ar": "مبيت",
+     "exDe": "Was kostet eine Übernachtung?"
+    },
+    {
+     "de": "Rezeption",
+     "art": "die",
+     "pl": "Rezeptionen",
+     "pos": "NOUN",
+     "fr": "réception",
+     "en": "reception",
+     "ar": "الاستقبال",
+     "exDe": "Fragen Sie an der Rezeption."
+    },
+    {
+     "de": "Kreditkarte",
+     "art": "die",
+     "pl": "Kreditkarten",
+     "pos": "NOUN",
+     "fr": "carte de crédit",
+     "en": "credit card",
+     "ar": "كارط بنكية",
+     "exDe": "Ich bezahle mit Kreditkarte."
+    },
+    {
+     "de": "Klimaanlage",
+     "art": "die",
+     "pl": "Klimaanlagen",
+     "pos": "NOUN",
+     "fr": "climatisation",
+     "en": "air conditioning",
+     "ar": "كليماتيزور",
+     "exDe": "Die Klimaanlage ist kaputt."
+    },
+    {
+     "de": "WLAN",
+     "art": "das",
+     "pos": "NOUN",
+     "fr": "wifi",
+     "en": "wifi",
+     "ar": "ويفي",
+     "exDe": "Gibt es hier WLAN?"
+    },
+    {
+     "de": "Personal",
+     "art": "das",
+     "pos": "NOUN",
+     "fr": "personnel",
+     "en": "staff",
+     "ar": "الموظّفين",
+     "exDe": "Das Personal ist freundlich."
+    },
+    {
+     "de": "landen",
+     "pos": "VERB",
+     "fr": "atterrir",
+     "en": "to land",
+     "ar": "تهبط الطيّارة",
+     "exDe": "Das Flugzeug landet um zehn."
+    },
+    {
+     "de": "buchen",
+     "pos": "VERB",
+     "fr": "réserver",
+     "en": "to book",
+     "ar": "يحجز",
+     "exDe": "Ich habe einen Flug gebucht."
+    },
+    {
+     "de": "verreisen",
+     "pos": "VERB",
+     "fr": "partir en voyage",
+     "en": "to go away",
+     "ar": "يسافر",
+     "exDe": "Wir verreisen im August."
+    },
+    {
+     "de": "inklusive",
+     "pos": "ADJECTIVE",
+     "fr": "inclus",
+     "en": "included",
+     "ar": "داخل في السوم",
+     "exDe": "Das Frühstück ist inklusive."
+    },
+    {
+     "de": "hilfsbereit",
+     "pos": "ADJECTIVE",
+     "fr": "serviable",
+     "en": "helpful",
+     "ar": "يعاون",
+     "exDe": "Das Personal ist hilfsbereit."
+    },
+    {
+     "de": "Abfahrt",
+     "art": "die",
+     "pl": "Abfahrten",
+     "pos": "NOUN",
+     "fr": "départ",
+     "en": "departure",
+     "ar": "الخروج",
+     "exDe": "Die Abfahrt ist um neun."
+    }
+   ]
+  },
+  "voyages-et-loisirs/vetements-et-opinion": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Dans la cabine d’essayage",
+      "en": "In the fitting room",
+      "ar": "في كابينة التجريب"
+     },
+     "text": "Nesrine: Wie findest du diesen Rock?\nTom: Hm, er ist ein bisschen zu eng. Haben sie ihn auch eine Nummer größer?\nNesrine: Nur noch in Grün. Und diese Bluse?\nTom: Die steht dir super! Sie passt auch zu deinen Stiefeln.\nNesrine: Aber sie ist aus Seide und kostet achtzig Euro.\nTom: Ist sie nicht reduziert? Da hängt doch ein rotes Schild.\nNesrine: Stimmt, fünfzig Prozent! Dann nehme ich sie.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was ist das Problem mit dem Rock?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « er ist ein bisschen zu eng. »",
+        "en": "In the text: “er ist ein bisschen zu eng.”",
+        "ar": "في النص: «er ist ein bisschen zu eng.»"
+       },
+       "opts": [
+        "Er ist zu teuer.",
+        "Er ist zu lang.",
+        "Er ist zu eng."
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": "Wie viel bezahlt Nesrine für die Bluse?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Stimmt, fünfzig Prozent! Dann nehme ich sie. »",
+        "en": "In the text: “Stimmt, fünfzig Prozent! Dann nehme ich sie.”",
+        "ar": "في النص: «Stimmt, fünfzig Prozent! Dann nehme ich sie.»"
+       },
+       "opts": [
+        "50 Euro",
+        "80 Euro",
+        "40 Euro"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Tom findet, dass die Bluse Nesrine gut steht.",
+        "en": "True or false? Tom findet, dass die Bluse Nesrine gut steht.",
+        "ar": "صحيح ولا غالط؟ Tom findet, dass die Bluse Nesrine gut steht."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Die steht dir super! »",
+        "en": "In the text: “Die steht dir super!”",
+        "ar": "في النص: «Die steht dir super!»"
+       }
+      }
+     ],
+     "voices": {
+      "Nesrine": "f",
+      "Tom": "m"
+     },
+     "audio": "/audio/a2/vetements-et-opinion-1-548dc251.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Acheter moins, acheter mieux",
+      "en": "Buy less, buy better",
+      "ar": "اشري أقلّ، اشري خير"
+     },
+     "text": "Viele Leute kaufen jeden Monat neue Kleidung und tragen sie nur ein paar Mal. Marlene, 31, macht das nicht mehr. „Mein Schrank war voll, aber ich hatte nichts anzuziehen“, sagt sie. Jetzt besitzt sie nur noch 40 Kleidungsstücke. Sie kauft oft in Secondhand-Läden, denn dort findet sie gute Qualität für wenig Geld. Kaputte Sachen näht sie selbst. Ihre Kollegen haben nichts bemerkt! Nur eine Regel ist schwer, sagt Marlene: „Wenn ich etwas Neues kaufe, muss ich etwas Altes verschenken.“",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was hat Marlene geändert?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Jetzt besitzt sie nur noch 40 Kleidungsstücke. »",
+        "en": "In the text: “Jetzt besitzt sie nur noch 40 Kleidungsstücke.”",
+        "ar": "في النص: «Jetzt besitzt sie nur noch 40 Kleidungsstücke.»"
+       },
+       "opts": [
+        "Sie kauft online.",
+        "Sie hat weniger Kleidung.",
+        "Sie kauft nur teure Kleidung."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Warum kauft sie im Secondhand-Laden?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « denn dort findet sie gute Qualität für wenig Geld. »",
+        "en": "In the text: “denn dort findet sie gute Qualität für wenig Geld.”",
+        "ar": "في النص: «denn dort findet sie gute Qualität für wenig Geld.»"
+       },
+       "opts": [
+        "gute Qualität, kleiner Preis",
+        "Der Laden ist in der Nähe.",
+        "Ihre Kollegen kaufen auch dort."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Die Kollegen ärgern sich über Marlenes Kleidung.",
+        "en": "True or false? Die Kollegen ärgern sich über Marlenes Kleidung.",
+        "ar": "صحيح ولا غالط؟ Die Kollegen ärgern sich über Marlenes Kleidung."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Ihre Kollegen haben nichts bemerkt! »",
+        "en": "In the text: “Ihre Kollegen haben nichts bemerkt!”",
+        "ar": "في النص: «Ihre Kollegen haben nichts bemerkt!»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Rock",
+     "art": "der",
+     "pl": "Röcke",
+     "pos": "NOUN",
+     "fr": "jupe",
+     "en": "skirt",
+     "ar": "جيب",
+     "exDe": "Der Rock ist zu kurz."
+    },
+    {
+     "de": "Bluse",
+     "art": "die",
+     "pl": "Blusen",
+     "pos": "NOUN",
+     "fr": "chemisier",
+     "en": "blouse",
+     "ar": "شوميز (نساء)",
+     "exDe": "Die Bluse steht dir gut."
+    },
+    {
+     "de": "Stiefel",
+     "art": "der",
+     "pl": "Stiefel",
+     "pos": "NOUN",
+     "fr": "botte",
+     "en": "boot",
+     "ar": "بوط",
+     "exDe": "Im Winter trage ich Stiefel."
+    },
+    {
+     "de": "Anzug",
+     "art": "der",
+     "pl": "Anzüge",
+     "pos": "NOUN",
+     "fr": "costume",
+     "en": "suit",
+     "ar": "كوستيم",
+     "exDe": "Er trägt einen schwarzen Anzug."
+    },
+    {
+     "de": "T-Shirt",
+     "art": "das",
+     "pl": "T-Shirts",
+     "pos": "NOUN",
+     "fr": "t-shirt",
+     "en": "T-shirt",
+     "ar": "تيشيرت",
+     "exDe": "Das T-Shirt ist reduziert."
+    },
+    {
+     "de": "Gürtel",
+     "art": "der",
+     "pl": "Gürtel",
+     "pos": "NOUN",
+     "fr": "ceinture",
+     "en": "belt",
+     "ar": "سبتة",
+     "exDe": "Ich brauche einen Gürtel."
+    },
+    {
+     "de": "Umkleidekabine",
+     "art": "die",
+     "pl": "Umkleidekabinen",
+     "pos": "NOUN",
+     "fr": "cabine d’essayage",
+     "en": "fitting room",
+     "ar": "كابينة التجريب",
+     "exDe": "Wo ist die Umkleidekabine?"
+    },
+    {
+     "de": "Qualität",
+     "art": "die",
+     "pl": "Qualitäten",
+     "pos": "NOUN",
+     "fr": "qualité",
+     "en": "quality",
+     "ar": "جودة",
+     "exDe": "Die Qualität ist gut."
+    },
+    {
+     "de": "Schild",
+     "art": "das",
+     "pl": "Schilder",
+     "pos": "NOUN",
+     "fr": "étiquette, panneau",
+     "en": "label, sign",
+     "ar": "بلاكة، إيتيكات",
+     "exDe": "Auf dem Schild steht der Preis."
+    },
+    {
+     "de": "eng",
+     "pos": "ADJECTIVE",
+     "fr": "serré, étroit",
+     "en": "tight, narrow",
+     "ar": "ضيّق",
+     "exDe": "Die Hose ist zu eng."
+    },
+    {
+     "de": "reduziert",
+     "pos": "ADJECTIVE",
+     "fr": "soldé",
+     "en": "reduced",
+     "ar": "مخفّض",
+     "exDe": "Die Schuhe sind reduziert."
+    },
+    {
+     "de": "schick",
+     "pos": "ADJECTIVE",
+     "fr": "chic",
+     "en": "smart, stylish",
+     "ar": "شيك",
+     "exDe": "Du siehst schick aus!"
+    },
+    {
+     "de": "Das steht dir gut.",
+     "pos": "PHRASE",
+     "fr": "Ça te va bien.",
+     "en": "It suits you.",
+     "ar": "يجيك باهي.",
+     "exDe": "Der Mantel? Das steht dir gut!"
+    },
+    {
+     "de": "besitzen",
+     "pos": "VERB",
+     "fr": "posséder",
+     "en": "to own",
+     "ar": "يملك",
+     "exDe": "Sie besitzt nur drei Hosen."
+    },
+    {
+     "de": "umtauschen",
+     "pos": "VERB",
+     "fr": "échanger",
+     "en": "to exchange",
+     "ar": "يبدّل (شرية)",
+     "exDe": "Kann ich das umtauschen?"
+    }
+   ]
+  },
+  "voyages-et-loisirs/inviter-proposer-refuser": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "On se voit quand ?",
+      "en": "When shall we meet?",
+      "ar": "وقتاش نتقابلو؟"
+     },
+     "text": "Vera: Hallo Anis! Hast du Lust, am Freitag mit uns essen zu gehen?\nAnis: Das ist lieb, aber am Freitag kann ich nicht. Ich habe Nachtschicht.\nVera: Schade! Und wie wäre es mit Sonntag? Wir könnten zusammen brunchen.\nAnis: Sonntag passt mir gut. Um wie viel Uhr?\nVera: Um elf bei mir. Lukas kommt auch, er bringt Waffeln mit.\nAnis: Soll ich auch etwas mitbringen?\nVera: Vielleicht Orangensaft. Ich freue mich!",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum kann Anis am Freitag nicht?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich habe Nachtschicht. »",
+        "en": "In the text: “Ich habe Nachtschicht.”",
+        "ar": "في النص: «Ich habe Nachtschicht.»"
+       },
+       "opts": [
+        "Er muss nachts arbeiten.",
+        "Er isst mit Lukas.",
+        "Er ist krank."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Was bringt Anis am Sonntag mit?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Soll ich auch etwas mitbringen? … Vielleicht Orangensaft. »",
+        "en": "In the text: “Soll ich auch etwas mitbringen? … Vielleicht Orangensaft.”",
+        "ar": "في النص: «Soll ich auch etwas mitbringen? … Vielleicht Orangensaft.»"
+       },
+       "opts": [
+        "Waffeln",
+        "Orangensaft",
+        "nichts"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Sie treffen sich in einem Restaurant.",
+        "en": "True or false? Sie treffen sich in einem Restaurant.",
+        "ar": "صحيح ولا غالط؟ Sie treffen sich in einem Restaurant."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Um elf bei mir. »",
+        "en": "In the text: “Um elf bei mir.”",
+        "ar": "في النص: «Um elf bei mir.»"
+       }
+      }
+     ],
+     "voices": {
+      "Vera": "f",
+      "Anis": "m"
+     },
+     "audio": "/audio/a2/inviter-proposer-refuser-1-3fcb193f.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Trois réponses à une invitation",
+      "en": "Three replies to an invitation",
+      "ar": "ثلاثة أجوبة على عرضة"
+     },
+     "text": "Lieber Georg, danke für die Einladung zu deiner Gartenparty! Natürlich komme ich. Kann ich bei dir übernachten? Mein letzter Zug fährt um 22 Uhr. Dein Karl\n\nHallo Georg, leider muss ich absagen. Ausgerechnet an diesem Samstag heiratet meine Cousine. Ich wünsche dir ein tolles Fest! Hoffentlich klappt es beim nächsten Mal. Sofia\n\nLieber Georg, ich weiß noch nicht, ob ich komme. Mein Sohn hat ein Fußballspiel. Kann ich dir bis Donnerstag Bescheid geben? Wenn wir kommen, mache ich einen Kartoffelsalat. Petra",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wer kommt sicher?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Natürlich komme ich. »",
+        "en": "In the text: “Natürlich komme ich.”",
+        "ar": "في النص: «Natürlich komme ich.»"
+       },
+       "opts": [
+        "Sofia",
+        "Karl",
+        "Petra"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Warum sagt Sofia ab?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Ausgerechnet an diesem Samstag heiratet meine Cousine. »",
+        "en": "In the text: “Ausgerechnet an diesem Samstag heiratet meine Cousine.”",
+        "ar": "في النص: «Ausgerechnet an diesem Samstag heiratet meine Cousine.»"
+       },
+       "opts": [
+        "wegen einer Hochzeit",
+        "wegen eines Fußballspiels",
+        "wegen des Zuges"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Petra gibt bis Donnerstag Bescheid.",
+        "en": "True or false? Petra gibt bis Donnerstag Bescheid.",
+        "ar": "صحيح ولا غالط؟ Petra gibt bis Donnerstag Bescheid."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Kann ich dir bis Donnerstag Bescheid geben? »",
+        "en": "In the text: “Kann ich dir bis Donnerstag Bescheid geben?”",
+        "ar": "في النص: «Kann ich dir bis Donnerstag Bescheid geben?»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Schicht",
+     "art": "die",
+     "pl": "Schichten",
+     "pos": "NOUN",
+     "fr": "équipe, service (horaire)",
+     "en": "shift",
+     "ar": "بوست خدمة",
+     "exDe": "Ich habe heute Nachtschicht."
+    },
+    {
+     "de": "übernachten",
+     "pos": "VERB",
+     "fr": "passer la nuit",
+     "en": "to stay overnight",
+     "ar": "يبات",
+     "exDe": "Kann ich bei dir übernachten?"
+    },
+    {
+     "de": "hoffentlich",
+     "pos": "ADVERB",
+     "fr": "espérons que",
+     "en": "hopefully",
+     "ar": "إن شاء الله",
+     "exDe": "Hoffentlich regnet es nicht."
+    },
+    {
+     "de": "leider nicht",
+     "pos": "ADVERB",
+     "fr": "malheureusement non",
+     "en": "unfortunately not",
+     "ar": "لا للأسف",
+     "exDe": "Kommst du? Leider nicht."
+    },
+    {
+     "de": "irgendwann",
+     "pos": "ADVERB",
+     "fr": "un jour",
+     "en": "sometime",
+     "ar": "نهار من النهارات",
+     "exDe": "Irgendwann klappt es."
+    },
+    {
+     "de": "Feier",
+     "art": "die",
+     "pl": "Feiern",
+     "pos": "NOUN",
+     "fr": "fête",
+     "en": "celebration",
+     "ar": "حفلة",
+     "exDe": "Die Feier war lustig."
+    },
+    {
+     "de": "Mal",
+     "art": "das",
+     "pl": "Male",
+     "pos": "NOUN",
+     "fr": "fois",
+     "en": "time, occasion",
+     "ar": "مرّة",
+     "exDe": "Beim nächsten Mal komme ich."
+    },
+    {
+     "de": "Wie wäre es mit …?",
+     "pos": "PHRASE",
+     "fr": "Que dirais-tu de … ?",
+     "en": "How about …?",
+     "ar": "شنوّة رايك في …؟",
+     "exDe": "Wie wäre es mit Kaffee?"
+    },
+    {
+     "de": "Das passt mir gut.",
+     "pos": "PHRASE",
+     "fr": "Ça me convient.",
+     "en": "That suits me.",
+     "ar": "يساعدني.",
+     "exDe": "Sonntag? Das passt mir gut."
+    },
+    {
+     "de": "Abgemacht!",
+     "pos": "PHRASE",
+     "fr": "C’est entendu !",
+     "en": "It’s a deal!",
+     "ar": "اتفقنا!",
+     "exDe": "Um elf bei mir? Abgemacht!"
+    },
+    {
+     "de": "ein anderes Mal",
+     "pos": "PHRASE",
+     "fr": "une autre fois",
+     "en": "another time",
+     "ar": "مرّة أخرى",
+     "exDe": "Vielleicht ein anderes Mal!"
+    },
+    {
+     "de": "beschäftigt",
+     "pos": "ADJECTIVE",
+     "fr": "occupé",
+     "en": "busy",
+     "ar": "مشغول",
+     "exDe": "Ich bin heute sehr beschäftigt."
+    }
+   ]
+  },
+  "avenir-et-demarches/futur-et-projets": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Projets après l’école",
+      "en": "Plans after school",
+      "ar": "مشاريع بعد الليسي"
+     },
+     "text": "Frau Arndt: Ilyes, was wirst du nach der Schule machen?\nIlyes: Zuerst werde ich drei Monate reisen. Ab September mache ich eine Ausbildung als Koch.\nFrau Arndt: Toll! Und danach?\nIlyes: Ich habe vor, im Ausland zu arbeiten, vielleicht in der Schweiz. Mein Traum ist ein eigenes Restaurant.\nFrau Arndt: Das wird viel Geld kosten!\nIlyes: Ich weiß. Ich werde viel sparen. Und mein Onkel wird mir helfen, das hat er versprochen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was macht Ilyes ab September?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ab September mache ich eine Ausbildung als Koch. »",
+        "en": "In the text: “Ab September mache ich eine Ausbildung als Koch.”",
+        "ar": "في النص: «Ab September mache ich eine Ausbildung als Koch.»"
+       },
+       "opts": [
+        "eine Reise",
+        "ein Studium",
+        "eine Ausbildung"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": "Was ist sein Traum?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Mein Traum ist ein eigenes Restaurant. »",
+        "en": "In the text: “Mein Traum ist ein eigenes Restaurant.”",
+        "ar": "في النص: «Mein Traum ist ein eigenes Restaurant.»"
+       },
+       "opts": [
+        "ein eigenes Restaurant",
+        "ein Haus in der Schweiz",
+        "eine Weltreise"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Sein Onkel will ihm helfen.",
+        "en": "True or false? Sein Onkel will ihm helfen.",
+        "ar": "صحيح ولا غالط؟ Sein Onkel will ihm helfen."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Und mein Onkel wird mir helfen, das hat er versprochen. »",
+        "en": "In the text: “Und mein Onkel wird mir helfen, das hat er versprochen.”",
+        "ar": "في النص: «Und mein Onkel wird mir helfen, das hat er versprochen.»"
+       }
+      }
+     ],
+     "voices": {
+      "Frau Arndt": "f",
+      "Ilyes": "m"
+     },
+     "audio": "/audio/a2/futur-et-projets-1-ba3488e8.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Horoscope",
+      "en": "Horoscope",
+      "ar": "الأبراج"
+     },
+     "text": "Widder: Diese Woche werden Sie viel Energie haben. Im Beruf wird es eine gute Nachricht geben. Aber Vorsicht: Geben Sie nicht zu viel Geld aus!\nKrebs: Sie werden einen alten Freund wiedersehen. Am Mittwoch wird es Streit in der Familie geben, aber am Wochenende wird alles wieder gut.\nWaage: Bald werden Sie eine wichtige Entscheidung treffen. Fragen Sie jemanden, dem Sie vertrauen. Ihre Gesundheit wird besser, wenn Sie mehr schlafen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wer soll auf sein Geld aufpassen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Geben Sie nicht zu viel Geld aus! »",
+        "en": "In the text: “Geben Sie nicht zu viel Geld aus!”",
+        "ar": "في النص: «Geben Sie nicht zu viel Geld aus!»"
+       },
+       "opts": [
+        "Widder",
+        "Krebs",
+        "Waage"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Was passiert bei Krebs am Mittwoch?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Am Mittwoch wird es Streit in der Familie geben »",
+        "en": "In the text: “Am Mittwoch wird es Streit in der Familie geben”",
+        "ar": "في النص: «Am Mittwoch wird es Streit in der Familie geben»"
+       },
+       "opts": [
+        "Er bekommt eine gute Nachricht.",
+        "Er trifft eine Entscheidung.",
+        "Es gibt Streit."
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Im Beruf ___ es eine gute Nachricht geben.",
+       "ans": [
+        [
+         "wird"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Im Beruf wird es eine gute Nachricht geben. »",
+        "en": "In the text: “Im Beruf wird es eine gute Nachricht geben.”",
+        "ar": "في النص: «Im Beruf wird es eine gute Nachricht geben.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Traum",
+     "art": "der",
+     "pl": "Träume",
+     "pos": "NOUN",
+     "fr": "rêve",
+     "en": "dream",
+     "ar": "حلمة",
+     "exDe": "Mein Traum ist ein Haus am Meer."
+    },
+    {
+     "de": "Plan",
+     "art": "der",
+     "pl": "Pläne",
+     "pos": "NOUN",
+     "fr": "plan, projet",
+     "en": "plan",
+     "ar": "مشروع، خطّة",
+     "exDe": "Hast du Pläne für morgen?"
+    },
+    {
+     "de": "Zukunft",
+     "art": "die",
+     "pos": "NOUN",
+     "fr": "avenir",
+     "en": "future",
+     "ar": "المستقبل",
+     "exDe": "Was bringt die Zukunft?"
+    },
+    {
+     "de": "Entscheidung",
+     "art": "die",
+     "pl": "Entscheidungen",
+     "pos": "NOUN",
+     "fr": "décision",
+     "en": "decision",
+     "ar": "قرار",
+     "exDe": "Das ist eine wichtige Entscheidung."
+    },
+    {
+     "de": "Streit",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "dispute",
+     "en": "argument",
+     "ar": "عركة",
+     "exDe": "Es gab Streit in der Familie."
+    },
+    {
+     "de": "Energie",
+     "art": "die",
+     "pl": "Energien",
+     "pos": "NOUN",
+     "fr": "énergie",
+     "en": "energy",
+     "ar": "طاقة",
+     "exDe": "Ich habe heute viel Energie."
+    },
+    {
+     "de": "versprechen",
+     "pos": "VERB",
+     "fr": "promettre",
+     "en": "to promise",
+     "ar": "يوعد",
+     "exDe": "Ich verspreche es dir."
+    },
+    {
+     "de": "planen",
+     "pos": "VERB",
+     "fr": "planifier",
+     "en": "to plan",
+     "ar": "يخطّط",
+     "exDe": "Wir planen eine Reise."
+    },
+    {
+     "de": "ausgeben",
+     "pos": "VERB",
+     "fr": "dépenser",
+     "en": "to spend (money)",
+     "ar": "يصرف",
+     "exDe": "Ich gebe zu viel Geld aus."
+    },
+    {
+     "de": "sich entscheiden",
+     "pos": "VERB",
+     "fr": "se décider",
+     "en": "to decide",
+     "ar": "يقرّر",
+     "exDe": "Ich kann mich nicht entscheiden."
+    },
+    {
+     "de": "wiedersehen",
+     "pos": "VERB",
+     "fr": "revoir",
+     "en": "to see again",
+     "ar": "يعاود يشوف",
+     "exDe": "Ich will dich wiedersehen."
+    },
+    {
+     "de": "wechseln",
+     "pos": "VERB",
+     "fr": "changer",
+     "en": "to change",
+     "ar": "يبدّل",
+     "exDe": "Er will die Arbeit wechseln."
+    },
+    {
+     "de": "eigen",
+     "pos": "ADJECTIVE",
+     "fr": "propre (à soi)",
+     "en": "own",
+     "ar": "متاعو هو",
+     "exDe": "Sie hat ein eigenes Zimmer."
+    },
+    {
+     "de": "später",
+     "pos": "ADVERB",
+     "fr": "plus tard",
+     "en": "later",
+     "ar": "من بعد",
+     "exDe": "Später möchte ich studieren."
+    },
+    {
+     "de": "in Zukunft",
+     "pos": "ADVERB",
+     "fr": "à l’avenir",
+     "en": "in future",
+     "ar": "في المستقبل",
+     "exDe": "In Zukunft lerne ich mehr."
+    },
+    {
+     "de": "Studium",
+     "art": "das",
+     "pl": "Studien",
+     "pos": "NOUN",
+     "fr": "études",
+     "en": "studies",
+     "ar": "دراسة جامعية",
+     "exDe": "Das Studium dauert drei Jahre."
+    }
+   ]
+  },
+  "avenir-et-demarches/politesse-konjunktiv": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Demander un service",
+      "en": "Asking a favour",
+      "ar": "تطلب خدمة"
+     },
+     "text": "Gast: Entschuldigung, könnten wir bitte den Tisch wechseln? Hier ist es sehr laut.\nKellner: Natürlich. Würden Sie mir bitte folgen? Dieser Tisch am Fenster ist frei.\nGast: Vielen Dank. Ich hätte gern das Tagesmenü, aber könnte ich Reis statt Kartoffeln haben?\nKellner: Sicher. Und was möchten Sie trinken?\nGast: Ich würde gern einen Traubensaft nehmen. Dürfte ich auch noch etwas Brot haben?\nKellner: Das bringe ich Ihnen sofort.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum möchte der Gast einen anderen Tisch?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Hier ist es sehr laut. »",
+        "en": "In the text: “Hier ist es sehr laut.”",
+        "ar": "في النص: «Hier ist es sehr laut.»"
+       },
+       "opts": [
+        "Es ist zu laut.",
+        "Der Tisch ist zu klein.",
+        "Es ist zu kalt."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Was möchte der Gast nicht?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « aber könnte ich Reis statt Kartoffeln haben? »",
+        "en": "In the text: “aber könnte ich Reis statt Kartoffeln haben?”",
+        "ar": "في النص: «aber könnte ich Reis statt Kartoffeln haben?»"
+       },
+       "opts": [
+        "Reis",
+        "Brot",
+        "Kartoffeln"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Der Gast bestellt einen Saft.",
+        "en": "True or false? Der Gast bestellt einen Saft.",
+        "ar": "صحيح ولا غالط؟ Der Gast bestellt einen Saft."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich würde gern einen Traubensaft nehmen. »",
+        "en": "In the text: “Ich würde gern einen Traubensaft nehmen.”",
+        "ar": "في النص: «Ich würde gern einen Traubensaft nehmen.»"
+       }
+      }
+     ],
+     "voices": {
+      "Gast": "f",
+      "Kellner": "m"
+     },
+     "audio": "/audio/a2/politesse-konjunktiv-1-26e4fd84.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Le ton fait la musique",
+      "en": "It’s how you say it",
+      "ar": "الطريقة كيفاش تحكي"
+     },
+     "text": "In Deutschland spricht man direkt, aber höflich. „Geben Sie mir ein Brot!“ klingt unhöflich. Besser ist: „Ich hätte gern ein Brot“ oder „Könnten Sie mir bitte ein Brot geben?“ Im Büro sagt man nicht „Mach das Fenster zu!“, sondern „Könntest du bitte das Fenster zumachen?“ Auch ein Rat klingt mit „sollten“ freundlicher: „Du solltest mal zum Arzt gehen.“ Und vergessen Sie nie das kleine Wort „bitte“! Es kostet nichts, aber es öffnet viele Türen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Welcher Satz ist höflich?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Besser ist: „Ich hätte gern ein Brot“ »",
+        "en": "In the text: “Besser ist: „Ich hätte gern ein Brot“”",
+        "ar": "في النص: «Besser ist: „Ich hätte gern ein Brot“»"
+       },
+       "opts": [
+        "Ich hätte gern ein Brot.",
+        "Mach das Fenster zu!",
+        "Geben Sie mir ein Brot!"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "q": "„Du ___ mal zum Arzt gehen“ ist ein freundlicher Rat.",
+       "ans": [
+        [
+         "solltest"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « „Du solltest mal zum Arzt gehen.“ »",
+        "en": "In the text: “„Du solltest mal zum Arzt gehen.“”",
+        "ar": "في النص: «„Du solltest mal zum Arzt gehen.“»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Das Wort „bitte“ ist nicht wichtig.",
+        "en": "True or false? Das Wort „bitte“ ist nicht wichtig.",
+        "ar": "صحيح ولا غالط؟ Das Wort „bitte“ ist nicht wichtig."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Und vergessen Sie nie das kleine Wort „bitte“! »",
+        "en": "In the text: “Und vergessen Sie nie das kleine Wort „bitte“!”",
+        "ar": "في النص: «Und vergessen Sie nie das kleine Wort „bitte“!»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "höflich",
+     "pos": "ADJECTIVE",
+     "fr": "poli",
+     "en": "polite",
+     "ar": "مؤدّب",
+     "exDe": "Der Kellner ist sehr höflich."
+    },
+    {
+     "de": "unhöflich",
+     "pos": "ADJECTIVE",
+     "fr": "impoli",
+     "en": "rude",
+     "ar": "قليل أدب",
+     "exDe": "Das war unhöflich!"
+    },
+    {
+     "de": "direkt",
+     "pos": "ADJECTIVE",
+     "fr": "direct",
+     "en": "direct",
+     "ar": "ديراكت",
+     "exDe": "Sie spricht sehr direkt."
+    },
+    {
+     "de": "klingen",
+     "pos": "VERB",
+     "fr": "sonner, paraître",
+     "en": "to sound",
+     "ar": "يبان (من الصوت)",
+     "exDe": "Das klingt gut!"
+    },
+    {
+     "de": "bitten",
+     "pos": "VERB",
+     "fr": "demander, prier",
+     "en": "to ask, to request",
+     "ar": "يطلب",
+     "exDe": "Ich möchte Sie um Hilfe bitten."
+    },
+    {
+     "de": "Bitte",
+     "art": "die",
+     "pl": "Bitten",
+     "pos": "NOUN",
+     "fr": "demande",
+     "en": "request",
+     "ar": "طلب",
+     "exDe": "Ich habe eine Bitte."
+    },
+    {
+     "de": "Gefallen",
+     "art": "der",
+     "pl": "Gefallen",
+     "pos": "NOUN",
+     "fr": "service (rendu)",
+     "en": "favour",
+     "ar": "مزيّة",
+     "exDe": "Kannst du mir einen Gefallen tun?"
+    },
+    {
+     "de": "Menü",
+     "art": "das",
+     "pl": "Menüs",
+     "pos": "NOUN",
+     "fr": "menu",
+     "en": "set menu",
+     "ar": "مينو",
+     "exDe": "Ich nehme das Menü."
+    },
+    {
+     "de": "Trinkgeld",
+     "art": "das",
+     "pl": "Trinkgelder",
+     "pos": "NOUN",
+     "fr": "pourboire",
+     "en": "tip",
+     "ar": "بوربوار",
+     "exDe": "Wir geben zehn Prozent Trinkgeld."
+    },
+    {
+     "de": "Getränk",
+     "art": "das",
+     "pl": "Getränke",
+     "pos": "NOUN",
+     "fr": "boisson",
+     "en": "drink",
+     "ar": "مشروب",
+     "exDe": "Welche Getränke haben Sie?"
+    },
+    {
+     "de": "Nachtisch",
+     "art": "der",
+     "pl": "Nachtische",
+     "pos": "NOUN",
+     "fr": "dessert",
+     "en": "dessert",
+     "ar": "ديسار",
+     "exDe": "Zum Nachtisch gibt es Eis."
+    },
+    {
+     "de": "Eis",
+     "art": "das",
+     "pos": "NOUN",
+     "fr": "glace",
+     "en": "ice cream, ice",
+     "ar": "قلاص",
+     "exDe": "Ich hätte gern ein Eis."
+    },
+    {
+     "de": "Könnten Sie mir helfen?",
+     "pos": "PHRASE",
+     "fr": "Pourriez-vous m’aider ?",
+     "en": "Could you help me?",
+     "ar": "تنجّم تعاوني؟",
+     "exDe": "Entschuldigung, könnten Sie mir helfen?"
+    },
+    {
+     "de": "selbstverständlich",
+     "pos": "ADVERB",
+     "fr": "bien entendu",
+     "en": "of course",
+     "ar": "بالطبيعة",
+     "exDe": "Selbstverständlich, kommen Sie bitte mit."
+    }
+   ]
+  },
+  "avenir-et-demarches/administration-et-formulaires": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Au bureau d’enregistrement",
+      "en": "At the residents’ office",
+      "ar": "في مكتب التسجيل"
+     },
+     "text": "Beamtin: Nummer achtundvierzig, bitte! Was kann ich für Sie tun?\nHerr Sassi: Guten Tag. Ich bin letzte Woche umgezogen und möchte mich anmelden.\nBeamtin: Haben Sie das Formular schon ausgefüllt?\nHerr Sassi: Ja, hier. Und das ist mein Reisepass.\nBeamtin: Danke. Mir fehlt noch die Bestätigung von Ihrem Vermieter.\nHerr Sassi: Oh, die habe ich zu Hause vergessen. Muss ich einen neuen Termin machen?\nBeamtin: Nein, Sie können sie heute bis sechzehn Uhr bringen. Bitte unterschreiben Sie hier unten.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum ist Herr Sassi im Amt?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich bin letzte Woche umgezogen und möchte mich anmelden. »",
+        "en": "In the text: “Ich bin letzte Woche umgezogen und möchte mich anmelden.”",
+        "ar": "في النص: «Ich bin letzte Woche umgezogen und möchte mich anmelden.»"
+       },
+       "opts": [
+        "Er braucht einen neuen Pass.",
+        "Er möchte sich anmelden.",
+        "Er sucht eine Wohnung."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Was fehlt ihm?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Mir fehlt noch die Bestätigung von Ihrem Vermieter. »",
+        "en": "In the text: “Mir fehlt noch die Bestätigung von Ihrem Vermieter.”",
+        "ar": "في النص: «Mir fehlt noch die Bestätigung von Ihrem Vermieter.»"
+       },
+       "opts": [
+        "die Bestätigung vom Vermieter",
+        "das Formular",
+        "der Reisepass"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Er muss einen neuen Termin machen.",
+        "en": "True or false? Er muss einen neuen Termin machen.",
+        "ar": "صحيح ولا غالط؟ Er muss einen neuen Termin machen."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein, Sie können sie heute bis sechzehn Uhr bringen. »",
+        "en": "In the text: “Nein, Sie können sie heute bis sechzehn Uhr bringen.”",
+        "ar": "في النص: «Nein, Sie können sie heute bis sechzehn Uhr bringen.»"
+       }
+      }
+     ],
+     "voices": {
+      "Beamtin": "f",
+      "Herr Sassi": "m"
+     },
+     "audio": "/audio/a2/administration-et-formulaires-1-b071320c.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Les premières démarches",
+      "en": "First things to do",
+      "ar": "أوّل الإجراءات"
+     },
+     "text": "Neu in Deutschland? Das müssen Sie erledigen:\n1. Anmeldung: Gehen Sie in den ersten zwei Wochen nach dem Umzug zum Bürgeramt. Bringen Sie Ihren Pass und die Bestätigung vom Vermieter mit.\n2. Steuernummer: Sie kommt nach der Anmeldung automatisch mit der Post.\n3. Krankenversicherung: In Deutschland muss jeder versichert sein. Ihre Krankenkasse schickt Ihnen eine Karte.\n4. Aufenthaltstitel: Den Termin bei der Ausländerbehörde müssen Sie früh vereinbaren, denn man wartet oft mehrere Wochen.\nTipp: Machen Sie von allen Dokumenten Kopien!",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wie viel Zeit hat man für die Anmeldung?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Gehen Sie in den ersten zwei Wochen nach dem Umzug zum Bürgeramt. »",
+        "en": "In the text: “Gehen Sie in den ersten zwei Wochen nach dem Umzug zum Bürgeramt.”",
+        "ar": "في النص: «Gehen Sie in den ersten zwei Wochen nach dem Umzug zum Bürgeramt.»"
+       },
+       "opts": [
+        "zwei Wochen",
+        "zwei Tage",
+        "einen Monat"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Die Steuernummer bekommt man per Post.",
+        "en": "True or false? Die Steuernummer bekommt man per Post.",
+        "ar": "صحيح ولا غالط؟ Die Steuernummer bekommt man per Post."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Sie kommt nach der Anmeldung automatisch mit der Post. »",
+        "en": "In the text: “Sie kommt nach der Anmeldung automatisch mit der Post.”",
+        "ar": "في النص: «Sie kommt nach der Anmeldung automatisch mit der Post.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": "Warum soll man den Termin bei der Ausländerbehörde früh machen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « denn man wartet oft mehrere Wochen. »",
+        "en": "In the text: “denn man wartet oft mehrere Wochen.”",
+        "ar": "في النص: «denn man wartet oft mehrere Wochen.»"
+       },
+       "opts": [
+        "Man muss oft lange warten.",
+        "Das Amt ist nur im Sommer geöffnet.",
+        "Er kostet später mehr."
+       ],
+       "ok": 0
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Amt",
+     "art": "das",
+     "pl": "Ämter",
+     "pos": "NOUN",
+     "fr": "administration, bureau",
+     "en": "public office",
+     "ar": "إدارة",
+     "exDe": "Ich muss heute zum Amt."
+    },
+    {
+     "de": "Behörde",
+     "art": "die",
+     "pl": "Behörden",
+     "pos": "NOUN",
+     "fr": "autorité, administration",
+     "en": "authority",
+     "ar": "سلطة إدارية",
+     "exDe": "Die Behörde ist geschlossen."
+    },
+    {
+     "de": "Reisepass",
+     "art": "der",
+     "pl": "Reisepässe",
+     "pos": "NOUN",
+     "fr": "passeport",
+     "en": "passport",
+     "ar": "باسبور",
+     "exDe": "Mein Reisepass ist neu."
+    },
+    {
+     "de": "Visum",
+     "art": "das",
+     "pl": "Visa",
+     "pos": "NOUN",
+     "fr": "visa",
+     "en": "visa",
+     "ar": "فيزا",
+     "exDe": "Ich brauche ein Visum."
+    },
+    {
+     "de": "Bestätigung",
+     "art": "die",
+     "pl": "Bestätigungen",
+     "pos": "NOUN",
+     "fr": "attestation, confirmation",
+     "en": "confirmation",
+     "ar": "تأكيد، شهادة",
+     "exDe": "Bringen Sie die Bestätigung mit."
+    },
+    {
+     "de": "Kopie",
+     "art": "die",
+     "pl": "Kopien",
+     "pos": "NOUN",
+     "fr": "copie",
+     "en": "copy",
+     "ar": "كوبي",
+     "exDe": "Ich brauche eine Kopie vom Pass."
+    },
+    {
+     "de": "Dokument",
+     "art": "das",
+     "pl": "Dokumente",
+     "pos": "NOUN",
+     "fr": "document",
+     "en": "document",
+     "ar": "وثيقة",
+     "exDe": "Alle Dokumente sind hier."
+    },
+    {
+     "de": "Versicherung",
+     "art": "die",
+     "pl": "Versicherungen",
+     "pos": "NOUN",
+     "fr": "assurance",
+     "en": "insurance",
+     "ar": "سيرورانس",
+     "exDe": "Die Versicherung bezahlt das."
+    },
+    {
+     "de": "Steuer",
+     "art": "die",
+     "pl": "Steuern",
+     "pos": "NOUN",
+     "fr": "impôt",
+     "en": "tax",
+     "ar": "ضريبة",
+     "exDe": "Die Steuern sind hoch."
+    },
+    {
+     "de": "Umzug",
+     "art": "der",
+     "pl": "Umzüge",
+     "pos": "NOUN",
+     "fr": "déménagement",
+     "en": "move (house)",
+     "ar": "نقلة",
+     "exDe": "Der Umzug ist am Samstag."
+    },
+    {
+     "de": "verlängern",
+     "pos": "VERB",
+     "fr": "prolonger",
+     "en": "to extend",
+     "ar": "يمدّد",
+     "exDe": "Ich muss mein Visum verlängern."
+    },
+    {
+     "de": "gültig",
+     "pos": "ADJECTIVE",
+     "fr": "valable",
+     "en": "valid",
+     "ar": "صالح",
+     "exDe": "Der Pass ist noch gültig."
+    },
+    {
+     "de": "ungültig",
+     "pos": "ADJECTIVE",
+     "fr": "non valable",
+     "en": "invalid",
+     "ar": "ما عادش صالح",
+     "exDe": "Ihr Ticket ist ungültig."
+    }
+   ]
+  },
+  "phrases-plus-riches/deux-complements-datif-accusatif": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Le nouveau collègue",
+      "en": "The new colleague",
+      "ar": "الزميل الجديد"
+     },
+     "text": "Birgit: Willkommen im Team, Aymen! Ich zeige dir zuerst das Büro.\nAymen: Danke! Kannst du mir auch den Drucker erklären?\nBirgit: Klar, ich erkläre ihn dir gleich. Hier ist dein Schlüssel. Gib ihn bitte abends dem Pförtner.\nAymen: Und wer gibt mir das Passwort?\nBirgit: Das schickt dir die IT per E-Mail. Hast du schon einen Parkplatz?\nAymen: Nein, ich komme mit dem Rad.\nBirgit: Dann empfehle ich dir den Keller, dort ist es trocken.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wem soll Aymen abends den Schlüssel geben?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Gib ihn bitte abends dem Pförtner. »",
+        "en": "In the text: “Gib ihn bitte abends dem Pförtner.”",
+        "ar": "في النص: «Gib ihn bitte abends dem Pförtner.»"
+       },
+       "opts": [
+        "dem Pförtner",
+        "Birgit",
+        "der IT"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Wie bekommt er das Passwort?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Das schickt dir die IT per E-Mail. »",
+        "en": "In the text: “Das schickt dir die IT per E-Mail.”",
+        "ar": "في النص: «Das schickt dir die IT per E-Mail.»"
+       },
+       "opts": [
+        "per E-Mail",
+        "auf Papier",
+        "von Birgit"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Aymen kann sein Rad in den Keller stellen.",
+        "en": "True or false? Aymen kann sein Rad in den Keller stellen.",
+        "ar": "صحيح ولا غالط؟ Aymen kann sein Rad in den Keller stellen."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Dann empfehle ich dir den Keller, dort ist es trocken. »",
+        "en": "In the text: “Dann empfehle ich dir den Keller, dort ist es trocken.”",
+        "ar": "في النص: «Dann empfehle ich dir den Keller, dort ist es trocken.»"
+       }
+      }
+     ],
+     "voices": {
+      "Birgit": "f",
+      "Aymen": "m"
+     },
+     "audio": "/audio/a2/deux-complements-datif-accusatif-1-438a5115.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Le cadeau qui voyage",
+      "en": "The travelling present",
+      "ar": "الكادو المسافر"
+     },
+     "text": "Letztes Jahr hat Tante Gisela ihrer Schwester eine hässliche Vase geschenkt. Die Schwester hat sie nicht gemocht und hat sie ihrem Nachbarn gegeben. Der Nachbar hat sie seiner Kollegin zum Geburtstag mitgebracht. Die Kollegin hat sie auf dem Flohmarkt einem jungen Mann verkauft. Und wem hat der junge Mann die Vase geschenkt? Seiner Oma Gisela! Sie hat ihm nichts gesagt, aber sie hat sehr gelacht. Jetzt steht die Vase wieder in ihrem Wohnzimmer.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wer hat die Vase zuerst verschenkt?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Letztes Jahr hat Tante Gisela ihrer Schwester eine hässliche Vase geschenkt. »",
+        "en": "In the text: “Letztes Jahr hat Tante Gisela ihrer Schwester eine hässliche Vase geschenkt.”",
+        "ar": "في النص: «Letztes Jahr hat Tante Gisela ihrer Schwester eine hässliche Vase geschenkt.»"
+       },
+       "opts": [
+        "der Nachbar",
+        "Gisela",
+        "die Schwester"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Was hat die Kollegin mit der Vase gemacht?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Die Kollegin hat sie auf dem Flohmarkt einem jungen Mann verkauft. »",
+        "en": "In the text: “Die Kollegin hat sie auf dem Flohmarkt einem jungen Mann verkauft.”",
+        "ar": "في النص: «Die Kollegin hat sie auf dem Flohmarkt einem jungen Mann verkauft.»"
+       },
+       "opts": [
+        "Sie hat sie weggeworfen.",
+        "Sie hat sie verkauft.",
+        "Sie hat sie behalten."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "q": "Der junge Mann hat die Vase ___ Oma geschenkt.",
+       "ans": [
+        [
+         "seiner"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Und wem hat der junge Mann die Vase geschenkt? Seiner Oma Gisela! »",
+        "en": "In the text: “Und wem hat der junge Mann die Vase geschenkt? Seiner Oma Gisela!”",
+        "ar": "في النص: «Und wem hat der junge Mann die Vase geschenkt? Seiner Oma Gisela!»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Team",
+     "art": "das",
+     "pl": "Teams",
+     "pos": "NOUN",
+     "fr": "équipe",
+     "en": "team",
+     "ar": "فريق",
+     "exDe": "Unser Team ist klein."
+    },
+    {
+     "de": "Drucker",
+     "art": "der",
+     "pl": "Drucker",
+     "pos": "NOUN",
+     "fr": "imprimante",
+     "en": "printer",
+     "ar": "أمبريمونت",
+     "exDe": "Der Drucker funktioniert nicht."
+    },
+    {
+     "de": "Parkplatz",
+     "art": "der",
+     "pl": "Parkplätze",
+     "pos": "NOUN",
+     "fr": "place de parking",
+     "en": "parking space",
+     "ar": "بلاصة باركينق",
+     "exDe": "Ich suche einen Parkplatz."
+    },
+    {
+     "de": "Vase",
+     "art": "die",
+     "pl": "Vasen",
+     "pos": "NOUN",
+     "fr": "vase",
+     "en": "vase",
+     "ar": "فاز",
+     "exDe": "Die Vase steht auf dem Tisch."
+    },
+    {
+     "de": "hässlich",
+     "pos": "ADJECTIVE",
+     "fr": "laid",
+     "en": "ugly",
+     "ar": "خايب (موش مزيان)",
+     "exDe": "Die Vase ist hässlich."
+    },
+    {
+     "de": "hübsch",
+     "pos": "ADJECTIVE",
+     "fr": "joli",
+     "en": "pretty",
+     "ar": "مزيان",
+     "exDe": "Das ist ein hübsches Kleid."
+    },
+    {
+     "de": "trocken",
+     "pos": "ADJECTIVE",
+     "fr": "sec",
+     "en": "dry",
+     "ar": "شايح",
+     "exDe": "Im Keller ist es trocken."
+    },
+    {
+     "de": "behalten",
+     "pos": "VERB",
+     "fr": "garder",
+     "en": "to keep",
+     "ar": "يخلّي عندو",
+     "exDe": "Du kannst das Buch behalten."
+    },
+    {
+     "de": "mitteilen",
+     "pos": "VERB",
+     "fr": "communiquer, informer",
+     "en": "to inform",
+     "ar": "يعلم",
+     "exDe": "Ich teile Ihnen den Termin mit."
+    },
+    {
+     "de": "beantworten",
+     "pos": "VERB",
+     "fr": "répondre à",
+     "en": "to answer",
+     "ar": "يجاوب على",
+     "exDe": "Er beantwortet mir alle Fragen."
+    },
+    {
+     "de": "anbieten",
+     "pos": "VERB",
+     "fr": "proposer, offrir",
+     "en": "to offer",
+     "ar": "يعرض",
+     "exDe": "Darf ich Ihnen einen Kaffee anbieten?"
+    }
+   ]
+  },
+  "phrases-plus-riches/man-jemand-etwas": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Il y a quelqu’un ?",
+      "en": "Is anybody there?",
+      "ar": "فمّا شكون؟"
+     },
+     "text": "Mia: Psst! Ole, hast du etwas gehört? Da ist jemand im Keller!\nOle: Ich höre nichts. Niemand ist da, schlaf weiter.\nMia: Doch! Man hört es ganz klar. Irgendetwas ist gefallen.\nOle: Gut, ich sehe nach. Hallo? Ist da jemand? … Mia, alles in Ordnung! Es ist nur die Katze von Frau Blum. Sie hat alle Dosen umgeworfen.\nMia: Gott sei Dank! Hat sie etwas kaputt gemacht?\nOle: Nur ein Glas Marmelade. Man sollte wirklich nachts das Fenster zumachen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wer war im Keller?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Es ist nur die Katze von Frau Blum. »",
+        "en": "In the text: “Es ist nur die Katze von Frau Blum.”",
+        "ar": "في النص: «Es ist nur die Katze von Frau Blum.»"
+       },
+       "opts": [
+        "niemand",
+        "eine Katze",
+        "Frau Blum"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Was ist kaputt?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nur ein Glas Marmelade. »",
+        "en": "In the text: “Nur ein Glas Marmelade.”",
+        "ar": "في النص: «Nur ein Glas Marmelade.»"
+       },
+       "opts": [
+        "das Fenster",
+        "ein Glas Marmelade",
+        "alle Dosen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Ole findet, man sollte das Fenster schließen.",
+        "en": "True or false? Ole findet, man sollte das Fenster schließen.",
+        "ar": "صحيح ولا غالط؟ Ole findet, man sollte das Fenster schließen."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Man sollte wirklich nachts das Fenster zumachen. »",
+        "en": "In the text: “Man sollte wirklich nachts das Fenster zumachen.”",
+        "ar": "في النص: «Man sollte wirklich nachts das Fenster zumachen.»"
+       }
+      }
+     ],
+     "voices": {
+      "Mia": "f",
+      "Ole": "m"
+     },
+     "audio": "/audio/a2/man-jemand-etwas-1-61ab625e.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Ce qu’on fait (et ne fait pas) en Allemagne",
+      "en": "What you do (and don’t do) in Germany",
+      "ar": "شنوّة يتعمل وشنوّة ما يتعملش في ألمانيا"
+     },
+     "text": "In Deutschland kommt man pünktlich. Wenn man eingeladen ist, bringt man etwas mit, zum Beispiel Blumen oder Schokolade. Fast alle ziehen in der Wohnung die Schuhe aus. Beim Essen wartet man, bis alle etwas auf dem Teller haben. Dann sagt jemand „Guten Appetit!“. Sonntags sind die meisten Geschäfte geschlossen und man macht keinen Lärm. Im Zug telefoniert man nur leise. Und bei Rot geht niemand über die Straße, auch wenn kein Auto kommt. Na ja, fast niemand!",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was bringt man mit, wenn man eingeladen ist?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « zum Beispiel Blumen oder Schokolade. »",
+        "en": "In the text: “zum Beispiel Blumen oder Schokolade.”",
+        "ar": "في النص: «zum Beispiel Blumen oder Schokolade.»"
+       },
+       "opts": [
+        "ein kleines Geschenk",
+        "nichts",
+        "das Essen"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Am Sonntag sind alle Geschäfte geöffnet.",
+        "en": "True or false? Am Sonntag sind alle Geschäfte geöffnet.",
+        "ar": "صحيح ولا غالط؟ Am Sonntag sind alle Geschäfte geöffnet."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Sonntags sind die meisten Geschäfte geschlossen »",
+        "en": "In the text: “Sonntags sind die meisten Geschäfte geschlossen”",
+        "ar": "في النص: «Sonntags sind die meisten Geschäfte geschlossen»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": "Was macht man vor dem Essen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Beim Essen wartet man, bis alle etwas auf dem Teller haben. »",
+        "en": "In the text: “Beim Essen wartet man, bis alle etwas auf dem Teller haben.”",
+        "ar": "في النص: «Beim Essen wartet man, bis alle etwas auf dem Teller haben.»"
+       },
+       "opts": [
+        "Man beginnt sofort.",
+        "Man wartet auf alle.",
+        "Man telefoniert."
+       ],
+       "ok": 1
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "irgendetwas",
+     "pos": "PRONOUN",
+     "fr": "quelque chose (n’importe quoi)",
+     "en": "something, anything",
+     "ar": "أي حاجة",
+     "exDe": "Irgendetwas stimmt hier nicht."
+    },
+    {
+     "de": "irgendjemand",
+     "pos": "PRONOUN",
+     "fr": "quelqu’un (n’importe qui)",
+     "en": "somebody, anybody",
+     "ar": "أي واحد",
+     "exDe": "Irgendjemand hat angerufen."
+    },
+    {
+     "de": "die meisten",
+     "pos": "PRONOUN",
+     "fr": "la plupart",
+     "en": "most (of them)",
+     "ar": "أغلبهم",
+     "exDe": "Die meisten kommen mit dem Bus."
+    },
+    {
+     "de": "jeder",
+     "pos": "PRONOUN",
+     "fr": "chacun, chaque",
+     "en": "everyone, each",
+     "ar": "كل واحد",
+     "exDe": "Jeder bringt etwas mit."
+    },
+    {
+     "de": "beide",
+     "pos": "PRONOUN",
+     "fr": "les deux",
+     "en": "both",
+     "ar": "الزوز",
+     "exDe": "Beide sprechen Deutsch."
+    },
+    {
+     "de": "Dose",
+     "art": "die",
+     "pl": "Dosen",
+     "pos": "NOUN",
+     "fr": "boîte, conserve",
+     "en": "tin, can",
+     "ar": "حكّة",
+     "exDe": "Die Dose ist leer."
+    },
+    {
+     "de": "Marmelade",
+     "art": "die",
+     "pl": "Marmeladen",
+     "pos": "NOUN",
+     "fr": "confiture",
+     "en": "jam",
+     "ar": "معجون",
+     "exDe": "Ich esse Brot mit Marmelade."
+    },
+    {
+     "de": "Beispiel",
+     "art": "das",
+     "pl": "Beispiele",
+     "pos": "NOUN",
+     "fr": "exemple",
+     "en": "example",
+     "ar": "مثال",
+     "exDe": "Zum Beispiel Blumen."
+    },
+    {
+     "de": "Gott sei Dank!",
+     "pos": "PHRASE",
+     "fr": "Dieu merci !",
+     "en": "Thank goodness!",
+     "ar": "الحمد لله!",
+     "exDe": "Gott sei Dank, du bist da!"
+    },
+    {
+     "de": "in Ordnung",
+     "pos": "PHRASE",
+     "fr": "en ordre, d’accord",
+     "en": "all right",
+     "ar": "مريقل",
+     "exDe": "Ist alles in Ordnung?"
+    },
+    {
+     "de": "nachsehen",
+     "pos": "VERB",
+     "fr": "vérifier, aller voir",
+     "en": "to check",
+     "ar": "يثبّت",
+     "exDe": "Ich sehe mal nach."
+    },
+    {
+     "de": "ausziehen",
+     "pos": "VERB",
+     "fr": "enlever (vêtement)",
+     "en": "to take off",
+     "ar": "ينحّي (حوايجو)",
+     "exDe": "Zieh bitte die Schuhe aus."
+    },
+    {
+     "de": "anziehen",
+     "pos": "VERB",
+     "fr": "mettre (vêtement)",
+     "en": "to put on",
+     "ar": "يلبس",
+     "exDe": "Zieh eine Jacke an!"
+    },
+    {
+     "de": "klar",
+     "pos": "ADJECTIVE",
+     "fr": "clair",
+     "en": "clear",
+     "ar": "واضح",
+     "exDe": "Das ist klar."
+    },
+    {
+     "de": "überall",
+     "pos": "ADVERB",
+     "fr": "partout",
+     "en": "everywhere",
+     "ar": "في كل بلاصة",
+     "exDe": "Überall liegen Bücher."
+    }
+   ]
+  },
+  "phrases-plus-riches/questions-indirectes-polies": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Au guichet",
+      "en": "At the ticket desk",
+      "ar": "في القيشي"
+     },
+     "text": "Reisende: Guten Tag. Können Sie mir sagen, wann der nächste Zug nach Leipzig fährt?\nMitarbeiter: Um siebzehn Uhr zwölf, von Gleis sechs.\nReisende: Wissen Sie, ob ich mein Fahrrad mitnehmen darf?\nMitarbeiter: Ja, aber Sie brauchen ein Extra-Ticket für neun Euro.\nReisende: Und könnten Sie mir erklären, wie dieser Automat funktioniert?\nMitarbeiter: Der ist leider außer Betrieb. Sie können das Ticket bei mir kaufen.\nReisende: Wissen Sie vielleicht auch, wo man hier einen Kaffee bekommt?\nMitarbeiter: Oben, neben dem Blumenladen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Was braucht die Reisende für ihr Fahrrad?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, aber Sie brauchen ein Extra-Ticket für neun Euro. »",
+        "en": "In the text: “Ja, aber Sie brauchen ein Extra-Ticket für neun Euro.”",
+        "ar": "في النص: «Ja, aber Sie brauchen ein Extra-Ticket für neun Euro.»"
+       },
+       "opts": [
+        "nichts",
+        "ein extra Ticket",
+        "eine Reservierung im Internet"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Warum benutzt sie den Automaten nicht?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Der ist leider außer Betrieb. »",
+        "en": "In the text: “Der ist leider außer Betrieb.”",
+        "ar": "في النص: «Der ist leider außer Betrieb.»"
+       },
+       "opts": [
+        "Sie hat kein Geld.",
+        "Er ist kaputt.",
+        "Er nimmt keine Karten."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Das Café ist oben.",
+        "en": "True or false? Das Café ist oben.",
+        "ar": "صحيح ولا غالط؟ Das Café ist oben."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Oben, neben dem Blumenladen. »",
+        "en": "In the text: “Oben, neben dem Blumenladen.”",
+        "ar": "في النص: «Oben, neben dem Blumenladen.»"
+       }
+      }
+     ],
+     "voices": {
+      "Reisende": "f",
+      "Mitarbeiter": "m"
+     },
+     "audio": "/audio/a2/questions-indirectes-polies-1-0381ed60.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Un e-mail à l’office de tourisme",
+      "en": "An e-mail to the tourist office",
+      "ar": "إيمايل لديوان السياحة"
+     },
+     "text": "Sehr geehrte Damen und Herren,\nim Oktober besuche ich mit 15 Schülern Ihre Stadt. Ich möchte gern wissen, ob es Führungen auf Französisch gibt und wie lange sie dauern. Können Sie mir auch sagen, was eine Führung für Gruppen kostet? Außerdem weiß ich nicht, wo unser Bus parken kann. Ich würde auch gern erfahren, ob das Schloss montags geöffnet ist. Könnten Sie mir bitte einen Stadtplan schicken?\nVielen Dank für Ihre Mühe!\nMit freundlichen Grüßen\nClaire Dubois",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wer schreibt die E-Mail?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « im Oktober besuche ich mit 15 Schülern Ihre Stadt. »",
+        "en": "In the text: “im Oktober besuche ich mit 15 Schülern Ihre Stadt.”",
+        "ar": "في النص: «im Oktober besuche ich mit 15 Schülern Ihre Stadt.»"
+       },
+       "opts": [
+        "eine Schülerin",
+        "eine Lehrerin",
+        "eine Busfahrerin"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Was möchte sie nicht wissen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Außerdem weiß ich nicht, wo unser Bus parken kann. »",
+        "en": "In the text: “Außerdem weiß ich nicht, wo unser Bus parken kann.”",
+        "ar": "في النص: «Außerdem weiß ich nicht, wo unser Bus parken kann.»"
+       },
+       "opts": [
+        "was die Führung kostet",
+        "wo die Gruppe essen kann",
+        "wo der Bus parken kann"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "q": "Sie möchte wissen, ___ das Schloss montags geöffnet ist.",
+       "ans": [
+        [
+         "ob"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « ob das Schloss montags geöffnet ist. »",
+        "en": "In the text: “ob das Schloss montags geöffnet ist.”",
+        "ar": "في النص: «ob das Schloss montags geöffnet ist.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Automat",
+     "art": "der",
+     "pl": "Automaten",
+     "pos": "NOUN",
+     "fr": "distributeur, automate",
+     "en": "(ticket) machine",
+     "ar": "ديستريبيتور",
+     "exDe": "Der Automat ist kaputt."
+    },
+    {
+     "de": "außer Betrieb",
+     "pos": "PHRASE",
+     "fr": "hors service",
+     "en": "out of order",
+     "ar": "ما يخدمش",
+     "exDe": "Der Aufzug ist außer Betrieb."
+    },
+    {
+     "de": "Gruppe",
+     "art": "die",
+     "pl": "Gruppen",
+     "pos": "NOUN",
+     "fr": "groupe",
+     "en": "group",
+     "ar": "قروب",
+     "exDe": "Die Gruppe ist groß."
+    },
+    {
+     "de": "Schüler",
+     "art": "der",
+     "pl": "Schüler",
+     "pos": "NOUN",
+     "fr": "élève",
+     "en": "pupil",
+     "ar": "تلميذ",
+     "exDe": "15 Schüler kommen mit."
+    },
+    {
+     "de": "Mühe",
+     "art": "die",
+     "pl": "Mühen",
+     "pos": "NOUN",
+     "fr": "effort, peine",
+     "en": "effort, trouble",
+     "ar": "تعب",
+     "exDe": "Vielen Dank für Ihre Mühe!"
+    },
+    {
+     "de": "oben",
+     "pos": "ADVERB",
+     "fr": "en haut",
+     "en": "upstairs, above",
+     "ar": "الفوق",
+     "exDe": "Das Café ist oben."
+    },
+    {
+     "de": "unten",
+     "pos": "ADVERB",
+     "fr": "en bas",
+     "en": "downstairs, below",
+     "ar": "اللوطة",
+     "exDe": "Die Toiletten sind unten."
+    },
+    {
+     "de": "genau",
+     "pos": "ADVERB",
+     "fr": "exactement",
+     "en": "exactly",
+     "ar": "بالضبط",
+     "exDe": "Wissen Sie genau, wann er kommt?"
+    },
+    {
+     "de": "Moment",
+     "art": "der",
+     "pl": "Momente",
+     "pos": "NOUN",
+     "fr": "moment",
+     "en": "moment",
+     "ar": "لحظة",
+     "exDe": "Einen Moment, bitte!"
+    },
+    {
+     "de": "Reservierung",
+     "art": "die",
+     "pl": "Reservierungen",
+     "pos": "NOUN",
+     "fr": "réservation",
+     "en": "reservation",
+     "ar": "حجز",
+     "exDe": "Haben Sie eine Reservierung?"
+    }
+   ]
+  },
+  "vivre-en-allemagne/email-semi-formel": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Le courrier n’arrive pas",
+      "en": "The parcel has not arrived",
+      "ar": "الكولي ما وصلش"
+     },
+     "text": "Kundenservice: Blitzversand, guten Tag. Was kann ich für Sie tun?\nFrau Tlili: Ich habe vor zwei Wochen ein Paket bestellt, aber es ist noch nicht da. Ich habe Ihnen schon eine E-Mail geschrieben.\nKundenservice: Das tut mir leid. Könnten Sie mir bitte die Bestellnummer sagen?\nFrau Tlili: Vier, sieben, sieben, eins.\nKundenservice: Ich sehe, dass die Hausnummer falsch ist. Wohnen Sie in der Nummer elf?\nFrau Tlili: Nein, einundzwanzig!\nKundenservice: Dann schicken wir das Paket noch einmal. Sie bekommen es am Dienstag, natürlich kostenlos.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum ist das Paket nicht angekommen?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich sehe, dass die Hausnummer falsch ist. »",
+        "en": "In the text: “Ich sehe, dass die Hausnummer falsch ist.”",
+        "ar": "في النص: «Ich sehe, dass die Hausnummer falsch ist.»"
+       },
+       "opts": [
+        "Frau Tlili hat nicht bezahlt.",
+        "Frau Tlili war nicht zu Hause.",
+        "Die Adresse war falsch."
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": "Wann kommt das Paket?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sie bekommen es am Dienstag, natürlich kostenlos. »",
+        "en": "In the text: “Sie bekommen es am Dienstag, natürlich kostenlos.”",
+        "ar": "في النص: «Sie bekommen es am Dienstag, natürlich kostenlos.»"
+       },
+       "opts": [
+        "am Donnerstag",
+        "in zwei Wochen",
+        "am Dienstag"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Frau Tlili hat schon eine E-Mail geschrieben.",
+        "en": "True or false? Frau Tlili hat schon eine E-Mail geschrieben.",
+        "ar": "صحيح ولا غالط؟ Frau Tlili hat schon eine E-Mail geschrieben."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich habe Ihnen schon eine E-Mail geschrieben. »",
+        "en": "In the text: “Ich habe Ihnen schon eine E-Mail geschrieben.”",
+        "ar": "في النص: «Ich habe Ihnen schon eine E-Mail geschrieben.»"
+       }
+      }
+     ],
+     "voices": {
+      "Kundenservice": "m",
+      "Frau Tlili": "f"
+     },
+     "audio": "/audio/a2/email-semi-formel-1-e6a256a0.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "E-mail à la professeure",
+      "en": "E-mail to the teacher",
+      "ar": "إيمايل للأستاذة"
+     },
+     "text": "Liebe Frau Lindner,\nam Donnerstag kann ich leider nicht zum Unterricht kommen, weil ich einen Termin bei der Ausländerbehörde habe. Ich habe versucht, ihn zu verschieben, aber das war nicht möglich. Könnten Sie mir bitte sagen, welche Übungen wir bis Montag machen sollen? Ich möchte nichts verpassen, denn die Prüfung ist schon in drei Wochen. Wäre es auch möglich, dass wir nächste Woche kurz über meinen Text sprechen? Ich habe noch Fragen zu den Korrekturen.\nVielen Dank für Ihr Verständnis und herzliche Grüße\nDorra",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum kommt Dorra am Donnerstag nicht?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « weil ich einen Termin bei der Ausländerbehörde habe. »",
+        "en": "In the text: “weil ich einen Termin bei der Ausländerbehörde habe.”",
+        "ar": "في النص: «weil ich einen Termin bei der Ausländerbehörde habe.»"
+       },
+       "opts": [
+        "Sie hat Prüfung.",
+        "Sie hat einen Termin.",
+        "Sie ist krank."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Worüber möchte sie nächste Woche sprechen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « dass wir nächste Woche kurz über meinen Text sprechen? »",
+        "en": "In the text: “dass wir nächste Woche kurz über meinen Text sprechen?”",
+        "ar": "في النص: «dass wir nächste Woche kurz über meinen Text sprechen?»"
+       },
+       "opts": [
+        "über den Termin",
+        "über ihren Text",
+        "über die Prüfung"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Die Prüfung ist nächste Woche.",
+        "en": "True or false? Die Prüfung ist nächste Woche.",
+        "ar": "صحيح ولا غالط؟ Die Prüfung ist nächste Woche."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « denn die Prüfung ist schon in drei Wochen. »",
+        "en": "In the text: “denn die Prüfung ist schon in drei Wochen.”",
+        "ar": "في النص: «denn die Prüfung ist schon in drei Wochen.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Unterricht",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "cours, enseignement",
+     "en": "lessons",
+     "ar": "الدرس",
+     "exDe": "Der Unterricht beginnt um neun."
+    },
+    {
+     "de": "Übung",
+     "art": "die",
+     "pl": "Übungen",
+     "pos": "NOUN",
+     "fr": "exercice",
+     "en": "exercise",
+     "ar": "تمرين",
+     "exDe": "Mach bitte die Übung drei."
+    },
+    {
+     "de": "Bestellung",
+     "art": "die",
+     "pl": "Bestellungen",
+     "pos": "NOUN",
+     "fr": "commande",
+     "en": "order",
+     "ar": "كوموند",
+     "exDe": "Ihre Bestellung ist da."
+    },
+    {
+     "de": "Kundenservice",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "service client",
+     "en": "customer service",
+     "ar": "خدمة الحرفاء",
+     "exDe": "Rufen Sie den Kundenservice an."
+    },
+    {
+     "de": "Absender",
+     "art": "der",
+     "pl": "Absender",
+     "pos": "NOUN",
+     "fr": "expéditeur",
+     "en": "sender",
+     "ar": "الباعث",
+     "exDe": "Der Absender fehlt."
+    },
+    {
+     "de": "Empfänger",
+     "art": "der",
+     "pl": "Empfänger",
+     "pos": "NOUN",
+     "fr": "destinataire",
+     "en": "recipient",
+     "ar": "المرسل إليه",
+     "exDe": "Der Empfänger wohnt nicht hier."
+    },
+    {
+     "de": "Lösung",
+     "art": "die",
+     "pl": "Lösungen",
+     "pos": "NOUN",
+     "fr": "solution",
+     "en": "solution",
+     "ar": "حلّ",
+     "exDe": "Wir finden eine Lösung."
+    },
+    {
+     "de": "sich entschuldigen",
+     "pos": "VERB",
+     "fr": "s’excuser",
+     "en": "to apologise",
+     "ar": "يعتذر",
+     "exDe": "Ich möchte mich entschuldigen."
+    },
+    {
+     "de": "reagieren",
+     "pos": "VERB",
+     "fr": "réagir",
+     "en": "to react",
+     "ar": "يتفاعل",
+     "exDe": "Sie hat nicht reagiert."
+    },
+    {
+     "de": "erhalten",
+     "pos": "VERB",
+     "fr": "recevoir",
+     "en": "to receive",
+     "ar": "يستلم",
+     "exDe": "Ich habe Ihre E-Mail erhalten."
+    },
+    {
+     "de": "noch einmal",
+     "pos": "ADVERB",
+     "fr": "encore une fois",
+     "en": "once more",
+     "ar": "مرّة أخرى",
+     "exDe": "Ich schreibe noch einmal."
+    },
+    {
+     "de": "mit Verspätung",
+     "pos": "PHRASE",
+     "fr": "avec du retard",
+     "en": "late, with a delay",
+     "ar": "معطّل",
+     "exDe": "Das Paket kommt mit Verspätung."
+    },
+    {
+     "de": "so schnell wie möglich",
+     "pos": "PHRASE",
+     "fr": "dès que possible",
+     "en": "as soon as possible",
+     "ar": "في أقرب وقت",
+     "exDe": "Antworten Sie bitte so schnell wie möglich."
+    }
+   ]
+  },
+  "vivre-en-allemagne/regles-et-voisinage": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Le voisin du dessous",
+      "en": "The neighbour downstairs",
+      "ar": "الجار اللي اللوطة"
+     },
+     "text": "Herr Vogel: Guten Abend. Entschuldigen Sie die Störung, ich wohne unter Ihnen. Es ist nach zehn und Ihre Musik ist sehr laut.\nYasmin: Oh, das tut mir leid! Wir feiern die neue Wohnung. Ich wusste nicht, dass man es unten hört.\nHerr Vogel: Ab zweiundzwanzig Uhr ist Ruhezeit. Ich muss morgen um fünf aufstehen.\nYasmin: Natürlich, ich mache sie sofort leiser. Möchten Sie ein Stück Baklava?\nHerr Vogel: Oh, gern! Übrigens, die Papiertonne kommt morgen. Bitte stellen Sie die Kartons nicht ins Treppenhaus.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum kommt Herr Vogel?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Es ist nach zehn und Ihre Musik ist sehr laut. »",
+        "en": "In the text: “Es ist nach zehn und Ihre Musik ist sehr laut.”",
+        "ar": "في النص: «Es ist nach zehn und Ihre Musik ist sehr laut.»"
+       },
+       "opts": [
+        "Er sucht seinen Schlüssel.",
+        "Er möchte mitfeiern.",
+        "Die Musik stört ihn."
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": "Was soll Yasmin mit den Kartons machen?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Bitte stellen Sie die Kartons nicht ins Treppenhaus. »",
+        "en": "In the text: “Bitte stellen Sie die Kartons nicht ins Treppenhaus.”",
+        "ar": "في النص: «Bitte stellen Sie die Kartons nicht ins Treppenhaus.»"
+       },
+       "opts": [
+        "Sie in den Keller bringen.",
+        "Sie nicht ins Treppenhaus stellen.",
+        "Sie Herrn Vogel geben."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Herr Vogel steht morgen sehr früh auf.",
+        "en": "True or false? Herr Vogel steht morgen sehr früh auf.",
+        "ar": "صحيح ولا غالط؟ Herr Vogel steht morgen sehr früh auf."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich muss morgen um fünf aufstehen. »",
+        "en": "In the text: “Ich muss morgen um fünf aufstehen.”",
+        "ar": "في النص: «Ich muss morgen um fünf aufstehen.»"
+       }
+      }
+     ],
+     "voices": {
+      "Herr Vogel": "m",
+      "Yasmin": "f"
+     },
+     "audio": "/audio/a2/regles-et-voisinage-1-0f745a35.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Le tri des déchets",
+      "en": "Sorting rubbish",
+      "ar": "فرز الزبلة"
+     },
+     "text": "Wohin mit dem Müll? In Deutschland trennt man ihn genau.\nBlaue Tonne: Papier und Kartons. Bitte klein machen!\nGelbe Tonne: Verpackungen aus Plastik und Metall, zum Beispiel Joghurtbecher und Dosen.\nBraune Tonne: Reste von Obst, Gemüse und Kaffee. Kein Plastik!\nSchwarze Tonne: alles andere, zum Beispiel Windeln.\nGlas bringt man zum Container, aber nicht sonntags, denn das ist zu laut. Flaschen mit Pfand gibt man im Supermarkt zurück und bekommt Geld. Batterien gehören nie in die Tonne!",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wohin kommt ein Joghurtbecher?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Verpackungen aus Plastik und Metall, zum Beispiel Joghurtbecher und Dosen. »",
+        "en": "In the text: “Verpackungen aus Plastik und Metall, zum Beispiel Joghurtbecher und Dosen.”",
+        "ar": "في النص: «Verpackungen aus Plastik und Metall, zum Beispiel Joghurtbecher und Dosen.»"
+       },
+       "opts": [
+        "in die braune Tonne",
+        "in die gelbe Tonne",
+        "in die blaue Tonne"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Warum darf man am Sonntag kein Glas wegbringen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber nicht sonntags, denn das ist zu laut. »",
+        "en": "In the text: “aber nicht sonntags, denn das ist zu laut.”",
+        "ar": "في النص: «aber nicht sonntags, denn das ist zu laut.»"
+       },
+       "opts": [
+        "Es macht Lärm.",
+        "Der Container ist zu.",
+        "Der Supermarkt ist geschlossen."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Batterien wirft man in die schwarze Tonne.",
+        "en": "True or false? Batterien wirft man in die schwarze Tonne.",
+        "ar": "صحيح ولا غالط؟ Batterien wirft man in die schwarze Tonne."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Batterien gehören nie in die Tonne! »",
+        "en": "In the text: “Batterien gehören nie in die Tonne!”",
+        "ar": "في النص: «Batterien gehören nie in die Tonne!»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Störung",
+     "art": "die",
+     "pl": "Störungen",
+     "pos": "NOUN",
+     "fr": "dérangement, panne",
+     "en": "disturbance, fault",
+     "ar": "إزعاج، عطب",
+     "exDe": "Entschuldigen Sie die Störung!"
+    },
+    {
+     "de": "Ruhe",
+     "art": "die",
+     "pos": "NOUN",
+     "fr": "calme, repos",
+     "en": "quiet, rest",
+     "ar": "الراحة",
+     "exDe": "Ich brauche Ruhe."
+    },
+    {
+     "de": "Verpackung",
+     "art": "die",
+     "pl": "Verpackungen",
+     "pos": "NOUN",
+     "fr": "emballage",
+     "en": "packaging",
+     "ar": "أمبالاج",
+     "exDe": "Die Verpackung ist aus Papier."
+    },
+    {
+     "de": "Plastik",
+     "art": "das",
+     "pos": "NOUN",
+     "fr": "plastique",
+     "en": "plastic",
+     "ar": "بلاستيك",
+     "exDe": "Plastik kommt in die gelbe Tonne."
+    },
+    {
+     "de": "Metall",
+     "art": "das",
+     "pl": "Metalle",
+     "pos": "NOUN",
+     "fr": "métal",
+     "en": "metal",
+     "ar": "حديد، معدن",
+     "exDe": "Die Dose ist aus Metall."
+    },
+    {
+     "de": "Holz",
+     "art": "das",
+     "pl": "Hölzer",
+     "pos": "NOUN",
+     "fr": "bois",
+     "en": "wood",
+     "ar": "لوح، خشب",
+     "exDe": "Der Tisch ist aus Holz."
+    },
+    {
+     "de": "Karton",
+     "art": "der",
+     "pl": "Kartons",
+     "pos": "NOUN",
+     "fr": "carton",
+     "en": "cardboard box",
+     "ar": "كرذونة",
+     "exDe": "Die Kartons sind leer."
+    },
+    {
+     "de": "Becher",
+     "art": "der",
+     "pl": "Becher",
+     "pos": "NOUN",
+     "fr": "gobelet, pot",
+     "en": "cup, pot",
+     "ar": "كاس، بوة",
+     "exDe": "Der Becher ist aus Plastik."
+    },
+    {
+     "de": "Rest",
+     "art": "der",
+     "pl": "Reste",
+     "pos": "NOUN",
+     "fr": "reste",
+     "en": "rest, leftovers",
+     "ar": "الباقي",
+     "exDe": "Den Rest essen wir morgen."
+    },
+    {
+     "de": "zurückgeben",
+     "pos": "VERB",
+     "fr": "rendre",
+     "en": "to give back",
+     "ar": "يرجّع",
+     "exDe": "Ich gebe die Flaschen zurück."
+    },
+    {
+     "de": "sich beschweren",
+     "pos": "VERB",
+     "fr": "se plaindre",
+     "en": "to complain",
+     "ar": "يشكي",
+     "exDe": "Der Nachbar hat sich beschwert."
+    },
+    {
+     "de": "klopfen",
+     "pos": "VERB",
+     "fr": "frapper (à la porte)",
+     "en": "to knock",
+     "ar": "يدقّ",
+     "exDe": "Jemand klopft an die Tür."
+    },
+    {
+     "de": "übrigens",
+     "pos": "ADVERB",
+     "fr": "au fait",
+     "en": "by the way",
+     "ar": "على فكرة",
+     "exDe": "Übrigens, morgen ist Feiertag."
+    },
+    {
+     "de": "Feiertag",
+     "art": "der",
+     "pl": "Feiertage",
+     "pos": "NOUN",
+     "fr": "jour férié",
+     "en": "public holiday",
+     "ar": "نهار عطلة",
+     "exDe": "Am Feiertag ist alles zu."
+    },
+    {
+     "de": "gemeinsam",
+     "pos": "ADJECTIVE",
+     "fr": "commun, ensemble",
+     "en": "shared, together",
+     "ar": "مشترك",
+     "exDe": "Wir haben einen gemeinsamen Garten."
+    }
+   ]
+  },
+  "vivre-en-allemagne/banque-poste-contrats": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Résilier un contrat de téléphone",
+      "en": "Cancelling a phone contract",
+      "ar": "فسخ كونترا تليفون"
+     },
+     "text": "Hotline: Fonix Mobil, mein Name ist Seidel. Wie kann ich Ihnen helfen?\nHerr Dridi: Ich möchte meinen Handyvertrag kündigen. Er ist mir zu teuer.\nHotline: Ihr Vertrag läuft noch bis zum dreißigsten November. Die Kündigungsfrist ist ein Monat.\nHerr Dridi: Also muss ich bis Ende Oktober kündigen. Geht das am Telefon?\nHotline: Leider nicht, nur schriftlich, per Brief oder online. Aber ich könnte Ihnen auch einen billigeren Tarif anbieten: fünfzehn statt dreißig Euro.\nHerr Dridi: Hm, das klingt interessant. Schicken Sie mir bitte die Informationen per E-Mail.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Bis wann muss Herr Dridi kündigen?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Also muss ich bis Ende Oktober kündigen. »",
+        "en": "In the text: “Also muss ich bis Ende Oktober kündigen.”",
+        "ar": "في النص: «Also muss ich bis Ende Oktober kündigen.»"
+       },
+       "opts": [
+        "bis Ende Oktober",
+        "sofort",
+        "bis zum 30. November"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Wie kann man kündigen?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « nur schriftlich, per Brief oder online. »",
+        "en": "In the text: “nur schriftlich, per Brief oder online.”",
+        "ar": "في النص: «nur schriftlich, per Brief oder online.»"
+       },
+       "opts": [
+        "per Brief oder online",
+        "am Telefon",
+        "nur im Geschäft"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Der neue Tarif kostet halb so viel.",
+        "en": "True or false? Der neue Tarif kostet halb so viel.",
+        "ar": "صحيح ولا غالط؟ Der neue Tarif kostet halb so viel."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « fünfzehn statt dreißig Euro. »",
+        "en": "In the text: “fünfzehn statt dreißig Euro.”",
+        "ar": "في النص: «fünfzehn statt dreißig Euro.»"
+       }
+      }
+     ],
+     "voices": {
+      "Hotline": "f",
+      "Herr Dridi": "m"
+     },
+     "audio": "/audio/a2/banque-poste-contrats-1-f313b8d6.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Quel compte choisir ?",
+      "en": "Which account should you choose?",
+      "ar": "أنا كونت تختار؟"
+     },
+     "text": "Konto „Start“: kostenlos für Studierende und Auszubildende bis 27 Jahre. Karte inklusive, Geld abheben an 20 000 Automaten.\nKonto „Online“: 0 Euro, wenn jeden Monat mindestens 700 Euro auf das Konto kommen, sonst 4,90 Euro. Keine Beratung in der Filiale.\nKonto „Komfort“: 9,90 Euro im Monat. Persönliche Beratung, zwei Karten, kostenlose Überweisungen ins Ausland.\nZum Eröffnen brauchen Sie Ihren Ausweis oder Reisepass und die Meldebescheinigung. Termine können Sie online vereinbaren.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Nour ist 22 und studiert. Welches Konto passt?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « kostenlos für Studierende und Auszubildende bis 27 Jahre. »",
+        "en": "In the text: “kostenlos für Studierende und Auszubildende bis 27 Jahre.”",
+        "ar": "في النص: «kostenlos für Studierende und Auszubildende bis 27 Jahre.»"
+       },
+       "opts": [
+        "Start",
+        "Online",
+        "Komfort"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Herr Ates schickt oft Geld in die Türkei. Welches Konto passt?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « kostenlose Überweisungen ins Ausland. »",
+        "en": "In the text: “kostenlose Überweisungen ins Ausland.”",
+        "ar": "في النص: «kostenlose Überweisungen ins Ausland.»"
+       },
+       "opts": [
+        "Komfort",
+        "Online",
+        "Start"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Beim Konto „Online“ gibt es Beratung in der Filiale.",
+        "en": "True or false? Beim Konto „Online“ gibt es Beratung in der Filiale.",
+        "ar": "صحيح ولا غالط؟ Beim Konto „Online“ gibt es Beratung in der Filiale."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Keine Beratung in der Filiale. »",
+        "en": "In the text: “Keine Beratung in der Filiale.”",
+        "ar": "في النص: «Keine Beratung in der Filiale.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Überweisung",
+     "art": "die",
+     "pl": "Überweisungen",
+     "pos": "NOUN",
+     "fr": "virement",
+     "en": "bank transfer",
+     "ar": "فيرمون",
+     "exDe": "Die Überweisung dauert einen Tag."
+    },
+    {
+     "de": "Filiale",
+     "art": "die",
+     "pl": "Filialen",
+     "pos": "NOUN",
+     "fr": "agence, succursale",
+     "en": "branch",
+     "ar": "فرع",
+     "exDe": "Die Filiale ist im Zentrum."
+    },
+    {
+     "de": "Beratung",
+     "art": "die",
+     "pl": "Beratungen",
+     "pos": "NOUN",
+     "fr": "conseil",
+     "en": "advice, consultation",
+     "ar": "استشارة",
+     "exDe": "Die Beratung ist kostenlos."
+    },
+    {
+     "de": "Tarif",
+     "art": "der",
+     "pl": "Tarife",
+     "pos": "NOUN",
+     "fr": "tarif, forfait",
+     "en": "rate, plan",
+     "ar": "تعريفة، فورفي",
+     "exDe": "Dieser Tarif ist billiger."
+    },
+    {
+     "de": "Gebühr",
+     "art": "die",
+     "pl": "Gebühren",
+     "pos": "NOUN",
+     "fr": "frais",
+     "en": "fee",
+     "ar": "معلوم",
+     "exDe": "Die Gebühr beträgt fünf Euro."
+    },
+    {
+     "de": "Bargeld",
+     "art": "das",
+     "pos": "NOUN",
+     "fr": "argent liquide",
+     "en": "cash",
+     "ar": "كاش",
+     "exDe": "Ich habe kein Bargeld."
+    },
+    {
+     "de": "einzahlen",
+     "pos": "VERB",
+     "fr": "verser (sur un compte)",
+     "en": "to pay in",
+     "ar": "يصبّ فلوس",
+     "exDe": "Ich möchte 200 Euro einzahlen."
+    },
+    {
+     "de": "abschließen",
+     "pos": "VERB",
+     "fr": "conclure, fermer à clé",
+     "en": "to conclude, to lock",
+     "ar": "يمضي (كونترا)",
+     "exDe": "Ich habe einen Vertrag abgeschlossen."
+    },
+    {
+     "de": "mindestens",
+     "pos": "ADVERB",
+     "fr": "au moins",
+     "en": "at least",
+     "ar": "على الأقل",
+     "exDe": "Der Vertrag läuft mindestens ein Jahr."
+    },
+    {
+     "de": "höchstens",
+     "pos": "ADVERB",
+     "fr": "au maximum",
+     "en": "at most",
+     "ar": "على الأكثر",
+     "exDe": "Es kostet höchstens zehn Euro."
+    },
+    {
+     "de": "schriftlich",
+     "pos": "ADJECTIVE",
+     "fr": "par écrit",
+     "en": "in writing",
+     "ar": "كتابيا",
+     "exDe": "Kündigen Sie bitte schriftlich."
+    },
+    {
+     "de": "persönlich",
+     "pos": "ADJECTIVE",
+     "fr": "personnel",
+     "en": "personal, in person",
+     "ar": "شخصي",
+     "exDe": "Ich möchte persönlich mit Ihnen sprechen."
+    },
+    {
+     "de": "Ende Oktober",
+     "pos": "PHRASE",
+     "fr": "fin octobre",
+     "en": "at the end of October",
+     "ar": "في آخر أكتوبر",
+     "exDe": "Ende Oktober ziehe ich um."
+    }
+   ]
+  },
+  "examen-a2/examen-final-a2": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Écoute 1 : message du cabinet dentaire",
+      "en": "Listening 1: message from the dentist",
+      "ar": "سماع 1: ميساج من طبيب السنين"
+     },
+     "text": "Guten Tag, Herr Maalej, hier ist die Zahnarztpraxis Doktor Engel.\nIhr Termin morgen um elf Uhr fällt leider aus, weil der Arzt krank ist.\nWir können Ihnen zwei andere Termine anbieten: am Donnerstag um acht Uhr dreißig oder am Freitag um vierzehn Uhr.\nBitte rufen Sie uns heute bis siebzehn Uhr zurück, sonst geben wir die Termine weiter.\nWenn Sie starke Schmerzen haben, gehen Sie bitte zur Praxis Doktor Lorenz in der Parkstraße.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum fällt der Termin aus?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « weil der Arzt krank ist. »",
+        "en": "In the text: “weil der Arzt krank ist.”",
+        "ar": "في النص: «weil der Arzt krank ist.»"
+       },
+       "opts": [
+        "Herr Maalej hat abgesagt.",
+        "Der Arzt ist krank.",
+        "Die Praxis zieht um."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Was soll Herr Maalej heute tun?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Bitte rufen Sie uns heute bis siebzehn Uhr zurück »",
+        "en": "In the text: “Bitte rufen Sie uns heute bis siebzehn Uhr zurück”",
+        "ar": "في النص: «Bitte rufen Sie uns heute bis siebzehn Uhr zurück»"
+       },
+       "opts": [
+        "zurückrufen",
+        "in die Praxis kommen",
+        "eine E-Mail schreiben"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Bei starken Schmerzen soll er zu einem anderen Arzt gehen.",
+        "en": "True or false? Bei starken Schmerzen soll er zu einem anderen Arzt gehen.",
+        "ar": "صحيح ولا غالط؟ Bei starken Schmerzen soll er zu einem anderen Arzt gehen."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Wenn Sie starke Schmerzen haben, gehen Sie bitte zur Praxis Doktor Lorenz in der Parkstraße. »",
+        "en": "In the text: “Wenn Sie starke Schmerzen haben, gehen Sie bitte zur Praxis Doktor Lorenz in der Parkstraße.”",
+        "ar": "في النص: «Wenn Sie starke Schmerzen haben, gehen Sie bitte zur Praxis Doktor Lorenz in der Parkstraße.»"
+       }
+      }
+     ],
+     "voices": {
+      "": "f"
+     },
+     "audio": "/audio/a2/examen-final-a2-1-a5fa370f.mp3"
+    },
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Écoute 2 : interview à la radio",
+      "en": "Listening 2: radio interview",
+      "ar": "سماع 2: حوار في الراديو"
+     },
+     "text": "Moderatorin: Heute ist Rached bei uns. Er ist vor drei Jahren nach Deutschland gekommen. Rached, warum gerade Rostock?\nRached: Weil ich das Meer liebe! Und die Mieten sind hier niedriger als in Hamburg.\nModeratorin: Was war am Anfang am schwersten?\nRached: Die Sprache natürlich, und dass es im Winter so früh dunkel wird. Aber im Fußballverein habe ich schnell Freunde gefunden.\nModeratorin: Und was machst du beruflich?\nRached: Ich habe eine Ausbildung zum Pfleger gemacht. Seit März arbeite ich im Krankenhaus. Nächstes Jahr wird meine Frau auch kommen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum wohnt Rached in Rostock?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Weil ich das Meer liebe! Und die Mieten sind hier niedriger als in Hamburg. »",
+        "en": "In the text: “Weil ich das Meer liebe! Und die Mieten sind hier niedriger als in Hamburg.”",
+        "ar": "في النص: «Weil ich das Meer liebe! Und die Mieten sind hier niedriger als in Hamburg.»"
+       },
+       "opts": [
+        "wegen des Meeres und der Mieten",
+        "wegen des Fußballvereins",
+        "wegen seiner Frau"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": "Wo hat er Freunde gefunden?",
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Aber im Fußballverein habe ich schnell Freunde gefunden. »",
+        "en": "In the text: “Aber im Fußballverein habe ich schnell Freunde gefunden.”",
+        "ar": "في النص: «Aber im Fußballverein habe ich schnell Freunde gefunden.»"
+       },
+       "opts": [
+        "im Krankenhaus",
+        "im Deutschkurs",
+        "im Sportverein"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Seine Frau lebt schon in Deutschland.",
+        "en": "True or false? Seine Frau lebt schon in Deutschland.",
+        "ar": "صحيح ولا غالط؟ Seine Frau lebt schon in Deutschland."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nächstes Jahr wird meine Frau auch kommen. »",
+        "en": "In the text: “Nächstes Jahr wird meine Frau auch kommen.”",
+        "ar": "في النص: «Nächstes Jahr wird meine Frau auch kommen.»"
+       }
+      }
+     ],
+     "voices": {
+      "Moderatorin": "f",
+      "Rached": "m"
+     },
+     "audio": "/audio/a2/examen-final-a2-2-118e3eb4.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Lecture 1 : règles de la piscine",
+      "en": "Reading 1: pool rules",
+      "ar": "قراية 1: قانون البيسين"
+     },
+     "text": "Stadtbad Nord: Informationen für unsere Gäste\nDas Bad ist täglich von 7 bis 21 Uhr geöffnet, montags erst ab 13 Uhr. Kinder unter sieben Jahren dürfen nur mit einem Erwachsenen ins Wasser. Vor dem Schwimmen muss man duschen. Essen ist nur im Café erlaubt. Wer seinen Schlüssel verliert, bezahlt 15 Euro. Dienstags und donnerstags gibt es um 18 Uhr Schwimmkurse für Erwachsene. Man muss sich dafür an der Kasse anmelden.",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Wann kann man am Montag um 10 Uhr schwimmen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « montags erst ab 13 Uhr. »",
+        "en": "In the text: “montags erst ab 13 Uhr.”",
+        "ar": "في النص: «montags erst ab 13 Uhr.»"
+       },
+       "opts": [
+        "nur mit Kurs",
+        "gar nicht",
+        "immer"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Was kostet 15 Euro?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Wer seinen Schlüssel verliert, bezahlt 15 Euro. »",
+        "en": "In the text: “Wer seinen Schlüssel verliert, bezahlt 15 Euro.”",
+        "ar": "في النص: «Wer seinen Schlüssel verliert, bezahlt 15 Euro.»"
+       },
+       "opts": [
+        "der Eintritt",
+        "der Schwimmkurs",
+        "ein verlorener Schlüssel"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Im Café darf man essen.",
+        "en": "True or false? Im Café darf man essen.",
+        "ar": "صحيح ولا غالط؟ Im Café darf man essen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Essen ist nur im Café erlaubt. »",
+        "en": "In the text: “Essen ist nur im Café erlaubt.”",
+        "ar": "في النص: «Essen ist nur im Café erlaubt.»"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Lecture 2 : un e-mail entre amis",
+      "en": "Reading 2: an e-mail between friends",
+      "ar": "قراية 2: إيمايل بين أصحاب"
+     },
+     "text": "Liebe Frida,\nentschuldige, dass ich erst jetzt antworte. Ich hatte so viel zu tun! Stell dir vor, ich habe die Stelle in der Apotheke bekommen! Am ersten Oktober fange ich an. Deshalb kann ich im Oktober nicht mit dir nach Wien fahren, obwohl ich mich so gefreut habe. Aber ich habe eine Idee: Wie wäre es mit einem Wochenende im November? Dann ist es auch billiger. Ich habe schon ein nettes Hotel gefunden. Sag mir bitte, ob dir das zweite oder das dritte Wochenende besser passt.\nLiebe Grüße\nOlfa",
+     "q": [
+      {
+       "t": "mc",
+       "q": "Warum kann Olfa im Oktober nicht reisen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Am ersten Oktober fange ich an. »",
+        "en": "In the text: “Am ersten Oktober fange ich an.”",
+        "ar": "في النص: «Am ersten Oktober fange ich an.»"
+       },
+       "opts": [
+        "Sie ist krank.",
+        "Sie beginnt eine neue Arbeit.",
+        "Sie hat kein Geld."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": "Was soll Frida machen?",
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Sag mir bitte, ob dir das zweite oder das dritte Wochenende besser passt. »",
+        "en": "In the text: “Sag mir bitte, ob dir das zweite oder das dritte Wochenende besser passt.”",
+        "ar": "في النص: «Sag mir bitte, ob dir das zweite oder das dritte Wochenende besser passt.»"
+       },
+       "opts": [
+        "die Reise bezahlen",
+        "ein Wochenende wählen",
+        "ein Hotel suchen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Die Reise im November ist teurer.",
+        "en": "True or false? Die Reise im November ist teurer.",
+        "ar": "صحيح ولا غالط؟ Die Reise im November ist teurer."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Dann ist es auch billiger. »",
+        "en": "In the text: “Dann ist es auch billiger.”",
+        "ar": "في النص: «Dann ist es auch billiger.»"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

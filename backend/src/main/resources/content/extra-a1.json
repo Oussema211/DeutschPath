@@ -1,0 +1,6826 @@
+{
+ "cefr": "A1",
+ "lessons": {
+  "le-present/verbes-reguliers": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Deux collègues au travail",
+      "en": "Two colleagues at work",
+      "ar": "زوز زملاء في الخدمة"
+     },
+     "text": "Herr Fuchs: Guten Morgen, Selma. Was machst du heute Abend?\nSelma: Ich lerne Deutsch. Mein Kurs beginnt um sechs.\nHerr Fuchs: Und am Wochenende?\nSelma: Am Samstag arbeite ich bis zwei Uhr. Danach kaufe ich ein Geschenk für meine Schwester. Sie heiratet im Juni!\nHerr Fuchs: Wie schön! Ich bleibe zu Hause und koche für meine Kinder.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que fait Selma ce soir ?",
+        "en": "What is Selma doing this evening?",
+        "ar": "شنوّة تعمل سلمى الليلة؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich lerne Deutsch. Mein Kurs beginnt um sechs. »",
+        "en": "In the text: “Ich lerne Deutsch. Mein Kurs beginnt um sechs.”",
+        "ar": "في النص: «Ich lerne Deutsch. Mein Kurs beginnt um sechs.»"
+       },
+       "opts": [
+        "Sie kocht.",
+        "Sie lernt Deutsch.",
+        "Sie arbeitet."
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Pourquoi achète-t-elle un cadeau ?",
+        "en": "Why is she buying a present?",
+        "ar": "علاش تشري كادو؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sie heiratet im Juni! »",
+        "en": "In the text: “Sie heiratet im Juni!”",
+        "ar": "في النص: «Sie heiratet im Juni!»"
+       },
+       "opts": [
+        {
+         "fr": "C’est l’anniversaire de sa sœur.",
+         "en": "It is her sister’s birthday.",
+         "ar": "عيد ميلاد أختها."
+        },
+        {
+         "fr": "Sa sœur a un nouveau travail.",
+         "en": "Her sister has a new job.",
+         "ar": "أختها عندها خدمة جديدة."
+        },
+        {
+         "fr": "Sa sœur se marie.",
+         "en": "Her sister is getting married.",
+         "ar": "أختها باش تعرّس."
+        }
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Herr Fuchs arbeitet am Wochenende.",
+        "en": "True or false? Herr Fuchs arbeitet am Wochenende.",
+        "ar": "صحيح ولا غالط؟ Herr Fuchs arbeitet am Wochenende."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich bleibe zu Hause und koche für meine Kinder. »",
+        "en": "In the text: “Ich bleibe zu Hause und koche für meine Kinder.”",
+        "ar": "في النص: «Ich bleibe zu Hause und koche für meine Kinder.»"
+       }
+      }
+     ],
+     "voices": {
+      "Herr Fuchs": "m",
+      "Selma": "f"
+     },
+     "audio": "/audio/a1/verbes-reguliers-1-05d93baa.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Un message de Youssef",
+      "en": "A message from Youssef",
+      "ar": "ميساج من يوسف"
+     },
+     "text": "Hallo Mama,\nich wohne jetzt in Stuttgart und arbeite in einem Restaurant. Die Arbeit beginnt um zehn und endet um achtzehn Uhr. Ich verdiene nicht viel, aber die Kollegen sind nett. Am Abend lerne ich Deutsch. Meine Nachbarin hilft mir und wir üben zusammen. Ich brauche noch warme Kleidung, denn hier ist es kalt!\nDein Youssef",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où travaille Youssef ?",
+        "en": "Where does Youssef work?",
+        "ar": "وين يخدم يوسف؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « ich wohne jetzt in Stuttgart und arbeite in einem Restaurant. »",
+        "en": "In the text: “ich wohne jetzt in Stuttgart und arbeite in einem Restaurant.”",
+        "ar": "في النص: «ich wohne jetzt in Stuttgart und arbeite in einem Restaurant.»"
+       },
+       "opts": [
+        "in einer Schule",
+        "in einem Hotel",
+        "in einem Restaurant"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Youssef verdient viel Geld.",
+        "en": "True or false? Youssef verdient viel Geld.",
+        "ar": "صحيح ولا غالط؟ Youssef verdient viel Geld."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Ich verdiene nicht viel, aber die Kollegen sind nett. »",
+        "en": "In the text: “Ich verdiene nicht viel, aber die Kollegen sind nett.”",
+        "ar": "في النص: «Ich verdiene nicht viel, aber die Kollegen sind nett.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "De quoi a-t-il besoin ?",
+        "en": "What does he need?",
+        "ar": "شنوّة يلزمو؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Ich brauche noch warme Kleidung »",
+        "en": "In the text: “Ich brauche noch warme Kleidung”",
+        "ar": "في النص: «Ich brauche noch warme Kleidung»"
+       },
+       "opts": [
+        {
+         "fr": "un dictionnaire",
+         "en": "a dictionary",
+         "ar": "قاموس"
+        },
+        {
+         "fr": "de l’argent",
+         "en": "money",
+         "ar": "فلوس"
+        },
+        {
+         "fr": "des vêtements chauds",
+         "en": "warm clothes",
+         "ar": "دبش سخون"
+        }
+       ],
+       "ok": 2
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "beginnen",
+     "pos": "VERB",
+     "fr": "commencer",
+     "en": "to begin",
+     "ar": "يبدا",
+     "exDe": "Der Kurs beginnt um sechs."
+    },
+    {
+     "de": "enden",
+     "pos": "VERB",
+     "fr": "finir",
+     "en": "to end",
+     "ar": "يكمّل",
+     "exDe": "Die Arbeit endet um fünf."
+    },
+    {
+     "de": "heiraten",
+     "pos": "VERB",
+     "fr": "se marier",
+     "en": "to get married",
+     "ar": "يعرّس",
+     "exDe": "Sie heiraten im Juni."
+    },
+    {
+     "de": "verdienen",
+     "pos": "VERB",
+     "fr": "gagner (argent)",
+     "en": "to earn",
+     "ar": "يصوّر الفلوس",
+     "exDe": "Ich verdiene nicht viel."
+    },
+    {
+     "de": "üben",
+     "pos": "VERB",
+     "fr": "s’exercer",
+     "en": "to practise",
+     "ar": "يتدرّب",
+     "exDe": "Wir üben zusammen."
+    },
+    {
+     "de": "lachen",
+     "pos": "VERB",
+     "fr": "rire",
+     "en": "to laugh",
+     "ar": "يضحك",
+     "exDe": "Die Kinder lachen."
+    },
+    {
+     "de": "tragen",
+     "pos": "VERB",
+     "fr": "porter",
+     "en": "to carry, to wear",
+     "ar": "يهزّ، يلبس",
+     "exDe": "Er trägt eine Jacke."
+    },
+    {
+     "de": "Kleidung",
+     "art": "die",
+     "pos": "NOUN",
+     "fr": "vêtements",
+     "en": "clothes",
+     "ar": "دبش",
+     "exDe": "Ich brauche warme Kleidung."
+    },
+    {
+     "de": "Nachbarin",
+     "art": "die",
+     "pl": "Nachbarinnen",
+     "pos": "NOUN",
+     "fr": "voisine",
+     "en": "neighbour (female)",
+     "ar": "جارة",
+     "exDe": "Meine Nachbarin hilft mir."
+    },
+    {
+     "de": "Büro",
+     "art": "das",
+     "pl": "Büros",
+     "pos": "NOUN",
+     "fr": "bureau (lieu)",
+     "en": "office",
+     "ar": "بيرو",
+     "exDe": "Ich arbeite im Büro."
+    },
+    {
+     "de": "Geld",
+     "art": "das",
+     "pos": "NOUN",
+     "fr": "argent",
+     "en": "money",
+     "ar": "فلوس",
+     "exDe": "Ich brauche Geld."
+    }
+   ]
+  },
+  "le-present/verbes-irreguliers": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Petit-déjeuner",
+      "en": "Breakfast",
+      "ar": "فطور الصباح"
+     },
+     "text": "Oma: Guten Morgen, Ben! Isst du ein Ei?\nBen: Nein danke, Oma. Ich nehme nur Brot mit Honig.\nOma: Und was trinkst du? Kaffee?\nBen: Nein, lieber Kakao. Wo ist Opa?\nOma: Er schläft noch. Er liest abends immer bis zwölf!\nBen: Fährt er heute mit uns in den Zoo?\nOma: Ja, aber wir fahren erst um elf.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que mange Ben ?",
+        "en": "What does Ben eat?",
+        "ar": "شنوّة ياكل بان؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich nehme nur Brot mit Honig. »",
+        "en": "In the text: “Ich nehme nur Brot mit Honig.”",
+        "ar": "في النص: «Ich nehme nur Brot mit Honig.»"
+       },
+       "opts": [
+        "Brot mit Honig",
+        "nichts",
+        "ein Ei"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Pourquoi le grand-père dort-il encore ?",
+        "en": "Why is grandpa still asleep?",
+        "ar": "علاش الجدّ مازال راقد؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Er liest abends immer bis zwölf! »",
+        "en": "In the text: “Er liest abends immer bis zwölf!”",
+        "ar": "في النص: «Er liest abends immer bis zwölf!»"
+       },
+       "opts": [
+        {
+         "fr": "Il lit tard le soir.",
+         "en": "He reads late at night.",
+         "ar": "يقرا بالليل حتى لمعطّل."
+        },
+        {
+         "fr": "Il est malade.",
+         "en": "He is ill.",
+         "ar": "مريض."
+        },
+        {
+         "fr": "Il travaille la nuit.",
+         "en": "He works at night.",
+         "ar": "يخدم بالليل."
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Sie fahren heute in den Zoo.",
+        "en": "True or false? Sie fahren heute in den Zoo.",
+        "ar": "صحيح ولا غالط؟ Sie fahren heute in den Zoo."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, aber wir fahren erst um elf. »",
+        "en": "In the text: “Ja, aber wir fahren erst um elf.”",
+        "ar": "في النص: «Ja, aber wir fahren erst um elf.»"
+       }
+      }
+     ],
+     "voices": {
+      "Oma": "f",
+      "Ben": "m"
+     },
+     "audio": "/audio/a1/verbes-irreguliers-1-54e09e2e.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Mon frère Nils",
+      "en": "My brother Nils",
+      "ar": "خويا نيلس"
+     },
+     "text": "Mein Bruder Nils ist Busfahrer. Er fährt jeden Tag acht Stunden durch Bremen. Er spricht gern mit den Leuten und er kennt viele Straßen. Mittags isst er im Bus ein Brot. Abends sieht er einen Film oder er trifft Freunde. Am Sonntag schläft er lange. Dann gibt er mir sein Auto und ich fahre ans Meer.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel est le métier de Nils ?",
+        "en": "What is Nils’s job?",
+        "ar": "شنيّة خدمة نيلس؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Mein Bruder Nils ist Busfahrer. »",
+        "en": "In the text: “Mein Bruder Nils ist Busfahrer.”",
+        "ar": "في النص: «Mein Bruder Nils ist Busfahrer.»"
+       },
+       "opts": [
+        "Lehrer",
+        "Koch",
+        "Busfahrer"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Mittags ___ er im Bus ein Brot.",
+       "ans": [
+        [
+         "isst"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Mittags isst er im Bus ein Brot. »",
+        "en": "In the text: “Mittags isst er im Bus ein Brot.”",
+        "ar": "في النص: «Mittags isst er im Bus ein Brot.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que fait Nils le dimanche ?",
+        "en": "What does Nils do on Sunday?",
+        "ar": "شنوّة يعمل نيلس نهار الأحد؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Am Sonntag schläft er lange. »",
+        "en": "In the text: “Am Sonntag schläft er lange.”",
+        "ar": "في النص: «Am Sonntag schläft er lange.»"
+       },
+       "opts": [
+        {
+         "fr": "Il conduit son bus.",
+         "en": "He drives his bus.",
+         "ar": "يسوق الكار."
+        },
+        {
+         "fr": "Il dort longtemps.",
+         "en": "He sleeps in.",
+         "ar": "يرقد برشا."
+        },
+        {
+         "fr": "Il va à la mer.",
+         "en": "He goes to the sea.",
+         "ar": "يمشي للبحر."
+        }
+       ],
+       "ok": 1
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "waschen",
+     "pos": "VERB",
+     "fr": "laver",
+     "en": "to wash",
+     "ar": "يغسل",
+     "exDe": "Sie wäscht das Auto."
+    },
+    {
+     "de": "fallen",
+     "pos": "VERB",
+     "fr": "tomber",
+     "en": "to fall",
+     "ar": "يطيح",
+     "exDe": "Das Kind fällt."
+    },
+    {
+     "de": "halten",
+     "pos": "VERB",
+     "fr": "tenir, s’arrêter",
+     "en": "to hold, to stop",
+     "ar": "يشدّ، يوقف",
+     "exDe": "Der Bus hält hier."
+    },
+    {
+     "de": "Honig",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "miel",
+     "en": "honey",
+     "ar": "عسل",
+     "exDe": "Brot mit Honig, bitte."
+    },
+    {
+     "de": "Busfahrer",
+     "art": "der",
+     "pl": "Busfahrer",
+     "pos": "NOUN",
+     "fr": "chauffeur de bus",
+     "en": "bus driver",
+     "ar": "شوفور الكار",
+     "exDe": "Der Busfahrer ist nett."
+    },
+    {
+     "de": "Zoo",
+     "art": "der",
+     "pl": "Zoos",
+     "pos": "NOUN",
+     "fr": "zoo",
+     "en": "zoo",
+     "ar": "حديقة الحيوانات",
+     "exDe": "Wir fahren in den Zoo."
+    },
+    {
+     "de": "Leute (Pl.)",
+     "pos": "PHRASE",
+     "fr": "gens",
+     "en": "people",
+     "ar": "ناس",
+     "exDe": "Hier sind viele Leute."
+    },
+    {
+     "de": "Meer",
+     "art": "das",
+     "pl": "Meere",
+     "pos": "NOUN",
+     "fr": "mer",
+     "en": "sea",
+     "ar": "بحر",
+     "exDe": "Ich fahre ans Meer."
+    },
+    {
+     "de": "Frühstück",
+     "art": "das",
+     "pos": "NOUN",
+     "fr": "petit-déjeuner",
+     "en": "breakfast",
+     "ar": "فطور الصباح",
+     "exDe": "Das Frühstück ist fertig."
+    },
+    {
+     "de": "Mittagessen",
+     "art": "das",
+     "pl": "Mittagessen",
+     "pos": "NOUN",
+     "fr": "déjeuner",
+     "en": "lunch",
+     "ar": "الفطور",
+     "exDe": "Um eins gibt es Mittagessen."
+    },
+    {
+     "de": "Abendessen",
+     "art": "das",
+     "pl": "Abendessen",
+     "pos": "NOUN",
+     "fr": "dîner",
+     "en": "dinner",
+     "ar": "العشاء",
+     "exDe": "Oma kocht das Abendessen."
+    }
+   ]
+  },
+  "le-present/verbe-position-2": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Le programme de demain",
+      "en": "Tomorrow’s plan",
+      "ar": "برنامج غدوة"
+     },
+     "text": "Jonas: Eva, was machen wir morgen?\nEva: Zuerst frühstücken wir. Dann besuchen wir das Schloss.\nJonas: Und am Nachmittag?\nEva: Am Nachmittag gehen wir spazieren. Der Park ist ganz in der Nähe.\nJonas: Gut. Abends möchte ich Pizza essen.\nEva: Abends ist das Restaurant voll. Ich reserviere jetzt einen Tisch.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que font-ils en premier ?",
+        "en": "What do they do first?",
+        "ar": "شنوّة يعملو في الأوّل؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Zuerst frühstücken wir. »",
+        "en": "In the text: “Zuerst frühstücken wir.”",
+        "ar": "في النص: «Zuerst frühstücken wir.»"
+       },
+       "opts": [
+        "frühstücken",
+        "das Schloss besuchen",
+        "spazieren gehen"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Pourquoi Eva réserve-t-elle ?",
+        "en": "Why does Eva book a table?",
+        "ar": "علاش إيفا تحجز؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Abends ist das Restaurant voll. »",
+        "en": "In the text: “Abends ist das Restaurant voll.”",
+        "ar": "في النص: «Abends ist das Restaurant voll.»"
+       },
+       "opts": [
+        {
+         "fr": "Le restaurant est loin.",
+         "en": "The restaurant is far away.",
+         "ar": "المطعم بعيد."
+        },
+        {
+         "fr": "Le restaurant est plein le soir.",
+         "en": "The restaurant is full in the evening.",
+         "ar": "المطعم معبّي بالليل."
+        },
+        {
+         "fr": "Le restaurant est cher.",
+         "en": "The restaurant is expensive.",
+         "ar": "المطعم غالي."
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Der Park ist nicht weit.",
+        "en": "True or false? Der Park ist nicht weit.",
+        "ar": "صحيح ولا غالط؟ Der Park ist nicht weit."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Der Park ist ganz in der Nähe. »",
+        "en": "In the text: “Der Park ist ganz in der Nähe.”",
+        "ar": "في النص: «Der Park ist ganz in der Nähe.»"
+       }
+      }
+     ],
+     "voices": {
+      "Jonas": "m",
+      "Eva": "f"
+     },
+     "audio": "/audio/a1/verbe-position-2-1-492ce3f1.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Une journée à Heidelberg",
+      "en": "A day in Heidelberg",
+      "ar": "نهار في هايدلبرغ"
+     },
+     "text": "Heute sind wir in Heidelberg. Am Vormittag besichtigen wir das Schloss. Der Eintritt kostet neun Euro. Mittags machen wir eine Pause am Fluss. Danach gehen wir in die Altstadt. Dort gibt es viele kleine Geschäfte. Um 18 Uhr fährt unser Bus zurück. Leider regnet es am Abend, aber der Tag ist trotzdem schön.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien coûte l’entrée du château ?",
+        "en": "How much is entry to the castle?",
+        "ar": "قدّاش سوم الدخول للقصر؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Der Eintritt kostet neun Euro. »",
+        "en": "In the text: “Der Eintritt kostet neun Euro.”",
+        "ar": "في النص: «Der Eintritt kostet neun Euro.»"
+       },
+       "opts": [
+        "18 Euro",
+        "9 Euro",
+        "nichts"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où font-ils une pause ?",
+        "en": "Where do they take a break?",
+        "ar": "وين يعملو باوزة؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Mittags machen wir eine Pause am Fluss. »",
+        "en": "In the text: “Mittags machen wir eine Pause am Fluss.”",
+        "ar": "في النص: «Mittags machen wir eine Pause am Fluss.»"
+       },
+       "opts": [
+        "im Bus",
+        "in der Altstadt",
+        "am Fluss"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Der Bus fährt am Vormittag zurück.",
+        "en": "True or false? Der Bus fährt am Vormittag zurück.",
+        "ar": "صحيح ولا غالط؟ Der Bus fährt am Vormittag zurück."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Um 18 Uhr fährt unser Bus zurück. »",
+        "en": "In the text: “Um 18 Uhr fährt unser Bus zurück.”",
+        "ar": "في النص: «Um 18 Uhr fährt unser Bus zurück.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "mittags",
+     "pos": "ADVERB",
+     "fr": "le midi",
+     "en": "at midday",
+     "ar": "نص النهار",
+     "exDe": "Mittags esse ich im Büro."
+    },
+    {
+     "de": "frühstücken",
+     "pos": "VERB",
+     "fr": "prendre le petit-déjeuner",
+     "en": "to have breakfast",
+     "ar": "يفطر الصباح",
+     "exDe": "Wir frühstücken um acht."
+    },
+    {
+     "de": "spazieren gehen",
+     "pos": "PHRASE",
+     "fr": "se promener",
+     "en": "to go for a walk",
+     "ar": "يتمشّى",
+     "exDe": "Wir gehen im Park spazieren."
+    },
+    {
+     "de": "Schloss",
+     "art": "das",
+     "pl": "Schlösser",
+     "pos": "NOUN",
+     "fr": "château",
+     "en": "castle",
+     "ar": "قصر",
+     "exDe": "Das Schloss ist alt."
+    },
+    {
+     "de": "Fluss",
+     "art": "der",
+     "pl": "Flüsse",
+     "pos": "NOUN",
+     "fr": "fleuve, rivière",
+     "en": "river",
+     "ar": "واد، نهر",
+     "exDe": "Die Stadt liegt am Fluss."
+    },
+    {
+     "de": "Altstadt",
+     "art": "die",
+     "pl": "Altstädte",
+     "pos": "NOUN",
+     "fr": "vieille ville",
+     "en": "old town",
+     "ar": "المدينة العتيقة",
+     "exDe": "Die Altstadt ist schön."
+    },
+    {
+     "de": "Geschäft",
+     "art": "das",
+     "pl": "Geschäfte",
+     "pos": "NOUN",
+     "fr": "magasin",
+     "en": "shop",
+     "ar": "حانوت",
+     "exDe": "Das Geschäft ist offen."
+    },
+    {
+     "de": "Eintritt",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "entrée (billet)",
+     "en": "admission",
+     "ar": "الدخول",
+     "exDe": "Der Eintritt ist frei."
+    },
+    {
+     "de": "Pause",
+     "art": "die",
+     "pl": "Pausen",
+     "pos": "NOUN",
+     "fr": "pause",
+     "en": "break",
+     "ar": "باوزة",
+     "exDe": "Wir machen eine Pause."
+    },
+    {
+     "de": "in der Nähe",
+     "pos": "PHRASE",
+     "fr": "à proximité",
+     "en": "nearby",
+     "ar": "قريب",
+     "exDe": "Der Park ist in der Nähe."
+    },
+    {
+     "de": "zurück",
+     "pos": "ADVERB",
+     "fr": "de retour",
+     "en": "back",
+     "ar": "راجع",
+     "exDe": "Wann fährst du zurück?"
+    }
+   ]
+  },
+  "noms-et-cas/ein-kein": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Qu’y a-t-il dans ton sac ?",
+      "en": "What is in your bag?",
+      "ar": "شنوّة في ساكك؟"
+     },
+     "text": "Lukas: Hast du einen Kuli, Hanna?\nHanna: Nein, ich habe keinen Kuli. Aber ich habe einen Bleistift.\nLukas: Danke! Und hast du auch Papier?\nHanna: Ja, hier. Ist das deine Brille?\nLukas: Nein, das ist keine Brille, das ist eine Sonnenbrille. Aber sie ist von Marie.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que donne Hanna à Lukas ?",
+        "en": "What does Hanna give Lukas?",
+        "ar": "شنوّة تعطي هانّا للوكاس؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Aber ich habe einen Bleistift. »",
+        "en": "In the text: “Aber ich habe einen Bleistift.”",
+        "ar": "في النص: «Aber ich habe einen Bleistift.»"
+       },
+       "opts": [
+        "eine Brille",
+        "einen Kuli",
+        "einen Bleistift"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Hanna hat Papier.",
+        "en": "True or false? Hanna hat Papier.",
+        "ar": "صحيح ولا غالط؟ Hanna hat Papier."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, hier. »",
+        "en": "In the text: “Ja, hier.”",
+        "ar": "في النص: «Ja, hier.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "À qui sont les lunettes de soleil ?",
+        "en": "Whose sunglasses are they?",
+        "ar": "متاع شكون المرايات؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Aber sie ist von Marie. »",
+        "en": "In the text: “Aber sie ist von Marie.”",
+        "ar": "في النص: «Aber sie ist von Marie.»"
+       },
+       "opts": [
+        "Lukas",
+        "Hanna",
+        "Marie"
+       ],
+       "ok": 2
+      }
+     ],
+     "voices": {
+      "Lukas": "m",
+      "Hanna": "f"
+     },
+     "audio": "/audio/a1/ein-kein-1-d37684f3.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Petite annonce : colocation",
+      "en": "Ad: shared flat",
+      "ar": "إعلان: كولوكاسيون"
+     },
+     "text": "Wir haben ein Zimmer frei! Wir sind zwei Studenten und suchen eine Mitbewohnerin oder einen Mitbewohner. Das Zimmer hat ein Bett und einen Schrank, aber keinen Schreibtisch. Es gibt eine Küche, ein Bad und einen Balkon. Wir haben keine Haustiere. Internet ist da. Das Zimmer kostet 350 Euro im Monat.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que manque-t-il dans la chambre ?",
+        "en": "What is missing in the room?",
+        "ar": "شنوّة ناقص في البيت؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber keinen Schreibtisch. »",
+        "en": "In the text: “aber keinen Schreibtisch.”",
+        "ar": "في النص: «aber keinen Schreibtisch.»"
+       },
+       "opts": [
+        "ein Schreibtisch",
+        "ein Bett",
+        "ein Schrank"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Die Studenten haben eine Katze.",
+        "en": "True or false? Die Studenten haben eine Katze.",
+        "ar": "صحيح ولا غالط؟ Die Studenten haben eine Katze."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Wir haben keine Haustiere. »",
+        "en": "In the text: “Wir haben keine Haustiere.”",
+        "ar": "في النص: «Wir haben keine Haustiere.»"
+       }
+      },
+      {
+       "t": "fill",
+       "q": "Es gibt eine Küche, ein Bad und ___ Balkon.",
+       "ans": [
+        [
+         "einen"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Es gibt eine Küche, ein Bad und einen Balkon. »",
+        "en": "In the text: “Es gibt eine Küche, ein Bad und einen Balkon.”",
+        "ar": "في النص: «Es gibt eine Küche, ein Bad und einen Balkon.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Kuli",
+     "art": "der",
+     "pl": "Kulis",
+     "pos": "NOUN",
+     "fr": "stylo",
+     "en": "pen",
+     "ar": "ستيلو",
+     "exDe": "Hast du einen Kuli?"
+    },
+    {
+     "de": "Bleistift",
+     "art": "der",
+     "pl": "Bleistifte",
+     "pos": "NOUN",
+     "fr": "crayon à papier",
+     "en": "pencil",
+     "ar": "كريون",
+     "exDe": "Der Bleistift ist neu."
+    },
+    {
+     "de": "Brille",
+     "art": "die",
+     "pl": "Brillen",
+     "pos": "NOUN",
+     "fr": "lunettes",
+     "en": "glasses",
+     "ar": "مرايات",
+     "exDe": "Ich brauche eine Brille."
+    },
+    {
+     "de": "Haustier",
+     "art": "das",
+     "pl": "Haustiere",
+     "pos": "NOUN",
+     "fr": "animal domestique",
+     "en": "pet",
+     "ar": "حيوان في الدار",
+     "exDe": "Hast du ein Haustier?"
+    },
+    {
+     "de": "Mitbewohner",
+     "art": "der",
+     "pl": "Mitbewohner",
+     "pos": "NOUN",
+     "fr": "colocataire",
+     "en": "flatmate",
+     "ar": "كولوكاتير",
+     "exDe": "Mein Mitbewohner kocht gut."
+    },
+    {
+     "de": "Schreibtisch",
+     "art": "der",
+     "pl": "Schreibtische",
+     "pos": "NOUN",
+     "fr": "bureau (meuble)",
+     "en": "desk",
+     "ar": "بيرو (طاولة)",
+     "exDe": "Der Schreibtisch ist klein."
+    },
+    {
+     "de": "Balkon",
+     "art": "der",
+     "pl": "Balkone",
+     "pos": "NOUN",
+     "fr": "balcon",
+     "en": "balcony",
+     "ar": "بلكون",
+     "exDe": "Die Wohnung hat einen Balkon."
+    },
+    {
+     "de": "Internet",
+     "art": "das",
+     "pos": "NOUN",
+     "fr": "internet",
+     "en": "internet",
+     "ar": "أنترنات",
+     "exDe": "Hast du Internet?"
+    },
+    {
+     "de": "Vogel",
+     "art": "der",
+     "pl": "Vögel",
+     "pos": "NOUN",
+     "fr": "oiseau",
+     "en": "bird",
+     "ar": "عصفور",
+     "exDe": "Der Vogel singt."
+    },
+    {
+     "de": "Baum",
+     "art": "der",
+     "pl": "Bäume",
+     "pos": "NOUN",
+     "fr": "arbre",
+     "en": "tree",
+     "ar": "شجرة",
+     "exDe": "Der Baum ist groß."
+    },
+    {
+     "de": "Blume",
+     "art": "die",
+     "pl": "Blumen",
+     "pos": "NOUN",
+     "fr": "fleur",
+     "en": "flower",
+     "ar": "نوّارة",
+     "exDe": "Das ist eine Blume."
+    },
+    {
+     "de": "Tier",
+     "art": "das",
+     "pl": "Tiere",
+     "pos": "NOUN",
+     "fr": "animal",
+     "en": "animal",
+     "ar": "حيوان",
+     "exDe": "Der Hund ist ein Tier."
+    },
+    {
+     "de": "Idee",
+     "art": "die",
+     "pl": "Ideen",
+     "pos": "NOUN",
+     "fr": "idée",
+     "en": "idea",
+     "ar": "فكرة",
+     "exDe": "Das ist eine gute Idee!"
+    }
+   ]
+  },
+  "noms-et-cas/accusatif": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Au bureau d’accueil",
+      "en": "At the front desk",
+      "ar": "في الاستقبال"
+     },
+     "text": "Frau Roth: Guten Tag. Haben Sie einen Termin?\nAmine: Nein, aber ich brauche eine Information. Ich suche den Kurs B1.\nFrau Roth: Der Kurs ist im zweiten Stock. Kennen Sie den Lehrer?\nAmine: Nein, noch nicht. Brauche ich ein Buch?\nFrau Roth: Ja, Sie brauchen das blaue Buch. Sie finden es im Geschäft gegenüber. Und hier bekommen Sie einen Ausweis.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que cherche Amine ?",
+        "en": "What is Amine looking for?",
+        "ar": "على شنوّة يلوّج أمين؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich suche den Kurs B1. »",
+        "en": "In the text: “Ich suche den Kurs B1.”",
+        "ar": "في النص: «Ich suche den Kurs B1.»"
+       },
+       "opts": [
+        "einen Ausweis",
+        "den Lehrer",
+        "den Kurs B1"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où trouve-t-on le livre ?",
+        "en": "Where can he find the book?",
+        "ar": "وين يلقى الكتاب؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sie finden es im Geschäft gegenüber. »",
+        "en": "In the text: “Sie finden es im Geschäft gegenüber.”",
+        "ar": "في النص: «Sie finden es im Geschäft gegenüber.»"
+       },
+       "opts": [
+        "beim Lehrer",
+        "im Geschäft gegenüber",
+        "im zweiten Stock"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Amine hat einen Termin.",
+        "en": "True or false? Amine hat einen Termin.",
+        "ar": "صحيح ولا غالط؟ Amine hat einen Termin."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Haben Sie einen Termin? … Nein, aber ich brauche eine Information. »",
+        "en": "In the text: “Haben Sie einen Termin? … Nein, aber ich brauche eine Information.”",
+        "ar": "في النص: «Haben Sie einen Termin? … Nein, aber ich brauche eine Information.»"
+       }
+      }
+     ],
+     "voices": {
+      "Frau Roth": "f",
+      "Amine": "m"
+     },
+     "audio": "/audio/a1/accusatif-1-d5f75900.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Objets trouvés",
+      "en": "Lost property",
+      "ar": "حاجات ضايعة"
+     },
+     "text": "Ich habe meinen Rucksack verloren! Er ist grün und nicht sehr groß. Im Rucksack sind ein Pullover, ein Schlüssel und mein Ausweis. Das Geld ist nicht wichtig, aber ich brauche den Ausweis. Hast du den Rucksack gefunden? Bitte ruf mich an: 0176 555 01. Ich bezahle dir einen Kaffee! Danke, Mehdi",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qu’est-ce qui est important pour Mehdi ?",
+        "en": "What is important to Mehdi?",
+        "ar": "شنوّة المهمّ لمهدي؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber ich brauche den Ausweis. »",
+        "en": "In the text: “aber ich brauche den Ausweis.”",
+        "ar": "في النص: «aber ich brauche den Ausweis.»"
+       },
+       "opts": [
+        "das Geld",
+        "der Ausweis",
+        "der Pullover"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "fill",
+       "q": "Mehdi sucht ___ Rucksack.",
+       "ans": [
+        [
+         "den",
+         "seinen",
+         "einen"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Hast du den Rucksack gefunden? »",
+        "en": "In the text: “Hast du den Rucksack gefunden?”",
+        "ar": "في النص: «Hast du den Rucksack gefunden?»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Der Rucksack ist blau.",
+        "en": "True or false? Der Rucksack ist blau.",
+        "ar": "صحيح ولا غالط؟ Der Rucksack ist blau."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Er ist grün und nicht sehr groß. »",
+        "en": "In the text: “Er ist grün und nicht sehr groß.”",
+        "ar": "في النص: «Er ist grün und nicht sehr groß.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Information",
+     "art": "die",
+     "pl": "Informationen",
+     "pos": "NOUN",
+     "fr": "information",
+     "en": "information",
+     "ar": "معلومة",
+     "exDe": "Ich brauche eine Information."
+    },
+    {
+     "de": "Stock",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "étage",
+     "en": "floor",
+     "ar": "طابق",
+     "exDe": "Ich wohne im dritten Stock."
+    },
+    {
+     "de": "bekommen",
+     "pos": "VERB",
+     "fr": "recevoir",
+     "en": "to get, to receive",
+     "ar": "ياخذ",
+     "exDe": "Sie bekommen einen Ausweis."
+    },
+    {
+     "de": "verlieren",
+     "pos": "VERB",
+     "fr": "perdre",
+     "en": "to lose",
+     "ar": "يضيّع",
+     "exDe": "Ich verliere oft meinen Schlüssel."
+    },
+    {
+     "de": "gegenüber",
+     "pos": "ADVERB",
+     "fr": "en face",
+     "en": "opposite",
+     "ar": "قبالة",
+     "exDe": "Das Geschäft ist gegenüber."
+    },
+    {
+     "de": "Rucksack",
+     "art": "der",
+     "pl": "Rucksäcke",
+     "pos": "NOUN",
+     "fr": "sac à dos",
+     "en": "backpack",
+     "ar": "ساك آدو",
+     "exDe": "Mein Rucksack ist grün."
+    },
+    {
+     "de": "Pullover",
+     "art": "der",
+     "pl": "Pullover",
+     "pos": "NOUN",
+     "fr": "pull",
+     "en": "jumper",
+     "ar": "مريول صوف",
+     "exDe": "Der Pullover ist warm."
+    },
+    {
+     "de": "Koffer",
+     "art": "der",
+     "pl": "Koffer",
+     "pos": "NOUN",
+     "fr": "valise",
+     "en": "suitcase",
+     "ar": "فاليجة",
+     "exDe": "Der Koffer ist schwer."
+    },
+    {
+     "de": "Brief",
+     "art": "der",
+     "pl": "Briefe",
+     "pos": "NOUN",
+     "fr": "lettre (courrier)",
+     "en": "letter",
+     "ar": "جواب (رسالة)",
+     "exDe": "Ich schreibe einen Brief."
+    },
+    {
+     "de": "Fehler",
+     "art": "der",
+     "pl": "Fehler",
+     "pos": "NOUN",
+     "fr": "faute, erreur",
+     "en": "mistake",
+     "ar": "غلطة",
+     "exDe": "Ich finde den Fehler nicht."
+    }
+   ]
+  },
+  "noms-et-cas/pluriel": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Liste de courses pour la fête",
+      "en": "Shopping list for the party",
+      "ar": "ليستة القضية للحفلة"
+     },
+     "text": "Mira: Wie viele Gäste kommen am Samstag?\nTobias: Zwanzig Personen und vier Kinder.\nMira: Dann brauchen wir mehr Stühle. Wir haben nur zehn.\nTobias: Meine Eltern haben zwölf Stühle. Und Gläser?\nMira: Gläser haben wir genug, aber wir brauchen Teller, Löffel und Gabeln.\nTobias: Und Kartoffeln für den Salat!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien d’enfants viennent ?",
+        "en": "How many children are coming?",
+        "ar": "قدّاش من طفل جاي؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Zwanzig Personen und vier Kinder. »",
+        "en": "In the text: “Zwanzig Personen und vier Kinder.”",
+        "ar": "في النص: «Zwanzig Personen und vier Kinder.»"
+       },
+       "opts": [
+        "zwölf",
+        "vier",
+        "zehn"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "De quoi ont-ils assez ?",
+        "en": "What do they have enough of?",
+        "ar": "شنوّة عندهم يكفي؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Gläser haben wir genug »",
+        "en": "In the text: “Gläser haben wir genug”",
+        "ar": "في النص: «Gläser haben wir genug»"
+       },
+       "opts": [
+        "Gläser",
+        "Stühle",
+        "Teller"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Die Eltern von Tobias haben zwölf Stühle.",
+        "en": "True or false? Die Eltern von Tobias haben zwölf Stühle.",
+        "ar": "صحيح ولا غالط؟ Die Eltern von Tobias haben zwölf Stühle."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Meine Eltern haben zwölf Stühle. »",
+        "en": "In the text: “Meine Eltern haben zwölf Stühle.”",
+        "ar": "في النص: «Meine Eltern haben zwölf Stühle.»"
+       }
+      }
+     ],
+     "voices": {
+      "Mira": "f",
+      "Tobias": "m"
+     },
+     "audio": "/audio/a1/pluriel-1-ddcc300e.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Dans notre immeuble",
+      "en": "In our building",
+      "ar": "في العمارة متاعنا"
+     },
+     "text": "In unserem Haus gibt es acht Wohnungen. Hier wohnen sechs Familien und zwei Studenten. Die Kinder spielen im Hof. Dort stehen auch die Fahrräder. Familie Yıldız hat drei Töchter und zwei Katzen. Herr Maier hat viele Pflanzen auf dem Balkon. Die Nachbarn sind freundlich und wir feiern im Sommer zusammen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien d’appartements y a-t-il ?",
+        "en": "How many flats are there?",
+        "ar": "قدّاش فمّا من أبارتمون؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « In unserem Haus gibt es acht Wohnungen. »",
+        "en": "In the text: “In unserem Haus gibt es acht Wohnungen.”",
+        "ar": "في النص: «In unserem Haus gibt es acht Wohnungen.»"
+       },
+       "opts": [
+        "sechs",
+        "zwei",
+        "acht"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Familie Yıldız hat drei ___ und zwei Katzen.",
+       "ans": [
+        [
+         "Töchter"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Familie Yıldız hat drei Töchter und zwei Katzen. »",
+        "en": "In the text: “Familie Yıldız hat drei Töchter und zwei Katzen.”",
+        "ar": "في النص: «Familie Yıldız hat drei Töchter und zwei Katzen.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Die Kinder spielen auf der Straße.",
+        "en": "True or false? Die Kinder spielen auf der Straße.",
+        "ar": "صحيح ولا غالط؟ Die Kinder spielen auf der Straße."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Die Kinder spielen im Hof. »",
+        "en": "In the text: “Die Kinder spielen im Hof.”",
+        "ar": "في النص: «Die Kinder spielen im Hof.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Gast",
+     "art": "der",
+     "pl": "Gäste",
+     "pos": "NOUN",
+     "fr": "invité",
+     "en": "guest",
+     "ar": "ضيف",
+     "exDe": "Am Samstag kommen Gäste."
+    },
+    {
+     "de": "Teller",
+     "art": "der",
+     "pl": "Teller",
+     "pos": "NOUN",
+     "fr": "assiette",
+     "en": "plate",
+     "ar": "صحن",
+     "exDe": "Die Teller sind weiß."
+    },
+    {
+     "de": "Löffel",
+     "art": "der",
+     "pl": "Löffel",
+     "pos": "NOUN",
+     "fr": "cuillère",
+     "en": "spoon",
+     "ar": "مغرفة",
+     "exDe": "Wir brauchen zehn Löffel."
+    },
+    {
+     "de": "Gabel",
+     "art": "die",
+     "pl": "Gabeln",
+     "pos": "NOUN",
+     "fr": "fourchette",
+     "en": "fork",
+     "ar": "فرشيطة",
+     "exDe": "Die Gabeln liegen hier."
+    },
+    {
+     "de": "Messer",
+     "art": "das",
+     "pl": "Messer",
+     "pos": "NOUN",
+     "fr": "couteau",
+     "en": "knife",
+     "ar": "سكّينة",
+     "exDe": "Das Messer ist neu."
+    },
+    {
+     "de": "Kartoffel",
+     "art": "die",
+     "pl": "Kartoffeln",
+     "pos": "NOUN",
+     "fr": "pomme de terre",
+     "en": "potato",
+     "ar": "بطاطا",
+     "exDe": "Ich koche Kartoffeln."
+    },
+    {
+     "de": "Salat",
+     "art": "der",
+     "pl": "Salate",
+     "pos": "NOUN",
+     "fr": "salade",
+     "en": "salad",
+     "ar": "سلاطة",
+     "exDe": "Der Salat schmeckt gut."
+    },
+    {
+     "de": "Hof",
+     "art": "der",
+     "pl": "Höfe",
+     "pos": "NOUN",
+     "fr": "cour",
+     "en": "courtyard",
+     "ar": "حوش، ساحة",
+     "exDe": "Die Kinder spielen im Hof."
+    },
+    {
+     "de": "Pflanze",
+     "art": "die",
+     "pl": "Pflanzen",
+     "pos": "NOUN",
+     "fr": "plante",
+     "en": "plant",
+     "ar": "نبتة",
+     "exDe": "Die Pflanzen brauchen Wasser."
+    },
+    {
+     "de": "Ding",
+     "art": "das",
+     "pl": "Dinge",
+     "pos": "NOUN",
+     "fr": "chose",
+     "en": "thing",
+     "ar": "حاجة",
+     "exDe": "Was sind das für Dinge?"
+    },
+    {
+     "de": "Stunde",
+     "art": "die",
+     "pl": "Stunden",
+     "pos": "NOUN",
+     "fr": "heure (durée)",
+     "en": "hour",
+     "ar": "ساعة",
+     "exDe": "Der Kurs dauert zwei Stunden."
+    },
+    {
+     "de": "Minute",
+     "art": "die",
+     "pl": "Minuten",
+     "pos": "NOUN",
+     "fr": "minute",
+     "en": "minute",
+     "ar": "دقيقة",
+     "exDe": "Ich komme in fünf Minuten."
+    },
+    {
+     "de": "freundlich",
+     "pos": "ADJECTIVE",
+     "fr": "aimable",
+     "en": "friendly",
+     "ar": "لطيف",
+     "exDe": "Die Nachbarn sind freundlich."
+    },
+    {
+     "de": "genug",
+     "pos": "ADVERB",
+     "fr": "assez",
+     "en": "enough",
+     "ar": "يكفي",
+     "exDe": "Wir haben genug Gläser."
+    }
+   ]
+  },
+  "quotidien/heure-et-journee": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Une journée chargée",
+      "en": "A busy day",
+      "ar": "نهار معبّي"
+     },
+     "text": "Sara: Felix, wann stehst du morgens auf?\nFelix: Um halb sechs. Mein Zug fährt um Viertel nach sechs ab.\nSara: So früh! Und wann kommst du zurück?\nFelix: Um fünf. Dann kaufe ich ein und räume die Wohnung auf.\nSara: Siehst du abends fern?\nFelix: Nein, ich rufe meine Familie an und um zehn schlafe ich ein.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "À quelle heure Felix se lève-t-il ?",
+        "en": "What time does Felix get up?",
+        "ar": "وقتاش يقوم فيليكس؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Um halb sechs. »",
+        "en": "In the text: “Um halb sechs.”",
+        "ar": "في النص: «Um halb sechs.»"
+       },
+       "opts": [
+        "6.30 Uhr",
+        "6.15 Uhr",
+        "5.30 Uhr"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que fait-il après son retour ?",
+        "en": "What does he do after getting back?",
+        "ar": "شنوّة يعمل كي يروّح؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Dann kaufe ich ein und räume die Wohnung auf. »",
+        "en": "In the text: “Dann kaufe ich ein und räume die Wohnung auf.”",
+        "ar": "في النص: «Dann kaufe ich ein und räume die Wohnung auf.»"
+       },
+       "opts": [
+        "schlafen",
+        "einkaufen und aufräumen",
+        "kochen und fernsehen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Felix sieht abends fern.",
+        "en": "True or false? Felix sieht abends fern.",
+        "ar": "صحيح ولا غالط؟ Felix sieht abends fern."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein, ich rufe meine Familie an »",
+        "en": "In the text: “Nein, ich rufe meine Familie an”",
+        "ar": "في النص: «Nein, ich rufe meine Familie an»"
+       }
+      }
+     ],
+     "voices": {
+      "Sara": "f",
+      "Felix": "m"
+     },
+     "audio": "/audio/a1/heure-et-journee-1-563d9a45.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "L’emploi du temps de Rania",
+      "en": "Rania’s timetable",
+      "ar": "برنامج رانية"
+     },
+     "text": "Rania ist Krankenschwester und arbeitet heute nachts. Sie steht um 14 Uhr auf und frühstückt am Nachmittag! Um halb fünf holt sie ihren Sohn von der Schule ab. Sie essen zusammen und machen die Hausaufgaben. Um Viertel vor neun geht Rania aus dem Haus. Die Arbeit fängt um halb zehn an und hört um sechs Uhr morgens auf.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quand va-t-elle chercher son fils ?",
+        "en": "When does she pick up her son?",
+        "ar": "وقتاش تمشي تجيب ولدها؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Um halb fünf holt sie ihren Sohn von der Schule ab. »",
+        "en": "In the text: “Um halb fünf holt sie ihren Sohn von der Schule ab.”",
+        "ar": "في النص: «Um halb fünf holt sie ihren Sohn von der Schule ab.»"
+       },
+       "opts": [
+        "um 17.30 Uhr",
+        "um 14 Uhr",
+        "um 16.30 Uhr"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quand commence son travail ?",
+        "en": "When does her work start?",
+        "ar": "وقتاش تبدا خدمتها؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Die Arbeit fängt um halb zehn an »",
+        "en": "In the text: “Die Arbeit fängt um halb zehn an”",
+        "ar": "في النص: «Die Arbeit fängt um halb zehn an»"
+       },
+       "opts": [
+        "um 22.30 Uhr",
+        "um 20.45 Uhr",
+        "um 21.30 Uhr"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Rania arbeitet in der Nacht.",
+        "en": "True or false? Rania arbeitet in der Nacht.",
+        "ar": "صحيح ولا غالط؟ Rania arbeitet in der Nacht."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Rania ist Krankenschwester und arbeitet heute nachts. »",
+        "en": "In the text: “Rania ist Krankenschwester und arbeitet heute nachts.”",
+        "ar": "في النص: «Rania ist Krankenschwester und arbeitet heute nachts.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "aufräumen",
+     "pos": "VERB",
+     "fr": "ranger",
+     "en": "to tidy up",
+     "ar": "يرتّب",
+     "exDe": "Ich räume mein Zimmer auf."
+    },
+    {
+     "de": "einschlafen",
+     "pos": "VERB",
+     "fr": "s’endormir",
+     "en": "to fall asleep",
+     "ar": "يرقد (ياخذو النوم)",
+     "exDe": "Um zehn schlafe ich ein."
+    },
+    {
+     "de": "aufwachen",
+     "pos": "VERB",
+     "fr": "se réveiller",
+     "en": "to wake up",
+     "ar": "يفيق",
+     "exDe": "Ich wache um sechs auf."
+    },
+    {
+     "de": "mitkommen",
+     "pos": "VERB",
+     "fr": "venir avec",
+     "en": "to come along",
+     "ar": "يجي معايا",
+     "exDe": "Kommst du mit?"
+    },
+    {
+     "de": "duschen",
+     "pos": "VERB",
+     "fr": "se doucher",
+     "en": "to shower",
+     "ar": "يدوّش",
+     "exDe": "Ich dusche morgens."
+    },
+    {
+     "de": "Hausaufgabe",
+     "art": "die",
+     "pl": "Hausaufgaben",
+     "pos": "NOUN",
+     "fr": "devoir (école)",
+     "en": "homework",
+     "ar": "دفوار",
+     "exDe": "Machst du deine Hausaufgaben?"
+    },
+    {
+     "de": "Krankenschwester",
+     "art": "die",
+     "pl": "Krankenschwestern",
+     "pos": "NOUN",
+     "fr": "infirmière",
+     "en": "nurse (female)",
+     "ar": "فرملية",
+     "exDe": "Rania ist Krankenschwester."
+    },
+    {
+     "de": "nachts",
+     "pos": "ADVERB",
+     "fr": "la nuit",
+     "en": "at night",
+     "ar": "بالليل",
+     "exDe": "Sie arbeitet nachts."
+    },
+    {
+     "de": "spät",
+     "pos": "ADJECTIVE",
+     "fr": "tard",
+     "en": "late",
+     "ar": "معطّل",
+     "exDe": "Es ist schon spät."
+    }
+   ]
+  },
+  "quotidien/rendez-vous-am-um-im": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Au téléphone avec le cabinet",
+      "en": "On the phone to the surgery",
+      "ar": "في التليفون مع الكابيني"
+     },
+     "text": "Praxis: Praxis Doktor Wolf, guten Tag.\nHerr Ayari: Guten Tag, hier ist Ayari. Ich habe am Dienstag um zehn einen Termin, aber ich kann leider nicht kommen.\nPraxis: Möchten Sie den Termin verschieben? Am Donnerstag um halb elf?\nHerr Ayari: Donnerstag arbeite ich. Geht es auch am Freitag?\nPraxis: Ja, am Freitag um Viertel vor neun.\nHerr Ayari: Das passt gut. Vielen Dank!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel est le nouveau rendez-vous ?",
+        "en": "When is the new appointment?",
+        "ar": "وقتاش الموعد الجديد؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, am Freitag um Viertel vor neun. »",
+        "en": "In the text: “Ja, am Freitag um Viertel vor neun.”",
+        "ar": "في النص: «Ja, am Freitag um Viertel vor neun.»"
+       },
+       "opts": [
+        "Freitag, 9.15 Uhr",
+        "Donnerstag, 10.30 Uhr",
+        "Freitag, 8.45 Uhr"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Pourquoi jeudi ne va-t-il pas ?",
+        "en": "Why does Thursday not work?",
+        "ar": "علاش الخميس ما يمشيش؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Donnerstag arbeite ich. »",
+        "en": "In the text: “Donnerstag arbeite ich.”",
+        "ar": "في النص: «Donnerstag arbeite ich.»"
+       },
+       "opts": [
+        {
+         "fr": "Il est en voyage.",
+         "en": "He is travelling.",
+         "ar": "مسافر."
+        },
+        {
+         "fr": "Le cabinet est fermé.",
+         "en": "The surgery is closed.",
+         "ar": "الكابيني مسكّر."
+        },
+        {
+         "fr": "Il travaille.",
+         "en": "He is working.",
+         "ar": "يخدم."
+        }
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Der alte Termin ist am Dienstag.",
+        "en": "True or false? Der alte Termin ist am Dienstag.",
+        "ar": "صحيح ولا غالط؟ Der alte Termin ist am Dienstag."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich habe am Dienstag um zehn einen Termin »",
+        "en": "In the text: “Ich habe am Dienstag um zehn einen Termin”",
+        "ar": "في النص: «Ich habe am Dienstag um zehn einen Termin»"
+       }
+      }
+     ],
+     "voices": {
+      "Praxis": "f",
+      "Herr Ayari": "m"
+     },
+     "audio": "/audio/a1/rendez-vous-am-um-im-1-9858b0e1.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Une invitation par SMS",
+      "en": "An invitation by text",
+      "ar": "عرضة بالميساج"
+     },
+     "text": "Liebe Ines, hast du am Samstag Zeit? Im Stadtpark ist ein Konzert. Es beginnt um 20 Uhr, aber ich möchte schon um 19 Uhr da sein. Wir können uns am Eingang treffen. Karten brauchen wir nicht, es ist kostenlos. Im Juli bin ich im Urlaub, also komm bitte jetzt mit! Antworte mir bis Donnerstag. Kuss, Carla",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "À quelle heure Carla veut-elle arriver ?",
+        "en": "When does Carla want to get there?",
+        "ar": "وقتاش تحبّ توصل كارلا؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber ich möchte schon um 19 Uhr da sein. »",
+        "en": "In the text: “aber ich möchte schon um 19 Uhr da sein.”",
+        "ar": "في النص: «aber ich möchte schon um 19 Uhr da sein.»"
+       },
+       "opts": [
+        "um 20 Uhr",
+        "um 19 Uhr",
+        "um 18 Uhr"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Das Konzert ist teuer.",
+        "en": "True or false? Das Konzert ist teuer.",
+        "ar": "صحيح ولا غالط؟ Das Konzert ist teuer."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Karten brauchen wir nicht, es ist kostenlos. »",
+        "en": "In the text: “Karten brauchen wir nicht, es ist kostenlos.”",
+        "ar": "في النص: «Karten brauchen wir nicht, es ist kostenlos.»"
+       }
+      },
+      {
+       "t": "fill",
+       "q": "___ Juli ist Carla im Urlaub.",
+       "ans": [
+        [
+         "Im"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Im Juli bin ich im Urlaub »",
+        "en": "In the text: “Im Juli bin ich im Urlaub”",
+        "ar": "في النص: «Im Juli bin ich im Urlaub»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "passen",
+     "pos": "VERB",
+     "fr": "convenir, aller",
+     "en": "to suit, to fit",
+     "ar": "يساعد",
+     "exDe": "Der Termin passt gut."
+    },
+    {
+     "de": "Konzert",
+     "art": "das",
+     "pl": "Konzerte",
+     "pos": "NOUN",
+     "fr": "concert",
+     "en": "concert",
+     "ar": "كونسار",
+     "exDe": "Das Konzert beginnt um acht."
+    },
+    {
+     "de": "Karte",
+     "art": "die",
+     "pl": "Karten",
+     "pos": "NOUN",
+     "fr": "billet, carte",
+     "en": "ticket, card",
+     "ar": "تذكرة، كارطة",
+     "exDe": "Ich kaufe zwei Karten."
+    },
+    {
+     "de": "Urlaub",
+     "art": "der",
+     "pl": "Urlaube",
+     "pos": "NOUN",
+     "fr": "congés, vacances",
+     "en": "holiday, leave",
+     "ar": "كونجي",
+     "exDe": "Im Juli habe ich Urlaub."
+    },
+    {
+     "de": "kostenlos",
+     "pos": "ADJECTIVE",
+     "fr": "gratuit",
+     "en": "free of charge",
+     "ar": "بلاش",
+     "exDe": "Das Konzert ist kostenlos."
+    },
+    {
+     "de": "Zeit haben",
+     "pos": "PHRASE",
+     "fr": "avoir le temps",
+     "en": "to have time",
+     "ar": "عندو الوقت",
+     "exDe": "Hast du heute Zeit?"
+    },
+    {
+     "de": "zu spät",
+     "pos": "PHRASE",
+     "fr": "en retard, trop tard",
+     "en": "too late",
+     "ar": "معطّل",
+     "exDe": "Du kommst zu spät!"
+    },
+    {
+     "de": "Kalender",
+     "art": "der",
+     "pl": "Kalender",
+     "pos": "NOUN",
+     "fr": "calendrier, agenda",
+     "en": "calendar, diary",
+     "ar": "روزنامة",
+     "exDe": "Das steht im Kalender."
+    },
+    {
+     "de": "Februar",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "février",
+     "en": "February",
+     "ar": "فيفري",
+     "exDe": "Im Februar ist es kalt."
+    },
+    {
+     "de": "Juni",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "juin",
+     "en": "June",
+     "ar": "جوان",
+     "exDe": "Im Juni heiraten sie."
+    },
+    {
+     "de": "Juli",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "juillet",
+     "en": "July",
+     "ar": "جويلية",
+     "exDe": "Im Juli ist Urlaub."
+    },
+    {
+     "de": "September",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "septembre",
+     "en": "September",
+     "ar": "سبتمبر",
+     "exDe": "Im September beginnt die Schule."
+    },
+    {
+     "de": "Oktober",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "octobre",
+     "en": "October",
+     "ar": "أكتوبر",
+     "exDe": "Im Oktober regnet es oft."
+    },
+    {
+     "de": "November",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "novembre",
+     "en": "November",
+     "ar": "نوفمبر",
+     "exDe": "Der November ist grau."
+    }
+   ]
+  },
+  "quotidien/courses-et-prix": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Au marché",
+      "en": "At the market",
+      "ar": "في المرشي"
+     },
+     "text": "Verkäufer: Guten Tag, was darf es sein?\nKundin: Ein Kilo Tomaten und ein halbes Kilo Zwiebeln, bitte.\nVerkäufer: Die Erdbeeren sind heute im Angebot, nur zwei Euro.\nKundin: Dann nehme ich auch eine Schale Erdbeeren. Ist die Wurst mit Schweinefleisch?\nVerkäufer: Ja, aber wir haben auch Wurst aus Rindfleisch.\nKundin: Gut, zweihundert Gramm davon.\nVerkäufer: Das macht neun Euro fünfzig. Brauchen Sie eine Tüte?",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien d’oignons achète-t-elle ?",
+        "en": "How many onions does she buy?",
+        "ar": "قدّاش تشري من بصل؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ein Kilo Tomaten und ein halbes Kilo Zwiebeln, bitte. »",
+        "en": "In the text: “Ein Kilo Tomaten und ein halbes Kilo Zwiebeln, bitte.”",
+        "ar": "في النص: «Ein Kilo Tomaten und ein halbes Kilo Zwiebeln, bitte.»"
+       },
+       "opts": [
+        "1 Kilo",
+        "200 Gramm",
+        "500 Gramm"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quelle saucisse prend-elle ?",
+        "en": "Which sausage does she take?",
+        "ar": "أنا مرقاز تاخذ؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, aber wir haben auch Wurst aus Rindfleisch. … Gut, zweihundert Gramm davon. »",
+        "en": "In the text: “Ja, aber wir haben auch Wurst aus Rindfleisch. … Gut, zweihundert Gramm davon.”",
+        "ar": "في النص: «Ja, aber wir haben auch Wurst aus Rindfleisch. … Gut, zweihundert Gramm davon.»"
+       },
+       "opts": [
+        "Wurst mit Schweinefleisch",
+        "keine Wurst",
+        "Wurst aus Rindfleisch"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Die Erdbeeren sind heute billig.",
+        "en": "True or false? Die Erdbeeren sind heute billig.",
+        "ar": "صحيح ولا غالط؟ Die Erdbeeren sind heute billig."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Die Erdbeeren sind heute im Angebot, nur zwei Euro. »",
+        "en": "In the text: “Die Erdbeeren sind heute im Angebot, nur zwei Euro.”",
+        "ar": "في النص: «Die Erdbeeren sind heute im Angebot, nur zwei Euro.»"
+       }
+      }
+     ],
+     "voices": {
+      "Kundin": "f",
+      "Verkäufer": "m"
+     },
+     "audio": "/audio/a1/courses-et-prix-1-991ca55b.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Offres de la semaine",
+      "en": "This week’s offers",
+      "ar": "عروض الجمعة"
+     },
+     "text": "Angebote vom 4. bis 9. Mai\nHähnchen, 1 Kilo: 4,99 € (statt 6,99 €)\nReis, 1 Kilo: 1,79 €\nOrangen, 2 Kilo: 2,50 €\nJoghurt, 4 Becher: 1,20 €\nMineralwasser, 6 Flaschen: 1,80 € + Pfand\nSie bezahlen bar oder mit Karte. Am Donnerstag (Feiertag) ist das Geschäft geschlossen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien coûtait le poulet avant ?",
+        "en": "How much was the chicken before?",
+        "ar": "قدّاش كان سوم الدجاج قبل؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Hähnchen, 1 Kilo: 4,99 € (statt 6,99 €) »",
+        "en": "In the text: “Hähnchen, 1 Kilo: 4,99 € (statt 6,99 €)”",
+        "ar": "في النص: «Hähnchen, 1 Kilo: 4,99 € (statt 6,99 €)»"
+       },
+       "opts": [
+        "1,79 €",
+        "6,99 €",
+        "4,99 €"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Man kann mit Karte bezahlen.",
+        "en": "True or false? Man kann mit Karte bezahlen.",
+        "ar": "صحيح ولا غالط؟ Man kann mit Karte bezahlen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Sie bezahlen bar oder mit Karte. »",
+        "en": "In the text: “Sie bezahlen bar oder mit Karte.”",
+        "ar": "في النص: «Sie bezahlen bar oder mit Karte.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quand le magasin est-il fermé ?",
+        "en": "When is the shop closed?",
+        "ar": "وقتاش الحانوت مسكّر؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Am Donnerstag (Feiertag) ist das Geschäft geschlossen. »",
+        "en": "In the text: “Am Donnerstag (Feiertag) ist das Geschäft geschlossen.”",
+        "ar": "في النص: «Am Donnerstag (Feiertag) ist das Geschäft geschlossen.»"
+       },
+       "opts": [
+        "am Freitag",
+        "am Donnerstag",
+        "am Montag"
+       ],
+       "ok": 1
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Tomate",
+     "art": "die",
+     "pl": "Tomaten",
+     "pos": "NOUN",
+     "fr": "tomate",
+     "en": "tomato",
+     "ar": "طماطم",
+     "exDe": "Ein Kilo Tomaten, bitte."
+    },
+    {
+     "de": "Zwiebel",
+     "art": "die",
+     "pl": "Zwiebeln",
+     "pos": "NOUN",
+     "fr": "oignon",
+     "en": "onion",
+     "ar": "بصل",
+     "exDe": "Die Zwiebeln sind billig."
+    },
+    {
+     "de": "Banane",
+     "art": "die",
+     "pl": "Bananen",
+     "pos": "NOUN",
+     "fr": "banane",
+     "en": "banana",
+     "ar": "موز",
+     "exDe": "Ich esse eine Banane."
+    },
+    {
+     "de": "Orange",
+     "art": "die",
+     "pl": "Orangen",
+     "pos": "NOUN",
+     "fr": "orange",
+     "en": "orange",
+     "ar": "برتقان",
+     "exDe": "Die Orangen sind süß."
+    },
+    {
+     "de": "Erdbeere",
+     "art": "die",
+     "pl": "Erdbeeren",
+     "pos": "NOUN",
+     "fr": "fraise",
+     "en": "strawberry",
+     "ar": "فراز",
+     "exDe": "Ich mag Erdbeeren."
+    },
+    {
+     "de": "Reis",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "riz",
+     "en": "rice",
+     "ar": "روز",
+     "exDe": "Wir essen Reis mit Gemüse."
+    },
+    {
+     "de": "Hähnchen",
+     "art": "das",
+     "pl": "Hähnchen",
+     "pos": "NOUN",
+     "fr": "poulet",
+     "en": "chicken",
+     "ar": "دجاج",
+     "exDe": "Das Hähnchen ist im Angebot."
+    },
+    {
+     "de": "Rindfleisch",
+     "art": "das",
+     "pos": "NOUN",
+     "fr": "bœuf (viande)",
+     "en": "beef",
+     "ar": "لحم بقري",
+     "exDe": "Ich nehme Rindfleisch."
+    },
+    {
+     "de": "Fisch",
+     "art": "der",
+     "pl": "Fische",
+     "pos": "NOUN",
+     "fr": "poisson",
+     "en": "fish",
+     "ar": "حوت",
+     "exDe": "Am Freitag essen wir Fisch."
+    },
+    {
+     "de": "Wurst",
+     "art": "die",
+     "pl": "Würste",
+     "pos": "NOUN",
+     "fr": "saucisse, charcuterie",
+     "en": "sausage",
+     "ar": "مرقاز، صلامي",
+     "exDe": "Die Wurst ist aus Rindfleisch."
+    },
+    {
+     "de": "Butter",
+     "art": "die",
+     "pos": "NOUN",
+     "fr": "beurre",
+     "en": "butter",
+     "ar": "زبدة",
+     "exDe": "Brot mit Butter, bitte."
+    },
+    {
+     "de": "Öl",
+     "art": "das",
+     "pl": "Öle",
+     "pos": "NOUN",
+     "fr": "huile",
+     "en": "oil",
+     "ar": "زيت",
+     "exDe": "Das Öl kommt aus Tunesien."
+    },
+    {
+     "de": "Kilo",
+     "art": "das",
+     "pl": "Kilo",
+     "pos": "NOUN",
+     "fr": "kilo",
+     "en": "kilo",
+     "ar": "كيلو",
+     "exDe": "Zwei Kilo Orangen, bitte."
+    },
+    {
+     "de": "Tüte",
+     "art": "die",
+     "pl": "Tüten",
+     "pos": "NOUN",
+     "fr": "sachet, sac",
+     "en": "bag",
+     "ar": "ساشي",
+     "exDe": "Brauchen Sie eine Tüte?"
+    },
+    {
+     "de": "Preis",
+     "art": "der",
+     "pl": "Preise",
+     "pos": "NOUN",
+     "fr": "prix",
+     "en": "price",
+     "ar": "سوم",
+     "exDe": "Der Preis ist gut."
+    },
+    {
+     "de": "bar",
+     "pos": "ADVERB",
+     "fr": "en espèces",
+     "en": "in cash",
+     "ar": "كاش",
+     "exDe": "Ich bezahle bar."
+    }
+   ]
+  },
+  "modaux-et-possessifs/koennen-muessen-wollen": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "On va à la piscine ?",
+      "en": "Shall we go swimming?",
+      "ar": "نمشيو للبيسين؟"
+     },
+     "text": "Tarek: Lea, willst du heute schwimmen gehen?\nLea: Ich will, aber ich kann nicht. Ich muss für eine Prüfung lernen.\nTarek: Wann ist die Prüfung?\nLea: Übermorgen. Kannst du mir bei Mathematik helfen?\nTarek: Ja, das kann ich gut. Ich komme um vier zu dir. Und am Samstag gehen wir schwimmen!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Pourquoi Lea ne peut-elle pas nager ?",
+        "en": "Why can’t Lea go swimming?",
+        "ar": "علاش ليا ما تنجّمش تمشي تعوم؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich muss für eine Prüfung lernen. »",
+        "en": "In the text: “Ich muss für eine Prüfung lernen.”",
+        "ar": "في النص: «Ich muss für eine Prüfung lernen.»"
+       },
+       "opts": [
+        "Sie muss lernen.",
+        "Sie ist krank.",
+        "Sie kann nicht schwimmen."
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quand est l’examen ?",
+        "en": "When is the exam?",
+        "ar": "وقتاش الامتحان؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Übermorgen. »",
+        "en": "In the text: “Übermorgen.”",
+        "ar": "في النص: «Übermorgen.»"
+       },
+       "opts": [
+        {
+         "fr": "demain",
+         "en": "tomorrow",
+         "ar": "غدوة"
+        },
+        {
+         "fr": "dans deux jours",
+         "en": "in two days",
+         "ar": "بعد نهارين"
+        },
+        {
+         "fr": "samedi",
+         "en": "on Saturday",
+         "ar": "نهار السبت"
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Tarek ist gut in Mathematik.",
+        "en": "True or false? Tarek ist gut in Mathematik.",
+        "ar": "صحيح ولا غالط؟ Tarek ist gut in Mathematik."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, das kann ich gut. »",
+        "en": "In the text: “Ja, das kann ich gut.”",
+        "ar": "في النص: «Ja, das kann ich gut.»"
+       }
+      }
+     ],
+     "voices": {
+      "Tarek": "m",
+      "Lea": "f"
+     },
+     "audio": "/audio/a1/koennen-muessen-wollen-1-1371c2fc.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Devenir infirmier en Allemagne",
+      "en": "Becoming a nurse in Germany",
+      "ar": "تولّي فرملي في ألمانيا"
+     },
+     "text": "Skander ist 22 und will in Deutschland arbeiten. Er will Pfleger werden. Dafür muss er zuerst gut Deutsch lernen: Er braucht das Niveau B1 oder B2. Er kann schon ein bisschen Deutsch sprechen, aber schreiben kann er noch nicht gut. Jeden Tag muss er zwei Stunden üben. Das ist nicht leicht, aber er will es schaffen!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que veut devenir Skander ?",
+        "en": "What does Skander want to become?",
+        "ar": "شنوّة يحبّ يولّي سكندر؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Er will Pfleger werden. »",
+        "en": "In the text: “Er will Pfleger werden.”",
+        "ar": "في النص: «Er will Pfleger werden.»"
+       },
+       "opts": [
+        "Pfleger",
+        "Arzt",
+        "Lehrer"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que ne sait-il pas encore bien faire ?",
+        "en": "What can’t he do well yet?",
+        "ar": "شنوّة مازال ما يعرفش يعملو بالباهي؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber schreiben kann er noch nicht gut. »",
+        "en": "In the text: “aber schreiben kann er noch nicht gut.”",
+        "ar": "في النص: «aber schreiben kann er noch nicht gut.»"
+       },
+       "opts": [
+        "schreiben",
+        "sprechen",
+        "lesen"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "q": "Jeden Tag ___ er zwei Stunden üben.",
+       "ans": [
+        [
+         "muss"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Jeden Tag muss er zwei Stunden üben. »",
+        "en": "In the text: “Jeden Tag muss er zwei Stunden üben.”",
+        "ar": "في النص: «Jeden Tag muss er zwei Stunden üben.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "übermorgen",
+     "pos": "ADVERB",
+     "fr": "après-demain",
+     "en": "the day after tomorrow",
+     "ar": "بعد غدوة",
+     "exDe": "Übermorgen habe ich frei."
+    },
+    {
+     "de": "schaffen",
+     "pos": "VERB",
+     "fr": "réussir, y arriver",
+     "en": "to manage",
+     "ar": "ينجح فيها",
+     "exDe": "Du schaffst das!"
+    },
+    {
+     "de": "schwimmen gehen",
+     "pos": "PHRASE",
+     "fr": "aller nager",
+     "en": "to go swimming",
+     "ar": "يمشي يعوم",
+     "exDe": "Wir gehen heute schwimmen."
+    },
+    {
+     "de": "Schwimmbad",
+     "art": "das",
+     "pl": "Schwimmbäder",
+     "pos": "NOUN",
+     "fr": "piscine",
+     "en": "swimming pool",
+     "ar": "بيسين",
+     "exDe": "Das Schwimmbad ist neu."
+    },
+    {
+     "de": "Universität",
+     "art": "die",
+     "pl": "Universitäten",
+     "pos": "NOUN",
+     "fr": "université",
+     "en": "university",
+     "ar": "جامعة",
+     "exDe": "Ich gehe zur Universität."
+    },
+    {
+     "de": "Mathematik",
+     "art": "die",
+     "pos": "NOUN",
+     "fr": "mathématiques",
+     "en": "mathematics",
+     "ar": "الماط",
+     "exDe": "Mathematik ist schwierig."
+    },
+    {
+     "de": "unbedingt",
+     "pos": "ADVERB",
+     "fr": "absolument",
+     "en": "absolutely",
+     "ar": "لازم لازم",
+     "exDe": "Ich muss unbedingt lernen."
+    },
+    {
+     "de": "selbst",
+     "pos": "ADVERB",
+     "fr": "soi-même",
+     "en": "oneself",
+     "ar": "بروحو",
+     "exDe": "Das kann ich selbst."
+    },
+    {
+     "de": "bedeuten",
+     "pos": "VERB",
+     "fr": "signifier",
+     "en": "to mean",
+     "ar": "معناها",
+     "exDe": "Was bedeutet das Wort?"
+    },
+    {
+     "de": "fertig",
+     "pos": "ADJECTIVE",
+     "fr": "prêt, fini",
+     "en": "ready, finished",
+     "ar": "حاضر، كمّل",
+     "exDe": "Bist du fertig?"
+    },
+    {
+     "de": "Auto fahren",
+     "pos": "PHRASE",
+     "fr": "conduire",
+     "en": "to drive",
+     "ar": "يسوق",
+     "exDe": "Kannst du Auto fahren?"
+    }
+   ]
+  },
+  "modaux-et-possessifs/moechten-duerfen-sollen": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Au musée",
+      "en": "At the museum",
+      "ar": "في المتحف"
+     },
+     "text": "Besucher: Entschuldigung, darf man hier Fotos machen?\nMitarbeiterin: Ja, aber ohne Blitz. Essen und trinken dürfen Sie hier nicht.\nBesucher: Und was soll ich mit dem Rucksack machen?\nMitarbeiterin: Den sollen Sie in den Schrank legen. Er kostet nichts.\nBesucher: Gut. Ich möchte auch eine Führung machen.\nMitarbeiterin: Die nächste Führung beginnt um drei.",
+     "q": [
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Man darf Fotos ohne Blitz machen.",
+        "en": "True or false? Man darf Fotos ohne Blitz machen.",
+        "ar": "صحيح ولا غالط؟ Man darf Fotos ohne Blitz machen."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, aber ohne Blitz. »",
+        "en": "In the text: “Ja, aber ohne Blitz.”",
+        "ar": "في النص: «Ja, aber ohne Blitz.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que doit-il faire de son sac à dos ?",
+        "en": "What should he do with his backpack?",
+        "ar": "شنوّة يعمل بالساك؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Den sollen Sie in den Schrank legen. »",
+        "en": "In the text: “Den sollen Sie in den Schrank legen.”",
+        "ar": "في النص: «Den sollen Sie in den Schrank legen.»"
+       },
+       "opts": [
+        {
+         "fr": "le mettre dans l’armoire",
+         "en": "put it in the locker",
+         "ar": "يحطّو في الخزانة"
+        },
+        {
+         "fr": "le laisser dehors",
+         "en": "leave it outside",
+         "ar": "يخلّيه البرّة"
+        },
+        {
+         "fr": "le garder avec lui",
+         "en": "keep it with him",
+         "ar": "يخلّيه معاه"
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que veut faire le visiteur ?",
+        "en": "What does the visitor want to do?",
+        "ar": "شنوّة يحبّ يعمل الزائر؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich möchte auch eine Führung machen. »",
+        "en": "In the text: “Ich möchte auch eine Führung machen.”",
+        "ar": "في النص: «Ich möchte auch eine Führung machen.»"
+       },
+       "opts": [
+        "eine Führung",
+        "ein Picknick",
+        "eine Pause"
+       ],
+       "ok": 0
+      }
+     ],
+     "voices": {
+      "Besucher": "m",
+      "Mitarbeiterin": "f"
+     },
+     "audio": "/audio/a1/moechten-duerfen-sollen-1-8031f2ba.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Règlement de la bibliothèque",
+      "en": "Library rules",
+      "ar": "قانون المكتبة"
+     },
+     "text": "Willkommen in der Bibliothek!\nSie dürfen fünf Bücher mitnehmen. Nach vier Wochen müssen Sie die Bücher zurückbringen.\nSie dürfen hier Wasser trinken, aber Sie dürfen nicht essen.\nBitte sprechen Sie leise. Sie sollen Ihr Handy ausmachen.\nKinder unter 12 Jahren dürfen nur mit ihren Eltern kommen.\nMöchten Sie einen Ausweis? Fragen Sie uns!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien de temps peut-on garder les livres ?",
+        "en": "How long can you keep the books?",
+        "ar": "قدّاش تنجّم تخلّي الكتب عندك؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Nach vier Wochen müssen Sie die Bücher zurückbringen. »",
+        "en": "In the text: “Nach vier Wochen müssen Sie die Bücher zurückbringen.”",
+        "ar": "في النص: «Nach vier Wochen müssen Sie die Bücher zurückbringen.»"
+       },
+       "opts": [
+        "zwölf Tage",
+        "vier Wochen",
+        "fünf Wochen"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Man darf in der Bibliothek essen.",
+        "en": "True or false? Man darf in der Bibliothek essen.",
+        "ar": "صحيح ولا غالط؟ Man darf in der Bibliothek essen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber Sie dürfen nicht essen. »",
+        "en": "In the text: “aber Sie dürfen nicht essen.”",
+        "ar": "في النص: «aber Sie dürfen nicht essen.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Ein Kind von 9 Jahren darf nicht allein kommen.",
+        "en": "True or false? Ein Kind von 9 Jahren darf nicht allein kommen.",
+        "ar": "صحيح ولا غالط؟ Ein Kind von 9 Jahren darf nicht allein kommen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Kinder unter 12 Jahren dürfen nur mit ihren Eltern kommen. »",
+        "en": "In the text: “Kinder unter 12 Jahren dürfen nur mit ihren Eltern kommen.”",
+        "ar": "في النص: «Kinder unter 12 Jahren dürfen nur mit ihren Eltern kommen.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Bibliothek",
+     "art": "die",
+     "pl": "Bibliotheken",
+     "pos": "NOUN",
+     "fr": "bibliothèque",
+     "en": "library",
+     "ar": "مكتبة (عمومية)",
+     "exDe": "Ich lerne in der Bibliothek."
+    },
+    {
+     "de": "Führung",
+     "art": "die",
+     "pl": "Führungen",
+     "pos": "NOUN",
+     "fr": "visite guidée",
+     "en": "guided tour",
+     "ar": "زيارة مع قيد",
+     "exDe": "Die Führung beginnt um drei."
+    },
+    {
+     "de": "mitnehmen",
+     "pos": "VERB",
+     "fr": "emporter",
+     "en": "to take along",
+     "ar": "يهزّ معاه",
+     "exDe": "Nimm das Buch mit!"
+    },
+    {
+     "de": "zurückbringen",
+     "pos": "VERB",
+     "fr": "rapporter",
+     "en": "to bring back",
+     "ar": "يرجّع",
+     "exDe": "Ich bringe das Buch zurück."
+    },
+    {
+     "de": "anmachen",
+     "pos": "VERB",
+     "fr": "allumer",
+     "en": "to switch on",
+     "ar": "يشعل",
+     "exDe": "Machst du die Lampe an?"
+    },
+    {
+     "de": "erlauben",
+     "pos": "VERB",
+     "fr": "autoriser",
+     "en": "to allow",
+     "ar": "يسمح",
+     "exDe": "Das erlaube ich nicht."
+    },
+    {
+     "de": "allein",
+     "pos": "ADVERB",
+     "fr": "seul",
+     "en": "alone",
+     "ar": "وحدو",
+     "exDe": "Ich wohne allein."
+    },
+    {
+     "de": "Licht",
+     "art": "das",
+     "pl": "Lichter",
+     "pos": "NOUN",
+     "fr": "lumière",
+     "en": "light",
+     "ar": "ضوء",
+     "exDe": "Das Licht ist an."
+    },
+    {
+     "de": "Regel",
+     "art": "die",
+     "pl": "Regeln",
+     "pos": "NOUN",
+     "fr": "règle",
+     "en": "rule",
+     "ar": "قاعدة",
+     "exDe": "Das ist die Regel."
+    },
+    {
+     "de": "Fotos machen",
+     "pos": "PHRASE",
+     "fr": "prendre des photos",
+     "en": "to take photos",
+     "ar": "يصوّر",
+     "exDe": "Hier darf man Fotos machen."
+    }
+   ]
+  },
+  "modaux-et-possessifs/possessifs": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "La photo de famille",
+      "en": "The family photo",
+      "ar": "تصويرة العايلة"
+     },
+     "text": "Paul: Ist das deine Familie, Meriem?\nMeriem: Ja. Das ist mein Vater und das ist seine Schwester, meine Tante Zohra.\nPaul: Und wer ist das mit dem Hut?\nMeriem: Das ist ihr Mann, mein Onkel. Unser Haus siehst du auch. Und hier ist meine Cousine mit ihrem Hund.\nPaul: Wie heißt ihr Hund?\nMeriem: Er heißt Simba. Er ist schon dreizehn Jahre alt!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qui est Zohra ?",
+        "en": "Who is Zohra?",
+        "ar": "شكون زهرة؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Das ist mein Vater und das ist seine Schwester, meine Tante Zohra. »",
+        "en": "In the text: “Das ist mein Vater und das ist seine Schwester, meine Tante Zohra.”",
+        "ar": "في النص: «Das ist mein Vater und das ist seine Schwester, meine Tante Zohra.»"
+       },
+       "opts": [
+        {
+         "fr": "la sœur de la mère",
+         "en": "the mother’s sister",
+         "ar": "أخت الأم"
+        },
+        {
+         "fr": "la sœur du père",
+         "en": "the father’s sister",
+         "ar": "أخت الأب"
+        },
+        {
+         "fr": "la cousine",
+         "en": "the cousin",
+         "ar": "بنت العمّ"
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "À qui est le chien ?",
+        "en": "Whose dog is it?",
+        "ar": "متاع شكون الكلب؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Und hier ist meine Cousine mit ihrem Hund. »",
+        "en": "In the text: “Und hier ist meine Cousine mit ihrem Hund.”",
+        "ar": "في النص: «Und hier ist meine Cousine mit ihrem Hund.»"
+       },
+       "opts": [
+        {
+         "fr": "à Meriem",
+         "en": "Meriem’s",
+         "ar": "متاع مريم"
+        },
+        {
+         "fr": "à la cousine",
+         "en": "the cousin’s",
+         "ar": "متاع بنت العمّ"
+        },
+        {
+         "fr": "à l’oncle",
+         "en": "the uncle’s",
+         "ar": "متاع العمّ"
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Simba ist alt.",
+        "en": "True or false? Simba ist alt.",
+        "ar": "صحيح ولا غالط؟ Simba ist alt."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Er ist schon dreizehn Jahre alt! »",
+        "en": "In the text: “Er ist schon dreizehn Jahre alt!”",
+        "ar": "في النص: «Er ist schon dreizehn Jahre alt!»"
+       }
+      }
+     ],
+     "voices": {
+      "Paul": "m",
+      "Meriem": "f"
+     },
+     "audio": "/audio/a1/possessifs-1-6b9c4f45.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Nos voisins",
+      "en": "Our neighbours",
+      "ar": "جيراننا"
+     },
+     "text": "Unsere Nachbarn heißen Peter und Karin. Ihre Wohnung ist über unserer Wohnung. Peter repariert gern sein Motorrad. Karin liebt ihren Garten. Ihr Sohn Finn ist sechs und unser Sohn auch. Die zwei spielen oft zusammen in seinem Zimmer. Im August sind sie im Urlaub, dann geben sie uns ihre Schlüssel und wir gießen ihre Blumen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qu’aime réparer Peter ?",
+        "en": "What does Peter like repairing?",
+        "ar": "شنوّة يحبّ يصلّح بيتر؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Peter repariert gern sein Motorrad. »",
+        "en": "In the text: “Peter repariert gern sein Motorrad.”",
+        "ar": "في النص: «Peter repariert gern sein Motorrad.»"
+       },
+       "opts": [
+        "sein Fahrrad",
+        "sein Auto",
+        "sein Motorrad"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Karin liebt ___ Garten.",
+       "ans": [
+        [
+         "ihren"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Karin liebt ihren Garten. »",
+        "en": "In the text: “Karin liebt ihren Garten.”",
+        "ar": "في النص: «Karin liebt ihren Garten.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que font les voisins en août ?",
+        "en": "What happens in August?",
+        "ar": "شنوّة يصير في أوت؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « wir gießen ihre Blumen. »",
+        "en": "In the text: “wir gießen ihre Blumen.”",
+        "ar": "في النص: «wir gießen ihre Blumen.»"
+       },
+       "opts": [
+        {
+         "fr": "Peter et Karin déménagent.",
+         "en": "Peter and Karin move house.",
+         "ar": "بيتر وكارين ينقّلو."
+        },
+        {
+         "fr": "On arrose les fleurs de Peter et Karin.",
+         "en": "They water Peter and Karin’s flowers.",
+         "ar": "يسقيو نوّار بيتر وكارين."
+        },
+        {
+         "fr": "Finn commence l’école.",
+         "en": "Finn starts school.",
+         "ar": "فين يبدا المكتب."
+        }
+       ],
+       "ok": 1
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Cousine",
+     "art": "die",
+     "pl": "Cousinen",
+     "pos": "NOUN",
+     "fr": "cousine",
+     "en": "cousin (female)",
+     "ar": "بنت العمّ، بنت الخال",
+     "exDe": "Meine Cousine heißt Rim."
+    },
+    {
+     "de": "Cousin",
+     "art": "der",
+     "pl": "Cousins",
+     "pos": "NOUN",
+     "fr": "cousin",
+     "en": "cousin (male)",
+     "ar": "ولد العمّ، ولد الخال",
+     "exDe": "Mein Cousin ist Arzt."
+    },
+    {
+     "de": "Hut",
+     "art": "der",
+     "pl": "Hüte",
+     "pos": "NOUN",
+     "fr": "chapeau",
+     "en": "hat",
+     "ar": "شابو",
+     "exDe": "Der Mann trägt einen Hut."
+    },
+    {
+     "de": "Garten",
+     "art": "der",
+     "pl": "Gärten",
+     "pos": "NOUN",
+     "fr": "jardin",
+     "en": "garden",
+     "ar": "جنينة",
+     "exDe": "Unser Garten ist klein."
+    },
+    {
+     "de": "Motorrad",
+     "art": "das",
+     "pl": "Motorräder",
+     "pos": "NOUN",
+     "fr": "moto",
+     "en": "motorbike",
+     "ar": "موتور",
+     "exDe": "Sein Motorrad ist alt."
+    },
+    {
+     "de": "lieben",
+     "pos": "VERB",
+     "fr": "aimer",
+     "en": "to love",
+     "ar": "يحبّ",
+     "exDe": "Ich liebe meine Familie."
+    },
+    {
+     "de": "gießen",
+     "pos": "VERB",
+     "fr": "arroser",
+     "en": "to water",
+     "ar": "يسقي",
+     "exDe": "Wir gießen die Blumen."
+    },
+    {
+     "de": "Ehemann",
+     "art": "der",
+     "pl": "Ehemänner",
+     "pos": "NOUN",
+     "fr": "mari",
+     "en": "husband",
+     "ar": "الراجل (زوج)",
+     "exDe": "Ihr Ehemann heißt Ali."
+    },
+    {
+     "de": "Ehefrau",
+     "art": "die",
+     "pl": "Ehefrauen",
+     "pos": "NOUN",
+     "fr": "épouse",
+     "en": "wife",
+     "ar": "المرا (زوجة)",
+     "exDe": "Seine Ehefrau ist Lehrerin."
+    },
+    {
+     "de": "Enkel",
+     "art": "der",
+     "pl": "Enkel",
+     "pos": "NOUN",
+     "fr": "petit-fils",
+     "en": "grandson",
+     "ar": "حفيد",
+     "exDe": "Ihr Enkel ist sechs."
+    },
+    {
+     "de": "Geldbeutel",
+     "art": "der",
+     "pl": "Geldbeutel",
+     "pos": "NOUN",
+     "fr": "porte-monnaie",
+     "en": "wallet",
+     "ar": "ستوش",
+     "exDe": "Wo ist mein Geldbeutel?"
+    }
+   ]
+  },
+  "ville-et-logement/prepositions-datif": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Comment vas-tu au travail ?",
+      "en": "How do you get to work?",
+      "ar": "كيفاش تمشي للخدمة؟"
+     },
+     "text": "Britta: Hedi, wie kommst du zur Arbeit?\nHedi: Mit dem Fahrrad. Es sind nur drei Kilometer. Und du?\nBritta: Ich wohne seit einem Jahr bei meinen Eltern auf dem Land. Ich fahre mit dem Bus und dann mit der U-Bahn.\nHedi: Das dauert lange!\nBritta: Ja, fast eine Stunde. Nach der Arbeit bin ich immer müde.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Comment Hedi va-t-il au travail ?",
+        "en": "How does Hedi get to work?",
+        "ar": "كيفاش يمشي الهادي للخدمة؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Mit dem Fahrrad. »",
+        "en": "In the text: “Mit dem Fahrrad.”",
+        "ar": "في النص: «Mit dem Fahrrad.»"
+       },
+       "opts": [
+        "zu Fuß",
+        "mit dem Fahrrad",
+        "mit dem Bus"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où habite Britta ?",
+        "en": "Where does Britta live?",
+        "ar": "وين تسكن بريتّا؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich wohne seit einem Jahr bei meinen Eltern auf dem Land. »",
+        "en": "In the text: “Ich wohne seit einem Jahr bei meinen Eltern auf dem Land.”",
+        "ar": "في النص: «Ich wohne seit einem Jahr bei meinen Eltern auf dem Land.»"
+       },
+       "opts": [
+        {
+         "fr": "chez ses parents",
+         "en": "with her parents",
+         "ar": "عند والديها"
+        },
+        {
+         "fr": "avec Hedi",
+         "en": "with Hedi",
+         "ar": "مع الهادي"
+        },
+        {
+         "fr": "seule en ville",
+         "en": "alone in town",
+         "ar": "وحدها في المدينة"
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Der Weg von Britta dauert fast eine Stunde.",
+        "en": "True or false? Der Weg von Britta dauert fast eine Stunde.",
+        "ar": "صحيح ولا غالط؟ Der Weg von Britta dauert fast eine Stunde."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, fast eine Stunde. »",
+        "en": "In the text: “Ja, fast eine Stunde.”",
+        "ar": "في النص: «Ja, fast eine Stunde.»"
+       }
+      }
+     ],
+     "voices": {
+      "Hedi": "m",
+      "Britta": "f"
+     },
+     "audio": "/audio/a1/prepositions-datif-1-96c2c518.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Carte postale du Tyrol",
+      "en": "Postcard from the Tyrol",
+      "ar": "كارت بوستال من التيرول"
+     },
+     "text": "Liebe Oma,\nich bin mit meiner Klasse in den Bergen. Wir wohnen bei einer netten Familie. Am Morgen gehen wir nach dem Frühstück zum See. Das Wasser kommt aus den Bergen und ist sehr kalt! Seit gestern habe ich ein bisschen Husten, aber das ist nicht schlimm. Am Freitag fahren wir mit dem Zug nach Hause. Vom Bahnhof holt mich Papa ab.\nViele Grüße von deinem Emil",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Avec qui Emil est-il parti ?",
+        "en": "Who is Emil travelling with?",
+        "ar": "مع شكون سافر إيميل؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « ich bin mit meiner Klasse in den Bergen. »",
+        "en": "In the text: “ich bin mit meiner Klasse in den Bergen.”",
+        "ar": "في النص: «ich bin mit meiner Klasse in den Bergen.»"
+       },
+       "opts": [
+        "mit seiner Klasse",
+        "mit seiner Oma",
+        "mit seinem Papa"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "fill",
+       "q": "Am Freitag fahren sie mit ___ Zug nach Hause.",
+       "ans": [
+        [
+         "dem"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Am Freitag fahren wir mit dem Zug nach Hause. »",
+        "en": "In the text: “Am Freitag fahren wir mit dem Zug nach Hause.”",
+        "ar": "في النص: «Am Freitag fahren wir mit dem Zug nach Hause.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Das Wasser im See ist warm.",
+        "en": "True or false? Das Wasser im See ist warm.",
+        "ar": "صحيح ولا غالط؟ Das Wasser im See ist warm."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Das Wasser kommt aus den Bergen und ist sehr kalt! »",
+        "en": "In the text: “Das Wasser kommt aus den Bergen und ist sehr kalt!”",
+        "ar": "في النص: «Das Wasser kommt aus den Bergen und ist sehr kalt!»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "bei",
+     "pos": "PREPOSITION",
+     "fr": "chez, près de",
+     "en": "at, with, near",
+     "ar": "عند، بحذا",
+     "exDe": "Ich wohne bei meinen Eltern."
+    },
+    {
+     "de": "nach",
+     "pos": "PREPOSITION",
+     "fr": "après, vers",
+     "en": "after, to",
+     "ar": "بعد، إلى",
+     "exDe": "Nach der Arbeit bin ich müde."
+    },
+    {
+     "de": "von",
+     "pos": "PREPOSITION",
+     "fr": "de",
+     "en": "from, of",
+     "ar": "من، متاع",
+     "exDe": "Das ist ein Brief von Emil."
+    },
+    {
+     "de": "zu",
+     "pos": "PREPOSITION",
+     "fr": "à, chez (direction)",
+     "en": "to",
+     "ar": "لعند، إلى",
+     "exDe": "Ich gehe zum Arzt."
+    },
+    {
+     "de": "Bus",
+     "art": "der",
+     "pl": "Busse",
+     "pos": "NOUN",
+     "fr": "bus",
+     "en": "bus",
+     "ar": "كار",
+     "exDe": "Ich fahre mit dem Bus."
+    },
+    {
+     "de": "U-Bahn",
+     "art": "die",
+     "pl": "U-Bahnen",
+     "pos": "NOUN",
+     "fr": "métro",
+     "en": "underground",
+     "ar": "ميترو",
+     "exDe": "Die U-Bahn kommt gleich."
+    },
+    {
+     "de": "Berg",
+     "art": "der",
+     "pl": "Berge",
+     "pos": "NOUN",
+     "fr": "montagne",
+     "en": "mountain",
+     "ar": "جبل",
+     "exDe": "Die Berge sind hoch."
+    },
+    {
+     "de": "See",
+     "art": "der",
+     "pl": "Seen",
+     "pos": "NOUN",
+     "fr": "lac",
+     "en": "lake",
+     "ar": "بحيرة",
+     "exDe": "Wir schwimmen im See."
+    },
+    {
+     "de": "Kilometer",
+     "art": "der",
+     "pl": "Kilometer",
+     "pos": "NOUN",
+     "fr": "kilomètre",
+     "en": "kilometre",
+     "ar": "كيلومتر",
+     "exDe": "Es sind nur drei Kilometer."
+    },
+    {
+     "de": "Husten",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "toux",
+     "en": "cough",
+     "ar": "كحّة",
+     "exDe": "Ich habe Husten."
+    },
+    {
+     "de": "zu Fuß",
+     "pos": "PHRASE",
+     "fr": "à pied",
+     "en": "on foot",
+     "ar": "على الساقين",
+     "exDe": "Ich gehe zu Fuß."
+    },
+    {
+     "de": "auf dem Land",
+     "pos": "PHRASE",
+     "fr": "à la campagne",
+     "en": "in the countryside",
+     "ar": "في الريف",
+     "exDe": "Sie wohnt auf dem Land."
+    },
+    {
+     "de": "schlimm",
+     "pos": "ADJECTIVE",
+     "fr": "grave",
+     "en": "bad, serious",
+     "ar": "خطير",
+     "exDe": "Das ist nicht schlimm."
+    },
+    {
+     "de": "fast",
+     "pos": "ADVERB",
+     "fr": "presque",
+     "en": "almost",
+     "ar": "تقريبا",
+     "exDe": "Es dauert fast eine Stunde."
+    },
+    {
+     "de": "dauern",
+     "pos": "VERB",
+     "fr": "durer",
+     "en": "to last, to take",
+     "ar": "يدوم",
+     "exDe": "Wie lange dauert das?"
+    }
+   ]
+  },
+  "ville-et-logement/orientation-transports": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Annonce à la gare",
+      "en": "Station announcement",
+      "ar": "إعلان في المحطّة"
+     },
+     "text": "Achtung, eine Information für unsere Reisenden nach Köln.\nDer Zug um vierzehn Uhr zehn hat heute dreißig Minuten Verspätung.\nEr fährt nicht von Gleis vier, sondern von Gleis neun.\nReisende nach Bonn steigen bitte in Köln um.\nWir bitten um Entschuldigung.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel est le retard du train ?",
+        "en": "How late is the train?",
+        "ar": "قدّاش معطّل الترينو؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Der Zug um vierzehn Uhr zehn hat heute dreißig Minuten Verspätung. »",
+        "en": "In the text: “Der Zug um vierzehn Uhr zehn hat heute dreißig Minuten Verspätung.”",
+        "ar": "في النص: «Der Zug um vierzehn Uhr zehn hat heute dreißig Minuten Verspätung.»"
+       },
+       "opts": [
+        "14 Minuten",
+        "30 Minuten",
+        "10 Minuten"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "De quelle voie part-il ?",
+        "en": "Which platform does it leave from?",
+        "ar": "من أنا رصيف يخرج؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Er fährt nicht von Gleis vier, sondern von Gleis neun. »",
+        "en": "In the text: “Er fährt nicht von Gleis vier, sondern von Gleis neun.”",
+        "ar": "في النص: «Er fährt nicht von Gleis vier, sondern von Gleis neun.»"
+       },
+       "opts": [
+        "Gleis 9",
+        "Gleis 4",
+        "Gleis 14"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que font les voyageurs pour Bonn ?",
+        "en": "What do passengers to Bonn do?",
+        "ar": "شنوّة يعملو الماشين لبون؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Reisende nach Bonn steigen bitte in Köln um. »",
+        "en": "In the text: “Reisende nach Bonn steigen bitte in Köln um.”",
+        "ar": "في النص: «Reisende nach Bonn steigen bitte in Köln um.»"
+       },
+       "opts": [
+        {
+         "fr": "Ils prennent le bus.",
+         "en": "They take the bus.",
+         "ar": "ياخذو الكار."
+        },
+        {
+         "fr": "Ils attendent le train suivant.",
+         "en": "They wait for the next train.",
+         "ar": "يستنّاو الترينو الجاي."
+        },
+        {
+         "fr": "Ils changent à Cologne.",
+         "en": "They change in Cologne.",
+         "ar": "يبدّلو في كولونيا."
+        }
+       ],
+       "ok": 2
+      }
+     ],
+     "voices": {
+      "": "f"
+     },
+     "audio": "/audio/a1/orientation-transports-1-929734a1.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Le chemin jusqu’à chez moi",
+      "en": "The way to my place",
+      "ar": "الثنيّة لداري"
+     },
+     "text": "Hallo Rami, so kommst du zu mir: Nimm am Bahnhof die Straßenbahn Linie 5 Richtung Zoo. Steig an der vierten Haltestelle aus, sie heißt „Rathaus“. Geh dann über die Brücke und an der Kreuzung nach rechts. Neben der Bäckerei ist mein Haus, Nummer 23. Ich wohne im dritten Stock, der Aufzug ist leider kaputt. Hast du ein Problem? Ruf mich an! Sven",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où Rami doit-il descendre ?",
+        "en": "Where should Rami get off?",
+        "ar": "وين لازم يهبط رامي؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Steig an der vierten Haltestelle aus, sie heißt „Rathaus“. »",
+        "en": "In the text: “Steig an der vierten Haltestelle aus, sie heißt „Rathaus“.”",
+        "ar": "في النص: «Steig an der vierten Haltestelle aus, sie heißt „Rathaus“.»"
+       },
+       "opts": [
+        "am Rathaus",
+        "am Bahnhof",
+        "am Zoo"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qu’y a-t-il à côté de la maison ?",
+        "en": "What is next to the house?",
+        "ar": "شنوّة بحذا الدار؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Neben der Bäckerei ist mein Haus, Nummer 23. »",
+        "en": "In the text: “Neben der Bäckerei ist mein Haus, Nummer 23.”",
+        "ar": "في النص: «Neben der Bäckerei ist mein Haus, Nummer 23.»"
+       },
+       "opts": [
+        "eine Bäckerei",
+        "eine Brücke",
+        "eine Schule"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Rami kann den Aufzug nehmen.",
+        "en": "True or false? Rami kann den Aufzug nehmen.",
+        "ar": "صحيح ولا غالط؟ Rami kann den Aufzug nehmen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « der Aufzug ist leider kaputt. »",
+        "en": "In the text: “der Aufzug ist leider kaputt.”",
+        "ar": "في النص: «der Aufzug ist leider kaputt.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Kreuzung",
+     "art": "die",
+     "pl": "Kreuzungen",
+     "pos": "NOUN",
+     "fr": "carrefour",
+     "en": "crossroads",
+     "ar": "كروازمون",
+     "exDe": "An der Kreuzung nach rechts."
+    },
+    {
+     "de": "Brücke",
+     "art": "die",
+     "pl": "Brücken",
+     "pos": "NOUN",
+     "fr": "pont",
+     "en": "bridge",
+     "ar": "قنطرة",
+     "exDe": "Geh über die Brücke."
+    },
+    {
+     "de": "Straßenbahn",
+     "art": "die",
+     "pl": "Straßenbahnen",
+     "pos": "NOUN",
+     "fr": "tramway",
+     "en": "tram",
+     "ar": "ترامواي",
+     "exDe": "Die Straßenbahn kommt."
+    },
+    {
+     "de": "Linie",
+     "art": "die",
+     "pl": "Linien",
+     "pos": "NOUN",
+     "fr": "ligne",
+     "en": "line",
+     "ar": "خط",
+     "exDe": "Nimm die Linie fünf."
+    },
+    {
+     "de": "Richtung",
+     "art": "die",
+     "pl": "Richtungen",
+     "pos": "NOUN",
+     "fr": "direction",
+     "en": "direction",
+     "ar": "اتجاه",
+     "exDe": "In welche Richtung fährst du?"
+    },
+    {
+     "de": "einsteigen",
+     "pos": "VERB",
+     "fr": "monter (dans)",
+     "en": "to get on",
+     "ar": "يركب",
+     "exDe": "Wir steigen in den Bus ein."
+    },
+    {
+     "de": "aussteigen",
+     "pos": "VERB",
+     "fr": "descendre (de)",
+     "en": "to get off",
+     "ar": "يهبط",
+     "exDe": "Steig am Rathaus aus."
+    },
+    {
+     "de": "Rathaus",
+     "art": "das",
+     "pl": "Rathäuser",
+     "pos": "NOUN",
+     "fr": "mairie",
+     "en": "town hall",
+     "ar": "البلدية",
+     "exDe": "Das Rathaus ist alt."
+    },
+    {
+     "de": "Bäckerei",
+     "art": "die",
+     "pl": "Bäckereien",
+     "pos": "NOUN",
+     "fr": "boulangerie",
+     "en": "bakery",
+     "ar": "كوشة",
+     "exDe": "Die Bäckerei ist geöffnet."
+    },
+    {
+     "de": "Aufzug",
+     "art": "der",
+     "pl": "Aufzüge",
+     "pos": "NOUN",
+     "fr": "ascenseur",
+     "en": "lift",
+     "ar": "أسونسور",
+     "exDe": "Der Aufzug ist kaputt."
+    },
+    {
+     "de": "Weg",
+     "art": "der",
+     "pl": "Wege",
+     "pos": "NOUN",
+     "fr": "chemin",
+     "en": "way, path",
+     "ar": "ثنيّة",
+     "exDe": "Ich kenne den Weg."
+    },
+    {
+     "de": "Flughafen",
+     "art": "der",
+     "pl": "Flughäfen",
+     "pos": "NOUN",
+     "fr": "aéroport",
+     "en": "airport",
+     "ar": "مطار",
+     "exDe": "Wie komme ich zum Flughafen?"
+    },
+    {
+     "de": "Taxi",
+     "art": "das",
+     "pl": "Taxis",
+     "pos": "NOUN",
+     "fr": "taxi",
+     "en": "taxi",
+     "ar": "تاكسي",
+     "exDe": "Wir nehmen ein Taxi."
+    },
+    {
+     "de": "weit",
+     "pos": "ADJECTIVE",
+     "fr": "loin",
+     "en": "far",
+     "ar": "بعيد",
+     "exDe": "Ist das weit?"
+    },
+    {
+     "de": "gleich",
+     "pos": "ADVERB",
+     "fr": "tout de suite",
+     "en": "in a moment",
+     "ar": "توّة توّة",
+     "exDe": "Der Bus kommt gleich."
+    }
+   ]
+  },
+  "ville-et-logement/logement": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Visite d’un appartement",
+      "en": "Viewing a flat",
+      "ar": "زيارة أبارتمون"
+     },
+     "text": "Vermieterin: Guten Tag, Herr Chebbi. Kommen Sie herein! Hier ist das Wohnzimmer.\nHerr Chebbi: Schön hell! Wie groß ist die Wohnung?\nVermieterin: Fünfundfünfzig Quadratmeter: zwei Zimmer, Küche und Bad.\nHerr Chebbi: Und wie hoch ist die Miete?\nVermieterin: Sechshundert Euro kalt, siebenhundertfünfzig warm.\nHerr Chebbi: Gibt es eine Waschmaschine?\nVermieterin: Im Keller, für alle Mieter. Die Wohnung ist ab dem ersten März frei.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel est le loyer charges comprises ?",
+        "en": "What is the rent including bills?",
+        "ar": "قدّاش الكراء بالمصاريف؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sechshundert Euro kalt, siebenhundertfünfzig warm. »",
+        "en": "In the text: “Sechshundert Euro kalt, siebenhundertfünfzig warm.”",
+        "ar": "في النص: «Sechshundert Euro kalt, siebenhundertfünfzig warm.»"
+       },
+       "opts": [
+        "550 Euro",
+        "750 Euro",
+        "600 Euro"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où est la machine à laver ?",
+        "en": "Where is the washing machine?",
+        "ar": "وين ماكينة الغسيل؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Im Keller, für alle Mieter. »",
+        "en": "In the text: “Im Keller, für alle Mieter.”",
+        "ar": "في النص: «Im Keller, für alle Mieter.»"
+       },
+       "opts": [
+        "im Keller",
+        "in der Küche",
+        "im Bad"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Die Wohnung hat zwei Zimmer.",
+        "en": "True or false? Die Wohnung hat zwei Zimmer.",
+        "ar": "صحيح ولا غالط؟ Die Wohnung hat zwei Zimmer."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Fünfundfünfzig Quadratmeter: zwei Zimmer, Küche und Bad. »",
+        "en": "In the text: “Fünfundfünfzig Quadratmeter: zwei Zimmer, Küche und Bad.”",
+        "ar": "في النص: «Fünfundfünfzig Quadratmeter: zwei Zimmer, Küche und Bad.»"
+       }
+      }
+     ],
+     "voices": {
+      "Vermieterin": "f",
+      "Herr Chebbi": "m"
+     },
+     "audio": "/audio/a1/logement-1-323b1d3d.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Annonces immobilières",
+      "en": "Property ads",
+      "ar": "إعلانات كراء"
+     },
+     "text": "A: 1-Zimmer-Wohnung, möbliert, 28 m², Zentrum, 480 € warm, nur für Studenten.\nB: 3 Zimmer, 75 m², Erdgeschoss mit Garten, 890 € kalt, Haustiere erlaubt.\nC: Zimmer in WG, 15 m², 320 € warm, ruhige Lage, 10 Minuten zur Uni, Nichtraucher.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Une famille avec un chien cherche un logement. Quelle annonce ?",
+        "en": "A family with a dog is looking for a home. Which ad?",
+        "ar": "عايلة عندها كلب تلوّج على دار. أنا إعلان؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « 890 € kalt, Haustiere erlaubt. »",
+        "en": "In the text: “890 € kalt, Haustiere erlaubt.”",
+        "ar": "في النص: «890 € kalt, Haustiere erlaubt.»"
+       },
+       "opts": [
+        "B",
+        "C",
+        "A"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Wohnung A hat Möbel.",
+        "en": "True or false? Wohnung A hat Möbel.",
+        "ar": "صحيح ولا غالط؟ Wohnung A hat Möbel."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « 1-Zimmer-Wohnung, möbliert, 28 m² »",
+        "en": "In the text: “1-Zimmer-Wohnung, möbliert, 28 m²”",
+        "ar": "في النص: «1-Zimmer-Wohnung, möbliert, 28 m²»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que doit-on ne pas faire dans l’annonce C ?",
+        "en": "What must you not do in ad C?",
+        "ar": "شنوّة ممنوع في الإعلان C؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « 10 Minuten zur Uni, Nichtraucher. »",
+        "en": "In the text: “10 Minuten zur Uni, Nichtraucher.”",
+        "ar": "في النص: «10 Minuten zur Uni, Nichtraucher.»"
+       },
+       "opts": [
+        "studieren",
+        "rauchen",
+        "kochen"
+       ],
+       "ok": 1
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Wohnzimmer",
+     "art": "das",
+     "pl": "Wohnzimmer",
+     "pos": "NOUN",
+     "fr": "salon",
+     "en": "living room",
+     "ar": "بيت القعاد",
+     "exDe": "Das Wohnzimmer ist hell."
+    },
+    {
+     "de": "Schlafzimmer",
+     "art": "das",
+     "pl": "Schlafzimmer",
+     "pos": "NOUN",
+     "fr": "chambre à coucher",
+     "en": "bedroom",
+     "ar": "بيت النوم",
+     "exDe": "Das Schlafzimmer ist klein."
+    },
+    {
+     "de": "Keller",
+     "art": "der",
+     "pl": "Keller",
+     "pos": "NOUN",
+     "fr": "cave",
+     "en": "cellar",
+     "ar": "دهليز",
+     "exDe": "Das Fahrrad steht im Keller."
+    },
+    {
+     "de": "Erdgeschoss",
+     "art": "das",
+     "pl": "Erdgeschosse",
+     "pos": "NOUN",
+     "fr": "rez-de-chaussée",
+     "en": "ground floor",
+     "ar": "الطابق الأرضي",
+     "exDe": "Wir wohnen im Erdgeschoss."
+    },
+    {
+     "de": "Waschmaschine",
+     "art": "die",
+     "pl": "Waschmaschinen",
+     "pos": "NOUN",
+     "fr": "machine à laver",
+     "en": "washing machine",
+     "ar": "ماكينة غسيل",
+     "exDe": "Die Waschmaschine ist neu."
+    },
+    {
+     "de": "Vermieter",
+     "art": "der",
+     "pl": "Vermieter",
+     "pos": "NOUN",
+     "fr": "propriétaire (bailleur)",
+     "en": "landlord",
+     "ar": "مولى الدار",
+     "exDe": "Der Vermieter ist nett."
+    },
+    {
+     "de": "Mieter",
+     "art": "der",
+     "pl": "Mieter",
+     "pos": "NOUN",
+     "fr": "locataire",
+     "en": "tenant",
+     "ar": "الكرّاي",
+     "exDe": "Die Mieter sind freundlich."
+    },
+    {
+     "de": "Möbel (Pl.)",
+     "pos": "PHRASE",
+     "fr": "meubles",
+     "en": "furniture",
+     "ar": "موبيليا",
+     "exDe": "Die Möbel sind alt."
+    },
+    {
+     "de": "Quadratmeter",
+     "art": "der",
+     "pl": "Quadratmeter",
+     "pos": "NOUN",
+     "fr": "mètre carré",
+     "en": "square metre",
+     "ar": "متر مربّع",
+     "exDe": "Die Wohnung hat 50 Quadratmeter."
+    },
+    {
+     "de": "Heizung",
+     "art": "die",
+     "pl": "Heizungen",
+     "pos": "NOUN",
+     "fr": "chauffage",
+     "en": "heating",
+     "ar": "شوفاج",
+     "exDe": "Die Heizung ist kaputt."
+    },
+    {
+     "de": "Herd",
+     "art": "der",
+     "pl": "Herde",
+     "pos": "NOUN",
+     "fr": "cuisinière",
+     "en": "cooker",
+     "ar": "كوجينة (ماكينة)",
+     "exDe": "Der Herd ist neu."
+    },
+    {
+     "de": "mieten",
+     "pos": "VERB",
+     "fr": "louer",
+     "en": "to rent",
+     "ar": "يكري",
+     "exDe": "Ich möchte die Wohnung mieten."
+    },
+    {
+     "de": "im Zentrum",
+     "pos": "PHRASE",
+     "fr": "au centre-ville",
+     "en": "in the centre",
+     "ar": "في وسط البلاد",
+     "exDe": "Ich wohne im Zentrum."
+    }
+   ]
+  },
+  "passe-sante-travail/perfekt-haben": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Qu’as-tu fait hier ?",
+      "en": "What did you do yesterday?",
+      "ar": "شنوّة عملت البارح؟"
+     },
+     "text": "Oskar: Dina, was hast du gestern gemacht?\nDina: Ich habe bis sechs gearbeitet. Dann habe ich Couscous gekocht.\nOskar: Lecker! Hast du allein gegessen?\nDina: Nein, meine Nachbarn haben mitgegessen. Wir haben viel gelacht. Und du?\nOskar: Ich habe nur ein Brot gegessen und einen Krimi gelesen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qui a mangé avec Dina ?",
+        "en": "Who ate with Dina?",
+        "ar": "شكون كلا مع دينا؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein, meine Nachbarn haben mitgegessen. »",
+        "en": "In the text: “Nein, meine Nachbarn haben mitgegessen.”",
+        "ar": "في النص: «Nein, meine Nachbarn haben mitgegessen.»"
+       },
+       "opts": [
+        "ihre Nachbarn",
+        "Oskar",
+        "niemand"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qu’a fait Oskar ?",
+        "en": "What did Oskar do?",
+        "ar": "شنوّة عمل أوسكار؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich habe nur ein Brot gegessen und einen Krimi gelesen. »",
+        "en": "In the text: “Ich habe nur ein Brot gegessen und einen Krimi gelesen.”",
+        "ar": "في النص: «Ich habe nur ein Brot gegessen und einen Krimi gelesen.»"
+       },
+       "opts": [
+        {
+         "fr": "Il a lu un roman policier.",
+         "en": "He read a crime novel.",
+         "ar": "قرا رواية بوليسية."
+        },
+        {
+         "fr": "Il a regardé un film.",
+         "en": "He watched a film.",
+         "ar": "تفرّج في فيلم."
+        },
+        {
+         "fr": "Il a cuisiné.",
+         "en": "He cooked.",
+         "ar": "طيّب."
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Dina hat bis sechs Uhr gearbeitet.",
+        "en": "True or false? Dina hat bis sechs Uhr gearbeitet.",
+        "ar": "صحيح ولا غالط؟ Dina hat bis sechs Uhr gearbeitet."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich habe bis sechs gearbeitet. »",
+        "en": "In the text: “Ich habe bis sechs gearbeitet.”",
+        "ar": "في النص: «Ich habe bis sechs gearbeitet.»"
+       }
+      }
+     ],
+     "voices": {
+      "Oskar": "m",
+      "Dina": "f"
+     },
+     "audio": "/audio/a1/perfekt-haben-1-37128e03.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Journal de Kim",
+      "en": "Kim’s diary",
+      "ar": "مذكّرات كيم"
+     },
+     "text": "Samstag, 12. Oktober\nHeute habe ich viel gemacht! Am Vormittag habe ich mein Zimmer geputzt und Wäsche gewaschen. Danach habe ich auf dem Flohmarkt eine alte Kamera gefunden. Der Mann hat zuerst 40 Euro gesagt, aber ich habe nur 25 bezahlt. Am Abend habe ich meiner Schwester geschrieben. Sie hat noch nicht geantwortet.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien Kim a-t-elle payé l’appareil photo ?",
+        "en": "How much did Kim pay for the camera?",
+        "ar": "قدّاش خلّصت كيم على الكاميرا؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « aber ich habe nur 25 bezahlt. »",
+        "en": "In the text: “aber ich habe nur 25 bezahlt.”",
+        "ar": "في النص: «aber ich habe nur 25 bezahlt.»"
+       },
+       "opts": [
+        "15 Euro",
+        "40 Euro",
+        "25 Euro"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Kim hat am Vormittag ihr Zimmer ___.",
+       "ans": [
+        [
+         "geputzt"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Am Vormittag habe ich mein Zimmer geputzt »",
+        "en": "In the text: “Am Vormittag habe ich mein Zimmer geputzt”",
+        "ar": "في النص: «Am Vormittag habe ich mein Zimmer geputzt»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Die Schwester hat schon geantwortet.",
+        "en": "True or false? Die Schwester hat schon geantwortet.",
+        "ar": "صحيح ولا غالط؟ Die Schwester hat schon geantwortet."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Sie hat noch nicht geantwortet. »",
+        "en": "In the text: “Sie hat noch nicht geantwortet.”",
+        "ar": "في النص: «Sie hat noch nicht geantwortet.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "putzen",
+     "pos": "VERB",
+     "fr": "nettoyer",
+     "en": "to clean",
+     "ar": "ينظّف",
+     "exDe": "Ich habe die Küche geputzt."
+    },
+    {
+     "de": "bestellen",
+     "pos": "VERB",
+     "fr": "commander",
+     "en": "to order",
+     "ar": "يكوموندي",
+     "exDe": "Wir haben Pizza bestellt."
+    },
+    {
+     "de": "öffnen",
+     "pos": "VERB",
+     "fr": "ouvrir",
+     "en": "to open",
+     "ar": "يحلّ",
+     "exDe": "Ich habe das Fenster geöffnet."
+    },
+    {
+     "de": "schließen",
+     "pos": "VERB",
+     "fr": "fermer",
+     "en": "to close",
+     "ar": "يسكّر",
+     "exDe": "Hast du die Tür geschlossen?"
+    },
+    {
+     "de": "denken",
+     "pos": "VERB",
+     "fr": "penser",
+     "en": "to think",
+     "ar": "يخمّم",
+     "exDe": "Ich habe an dich gedacht."
+    },
+    {
+     "de": "verkaufen",
+     "pos": "VERB",
+     "fr": "vendre",
+     "en": "to sell",
+     "ar": "يبيع",
+     "exDe": "Ich habe mein Auto verkauft."
+    },
+    {
+     "de": "Wäsche",
+     "art": "die",
+     "pos": "NOUN",
+     "fr": "linge, lessive",
+     "en": "laundry",
+     "ar": "الغسيل",
+     "exDe": "Ich habe Wäsche gewaschen."
+    },
+    {
+     "de": "Kamera",
+     "art": "die",
+     "pl": "Kameras",
+     "pos": "NOUN",
+     "fr": "appareil photo",
+     "en": "camera",
+     "ar": "كاميرا",
+     "exDe": "Die Kamera ist alt."
+    },
+    {
+     "de": "Krimi",
+     "art": "der",
+     "pl": "Krimis",
+     "pos": "NOUN",
+     "fr": "roman/film policier",
+     "en": "crime story",
+     "ar": "رواية بوليسية",
+     "exDe": "Ich lese gern Krimis."
+    },
+    {
+     "de": "lecker",
+     "pos": "ADJECTIVE",
+     "fr": "délicieux",
+     "en": "tasty",
+     "ar": "بنين",
+     "exDe": "Das Essen war lecker."
+    },
+    {
+     "de": "schon einmal",
+     "pos": "ADVERB",
+     "fr": "déjà (une fois)",
+     "en": "ever, once before",
+     "ar": "من قبل",
+     "exDe": "Warst du schon einmal in Berlin?"
+    }
+   ]
+  },
+  "passe-sante-travail/perfekt-sein": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Retour de voyage",
+      "en": "Back from a trip",
+      "ar": "الرجوع من السفر"
+     },
+     "text": "Nils: Farah, da bist du ja! Wie war die Reise?\nFarah: Schön, aber lang! Ich bin am Montag nach Tunis geflogen und gestern zurückgekommen.\nNils: Bist du die ganze Zeit in Tunis geblieben?\nFarah: Nein, ich bin mit dem Zug nach Sousse gefahren. Dort sind wir jeden Tag geschwommen.\nNils: Und was ist mit deinem Arm passiert?\nFarah: Ach, ich bin vom Fahrrad gefallen. Es ist nicht schlimm.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Comment est-elle allée à Sousse ?",
+        "en": "How did she get to Sousse?",
+        "ar": "كيفاش مشات لسوسة؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein, ich bin mit dem Zug nach Sousse gefahren. »",
+        "en": "In the text: “Nein, ich bin mit dem Zug nach Sousse gefahren.”",
+        "ar": "في النص: «Nein, ich bin mit dem Zug nach Sousse gefahren.»"
+       },
+       "opts": [
+        "mit dem Fahrrad",
+        "mit dem Flugzeug",
+        "mit dem Zug"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qu’est-il arrivé à Farah ?",
+        "en": "What happened to Farah?",
+        "ar": "شنوّة صار لفرح؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ach, ich bin vom Fahrrad gefallen. »",
+        "en": "In the text: “Ach, ich bin vom Fahrrad gefallen.”",
+        "ar": "في النص: «Ach, ich bin vom Fahrrad gefallen.»"
+       },
+       "opts": [
+        {
+         "fr": "Elle est tombée de vélo.",
+         "en": "She fell off a bike.",
+         "ar": "طاحت من البسكلات."
+        },
+        {
+         "fr": "Elle a raté son avion.",
+         "en": "She missed her flight.",
+         "ar": "فاتتها الطيّارة."
+        },
+        {
+         "fr": "Elle a perdu sa valise.",
+         "en": "She lost her suitcase.",
+         "ar": "ضيّعت فاليجتها."
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Farah ist gestern zurückgekommen.",
+        "en": "True or false? Farah ist gestern zurückgekommen.",
+        "ar": "صحيح ولا غالط؟ Farah ist gestern zurückgekommen."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « und gestern zurückgekommen. »",
+        "en": "In the text: “und gestern zurückgekommen.”",
+        "ar": "في النص: «und gestern zurückgekommen.»"
+       }
+      }
+     ],
+     "voices": {
+      "Nils": "m",
+      "Farah": "f"
+     },
+     "audio": "/audio/a1/perfekt-sein-1-5b405c23.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "La vie de Monsieur Haddad",
+      "en": "Mr Haddad’s life",
+      "ar": "حياة سي حدّاد"
+     },
+     "text": "Herr Haddad ist 1958 in Kairouan geboren. 1979 ist er allein nach Deutschland gekommen. Zuerst ist er zwei Jahre in Dortmund geblieben und hat in einer Fabrik gearbeitet. Dann ist er nach Mannheim umgezogen. Dort hat er seine Frau kennengelernt. Seine Kinder sind in Deutschland aufgewachsen. Jeden Sommer sind sie mit dem Schiff nach Tunesien gefahren. 2023 ist er in Rente gegangen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où M. Haddad a-t-il rencontré sa femme ?",
+        "en": "Where did Mr Haddad meet his wife?",
+        "ar": "وين تعرّف سي حدّاد على مرتو؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Dort hat er seine Frau kennengelernt. »",
+        "en": "In the text: “Dort hat er seine Frau kennengelernt.”",
+        "ar": "في النص: «Dort hat er seine Frau kennengelernt.»"
+       },
+       "opts": [
+        "in Kairouan",
+        "in Dortmund",
+        "in Mannheim"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "1979 ___ er nach Deutschland gekommen.",
+       "ans": [
+        [
+         "ist"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « 1979 ist er allein nach Deutschland gekommen. »",
+        "en": "In the text: “1979 ist er allein nach Deutschland gekommen.”",
+        "ar": "في النص: «1979 ist er allein nach Deutschland gekommen.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Comment allaient-ils en Tunisie ?",
+        "en": "How did they travel to Tunisia?",
+        "ar": "كيفاش كانو يمشيو لتونس؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Jeden Sommer sind sie mit dem Schiff nach Tunesien gefahren. »",
+        "en": "In the text: “Jeden Sommer sind sie mit dem Schiff nach Tunesien gefahren.”",
+        "ar": "في النص: «Jeden Sommer sind sie mit dem Schiff nach Tunesien gefahren.»"
+       },
+       "opts": [
+        "mit dem Flugzeug",
+        "mit dem Auto",
+        "mit dem Schiff"
+       ],
+       "ok": 2
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "zurückkommen",
+     "pos": "VERB",
+     "fr": "revenir",
+     "en": "to come back",
+     "ar": "يرجع",
+     "exDe": "Sie ist gestern zurückgekommen."
+    },
+    {
+     "de": "kennenlernen",
+     "pos": "VERB",
+     "fr": "faire la connaissance de",
+     "en": "to get to know",
+     "ar": "يتعرّف على",
+     "exDe": "Ich habe ihn in Köln kennengelernt."
+    },
+    {
+     "de": "aufwachsen",
+     "pos": "VERB",
+     "fr": "grandir",
+     "en": "to grow up",
+     "ar": "يكبر (يتربّى)",
+     "exDe": "Ich bin in Sfax aufgewachsen."
+    },
+    {
+     "de": "sterben",
+     "pos": "VERB",
+     "fr": "mourir",
+     "en": "to die",
+     "ar": "يموت",
+     "exDe": "Mein Opa ist 2010 gestorben."
+    },
+    {
+     "de": "ausgehen",
+     "pos": "VERB",
+     "fr": "sortir",
+     "en": "to go out",
+     "ar": "يخرج (يسهر)",
+     "exDe": "Gestern sind wir ausgegangen."
+    },
+    {
+     "de": "Schiff",
+     "art": "das",
+     "pl": "Schiffe",
+     "pos": "NOUN",
+     "fr": "bateau",
+     "en": "ship",
+     "ar": "باطو",
+     "exDe": "Das Schiff fährt nach Tunis."
+    },
+    {
+     "de": "Fabrik",
+     "art": "die",
+     "pl": "Fabriken",
+     "pos": "NOUN",
+     "fr": "usine",
+     "en": "factory",
+     "ar": "معمل",
+     "exDe": "Er arbeitet in einer Fabrik."
+    },
+    {
+     "de": "Rente",
+     "art": "die",
+     "pl": "Renten",
+     "pos": "NOUN",
+     "fr": "retraite",
+     "en": "pension, retirement",
+     "ar": "التقاعد",
+     "exDe": "Er ist in Rente."
+    },
+    {
+     "de": "Reise",
+     "art": "die",
+     "pl": "Reisen",
+     "pos": "NOUN",
+     "fr": "voyage",
+     "en": "trip",
+     "ar": "سفرة",
+     "exDe": "Die Reise war schön."
+    },
+    {
+     "de": "Arm",
+     "art": "der",
+     "pl": "Arme",
+     "pos": "NOUN",
+     "fr": "bras",
+     "en": "arm",
+     "ar": "ذراع",
+     "exDe": "Mein Arm tut weh."
+    },
+    {
+     "de": "Ticket",
+     "art": "das",
+     "pl": "Tickets",
+     "pos": "NOUN",
+     "fr": "billet",
+     "en": "ticket",
+     "ar": "تذكرة",
+     "exDe": "Hast du dein Ticket?"
+    },
+    {
+     "de": "Gepäck",
+     "art": "das",
+     "pos": "NOUN",
+     "fr": "bagages",
+     "en": "luggage",
+     "ar": "الباقاج",
+     "exDe": "Wo ist dein Gepäck?"
+    },
+    {
+     "de": "endlich",
+     "pos": "ADVERB",
+     "fr": "enfin",
+     "en": "finally",
+     "ar": "أخيرا",
+     "exDe": "Endlich bist du da!"
+    }
+   ]
+  },
+  "passe-sante-travail/chez-le-medecin": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Chez la docteure",
+      "en": "At the doctor’s",
+      "ar": "عند الطبيبة"
+     },
+     "text": "Ärztin: Guten Tag. Was fehlt Ihnen?\nPatient: Ich habe seit drei Tagen Halsschmerzen und bin sehr müde.\nÄrztin: Haben Sie auch Fieber?\nPatient: Ja, gestern Abend neununddreißig Grad.\nÄrztin: Machen Sie bitte den Mund auf. Ja, der Hals ist rot. Sie haben eine Grippe. Nehmen Sie diese Tabletten dreimal am Tag und trinken Sie viel Tee.\nPatient: Kann ich arbeiten?\nÄrztin: Nein, Sie müssen eine Woche im Bett bleiben. Ich schreibe Sie krank.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Depuis quand le patient a-t-il mal ?",
+        "en": "How long has the patient been in pain?",
+        "ar": "من وقتاش المريض موجوع؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich habe seit drei Tagen Halsschmerzen und bin sehr müde. »",
+        "en": "In the text: “Ich habe seit drei Tagen Halsschmerzen und bin sehr müde.”",
+        "ar": "في النص: «Ich habe seit drei Tagen Halsschmerzen und bin sehr müde.»"
+       },
+       "opts": [
+        "seit einer Woche",
+        "seit gestern",
+        "seit drei Tagen"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien de fois par jour prendre les comprimés ?",
+        "en": "How many times a day should he take the tablets?",
+        "ar": "قدّاش من مرّة في النهار ياخذ الكاشيات؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nehmen Sie diese Tabletten dreimal am Tag »",
+        "en": "In the text: “Nehmen Sie diese Tabletten dreimal am Tag”",
+        "ar": "في النص: «Nehmen Sie diese Tabletten dreimal am Tag»"
+       },
+       "opts": [
+        "dreimal",
+        "zweimal",
+        "einmal"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Der Patient darf arbeiten.",
+        "en": "True or false? Der Patient darf arbeiten.",
+        "ar": "صحيح ولا غالط؟ Der Patient darf arbeiten."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein, Sie müssen eine Woche im Bett bleiben. »",
+        "en": "In the text: “Nein, Sie müssen eine Woche im Bett bleiben.”",
+        "ar": "في النص: «Nein, Sie müssen eine Woche im Bett bleiben.»"
+       }
+      }
+     ],
+     "voices": {
+      "Ärztin": "f",
+      "Patient": "m"
+     },
+     "audio": "/audio/a1/chez-le-medecin-1-b8a99438.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Conseils contre le rhume",
+      "en": "Advice for a cold",
+      "ar": "نصايح ضدّ البرد"
+     },
+     "text": "Sie haben Schnupfen und Husten? Das können Sie tun:\nBleiben Sie zu Hause und schlafen Sie viel. Trinken Sie Wasser oder Tee mit Honig. Essen Sie Obst. Gehen Sie nicht zum Sport. Waschen Sie oft Ihre Hände.\nHaben Sie über 39 Grad Fieber oder starke Schmerzen in der Brust? Dann gehen Sie sofort zum Arzt. Im Notfall rufen Sie 112 an.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que ne faut-il pas faire ?",
+        "en": "What should you not do?",
+        "ar": "شنوّة ما يلزمش تعمل؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Gehen Sie nicht zum Sport. »",
+        "en": "In the text: “Gehen Sie nicht zum Sport.”",
+        "ar": "في النص: «Gehen Sie nicht zum Sport.»"
+       },
+       "opts": [
+        "Sport machen",
+        "viel schlafen",
+        "Tee trinken"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel numéro appeler en urgence ?",
+        "en": "Which number do you call in an emergency?",
+        "ar": "شنوّة النومرو في الحالات الاستعجالية؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Im Notfall rufen Sie 112 an. »",
+        "en": "In the text: “Im Notfall rufen Sie 112 an.”",
+        "ar": "في النص: «Im Notfall rufen Sie 112 an.»"
+       },
+       "opts": [
+        "112",
+        "110",
+        "39"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Man soll oft die Hände waschen.",
+        "en": "True or false? Man soll oft die Hände waschen.",
+        "ar": "صحيح ولا غالط؟ Man soll oft die Hände waschen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Waschen Sie oft Ihre Hände. »",
+        "en": "In the text: “Waschen Sie oft Ihre Hände.”",
+        "ar": "في النص: «Waschen Sie oft Ihre Hände.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Hals",
+     "art": "der",
+     "pl": "Hälse",
+     "pos": "NOUN",
+     "fr": "gorge, cou",
+     "en": "throat, neck",
+     "ar": "قرجومة، رقبة",
+     "exDe": "Mein Hals tut weh."
+    },
+    {
+     "de": "Mund",
+     "art": "der",
+     "pl": "Münder",
+     "pos": "NOUN",
+     "fr": "bouche",
+     "en": "mouth",
+     "ar": "فمّ",
+     "exDe": "Machen Sie den Mund auf."
+    },
+    {
+     "de": "Nase",
+     "art": "die",
+     "pl": "Nasen",
+     "pos": "NOUN",
+     "fr": "nez",
+     "en": "nose",
+     "ar": "خشم",
+     "exDe": "Die Nase ist rot."
+    },
+    {
+     "de": "Auge",
+     "art": "das",
+     "pl": "Augen",
+     "pos": "NOUN",
+     "fr": "œil",
+     "en": "eye",
+     "ar": "عين",
+     "exDe": "Meine Augen sind müde."
+    },
+    {
+     "de": "Ohr",
+     "art": "das",
+     "pl": "Ohren",
+     "pos": "NOUN",
+     "fr": "oreille",
+     "en": "ear",
+     "ar": "وذن",
+     "exDe": "Mein Ohr tut weh."
+    },
+    {
+     "de": "Hand",
+     "art": "die",
+     "pl": "Hände",
+     "pos": "NOUN",
+     "fr": "main",
+     "en": "hand",
+     "ar": "يد",
+     "exDe": "Wasch dir die Hände!"
+    },
+    {
+     "de": "Bein",
+     "art": "das",
+     "pl": "Beine",
+     "pos": "NOUN",
+     "fr": "jambe",
+     "en": "leg",
+     "ar": "ساق",
+     "exDe": "Sein Bein ist gebrochen."
+    },
+    {
+     "de": "Zahn",
+     "art": "der",
+     "pl": "Zähne",
+     "pos": "NOUN",
+     "fr": "dent",
+     "en": "tooth",
+     "ar": "سنّة",
+     "exDe": "Mein Zahn tut weh."
+    },
+    {
+     "de": "Brust",
+     "art": "die",
+     "pl": "Brüste",
+     "pos": "NOUN",
+     "fr": "poitrine",
+     "en": "chest",
+     "ar": "صدر",
+     "exDe": "Er hat Schmerzen in der Brust."
+    },
+    {
+     "de": "Grippe",
+     "art": "die",
+     "pl": "Grippen",
+     "pos": "NOUN",
+     "fr": "grippe",
+     "en": "flu",
+     "ar": "قريب",
+     "exDe": "Ich habe die Grippe."
+    },
+    {
+     "de": "Schnupfen",
+     "art": "der",
+     "pos": "NOUN",
+     "fr": "rhume",
+     "en": "cold (runny nose)",
+     "ar": "رشح",
+     "exDe": "Hast du Schnupfen?"
+    },
+    {
+     "de": "Tablette",
+     "art": "die",
+     "pl": "Tabletten",
+     "pos": "NOUN",
+     "fr": "comprimé",
+     "en": "tablet",
+     "ar": "كاشي",
+     "exDe": "Nehmen Sie eine Tablette."
+    },
+    {
+     "de": "Medikament",
+     "art": "das",
+     "pl": "Medikamente",
+     "pos": "NOUN",
+     "fr": "médicament",
+     "en": "medicine",
+     "ar": "دواء",
+     "exDe": "Das Medikament hilft."
+    },
+    {
+     "de": "Notfall",
+     "art": "der",
+     "pl": "Notfälle",
+     "pos": "NOUN",
+     "fr": "urgence",
+     "en": "emergency",
+     "ar": "حالة استعجالية",
+     "exDe": "Das ist ein Notfall!"
+    },
+    {
+     "de": "gesund",
+     "pos": "ADJECTIVE",
+     "fr": "en bonne santé, sain",
+     "en": "healthy",
+     "ar": "صحيح، في صحّة",
+     "exDe": "Obst ist gesund."
+    },
+    {
+     "de": "Gute Besserung!",
+     "pos": "PHRASE",
+     "fr": "Bon rétablissement !",
+     "en": "Get well soon!",
+     "ar": "لا باس عليك!",
+     "exDe": "Gute Besserung, Frau Koch!"
+    }
+   ]
+  },
+  "passe-sante-travail/travail-et-metiers": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Quel est votre métier ?",
+      "en": "What do you do?",
+      "ar": "شنيّة خدمتك؟"
+     },
+     "text": "Kathrin: Was sind Sie von Beruf, Walid?\nWalid: Ich bin Elektriker. Und Sie?\nKathrin: Ich bin Verkäuferin in einem Schuhgeschäft, aber nur Teilzeit, zwanzig Stunden pro Woche.\nWalid: Ich arbeite Vollzeit. Um sieben fange ich auf der Baustelle an.\nKathrin: Gefällt Ihnen die Arbeit?\nWalid: Ja! Mein Chef ist fair und ich verdiene gut. Aber im Winter ist es kalt.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel est le métier de Walid ?",
+        "en": "What is Walid’s job?",
+        "ar": "شنيّة خدمة وليد؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich bin Elektriker. »",
+        "en": "In the text: “Ich bin Elektriker.”",
+        "ar": "في النص: «Ich bin Elektriker.»"
+       },
+       "opts": [
+        "Elektriker",
+        "Verkäufer",
+        "Chef"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien d’heures travaille Kathrin ?",
+        "en": "How many hours does Kathrin work?",
+        "ar": "قدّاش من ساعة تخدم كاترين؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « zwanzig Stunden pro Woche. »",
+        "en": "In the text: “zwanzig Stunden pro Woche.”",
+        "ar": "في النص: «zwanzig Stunden pro Woche.»"
+       },
+       "opts": [
+        "40 Stunden pro Woche",
+        "20 Stunden pro Woche",
+        "7 Stunden pro Tag"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Walid mag seine Arbeit.",
+        "en": "True or false? Walid mag seine Arbeit.",
+        "ar": "صحيح ولا غالط؟ Walid mag seine Arbeit."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja! Mein Chef ist fair und ich verdiene gut. »",
+        "en": "In the text: “Ja! Mein Chef ist fair und ich verdiene gut.”",
+        "ar": "في النص: «Ja! Mein Chef ist fair und ich verdiene gut.»"
+       }
+      }
+     ],
+     "voices": {
+      "Kathrin": "f",
+      "Walid": "m"
+     },
+     "audio": "/audio/a1/travail-et-metiers-1-5134ee6e.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Offres d’emploi",
+      "en": "Job ads",
+      "ar": "عروض شغل"
+     },
+     "text": "Bäckerei Huber sucht eine/n Verkäufer/in, Teilzeit, Arbeitszeit 5 bis 11 Uhr. Erfahrung nicht nötig.\nHotel Alpenblick sucht einen Koch / eine Köchin, Vollzeit, auch am Wochenende. Ausbildung und gutes Deutsch nötig. Zimmer im Hotel möglich.\nFirma Blitzsauber sucht Reinigungskräfte, abends, 14 Euro pro Stunde. Rufen Sie Frau Demir an: 0711 555 20.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel travail commence très tôt ?",
+        "en": "Which job starts very early?",
+        "ar": "أنا خدمة تبدا بكري برشا؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Bäckerei Huber sucht eine/n Verkäufer/in, Teilzeit, Arbeitszeit 5 bis 11 Uhr. »",
+        "en": "In the text: “Bäckerei Huber sucht eine/n Verkäufer/in, Teilzeit, Arbeitszeit 5 bis 11 Uhr.”",
+        "ar": "في النص: «Bäckerei Huber sucht eine/n Verkäufer/in, Teilzeit, Arbeitszeit 5 bis 11 Uhr.»"
+       },
+       "opts": [
+        "bei Blitzsauber",
+        "im Hotel",
+        "in der Bäckerei"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Im Hotel kann man auch wohnen.",
+        "en": "True or false? Im Hotel kann man auch wohnen.",
+        "ar": "صحيح ولا غالط؟ Im Hotel kann man auch wohnen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Zimmer im Hotel möglich. »",
+        "en": "In the text: “Zimmer im Hotel möglich.”",
+        "ar": "في النص: «Zimmer im Hotel möglich.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Für die Bäckerei braucht man Erfahrung.",
+        "en": "True or false? Für die Bäckerei braucht man Erfahrung.",
+        "ar": "صحيح ولا غالط؟ Für die Bäckerei braucht man Erfahrung."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Erfahrung nicht nötig. »",
+        "en": "In the text: “Erfahrung nicht nötig.”",
+        "ar": "في النص: «Erfahrung nicht nötig.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Elektriker",
+     "art": "der",
+     "pl": "Elektriker",
+     "pos": "NOUN",
+     "fr": "électricien",
+     "en": "electrician",
+     "ar": "تريسيان",
+     "exDe": "Der Elektriker kommt morgen."
+    },
+    {
+     "de": "Verkäuferin",
+     "art": "die",
+     "pl": "Verkäuferinnen",
+     "pos": "NOUN",
+     "fr": "vendeuse",
+     "en": "shop assistant",
+     "ar": "بيّاعة",
+     "exDe": "Die Verkäuferin hilft mir."
+    },
+    {
+     "de": "Mechaniker",
+     "art": "der",
+     "pl": "Mechaniker",
+     "pos": "NOUN",
+     "fr": "mécanicien",
+     "en": "mechanic",
+     "ar": "ميكانيسيان",
+     "exDe": "Der Mechaniker repariert das Auto."
+    },
+    {
+     "de": "Ingenieur",
+     "art": "der",
+     "pl": "Ingenieure",
+     "pos": "NOUN",
+     "fr": "ingénieur",
+     "en": "engineer",
+     "ar": "مهندس",
+     "exDe": "Mein Bruder ist Ingenieur."
+    },
+    {
+     "de": "Friseur",
+     "art": "der",
+     "pl": "Friseure",
+     "pos": "NOUN",
+     "fr": "coiffeur",
+     "en": "hairdresser",
+     "ar": "حجّام",
+     "exDe": "Ich gehe zum Friseur."
+    },
+    {
+     "de": "Polizist",
+     "art": "der",
+     "pl": "Polizisten",
+     "pos": "NOUN",
+     "fr": "policier",
+     "en": "police officer",
+     "ar": "بوليس",
+     "exDe": "Der Polizist hilft uns."
+    },
+    {
+     "de": "Bauarbeiter",
+     "art": "der",
+     "pl": "Bauarbeiter",
+     "pos": "NOUN",
+     "fr": "ouvrier du bâtiment",
+     "en": "construction worker",
+     "ar": "خدّام في البني",
+     "exDe": "Er ist Bauarbeiter."
+    },
+    {
+     "de": "Baustelle",
+     "art": "die",
+     "pl": "Baustellen",
+     "pos": "NOUN",
+     "fr": "chantier",
+     "en": "construction site",
+     "ar": "شانطي",
+     "exDe": "Er arbeitet auf der Baustelle."
+    },
+    {
+     "de": "Teilzeit",
+     "art": "die",
+     "pos": "NOUN",
+     "fr": "temps partiel",
+     "en": "part-time",
+     "ar": "نص وقت",
+     "exDe": "Sie arbeitet Teilzeit."
+    },
+    {
+     "de": "Arbeitszeit",
+     "art": "die",
+     "pl": "Arbeitszeiten",
+     "pos": "NOUN",
+     "fr": "horaires de travail",
+     "en": "working hours",
+     "ar": "وقت الخدمة",
+     "exDe": "Die Arbeitszeit ist gut."
+    },
+    {
+     "de": "von Beruf",
+     "pos": "PHRASE",
+     "fr": "de métier",
+     "en": "by profession",
+     "ar": "خدمتو",
+     "exDe": "Was sind Sie von Beruf?"
+    },
+    {
+     "de": "nötig",
+     "pos": "ADJECTIVE",
+     "fr": "nécessaire",
+     "en": "necessary",
+     "ar": "لازم",
+     "exDe": "Erfahrung ist nicht nötig."
+    }
+   ]
+  },
+  "agir-avec-la-langue/imperatif": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Recette : la salade",
+      "en": "Recipe: salad",
+      "ar": "وصفة: السلاطة"
+     },
+     "text": "Mutter: Leo, hilf mir bitte! Wasch die Tomaten und die Gurke.\nLeo: Fertig. Und jetzt?\nMutter: Schneide die Gurke klein. Sei vorsichtig mit dem Messer!\nLeo: Ja, Mama. Soll ich Salz nehmen?\nMutter: Ja, aber nimm nicht zu viel. Gib noch Öl und Zitrone dazu. Und jetzt ruf deine Schwester, wir essen!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que doit laver Leo ?",
+        "en": "What should Leo wash?",
+        "ar": "شنوّة يغسل ليو؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Wasch die Tomaten und die Gurke. »",
+        "en": "In the text: “Wasch die Tomaten und die Gurke.”",
+        "ar": "في النص: «Wasch die Tomaten und die Gurke.»"
+       },
+       "opts": [
+        "die Tomaten und die Gurke",
+        "die Teller",
+        "die Zitrone"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que dit la mère à propos du couteau ?",
+        "en": "What does the mother say about the knife?",
+        "ar": "شنوّة تقول الأم على السكّينة؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Sei vorsichtig mit dem Messer! »",
+        "en": "In the text: “Sei vorsichtig mit dem Messer!”",
+        "ar": "في النص: «Sei vorsichtig mit dem Messer!»"
+       },
+       "opts": [
+        "Leo soll es waschen.",
+        "Leo soll es nicht nehmen.",
+        "Leo soll vorsichtig sein."
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Leo soll viel Salz nehmen.",
+        "en": "True or false? Leo soll viel Salz nehmen.",
+        "ar": "صحيح ولا غالط؟ Leo soll viel Salz nehmen."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ja, aber nimm nicht zu viel. »",
+        "en": "In the text: “Ja, aber nimm nicht zu viel.”",
+        "ar": "في النص: «Ja, aber nimm nicht zu viel.»"
+       }
+      }
+     ],
+     "voices": {
+      "Mutter": "f",
+      "Leo": "m"
+     },
+     "audio": "/audio/a1/imperatif-1-edd5148a.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Consignes dans l’ascenseur",
+      "en": "Lift instructions",
+      "ar": "تعليمات في الأسونسور"
+     },
+     "text": "Der Aufzug steht? Bleiben Sie ruhig!\n1. Drücken Sie den gelben Knopf.\n2. Warten Sie auf die Antwort und sagen Sie Ihren Namen.\n3. Öffnen Sie nicht die Tür.\n4. Warten Sie auf Hilfe. Sie kommt in 20 Minuten.\nBei Feuer: Benutzen Sie nicht den Aufzug! Nehmen Sie die Treppe.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Sur quoi appuyer ?",
+        "en": "What should you press?",
+        "ar": "على شنوّة تنزل؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Drücken Sie den gelben Knopf. »",
+        "en": "In the text: “Drücken Sie den gelben Knopf.”",
+        "ar": "في النص: «Drücken Sie den gelben Knopf.»"
+       },
+       "opts": [
+        "auf die Tür",
+        "auf den roten Knopf",
+        "auf den gelben Knopf"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que faire en cas d’incendie ?",
+        "en": "What do you do if there is a fire?",
+        "ar": "شنوّة تعمل كي تصير حريقة؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Nehmen Sie die Treppe. »",
+        "en": "In the text: “Nehmen Sie die Treppe.”",
+        "ar": "في النص: «Nehmen Sie die Treppe.»"
+       },
+       "opts": [
+        "20 Minuten warten",
+        "den Aufzug nehmen",
+        "die Treppe nehmen"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Man soll die Tür öffnen.",
+        "en": "True or false? Man soll die Tür öffnen.",
+        "ar": "صحيح ولا غالط؟ Man soll die Tür öffnen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Öffnen Sie nicht die Tür. »",
+        "en": "In the text: “Öffnen Sie nicht die Tür.”",
+        "ar": "في النص: «Öffnen Sie nicht die Tür.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "schneiden",
+     "pos": "VERB",
+     "fr": "couper",
+     "en": "to cut",
+     "ar": "يقصّ",
+     "exDe": "Schneide die Tomaten!"
+    },
+    {
+     "de": "drücken",
+     "pos": "VERB",
+     "fr": "appuyer, pousser",
+     "en": "to press, to push",
+     "ar": "ينزل على، يدزّ",
+     "exDe": "Drücken Sie den Knopf."
+    },
+    {
+     "de": "benutzen",
+     "pos": "VERB",
+     "fr": "utiliser",
+     "en": "to use",
+     "ar": "يستعمل",
+     "exDe": "Benutzen Sie die Treppe."
+    },
+    {
+     "de": "holen",
+     "pos": "VERB",
+     "fr": "aller chercher",
+     "en": "to fetch",
+     "ar": "يجيب",
+     "exDe": "Hol bitte das Brot!"
+    },
+    {
+     "de": "aufpassen",
+     "pos": "VERB",
+     "fr": "faire attention",
+     "en": "to be careful",
+     "ar": "يردّ بالو",
+     "exDe": "Pass auf!"
+    },
+    {
+     "de": "sich setzen",
+     "pos": "VERB",
+     "fr": "s’asseoir",
+     "en": "to sit down",
+     "ar": "يقعد",
+     "exDe": "Setzen Sie sich bitte!"
+    },
+    {
+     "de": "vorsichtig",
+     "pos": "ADJECTIVE",
+     "fr": "prudent",
+     "en": "careful",
+     "ar": "حذر",
+     "exDe": "Sei vorsichtig!"
+    },
+    {
+     "de": "Gurke",
+     "art": "die",
+     "pl": "Gurken",
+     "pos": "NOUN",
+     "fr": "concombre",
+     "en": "cucumber",
+     "ar": "فقّوس",
+     "exDe": "Die Gurke ist grün."
+    },
+    {
+     "de": "Zitrone",
+     "art": "die",
+     "pl": "Zitronen",
+     "pos": "NOUN",
+     "fr": "citron",
+     "en": "lemon",
+     "ar": "قارص",
+     "exDe": "Tee mit Zitrone, bitte."
+    },
+    {
+     "de": "Knopf",
+     "art": "der",
+     "pl": "Knöpfe",
+     "pos": "NOUN",
+     "fr": "bouton",
+     "en": "button",
+     "ar": "فلسة، بوطونة",
+     "exDe": "Drück den Knopf!"
+    },
+    {
+     "de": "Treppe",
+     "art": "die",
+     "pl": "Treppen",
+     "pos": "NOUN",
+     "fr": "escalier",
+     "en": "stairs",
+     "ar": "دروج",
+     "exDe": "Nehmen Sie die Treppe."
+    },
+    {
+     "de": "Feuer",
+     "art": "das",
+     "pl": "Feuer",
+     "pos": "NOUN",
+     "fr": "feu",
+     "en": "fire",
+     "ar": "نار",
+     "exDe": "Feuer! Ruf die 112 an!"
+    }
+   ]
+  },
+  "agir-avec-la-langue/pronoms-mich-dir-ihn": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Un cadeau pour Papa",
+      "en": "A present for Dad",
+      "ar": "كادو لبابا"
+     },
+     "text": "Emil: Papa hat bald Geburtstag. Was schenken wir ihm?\nClara: Eine Krawatte?\nEmil: Nein, die gefällt ihm nicht. Er trägt sie nie.\nClara: Dann ein Kochbuch. Er kocht gern für uns.\nEmil: Gute Idee! Ich frage Mama. Sie kennt ihn am besten.\nClara: Ja, ruf sie an und sag ihr, es ist ein Geheimnis!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Pourquoi pas de cravate ?",
+        "en": "Why not a tie?",
+        "ar": "علاش موش كرافات؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein, die gefällt ihm nicht. »",
+        "en": "In the text: “Nein, die gefällt ihm nicht.”",
+        "ar": "في النص: «Nein, die gefällt ihm nicht.»"
+       },
+       "opts": [
+        {
+         "fr": "C’est trop cher.",
+         "en": "It is too expensive.",
+         "ar": "غالية برشا."
+        },
+        {
+         "fr": "Papa ne les aime pas.",
+         "en": "Dad doesn’t like them.",
+         "ar": "بابا ما يحبّهمش."
+        },
+        {
+         "fr": "Papa en a déjà dix.",
+         "en": "Dad already has ten.",
+         "ar": "بابا عندو عشرة."
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que vont-ils offrir ?",
+        "en": "What will they give?",
+        "ar": "شنوّة باش يهديوه؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Dann ein Kochbuch. »",
+        "en": "In the text: “Dann ein Kochbuch.”",
+        "ar": "في النص: «Dann ein Kochbuch.»"
+       },
+       "opts": [
+        "ein Kochbuch",
+        "einen Kuchen",
+        "eine Krawatte"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Papa soll nichts wissen.",
+        "en": "True or false? Papa soll nichts wissen.",
+        "ar": "صحيح ولا غالط؟ Papa soll nichts wissen."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « es ist ein Geheimnis! »",
+        "en": "In the text: “es ist ein Geheimnis!”",
+        "ar": "في النص: «es ist ein Geheimnis!»"
+       }
+      }
+     ],
+     "voices": {
+      "Emil": "m",
+      "Clara": "f"
+     },
+     "audio": "/audio/a1/pronoms-mich-dir-ihn-1-69c53601.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Mon amie Lotte",
+      "en": "My friend Lotte",
+      "ar": "صاحبتي لوتّه"
+     },
+     "text": "Ich kenne Lotte seit der Schule. Ich sehe sie nicht oft, denn sie wohnt jetzt in Kanada. Aber sie ruft mich jeden Sonntag an und ich erzähle ihr alles. Letztes Jahr war ich krank. Da hat sie mir jeden Tag geschrieben. Ihr Bruder Max wohnt noch hier. Ich treffe ihn manchmal und wir sprechen über sie. Ich danke ihr für alles!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quand Lotte appelle-t-elle ?",
+        "en": "When does Lotte call?",
+        "ar": "وقتاش تكلّم لوتّه؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Aber sie ruft mich jeden Sonntag an »",
+        "en": "In the text: “Aber sie ruft mich jeden Sonntag an”",
+        "ar": "في النص: «Aber sie ruft mich jeden Sonntag an»"
+       },
+       "opts": [
+        "einmal im Jahr",
+        "jeden Tag",
+        "jeden Sonntag"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "fill",
+       "q": "Lotte hat ___ jeden Tag geschrieben, denn ich war krank.",
+       "ans": [
+        [
+         "mir"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Da hat sie mir jeden Tag geschrieben. »",
+        "en": "In the text: “Da hat sie mir jeden Tag geschrieben.”",
+        "ar": "في النص: «Da hat sie mir jeden Tag geschrieben.»"
+       }
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Max wohnt auch in Kanada.",
+        "en": "True or false? Max wohnt auch in Kanada.",
+        "ar": "صحيح ولا غالط؟ Max wohnt auch in Kanada."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Ihr Bruder Max wohnt noch hier. »",
+        "en": "In the text: “Ihr Bruder Max wohnt noch hier.”",
+        "ar": "في النص: «Ihr Bruder Max wohnt noch hier.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "hassen",
+     "pos": "VERB",
+     "fr": "détester",
+     "en": "to hate",
+     "ar": "يكره",
+     "exDe": "Ich hasse Regen."
+    },
+    {
+     "de": "vermissen",
+     "pos": "VERB",
+     "fr": "manquer (à)",
+     "en": "to miss",
+     "ar": "يتوحّش",
+     "exDe": "Ich vermisse dich."
+    },
+    {
+     "de": "verzeihen",
+     "pos": "VERB",
+     "fr": "pardonner",
+     "en": "to forgive",
+     "ar": "يسامح",
+     "exDe": "Verzeih mir bitte!"
+    },
+    {
+     "de": "zuhören",
+     "pos": "VERB",
+     "fr": "écouter",
+     "en": "to listen",
+     "ar": "يسمع (ينصت)",
+     "exDe": "Hör mir bitte zu!"
+    },
+    {
+     "de": "Krawatte",
+     "art": "die",
+     "pl": "Krawatten",
+     "pos": "NOUN",
+     "fr": "cravate",
+     "en": "tie",
+     "ar": "كرافات",
+     "exDe": "Er trägt nie eine Krawatte."
+    },
+    {
+     "de": "Geheimnis",
+     "art": "das",
+     "pl": "Geheimnisse",
+     "pos": "NOUN",
+     "fr": "secret",
+     "en": "secret",
+     "ar": "سرّ",
+     "exDe": "Das ist ein Geheimnis."
+    },
+    {
+     "de": "Kochbuch",
+     "art": "das",
+     "pl": "Kochbücher",
+     "pos": "NOUN",
+     "fr": "livre de cuisine",
+     "en": "cookbook",
+     "ar": "كتاب طبخ",
+     "exDe": "Ich schenke ihm ein Kochbuch."
+    },
+    {
+     "de": "Das ist mir egal.",
+     "pos": "PHRASE",
+     "fr": "Ça m’est égal.",
+     "en": "I don’t care.",
+     "ar": "موش فارقة معايا.",
+     "exDe": "Pizza oder Pasta? Das ist mir egal."
+    },
+    {
+     "de": "Mir geht es gut.",
+     "pos": "PHRASE",
+     "fr": "Je vais bien.",
+     "en": "I am well.",
+     "ar": "أنا لاباس.",
+     "exDe": "Danke, mir geht es gut."
+    }
+   ]
+  },
+  "agir-avec-la-langue/negation-nicht-kein": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Le client difficile",
+      "en": "The difficult customer",
+      "ar": "الحريف الصعيب"
+     },
+     "text": "Kellnerin: Möchten Sie die Suppe?\nGast: Nein danke, ich mag keine Suppe.\nKellnerin: Vielleicht das Schnitzel?\nGast: Ich esse kein Schweinefleisch. Haben Sie nichts ohne Fleisch?\nKellnerin: Doch, natürlich! Nudeln mit Pilzen.\nGast: Pilze mag ich nicht so gern. Gibt es nicht auch Nudeln mit Käse?\nKellnerin: Doch. Und zu trinken?\nGast: Ein Wasser, aber bitte nicht zu kalt.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que prend finalement le client ?",
+        "en": "What does the customer have in the end?",
+        "ar": "شنوّة ياخذ الحريف في الآخر؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Gibt es nicht auch Nudeln mit Käse? … Doch. »",
+        "en": "In the text: “Gibt es nicht auch Nudeln mit Käse? … Doch.”",
+        "ar": "في النص: «Gibt es nicht auch Nudeln mit Käse? … Doch.»"
+       },
+       "opts": [
+        "Nudeln mit Käse",
+        "Nudeln mit Pilzen",
+        "Schnitzel"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Der Gast mag Suppe.",
+        "en": "True or false? Der Gast mag Suppe.",
+        "ar": "صحيح ولا غالط؟ Der Gast mag Suppe."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nein danke, ich mag keine Suppe. »",
+        "en": "In the text: “Nein danke, ich mag keine Suppe.”",
+        "ar": "في النص: «Nein danke, ich mag keine Suppe.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Comment veut-il son eau ?",
+        "en": "How does he want his water?",
+        "ar": "كيفاش يحبّ الماء؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ein Wasser, aber bitte nicht zu kalt. »",
+        "en": "In the text: “Ein Wasser, aber bitte nicht zu kalt.”",
+        "ar": "في النص: «Ein Wasser, aber bitte nicht zu kalt.»"
+       },
+       "opts": [
+        "sehr kalt",
+        "warm",
+        "nicht zu kalt"
+       ],
+       "ok": 2
+      }
+     ],
+     "voices": {
+      "Kellnerin": "f",
+      "Gast": "m"
+     },
+     "audio": "/audio/a1/negation-nicht-kein-1-8821f07c.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Ma semaine sans téléphone",
+      "en": "My week without a phone",
+      "ar": "جمعتي بلا تليفون"
+     },
+     "text": "Eine Woche kein Handy! Am Montag war es nicht leicht. Ich habe keine Nachrichten gelesen und niemand hat mich angerufen. Am Mittwoch habe ich den Bus nicht gefunden, denn ich hatte keinen Stadtplan. Aber ich habe besser geschlafen und zwei Bücher gelesen. Ich möchte mein Handy nicht verkaufen, aber im Schlafzimmer brauche ich es nicht mehr.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel problème a-t-il eu mercredi ?",
+        "en": "What was the problem on Wednesday?",
+        "ar": "شنيّة المشكلة نهار الأربعاء؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Am Mittwoch habe ich den Bus nicht gefunden »",
+        "en": "In the text: “Am Mittwoch habe ich den Bus nicht gefunden”",
+        "ar": "في النص: «Am Mittwoch habe ich den Bus nicht gefunden»"
+       },
+       "opts": [
+        {
+         "fr": "Il a perdu son téléphone.",
+         "en": "They lost their phone.",
+         "ar": "ضيّع تليفونو."
+        },
+        {
+         "fr": "Il n’a pas trouvé le bus.",
+         "en": "They did not find the bus.",
+         "ar": "ما لقاش الكار."
+        },
+        {
+         "fr": "Il a mal dormi.",
+         "en": "They slept badly.",
+         "ar": "ما رقدش بالباهي."
+        }
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Die Person hat besser geschlafen.",
+        "en": "True or false? Die Person hat besser geschlafen.",
+        "ar": "صحيح ولا غالط؟ Die Person hat besser geschlafen."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Aber ich habe besser geschlafen und zwei Bücher gelesen. »",
+        "en": "In the text: “Aber ich habe besser geschlafen und zwei Bücher gelesen.”",
+        "ar": "في النص: «Aber ich habe besser geschlafen und zwei Bücher gelesen.»"
+       }
+      },
+      {
+       "t": "fill",
+       "q": "Die Person hatte ___ Stadtplan.",
+       "ans": [
+        [
+         "keinen"
+        ]
+       ],
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « denn ich hatte keinen Stadtplan. »",
+        "en": "In the text: “denn ich hatte keinen Stadtplan.”",
+        "ar": "في النص: «denn ich hatte keinen Stadtplan.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Nudel",
+     "art": "die",
+     "pl": "Nudeln",
+     "pos": "NOUN",
+     "fr": "pâte, nouille",
+     "en": "noodle, pasta",
+     "ar": "مقرونة",
+     "exDe": "Ich esse gern Nudeln."
+    },
+    {
+     "de": "Pilz",
+     "art": "der",
+     "pl": "Pilze",
+     "pos": "NOUN",
+     "fr": "champignon",
+     "en": "mushroom",
+     "ar": "فقّاع",
+     "exDe": "Ich mag keine Pilze."
+    },
+    {
+     "de": "Schnitzel",
+     "art": "das",
+     "pl": "Schnitzel",
+     "pos": "NOUN",
+     "fr": "escalope",
+     "en": "schnitzel",
+     "ar": "إسكالوب",
+     "exDe": "Das Schnitzel ist groß."
+    },
+    {
+     "de": "Stadtplan",
+     "art": "der",
+     "pl": "Stadtpläne",
+     "pos": "NOUN",
+     "fr": "plan de ville",
+     "en": "city map",
+     "ar": "خريطة المدينة",
+     "exDe": "Ich habe keinen Stadtplan."
+    },
+    {
+     "de": "natürlich",
+     "pos": "ADVERB",
+     "fr": "bien sûr",
+     "en": "of course",
+     "ar": "بالطبيعة",
+     "exDe": "Natürlich helfe ich dir."
+    },
+    {
+     "de": "nirgends",
+     "pos": "ADVERB",
+     "fr": "nulle part",
+     "en": "nowhere",
+     "ar": "حتى بلاصة",
+     "exDe": "Ich finde ihn nirgends."
+    },
+    {
+     "de": "überhaupt nicht",
+     "pos": "ADVERB",
+     "fr": "pas du tout",
+     "en": "not at all",
+     "ar": "بالكل",
+     "exDe": "Das gefällt mir überhaupt nicht."
+    },
+    {
+     "de": "gar nichts",
+     "pos": "ADVERB",
+     "fr": "rien du tout",
+     "en": "nothing at all",
+     "ar": "حتى شي",
+     "exDe": "Ich verstehe gar nichts."
+    },
+    {
+     "de": "falsch",
+     "pos": "ADJECTIVE",
+     "fr": "faux",
+     "en": "wrong",
+     "ar": "غالط",
+     "exDe": "Die Antwort ist falsch."
+    },
+    {
+     "de": "leer",
+     "pos": "ADJECTIVE",
+     "fr": "vide",
+     "en": "empty",
+     "ar": "فارغ",
+     "exDe": "Die Flasche ist leer."
+    },
+    {
+     "de": "vegetarisch",
+     "pos": "ADJECTIVE",
+     "fr": "végétarien",
+     "en": "vegetarian",
+     "ar": "بلا لحم",
+     "exDe": "Haben Sie etwas Vegetarisches?"
+    },
+    {
+     "de": "Speisekarte",
+     "art": "die",
+     "pl": "Speisekarten",
+     "pos": "NOUN",
+     "fr": "carte, menu",
+     "en": "menu",
+     "ar": "المينو",
+     "exDe": "Die Speisekarte, bitte!"
+    },
+    {
+     "de": "Keine Ahnung!",
+     "pos": "PHRASE",
+     "fr": "Aucune idée !",
+     "en": "No idea!",
+     "ar": "ما عندي حتى فكرة!",
+     "exDe": "Wo ist er? Keine Ahnung!"
+    },
+    {
+     "de": "Das stimmt nicht.",
+     "pos": "PHRASE",
+     "fr": "Ce n’est pas vrai.",
+     "en": "That is not true.",
+     "ar": "موش صحيح.",
+     "exDe": "Nein, das stimmt nicht."
+    }
+   ]
+  },
+  "communiquer-au-quotidien/routine-et-frequence": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Une vie saine ?",
+      "en": "A healthy life?",
+      "ar": "حياة صحّية؟"
+     },
+     "text": "Reporterin: Herr Lutz, Sie sind neunzig und sehr fit. Was ist Ihr Geheimnis?\nHerr Lutz: Ich gehe jeden Morgen eine Stunde spazieren.\nReporterin: Auch im Winter?\nHerr Lutz: Immer! Und ich esse selten Fleisch, nur einmal pro Woche.\nReporterin: Rauchen Sie?\nHerr Lutz: Nie! Aber manchmal esse ich ein Stück Schokolade. Na ja, eigentlich ziemlich oft.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "À quelle fréquence se promène-t-il ?",
+        "en": "How often does he go for a walk?",
+        "ar": "قدّاش من مرّة يتمشّى؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich gehe jeden Morgen eine Stunde spazieren. »",
+        "en": "In the text: “Ich gehe jeden Morgen eine Stunde spazieren.”",
+        "ar": "في النص: «Ich gehe jeden Morgen eine Stunde spazieren.»"
+       },
+       "opts": [
+        "einmal pro Woche",
+        "jeden Morgen",
+        "nur im Sommer"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que mange-t-il rarement ?",
+        "en": "What does he rarely eat?",
+        "ar": "شنوّة ياكل نادر؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Und ich esse selten Fleisch, nur einmal pro Woche. »",
+        "en": "In the text: “Und ich esse selten Fleisch, nur einmal pro Woche.”",
+        "ar": "في النص: «Und ich esse selten Fleisch, nur einmal pro Woche.»"
+       },
+       "opts": [
+        "Schokolade",
+        "Fleisch",
+        "Obst"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Herr Lutz raucht manchmal.",
+        "en": "True or false? Herr Lutz raucht manchmal.",
+        "ar": "صحيح ولا غالط؟ Herr Lutz raucht manchmal."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Nie! »",
+        "en": "In the text: “Nie!”",
+        "ar": "في النص: «Nie!»"
+       }
+      }
+     ],
+     "voices": {
+      "Reporterin": "f",
+      "Herr Lutz": "m"
+     },
+     "audio": "/audio/a1/routine-et-frequence-1-d032bfaf.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Sondage dans la classe",
+      "en": "Class survey",
+      "ar": "سبر آراء في القسم"
+     },
+     "text": "Wie oft machen Sie das? Die Antworten von 20 Personen:\nKaffee trinken: 15 Personen täglich, 2 manchmal, 3 nie.\nKochen: 8 Personen jeden Tag, 10 nur am Wochenende, 2 nie.\nDeutsch sprechen außerhalb vom Kurs: 5 oft, 12 selten, 3 nie.\nUnsere Lehrerin sagt: „Sprechen Sie öfter Deutsch! Zehn Minuten pro Tag sind besser als zwei Stunden am Sonntag.“",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Combien de personnes ne cuisinent que le week-end ?",
+        "en": "How many people only cook at the weekend?",
+        "ar": "قدّاش من واحد يطيّب كان في الويكاند؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Kochen: 8 Personen jeden Tag, 10 nur am Wochenende, 2 nie. »",
+        "en": "In the text: “Kochen: 8 Personen jeden Tag, 10 nur am Wochenende, 2 nie.”",
+        "ar": "في النص: «Kochen: 8 Personen jeden Tag, 10 nur am Wochenende, 2 nie.»"
+       },
+       "opts": [
+        "8",
+        "10",
+        "2"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Die meisten sprechen selten Deutsch.",
+        "en": "True or false? Die meisten sprechen selten Deutsch.",
+        "ar": "صحيح ولا غالط؟ Die meisten sprechen selten Deutsch."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « 5 oft, 12 selten, 3 nie. »",
+        "en": "In the text: “5 oft, 12 selten, 3 nie.”",
+        "ar": "في النص: «5 oft, 12 selten, 3 nie.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que conseille la professeure ?",
+        "en": "What does the teacher advise?",
+        "ar": "شنوّة تنصح الأستاذة؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Zehn Minuten pro Tag sind besser als zwei Stunden am Sonntag. »",
+        "en": "In the text: “Zehn Minuten pro Tag sind besser als zwei Stunden am Sonntag.”",
+        "ar": "في النص: «Zehn Minuten pro Tag sind besser als zwei Stunden am Sonntag.»"
+       },
+       "opts": [
+        {
+         "fr": "boire moins de café",
+         "en": "drinking less coffee",
+         "ar": "تنقّص من القهوة"
+        },
+        {
+         "fr": "parler un peu chaque jour",
+         "en": "speaking a little every day",
+         "ar": "تحكي شويّة كل نهار"
+        },
+        {
+         "fr": "parler deux heures le dimanche",
+         "en": "speaking two hours on Sunday",
+         "ar": "تحكي ساعتين نهار الأحد"
+        }
+       ],
+       "ok": 1
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "täglich",
+     "pos": "ADVERB",
+     "fr": "quotidiennement",
+     "en": "daily",
+     "ar": "كل نهار",
+     "exDe": "Ich übe täglich."
+    },
+    {
+     "de": "zweimal",
+     "pos": "ADVERB",
+     "fr": "deux fois",
+     "en": "twice",
+     "ar": "مرّتين",
+     "exDe": "Ich dusche zweimal am Tag."
+    },
+    {
+     "de": "normalerweise",
+     "pos": "ADVERB",
+     "fr": "normalement",
+     "en": "normally",
+     "ar": "في العادة",
+     "exDe": "Normalerweise stehe ich um sieben auf."
+    },
+    {
+     "de": "ziemlich",
+     "pos": "ADVERB",
+     "fr": "assez, plutôt",
+     "en": "quite",
+     "ar": "شويّة برشا",
+     "exDe": "Das ist ziemlich teuer."
+    },
+    {
+     "de": "vormittags",
+     "pos": "ADVERB",
+     "fr": "le matin, en matinée",
+     "en": "in the mornings",
+     "ar": "قبل نص النهار",
+     "exDe": "Vormittags arbeite ich."
+    },
+    {
+     "de": "nachmittags",
+     "pos": "ADVERB",
+     "fr": "l’après-midi",
+     "en": "in the afternoons",
+     "ar": "بعد الظهر",
+     "exDe": "Nachmittags lerne ich."
+    },
+    {
+     "de": "Schokolade",
+     "art": "die",
+     "pl": "Schokoladen",
+     "pos": "NOUN",
+     "fr": "chocolat",
+     "en": "chocolate",
+     "ar": "شكلاطة",
+     "exDe": "Ich liebe Schokolade."
+    },
+    {
+     "de": "Stück",
+     "art": "das",
+     "pl": "Stücke",
+     "pos": "NOUN",
+     "fr": "morceau",
+     "en": "piece",
+     "ar": "طرف",
+     "exDe": "Ein Stück Kuchen, bitte."
+    },
+    {
+     "de": "joggen",
+     "pos": "VERB",
+     "fr": "faire du jogging",
+     "en": "to jog",
+     "ar": "يجري",
+     "exDe": "Sie joggt jeden Morgen."
+    },
+    {
+     "de": "sich duschen",
+     "pos": "VERB",
+     "fr": "se doucher",
+     "en": "to have a shower",
+     "ar": "يدوّش",
+     "exDe": "Ich dusche mich abends."
+    },
+    {
+     "de": "fit",
+     "pos": "ADJECTIVE",
+     "fr": "en forme",
+     "en": "fit",
+     "ar": "في فورمة",
+     "exDe": "Herr Lutz ist sehr fit."
+    },
+    {
+     "de": "jeden Tag",
+     "pos": "PHRASE",
+     "fr": "chaque jour",
+     "en": "every day",
+     "ar": "كل نهار",
+     "exDe": "Ich lerne jeden Tag."
+    }
+   ]
+  },
+  "communiquer-au-quotidien/messages-et-emails": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Message sur le répondeur",
+      "en": "Voicemail message",
+      "ar": "ميساج على الريبوندور"
+     },
+     "text": "Hallo Jan, hier ist Monika aus dem Deutschkurs.\nLeider kann ich morgen nicht kommen, mein Sohn ist krank.\nKannst du mir bitte die Hausaufgaben schicken? Am besten per E-Mail.\nUnd sag bitte Frau Keller Bescheid.\nAm Mittwoch bin ich wieder da. Vielen Dank und bis dann!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Pourquoi Monika ne vient-elle pas ?",
+        "en": "Why isn’t Monika coming?",
+        "ar": "علاش مونيكا ما تجيش؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « mein Sohn ist krank. »",
+        "en": "In the text: “mein Sohn ist krank.”",
+        "ar": "في النص: «mein Sohn ist krank.»"
+       },
+       "opts": [
+        {
+         "fr": "Son fils est malade.",
+         "en": "Her son is ill.",
+         "ar": "ولدها مريض."
+        },
+        {
+         "fr": "Elle travaille.",
+         "en": "She is working.",
+         "ar": "تخدم."
+        },
+        {
+         "fr": "Elle est malade.",
+         "en": "She is ill.",
+         "ar": "هي مريضة."
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que demande-t-elle à Jan ?",
+        "en": "What does she ask Jan for?",
+        "ar": "شنوّة تطلب من يان؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Kannst du mir bitte die Hausaufgaben schicken? »",
+        "en": "In the text: “Kannst du mir bitte die Hausaufgaben schicken?”",
+        "ar": "في النص: «Kannst du mir bitte die Hausaufgaben schicken?»"
+       },
+       "opts": [
+        "die Hausaufgaben",
+        "ein Buch",
+        "die Telefonnummer"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Monika kommt am Dienstag wieder.",
+        "en": "True or false? Monika kommt am Dienstag wieder.",
+        "ar": "صحيح ولا غالط؟ Monika kommt am Dienstag wieder."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Am Mittwoch bin ich wieder da. »",
+        "en": "In the text: “Am Mittwoch bin ich wieder da.”",
+        "ar": "في النص: «Am Mittwoch bin ich wieder da.»"
+       }
+      }
+     ],
+     "voices": {
+      "": "f"
+     },
+     "audio": "/audio/a1/messages-et-emails-1-6a0307e7.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Un e-mail à l’école de langue",
+      "en": "An e-mail to the language school",
+      "ar": "إيمايل لمدرسة اللغات"
+     },
+     "text": "Betreff: Deutschkurs A2 im September\n\nSehr geehrte Damen und Herren,\nich möchte im September einen Deutschkurs A2 besuchen. Ich habe zwei Fragen: Wie viel kostet der Kurs und gibt es auch einen Abendkurs? Ich arbeite bis 17 Uhr. Die Prüfung A1 habe ich im Mai bestanden. Das Zeugnis schicke ich Ihnen mit dieser E-Mail.\nVielen Dank im Voraus für Ihre Antwort.\nMit freundlichen Grüßen\nAmal Gharbi",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que veut savoir Amal ?",
+        "en": "What does Amal want to know?",
+        "ar": "شنوّة تحبّ تعرف أمل؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Wie viel kostet der Kurs und gibt es auch einen Abendkurs? »",
+        "en": "In the text: “Wie viel kostet der Kurs und gibt es auch einen Abendkurs?”",
+        "ar": "في النص: «Wie viel kostet der Kurs und gibt es auch einen Abendkurs?»"
+       },
+       "opts": [
+        {
+         "fr": "la date de l’examen",
+         "en": "the exam date",
+         "ar": "تاريخ الامتحان"
+        },
+        {
+         "fr": "l’adresse de l’école",
+         "en": "the school’s address",
+         "ar": "عنوان المدرسة"
+        },
+        {
+         "fr": "le prix et s’il y a un cours du soir",
+         "en": "the price and whether there is an evening course",
+         "ar": "السوم وكان فمّا درس بالعشيّة"
+        }
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Amal hat schon die Prüfung A1.",
+        "en": "True or false? Amal hat schon die Prüfung A1.",
+        "ar": "صحيح ولا غالط؟ Amal hat schon die Prüfung A1."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Die Prüfung A1 habe ich im Mai bestanden. »",
+        "en": "In the text: “Die Prüfung A1 habe ich im Mai bestanden.”",
+        "ar": "في النص: «Die Prüfung A1 habe ich im Mai bestanden.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qu’y a-t-il en pièce jointe ?",
+        "en": "What is attached?",
+        "ar": "شنوّة الملف المصاحب؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Das Zeugnis schicke ich Ihnen mit dieser E-Mail. »",
+        "en": "In the text: “Das Zeugnis schicke ich Ihnen mit dieser E-Mail.”",
+        "ar": "في النص: «Das Zeugnis schicke ich Ihnen mit dieser E-Mail.»"
+       },
+       "opts": [
+        "die Rechnung",
+        "ein Foto",
+        "das Zeugnis"
+       ],
+       "ok": 2
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Betreff",
+     "art": "der",
+     "pl": "Betreffe",
+     "pos": "NOUN",
+     "fr": "objet (mail)",
+     "en": "subject",
+     "ar": "الموضوع",
+     "exDe": "Der Betreff fehlt."
+    },
+    {
+     "de": "Anhang",
+     "art": "der",
+     "pl": "Anhänge",
+     "pos": "NOUN",
+     "fr": "pièce jointe",
+     "en": "attachment",
+     "ar": "بيّاس جوانت",
+     "exDe": "Das Zeugnis ist im Anhang."
+    },
+    {
+     "de": "Gruß",
+     "art": "der",
+     "pl": "Grüße",
+     "pos": "NOUN",
+     "fr": "salutation",
+     "en": "greeting",
+     "ar": "سلام",
+     "exDe": "Viele Grüße aus Sfax!"
+    },
+    {
+     "de": "Bescheid sagen",
+     "pos": "PHRASE",
+     "fr": "prévenir",
+     "en": "to let someone know",
+     "ar": "يعلم",
+     "exDe": "Sag mir bitte Bescheid!"
+    },
+    {
+     "de": "im Voraus",
+     "pos": "PHRASE",
+     "fr": "à l’avance",
+     "en": "in advance",
+     "ar": "من توّة",
+     "exDe": "Vielen Dank im Voraus!"
+    },
+    {
+     "de": "Ich freue mich!",
+     "pos": "PHRASE",
+     "fr": "Je me réjouis !",
+     "en": "I am looking forward to it!",
+     "ar": "فرحان!",
+     "exDe": "Du kommst? Ich freue mich!"
+    },
+    {
+     "de": "wieder",
+     "pos": "ADVERB",
+     "fr": "de nouveau",
+     "en": "again",
+     "ar": "مرّة أخرى",
+     "exDe": "Am Mittwoch bin ich wieder da."
+    },
+    {
+     "de": "Anmeldung",
+     "art": "die",
+     "pl": "Anmeldungen",
+     "pos": "NOUN",
+     "fr": "inscription",
+     "en": "registration",
+     "ar": "تسجيل",
+     "exDe": "Die Anmeldung ist kostenlos."
+    },
+    {
+     "de": "Passwort",
+     "art": "das",
+     "pl": "Passwörter",
+     "pos": "NOUN",
+     "fr": "mot de passe",
+     "en": "password",
+     "ar": "مودباس",
+     "exDe": "Ich habe mein Passwort vergessen."
+    }
+   ]
+  },
+  "communiquer-au-quotidien/fetes-et-voeux": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "L’anniversaire surprise",
+      "en": "The surprise birthday",
+      "ar": "عيد الميلاد المفاجئ"
+     },
+     "text": "Alle: Überraschung! Herzlichen Glückwunsch zum Geburtstag, Selin!\nSelin: Oh, vielen Dank! Ihr seid verrückt!\nAlle: Hier ist dein Geschenk. Mach es auf!\nSelin: Eine Kette! Sie ist wunderschön. Und wer hat den Kuchen gebacken?\nAlle: Deine Mutter. Dreißig Kerzen, du musst alle ausblasen!\nSelin: Gut, aber dann tanzen wir!",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel âge a Selin ?",
+        "en": "How old is Selin?",
+        "ar": "قدّاش عمر سيلين؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Dreißig Kerzen, du musst alle ausblasen! »",
+        "en": "In the text: “Dreißig Kerzen, du musst alle ausblasen!”",
+        "ar": "في النص: «Dreißig Kerzen, du musst alle ausblasen!»"
+       },
+       "opts": [
+        "30",
+        "20",
+        "13"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Quel est le cadeau ?",
+        "en": "What is the present?",
+        "ar": "شنوّة الكادو؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Eine Kette! Sie ist wunderschön. »",
+        "en": "In the text: “Eine Kette! Sie ist wunderschön.”",
+        "ar": "في النص: «Eine Kette! Sie ist wunderschön.»"
+       },
+       "opts": [
+        "eine Kerze",
+        "ein Kuchen",
+        "eine Kette"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Die Mutter hat den Kuchen gemacht.",
+        "en": "True or false? Die Mutter hat den Kuchen gemacht.",
+        "ar": "صحيح ولا غالط؟ Die Mutter hat den Kuchen gemacht."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Und wer hat den Kuchen gebacken? … Deine Mutter. »",
+        "en": "In the text: “Und wer hat den Kuchen gebacken? … Deine Mutter.”",
+        "ar": "في النص: «Und wer hat den Kuchen gebacken? … Deine Mutter.»"
+       }
+      }
+     ],
+     "voices": {
+      "Alle": "m",
+      "Selin": "f"
+     },
+     "audio": "/audio/a1/fetes-et-voeux-1-87e3d7f3.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Les fêtes chez nous",
+      "en": "Celebrations at home",
+      "ar": "الأعياد عندنا"
+     },
+     "text": "Familie Mansour lebt in Hannover. Im Ramadan fasten die Eltern und abends essen alle zusammen. Zum Zuckerfest bekommen die Kinder neue Kleidung und Geld. Im Dezember feiern ihre deutschen Freunde Weihnachten. Sie laden die Familie ein und alle essen Plätzchen. An Silvester sehen sie zusammen das Feuerwerk. „Wir haben doppelt so viele Feste“, sagt Tochter Lina und lacht.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que reçoivent les enfants à l’Aïd ?",
+        "en": "What do the children get at Eid?",
+        "ar": "شنوّة ياخذو الصغار في العيد؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Zum Zuckerfest bekommen die Kinder neue Kleidung und Geld. »",
+        "en": "In the text: “Zum Zuckerfest bekommen die Kinder neue Kleidung und Geld.”",
+        "ar": "في النص: «Zum Zuckerfest bekommen die Kinder neue Kleidung und Geld.»"
+       },
+       "opts": [
+        "Plätzchen",
+        "neue Kleidung und Geld",
+        "Bücher"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que regardent-ils au Nouvel An ?",
+        "en": "What do they watch on New Year’s Eve?",
+        "ar": "شنوّة يتفرّجو في راس العام؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « An Silvester sehen sie zusammen das Feuerwerk. »",
+        "en": "In the text: “An Silvester sehen sie zusammen das Feuerwerk.”",
+        "ar": "في النص: «An Silvester sehen sie zusammen das Feuerwerk.»"
+       },
+       "opts": [
+        "einen Film",
+        "ein Konzert",
+        "das Feuerwerk"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Lina findet viele Feste schlecht.",
+        "en": "True or false? Lina findet viele Feste schlecht.",
+        "ar": "صحيح ولا غالط؟ Lina findet viele Feste schlecht."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « „Wir haben doppelt so viele Feste“, sagt Tochter Lina und lacht. »",
+        "en": "In the text: “„Wir haben doppelt so viele Feste“, sagt Tochter Lina und lacht.”",
+        "ar": "في النص: «„Wir haben doppelt so viele Feste“, sagt Tochter Lina und lacht.»"
+       }
+      }
+     ]
+    }
+   ],
+   "vocab": [
+    {
+     "de": "Kette",
+     "art": "die",
+     "pl": "Ketten",
+     "pos": "NOUN",
+     "fr": "collier, chaîne",
+     "en": "necklace, chain",
+     "ar": "سنسلة",
+     "exDe": "Die Kette ist aus Gold."
+    },
+    {
+     "de": "Kerze",
+     "art": "die",
+     "pl": "Kerzen",
+     "pos": "NOUN",
+     "fr": "bougie",
+     "en": "candle",
+     "ar": "شمعة",
+     "exDe": "Zehn Kerzen sind auf dem Kuchen."
+    },
+    {
+     "de": "Feuerwerk",
+     "art": "das",
+     "pl": "Feuerwerke",
+     "pos": "NOUN",
+     "fr": "feu d’artifice",
+     "en": "fireworks",
+     "ar": "ألعاب نارية",
+     "exDe": "Das Feuerwerk beginnt um zwölf."
+    },
+    {
+     "de": "Zuckerfest",
+     "art": "das",
+     "pl": "Zuckerfeste",
+     "pos": "NOUN",
+     "fr": "l’Aïd el-Fitr",
+     "en": "Eid al-Fitr",
+     "ar": "عيد الفطر",
+     "exDe": "Zum Zuckerfest kommt die Familie."
+    },
+    {
+     "de": "Hochzeit",
+     "art": "die",
+     "pl": "Hochzeiten",
+     "pos": "NOUN",
+     "fr": "mariage",
+     "en": "wedding",
+     "ar": "عرس",
+     "exDe": "Die Hochzeit ist im Mai."
+    },
+    {
+     "de": "Party",
+     "art": "die",
+     "pl": "Partys",
+     "pos": "NOUN",
+     "fr": "fête",
+     "en": "party",
+     "ar": "حفلة",
+     "exDe": "Kommst du zur Party?"
+    },
+    {
+     "de": "Plätzchen",
+     "art": "das",
+     "pl": "Plätzchen",
+     "pos": "NOUN",
+     "fr": "biscuit, petit gâteau",
+     "en": "biscuit",
+     "ar": "بسكوي",
+     "exDe": "Oma backt Plätzchen."
+    },
+    {
+     "de": "backen",
+     "pos": "VERB",
+     "fr": "cuire (au four)",
+     "en": "to bake",
+     "ar": "يطيّب في الفور",
+     "exDe": "Ich backe einen Kuchen."
+    },
+    {
+     "de": "Frohe Weihnachten!",
+     "pos": "PHRASE",
+     "fr": "Joyeux Noël !",
+     "en": "Merry Christmas!",
+     "ar": "نوال سعيد!",
+     "exDe": "Frohe Weihnachten, Familie Koch!"
+    },
+    {
+     "de": "Ein gutes neues Jahr!",
+     "pos": "PHRASE",
+     "fr": "Bonne année !",
+     "en": "Happy New Year!",
+     "ar": "عام سعيد!",
+     "exDe": "Ein gutes neues Jahr euch allen!"
+    },
+    {
+     "de": "Guten Appetit!",
+     "pos": "PHRASE",
+     "fr": "Bon appétit !",
+     "en": "Enjoy your meal!",
+     "ar": "شهيّة طيّبة!",
+     "exDe": "Das Essen ist fertig. Guten Appetit!"
+    },
+    {
+     "de": "verrückt",
+     "pos": "ADJECTIVE",
+     "fr": "fou",
+     "en": "crazy",
+     "ar": "مهبول",
+     "exDe": "Ihr seid verrückt!"
+    }
+   ]
+  },
+  "examen-a1/examen-final-a1": {
+   "passages": [
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Écoute 1 : annonce au supermarché",
+      "en": "Listening 1: supermarket announcement",
+      "ar": "سماع 1: إعلان في السوبيرمارشي"
+     },
+     "text": "Liebe Kundinnen und Kunden!\nHeute sind Äpfel und Birnen im Angebot: das Kilo nur einen Euro neunzig.\nIm ersten Stock finden Sie heute auch Schuhe für Kinder zum halben Preis.\nUnser Café ist wegen einer Reparatur geschlossen.\nWir haben heute bis zwanzig Uhr für Sie geöffnet.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qu’est-ce qui est à moitié prix ?",
+        "en": "What is half price?",
+        "ar": "شنوّة بنص السوم؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Im ersten Stock finden Sie heute auch Schuhe für Kinder zum halben Preis. »",
+        "en": "In the text: “Im ersten Stock finden Sie heute auch Schuhe für Kinder zum halben Preis.”",
+        "ar": "في النص: «Im ersten Stock finden Sie heute auch Schuhe für Kinder zum halben Preis.»"
+       },
+       "opts": [
+        "Kinderschuhe",
+        "Äpfel",
+        "Kaffee"
+       ],
+       "ok": 0
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Das Café ist geöffnet.",
+        "en": "True or false? Das Café ist geöffnet.",
+        "ar": "صحيح ولا غالط؟ Das Café ist geöffnet."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Unser Café ist wegen einer Reparatur geschlossen. »",
+        "en": "In the text: “Unser Café ist wegen einer Reparatur geschlossen.”",
+        "ar": "في النص: «Unser Café ist wegen einer Reparatur geschlossen.»"
+       }
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Jusqu’à quelle heure est-ce ouvert ?",
+        "en": "Until what time is it open?",
+        "ar": "إلى وقتاش محلول؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Wir haben heute bis zwanzig Uhr für Sie geöffnet. »",
+        "en": "In the text: “Wir haben heute bis zwanzig Uhr für Sie geöffnet.”",
+        "ar": "في النص: «Wir haben heute bis zwanzig Uhr für Sie geöffnet.»"
+       },
+       "opts": [
+        "19 Uhr",
+        "20 Uhr",
+        "21 Uhr"
+       ],
+       "ok": 1
+      }
+     ],
+     "voices": {
+      "": "m"
+     },
+     "audio": "/audio/a1/examen-final-a1-1-2e039e91.mp3"
+    },
+    {
+     "kind": "LISTENING",
+     "title": {
+      "fr": "Écoute 2 : deux amis",
+      "en": "Listening 2: two friends",
+      "ar": "سماع 2: زوز أصحاب"
+     },
+     "text": "Nora: Bilel, kommst du am Samstag mit ins Kino?\nBilel: Samstag kann ich nicht, da muss ich meinem Bruder beim Umzug helfen.\nNora: Und am Sonntag? Der Film beginnt um halb acht.\nBilel: Sonntag geht. Wo treffen wir uns?\nNora: Um sieben vor dem Kino. Ich habe die Karten schon gekauft.\nBilel: Super! Dann bezahle ich das Essen.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Pourquoi pas samedi ?",
+        "en": "Why not Saturday?",
+        "ar": "علاش موش السبت؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « da muss ich meinem Bruder beim Umzug helfen. »",
+        "en": "In the text: “da muss ich meinem Bruder beim Umzug helfen.”",
+        "ar": "في النص: «da muss ich meinem Bruder beim Umzug helfen.»"
+       },
+       "opts": [
+        {
+         "fr": "Il aide son frère à déménager.",
+         "en": "He is helping his brother move.",
+         "ar": "يعاون خوه في النقلة."
+        },
+        {
+         "fr": "Il travaille.",
+         "en": "He is working.",
+         "ar": "يخدم."
+        },
+        {
+         "fr": "Il va au cinéma avec son frère.",
+         "en": "He is going to the cinema with his brother.",
+         "ar": "يمشي للسينما مع خوه."
+        }
+       ],
+       "ok": 0
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "À quelle heure se retrouvent-ils ?",
+        "en": "What time do they meet?",
+        "ar": "وقتاش يتقابلو؟"
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Um sieben vor dem Kino. »",
+        "en": "In the text: “Um sieben vor dem Kino.”",
+        "ar": "في النص: «Um sieben vor dem Kino.»"
+       },
+       "opts": [
+        "um 20.30 Uhr",
+        "um 19.30 Uhr",
+        "um 19 Uhr"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Nora hat schon Karten.",
+        "en": "True or false? Nora hat schon Karten.",
+        "ar": "صحيح ولا غالط؟ Nora hat schon Karten."
+       },
+       "skill": "LISTENING",
+       "why": {
+        "fr": "Dans le texte : « Ich habe die Karten schon gekauft. »",
+        "en": "In the text: “Ich habe die Karten schon gekauft.”",
+        "ar": "في النص: «Ich habe die Karten schon gekauft.»"
+       }
+      }
+     ],
+     "voices": {
+      "Bilel": "m",
+      "Nora": "f"
+     },
+     "audio": "/audio/a1/examen-final-a1-2-07dc1209.mp3"
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Lecture 1 : un e-mail",
+      "en": "Reading 1: an e-mail",
+      "ar": "قراية 1: إيمايل"
+     },
+     "text": "Liebe Hannah,\nvielen Dank für deine Einladung! Ich komme sehr gern zu deiner Hochzeit. Leider kann mein Mann nicht mitkommen, er muss arbeiten. Aber darf ich meine Tochter mitbringen? Sie ist vier. Wir fahren am Freitag mit dem Zug und kommen um 16 Uhr an. Kannst du uns vom Bahnhof abholen? Und hast du eine Idee für ein billiges Hotel?\nLiebe Grüße\nSamia",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Qui vient avec Samia ?",
+        "en": "Who is coming with Samia?",
+        "ar": "شكون يجي مع سامية؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Aber darf ich meine Tochter mitbringen? »",
+        "en": "In the text: “Aber darf ich meine Tochter mitbringen?”",
+        "ar": "في النص: «Aber darf ich meine Tochter mitbringen?»"
+       },
+       "opts": [
+        "ihr Mann",
+        "ihre Tochter",
+        "niemand"
+       ],
+       "ok": 1
+      },
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Que demande Samia à Hannah ?",
+        "en": "What does Samia ask Hannah to do?",
+        "ar": "شنوّة تطلب سامية من هانّا؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Kannst du uns vom Bahnhof abholen? »",
+        "en": "In the text: “Kannst du uns vom Bahnhof abholen?”",
+        "ar": "في النص: «Kannst du uns vom Bahnhof abholen?»"
+       },
+       "opts": [
+        {
+         "fr": "acheter un cadeau",
+         "en": "buy a present",
+         "ar": "تشري كادو"
+        },
+        {
+         "fr": "réserver un train",
+         "en": "book a train",
+         "ar": "تحجز ترينو"
+        },
+        {
+         "fr": "venir la chercher à la gare",
+         "en": "pick her up at the station",
+         "ar": "تجيها للمحطّة"
+        }
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": false,
+       "q": {
+        "fr": "Vrai ou faux ? Samia kommt am Samstag an.",
+        "en": "True or false? Samia kommt am Samstag an.",
+        "ar": "صحيح ولا غالط؟ Samia kommt am Samstag an."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Wir fahren am Freitag mit dem Zug und kommen um 16 Uhr an. »",
+        "en": "In the text: “Wir fahren am Freitag mit dem Zug und kommen um 16 Uhr an.”",
+        "ar": "في النص: «Wir fahren am Freitag mit dem Zug und kommen um 16 Uhr an.»"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "READING",
+     "title": {
+      "fr": "Lecture 2 : à la porte du cabinet",
+      "en": "Reading 2: on the surgery door",
+      "ar": "قراية 2: على باب الكابيني"
+     },
+     "text": "Praxis Dr. Sommer\nWir sind vom 5. bis 16. August im Urlaub. Brauchen Sie in dieser Zeit einen Arzt? Dann gehen Sie bitte zu Dr. Krause, Bergstraße 12. Er hat Montag bis Freitag von 8 bis 12 Uhr geöffnet. Rezepte bekommen Sie auch dort. Ab dem 19. August sind wir wieder für Sie da.",
+     "q": [
+      {
+       "t": "mc",
+       "q": {
+        "fr": "Où aller le 8 août ?",
+        "en": "Where do you go on 8 August?",
+        "ar": "وين تمشي نهار 8 أوت؟"
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Dann gehen Sie bitte zu Dr. Krause, Bergstraße 12. »",
+        "en": "In the text: “Dann gehen Sie bitte zu Dr. Krause, Bergstraße 12.”",
+        "ar": "في النص: «Dann gehen Sie bitte zu Dr. Krause, Bergstraße 12.»"
+       },
+       "opts": [
+        "zu Dr. Sommer",
+        "ins Krankenhaus",
+        "zu Dr. Krause"
+       ],
+       "ok": 2
+      },
+      {
+       "t": "tf",
+       "ok": true,
+       "q": {
+        "fr": "Vrai ou faux ? Dr. Krause arbeitet nur vormittags.",
+        "en": "True or false? Dr. Krause arbeitet nur vormittags.",
+        "ar": "صحيح ولا غالط؟ Dr. Krause arbeitet nur vormittags."
+       },
+       "skill": "READING",
+       "why": {
+        "fr": "Dans le texte : « Er hat Montag bis Freitag von 8 bis 12 Uhr geöffnet. »",
+        "en": "In the text: “Er hat Montag bis Freitag von 8 bis 12 Uhr geöffnet.”",
+        "ar": "في النص: «Er hat Montag bis Freitag von 8 bis 12 Uhr geöffnet.»"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -89,11 +89,6 @@
                   @for (r of media(); track r.id) {
                     <dp-media-player [resource]="r" />
                   }
-                } @else if (l.kind !== 'EXAM') {
-                  <div class="lp-novideo">
-                    <dp-icon name="video" [size]="20" />
-                    <span>{{ i18n.t('lesson.noVideo') }}</span>
-                  </div>
                 }
                 @if (l.explanation) {
                   <article class="dp-card lp-explain">
@@ -125,6 +120,9 @@
                       }
                     </ul>
                   </section>
+                }
+                @if (l.kind !== 'EXAM') {
+                  <dp-lesson-words [lessonId]="l.id" />
                 }
                 <section class="dp-card st-card" aria-labelledby="more-title">
                   <h2 id="more-title" class="st-card__title">
@@ -249,6 +247,9 @@
                     [label]="i18n.t('progress.label')"
                   />
                 </div>
+                @if (ex.passage; as p) {
+                  <dp-passage [passage]="p" />
+                }
                 <dp-exercise-player
                   [exercise]="ex"
                   [attempt]="practiceAttempt()"
@@ -322,6 +323,19 @@
                       · {{ i18n.t('lesson.result.pending') }}
                     }
                   </p>
+                  @if (isExam() && skillScores().length > 1) {
+                    <div class="lp-skills">
+                      <h3 class="dp-h3">{{ i18n.t('passage.bySkill') }}</h3>
+                      <ul>
+                        @for (s of skillScores(); track s.skill) {
+                          <li>
+                            <span>{{ i18n.t($any('skill.' + s.skill)) }}</span>
+                            <strong class="dp-num">{{ s.percent }}%</strong>
+                          </li>
+                        }
+                      </ul>
+                    </div>
+                  }
                   @if (res.lessonCompleted) {
                     <p class="lp-result__done">
                       <dp-icon name="circle-check" [size]="18" />
@@ -369,6 +383,9 @@
                     }}</span>
                   </div>
                   @for (ex of a.exercises; track ex.id; let i = $index) {
+                    @if (newPassage(i); as p) {
+                      <dp-passage [passage]="p" />
+                    }
                     <div class="dp-card lp-panel">
                       <span class="dp-eyebrow">{{
                         i18n.t('lesson.question', { n: i + 1, total: a.exercises.length })

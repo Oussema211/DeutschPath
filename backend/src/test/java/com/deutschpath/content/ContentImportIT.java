@@ -83,6 +83,17 @@ class ContentImportIT extends IntegrationTest {
             String.class);
         assertThat(englishUrl).isEqualTo("https://deutsch.lingolia.com/en/grammar/verbs/passive");
 
+        // Listening and reading: practice in lessons, part of the check in exams.
+        Integer listening = jdbc.queryForObject(
+            """
+            select count(*) from exercises x join lesson_passages p on p.id = x.passage_id
+            join lessons le on le.id = p.lesson_id
+            where p.kind = 'LISTENING' and x.skill = 'LISTENING' and x.objective_id is null
+              and (le.kind = 'EXAM') = (x.assessment_id is not null)
+            """,
+            Integer.class);
+        assertThat(listening).isGreaterThanOrEqualTo(50);
+
         // Re-importing the same pack changes nothing (idempotent, checksums).
         ContentImporter.Stats again = importer.importNow();
         assertThat(again.updated).isZero();

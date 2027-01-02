@@ -1,7 +1,8 @@
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
 import { forkJoin, map } from 'rxjs';
-import { ProgressApi, VocabularyApi } from '../../core/api/apis';
+import { ExerciseApi, ProgressApi, VocabularyApi } from '../../core/api/apis';
 import type { Rating, RevisionView, VocabCard } from '../../core/api/models';
 import { I18nService } from '../../core/i18n/i18n.service';
 import type { MessageKey } from '../../core/i18n/messages.fr';
@@ -59,6 +60,15 @@ export class RevisionPage {
   );
 
   protected readonly ratings = RATINGS;
+  /** Waiting mixed questions; null while unknown (the card then shows no number). */
+  protected readonly mixDue = signal<number | null>(null);
+
+  constructor() {
+    inject(ExerciseApi)
+      .review(1)
+      .pipe(takeUntilDestroyed())
+      .subscribe({ next: (r) => this.mixDue.set(r.due), error: () => undefined });
+  }
 
   // Session state
   protected readonly sessionId = signal<string | null>(null);

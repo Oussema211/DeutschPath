@@ -23,6 +23,7 @@ interface HubCard {
 }
 
 const CARDS: HubCard[] = [
+  { route: '/app/exams', icon: 'graduation-cap', tone: 'st-tone-green', title: 'mock.title', body: 'mock.card', ai: false },
   { route: '/app/games', icon: 'gamepad', tone: 'st-tone-amber', title: 'practice.card.games.title', body: 'practice.card.games.body', ai: false },
   { route: '/app/practice/writing', icon: 'pen-line', tone: 'st-tone-indigo', title: 'practice.card.writing.title', body: 'practice.card.writing.body', feature: 'WRITING', ai: true },
   { route: '/app/practice/speaking', icon: 'mic', tone: 'st-tone-coral', title: 'practice.card.speaking.title', body: 'practice.card.speaking.body', feature: 'SPEAKING', ai: true },

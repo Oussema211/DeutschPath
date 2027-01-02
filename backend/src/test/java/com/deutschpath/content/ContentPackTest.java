@@ -26,6 +26,8 @@ class ContentPackTest {
   /** Allowed by vocabulary_items_pos_ck. */
   private static final Set<String> POS =
       Set.of("NOUN", "VERB", "ADJECTIVE", "ADVERB", "PHRASE", "PRONOUN", "PREPOSITION", "NUMBER", "OTHER");
+  /** Present in the repository, absent when only the backend folder is built (Docker). */
+  private static final java.nio.file.Path WEB = java.nio.file.Path.of("..", "frontend", "public");
   private final ObjectMapper json = new ObjectMapper();
   private final List<String> errors = new ArrayList<>();
 
@@ -73,7 +75,12 @@ class ContentPackTest {
             if (!v.path("yt").asText("").matches("[A-Za-z0-9_-]{11}")) errors.add(where + ": invalid YouTube id");
             resource(v, where + ".video");
           }
-          if (!"EXAM".equals(lesson.path("kind").asText()) && lesson.path("video").isEmpty()) errors.add(where + ": no video");
+          // Theme lessons teach with their own listening and reading instead of a video.
+          boolean ownPassages = !lesson.path("passages").isEmpty();
+          if (ownPassages) passages(lesson, where, WEB);
+          if (!"EXAM".equals(lesson.path("kind").asText()) && lesson.path("video").isEmpty() && !ownPassages) {
+            errors.add(where + ": no video and no passages");
+          }
           if (lesson.path("links").isEmpty()) errors.add(where + ": no links to go further");
           for (JsonNode v : lesson.path("links")) {
             resource(v, where + ".links");
@@ -89,6 +96,110 @@ class ContentPackTest {
     for (String cefr : levels) if (!levelsWithExam.contains(cefr)) errors.add(cefr + ": level has no EXAM lesson");
     assertThat(lessons).isGreaterThan(0);
     assertThat(errors).as("content pack problems").isEmpty();
+  }
+
+  /** extra-*.json: passages and words added to existing lessons. */
+  @Test
+  void extrasAreCompleteAndTheirAudioExists() throws Exception {
+    PathMatchingResourcePatternResolver resolver = new PathMatchingResourcePatternResolver();
+    Set<String> lessons = new HashSet<>();
+    Set<String> words = new HashSet<>();
+    for (Resource f : resolver.getResources("classpath:content/level-*.json")) {
+      JsonNode level = json.readTree(f.getInputStream());
+      for (JsonNode m : level.path("modules")) {
+        for (JsonNode l : m.path("lessons")) {
+          String key = level.path("cefr").asText() + "/" + m.path("slug").asText() + "/" + l.path("slug").asText();
+          lessons.add(key);
+          l.path("vocab").forEach(w -> words.add(key + w.path("de").asText()));
+        }
+      }
+    }
+    java.nio.file.Path web = WEB;
+    Resource[] files = resolver.getResources("classpath:content/extra-*.json");
+    assertThat(files).isNotEmpty();
+    for (Resource f : files) {
+      JsonNode extra = json.readTree(f.getInputStream());
+      for (var e : extra.path("lessons").properties()) {
+        String where = extra.path("cefr").asText() + "/" + e.getKey();
+        if (!lessons.contains(where)) errors.add(where + ": no such lesson");
+        passages(e.getValue(), where, web);
+        for (JsonNode w : e.getValue().path("vocab")) {
+          String de = w.path("de").asText();
+          if (!words.add(where + de)) errors.add(where + ": word twice: " + de);
+          if (!POS.contains(w.path("pos").asText())) errors.add(where + ": part of speech of " + de);
+          for (String lang : LANGS) if (w.path(lang).asText("").isBlank()) errors.add(where + ": " + de + " without " + lang);
+        }
+      }
+    }
+    assertThat(errors).as("extra content problems").isEmpty();
+  }
+
+  /** Listening and reading of a lesson: text, questions of the right skill, an existing audio file. */
+  private void passages(JsonNode lesson, String where, java.nio.file.Path web) {
+    Set<String> kinds = new HashSet<>();
+    int p = 0;
+    for (JsonNode passage : lesson.path("passages")) {
+      String at = where + ".t" + (++p);
+      String kind = passage.path("kind").asText();
+      kinds.add(kind);
+      localized(passage.get("title"), at + ".title");
+      if (passage.path("text").asText("").isBlank()) errors.add(at + ": no text");
+      if (passage.path("q").size() < 2) errors.add(at + ": fewer than 2 questions");
+      int q = 0;
+      for (JsonNode x : passage.path("q")) {
+        exercise(x, at + "q" + (++q), 0);
+        if (!kind.equals(x.path("skill").asText())) errors.add(at + "q" + q + ": skill is not " + kind);
+      }
+      if ("LISTENING".equals(kind)) audio(passage, at, web);
+    }
+    if (!kinds.containsAll(Set.of("LISTENING", "READING"))) errors.add(where + ": needs listening and reading");
+  }
+
+  private void audio(JsonNode n, String at, java.nio.file.Path web) {
+    String audio = n.path("audio").asText("");
+    if (!audio.matches("/audio/[a-z0-9]+/[a-z0-9-]+\\.mp3")) errors.add(at + ": invalid audio '" + audio + "'");
+    else if (java.nio.file.Files.isDirectory(web) && !java.nio.file.Files.isRegularFile(web.resolve(audio.substring(1)))) {
+      errors.add(at + ": missing file " + audio + " (run tools/audio/make_audio.py)");
+    }
+  }
+
+  /** mock-*.json: number of questions per part, answer keys, audio, 100 points for writing and speaking. */
+  @Test
+  void mockExamsAreComplete() throws Exception {
+    java.util.Map<String, List<Integer>> counts = java.util.Map.of(
+        "B1/LESEN", List.of(6, 6, 7, 7, 4), "B1/HOEREN", List.of(10, 5, 7, 8),
+        "B2/LESEN", List.of(9, 6, 6, 6, 3), "B2/HOEREN", List.of(10, 6, 6, 8));
+    Resource[] files = new PathMatchingResourcePatternResolver().getResources("classpath:content/mock-*.json");
+    assertThat(files).hasSizeGreaterThanOrEqualTo(4);
+    for (Resource f : files) {
+      JsonNode exam = json.readTree(f.getInputStream());
+      String slug = exam.path("slug").asText();
+      localized(exam.get("title"), slug + ".title");
+      assertThat(exam.path("modules").findValuesAsText("skill")).containsExactly("LESEN", "HOEREN", "SCHREIBEN", "SPRECHEN");
+      for (JsonNode m : exam.path("modules")) {
+        String where = slug + "/" + m.path("skill").asText();
+        List<Integer> expected = counts.get(exam.path("cefr").asText() + "/" + m.path("skill").asText());
+        List<Integer> found = new ArrayList<>();
+        int points = 0;
+        for (JsonNode p : m.path("parts")) {
+          found.add(p.path("questions").size());
+          points += p.path("points").asInt();
+          if (p.path("instructions").asText().isBlank()) errors.add(where + ": no instructions");
+          if (expected == null && p.path("model").isEmpty()) errors.add(where + ": no model answer");
+          for (JsonNode b : p.path("blocks")) if (p.has("plays")) audio(b, where, WEB);
+          for (JsonNode q : p.path("questions")) {
+            JsonNode options = q.has("options") ? q.get("options") : p.path("options");
+            if (!options.findValuesAsText("key").contains(q.path("answer").asText())) {
+              errors.add(where + ": no such answer for " + q.path("question").asText());
+            }
+            if (q.path("block").asInt(-1) >= p.path("blocks").size()) errors.add(where + ": no such block");
+          }
+        }
+        if (expected != null && !expected.equals(found)) errors.add(where + ": questions per part " + found);
+        if (expected == null && points != 100) errors.add(where + ": " + points + " points");
+      }
+    }
+    assertThat(errors).as("mock exam problems").isEmpty();
   }
 
   /** Column limits of lesson_resources. */

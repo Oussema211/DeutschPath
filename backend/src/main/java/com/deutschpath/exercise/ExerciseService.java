@@ -9,6 +9,7 @@ import com.deutschpath.exercise.ExerciseDtos.Feedback;
 import com.deutschpath.exercise.ExerciseDtos.LastAnswer;
 import com.deutschpath.exercise.ExerciseDtos.ObjectiveRef;
 import com.deutschpath.exercise.ExerciseDtos.OptionView;
+import com.deutschpath.exercise.ExerciseDtos.Review;
 import com.deutschpath.progress.LearningRecorder;
 import com.deutschpath.progress.LearningRecorder.AnswerSignal;
 import com.deutschpath.progress.LearningRecorder.Outcome;
@@ -66,6 +67,24 @@ public class ExerciseService {
             : answers.latestPerExercise(userId, list.stream().map(e -> e.id).toList()).stream()
                 .collect(Collectors.toMap(a -> a.exerciseId, Function.identity()));
     return list.stream().map(e -> toView(e, last.get(e.id))).toList();
+  }
+
+  /** A round of mixed questions from completed lessons (see {@code findDueForReview}). */
+  @Transactional(readOnly = true)
+  public Review reviewFor(UUID userId, int limit) {
+    access.requireAccess(userId);
+    List<Object[]> rows = exercises.findDueForReview(userId, Instant.now(clock), Math.max(1, Math.min(limit, 30)));
+    if (rows.isEmpty()) return new Review(0, List.of());
+    List<UUID> ids = rows.stream().map(r -> UUID.fromString((String) r[0])).toList();
+    Map<UUID, Exercise> byId =
+        exercises.findWithDetails(ids).stream().collect(Collectors.toMap(e -> e.id, Function.identity()));
+    // Questions on the same text follow each other, so it is read or heard once.
+    Map<UUID, List<ExerciseView>> groups = new java.util.LinkedHashMap<>();
+    for (UUID id : ids) {
+      Exercise e = byId.get(id);
+      groups.computeIfAbsent(e.passage == null ? id : e.passage.id, k -> new ArrayList<>()).add(toView(e, null));
+    }
+    return new Review(((Number) rows.get(0)[1]).intValue(), groups.values().stream().flatMap(List::stream).toList());
   }
 
   @Transactional
@@ -134,7 +153,16 @@ public class ExerciseService {
     if (e.type == ExerciseType.FILL_BLANK && e.config.get("blanks") instanceof List<?> b) blankCount = b.size();
     return new ExerciseView(
         e.id, e.type.name(), e.localized(e.prompt, "prompt"), e.localized(e.instructions, "instructions"), e.skill.name(), e.points, e.position, e.objectiveId,
-        options, blankCount, last == null ? null : new LastAnswer(last.result.name(), last.createdAt));
+        options, blankCount, last == null ? null : new LastAnswer(last.result.name(), last.createdAt), passage(e));
+  }
+
+  private static ExerciseDtos.PassageView passage(Exercise e) {
+    Passage p = e.passage;
+    if (p == null) return null;
+    boolean hideTranscript = e.assessmentId != null && "LISTENING".equals(p.kind);
+    return new ExerciseDtos.PassageView(
+        p.id, p.kind, com.deutschpath.common.i18n.ContentLang.pick(p.title, p.translations, "title"),
+        hideTranscript ? null : p.german, p.audioUrl);
   }
 
   private static void shuffleAvoidingSolution(List<OptionView> list) {

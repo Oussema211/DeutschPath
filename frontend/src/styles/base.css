@@ -330,6 +330,13 @@ video {
   max-width: 520px;
   font-size: var(--text-small);
 }
+/* Wide tables scroll inside the card instead of widening the page on phones. */
+@media (max-width: 40rem) {
+  .dp-prose table {
+    display: block;
+    overflow-x: auto;
+  }
+}
 .dp-prose th,
 .dp-prose td {
   border: 1px solid var(--line);

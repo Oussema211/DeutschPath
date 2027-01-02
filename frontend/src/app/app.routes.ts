@@ -90,6 +90,11 @@ export const routes: Routes = [
         loadComponent: () => import('./features/student/revision').then((m) => m.RevisionPage),
       },
       {
+        path: 'revision/questions',
+        title: 'Questions mélangées · DeutschPath',
+        loadComponent: () => import('./features/student/mixed-review').then((m) => m.MixedReview),
+      },
+      {
         path: 'progress',
         title: 'Progrès · DeutschPath',
         loadComponent: () => import('./features/student/progress').then((m) => m.ProgressPage),
@@ -113,6 +118,16 @@ export const routes: Routes = [
         path: 'practice/drill',
         title: 'Exercices · DeutschPath',
         loadComponent: () => import('./features/practice/drill').then((m) => m.DrillPage),
+      },
+      {
+        path: 'exams',
+        title: 'Examens blancs · DeutschPath',
+        loadComponent: () => import('./features/exam/exams').then((m) => m.ExamsPage),
+      },
+      {
+        path: 'exams/:id',
+        title: 'Examen blanc · DeutschPath',
+        loadComponent: () => import('./features/exam/sitting').then((m) => m.SittingPage),
       },
       {
         path: 'library',

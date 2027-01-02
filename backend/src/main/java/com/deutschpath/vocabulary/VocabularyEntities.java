@@ -66,6 +66,9 @@ class VocabularyItem {
   @Column(name = "is_sample", nullable = false)
   boolean sample;
 
+  @Column(nullable = false)
+  Short position = 0;
+
   @Column(name = "created_at", nullable = false)
   Instant createdAt;
 

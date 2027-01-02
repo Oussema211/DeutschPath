@@ -1,0 +1,6177 @@
+{
+ "cefr": "B1",
+ "modules": [
+  {
+   "slug": "vocabulaire-culture-et-societe",
+   "title": {
+    "fr": "Vocabulaire B1 · Culture et société",
+    "en": "B1 vocabulary · Culture and society",
+    "ar": "كلمات B1 · الثقافة والمجتمع"
+   },
+   "description": {
+    "fr": "Fêtes, musique et livres, métiers, ville et vivre-ensemble : environ 250 mots pour donner son avis.",
+    "en": "Festivals, music and books, trades, city and community: about 250 words to give your opinion.",
+    "ar": "الأعياد، الموسيقى والكتب، المهن، المدينة والعيش مع بعضنا: تقريبا 250 كلمة باش تعطي رايك."
+   },
+   "lessons": [
+    {
+     "slug": "feste-und-braeuche",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "Fêtes et traditions",
+      "en": "Festivals and customs",
+      "ar": "الأعياد والعادات"
+     },
+     "summary": {
+      "fr": "46 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "46 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "46 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nEn Allemagne, souhaiter un anniversaire **en avance** porte malheur : attends le jour même. Celui qui fête paie souvent le gâteau ou les boissons. Invité chez quelqu’un, apporte un petit cadeau (fleurs, chocolats) et arrive à l’heure. Le **24 décembre** au soir, presque tout est fermé.\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nIn Germany, wishing someone a happy birthday **early** brings bad luck: wait for the day itself. The person celebrating often pays for the cake or drinks. As a guest, bring a small present (flowers, chocolates) and be on time. On the evening of **24 December** almost everything is closed.\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nفي ألمانيا كي تهنّي واحد بعيد ميلادو **قبل النهار** يقولو يجيب النحس: استنّى النهار بيدو. اللي يحتفل عادة هو اللي يخلّص القاتو ولا المشروبات. كي تكون ضيف هزّ كادو صغير (نوّار، شكلاطة) واوصل في الوقت. ليلة **24 ديسمبر** تقريبا كل شي مسكّر.\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : fêtes et traditions",
+        "en": "Understand and use the words of the topic: festivals and customs",
+        "ar": "تفهم وتستعمل كلمات الموضوع: الأعياد والعادات"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Wir stoßen auf das Brautpaar an!",
+       "fr": "Trinquons aux mariés !",
+       "en": "Let’s drink to the bride and groom!",
+       "ar": "نشربو في صحّة العرسان!"
+      },
+      {
+       "de": "Was wünschst du dir zum Geburtstag?",
+       "fr": "Que veux-tu pour ton anniversaire ?",
+       "en": "What would you like for your birthday?",
+       "ar": "شنوّة تحبّ في عيد ميلادك؟"
+      },
+      {
+       "de": "Das ist bei uns so üblich.",
+       "fr": "C’est l’usage chez nous.",
+       "en": "That’s the custom here.",
+       "ar": "هكاكا العادة عندنا."
+      },
+      {
+       "de": "Ich drücke dir die Daumen!",
+       "fr": "Je croise les doigts pour toi !",
+       "en": "I’ll keep my fingers crossed for you!",
+       "ar": "ندعيلك بالنجاح!"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Brauch",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Bräuche",
+       "fr": "coutume",
+       "en": "custom",
+       "ar": "عادة قديمة",
+       "exDe": "Das ist ein alter Brauch."
+      },
+      {
+       "de": "Ostern",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "Pâques",
+       "en": "Easter",
+       "ar": "عيد الفصح",
+       "exDe": "Zu Ostern suchen Kinder Eier."
+      },
+      {
+       "de": "Heiligabend",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Heiligabende",
+       "fr": "réveillon de Noël",
+       "en": "Christmas Eve",
+       "ar": "ليلة عيد الميلاد",
+       "exDe": "Am Heiligabend ist die Familie zusammen."
+      },
+      {
+       "de": "Weihnachtsbaum",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Weihnachtsbäume",
+       "fr": "sapin de Noël",
+       "en": "Christmas tree",
+       "ar": "شجرة عيد الميلاد",
+       "exDe": "Der Weihnachtsbaum leuchtet."
+      },
+      {
+       "de": "Weihnachtsmarkt",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Weihnachtsmärkte",
+       "fr": "marché de Noël",
+       "en": "Christmas market",
+       "ar": "سوق عيد الميلاد",
+       "exDe": "Auf dem Weihnachtsmarkt duftet es."
+      },
+      {
+       "de": "Karneval",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "carnaval",
+       "en": "carnival",
+       "ar": "كرنفال",
+       "exDe": "In Köln feiert man Karneval."
+      },
+      {
+       "de": "Kostüm",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Kostüme",
+       "fr": "costume, déguisement",
+       "en": "costume",
+       "ar": "لبسة تنكّر",
+       "exDe": "Dein Kostüm ist lustig."
+      },
+      {
+       "de": "Maske",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Masken",
+       "fr": "masque",
+       "en": "mask",
+       "ar": "ماسك",
+       "exDe": "Hinter der Maske war meine Schwester."
+      },
+      {
+       "de": "Kirche",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Kirchen",
+       "fr": "église",
+       "en": "church",
+       "ar": "كنيسة",
+       "exDe": "Die Kirche ist 800 Jahre alt."
+      },
+      {
+       "de": "Moschee",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Moscheen",
+       "fr": "mosquée",
+       "en": "mosque",
+       "ar": "جامع",
+       "exDe": "Die Moschee ist am Freitag voll."
+      },
+      {
+       "de": "Gebet",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Gebete",
+       "fr": "prière",
+       "en": "prayer",
+       "ar": "صلاة، دعاء",
+       "exDe": "Nach dem Gebet essen wir."
+      },
+      {
+       "de": "Gott",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Götter",
+       "fr": "dieu",
+       "en": "god",
+       "ar": "ربّي، إله",
+       "exDe": "Viele Menschen glauben an Gott."
+      },
+      {
+       "de": "Engel",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Engel",
+       "fr": "ange",
+       "en": "angel",
+       "ar": "ملاك",
+       "exDe": "Oben am Baum hängt ein Engel."
+      },
+      {
+       "de": "Glaube",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "foi, croyance",
+       "en": "faith",
+       "ar": "إيمان",
+       "exDe": "Der Glaube gibt ihr Kraft."
+      },
+      {
+       "de": "Christ",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Christen",
+       "fr": "chrétien",
+       "en": "Christian",
+       "ar": "مسيحي",
+       "exDe": "Er ist Christ."
+      },
+      {
+       "de": "Muslim",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Muslime",
+       "fr": "musulman",
+       "en": "Muslim",
+       "ar": "مسلم",
+       "exDe": "Muslime fasten im Ramadan."
+      },
+      {
+       "de": "Ramadan",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "ramadan",
+       "en": "Ramadan",
+       "ar": "رمضان",
+       "exDe": "Im Ramadan essen wir spät."
+      },
+      {
+       "de": "Gastgeber",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Gastgeber",
+       "fr": "hôte",
+       "en": "host",
+       "ar": "مول الدعوة",
+       "exDe": "Der Gastgeber begrüßt alle."
+      },
+      {
+       "de": "Jubiläum",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Jubiläen",
+       "fr": "anniversaire (institution)",
+       "en": "anniversary",
+       "ar": "ذكرى",
+       "exDe": "Die Firma feiert ihr Jubiläum."
+      },
+      {
+       "de": "Hochzeitstag",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Hochzeitstage",
+       "fr": "anniversaire de mariage",
+       "en": "wedding anniversary",
+       "ar": "ذكرى العرس",
+       "exDe": "Heute ist unser Hochzeitstag."
+      },
+      {
+       "de": "Festessen",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Festessen",
+       "fr": "repas de fête",
+       "en": "feast",
+       "ar": "ماكلة العيد",
+       "exDe": "Nach der Feier gab es ein Festessen."
+      },
+      {
+       "de": "Bonbon",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Bonbons",
+       "fr": "bonbon",
+       "en": "sweet",
+       "ar": "حلوة",
+       "exDe": "Die Kinder fangen Bonbons."
+      },
+      {
+       "de": "Süßigkeit",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Süßigkeiten",
+       "fr": "sucrerie",
+       "en": "sweet",
+       "ar": "حلويات",
+       "exDe": "Zu viele Süßigkeiten sind ungesund."
+      },
+      {
+       "de": "Luftballon",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Luftballons",
+       "fr": "ballon",
+       "en": "balloon",
+       "ar": "نفّاخة",
+       "exDe": "Der Luftballon ist geplatzt."
+      },
+      {
+       "de": "Strauß",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Sträuße",
+       "fr": "bouquet",
+       "en": "bouquet",
+       "ar": "باقة",
+       "exDe": "Er bringt einen Strauß Tulpen mit."
+      },
+      {
+       "de": "Einladungskarte",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Einladungskarten",
+       "fr": "carton d’invitation",
+       "en": "invitation card",
+       "ar": "كارت استدعاء",
+       "exDe": "Die Einladungskarte kam gestern."
+      },
+      {
+       "de": "Volksfest",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Volksfeste",
+       "fr": "fête populaire",
+       "en": "funfair",
+       "ar": "مهرجان شعبي",
+       "exDe": "Das Oktoberfest ist ein Volksfest."
+      },
+      {
+       "de": "Aberglaube",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "superstition",
+       "en": "superstition",
+       "ar": "خرافة",
+       "exDe": "Das ist nur Aberglaube."
+      },
+      {
+       "de": "Vollmond",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Vollmonde",
+       "fr": "pleine lune",
+       "en": "full moon",
+       "ar": "قمر كامل",
+       "exDe": "Bei Vollmond schläft er schlecht."
+      },
+      {
+       "de": "schmücken",
+       "pos": "VERB",
+       "fr": "décorer",
+       "en": "to decorate",
+       "ar": "يزيّن",
+       "exDe": "Wir schmücken das Haus."
+      },
+      {
+       "de": "anzünden",
+       "pos": "VERB",
+       "fr": "allumer (feu)",
+       "en": "to light",
+       "ar": "يشعّل",
+       "exDe": "Zünde bitte die Kerze an!"
+      },
+      {
+       "de": "anstoßen",
+       "pos": "VERB",
+       "fr": "trinquer",
+       "en": "to clink glasses",
+       "ar": "يقول صحّة",
+       "exDe": "Wir stoßen mit Saft an."
+      },
+      {
+       "de": "beten",
+       "pos": "VERB",
+       "fr": "prier",
+       "en": "to pray",
+       "ar": "يصلّي",
+       "exDe": "Sie betet fünfmal am Tag."
+      },
+      {
+       "de": "glauben an",
+       "pos": "VERB",
+       "fr": "croire en",
+       "en": "to believe in",
+       "ar": "يآمن بـ",
+       "exDe": "Glaubst du an Glück?"
+      },
+      {
+       "de": "sich verkleiden",
+       "pos": "VERB",
+       "fr": "se déguiser",
+       "en": "to dress up",
+       "ar": "يتنكّر",
+       "exDe": "Die Kinder verkleiden sich als Tiere."
+      },
+      {
+       "de": "überreichen",
+       "pos": "VERB",
+       "fr": "remettre (un cadeau)",
+       "en": "to hand over",
+       "ar": "يقدّم (هدية)",
+       "exDe": "Er überreicht ihr die Blumen."
+      },
+      {
+       "de": "verschenken",
+       "pos": "VERB",
+       "fr": "offrir, donner",
+       "en": "to give away",
+       "ar": "يهدي",
+       "exDe": "Ich verschenke gern Bücher."
+      },
+      {
+       "de": "platzen",
+       "pos": "VERB",
+       "fr": "éclater",
+       "en": "to burst",
+       "ar": "يتفرقع",
+       "exDe": "Der Reifen ist geplatzt."
+      },
+      {
+       "de": "duften",
+       "pos": "VERB",
+       "fr": "sentir bon",
+       "en": "to smell nice",
+       "ar": "ريحتو باهية",
+       "exDe": "Der Kaffee duftet wunderbar."
+      },
+      {
+       "de": "feierlich",
+       "pos": "ADJECTIVE",
+       "fr": "solennel",
+       "en": "solemn",
+       "ar": "رسمي، مهيب",
+       "exDe": "Es war ein feierlicher Moment."
+      },
+      {
+       "de": "festlich",
+       "pos": "ADJECTIVE",
+       "fr": "de fête",
+       "en": "festive",
+       "ar": "متاع عيد",
+       "exDe": "Der Tisch ist festlich gedeckt."
+      },
+      {
+       "de": "heilig",
+       "pos": "ADJECTIVE",
+       "fr": "saint, sacré",
+       "en": "holy",
+       "ar": "مقدّس",
+       "exDe": "Das ist ein heiliger Ort."
+      },
+      {
+       "de": "religiös",
+       "pos": "ADJECTIVE",
+       "fr": "religieux",
+       "en": "religious",
+       "ar": "متديّن",
+       "exDe": "Meine Großeltern sind sehr religiös."
+      },
+      {
+       "de": "traditionell",
+       "pos": "ADJECTIVE",
+       "fr": "traditionnel",
+       "en": "traditional",
+       "ar": "تقليدي",
+       "exDe": "Sie trägt ein traditionelles Kleid."
+      },
+      {
+       "de": "herzlich",
+       "pos": "ADJECTIVE",
+       "fr": "chaleureux",
+       "en": "warm, cordial",
+       "ar": "من القلب",
+       "exDe": "Der Empfang war sehr herzlich."
+      },
+      {
+       "de": "überwältigt",
+       "pos": "ADJECTIVE",
+       "fr": "bouleversé, comblé",
+       "en": "overwhelmed",
+       "ar": "متأثّر برشا",
+       "exDe": "Ich bin völlig überwältigt."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "die Süßigkeit",
+         {
+          "fr": "sucrerie",
+          "en": "sweet",
+          "ar": "حلويات"
+         }
+        ],
+        [
+         "der Muslim",
+         {
+          "fr": "musulman",
+          "en": "Muslim",
+          "ar": "مسلم"
+         }
+        ],
+        [
+         "glauben an",
+         {
+          "fr": "croire en",
+          "en": "to believe in",
+          "ar": "يآمن بـ"
+         }
+        ],
+        [
+         "der Weihnachtsbaum",
+         {
+          "fr": "sapin de Noël",
+          "en": "Christmas tree",
+          "ar": "شجرة عيد الميلاد"
+         }
+        ],
+        [
+         "das Kostüm",
+         {
+          "fr": "costume, déguisement",
+          "en": "costume",
+          "ar": "لبسة تنكّر"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "die Moschee",
+         {
+          "fr": "mosquée",
+          "en": "mosque",
+          "ar": "جامع"
+         }
+        ],
+        [
+         "duften",
+         {
+          "fr": "sentir bon",
+          "en": "to smell nice",
+          "ar": "ريحتو باهية"
+         }
+        ],
+        [
+         "das Ostern",
+         {
+          "fr": "Pâques",
+          "en": "Easter",
+          "ar": "عيد الفصح"
+         }
+        ],
+        [
+         "das Bonbon",
+         {
+          "fr": "bonbon",
+          "en": "sweet",
+          "ar": "حلوة"
+         }
+        ],
+        [
+         "der Vollmond",
+         {
+          "fr": "pleine lune",
+          "en": "full moon",
+          "ar": "قمر كامل"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "traditionell",
+         {
+          "fr": "traditionnel",
+          "en": "traditional",
+          "ar": "تقليدي"
+         }
+        ],
+        [
+         "herzlich",
+         {
+          "fr": "chaleureux",
+          "en": "warm, cordial",
+          "ar": "من القلب"
+         }
+        ],
+        [
+         "der Weihnachtsmarkt",
+         {
+          "fr": "marché de Noël",
+          "en": "Christmas market",
+          "ar": "سوق عيد الميلاد"
+         }
+        ],
+        [
+         "der Strauß",
+         {
+          "fr": "bouquet",
+          "en": "bouquet",
+          "ar": "باقة"
+         }
+        ],
+        [
+         "sich verkleiden",
+         {
+          "fr": "se déguiser",
+          "en": "to dress up",
+          "ar": "يتنكّر"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Heute ist unser ___. (anniversaire de mariage)",
+        "en": "Heute ist unser ___. (wedding anniversary)",
+        "ar": "Heute ist unser ___. (ذكرى العرس)"
+       },
+       "ans": [
+        [
+         "Hochzeitstag"
+        ]
+       ],
+       "why": {
+        "fr": "der Hochzeitstag = anniversaire de mariage. Heute ist unser Hochzeitstag.",
+        "en": "der Hochzeitstag = wedding anniversary. Heute ist unser Hochzeitstag.",
+        "ar": "der Hochzeitstag = ذكرى العرس. Heute ist unser Hochzeitstag."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Nach der Feier gab es ein ___. (repas de fête)",
+        "en": "Nach der Feier gab es ein ___. (feast)",
+        "ar": "Nach der Feier gab es ein ___. (ماكلة العيد)"
+       },
+       "ans": [
+        [
+         "Festessen"
+        ]
+       ],
+       "why": {
+        "fr": "das Festessen = repas de fête. Nach der Feier gab es ein Festessen.",
+        "en": "das Festessen = feast. Nach der Feier gab es ein Festessen.",
+        "ar": "das Festessen = ماكلة العيد. Nach der Feier gab es ein Festessen."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der ___ ist geplatzt. (ballon)",
+        "en": "Der ___ ist geplatzt. (balloon)",
+        "ar": "Der ___ ist geplatzt. (نفّاخة)"
+       },
+       "ans": [
+        [
+         "Luftballon"
+        ]
+       ],
+       "why": {
+        "fr": "der Luftballon = ballon. Der Luftballon ist geplatzt.",
+        "en": "der Luftballon = balloon. Der Luftballon ist geplatzt.",
+        "ar": "der Luftballon = نفّاخة. Der Luftballon ist geplatzt."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Oben am Baum hängt ein ___. (ange)",
+        "en": "Oben am Baum hängt ein ___. (angel)",
+        "ar": "Oben am Baum hängt ein ___. (ملاك)"
+       },
+       "ans": [
+        [
+         "Engel"
+        ]
+       ],
+       "why": {
+        "fr": "der Engel = ange. Oben am Baum hängt ein Engel.",
+        "en": "der Engel = angel. Oben am Baum hängt ein Engel.",
+        "ar": "der Engel = ملاك. Oben am Baum hängt ein Engel."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Wir ___ das Haus. (décorer)",
+        "en": "Wir ___ das Haus. (to decorate)",
+        "ar": "Wir ___ das Haus. (يزيّن)"
+       },
+       "ans": [
+        [
+         "schmücken"
+        ]
+       ],
+       "why": {
+        "fr": "schmücken = décorer. Wir schmücken das Haus.",
+        "en": "schmücken = to decorate. Wir schmücken das Haus.",
+        "ar": "schmücken = يزيّن. Wir schmücken das Haus."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die ___ ist 800 Jahre alt. (église)",
+        "en": "Die ___ ist 800 Jahre alt. (church)",
+        "ar": "Die ___ ist 800 Jahre alt. (كنيسة)"
+       },
+       "ans": [
+        [
+         "Kirche"
+        ]
+       ],
+       "why": {
+        "fr": "die Kirche = église. Die Kirche ist 800 Jahre alt.",
+        "en": "die Kirche = church. Die Kirche ist 800 Jahre alt.",
+        "ar": "die Kirche = كنيسة. Die Kirche ist 800 Jahre alt."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Deine deutsche Gastfamilie fragt, wie ihr zu Hause das Zuckerfest feiert. Schreib eine E-Mail: Was macht ihr am Morgen, was esst ihr, was bekommen die Kinder, und was gefällt dir am besten? (ca. 80 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Le carnaval de Cologne",
+        "en": "Carnival in Cologne",
+        "ar": "كرنفال كولونيا"
+       },
+       "text": "Reporter: Kölle Alaaf! Ich stehe mitten im Rosenmontagszug. Wer sind Sie denn?\nGisela: Ich bin die Gisela, siebzig Jahre alt und heute eine Biene. Ich war in meinem Leben bei jedem Umzug dabei!\nReporter: Und Sie? Ihr Kostüm ist ja fantastisch.\nOumaima: Ich bin Oumaima aus Monastir. Ich trage eine traditionelle Hochzeitstracht meiner Großmutter. Die Leute wollen ständig Fotos machen!\nReporter: Ist das Ihr erster Karneval?\nOumaima: Ja. Ich dachte immer, die Deutschen seien ernst. Und dann singen hier erwachsene Männer im Hasenkostüm!\nGisela: Fünf Tage lang ist bei uns alles erlaubt, na ja, fast alles. Am Aschermittwoch ist dann Schluss.\nReporter: Was gefällt Ihnen am besten?\nOumaima: Die Süßigkeiten! Von den Wagen werfen sie tonnenweise Bonbons. Man muss laut „Kamelle“ rufen.\nGisela: Kleiner Tipp von mir: Spann den Regenschirm auf und dreh ihn um. Dann sammelst du dreimal so viel!",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was trägt Oumaima?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Ich trage eine traditionelle Hochzeitstracht meiner Großmutter. »",
+          "en": "In the text: “Ich trage eine traditionelle Hochzeitstracht meiner Großmutter.”",
+          "ar": "في النص: «Ich trage eine traditionelle Hochzeitstracht meiner Großmutter.»"
+         },
+         "opts": [
+          "ein Bienenkostüm",
+          "ein Hasenkostüm",
+          "ein Kleidungsstück aus ihrer Familie"
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Was hat Oumaima überrascht?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Ich dachte immer, die Deutschen seien ernst. »",
+          "en": "In the text: “Ich dachte immer, die Deutschen seien ernst.”",
+          "ar": "في النص: «Ich dachte immer, die Deutschen seien ernst.»"
+         },
+         "opts": [
+          "wie ausgelassen die Deutschen sind",
+          "das kalte Wetter",
+          "die hohen Preise"
+         ],
+         "ok": 0
+        },
+        {
+         "t": "mc",
+         "q": "Wofür benutzt Gisela den Regenschirm?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Spann den Regenschirm auf und dreh ihn um. Dann sammelst du dreimal so viel! »",
+          "en": "In the text: “Spann den Regenschirm auf und dreh ihn um. Dann sammelst du dreimal so viel!”",
+          "ar": "في النص: «Spann den Regenschirm auf und dreh ihn um. Dann sammelst du dreimal so viel!»"
+         },
+         "opts": [
+          "als Teil des Kostüms",
+          "gegen den Regen",
+          "um mehr Bonbons zu fangen"
+         ],
+         "ok": 2
+        }
+       ],
+       "voices": {
+        "Reporter": "m",
+        "Gisela": "f",
+        "Oumaima": "f"
+       },
+       "audio": "/audio/b1/feste-und-braeuche-1-6a462162.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "Noël dans une famille mixte",
+        "en": "Christmas in a mixed family",
+        "ar": "عيد الميلاد في عايلة مختلطة"
+       },
+       "text": "Anfang Dezember beginnt bei Familie Brandt-Slimane die große Diskussion: Baum oder kein Baum? Vater Mehdi ist Muslim, Mutter Kerstin evangelisch, und die Zwillinge Adam und Lina sind acht und wollen vor allem eines, nämlich Geschenke.\n\nDie Lösung haben die Eltern schon vor Jahren gefunden. „Wir feiern alles“, sagt Kerstin. Im Dezember zünden sie jeden Sonntag eine Kerze am Adventskranz an, backen Plätzchen und schmücken eine kleine Tanne. Im Ramadan kocht Mehdi abends seine berühmte Chorba, und die Kinder laden Schulfreunde zum Fastenbrechen ein. „Beim ersten Mal kamen drei Kinder“, erinnert sich Mehdi, „letztes Jahr standen wir mit vierzehn in der Küche.“\n\nAnfangs hatten beide Großmütter Bedenken. Die eine fürchtete um den Glauben, die andere um die Tradition. Heute tauschen sie Rezepte aus, obwohl sie keine gemeinsame Sprache sprechen. Und die Kinder? Lina überlegt kurz. „Andere haben einmal im Jahr Bescherung“, sagt sie dann zufrieden. „Wir haben zweimal. Das ist einfach gerechter.“",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Wie haben die Eltern das Problem gelöst?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « „Wir feiern alles“, sagt Kerstin. »",
+          "en": "In the text: “„Wir feiern alles“, sagt Kerstin.”",
+          "ar": "في النص: «„Wir feiern alles“, sagt Kerstin.»"
+         },
+         "opts": [
+          "Sie feiern gar nicht.",
+          "Jedes Jahr entscheidet ein anderer.",
+          "Sie feiern die Feste beider Religionen."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Wie ist das Verhältnis der Großmütter heute?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Heute tauschen sie Rezepte aus, obwohl sie keine gemeinsame Sprache sprechen. »",
+          "en": "In the text: “Heute tauschen sie Rezepte aus, obwohl sie keine gemeinsame Sprache sprechen.”",
+          "ar": "في النص: «Heute tauschen sie Rezepte aus, obwohl sie keine gemeinsame Sprache sprechen.»"
+         },
+         "opts": [
+          "Sie tauschen Kochideen aus.",
+          "Sie streiten noch immer.",
+          "Sie kennen sich nicht."
+         ],
+         "ok": 0
+        },
+        {
+         "t": "tf",
+         "ok": true,
+         "q": {
+          "fr": "Vrai ou faux ? Immer mehr Freunde der Kinder kommen zum Fastenbrechen.",
+          "en": "True or false? Immer mehr Freunde der Kinder kommen zum Fastenbrechen.",
+          "ar": "صحيح ولا غالط؟ Immer mehr Freunde der Kinder kommen zum Fastenbrechen."
+         },
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « letztes Jahr standen wir mit vierzehn in der Küche. »",
+          "en": "In the text: “letztes Jahr standen wir mit vierzehn in der Küche.”",
+          "ar": "في النص: «letztes Jahr standen wir mit vierzehn in der Küche.»"
+         }
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « heilig » ?",
+         "en": "What does “heilig” mean?",
+         "ar": "شنوّة معناها «heilig»؟"
+        },
+        "opts": [
+         {
+          "fr": "de fête",
+          "en": "festive",
+          "ar": "متاع عيد"
+         },
+         {
+          "fr": "solennel",
+          "en": "solemn",
+          "ar": "رسمي، مهيب"
+         },
+         {
+          "fr": "chaleureux",
+          "en": "warm, cordial",
+          "ar": "من القلب"
+         },
+         {
+          "fr": "saint, sacré",
+          "en": "holy",
+          "ar": "مقدّس"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "heilig = saint, sacré. Das ist ein heiliger Ort.",
+         "en": "heilig = holy. Das ist ein heiliger Ort.",
+         "ar": "heilig = مقدّس. Das ist ein heiliger Ort."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « verschenken » ?",
+         "en": "What does “verschenken” mean?",
+         "ar": "شنوّة معناها «verschenken»؟"
+        },
+        "opts": [
+         {
+          "fr": "offrir, donner",
+          "en": "to give away",
+          "ar": "يهدي"
+         },
+         {
+          "fr": "se déguiser",
+          "en": "to dress up",
+          "ar": "يتنكّر"
+         },
+         {
+          "fr": "sentir bon",
+          "en": "to smell nice",
+          "ar": "ريحتو باهية"
+         },
+         {
+          "fr": "prier",
+          "en": "to pray",
+          "ar": "يصلّي"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "verschenken = offrir, donner. Ich verschenke gern Bücher.",
+         "en": "verschenken = to give away. Ich verschenke gern Bücher.",
+         "ar": "verschenken = يهدي. Ich verschenke gern Bücher."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « anstoßen » ?",
+         "en": "What does “anstoßen” mean?",
+         "ar": "شنوّة معناها «anstoßen»؟"
+        },
+        "opts": [
+         {
+          "fr": "trinquer",
+          "en": "to clink glasses",
+          "ar": "يقول صحّة"
+         },
+         {
+          "fr": "éclater",
+          "en": "to burst",
+          "ar": "يتفرقع"
+         },
+         {
+          "fr": "se déguiser",
+          "en": "to dress up",
+          "ar": "يتنكّر"
+         },
+         {
+          "fr": "allumer (feu)",
+          "en": "to light",
+          "ar": "يشعّل"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "anstoßen = trinquer. Wir stoßen mit Saft an.",
+         "en": "anstoßen = to clink glasses. Wir stoßen mit Saft an.",
+         "ar": "anstoßen = يقول صحّة. Wir stoßen mit Saft an."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « das Jubiläum » ?",
+         "en": "What does “das Jubiläum” mean?",
+         "ar": "شنوّة معناها «das Jubiläum»؟"
+        },
+        "opts": [
+         {
+          "fr": "musulman",
+          "en": "Muslim",
+          "ar": "مسلم"
+         },
+         {
+          "fr": "sucrerie",
+          "en": "sweet",
+          "ar": "حلويات"
+         },
+         {
+          "fr": "anniversaire (institution)",
+          "en": "anniversary",
+          "ar": "ذكرى"
+         },
+         {
+          "fr": "pleine lune",
+          "en": "full moon",
+          "ar": "قمر كامل"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "das Jubiläum = anniversaire (institution). Die Firma feiert ihr Jubiläum.",
+         "en": "das Jubiläum = anniversary. Die Firma feiert ihr Jubiläum.",
+         "ar": "das Jubiläum = ذكرى. Die Firma feiert ihr Jubiläum."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « platzen » ?",
+         "en": "What does “platzen” mean?",
+         "ar": "شنوّة معناها «platzen»؟"
+        },
+        "opts": [
+         {
+          "fr": "décorer",
+          "en": "to decorate",
+          "ar": "يزيّن"
+         },
+         {
+          "fr": "prier",
+          "en": "to pray",
+          "ar": "يصلّي"
+         },
+         {
+          "fr": "éclater",
+          "en": "to burst",
+          "ar": "يتفرقع"
+         },
+         {
+          "fr": "trinquer",
+          "en": "to clink glasses",
+          "ar": "يقول صحّة"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "platzen = éclater. Der Reifen ist geplatzt.",
+         "en": "platzen = to burst. Der Reifen ist geplatzt.",
+         "ar": "platzen = يتفرقع. Der Reifen ist geplatzt."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "In Köln feiert man ___. (carnaval)",
+         "en": "In Köln feiert man ___. (carnival)",
+         "ar": "In Köln feiert man ___. (كرنفال)"
+        },
+        "ans": [
+         [
+          "Karneval"
+         ]
+        ],
+        "why": {
+         "fr": "der Karneval = carnaval. In Köln feiert man Karneval.",
+         "en": "der Karneval = carnival. In Köln feiert man Karneval.",
+         "ar": "der Karneval = كرنفال. In Köln feiert man Karneval."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Viele Menschen glauben an ___. (dieu)",
+         "en": "Viele Menschen glauben an ___. (god)",
+         "ar": "Viele Menschen glauben an ___. (ربّي، إله)"
+        },
+        "ans": [
+         [
+          "Gott"
+         ]
+        ],
+        "why": {
+         "fr": "der Gott = dieu. Viele Menschen glauben an Gott.",
+         "en": "der Gott = god. Viele Menschen glauben an Gott.",
+         "ar": "der Gott = ربّي، إله. Viele Menschen glauben an Gott."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der ___ gibt ihr Kraft. (foi, croyance)",
+         "en": "Der ___ gibt ihr Kraft. (faith)",
+         "ar": "Der ___ gibt ihr Kraft. (إيمان)"
+        },
+        "ans": [
+         [
+          "Glaube"
+         ]
+        ],
+        "why": {
+         "fr": "der Glaube = foi, croyance. Der Glaube gibt ihr Kraft.",
+         "en": "der Glaube = faith. Der Glaube gibt ihr Kraft.",
+         "ar": "der Glaube = إيمان. Der Glaube gibt ihr Kraft."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Am ___ ist die Familie zusammen. (réveillon de Noël)",
+         "en": "Am ___ ist die Familie zusammen. (Christmas Eve)",
+         "ar": "Am ___ ist die Familie zusammen. (ليلة عيد الميلاد)"
+        },
+        "ans": [
+         [
+          "Heiligabend"
+         ]
+        ],
+        "why": {
+         "fr": "der Heiligabend = réveillon de Noël. Am Heiligabend ist die Familie zusammen.",
+         "en": "der Heiligabend = Christmas Eve. Am Heiligabend ist die Familie zusammen.",
+         "ar": "der Heiligabend = ليلة عيد الميلاد. Am Heiligabend ist die Familie zusammen."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der Tisch ist ___ gedeckt. (de fête)",
+         "en": "Der Tisch ist ___ gedeckt. (festive)",
+         "ar": "Der Tisch ist ___ gedeckt. (متاع عيد)"
+        },
+        "ans": [
+         [
+          "festlich"
+         ]
+        ],
+        "why": {
+         "fr": "festlich = de fête. Der Tisch ist festlich gedeckt.",
+         "en": "festlich = festive. Der Tisch ist festlich gedeckt.",
+         "ar": "festlich = متاع عيد. Der Tisch ist festlich gedeckt."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "musik-film-und-buecher",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "Musique, films et livres",
+      "en": "Music, films and books",
+      "ar": "الموسيقى والأفلام والكتب"
+     },
+     "summary": {
+      "fr": "48 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "48 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "48 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nÀ la **Stadtbibliothek**, la carte coûte souvent entre 0 et 30 € par an et donne accès à des livres, films, jeux et cours de langue, même en ligne (**Onleihe**). Les étudiants paient moins cher presque partout : demande **Gibt es eine Ermäßigung?**\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nAt the **Stadtbibliothek** a card often costs €0–30 a year and gives you books, films, games and language courses, even online (**Onleihe**). Students pay less almost everywhere: ask **Gibt es eine Ermäßigung?**\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nفي **Stadtbibliothek** الكارت عادة بين 0 و30 أورو في العام وتعطيك كتب وأفلام وألعاب ودروس لغة، حتى أونلاين (**Onleihe**). الطلبة يخلّصو أقلّ تقريبا في كل بلاصة: اسأل **Gibt es eine Ermäßigung?**\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : musique, films et livres",
+        "en": "Understand and use the words of the topic: music, films and books",
+        "ar": "تفهم وتستعمل كلمات الموضوع: الموسيقى والأفلام والكتب"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Worum geht es in dem Film?",
+       "fr": "De quoi parle le film ?",
+       "en": "What is the film about?",
+       "ar": "على شنوّة يحكي الفيلم؟"
+      },
+      {
+       "de": "Das Ende hat mich überrascht.",
+       "fr": "La fin m’a surpris.",
+       "en": "The ending surprised me.",
+       "ar": "النهاية فاجأتني."
+      },
+      {
+       "de": "Ich kann das Buch nur empfehlen.",
+       "fr": "Je ne peux que recommander ce livre.",
+       "en": "I can only recommend the book.",
+       "ar": "الكتاب هذا ننصح بيه برشا."
+      },
+      {
+       "de": "Läuft der Film im Original mit Untertiteln?",
+       "fr": "Le film passe-t-il en VO sous-titrée ?",
+       "en": "Is the film in the original with subtitles?",
+       "ar": "الفيلم بلغتو الأصلية وبالسوتيتر؟"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Lied",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Lieder",
+       "fr": "chanson",
+       "en": "song",
+       "ar": "غناية",
+       "exDe": "Das Lied geht mir nicht aus dem Kopf."
+      },
+      {
+       "de": "Sänger",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Sänger",
+       "fr": "chanteur",
+       "en": "singer",
+       "ar": "مغنّي",
+       "exDe": "Der Sänger hat eine tiefe Stimme."
+      },
+      {
+       "de": "Instrument",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Instrumente",
+       "fr": "instrument",
+       "en": "instrument",
+       "ar": "آلة موسيقية",
+       "exDe": "Spielst du ein Instrument?"
+      },
+      {
+       "de": "Gitarre",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Gitarren",
+       "fr": "guitare",
+       "en": "guitar",
+       "ar": "قيثارة",
+       "exDe": "Sie spielt seit Jahren Gitarre."
+      },
+      {
+       "de": "Klavier",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Klaviere",
+       "fr": "piano",
+       "en": "piano",
+       "ar": "بيانو",
+       "exDe": "Im Wohnzimmer steht ein Klavier."
+      },
+      {
+       "de": "Trommel",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Trommeln",
+       "fr": "tambour",
+       "en": "drum",
+       "ar": "طبل",
+       "exDe": "Er schlägt die Trommel."
+      },
+      {
+       "de": "Orchester",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Orchester",
+       "fr": "orchestre",
+       "en": "orchestra",
+       "ar": "أوركسترا",
+       "exDe": "Das Orchester probt jeden Tag."
+      },
+      {
+       "de": "Melodie",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Melodien",
+       "fr": "mélodie",
+       "en": "melody",
+       "ar": "لحن",
+       "exDe": "Die Melodie ist einfach."
+      },
+      {
+       "de": "Album",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Alben",
+       "fr": "album",
+       "en": "album",
+       "ar": "ألبوم",
+       "exDe": "Ihr neues Album ist toll."
+      },
+      {
+       "de": "Bühne",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Bühnen",
+       "fr": "scène",
+       "en": "stage",
+       "ar": "مسرح (ركح)",
+       "exDe": "Sie steht gern auf der Bühne."
+      },
+      {
+       "de": "Auftritt",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Auftritte",
+       "fr": "prestation, entrée en scène",
+       "en": "performance",
+       "ar": "عرض",
+       "exDe": "Vor dem Auftritt ist er nervös."
+      },
+      {
+       "de": "Publikum",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "public",
+       "en": "audience",
+       "ar": "جمهور",
+       "exDe": "Das Publikum war begeistert."
+      },
+      {
+       "de": "Lampenfieber",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "trac",
+       "en": "stage fright",
+       "ar": "تراك",
+       "exDe": "Jeder Schauspieler kennt Lampenfieber."
+      },
+      {
+       "de": "Schauspieler",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Schauspieler",
+       "fr": "acteur",
+       "en": "actor",
+       "ar": "ممثّل",
+       "exDe": "Der Schauspieler bekam einen Preis."
+      },
+      {
+       "de": "Regisseur",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Regisseure",
+       "fr": "réalisateur",
+       "en": "director",
+       "ar": "مخرج",
+       "exDe": "Der Regisseur kommt aus Sousse."
+      },
+      {
+       "de": "Rolle",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Rollen",
+       "fr": "rôle",
+       "en": "role",
+       "ar": "دور",
+       "exDe": "Sie spielt die wichtigste Rolle."
+      },
+      {
+       "de": "Szene",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Szenen",
+       "fr": "scène (film)",
+       "en": "scene",
+       "ar": "مشهد",
+       "exDe": "Die letzte Szene ist traurig."
+      },
+      {
+       "de": "Handlung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Handlungen",
+       "fr": "intrigue, action",
+       "en": "plot",
+       "ar": "أحداث القصّة",
+       "exDe": "Die Handlung spielt in Berlin."
+      },
+      {
+       "de": "Untertitel",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Untertitel",
+       "fr": "sous-titre",
+       "en": "subtitle",
+       "ar": "سوتيتر",
+       "exDe": "Ich sehe Filme mit Untertiteln."
+      },
+      {
+       "de": "Zeichentrickfilm",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Zeichentrickfilme",
+       "fr": "dessin animé",
+       "en": "cartoon",
+       "ar": "كرتون",
+       "exDe": "Die Kinder sehen einen Zeichentrickfilm."
+      },
+      {
+       "de": "Komödie",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Komödien",
+       "fr": "comédie",
+       "en": "comedy",
+       "ar": "كوميديا",
+       "exDe": "Heute läuft eine Komödie."
+      },
+      {
+       "de": "Gedicht",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Gedichte",
+       "fr": "poème",
+       "en": "poem",
+       "ar": "قصيدة",
+       "exDe": "Er schreibt ihr ein Gedicht."
+      },
+      {
+       "de": "Dichter",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Dichter",
+       "fr": "poète",
+       "en": "poet",
+       "ar": "شاعر",
+       "exDe": "Goethe war ein Dichter."
+      },
+      {
+       "de": "Schriftsteller",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Schriftsteller",
+       "fr": "écrivain",
+       "en": "writer",
+       "ar": "كاتب",
+       "exDe": "Der Schriftsteller liest heute vor."
+      },
+      {
+       "de": "Erzählung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Erzählungen",
+       "fr": "récit",
+       "en": "story",
+       "ar": "حكاية",
+       "exDe": "Die Erzählung hat nur zehn Seiten."
+      },
+      {
+       "de": "Verlag",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Verlage",
+       "fr": "maison d’édition",
+       "en": "publisher",
+       "ar": "دار نشر",
+       "exDe": "Der Verlag ist in Leipzig."
+      },
+      {
+       "de": "Band",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Bände",
+       "fr": "tome, volume",
+       "en": "volume",
+       "ar": "جزء (كتاب)",
+       "exDe": "Ich lese gerade den dritten Band."
+      },
+      {
+       "de": "Ermäßigung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Ermäßigungen",
+       "fr": "réduction",
+       "en": "reduction",
+       "ar": "تخفيض",
+       "exDe": "Gibt es eine Ermäßigung für Studenten?"
+      },
+      {
+       "de": "Eintrittskarte",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Eintrittskarten",
+       "fr": "billet d’entrée",
+       "en": "ticket",
+       "ar": "تذكرة دخول",
+       "exDe": "Die Eintrittskarte kostet acht Euro."
+      },
+      {
+       "de": "Reihe",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Reihen",
+       "fr": "rangée, série",
+       "en": "row, series",
+       "ar": "صفّ، سلسلة",
+       "exDe": "Wir sitzen in der ersten Reihe."
+      },
+      {
+       "de": "Kunstwerk",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Kunstwerke",
+       "fr": "œuvre d’art",
+       "en": "work of art",
+       "ar": "عمل فنّي",
+       "exDe": "Das Kunstwerk ist Millionen wert."
+      },
+      {
+       "de": "Künstler",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Künstler",
+       "fr": "artiste",
+       "en": "artist",
+       "ar": "فنّان",
+       "exDe": "Der Künstler malt mit Kaffee."
+      },
+      {
+       "de": "Maler",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Maler",
+       "fr": "peintre",
+       "en": "painter",
+       "ar": "رسّام، دهّان",
+       "exDe": "Der Maler streicht die Wand."
+      },
+      {
+       "de": "Kunst",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Künste",
+       "fr": "art",
+       "en": "art",
+       "ar": "فنّ",
+       "exDe": "Moderne Kunst verstehe ich nicht."
+      },
+      {
+       "de": "Gegenstand",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Gegenstände",
+       "fr": "objet",
+       "en": "object",
+       "ar": "حاجة، غرض",
+       "exDe": "Auf dem Tisch liegen drei Gegenstände."
+      },
+      {
+       "de": "ausleihen",
+       "pos": "VERB",
+       "fr": "emprunter, prêter",
+       "en": "to borrow, to lend",
+       "ar": "يستعير، يسلّف",
+       "exDe": "Ich leihe das Buch in der Bibliothek aus."
+      },
+      {
+       "de": "proben",
+       "pos": "VERB",
+       "fr": "répéter",
+       "en": "to rehearse",
+       "ar": "يعمل ريبيتيسيون",
+       "exDe": "Die Band probt im Keller."
+      },
+      {
+       "de": "aufführen",
+       "pos": "VERB",
+       "fr": "représenter (un spectacle)",
+       "en": "to perform",
+       "ar": "يعرض (مسرحية)",
+       "exDe": "Die Schüler führen ein Stück auf."
+      },
+      {
+       "de": "drehen",
+       "pos": "VERB",
+       "fr": "tourner",
+       "en": "to turn, to film",
+       "ar": "يدوّر، يصوّر فيلم",
+       "exDe": "Der Film wurde in Tunesien gedreht."
+      },
+      {
+       "de": "aufnehmen",
+       "pos": "VERB",
+       "fr": "enregistrer, accueillir",
+       "en": "to record, to take in",
+       "ar": "يسجّل، يستقبل",
+       "exDe": "Sie nimmt ein neues Lied auf."
+      },
+      {
+       "de": "blättern",
+       "pos": "VERB",
+       "fr": "feuilleter",
+       "en": "to leaf through",
+       "ar": "يقلّب الصفحات",
+       "exDe": "Sie blättert in der Zeitschrift."
+      },
+      {
+       "de": "handeln von",
+       "pos": "VERB",
+       "fr": "traiter de",
+       "en": "to be about",
+       "ar": "يحكي على",
+       "exDe": "Das Buch handelt von einer Reise."
+      },
+      {
+       "de": "applaudieren",
+       "pos": "VERB",
+       "fr": "applaudir",
+       "en": "to applaud",
+       "ar": "يصفّق",
+       "exDe": "Die Gäste applaudierten lange."
+      },
+      {
+       "de": "künstlerisch",
+       "pos": "ADJECTIVE",
+       "fr": "artistique",
+       "en": "artistic",
+       "ar": "فنّي",
+       "exDe": "Sie ist künstlerisch begabt."
+      },
+      {
+       "de": "musikalisch",
+       "pos": "ADJECTIVE",
+       "fr": "musical, musicien",
+       "en": "musical",
+       "ar": "موهوب في الموسيقى",
+       "exDe": "Die ganze Familie ist musikalisch."
+      },
+      {
+       "de": "unterhaltsam",
+       "pos": "ADJECTIVE",
+       "fr": "divertissant",
+       "en": "entertaining",
+       "ar": "مسلّي",
+       "exDe": "Der Abend war sehr unterhaltsam."
+      },
+      {
+       "de": "rührend",
+       "pos": "ADJECTIVE",
+       "fr": "touchant",
+       "en": "touching",
+       "ar": "يأثّر",
+       "exDe": "Das war eine rührende Szene."
+      },
+      {
+       "de": "gruselig",
+       "pos": "ADJECTIVE",
+       "fr": "effrayant",
+       "en": "creepy",
+       "ar": "يخوّف",
+       "exDe": "Der Film ist echt gruselig."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "die Komödie",
+         {
+          "fr": "comédie",
+          "en": "comedy",
+          "ar": "كوميديا"
+         }
+        ],
+        [
+         "die Rolle",
+         {
+          "fr": "rôle",
+          "en": "role",
+          "ar": "دور"
+         }
+        ],
+        [
+         "musikalisch",
+         {
+          "fr": "musical, musicien",
+          "en": "musical",
+          "ar": "موهوب في الموسيقى"
+         }
+        ],
+        [
+         "der Dichter",
+         {
+          "fr": "poète",
+          "en": "poet",
+          "ar": "شاعر"
+         }
+        ],
+        [
+         "aufführen",
+         {
+          "fr": "représenter (un spectacle)",
+          "en": "to perform",
+          "ar": "يعرض (مسرحية)"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "rührend",
+         {
+          "fr": "touchant",
+          "en": "touching",
+          "ar": "يأثّر"
+         }
+        ],
+        [
+         "handeln von",
+         {
+          "fr": "traiter de",
+          "en": "to be about",
+          "ar": "يحكي على"
+         }
+        ],
+        [
+         "die Ermäßigung",
+         {
+          "fr": "réduction",
+          "en": "reduction",
+          "ar": "تخفيض"
+         }
+        ],
+        [
+         "das Instrument",
+         {
+          "fr": "instrument",
+          "en": "instrument",
+          "ar": "آلة موسيقية"
+         }
+        ],
+        [
+         "das Gedicht",
+         {
+          "fr": "poème",
+          "en": "poem",
+          "ar": "قصيدة"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "ausleihen",
+         {
+          "fr": "emprunter, prêter",
+          "en": "to borrow, to lend",
+          "ar": "يستعير، يسلّف"
+         }
+        ],
+        [
+         "drehen",
+         {
+          "fr": "tourner",
+          "en": "to turn, to film",
+          "ar": "يدوّر، يصوّر فيلم"
+         }
+        ],
+        [
+         "das Klavier",
+         {
+          "fr": "piano",
+          "en": "piano",
+          "ar": "بيانو"
+         }
+        ],
+        [
+         "das Lampenfieber",
+         {
+          "fr": "trac",
+          "en": "stage fright",
+          "ar": "تراك"
+         }
+        ],
+        [
+         "aufnehmen",
+         {
+          "fr": "enregistrer, accueillir",
+          "en": "to record, to take in",
+          "ar": "يسجّل، يستقبل"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der Film ist echt ___. (effrayant)",
+        "en": "Der Film ist echt ___. (creepy)",
+        "ar": "Der Film ist echt ___. (يخوّف)"
+       },
+       "ans": [
+        [
+         "gruselig"
+        ]
+       ],
+       "why": {
+        "fr": "gruselig = effrayant. Der Film ist echt gruselig.",
+        "en": "gruselig = creepy. Der Film ist echt gruselig.",
+        "ar": "gruselig = يخوّف. Der Film ist echt gruselig."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der Abend war sehr ___. (divertissant)",
+        "en": "Der Abend war sehr ___. (entertaining)",
+        "ar": "Der Abend war sehr ___. (مسلّي)"
+       },
+       "ans": [
+        [
+         "unterhaltsam"
+        ]
+       ],
+       "why": {
+        "fr": "unterhaltsam = divertissant. Der Abend war sehr unterhaltsam.",
+        "en": "unterhaltsam = entertaining. Der Abend war sehr unterhaltsam.",
+        "ar": "unterhaltsam = مسلّي. Der Abend war sehr unterhaltsam."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die letzte ___ ist traurig. (scène (film))",
+        "en": "Die letzte ___ ist traurig. (scene)",
+        "ar": "Die letzte ___ ist traurig. (مشهد)"
+       },
+       "ans": [
+        [
+         "Szene"
+        ]
+       ],
+       "why": {
+        "fr": "die Szene = scène (film). Die letzte Szene ist traurig.",
+        "en": "die Szene = scene. Die letzte Szene ist traurig.",
+        "ar": "die Szene = مشهد. Die letzte Szene ist traurig."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die ___ hat nur zehn Seiten. (récit)",
+        "en": "Die ___ hat nur zehn Seiten. (story)",
+        "ar": "Die ___ hat nur zehn Seiten. (حكاية)"
+       },
+       "ans": [
+        [
+         "Erzählung"
+        ]
+       ],
+       "why": {
+        "fr": "die Erzählung = récit. Die Erzählung hat nur zehn Seiten.",
+        "en": "die Erzählung = story. Die Erzählung hat nur zehn Seiten.",
+        "ar": "die Erzählung = حكاية. Die Erzählung hat nur zehn Seiten."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die ___ spielt in Berlin. (intrigue, action)",
+        "en": "Die ___ spielt in Berlin. (plot)",
+        "ar": "Die ___ spielt in Berlin. (أحداث القصّة)"
+       },
+       "ans": [
+        [
+         "Handlung"
+        ]
+       ],
+       "why": {
+        "fr": "die Handlung = intrigue, action. Die Handlung spielt in Berlin.",
+        "en": "die Handlung = plot. Die Handlung spielt in Berlin.",
+        "ar": "die Handlung = أحداث القصّة. Die Handlung spielt in Berlin."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der ___ bekam einen Preis. (acteur)",
+        "en": "Der ___ bekam einen Preis. (actor)",
+        "ar": "Der ___ bekam einen Preis. (ممثّل)"
+       },
+       "ans": [
+        [
+         "Schauspieler"
+        ]
+       ],
+       "why": {
+        "fr": "der Schauspieler = acteur. Der Schauspieler bekam einen Preis.",
+        "en": "der Schauspieler = actor. Der Schauspieler bekam einen Preis.",
+        "ar": "der Schauspieler = ممثّل. Der Schauspieler bekam einen Preis."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Schreib für eine Webseite über Filme oder Bücher eine kurze Kritik: Worum geht es, was hat dir gefallen oder nicht gefallen, und wem empfiehlst du es? (ca. 80 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Une chanteuse à la radio",
+        "en": "A singer on the radio",
+        "ar": "مغنّية في الراديو"
+       },
+       "text": "Moderator: Bei uns im Studio sitzt heute Nour Lassoued, deren erstes Album gerade erschienen ist. Nour, du singst auf Deutsch und auf Arabisch, manchmal im selben Lied. Warum?\nNour: Weil ich auch so denke. Mit meiner Mutter streite ich auf Arabisch, mit meinem Steuerberater auf Deutsch.\nModerator: Wie hat alles angefangen?\nNour: In einer Waschküche in Dortmund! Dort war der Klang am schönsten. Die Nachbarn haben sich allerdings beschwert, bis auf einen. Der war Musiklehrer und hat mir eine alte Gitarre geschenkt.\nModerator: Und heute füllst du Hallen mit zweitausend Leuten. Hast du noch Lampenfieber?\nNour: Furchtbar! Vor jedem Auftritt esse ich eine Banane und rufe meine Schwester an. Ohne das gehe ich nicht auf die Bühne.\nModerator: Dein bekanntestes Lied heißt „Koffer ohne Griff“. Worum geht es da?\nNour: Um etwas, das man nicht tragen kann, aber auch nicht wegwerfen will. Bei mir war das die Heimat meiner Eltern.\nModerator: Das hören wir jetzt. Und im Herbst gehst du auf Tournee?\nNour: Ja, elf Städte, und zum ersten Mal auch Tunis. Davor habe ich am meisten Angst, denn da sitzt meine Oma in der ersten Reihe!",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Wo begann Nour zu singen?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « In einer Waschküche in Dortmund! »",
+          "en": "In the text: “In einer Waschküche in Dortmund!”",
+          "ar": "في النص: «In einer Waschküche in Dortmund!»"
+         },
+         "opts": [
+          "in Tunis",
+          "in einer Musikschule",
+          "im Waschraum ihres Hauses"
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Was macht sie immer vor einem Konzert?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Vor jedem Auftritt esse ich eine Banane und rufe meine Schwester an. »",
+          "en": "In the text: “Vor jedem Auftritt esse ich eine Banane und rufe meine Schwester an.”",
+          "ar": "في النص: «Vor jedem Auftritt esse ich eine Banane und rufe meine Schwester an.»"
+         },
+         "opts": [
+          "Sie spielt Gitarre.",
+          "Sie schläft.",
+          "Sie telefoniert mit ihrer Schwester."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Wofür steht der „Koffer ohne Griff“?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Bei mir war das die Heimat meiner Eltern. »",
+          "en": "In the text: “Bei mir war das die Heimat meiner Eltern.”",
+          "ar": "في النص: «Bei mir war das die Heimat meiner Eltern.»"
+         },
+         "opts": [
+          "für das Herkunftsland der Eltern",
+          "für eine lange Reise",
+          "für ihre Gitarre"
+         ],
+         "ok": 0
+        }
+       ],
+       "voices": {
+        "Moderator": "m",
+        "Nour": "f"
+       },
+       "audio": "/audio/b1/musik-film-und-buecher-1-27a9a513.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "La bibliothèque des choses",
+        "en": "The library of things",
+        "ar": "مكتبة الحاجات"
+       },
+       "text": "Eine Bohrmaschine wird in ihrem ganzen Leben durchschnittlich nur wenige Minuten benutzt. Warum sollte sie dann in jedem Haushalt liegen? Das fragte sich auch die Bibliothekarin Renate Ilgen aus Halle und richtete zwischen Krimis und Kochbüchern ein besonderes Regal ein. Seitdem kann man dort außer Büchern auch Nähmaschinen, Schlafsäcke, Ukulelen und sogar ein Teleskop ausleihen, drei Wochen lang und ohne zusätzliche Kosten.\n\nDie Idee kam gut an. Im ersten Jahr wurden die 180 Gegenstände über 2 000-mal verliehen; am beliebtesten ist ein Waffeleisen in Herzform, für das es zeitweise eine lange Warteliste gab. Kaputtgegangen ist erstaunlich wenig. „Die Leute passen besser auf, wenn sie wissen, dass schon der Nächste wartet“, meint Ilgen.\n\nAuch das Publikum hat sich verändert. Viele, die nur wegen des Werkzeugs kamen, gehen inzwischen mit einem Roman nach Hause. Einem jungen Mann, der seit Wochen das Teleskop ausleiht, legte Ilgen neulich ein Buch über Planeten dazu. Er brachte es am nächsten Tag zurück, ausgelesen, und fragte nach dem zweiten Band.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was ist das Besondere an dieser Bibliothek?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Seitdem kann man dort außer Büchern auch Nähmaschinen, Schlafsäcke, Ukulelen und sogar ein Teleskop ausleihen »",
+          "en": "In the text: “Seitdem kann man dort außer Büchern auch Nähmaschinen, Schlafsäcke, Ukulelen und sogar ein Teleskop ausleihen”",
+          "ar": "في النص: «Seitdem kann man dort außer Büchern auch Nähmaschinen, Schlafsäcke, Ukulelen und sogar ein Teleskop ausleihen»"
+         },
+         "opts": [
+          "Man kann dort auch Gegenstände leihen.",
+          "Man muss für jede Ausleihe zahlen.",
+          "Man kann dort Bücher kaufen."
+         ],
+         "ok": 0
+        },
+        {
+         "t": "mc",
+         "q": "Warum geht wenig kaputt?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « „Die Leute passen besser auf, wenn sie wissen, dass schon der Nächste wartet“ »",
+          "en": "In the text: “„Die Leute passen besser auf, wenn sie wissen, dass schon der Nächste wartet“”",
+          "ar": "في النص: «„Die Leute passen besser auf, wenn sie wissen, dass schon der Nächste wartet“»"
+         },
+         "opts": [
+          "Die Nutzer denken an den nächsten.",
+          "Die Sachen sind neu.",
+          "Man bezahlt eine hohe Strafe."
+         ],
+         "ok": 0
+        },
+        {
+         "t": "tf",
+         "ok": true,
+         "q": {
+          "fr": "Vrai ou faux ? Die Gegenstände bringen Menschen auch zum Lesen.",
+          "en": "True or false? Die Gegenstände bringen Menschen auch zum Lesen.",
+          "ar": "صحيح ولا غالط؟ Die Gegenstände bringen Menschen auch zum Lesen."
+         },
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Viele, die nur wegen des Werkzeugs kamen, gehen inzwischen mit einem Roman nach Hause. »",
+          "en": "In the text: “Viele, die nur wegen des Werkzeugs kamen, gehen inzwischen mit einem Roman nach Hause.”",
+          "ar": "في النص: «Viele, die nur wegen des Werkzeugs kamen, gehen inzwischen mit einem Roman nach Hause.»"
+         }
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « das Orchester » ?",
+         "en": "What does “das Orchester” mean?",
+         "ar": "شنوّة معناها «das Orchester»؟"
+        },
+        "opts": [
+         {
+          "fr": "tome, volume",
+          "en": "volume",
+          "ar": "جزء (كتاب)"
+         },
+         {
+          "fr": "orchestre",
+          "en": "orchestra",
+          "ar": "أوركسترا"
+         },
+         {
+          "fr": "dessin animé",
+          "en": "cartoon",
+          "ar": "كرتون"
+         },
+         {
+          "fr": "guitare",
+          "en": "guitar",
+          "ar": "قيثارة"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "das Orchester = orchestre. Das Orchester probt jeden Tag.",
+         "en": "das Orchester = orchestra. Das Orchester probt jeden Tag.",
+         "ar": "das Orchester = أوركسترا. Das Orchester probt jeden Tag."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « proben » ?",
+         "en": "What does “proben” mean?",
+         "ar": "شنوّة معناها «proben»؟"
+        },
+        "opts": [
+         {
+          "fr": "emprunter, prêter",
+          "en": "to borrow, to lend",
+          "ar": "يستعير، يسلّف"
+         },
+         {
+          "fr": "répéter",
+          "en": "to rehearse",
+          "ar": "يعمل ريبيتيسيون"
+         },
+         {
+          "fr": "représenter (un spectacle)",
+          "en": "to perform",
+          "ar": "يعرض (مسرحية)"
+         },
+         {
+          "fr": "feuilleter",
+          "en": "to leaf through",
+          "ar": "يقلّب الصفحات"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "proben = répéter. Die Band probt im Keller.",
+         "en": "proben = to rehearse. Die Band probt im Keller.",
+         "ar": "proben = يعمل ريبيتيسيون. Die Band probt im Keller."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Untertitel » ?",
+         "en": "What does “der Untertitel” mean?",
+         "ar": "شنوّة معناها «der Untertitel»؟"
+        },
+        "opts": [
+         {
+          "fr": "sous-titre",
+          "en": "subtitle",
+          "ar": "سوتيتر"
+         },
+         {
+          "fr": "orchestre",
+          "en": "orchestra",
+          "ar": "أوركسترا"
+         },
+         {
+          "fr": "récit",
+          "en": "story",
+          "ar": "حكاية"
+         },
+         {
+          "fr": "poète",
+          "en": "poet",
+          "ar": "شاعر"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "der Untertitel = sous-titre. Ich sehe Filme mit Untertiteln.",
+         "en": "der Untertitel = subtitle. Ich sehe Filme mit Untertiteln.",
+         "ar": "der Untertitel = سوتيتر. Ich sehe Filme mit Untertiteln."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « die Gitarre » ?",
+         "en": "What does “die Gitarre” mean?",
+         "ar": "شنوّة معناها «die Gitarre»؟"
+        },
+        "opts": [
+         {
+          "fr": "guitare",
+          "en": "guitar",
+          "ar": "قيثارة"
+         },
+         {
+          "fr": "rangée, série",
+          "en": "row, series",
+          "ar": "صفّ، سلسلة"
+         },
+         {
+          "fr": "peintre",
+          "en": "painter",
+          "ar": "رسّام، دهّان"
+         },
+         {
+          "fr": "comédie",
+          "en": "comedy",
+          "ar": "كوميديا"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "die Gitarre = guitare. Sie spielt seit Jahren Gitarre.",
+         "en": "die Gitarre = guitar. Sie spielt seit Jahren Gitarre.",
+         "ar": "die Gitarre = قيثارة. Sie spielt seit Jahren Gitarre."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Sänger » ?",
+         "en": "What does “der Sänger” mean?",
+         "ar": "شنوّة معناها «der Sänger»؟"
+        },
+        "opts": [
+         {
+          "fr": "poète",
+          "en": "poet",
+          "ar": "شاعر"
+         },
+         {
+          "fr": "dessin animé",
+          "en": "cartoon",
+          "ar": "كرتون"
+         },
+         {
+          "fr": "chanteur",
+          "en": "singer",
+          "ar": "مغنّي"
+         },
+         {
+          "fr": "sous-titre",
+          "en": "subtitle",
+          "ar": "سوتيتر"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "der Sänger = chanteur. Der Sänger hat eine tiefe Stimme.",
+         "en": "der Sänger = singer. Der Sänger hat eine tiefe Stimme.",
+         "ar": "der Sänger = مغنّي. Der Sänger hat eine tiefe Stimme."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Sie ist ___ begabt. (artistique)",
+         "en": "Sie ist ___ begabt. (artistic)",
+         "ar": "Sie ist ___ begabt. (فنّي)"
+        },
+        "ans": [
+         [
+          "künstlerisch"
+         ]
+        ],
+        "why": {
+         "fr": "künstlerisch = artistique. Sie ist künstlerisch begabt.",
+         "en": "künstlerisch = artistic. Sie ist künstlerisch begabt.",
+         "ar": "künstlerisch = فنّي. Sie ist künstlerisch begabt."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Ich lese gerade den dritten ___. (tome, volume)",
+         "en": "Ich lese gerade den dritten ___. (volume)",
+         "ar": "Ich lese gerade den dritten ___. (جزء (كتاب))"
+        },
+        "ans": [
+         [
+          "Band"
+         ]
+        ],
+        "why": {
+         "fr": "der Band = tome, volume. Ich lese gerade den dritten Band.",
+         "en": "der Band = volume. Ich lese gerade den dritten Band.",
+         "ar": "der Band = جزء (كتاب). Ich lese gerade den dritten Band."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der ___ streicht die Wand. (peintre)",
+         "en": "Der ___ streicht die Wand. (painter)",
+         "ar": "Der ___ streicht die Wand. (رسّام، دهّان)"
+        },
+        "ans": [
+         [
+          "Maler"
+         ]
+        ],
+        "why": {
+         "fr": "der Maler = peintre. Der Maler streicht die Wand.",
+         "en": "der Maler = painter. Der Maler streicht die Wand.",
+         "ar": "der Maler = رسّام، دهّان. Der Maler streicht die Wand."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Das ___ war begeistert. (public)",
+         "en": "Das ___ war begeistert. (audience)",
+         "ar": "Das ___ war begeistert. (جمهور)"
+        },
+        "ans": [
+         [
+          "Publikum"
+         ]
+        ],
+        "why": {
+         "fr": "das Publikum = public. Das Publikum war begeistert.",
+         "en": "das Publikum = audience. Das Publikum war begeistert.",
+         "ar": "das Publikum = جمهور. Das Publikum war begeistert."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Die ___ ist einfach. (mélodie)",
+         "en": "Die ___ ist einfach. (melody)",
+         "ar": "Die ___ ist einfach. (لحن)"
+        },
+        "ans": [
+         [
+          "Melodie"
+         ]
+        ],
+        "why": {
+         "fr": "die Melodie = mélodie. Die Melodie ist einfach.",
+         "en": "die Melodie = melody. Die Melodie ist einfach.",
+         "ar": "die Melodie = لحن. Die Melodie ist einfach."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "berufe-und-handwerk",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "Métiers et artisanat",
+      "en": "Jobs and trades",
+      "ar": "المهن والصنايع"
+     },
+     "summary": {
+      "fr": "47 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "47 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "47 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nLa **duale Ausbildung** dure 2 à 3,5 ans : 3 ou 4 jours en entreprise, 1 ou 2 à l’école professionnelle, avec un salaire dès le premier mois. Beaucoup de métiers recrutent : soins, électricité, cuisine, logistique. Après quelques années, on peut devenir **Meister** et ouvrir sa propre entreprise.\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nThe **duale Ausbildung** lasts 2 to 3.5 years: 3–4 days in a company and 1–2 at vocational school, paid from the first month. Many trades are hiring: care, electrics, cooking, logistics. After a few years you can become a **Meister** and open your own business.\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\n**duale Ausbildung** تدوم من عامين لـ 3 سنين ونصف: 3 ولا 4 أيام في الشركة، ونهار ولا نهارين في مدرسة مهنية، وتقبض من أول شهر. برشا مهن تطلب في الناس: التمريض، الكهرباء، الطبخ، اللوجستيك. بعد سنوات تنجّم تولّي **Meister** وتحلّ مشروعك.\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : métiers et artisanat",
+        "en": "Understand and use the words of the topic: jobs and trades",
+        "ar": "تفهم وتستعمل كلمات الموضوع: المهن والصنايع"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Ich habe eine Ausbildung zum Mechatroniker gemacht.",
+       "fr": "J’ai fait une formation de mécatronicien.",
+       "en": "I trained as a mechatronics technician.",
+       "ar": "عملت تكوين ميكاترونيك."
+      },
+      {
+       "de": "Was verdient man in diesem Beruf?",
+       "fr": "Combien gagne-t-on dans ce métier ?",
+       "en": "How much do you earn in this job?",
+       "ar": "قدّاش يقبض الواحد في الخدمة هاذي؟"
+      },
+      {
+       "de": "Man muss früh aufstehen und körperlich fit sein.",
+       "fr": "Il faut se lever tôt et être en bonne forme physique.",
+       "en": "You have to get up early and be physically fit.",
+       "ar": "لازمك تقوم بكري وتكون بدنك صحيح."
+      },
+      {
+       "de": "Ich arbeite lieber mit den Händen als am Schreibtisch.",
+       "fr": "Je préfère travailler de mes mains qu’à un bureau.",
+       "en": "I’d rather work with my hands than at a desk.",
+       "ar": "نحبّ نخدم بيدّيّا أكثر من البيرو."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Handwerker",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Handwerker",
+       "fr": "artisan",
+       "en": "tradesman",
+       "ar": "صنايعي",
+       "exDe": "Der Handwerker kommt um acht."
+      },
+      {
+       "de": "Meister",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Meister",
+       "fr": "maître (artisan), champion",
+       "en": "master, champion",
+       "ar": "معلّم، بطل",
+       "exDe": "Der Meister erklärt alles genau."
+      },
+      {
+       "de": "Lehre",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Lehren",
+       "fr": "apprentissage",
+       "en": "apprenticeship",
+       "ar": "تعلّم صنعة",
+       "exDe": "Er macht eine Lehre als Koch."
+      },
+      {
+       "de": "Berufsschule",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Berufsschulen",
+       "fr": "école professionnelle",
+       "en": "vocational school",
+       "ar": "مدرسة مهنية",
+       "exDe": "Dienstags gehe ich in die Berufsschule."
+      },
+      {
+       "de": "Maurer",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Maurer",
+       "fr": "maçon",
+       "en": "bricklayer",
+       "ar": "بنّاي",
+       "exDe": "Der Maurer baut eine Wand."
+      },
+      {
+       "de": "Tischler",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Tischler",
+       "fr": "menuisier",
+       "en": "carpenter",
+       "ar": "نجّار",
+       "exDe": "Der Tischler macht einen Schrank."
+      },
+      {
+       "de": "Klempner",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Klempner",
+       "fr": "plombier",
+       "en": "plumber",
+       "ar": "بلومبي",
+       "exDe": "Der Klempner repariert das Rohr."
+      },
+      {
+       "de": "Metzger",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Metzger",
+       "fr": "boucher",
+       "en": "butcher",
+       "ar": "جزّار",
+       "exDe": "Beim Metzger gibt es auch Lammfleisch."
+      },
+      {
+       "de": "Schneider",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Schneider",
+       "fr": "tailleur",
+       "en": "tailor",
+       "ar": "خيّاط",
+       "exDe": "Der Schneider kürzt die Hose."
+      },
+      {
+       "de": "Gärtner",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Gärtner",
+       "fr": "jardinier",
+       "en": "gardener",
+       "ar": "جنّان",
+       "exDe": "Der Gärtner pflanzt Rosen."
+      },
+      {
+       "de": "Landwirt",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Landwirte",
+       "fr": "agriculteur",
+       "en": "farmer",
+       "ar": "فلّاح",
+       "exDe": "Der Landwirt steht um fünf auf."
+      },
+      {
+       "de": "Fahrer",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Fahrer",
+       "fr": "chauffeur",
+       "en": "driver",
+       "ar": "شوفور",
+       "exDe": "Der Fahrer wartet unten."
+      },
+      {
+       "de": "Pilot",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Piloten",
+       "fr": "pilote",
+       "en": "pilot",
+       "ar": "بيلوت",
+       "exDe": "Der Pilot begrüßt die Passagiere."
+      },
+      {
+       "de": "Erzieher",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Erzieher",
+       "fr": "éducateur",
+       "en": "nursery teacher",
+       "ar": "مربّي",
+       "exDe": "Der Erzieher singt mit den Kindern."
+      },
+      {
+       "de": "Altenpfleger",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Altenpfleger",
+       "fr": "aide-soignant (personnes âgées)",
+       "en": "geriatric nurse",
+       "ar": "ممرّض كبار السن",
+       "exDe": "Mein Bruder ist Altenpfleger."
+      },
+      {
+       "de": "Anwalt",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Anwälte",
+       "fr": "avocat",
+       "en": "lawyer",
+       "ar": "محامي",
+       "exDe": "Ich spreche mit meinem Anwalt."
+      },
+      {
+       "de": "Steuerberater",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Steuerberater",
+       "fr": "conseiller fiscal",
+       "en": "tax adviser",
+       "ar": "مستشار جبائي",
+       "exDe": "Der Steuerberater kennt alle Regeln."
+      },
+      {
+       "de": "Architekt",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Architekten",
+       "fr": "architecte",
+       "en": "architect",
+       "ar": "مهندس معماري",
+       "exDe": "Der Architekt zeichnet den Plan."
+      },
+      {
+       "de": "Programmierer",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Programmierer",
+       "fr": "programmeur",
+       "en": "programmer",
+       "ar": "مبرمج",
+       "exDe": "Der Programmierer arbeitet nachts."
+      },
+      {
+       "de": "Buchhalter",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Buchhalter",
+       "fr": "comptable",
+       "en": "accountant",
+       "ar": "محاسب",
+       "exDe": "Der Buchhalter prüft die Zahlen."
+      },
+      {
+       "de": "Verkäufer",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Verkäufer",
+       "fr": "vendeur",
+       "en": "salesman",
+       "ar": "بيّاع",
+       "exDe": "Der Verkäufer berät uns gut."
+      },
+      {
+       "de": "Putzfrau",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Putzfrauen",
+       "fr": "femme de ménage",
+       "en": "cleaner",
+       "ar": "منظّفة",
+       "exDe": "Die Putzfrau kommt freitags."
+      },
+      {
+       "de": "Hebamme",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Hebammen",
+       "fr": "sage-femme",
+       "en": "midwife",
+       "ar": "قابلة",
+       "exDe": "Die Hebamme besucht das Baby."
+      },
+      {
+       "de": "Gasthaus",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Gasthäuser",
+       "fr": "auberge",
+       "en": "inn",
+       "ar": "نزل صغير",
+       "exDe": "Das Gasthaus ist sehr alt."
+      },
+      {
+       "de": "Lager",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Lager",
+       "fr": "entrepôt, camp",
+       "en": "warehouse, camp",
+       "ar": "مخزن",
+       "exDe": "Er arbeitet im Lager."
+      },
+      {
+       "de": "Spannung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Spannungen",
+       "fr": "tension, suspense",
+       "en": "tension, voltage",
+       "ar": "توتّر، تيّار",
+       "exDe": "Hier ist keine Spannung mehr."
+      },
+      {
+       "de": "Leitung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Leitungen",
+       "fr": "direction, conduite",
+       "en": "management, pipe, line",
+       "ar": "إدارة، خط، قنال",
+       "exDe": "Die Leitung ist kaputt."
+      },
+      {
+       "de": "Rohr",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Rohre",
+       "fr": "tuyau",
+       "en": "pipe",
+       "ar": "قنال",
+       "exDe": "Das Rohr ist undicht."
+      },
+      {
+       "de": "Kunststoff",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Kunststoffe",
+       "fr": "plastique",
+       "en": "plastic",
+       "ar": "بلاستيك",
+       "exDe": "Der Stuhl ist aus Kunststoff."
+      },
+      {
+       "de": "Kraft",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Kräfte",
+       "fr": "force",
+       "en": "strength",
+       "ar": "قوّة",
+       "exDe": "Dafür braucht man viel Kraft."
+      },
+      {
+       "de": "Reihenfolge",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Reihenfolgen",
+       "fr": "ordre",
+       "en": "order, sequence",
+       "ar": "ترتيب",
+       "exDe": "Die Reihenfolge ist wichtig."
+      },
+      {
+       "de": "Schürze",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Schürzen",
+       "fr": "tablier",
+       "en": "apron",
+       "ar": "مريول",
+       "exDe": "Beim Kochen trage ich eine Schürze."
+      },
+      {
+       "de": "Azubi",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Azubis",
+       "fr": "apprenti (fam.)",
+       "en": "trainee",
+       "ar": "متكوّن",
+       "exDe": "Der Azubi lernt schnell."
+      },
+      {
+       "de": "ausbilden",
+       "pos": "VERB",
+       "fr": "former",
+       "en": "to train",
+       "ar": "يكوّن",
+       "exDe": "Die Firma bildet jedes Jahr zehn Leute aus."
+      },
+      {
+       "de": "schneidern",
+       "pos": "VERB",
+       "fr": "coudre (vêtements)",
+       "en": "to tailor",
+       "ar": "يخيّط",
+       "exDe": "Sie schneidert ihr Kleid selbst."
+      },
+      {
+       "de": "kneten",
+       "pos": "VERB",
+       "fr": "pétrir",
+       "en": "to knead",
+       "ar": "يعجن",
+       "exDe": "Ich knete den Teig zehn Minuten."
+      },
+      {
+       "de": "sägen",
+       "pos": "VERB",
+       "fr": "scier",
+       "en": "to saw",
+       "ar": "ينشر",
+       "exDe": "Er sägt das Brett."
+      },
+      {
+       "de": "verlegen",
+       "pos": "VERB",
+       "fr": "poser, égarer",
+       "en": "to lay, to mislay",
+       "ar": "يركّب، يضيّع",
+       "exDe": "Ich habe meine Brille verlegt."
+      },
+      {
+       "de": "abschalten",
+       "pos": "VERB",
+       "fr": "éteindre, décrocher",
+       "en": "to switch off",
+       "ar": "يقطع، يرتاح",
+       "exDe": "Im Urlaub kann ich gut abschalten."
+      },
+      {
+       "de": "beraten",
+       "pos": "VERB",
+       "fr": "conseiller",
+       "en": "to advise",
+       "ar": "ينصح",
+       "exDe": "Der Verkäufer hat uns gut beraten."
+      },
+      {
+       "de": "verarbeiten",
+       "pos": "VERB",
+       "fr": "transformer, digérer",
+       "en": "to process",
+       "ar": "يحوّل، يستوعب",
+       "exDe": "Hier wird Holz verarbeitet."
+      },
+      {
+       "de": "handwerklich",
+       "pos": "ADJECTIVE",
+       "fr": "manuel, artisanal",
+       "en": "manual, as a craftsman",
+       "ar": "يدوي",
+       "exDe": "Er ist handwerklich geschickt."
+      },
+      {
+       "de": "geschickt",
+       "pos": "ADJECTIVE",
+       "fr": "habile",
+       "en": "skilful",
+       "ar": "حاذق",
+       "exDe": "Sie ist sehr geschickt."
+      },
+      {
+       "de": "ungeschickt",
+       "pos": "ADJECTIVE",
+       "fr": "maladroit",
+       "en": "clumsy",
+       "ar": "موش حاذق",
+       "exDe": "Ich bin leider ungeschickt."
+      },
+      {
+       "de": "körperlich",
+       "pos": "ADJECTIVE",
+       "fr": "physique",
+       "en": "physical",
+       "ar": "بدني",
+       "exDe": "Das ist körperlich schwere Arbeit."
+      },
+      {
+       "de": "gelernt",
+       "pos": "ADJECTIVE",
+       "fr": "qualifié, de métier",
+       "en": "trained",
+       "ar": "متعلّم الصنعة",
+       "exDe": "Er ist gelernter Tischler."
+      },
+      {
+       "de": "undicht",
+       "pos": "ADJECTIVE",
+       "fr": "qui fuit",
+       "en": "leaking",
+       "ar": "يسرّب",
+       "exDe": "Das Dach ist undicht."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "verarbeiten",
+         {
+          "fr": "transformer, digérer",
+          "en": "to process",
+          "ar": "يحوّل، يستوعب"
+         }
+        ],
+        [
+         "die Berufsschule",
+         {
+          "fr": "école professionnelle",
+          "en": "vocational school",
+          "ar": "مدرسة مهنية"
+         }
+        ],
+        [
+         "die Schürze",
+         {
+          "fr": "tablier",
+          "en": "apron",
+          "ar": "مريول"
+         }
+        ],
+        [
+         "der Programmierer",
+         {
+          "fr": "programmeur",
+          "en": "programmer",
+          "ar": "مبرمج"
+         }
+        ],
+        [
+         "schneidern",
+         {
+          "fr": "coudre (vêtements)",
+          "en": "to tailor",
+          "ar": "يخيّط"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "gelernt",
+         {
+          "fr": "qualifié, de métier",
+          "en": "trained",
+          "ar": "متعلّم الصنعة"
+         }
+        ],
+        [
+         "verlegen",
+         {
+          "fr": "poser, égarer",
+          "en": "to lay, to mislay",
+          "ar": "يركّب، يضيّع"
+         }
+        ],
+        [
+         "die Putzfrau",
+         {
+          "fr": "femme de ménage",
+          "en": "cleaner",
+          "ar": "منظّفة"
+         }
+        ],
+        [
+         "kneten",
+         {
+          "fr": "pétrir",
+          "en": "to knead",
+          "ar": "يعجن"
+         }
+        ],
+        [
+         "der Steuerberater",
+         {
+          "fr": "conseiller fiscal",
+          "en": "tax adviser",
+          "ar": "مستشار جبائي"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "beraten",
+         {
+          "fr": "conseiller",
+          "en": "to advise",
+          "ar": "ينصح"
+         }
+        ],
+        [
+         "der Fahrer",
+         {
+          "fr": "chauffeur",
+          "en": "driver",
+          "ar": "شوفور"
+         }
+        ],
+        [
+         "ausbilden",
+         {
+          "fr": "former",
+          "en": "to train",
+          "ar": "يكوّن"
+         }
+        ],
+        [
+         "der Buchhalter",
+         {
+          "fr": "comptable",
+          "en": "accountant",
+          "ar": "محاسب"
+         }
+        ],
+        [
+         "der Verkäufer",
+         {
+          "fr": "vendeur",
+          "en": "salesman",
+          "ar": "بيّاع"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Dafür braucht man viel ___. (force)",
+        "en": "Dafür braucht man viel ___. (strength)",
+        "ar": "Dafür braucht man viel ___. (قوّة)"
+       },
+       "ans": [
+        [
+         "Kraft"
+        ]
+       ],
+       "why": {
+        "fr": "die Kraft = force. Dafür braucht man viel Kraft.",
+        "en": "die Kraft = strength. Dafür braucht man viel Kraft.",
+        "ar": "die Kraft = قوّة. Dafür braucht man viel Kraft."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der ___ pflanzt Rosen. (jardinier)",
+        "en": "Der ___ pflanzt Rosen. (gardener)",
+        "ar": "Der ___ pflanzt Rosen. (جنّان)"
+       },
+       "ans": [
+        [
+         "Gärtner"
+        ]
+       ],
+       "why": {
+        "fr": "der Gärtner = jardinier. Der Gärtner pflanzt Rosen.",
+        "en": "der Gärtner = gardener. Der Gärtner pflanzt Rosen.",
+        "ar": "der Gärtner = جنّان. Der Gärtner pflanzt Rosen."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Sie ist sehr ___. (habile)",
+        "en": "Sie ist sehr ___. (skilful)",
+        "ar": "Sie ist sehr ___. (حاذق)"
+       },
+       "ans": [
+        [
+         "geschickt"
+        ]
+       ],
+       "why": {
+        "fr": "geschickt = habile. Sie ist sehr geschickt.",
+        "en": "geschickt = skilful. Sie ist sehr geschickt.",
+        "ar": "geschickt = حاذق. Sie ist sehr geschickt."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der ___ macht einen Schrank. (menuisier)",
+        "en": "Der ___ macht einen Schrank. (carpenter)",
+        "ar": "Der ___ macht einen Schrank. (نجّار)"
+       },
+       "ans": [
+        [
+         "Tischler"
+        ]
+       ],
+       "why": {
+        "fr": "der Tischler = menuisier. Der Tischler macht einen Schrank.",
+        "en": "der Tischler = carpenter. Der Tischler macht einen Schrank.",
+        "ar": "der Tischler = نجّار. Der Tischler macht einen Schrank."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der ___ zeichnet den Plan. (architecte)",
+        "en": "Der ___ zeichnet den Plan. (architect)",
+        "ar": "Der ___ zeichnet den Plan. (مهندس معماري)"
+       },
+       "ans": [
+        [
+         "Architekt"
+        ]
+       ],
+       "why": {
+        "fr": "der Architekt = architecte. Der Architekt zeichnet den Plan.",
+        "en": "der Architekt = architect. Der Architekt zeichnet den Plan.",
+        "ar": "der Architekt = مهندس معماري. Der Architekt zeichnet den Plan."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der ___ steht um fünf auf. (agriculteur)",
+        "en": "Der ___ steht um fünf auf. (farmer)",
+        "ar": "Der ___ steht um fünf auf. (فلّاح)"
+       },
+       "ans": [
+        [
+         "Landwirt"
+        ]
+       ],
+       "why": {
+        "fr": "der Landwirt = agriculteur. Der Landwirt steht um fünf auf.",
+        "en": "der Landwirt = farmer. Der Landwirt steht um fünf auf.",
+        "ar": "der Landwirt = فلّاح. Der Landwirt steht um fünf auf."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Im Internet liest du: „Heute sollten alle studieren, eine Ausbildung lohnt sich nicht mehr.“ Schreib einen Kommentar: Bist du einverstanden? Nenne Gründe und ein Beispiel. (ca. 80 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Une journée avec une électricienne",
+        "en": "A day with an electrician",
+        "ar": "نهار مع كهربائية"
+       },
+       "text": "Marek: Guten Morgen, Yasmine! Du machst bei uns ein Praktikum, richtig? Dann zieh die Sicherheitsschuhe an, in zehn Minuten fahren wir los.\nYasmine: Schon fertig. Wohin geht es denn?\nMarek: Zu einer Bäckerei. Dort fällt seit gestern dauernd der Strom aus. Die Teigmaschine steht still, und der Bäcker ist nervös.\nYasmine: Woran könnte das liegen?\nMarek: Gute Frage! Was würdest du als Erstes tun?\nYasmine: Den Strom abschalten und dann messen, ob wirklich keine Spannung mehr da ist?\nMarek: Sehr gut. Diese Reihenfolge darfst du nie vergessen, auch nicht, wenn es schnell gehen muss. Das rettet dir das Leben.\nYasmine: Meine Tante sagt, das sei kein Beruf für Frauen.\nMarek: Unsere beste Kollegin heißt Doris und hat vor dreißig Jahren angefangen. Der kannst du nichts vormachen. Kraft braucht man manchmal, aber vor allem braucht man einen klaren Kopf.\nYasmine: Und wie sind die Chancen nach der Ausbildung?\nMarek: Ehrlich? Ich bekomme jede Woche zwei Angebote. Wenn du dich hier gut anstellst, kannst du im September bei uns anfangen.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was ist das Problem in der Bäckerei?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Dort fällt seit gestern dauernd der Strom aus. »",
+          "en": "In the text: “Dort fällt seit gestern dauernd der Strom aus.”",
+          "ar": "في النص: «Dort fällt seit gestern dauernd der Strom aus.»"
+         },
+         "opts": [
+          "Das Brot schmeckt nicht.",
+          "Eine Mitarbeiterin fehlt.",
+          "Es gibt immer wieder keinen Strom."
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Was muss man immer zuerst tun?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Den Strom abschalten und dann messen, ob wirklich keine Spannung mehr da ist? »",
+          "en": "In the text: “Den Strom abschalten und dann messen, ob wirklich keine Spannung mehr da ist?”",
+          "ar": "في النص: «Den Strom abschalten und dann messen, ob wirklich keine Spannung mehr da ist?»"
+         },
+         "opts": [
+          "die Maschine reparieren",
+          "den Chef anrufen",
+          "den Strom ausmachen und prüfen"
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Was hält Marek von Frauen in diesem Beruf?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Unsere beste Kollegin heißt Doris und hat vor dreißig Jahren angefangen. »",
+          "en": "In the text: “Unsere beste Kollegin heißt Doris und hat vor dreißig Jahren angefangen.”",
+          "ar": "في النص: «Unsere beste Kollegin heißt Doris und hat vor dreißig Jahren angefangen.»"
+         },
+         "opts": [
+          "Er ist dagegen.",
+          "Er findet sie zu schwach.",
+          "Er nennt eine Kollegin als bestes Beispiel."
+         ],
+         "ok": 2
+        }
+       ],
+       "voices": {
+        "Marek": "m",
+        "Yasmine": "f"
+       },
+       "audio": "/audio/b1/berufe-und-handwerk-1-a559d3c4.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "Du bureau à la boulangerie",
+        "en": "From the office to the bakery",
+        "ar": "من البيرو للكوشة"
+       },
+       "text": "Um zwei Uhr nachts, wenn seine früheren Kollegen schlafen, knetet Jonathan Wiese Teig. Noch vor vier Jahren saß der heute 41-Jährige als Jurist in einem gläsernen Hochhaus und verdiente fast das Dreifache. „Abends konnte ich meinen Kindern nicht erklären, was ich eigentlich den ganzen Tag getan hatte“, erzählt er.\n\nEin Backkurs, den ihm seine Frau geschenkt hatte, änderte alles. Mit 38 begann Wiese eine Lehre und saß in der Berufsschule zwischen Siebzehnjährigen. Leicht war das nicht: Das Lehrlingsgehalt reichte kaum für die Miete, sein Vater sprach ein halbes Jahr nicht mit ihm, und nach den ersten Wochen schmerzte ihm jeder Knochen.\n\nHeute führt er in Freiburg eine kleine Bäckerei mit vier Angestellten. Samstags reicht die Schlange bis zur Kreuzung. Reich wird er damit nicht, das gibt er offen zu. Urlaub gab es seit der Eröffnung nur einmal, fünf Tage. Würde er es wieder tun? Wiese bricht ein noch warmes Brot auseinander und hält es mir hin. „Probieren Sie. Und dann fragen Sie mich noch einmal.“",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Warum war er mit seiner alten Arbeit unzufrieden?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « „Abends konnte ich meinen Kindern nicht erklären, was ich eigentlich den ganzen Tag getan hatte“ »",
+          "en": "In the text: “„Abends konnte ich meinen Kindern nicht erklären, was ich eigentlich den ganzen Tag getan hatte“”",
+          "ar": "في النص: «„Abends konnte ich meinen Kindern nicht erklären, was ich eigentlich den ganzen Tag getan hatte“»"
+         },
+         "opts": [
+          "Er musste nachts arbeiten.",
+          "Er sah kein klares Ergebnis.",
+          "Er verdiente zu wenig."
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Was war während der Lehre schwierig?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Das Lehrlingsgehalt reichte kaum für die Miete »",
+          "en": "In the text: “Das Lehrlingsgehalt reichte kaum für die Miete”",
+          "ar": "في النص: «Das Lehrlingsgehalt reichte kaum für die Miete»"
+         },
+         "opts": [
+          "die Prüfung",
+          "das wenige Geld",
+          "die Nachbarn"
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Was antwortet er auf die letzte Frage?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « „Probieren Sie. Und dann fragen Sie mich noch einmal.“ »",
+          "en": "In the text: “„Probieren Sie. Und dann fragen Sie mich noch einmal.“”",
+          "ar": "في النص: «„Probieren Sie. Und dann fragen Sie mich noch einmal.“»"
+         },
+         "opts": [
+          "Er weiß es nicht.",
+          "Er möchte zurück ins Büro.",
+          "Das Brot soll die Antwort geben."
+         ],
+         "ok": 2
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « handwerklich » ?",
+         "en": "What does “handwerklich” mean?",
+         "ar": "شنوّة معناها «handwerklich»؟"
+        },
+        "opts": [
+         {
+          "fr": "maladroit",
+          "en": "clumsy",
+          "ar": "موش حاذق"
+         },
+         {
+          "fr": "physique",
+          "en": "physical",
+          "ar": "بدني"
+         },
+         {
+          "fr": "qui fuit",
+          "en": "leaking",
+          "ar": "يسرّب"
+         },
+         {
+          "fr": "manuel, artisanal",
+          "en": "manual, as a craftsman",
+          "ar": "يدوي"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "handwerklich = manuel, artisanal. Er ist handwerklich geschickt.",
+         "en": "handwerklich = manual, as a craftsman. Er ist handwerklich geschickt.",
+         "ar": "handwerklich = يدوي. Er ist handwerklich geschickt."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Azubi » ?",
+         "en": "What does “der Azubi” mean?",
+         "ar": "شنوّة معناها «der Azubi»؟"
+        },
+        "opts": [
+         {
+          "fr": "femme de ménage",
+          "en": "cleaner",
+          "ar": "منظّفة"
+         },
+         {
+          "fr": "apprenti (fam.)",
+          "en": "trainee",
+          "ar": "متكوّن"
+         },
+         {
+          "fr": "tablier",
+          "en": "apron",
+          "ar": "مريول"
+         },
+         {
+          "fr": "jardinier",
+          "en": "gardener",
+          "ar": "جنّان"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "der Azubi = apprenti (fam.). Der Azubi lernt schnell.",
+         "en": "der Azubi = trainee. Der Azubi lernt schnell.",
+         "ar": "der Azubi = متكوّن. Der Azubi lernt schnell."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Meister » ?",
+         "en": "What does “der Meister” mean?",
+         "ar": "شنوّة معناها «der Meister»؟"
+        },
+        "opts": [
+         {
+          "fr": "maçon",
+          "en": "bricklayer",
+          "ar": "بنّاي"
+         },
+         {
+          "fr": "force",
+          "en": "strength",
+          "ar": "قوّة"
+         },
+         {
+          "fr": "maître (artisan), champion",
+          "en": "master, champion",
+          "ar": "معلّم، بطل"
+         },
+         {
+          "fr": "agriculteur",
+          "en": "farmer",
+          "ar": "فلّاح"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "der Meister = maître (artisan), champion. Der Meister erklärt alles genau.",
+         "en": "der Meister = master, champion. Der Meister erklärt alles genau.",
+         "ar": "der Meister = معلّم، بطل. Der Meister erklärt alles genau."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Pilot » ?",
+         "en": "What does “der Pilot” mean?",
+         "ar": "شنوّة معناها «der Pilot»؟"
+        },
+        "opts": [
+         {
+          "fr": "auberge",
+          "en": "inn",
+          "ar": "نزل صغير"
+         },
+         {
+          "fr": "pilote",
+          "en": "pilot",
+          "ar": "بيلوت"
+         },
+         {
+          "fr": "femme de ménage",
+          "en": "cleaner",
+          "ar": "منظّفة"
+         },
+         {
+          "fr": "jardinier",
+          "en": "gardener",
+          "ar": "جنّان"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "der Pilot = pilote. Der Pilot begrüßt die Passagiere.",
+         "en": "der Pilot = pilot. Der Pilot begrüßt die Passagiere.",
+         "ar": "der Pilot = بيلوت. Der Pilot begrüßt die Passagiere."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Erzieher » ?",
+         "en": "What does “der Erzieher” mean?",
+         "ar": "شنوّة معناها «der Erzieher»؟"
+        },
+        "opts": [
+         {
+          "fr": "boucher",
+          "en": "butcher",
+          "ar": "جزّار"
+         },
+         {
+          "fr": "tuyau",
+          "en": "pipe",
+          "ar": "قنال"
+         },
+         {
+          "fr": "éducateur",
+          "en": "nursery teacher",
+          "ar": "مربّي"
+         },
+         {
+          "fr": "aide-soignant (personnes âgées)",
+          "en": "geriatric nurse",
+          "ar": "ممرّض كبار السن"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "der Erzieher = éducateur. Der Erzieher singt mit den Kindern.",
+         "en": "der Erzieher = nursery teacher. Der Erzieher singt mit den Kindern.",
+         "ar": "der Erzieher = مربّي. Der Erzieher singt mit den Kindern."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Das ist ___ schwere Arbeit. (physique)",
+         "en": "Das ist ___ schwere Arbeit. (physical)",
+         "ar": "Das ist ___ schwere Arbeit. (بدني)"
+        },
+        "ans": [
+         [
+          "körperlich"
+         ]
+        ],
+        "why": {
+         "fr": "körperlich = physique. Das ist körperlich schwere Arbeit.",
+         "en": "körperlich = physical. Das ist körperlich schwere Arbeit.",
+         "ar": "körperlich = بدني. Das ist körperlich schwere Arbeit."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Das ___ ist sehr alt. (auberge)",
+         "en": "Das ___ ist sehr alt. (inn)",
+         "ar": "Das ___ ist sehr alt. (نزل صغير)"
+        },
+        "ans": [
+         [
+          "Gasthaus"
+         ]
+        ],
+        "why": {
+         "fr": "das Gasthaus = auberge. Das Gasthaus ist sehr alt.",
+         "en": "das Gasthaus = inn. Das Gasthaus ist sehr alt.",
+         "ar": "das Gasthaus = نزل صغير. Das Gasthaus ist sehr alt."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Ich spreche mit meinem ___. (avocat)",
+         "en": "Ich spreche mit meinem ___. (lawyer)",
+         "ar": "Ich spreche mit meinem ___. (محامي)"
+        },
+        "ans": [
+         [
+          "Anwalt"
+         ]
+        ],
+        "why": {
+         "fr": "der Anwalt = avocat. Ich spreche mit meinem Anwalt.",
+         "en": "der Anwalt = lawyer. Ich spreche mit meinem Anwalt.",
+         "ar": "der Anwalt = محامي. Ich spreche mit meinem Anwalt."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Die ___ ist kaputt. (direction, conduite)",
+         "en": "Die ___ ist kaputt. (management, pipe, line)",
+         "ar": "Die ___ ist kaputt. (إدارة، خط، قنال)"
+        },
+        "ans": [
+         [
+          "Leitung"
+         ]
+        ],
+        "why": {
+         "fr": "die Leitung = direction, conduite. Die Leitung ist kaputt.",
+         "en": "die Leitung = management, pipe, line. Die Leitung ist kaputt.",
+         "ar": "die Leitung = إدارة، خط، قنال. Die Leitung ist kaputt."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Mein Bruder ist ___. (aide-soignant (personnes âgées))",
+         "en": "Mein Bruder ist ___. (geriatric nurse)",
+         "ar": "Mein Bruder ist ___. (ممرّض كبار السن)"
+        },
+        "ans": [
+         [
+          "Altenpfleger"
+         ]
+        ],
+        "why": {
+         "fr": "der Altenpfleger = aide-soignant (personnes âgées). Mein Bruder ist Altenpfleger.",
+         "en": "der Altenpfleger = geriatric nurse. Mein Bruder ist Altenpfleger.",
+         "ar": "der Altenpfleger = ممرّض كبار السن. Mein Bruder ist Altenpfleger."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "leben-in-der-stadt",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "Vivre en ville",
+      "en": "City life",
+      "ar": "العيش في المدينة"
+     },
+     "summary": {
+      "fr": "39 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "39 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "39 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nDepuis 2023, le **Deutschlandticket** permet de prendre bus, trams, métros et trains régionaux dans tout le pays pour un prix mensuel fixe ; il s’agit d’un abonnement à résilier à temps (le prix change, vérifie-le). Trie tes déchets : **Papier**, **Bio**, **Verpackung** (jaune), **Restmüll**, et le verre dans des conteneurs, sauf le dimanche.\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nSince 2023 the **Deutschlandticket** has covered buses, trams, underground and regional trains nationwide for a fixed monthly price; it is a subscription you must cancel in time (the price changes, so check it). Sort your rubbish: **Papier**, **Bio**, **Verpackung** (yellow), **Restmüll**, and glass in containers, but not on Sundays.\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nمن 2023، **Deutschlandticket** تخلّيك تركب الكار والترام والمترو والترينوات الجهوية في البلاد الكل بسوم ثابت في الشهر؛ هو أبونمون لازم توقّفو في الوقت (السوم يتبدّل، ثبّت فيه). افرز الزبلة: **Papier**، **Bio**، **Verpackung** (أصفر)، **Restmüll**، والبلار في حاويات، موش نهار الأحد.\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : vivre en ville",
+        "en": "Understand and use the words of the topic: city life",
+        "ar": "تفهم وتستعمل كلمات الموضوع: العيش في المدينة"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Die Wohnung liegt sehr zentral.",
+       "fr": "L’appartement est très central.",
+       "en": "The flat is very central.",
+       "ar": "السكنة في السنتر."
+      },
+      {
+       "de": "Hier ist immer etwas los.",
+       "fr": "Il se passe toujours quelque chose ici.",
+       "en": "There’s always something going on here.",
+       "ar": "هنا ديما فمّا حركة."
+      },
+      {
+       "de": "Auf dem Land wäre es mir zu ruhig.",
+       "fr": "À la campagne, ce serait trop calme pour moi.",
+       "en": "The countryside would be too quiet for me.",
+       "ar": "في الريف برشا هدوء عليّ."
+      },
+      {
+       "de": "Gehen Sie am Brunnen rechts und dann über den Platz.",
+       "fr": "Prenez à droite à la fontaine puis traversez la place.",
+       "en": "Go right at the fountain and then across the square.",
+       "ar": "دور على اليمين عند النافورة ومن بعد اقطع البلاصة."
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Einwohner",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Einwohner",
+       "fr": "habitant",
+       "en": "inhabitant",
+       "ar": "ساكن",
+       "exDe": "Die Stadt hat 50 000 Einwohner."
+      },
+      {
+       "de": "Großstadt",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Großstädte",
+       "fr": "grande ville",
+       "en": "big city",
+       "ar": "مدينة كبيرة",
+       "exDe": "Sie liebt das Leben in der Großstadt."
+      },
+      {
+       "de": "Vorort",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Vororte",
+       "fr": "banlieue",
+       "en": "suburb",
+       "ar": "ضاحية",
+       "exDe": "Wir wohnen in einem ruhigen Vorort."
+      },
+      {
+       "de": "Stadtteil",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Stadtteile",
+       "fr": "quartier, arrondissement",
+       "en": "part of town",
+       "ar": "حيّ",
+       "exDe": "Der Stadtteil ist sehr beliebt."
+      },
+      {
+       "de": "Gasse",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Gassen",
+       "fr": "ruelle",
+       "en": "alley",
+       "ar": "زنقة",
+       "exDe": "Die Gasse ist zu eng für Autos."
+      },
+      {
+       "de": "Marktplatz",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Marktplätze",
+       "fr": "place du marché",
+       "en": "market square",
+       "ar": "بطحاء السوق",
+       "exDe": "Samstags ist Markt auf dem Marktplatz."
+      },
+      {
+       "de": "Brunnen",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Brunnen",
+       "fr": "fontaine, puits",
+       "en": "fountain, well",
+       "ar": "نافورة، بير",
+       "exDe": "Wir treffen uns am Brunnen."
+      },
+      {
+       "de": "Turm",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Türme",
+       "fr": "tour",
+       "en": "tower",
+       "ar": "صومعة، برج",
+       "exDe": "Vom Turm sieht man die ganze Stadt."
+      },
+      {
+       "de": "Hochhaus",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Hochhäuser",
+       "fr": "immeuble, tour",
+       "en": "high-rise",
+       "ar": "عمارة عالية",
+       "exDe": "Sie wohnt in einem Hochhaus."
+      },
+      {
+       "de": "Burg",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Burgen",
+       "fr": "château fort",
+       "en": "castle",
+       "ar": "قلعة",
+       "exDe": "Die Burg liegt auf einem Berg."
+      },
+      {
+       "de": "Kiosk",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Kioske",
+       "fr": "kiosque",
+       "en": "kiosk",
+       "ar": "كشك",
+       "exDe": "Am Kiosk gibt es Zeitungen."
+      },
+      {
+       "de": "Müllmann",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Müllmänner",
+       "fr": "éboueur",
+       "en": "dustman",
+       "ar": "عامل نظافة",
+       "exDe": "Der Müllmann kommt dienstags."
+      },
+      {
+       "de": "Mülltonne",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Mülltonnen",
+       "fr": "poubelle",
+       "en": "dustbin",
+       "ar": "بوبالة كبيرة",
+       "exDe": "Die Mülltonne ist voll."
+      },
+      {
+       "de": "Fußgängerzone",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Fußgängerzonen",
+       "fr": "zone piétonne",
+       "en": "pedestrian zone",
+       "ar": "منطقة للمترجّلين",
+       "exDe": "In der Fußgängerzone fahren keine Autos."
+      },
+      {
+       "de": "Verkehrsmittel",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Verkehrsmittel",
+       "fr": "moyen de transport",
+       "en": "means of transport",
+       "ar": "وسيلة نقل",
+       "exDe": "Welches Verkehrsmittel benutzt du?"
+      },
+      {
+       "de": "Monatskarte",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Monatskarten",
+       "fr": "abonnement mensuel",
+       "en": "monthly pass",
+       "ar": "كارت شهرية",
+       "exDe": "Eine Monatskarte lohnt sich."
+      },
+      {
+       "de": "S-Bahn",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "S-Bahnen",
+       "fr": "RER, train de banlieue",
+       "en": "suburban train",
+       "ar": "ترينو الضواحي",
+       "exDe": "Die S-Bahn fährt alle zehn Minuten."
+      },
+      {
+       "de": "Nachtleben",
+       "art": "das",
+       "pos": "NOUN",
+       "fr": "vie nocturne",
+       "en": "nightlife",
+       "ar": "السهريات",
+       "exDe": "Das Nachtleben hier ist toll."
+      },
+      {
+       "de": "Obdachlose",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Obdachlosen",
+       "fr": "sans-abri",
+       "en": "homeless person",
+       "ar": "بلا مأوى",
+       "exDe": "Der Obdachlose bekommt eine Suppe."
+      },
+      {
+       "de": "Rolltreppe",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Rolltreppen",
+       "fr": "escalator",
+       "en": "escalator",
+       "ar": "إسكالاتور",
+       "exDe": "Die Rolltreppe ist außer Betrieb."
+      },
+      {
+       "de": "Grünfläche",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Grünflächen",
+       "fr": "espace vert",
+       "en": "green space",
+       "ar": "مساحة خضراء",
+       "exDe": "Die Stadt braucht mehr Grünflächen."
+      },
+      {
+       "de": "Abfalleimer",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Abfalleimer",
+       "fr": "corbeille",
+       "en": "litter bin",
+       "ar": "سلّة مهملات",
+       "exDe": "Wirf das in den Abfalleimer!"
+      },
+      {
+       "de": "Wohngegend",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Wohngegenden",
+       "fr": "quartier résidentiel",
+       "en": "residential area",
+       "ar": "منطقة سكنية",
+       "exDe": "Das ist eine teure Wohngegend."
+      },
+      {
+       "de": "sperren",
+       "pos": "VERB",
+       "fr": "fermer, bloquer",
+       "en": "to close, to block",
+       "ar": "يسكّر",
+       "exDe": "Die Straße ist gesperrt."
+      },
+      {
+       "de": "vorbeigehen",
+       "pos": "VERB",
+       "fr": "passer devant",
+       "en": "to walk past",
+       "ar": "يتعدّى",
+       "exDe": "Ich gehe jeden Tag hier vorbei."
+      },
+      {
+       "de": "sich treffen mit",
+       "pos": "VERB",
+       "fr": "rencontrer, voir",
+       "en": "to meet up with",
+       "ar": "يتقابل مع",
+       "exDe": "Ich treffe mich mit Freunden."
+      },
+      {
+       "de": "ziehen nach",
+       "pos": "VERB",
+       "fr": "déménager à",
+       "en": "to move to",
+       "ar": "ينقل لـ",
+       "exDe": "Nächstes Jahr ziehe ich nach Köln."
+      },
+      {
+       "de": "entsorgen",
+       "pos": "VERB",
+       "fr": "jeter, éliminer",
+       "en": "to dispose of",
+       "ar": "يتخلّص من",
+       "exDe": "Batterien muss man richtig entsorgen."
+      },
+      {
+       "de": "öffentlich",
+       "pos": "ADJECTIVE",
+       "fr": "public",
+       "en": "public",
+       "ar": "عمومي",
+       "exDe": "Das ist ein öffentlicher Park."
+      },
+      {
+       "de": "zentral",
+       "pos": "ADJECTIVE",
+       "fr": "central",
+       "en": "central",
+       "ar": "في السنتر",
+       "exDe": "Das Hotel liegt zentral."
+      },
+      {
+       "de": "belebt",
+       "pos": "ADJECTIVE",
+       "fr": "animé",
+       "en": "busy",
+       "ar": "فيه حركة",
+       "exDe": "Die Straße ist sehr belebt."
+      },
+      {
+       "de": "ländlich",
+       "pos": "ADJECTIVE",
+       "fr": "rural",
+       "en": "rural",
+       "ar": "ريفي",
+       "exDe": "Die Gegend ist ländlich."
+      },
+      {
+       "de": "städtisch",
+       "pos": "ADJECTIVE",
+       "fr": "municipal, urbain",
+       "en": "municipal, urban",
+       "ar": "بلدي، متاع مدينة",
+       "exDe": "Das ist ein städtisches Schwimmbad."
+      },
+      {
+       "de": "entfernt",
+       "pos": "ADJECTIVE",
+       "fr": "éloigné",
+       "en": "distant",
+       "ar": "بعيد",
+       "exDe": "Der See ist zehn Kilometer entfernt."
+      },
+      {
+       "de": "abgelegen",
+       "pos": "ADJECTIVE",
+       "fr": "isolé",
+       "en": "remote",
+       "ar": "معزول",
+       "exDe": "Das Haus liegt sehr abgelegen."
+      },
+      {
+       "de": "obdachlos",
+       "pos": "ADJECTIVE",
+       "fr": "sans abri",
+       "en": "homeless",
+       "ar": "بلا دار",
+       "exDe": "Nach dem Brand war er obdachlos."
+      },
+      {
+       "de": "barrierefrei",
+       "pos": "ADJECTIVE",
+       "fr": "accessible (PMR)",
+       "en": "barrier-free",
+       "ar": "مهيّأ للمعاقين",
+       "exDe": "Der Eingang ist barrierefrei."
+      },
+      {
+       "de": "nebenan",
+       "pos": "ADVERB",
+       "fr": "à côté",
+       "en": "next door",
+       "ar": "بجنب",
+       "exDe": "Nebenan wohnt ein Musiker."
+      },
+      {
+       "de": "ringsum",
+       "pos": "ADVERB",
+       "fr": "tout autour",
+       "en": "all around",
+       "ar": "داير ساير",
+       "exDe": "Ringsum stehen hohe Bäume."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "das Verkehrsmittel",
+         {
+          "fr": "moyen de transport",
+          "en": "means of transport",
+          "ar": "وسيلة نقل"
+         }
+        ],
+        [
+         "der Vorort",
+         {
+          "fr": "banlieue",
+          "en": "suburb",
+          "ar": "ضاحية"
+         }
+        ],
+        [
+         "die Gasse",
+         {
+          "fr": "ruelle",
+          "en": "alley",
+          "ar": "زنقة"
+         }
+        ],
+        [
+         "sperren",
+         {
+          "fr": "fermer, bloquer",
+          "en": "to close, to block",
+          "ar": "يسكّر"
+         }
+        ],
+        [
+         "das Nachtleben",
+         {
+          "fr": "vie nocturne",
+          "en": "nightlife",
+          "ar": "السهريات"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "die Großstadt",
+         {
+          "fr": "grande ville",
+          "en": "big city",
+          "ar": "مدينة كبيرة"
+         }
+        ],
+        [
+         "nebenan",
+         {
+          "fr": "à côté",
+          "en": "next door",
+          "ar": "بجنب"
+         }
+        ],
+        [
+         "städtisch",
+         {
+          "fr": "municipal, urbain",
+          "en": "municipal, urban",
+          "ar": "بلدي، متاع مدينة"
+         }
+        ],
+        [
+         "die Fußgängerzone",
+         {
+          "fr": "zone piétonne",
+          "en": "pedestrian zone",
+          "ar": "منطقة للمترجّلين"
+         }
+        ],
+        [
+         "der Obdachlose",
+         {
+          "fr": "sans-abri",
+          "en": "homeless person",
+          "ar": "بلا مأوى"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "öffentlich",
+         {
+          "fr": "public",
+          "en": "public",
+          "ar": "عمومي"
+         }
+        ],
+        [
+         "zentral",
+         {
+          "fr": "central",
+          "en": "central",
+          "ar": "في السنتر"
+         }
+        ],
+        [
+         "ländlich",
+         {
+          "fr": "rural",
+          "en": "rural",
+          "ar": "ريفي"
+         }
+        ],
+        [
+         "ringsum",
+         {
+          "fr": "tout autour",
+          "en": "all around",
+          "ar": "داير ساير"
+         }
+        ],
+        [
+         "die S-Bahn",
+         {
+          "fr": "RER, train de banlieue",
+          "en": "suburban train",
+          "ar": "ترينو الضواحي"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Samstags ist Markt auf dem ___. (place du marché)",
+        "en": "Samstags ist Markt auf dem ___. (market square)",
+        "ar": "Samstags ist Markt auf dem ___. (بطحاء السوق)"
+       },
+       "ans": [
+        [
+         "Marktplatz"
+        ]
+       ],
+       "why": {
+        "fr": "der Marktplatz = place du marché. Samstags ist Markt auf dem Marktplatz.",
+        "en": "der Marktplatz = market square. Samstags ist Markt auf dem Marktplatz.",
+        "ar": "der Marktplatz = بطحاء السوق. Samstags ist Markt auf dem Marktplatz."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Am ___ gibt es Zeitungen. (kiosque)",
+        "en": "Am ___ gibt es Zeitungen. (kiosk)",
+        "ar": "Am ___ gibt es Zeitungen. (كشك)"
+       },
+       "ans": [
+        [
+         "Kiosk"
+        ]
+       ],
+       "why": {
+        "fr": "der Kiosk = kiosque. Am Kiosk gibt es Zeitungen.",
+        "en": "der Kiosk = kiosk. Am Kiosk gibt es Zeitungen.",
+        "ar": "der Kiosk = كشك. Am Kiosk gibt es Zeitungen."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die ___ ist voll. (poubelle)",
+        "en": "Die ___ ist voll. (dustbin)",
+        "ar": "Die ___ ist voll. (بوبالة كبيرة)"
+       },
+       "ans": [
+        [
+         "Mülltonne"
+        ]
+       ],
+       "why": {
+        "fr": "die Mülltonne = poubelle. Die Mülltonne ist voll.",
+        "en": "die Mülltonne = dustbin. Die Mülltonne ist voll.",
+        "ar": "die Mülltonne = بوبالة كبيرة. Die Mülltonne ist voll."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der ___ ist sehr beliebt. (quartier, arrondissement)",
+        "en": "Der ___ ist sehr beliebt. (part of town)",
+        "ar": "Der ___ ist sehr beliebt. (حيّ)"
+       },
+       "ans": [
+        [
+         "Stadtteil"
+        ]
+       ],
+       "why": {
+        "fr": "der Stadtteil = quartier, arrondissement. Der Stadtteil ist sehr beliebt.",
+        "en": "der Stadtteil = part of town. Der Stadtteil ist sehr beliebt.",
+        "ar": "der Stadtteil = حيّ. Der Stadtteil ist sehr beliebt."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Der See ist zehn Kilometer ___. (éloigné)",
+        "en": "Der See ist zehn Kilometer ___. (distant)",
+        "ar": "Der See ist zehn Kilometer ___. (بعيد)"
+       },
+       "ans": [
+        [
+         "entfernt"
+        ]
+       ],
+       "why": {
+        "fr": "entfernt = éloigné. Der See ist zehn Kilometer entfernt.",
+        "en": "entfernt = distant. Der See ist zehn Kilometer entfernt.",
+        "ar": "entfernt = بعيد. Der See ist zehn Kilometer entfernt."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die ___ ist außer Betrieb. (escalator)",
+        "en": "Die ___ ist außer Betrieb. (escalator)",
+        "ar": "Die ___ ist außer Betrieb. (إسكالاتور)"
+       },
+       "ans": [
+        [
+         "Rolltreppe"
+        ]
+       ],
+       "why": {
+        "fr": "die Rolltreppe = escalator. Die Rolltreppe ist außer Betrieb.",
+        "en": "die Rolltreppe = escalator. Die Rolltreppe ist außer Betrieb.",
+        "ar": "die Rolltreppe = إسكالاتور. Die Rolltreppe ist außer Betrieb."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "Die Stadt möchte die Innenstadt für Autos sperren. Schreib einen Leserbrief an die Zeitung: Wie ist deine Meinung, welche Vor- und Nachteile siehst du, und was schlägst du vor? (ca. 80 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Ville ou campagne ?",
+        "en": "Town or country?",
+        "ar": "مدينة ولا ريف؟"
+       },
+       "text": "Moderatorin: Willkommen zu unserem Stadtgespräch! Herr Petzold, Sie sind vor drei Jahren von München in ein Dorf mit vierhundert Einwohnern gezogen. Warum?\nHerr Petzold: Wegen der Miete und wegen der Kinder. In München hatten wir siebzig Quadratmeter, jetzt haben wir ein ganzes Haus mit Garten für weniger Geld.\nModeratorin: Und Selma, Sie sind den umgekehrten Weg gegangen?\nSelma: Ja, ich bin in einem Dorf aufgewachsen. Der letzte Bus fuhr um halb sieben. Als Jugendliche war man ohne Auto praktisch gefangen!\nHerr Petzold: Das stimmt leider. Wir brauchen zwei Autos, und der nächste Kinderarzt ist fünfundzwanzig Kilometer entfernt.\nSelma: In der Stadt gehe ich zu Fuß zur Arbeit, und abends kann ich spontan ins Theater.\nModeratorin: Vermissen Sie denn gar nichts?\nSelma: Doch, die Sterne. In der Stadt sieht man nachts kaum welche. Und im Dorf kannte mich jeder, hier kenne ich nach vier Jahren zwei Nachbarn.\nHerr Petzold: Bei uns standen am ersten Abend sechs Leute mit Kuchen vor der Tür. Die wussten allerdings auch schon, was unser Sofa gekostet hat!",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Welchen Vorteil hat das Dorf für Herrn Petzold?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « jetzt haben wir ein ganzes Haus mit Garten für weniger Geld. »",
+          "en": "In the text: “jetzt haben wir ein ganzes Haus mit Garten für weniger Geld.”",
+          "ar": "في النص: «jetzt haben wir ein ganzes Haus mit Garten für weniger Geld.»"
+         },
+         "opts": [
+          "gute Ärzte",
+          "mehr Platz für weniger Geld",
+          "schnelle Busse"
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Was fehlte Selma als Jugendliche?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Der letzte Bus fuhr um halb sieben. »",
+          "en": "In the text: “Der letzte Bus fuhr um halb sieben.”",
+          "ar": "في النص: «Der letzte Bus fuhr um halb sieben.»"
+         },
+         "opts": [
+          "nette Nachbarn",
+          "eine Möglichkeit wegzufahren",
+          "ein Garten"
+         ],
+         "ok": 1
+        },
+        {
+         "t": "mc",
+         "q": "Was meint Herr Petzold mit dem letzten Satz?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Die wussten allerdings auch schon, was unser Sofa gekostet hat! »",
+          "en": "In the text: “Die wussten allerdings auch schon, was unser Sofa gekostet hat!”",
+          "ar": "في النص: «Die wussten allerdings auch schon, was unser Sofa gekostet hat!»"
+         },
+         "opts": [
+          "Im Dorf wissen alle alles.",
+          "Die Nachbarn brachten ein Sofa.",
+          "Das Sofa war zu teuer."
+         ],
+         "ok": 0
+        }
+       ],
+       "voices": {
+        "Moderatorin": "f",
+        "Herr Petzold": "m",
+        "Selma": "f"
+       },
+       "audio": "/audio/b1/leben-in-der-stadt-1-6f182d7e.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "Un banc contre la solitude",
+        "en": "A bench against loneliness",
+        "ar": "بنك ضدّ الوحدة"
+       },
+       "text": "Auf dem Marktplatz von Eschweiler steht eine Bank, die anders ist als die anderen. Sie ist leuchtend gelb, und auf der Lehne steht: „Hier sitze ich, wenn ich gern reden möchte.“ Wer darauf Platz nimmt, signalisiert den Vorbeigehenden: Sprich mich an.\n\nDie Idee stammt von der Rentnerin Ursula Jahn. Nach dem Tod ihres Mannes gab es Tage, an denen sie nur mit der Kassiererin im Supermarkt sprach. „Ich dachte, ich bin bestimmt nicht die Einzige.“ Die Stadtverwaltung war zunächst skeptisch, ein Tischler spendete schließlich das Holz.\n\nAnfangs blieb die Bank oft leer. Niemand wollte öffentlich zugeben, dass er allein ist. Also setzte sich Frau Jahn jeden Mittwochvormittag selbst hin, mit einer Thermoskanne und drei Bechern. Zuerst kam ein Schüler, der den Bus verpasst hatte, dann eine junge Mutter aus Syrien, dann ein pensionierter Polizist. Heute treffen sich hier manchmal zehn Leute, und zwei weitere Bänke sind in Planung. Über Politik werde nur selten gesprochen, sagt Frau Jahn, meistens gehe es um Rezepte, Rückenschmerzen und Enkelkinder. „Um das Leben also.“",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Was bedeutet es, wenn jemand auf der gelben Bank sitzt?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « „Hier sitze ich, wenn ich gern reden möchte.“ »",
+          "en": "In the text: “„Hier sitze ich, wenn ich gern reden möchte.“”",
+          "ar": "في النص: «„Hier sitze ich, wenn ich gern reden möchte.“»"
+         },
+         "opts": [
+          "Die Person möchte sich unterhalten.",
+          "Die Person möchte Ruhe.",
+          "Die Person wartet auf den Bus."
+         ],
+         "ok": 0
+        },
+        {
+         "t": "mc",
+         "q": "Warum war die Bank am Anfang leer?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Niemand wollte öffentlich zugeben, dass er allein ist. »",
+          "en": "In the text: “Niemand wollte öffentlich zugeben, dass er allein ist.”",
+          "ar": "في النص: «Niemand wollte öffentlich zugeben, dass er allein ist.»"
+         },
+         "opts": [
+          "Die Leute schämten sich.",
+          "Das Wetter war schlecht.",
+          "Sie war kaputt."
+         ],
+         "ok": 0
+        },
+        {
+         "t": "tf",
+         "ok": true,
+         "q": {
+          "fr": "Vrai ou faux ? Das Projekt soll größer werden.",
+          "en": "True or false? Das Projekt soll größer werden.",
+          "ar": "صحيح ولا غالط؟ Das Projekt soll größer werden."
+         },
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « und zwei weitere Bänke sind in Planung. »",
+          "en": "In the text: “und zwei weitere Bänke sind in Planung.”",
+          "ar": "في النص: «und zwei weitere Bänke sind in Planung.»"
+         }
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « vorbeigehen » ?",
+         "en": "What does “vorbeigehen” mean?",
+         "ar": "شنوّة معناها «vorbeigehen»؟"
+        },
+        "opts": [
+         {
+          "fr": "fermer, bloquer",
+          "en": "to close, to block",
+          "ar": "يسكّر"
+         },
+         {
+          "fr": "passer devant",
+          "en": "to walk past",
+          "ar": "يتعدّى"
+         },
+         {
+          "fr": "déménager à",
+          "en": "to move to",
+          "ar": "ينقل لـ"
+         },
+         {
+          "fr": "jeter, éliminer",
+          "en": "to dispose of",
+          "ar": "يتخلّص من"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "vorbeigehen = passer devant. Ich gehe jeden Tag hier vorbei.",
+         "en": "vorbeigehen = to walk past. Ich gehe jeden Tag hier vorbei.",
+         "ar": "vorbeigehen = يتعدّى. Ich gehe jeden Tag hier vorbei."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « ziehen nach » ?",
+         "en": "What does “ziehen nach” mean?",
+         "ar": "شنوّة معناها «ziehen nach»؟"
+        },
+        "opts": [
+         {
+          "fr": "rencontrer, voir",
+          "en": "to meet up with",
+          "ar": "يتقابل مع"
+         },
+         {
+          "fr": "déménager à",
+          "en": "to move to",
+          "ar": "ينقل لـ"
+         },
+         {
+          "fr": "passer devant",
+          "en": "to walk past",
+          "ar": "يتعدّى"
+         },
+         {
+          "fr": "fermer, bloquer",
+          "en": "to close, to block",
+          "ar": "يسكّر"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "ziehen nach = déménager à. Nächstes Jahr ziehe ich nach Köln.",
+         "en": "ziehen nach = to move to. Nächstes Jahr ziehe ich nach Köln.",
+         "ar": "ziehen nach = ينقل لـ. Nächstes Jahr ziehe ich nach Köln."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « das Hochhaus » ?",
+         "en": "What does “das Hochhaus” mean?",
+         "ar": "شنوّة معناها «das Hochhaus»؟"
+        },
+        "opts": [
+         {
+          "fr": "immeuble, tour",
+          "en": "high-rise",
+          "ar": "عمارة عالية"
+         },
+         {
+          "fr": "corbeille",
+          "en": "litter bin",
+          "ar": "سلّة مهملات"
+         },
+         {
+          "fr": "fontaine, puits",
+          "en": "fountain, well",
+          "ar": "نافورة، بير"
+         },
+         {
+          "fr": "poubelle",
+          "en": "dustbin",
+          "ar": "بوبالة كبيرة"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "das Hochhaus = immeuble, tour. Sie wohnt in einem Hochhaus.",
+         "en": "das Hochhaus = high-rise. Sie wohnt in einem Hochhaus.",
+         "ar": "das Hochhaus = عمارة عالية. Sie wohnt in einem Hochhaus."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « sich treffen mit » ?",
+         "en": "What does “sich treffen mit” mean?",
+         "ar": "شنوّة معناها «sich treffen mit»؟"
+        },
+        "opts": [
+         {
+          "fr": "passer devant",
+          "en": "to walk past",
+          "ar": "يتعدّى"
+         },
+         {
+          "fr": "fermer, bloquer",
+          "en": "to close, to block",
+          "ar": "يسكّر"
+         },
+         {
+          "fr": "rencontrer, voir",
+          "en": "to meet up with",
+          "ar": "يتقابل مع"
+         },
+         {
+          "fr": "jeter, éliminer",
+          "en": "to dispose of",
+          "ar": "يتخلّص من"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "sich treffen mit = rencontrer, voir. Ich treffe mich mit Freunden.",
+         "en": "sich treffen mit = to meet up with. Ich treffe mich mit Freunden.",
+         "ar": "sich treffen mit = يتقابل مع. Ich treffe mich mit Freunden."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « barrierefrei » ?",
+         "en": "What does “barrierefrei” mean?",
+         "ar": "شنوّة معناها «barrierefrei»؟"
+        },
+        "opts": [
+         {
+          "fr": "éloigné",
+          "en": "distant",
+          "ar": "بعيد"
+         },
+         {
+          "fr": "isolé",
+          "en": "remote",
+          "ar": "معزول"
+         },
+         {
+          "fr": "sans abri",
+          "en": "homeless",
+          "ar": "بلا دار"
+         },
+         {
+          "fr": "accessible (PMR)",
+          "en": "barrier-free",
+          "ar": "مهيّأ للمعاقين"
+         }
+        ],
+        "ok": 3,
+        "why": {
+         "fr": "barrierefrei = accessible (PMR). Der Eingang ist barrierefrei.",
+         "en": "barrierefrei = barrier-free. Der Eingang ist barrierefrei.",
+         "ar": "barrierefrei = مهيّأ للمعاقين. Der Eingang ist barrierefrei."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Das ist eine teure ___. (quartier résidentiel)",
+         "en": "Das ist eine teure ___. (residential area)",
+         "ar": "Das ist eine teure ___. (منطقة سكنية)"
+        },
+        "ans": [
+         [
+          "Wohngegend"
+         ]
+        ],
+        "why": {
+         "fr": "die Wohngegend = quartier résidentiel. Das ist eine teure Wohngegend.",
+         "en": "die Wohngegend = residential area. Das ist eine teure Wohngegend.",
+         "ar": "die Wohngegend = منطقة سكنية. Das ist eine teure Wohngegend."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Vom ___ sieht man die ganze Stadt. (tour)",
+         "en": "Vom ___ sieht man die ganze Stadt. (tower)",
+         "ar": "Vom ___ sieht man die ganze Stadt. (صومعة، برج)"
+        },
+        "ans": [
+         [
+          "Turm"
+         ]
+        ],
+        "why": {
+         "fr": "der Turm = tour. Vom Turm sieht man die ganze Stadt.",
+         "en": "der Turm = tower. Vom Turm sieht man die ganze Stadt.",
+         "ar": "der Turm = صومعة، برج. Vom Turm sieht man die ganze Stadt."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Der ___ kommt dienstags. (éboueur)",
+         "en": "Der ___ kommt dienstags. (dustman)",
+         "ar": "Der ___ kommt dienstags. (عامل نظافة)"
+        },
+        "ans": [
+         [
+          "Müllmann"
+         ]
+        ],
+        "why": {
+         "fr": "der Müllmann = éboueur. Der Müllmann kommt dienstags.",
+         "en": "der Müllmann = dustman. Der Müllmann kommt dienstags.",
+         "ar": "der Müllmann = عامل نظافة. Der Müllmann kommt dienstags."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Die Stadt hat 50 000 ___. (habitant)",
+         "en": "Die Stadt hat 50 000 ___. (inhabitant)",
+         "ar": "Die Stadt hat 50 000 ___. (ساكن)"
+        },
+        "ans": [
+         [
+          "Einwohner"
+         ]
+        ],
+        "why": {
+         "fr": "der Einwohner = habitant. Die Stadt hat 50 000 Einwohner.",
+         "en": "der Einwohner = inhabitant. Die Stadt hat 50 000 Einwohner.",
+         "ar": "der Einwohner = ساكن. Die Stadt hat 50 000 Einwohner."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Wirf das in den ___! (corbeille)",
+         "en": "Wirf das in den ___! (litter bin)",
+         "ar": "Wirf das in den ___! (سلّة مهملات)"
+        },
+        "ans": [
+         [
+          "Abfalleimer"
+         ]
+        ],
+        "why": {
+         "fr": "der Abfalleimer = corbeille. Wirf das in den Abfalleimer!",
+         "en": "der Abfalleimer = litter bin. Wirf das in den Abfalleimer!",
+         "ar": "der Abfalleimer = سلّة مهملات. Wirf das in den Abfalleimer!"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "slug": "zusammen-leben-und-helfen",
+     "links": [
+      {
+       "url": "https://learngerman.dw.com/de/top-thema/s-55861562",
+       "by": "Deutsche Welle",
+       "title": {
+        "fr": "Top-Thema : articles audio niveau B1",
+        "en": "Top-Thema: audio articles at B1 level",
+        "ar": "Top-Thema: مقالات مسموعة مستوى B1"
+       }
+      }
+     ],
+     "title": {
+      "fr": "Vivre ensemble et s’engager",
+      "en": "Living together and helping",
+      "ar": "نعيشو ونتعاونو"
+     },
+     "summary": {
+      "fr": "49 mots nouveaux, un dialogue à écouter, un article à lire et un texte à écrire.",
+      "en": "49 new words, a dialogue to listen to, an article to read and a text to write.",
+      "ar": "49 كلمة جديدة، حوار تسمعو، مقال تقراه ونص تكتبو."
+     },
+     "min": 50,
+     "explain": {
+      "fr": "## Bon à savoir\n\nPrès de 30 millions de personnes en Allemagne font du bénévolat (**Ehrenamt**) : pompiers volontaires, aide aux devoirs, banque alimentaire (**Tafel**). Pour un nouvel arrivant, c’est une excellente façon de pratiquer la langue, et cela se remarque sur un CV. Cherche **Freiwilligenagentur** + le nom de ta ville.\n\n## Comment travailler\n\n1. Écoute le dialogue **deux fois sans lire**, réponds, puis vérifie avec le texte.\n2. Lis l’article en entier avant de chercher les mots inconnus.\n3. Apprends les mots par paquets de 10, à voix haute, **avec l’article et le pluriel**.\n4. Écris le texte demandé, puis envoie-le à l’entraînement à l’écrit pour une correction complète.\n\n*Les personnes des dialogues et des articles sont inventées.*",
+      "en": "## Good to know\n\nNearly 30 million people in Germany volunteer (**Ehrenamt**): volunteer fire brigades, homework help, food banks (**Tafel**). For a newcomer it is an excellent way to practise the language, and it looks good on a CV. Search for **Freiwilligenagentur** + your town’s name.\n\n## How to work\n\n1. Listen to the dialogue **twice without reading**, answer, then check with the text.\n2. Read the whole article before looking up unknown words.\n3. Learn the words in groups of 10, out loud, **with article and plural**.\n4. Write the text you are asked for, then send it to the writing practice for full correction.\n\n*The people in the dialogues and articles are invented.*",
+      "ar": "## حاجة تفيدك\n\nتقريبا 30 مليون شخص في ألمانيا يتطوّعو (**Ehrenamt**): حماية مدنية متطوّعة، إعانة التلامذة، بنك الماكلة (**Tafel**). كي تكون جديد في البلاد، هذي أحسن طريقة باش تحكي الألماني، وتظهر مليحة في الـ CV. لوّج على **Freiwilligenagentur** + إسم مدينتك.\n\n## كيفاش تخدم\n\n1. اسمع الحوار **مرّتين من غير ما تقرا**، جاوب، ومن بعد ثبّت بالنص.\n2. اقرا المقال الكل قبل ما تلوّج على الكلمات الجديدة.\n3. احفظ الكلمات عشرة بعشرة، بصوت عالي، **بالـ article والجمع**.\n4. اكتب النص المطلوب، ومن بعد ابعثو لتمرين الكتابة باش يتصلّح كامل.\n\n*الأشخاص اللي في الحوارات والمقالات من الخيال.*"
+     },
+     "obj": [
+      {
+       "skill": "VOCABULARY",
+       "d": {
+        "fr": "Comprendre et utiliser les mots du thème : vivre ensemble et s’engager",
+        "en": "Understand and use the words of the topic: living together and helping",
+        "ar": "تفهم وتستعمل كلمات الموضوع: نعيشو ونتعاونو"
+       }
+      },
+      {
+       "skill": "READING",
+       "d": {
+        "fr": "Suivre un dialogue naturel et un article sur ce thème",
+        "en": "Follow a natural dialogue and an article on this topic",
+        "ar": "تتبّع حوار طبيعي ومقال على الموضوع"
+       }
+      },
+      {
+       "skill": "WRITING",
+       "d": {
+        "fr": "Écrire un texte structuré sur ce thème",
+        "en": "Write a structured text on this topic",
+        "ar": "تكتب نص منظّم على الموضوع"
+       }
+      }
+     ],
+     "ex": [
+      {
+       "de": "Kann ich Ihnen irgendwie helfen?",
+       "fr": "Puis-je vous aider d’une façon ou d’une autre ?",
+       "en": "Can I help you in any way?",
+       "ar": "ننجّم نعاونك بحاجة؟"
+      },
+      {
+       "de": "Ich engagiere mich in einem Verein für Flüchtlinge.",
+       "fr": "Je suis bénévole dans une association d’aide aux réfugiés.",
+       "en": "I volunteer with a refugee organisation.",
+       "ar": "نتطوّع في جمعية للاجئين."
+      },
+      {
+       "de": "Jeder kann etwas beitragen.",
+       "fr": "Chacun peut apporter quelque chose.",
+       "en": "Everyone can contribute something.",
+       "ar": "كل واحد ينجّم يعاون بحاجة."
+      },
+      {
+       "de": "Das ist doch selbstverständlich!",
+       "fr": "C’est tout naturel !",
+       "en": "Don’t mention it!",
+       "ar": "بلا مزية، عادي!"
+      }
+     ],
+     "vocab": [
+      {
+       "de": "Ehrenamt",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Ehrenämter",
+       "fr": "bénévolat",
+       "en": "voluntary work",
+       "ar": "تطوّع",
+       "exDe": "Sie hat ein Ehrenamt im Altenheim."
+      },
+      {
+       "de": "Freiwillige",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Freiwilligen",
+       "fr": "bénévole",
+       "en": "volunteer",
+       "ar": "متطوّع",
+       "exDe": "Der Freiwillige hilft jeden Samstag."
+      },
+      {
+       "de": "Organisation",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Organisationen",
+       "fr": "organisation",
+       "en": "organisation",
+       "ar": "منظّمة",
+       "exDe": "Die Organisation hilft Kindern."
+      },
+      {
+       "de": "Spende",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Spenden",
+       "fr": "don",
+       "en": "donation",
+       "ar": "تبرّع",
+       "exDe": "Jede Spende hilft."
+      },
+      {
+       "de": "Armut",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "pauvreté",
+       "en": "poverty",
+       "ar": "فقر",
+       "exDe": "Viele Rentner leben in Armut."
+      },
+      {
+       "de": "Reichtum",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Reichtümer",
+       "fr": "richesse",
+       "en": "wealth",
+       "ar": "ثراء",
+       "exDe": "Reichtum macht nicht automatisch glücklich."
+      },
+      {
+       "de": "Not",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Nöte",
+       "fr": "détresse, besoin",
+       "en": "need, distress",
+       "ar": "حاجة، شدّة",
+       "exDe": "In der Not erkennt man Freunde."
+      },
+      {
+       "de": "Unterstützung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Unterstützungen",
+       "fr": "soutien",
+       "en": "support",
+       "ar": "مساندة",
+       "exDe": "Danke für deine Unterstützung!"
+      },
+      {
+       "de": "Nachbarschaft",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Nachbarschaften",
+       "fr": "voisinage",
+       "en": "neighbourhood",
+       "ar": "جيرة",
+       "exDe": "In der Nachbarschaft hilft man sich."
+      },
+      {
+       "de": "Gemeinschaft",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Gemeinschaften",
+       "fr": "communauté",
+       "en": "community",
+       "ar": "جماعة",
+       "exDe": "Hier fühle ich mich als Teil der Gemeinschaft."
+      },
+      {
+       "de": "Zusammenhalt",
+       "art": "der",
+       "pos": "NOUN",
+       "fr": "cohésion",
+       "en": "solidarity",
+       "ar": "تماسك",
+       "exDe": "Der Zusammenhalt im Dorf ist stark."
+      },
+      {
+       "de": "Behinderte",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Behinderten",
+       "fr": "personne handicapée",
+       "en": "disabled person",
+       "ar": "معاق",
+       "exDe": "Der Behinderte braucht einen Aufzug."
+      },
+      {
+       "de": "Behinderung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Behinderungen",
+       "fr": "handicap",
+       "en": "disability",
+       "ar": "إعاقة",
+       "exDe": "Mit dieser Behinderung kann man gut leben."
+      },
+      {
+       "de": "Rollstuhl",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Rollstühle",
+       "fr": "fauteuil roulant",
+       "en": "wheelchair",
+       "ar": "كرسي متحرّك",
+       "exDe": "Er sitzt im Rollstuhl."
+      },
+      {
+       "de": "Rentner",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Rentner",
+       "fr": "retraité",
+       "en": "pensioner",
+       "ar": "متقاعد",
+       "exDe": "Der Rentner arbeitet im Garten."
+      },
+      {
+       "de": "Senior",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Senioren",
+       "fr": "personne âgée",
+       "en": "senior citizen",
+       "ar": "كبير في السن",
+       "exDe": "Senioren zahlen weniger."
+      },
+      {
+       "de": "Alleinerziehende",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Alleinerziehenden",
+       "fr": "parent isolé",
+       "en": "single parent",
+       "ar": "يربّي وحدو",
+       "exDe": "Der Alleinerziehende hat wenig Zeit."
+      },
+      {
+       "de": "Waisenkind",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Waisenkinder",
+       "fr": "orphelin",
+       "en": "orphan",
+       "ar": "يتيم",
+       "exDe": "Sie adoptierten ein Waisenkind."
+      },
+      {
+       "de": "Vorbild",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Vorbilder",
+       "fr": "modèle (à suivre)",
+       "en": "role model",
+       "ar": "قدوة",
+       "exDe": "Meine Mutter ist mein Vorbild."
+      },
+      {
+       "de": "Regelung",
+       "art": "die",
+       "pos": "NOUN",
+       "pl": "Regelungen",
+       "fr": "règlement, règle",
+       "en": "arrangement, rule",
+       "ar": "ترتيب، قاعدة",
+       "exDe": "Wir brauchen eine faire Regelung."
+      },
+      {
+       "de": "Aushang",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Aushänge",
+       "fr": "affiche, avis",
+       "en": "notice",
+       "ar": "إعلان معلّق",
+       "exDe": "Im Flur hängt ein Aushang."
+      },
+      {
+       "de": "Treffen",
+       "art": "das",
+       "pos": "NOUN",
+       "pl": "Treffen",
+       "fr": "rencontre",
+       "en": "meeting",
+       "ar": "لقاء",
+       "exDe": "Das Treffen ist am Dienstag."
+      },
+      {
+       "de": "Bewohner",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Bewohner",
+       "fr": "habitant, résident",
+       "en": "resident",
+       "ar": "ساكن (الدار)",
+       "exDe": "Alle Bewohner kennen sich."
+      },
+      {
+       "de": "Toleranz",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "tolérance",
+       "en": "tolerance",
+       "ar": "تسامح",
+       "exDe": "Zusammenleben braucht Toleranz."
+      },
+      {
+       "de": "Gerechtigkeit",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "justice",
+       "en": "justice",
+       "ar": "عدل",
+       "exDe": "Sie kämpft für Gerechtigkeit."
+      },
+      {
+       "de": "Streitpunkt",
+       "art": "der",
+       "pos": "NOUN",
+       "pl": "Streitpunkte",
+       "fr": "point de désaccord",
+       "en": "point of dispute",
+       "ar": "نقطة خلاف",
+       "exDe": "Der Lärm ist ein Streitpunkt."
+      },
+      {
+       "de": "Rücksicht",
+       "art": "die",
+       "pos": "NOUN",
+       "fr": "égard",
+       "en": "consideration",
+       "ar": "مراعاة",
+       "exDe": "Ein bisschen Rücksicht, bitte!"
+      },
+      {
+       "de": "sich engagieren",
+       "pos": "VERB",
+       "fr": "s’engager",
+       "en": "to be involved",
+       "ar": "يتطوّع، يلتزم",
+       "exDe": "Er engagiert sich für die Umwelt."
+      },
+      {
+       "de": "beitragen zu",
+       "pos": "VERB",
+       "fr": "contribuer à",
+       "en": "to contribute to",
+       "ar": "يساهم في",
+       "exDe": "Jeder kann dazu beitragen."
+      },
+      {
+       "de": "betreuen",
+       "pos": "VERB",
+       "fr": "s’occuper de, encadrer",
+       "en": "to look after",
+       "ar": "يتلهى بـ",
+       "exDe": "Sie betreut alte Menschen."
+      },
+      {
+       "de": "sich einsetzen für",
+       "pos": "VERB",
+       "fr": "s’engager pour",
+       "en": "to stand up for",
+       "ar": "يدافع على",
+       "exDe": "Wir setzen uns für Kinder ein."
+      },
+      {
+       "de": "kämpfen",
+       "pos": "VERB",
+       "fr": "se battre",
+       "en": "to fight",
+       "ar": "يكافح",
+       "exDe": "Sie kämpft gegen die Krankheit."
+      },
+      {
+       "de": "adoptieren",
+       "pos": "VERB",
+       "fr": "adopter",
+       "en": "to adopt",
+       "ar": "يتبنّى",
+       "exDe": "Sie haben zwei Kinder adoptiert."
+      },
+      {
+       "de": "respektieren",
+       "pos": "VERB",
+       "fr": "respecter",
+       "en": "to respect",
+       "ar": "يحترم",
+       "exDe": "Respektiere die Meinung der anderen!"
+      },
+      {
+       "de": "tolerieren",
+       "pos": "VERB",
+       "fr": "tolérer",
+       "en": "to tolerate",
+       "ar": "يتقبّل",
+       "exDe": "Das kann ich nicht tolerieren."
+      },
+      {
+       "de": "ausgrenzen",
+       "pos": "VERB",
+       "fr": "exclure",
+       "en": "to exclude",
+       "ar": "يقصي",
+       "exDe": "Niemand soll ausgegrenzt werden."
+      },
+      {
+       "de": "einbeziehen",
+       "pos": "VERB",
+       "fr": "inclure",
+       "en": "to involve",
+       "ar": "يشرّك",
+       "exDe": "Wir müssen alle einbeziehen."
+      },
+      {
+       "de": "anpacken",
+       "pos": "VERB",
+       "fr": "mettre la main à la pâte",
+       "en": "to lend a hand",
+       "ar": "يحطّ يدّو",
+       "exDe": "Wenn alle anpacken, geht es schnell."
+      },
+      {
+       "de": "herausnehmen",
+       "pos": "VERB",
+       "fr": "sortir, retirer",
+       "en": "to take out",
+       "ar": "يخرّج",
+       "exDe": "Nimm die Milch heraus."
+      },
+      {
+       "de": "übrig haben",
+       "pos": "VERB",
+       "fr": "avoir en trop",
+       "en": "to have left over",
+       "ar": "شايط عندو",
+       "exDe": "Ich habe noch Brot übrig."
+      },
+      {
+       "de": "hilflos",
+       "pos": "ADJECTIVE",
+       "fr": "désemparé",
+       "en": "helpless",
+       "ar": "عاجز",
+       "exDe": "Er sah mich hilflos an."
+      },
+      {
+       "de": "ehrenamtlich",
+       "pos": "ADJECTIVE",
+       "fr": "bénévole",
+       "en": "voluntary",
+       "ar": "متطوّع بلاش",
+       "exDe": "Sie arbeitet ehrenamtlich."
+      },
+      {
+       "de": "behindert",
+       "pos": "ADJECTIVE",
+       "fr": "handicapé",
+       "en": "disabled",
+       "ar": "معاق",
+       "exDe": "Mein Cousin ist behindert."
+      },
+      {
+       "de": "pensioniert",
+       "pos": "ADJECTIVE",
+       "fr": "retraité",
+       "en": "retired",
+       "ar": "متقاعد",
+       "exDe": "Mein Vater ist pensioniert."
+      },
+      {
+       "de": "tolerant",
+       "pos": "ADJECTIVE",
+       "fr": "tolérant",
+       "en": "tolerant",
+       "ar": "متسامح",
+       "exDe": "Meine Eltern sind sehr tolerant."
+      },
+      {
+       "de": "benachteiligt",
+       "pos": "ADJECTIVE",
+       "fr": "défavorisé",
+       "en": "disadvantaged",
+       "ar": "محروم",
+       "exDe": "Hier wird niemand benachteiligt."
+      },
+      {
+       "de": "ungerecht",
+       "pos": "ADJECTIVE",
+       "fr": "injuste",
+       "en": "unfair",
+       "ar": "ظالم",
+       "exDe": "Das finde ich ungerecht!"
+      },
+      {
+       "de": "sozial",
+       "pos": "ADJECTIVE",
+       "fr": "social",
+       "en": "social",
+       "ar": "اجتماعي",
+       "exDe": "Er hat einen sozialen Beruf."
+      },
+      {
+       "de": "wohlhabend",
+       "pos": "ADJECTIVE",
+       "fr": "aisé",
+       "en": "well-off",
+       "ar": "لاباس عليه",
+       "exDe": "Die Gegend ist wohlhabend."
+      }
+     ],
+     "practice": [
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "die Nachbarschaft",
+         {
+          "fr": "voisinage",
+          "en": "neighbourhood",
+          "ar": "جيرة"
+         }
+        ],
+        [
+         "ehrenamtlich",
+         {
+          "fr": "bénévole",
+          "en": "voluntary",
+          "ar": "متطوّع بلاش"
+         }
+        ],
+        [
+         "der Aushang",
+         {
+          "fr": "affiche, avis",
+          "en": "notice",
+          "ar": "إعلان معلّق"
+         }
+        ],
+        [
+         "das Ehrenamt",
+         {
+          "fr": "bénévolat",
+          "en": "voluntary work",
+          "ar": "تطوّع"
+         }
+        ],
+        [
+         "die Armut",
+         {
+          "fr": "pauvreté",
+          "en": "poverty",
+          "ar": "فقر"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "tolerieren",
+         {
+          "fr": "tolérer",
+          "en": "to tolerate",
+          "ar": "يتقبّل"
+         }
+        ],
+        [
+         "sich engagieren",
+         {
+          "fr": "s’engager",
+          "en": "to be involved",
+          "ar": "يتطوّع، يلتزم"
+         }
+        ],
+        [
+         "die Unterstützung",
+         {
+          "fr": "soutien",
+          "en": "support",
+          "ar": "مساندة"
+         }
+        ],
+        [
+         "die Spende",
+         {
+          "fr": "don",
+          "en": "donation",
+          "ar": "تبرّع"
+         }
+        ],
+        [
+         "respektieren",
+         {
+          "fr": "respecter",
+          "en": "to respect",
+          "ar": "يحترم"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "match",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Associe chaque mot à sa traduction.",
+        "en": "Match each word with its translation.",
+        "ar": "اربط كل كلمة بترجمتها."
+       },
+       "pairs": [
+        [
+         "wohlhabend",
+         {
+          "fr": "aisé",
+          "en": "well-off",
+          "ar": "لاباس عليه"
+         }
+        ],
+        [
+         "der Senior",
+         {
+          "fr": "personne âgée",
+          "en": "senior citizen",
+          "ar": "كبير في السن"
+         }
+        ],
+        [
+         "die Behinderung",
+         {
+          "fr": "handicap",
+          "en": "disability",
+          "ar": "إعاقة"
+         }
+        ],
+        [
+         "sozial",
+         {
+          "fr": "social",
+          "en": "social",
+          "ar": "اجتماعي"
+         }
+        ],
+        [
+         "betreuen",
+         {
+          "fr": "s’occuper de, encadrer",
+          "en": "to look after",
+          "ar": "يتلهى بـ"
+         }
+        ]
+       ],
+       "why": {
+        "fr": "Revois ces mots dans la liste de la leçon.",
+        "en": "Go over these words in the lesson’s word list.",
+        "ar": "عاود شوف الكلمات هاذي في قائمة الدرس."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Sie adoptierten ein ___. (orphelin)",
+        "en": "Sie adoptierten ein ___. (orphan)",
+        "ar": "Sie adoptierten ein ___. (يتيم)"
+       },
+       "ans": [
+        [
+         "Waisenkind"
+        ]
+       ],
+       "why": {
+        "fr": "das Waisenkind = orphelin. Sie adoptierten ein Waisenkind.",
+        "en": "das Waisenkind = orphan. Sie adoptierten ein Waisenkind.",
+        "ar": "das Waisenkind = يتيم. Sie adoptierten ein Waisenkind."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Die ___ hilft Kindern. (organisation)",
+        "en": "Die ___ hilft Kindern. (organisation)",
+        "ar": "Die ___ hilft Kindern. (منظّمة)"
+       },
+       "ans": [
+        [
+         "Organisation"
+        ]
+       ],
+       "why": {
+        "fr": "die Organisation = organisation. Die Organisation hilft Kindern.",
+        "en": "die Organisation = organisation. Die Organisation hilft Kindern.",
+        "ar": "die Organisation = منظّمة. Die Organisation hilft Kindern."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Das finde ich ___! (injuste)",
+        "en": "Das finde ich ___! (unfair)",
+        "ar": "Das finde ich ___! (ظالم)"
+       },
+       "ans": [
+        [
+         "ungerecht"
+        ]
+       ],
+       "why": {
+        "fr": "ungerecht = injuste. Das finde ich ungerecht!",
+        "en": "ungerecht = unfair. Das finde ich ungerecht!",
+        "ar": "ungerecht = ظالم. Das finde ich ungerecht!"
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Er sitzt im ___. (fauteuil roulant)",
+        "en": "Er sitzt im ___. (wheelchair)",
+        "ar": "Er sitzt im ___. (كرسي متحرّك)"
+       },
+       "ans": [
+        [
+         "Rollstuhl"
+        ]
+       ],
+       "why": {
+        "fr": "der Rollstuhl = fauteuil roulant. Er sitzt im Rollstuhl.",
+        "en": "der Rollstuhl = wheelchair. Er sitzt im Rollstuhl.",
+        "ar": "der Rollstuhl = كرسي متحرّك. Er sitzt im Rollstuhl."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Das ___ ist am Dienstag. (rencontre)",
+        "en": "Das ___ ist am Dienstag. (meeting)",
+        "ar": "Das ___ ist am Dienstag. (لقاء)"
+       },
+       "ans": [
+        [
+         "Treffen"
+        ]
+       ],
+       "why": {
+        "fr": "das Treffen = rencontre. Das Treffen ist am Dienstag.",
+        "en": "das Treffen = meeting. Das Treffen ist am Dienstag.",
+        "ar": "das Treffen = لقاء. Das Treffen ist am Dienstag."
+       }
+      },
+      {
+       "t": "fill",
+       "skill": "VOCABULARY",
+       "obj": 1,
+       "q": {
+        "fr": "Zusammenleben braucht ___. (tolérance)",
+        "en": "Zusammenleben braucht ___. (tolerance)",
+        "ar": "Zusammenleben braucht ___. (تسامح)"
+       },
+       "ans": [
+        [
+         "Toleranz"
+        ]
+       ],
+       "why": {
+        "fr": "die Toleranz = tolérance. Zusammenleben braucht Toleranz.",
+        "en": "die Toleranz = tolerance. Zusammenleben braucht Toleranz.",
+        "ar": "die Toleranz = تسامح. Zusammenleben braucht Toleranz."
+       }
+      },
+      {
+       "t": "short",
+       "skill": "WRITING",
+       "obj": 3,
+       "q": "In deinem Haus wohnt eine ältere Dame, die nicht mehr gut laufen kann. Schreib einen Aushang für die Nachbarn: Erklär die Situation, schlag vor, wie alle helfen können, und lade zu einem Treffen ein. (ca. 80 Wörter)",
+       "rubric": "Alle Punkte der Aufgabe sind beantwortet; passende Wörter aus der Lektion; verständliche Sätze mit Konnektoren; Anrede und Gruß, wenn es eine Nachricht ist.",
+       "why": {
+        "fr": "Relis : ai-je répondu à chaque point ? Le verbe est-il à la bonne place ?",
+        "en": "Reread: did I answer every point? Is the verb in the right place?",
+        "ar": "عاود اقرا: جاوبت على كل نقطة؟ الفعل في بلاصتو؟"
+       }
+      }
+     ],
+     "passages": [
+      {
+       "kind": "LISTENING",
+       "title": {
+        "fr": "Bénévole à la banque alimentaire",
+        "en": "Volunteering at the food bank",
+        "ar": "متطوّع في بنك الماكلة"
+       },
+       "text": "Interviewerin: Walid, du studierst Maschinenbau. Trotzdem stehst du jeden Samstag um sieben Uhr hier bei der Tafel. Warum tust du dir das an?\nWalid: Am Anfang aus Eigennutz, ehrlich gesagt! Ich war neu in Aachen und wollte Deutsch sprechen. An der Uni reden alle nur über Formeln.\nInterviewerin: Und was machst du hier genau?\nWalid: Wir holen bei Supermärkten Lebensmittel ab, die noch gut sind, aber nicht mehr verkauft werden. Dann sortieren wir aus und verteilen sie an Leute mit wenig Geld.\nInterviewerin: Wer kommt hierher?\nWalid: Alle möglichen Menschen. Rentner, Alleinerziehende, Studenten, Geflüchtete. Manche schämen sich beim ersten Mal. Deshalb mache ich immer einen kleinen Witz.\nInterviewerin: Gibt es ein Erlebnis, das du nicht vergisst?\nWalid: Ja. Eine alte Dame hat mir zum Geburtstag Socken gestrickt. Sie selbst hatte fast nichts. Da musste ich kurz an die frische Luft.\nInterviewerin: Was hat dir die Arbeit gebracht?\nWalid: Besseres Deutsch, zwölf neue Großeltern und ein Praktikum. Der Chef der Firma hilft nämlich auch hier, er packt jeden Samstag die Kartoffeln.\nInterviewerin: Und was rätst du anderen?\nWalid: Nicht lange überlegen, einfach vorbeikommen. Zwei Stunden im Monat hat jeder.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Warum begann Walid mit dem Ehrenamt?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Ich war neu in Aachen und wollte Deutsch sprechen. »",
+          "en": "In the text: “Ich war neu in Aachen und wollte Deutsch sprechen.”",
+          "ar": "في النص: «Ich war neu in Aachen und wollte Deutsch sprechen.»"
+         },
+         "opts": [
+          "weil seine Uni es verlangte",
+          "weil er Hunger hatte",
+          "um seine Sprache zu verbessern"
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Warum macht er Witze?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Manche schämen sich beim ersten Mal. Deshalb mache ich immer einen kleinen Witz. »",
+          "en": "In the text: “Manche schämen sich beim ersten Mal. Deshalb mache ich immer einen kleinen Witz.”",
+          "ar": "في النص: «Manche schämen sich beim ersten Mal. Deshalb mache ich immer einen kleinen Witz.»"
+         },
+         "opts": [
+          "weil er Komiker werden will",
+          "weil ihm langweilig ist",
+          "damit sich die Leute weniger schämen"
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Wie fand er sein Praktikum?",
+         "skill": "LISTENING",
+         "why": {
+          "fr": "Dans le texte : « Der Chef der Firma hilft nämlich auch hier »",
+          "en": "In the text: “Der Chef der Firma hilft nämlich auch hier”",
+          "ar": "في النص: «Der Chef der Firma hilft nämlich auch hier»"
+         },
+         "opts": [
+          "über die Universität",
+          "im Internet",
+          "über einen anderen Helfer"
+         ],
+         "ok": 2
+        }
+       ],
+       "voices": {
+        "Interviewerin": "f",
+        "Walid": "m"
+       },
+       "audio": "/audio/b1/zusammen-leben-und-helfen-1-0fdf3968.mp3"
+      },
+      {
+       "kind": "READING",
+       "title": {
+        "fr": "Le frigo au coin de la rue",
+        "en": "The fridge on the corner",
+        "ar": "الثلّاجة في راس النهج"
+       },
+       "text": "In einem Hinterhof in Leipzig steht ein Kühlschrank, den niemand abschließt. Jeder darf hineinlegen, was er übrig hat, und jeder darf herausnehmen, was er braucht. Kein Formular, keine Kontrolle, keine Fragen.\n\n„Fairteiler“ heißt das Prinzip, bundesweit gibt es mehrere Hundert davon. Den Leipziger Kühlschrank betreut die Krankenschwester Annika Rühl zusammen mit acht Freiwilligen. Täglich wird geputzt, einmal pro Woche gründlich. Erlaubt sind Brot, Obst, Gemüse und geschlossene Packungen; rohes Fleisch und Selbstgekochtes sind aus hygienischen Gründen verboten.\n\nNicht alle Nachbarn waren begeistert. Einer befürchtete Ratten, eine andere Lärm. Annika lud beide zum Putzdienst ein. Der Mann mit den Ratten kam tatsächlich und hat inzwischen den Schlüssel zum Putzschrank. Was sie am meisten überrascht? „Dass fast immer mehr drin ist als am Vortag.“ Wer nehme, bringe beim nächsten Mal oft etwas mit, und sei es nur ein Glas Marmelade. Elf Millionen Tonnen Lebensmittel landen in Deutschland jährlich im Müll. Ein Kühlschrank ändert daran nicht viel. „Aber er ändert den Hof“, sagt Annika.",
+       "q": [
+        {
+         "t": "mc",
+         "q": "Wer darf etwas aus dem Kühlschrank nehmen?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « und jeder darf herausnehmen, was er braucht. »",
+          "en": "In the text: “und jeder darf herausnehmen, was er braucht.”",
+          "ar": "في النص: «und jeder darf herausnehmen, was er braucht.»"
+         },
+         "opts": [
+          "alle",
+          "nur arme Menschen",
+          "nur Mitglieder"
+         ],
+         "ok": 0
+        },
+        {
+         "t": "mc",
+         "q": "Was darf man nicht hineinlegen?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « rohes Fleisch und Selbstgekochtes sind aus hygienischen Gründen verboten. »",
+          "en": "In the text: “rohes Fleisch und Selbstgekochtes sind aus hygienischen Gründen verboten.”",
+          "ar": "في النص: «rohes Fleisch und Selbstgekochtes sind aus hygienischen Gründen verboten.»"
+         },
+         "opts": [
+          "Brot",
+          "Obst",
+          "selbst gekochtes Essen"
+         ],
+         "ok": 2
+        },
+        {
+         "t": "mc",
+         "q": "Wie reagierte Annika auf die Kritik?",
+         "skill": "READING",
+         "why": {
+          "fr": "Dans le texte : « Annika lud beide zum Putzdienst ein. »",
+          "en": "In the text: “Annika lud beide zum Putzdienst ein.”",
+          "ar": "في النص: «Annika lud beide zum Putzdienst ein.»"
+         },
+         "opts": [
+          "Sie ging zur Polizei.",
+          "Sie schloss den Kühlschrank ab.",
+          "Sie bat die Nachbarn um Mitarbeit."
+         ],
+         "ok": 2
+        }
+       ]
+      }
+     ],
+     "check": {
+      "pass": 70,
+      "q": [
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « der Alleinerziehende » ?",
+         "en": "What does “der Alleinerziehende” mean?",
+         "ar": "شنوّة معناها «der Alleinerziehende»؟"
+        },
+        "opts": [
+         {
+          "fr": "personne âgée",
+          "en": "senior citizen",
+          "ar": "كبير في السن"
+         },
+         {
+          "fr": "pauvreté",
+          "en": "poverty",
+          "ar": "فقر"
+         },
+         {
+          "fr": "parent isolé",
+          "en": "single parent",
+          "ar": "يربّي وحدو"
+         },
+         {
+          "fr": "organisation",
+          "en": "organisation",
+          "ar": "منظّمة"
+         }
+        ],
+        "ok": 2,
+        "why": {
+         "fr": "der Alleinerziehende = parent isolé. Der Alleinerziehende hat wenig Zeit.",
+         "en": "der Alleinerziehende = single parent. Der Alleinerziehende hat wenig Zeit.",
+         "ar": "der Alleinerziehende = يربّي وحدو. Der Alleinerziehende hat wenig Zeit."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « adoptieren » ?",
+         "en": "What does “adoptieren” mean?",
+         "ar": "شنوّة معناها «adoptieren»؟"
+        },
+        "opts": [
+         {
+          "fr": "adopter",
+          "en": "to adopt",
+          "ar": "يتبنّى"
+         },
+         {
+          "fr": "sortir, retirer",
+          "en": "to take out",
+          "ar": "يخرّج"
+         },
+         {
+          "fr": "avoir en trop",
+          "en": "to have left over",
+          "ar": "شايط عندو"
+         },
+         {
+          "fr": "mettre la main à la pâte",
+          "en": "to lend a hand",
+          "ar": "يحطّ يدّو"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "adoptieren = adopter. Sie haben zwei Kinder adoptiert.",
+         "en": "adoptieren = to adopt. Sie haben zwei Kinder adoptiert.",
+         "ar": "adoptieren = يتبنّى. Sie haben zwei Kinder adoptiert."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « beitragen zu » ?",
+         "en": "What does “beitragen zu” mean?",
+         "ar": "شنوّة معناها «beitragen zu»؟"
+        },
+        "opts": [
+         {
+          "fr": "s’engager pour",
+          "en": "to stand up for",
+          "ar": "يدافع على"
+         },
+         {
+          "fr": "contribuer à",
+          "en": "to contribute to",
+          "ar": "يساهم في"
+         },
+         {
+          "fr": "avoir en trop",
+          "en": "to have left over",
+          "ar": "شايط عندو"
+         },
+         {
+          "fr": "inclure",
+          "en": "to involve",
+          "ar": "يشرّك"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "beitragen zu = contribuer à. Jeder kann dazu beitragen.",
+         "en": "beitragen zu = to contribute to. Jeder kann dazu beitragen.",
+         "ar": "beitragen zu = يساهم في. Jeder kann dazu beitragen."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « tolerant » ?",
+         "en": "What does “tolerant” mean?",
+         "ar": "شنوّة معناها «tolerant»؟"
+        },
+        "opts": [
+         {
+          "fr": "tolérant",
+          "en": "tolerant",
+          "ar": "متسامح"
+         },
+         {
+          "fr": "bénévole",
+          "en": "voluntary",
+          "ar": "متطوّع بلاش"
+         },
+         {
+          "fr": "aisé",
+          "en": "well-off",
+          "ar": "لاباس عليه"
+         },
+         {
+          "fr": "injuste",
+          "en": "unfair",
+          "ar": "ظالم"
+         }
+        ],
+        "ok": 0,
+        "why": {
+         "fr": "tolerant = tolérant. Meine Eltern sind sehr tolerant.",
+         "en": "tolerant = tolerant. Meine Eltern sind sehr tolerant.",
+         "ar": "tolerant = متسامح. Meine Eltern sind sehr tolerant."
+        }
+       },
+       {
+        "t": "mc",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Que veut dire « kämpfen » ?",
+         "en": "What does “kämpfen” mean?",
+         "ar": "شنوّة معناها «kämpfen»؟"
+        },
+        "opts": [
+         {
+          "fr": "avoir en trop",
+          "en": "to have left over",
+          "ar": "شايط عندو"
+         },
+         {
+          "fr": "se battre",
+          "en": "to fight",
+          "ar": "يكافح"
+         },
+         {
+          "fr": "s’engager",
+          "en": "to be involved",
+          "ar": "يتطوّع، يلتزم"
+         },
+         {
+          "fr": "contribuer à",
+          "en": "to contribute to",
+          "ar": "يساهم في"
+         }
+        ],
+        "ok": 1,
+        "why": {
+         "fr": "kämpfen = se battre. Sie kämpft gegen die Krankheit.",
+         "en": "kämpfen = to fight. Sie kämpft gegen die Krankheit.",
+         "ar": "kämpfen = يكافح. Sie kämpft gegen die Krankheit."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Hier wird niemand ___. (défavorisé)",
+         "en": "Hier wird niemand ___. (disadvantaged)",
+         "ar": "Hier wird niemand ___. (محروم)"
+        },
+        "ans": [
+         [
+          "benachteiligt"
+         ]
+        ],
+        "why": {
+         "fr": "benachteiligt = défavorisé. Hier wird niemand benachteiligt.",
+         "en": "benachteiligt = disadvantaged. Hier wird niemand benachteiligt.",
+         "ar": "benachteiligt = محروم. Hier wird niemand benachteiligt."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Sie kämpft für ___. (justice)",
+         "en": "Sie kämpft für ___. (justice)",
+         "ar": "Sie kämpft für ___. (عدل)"
+        },
+        "ans": [
+         [
+          "Gerechtigkeit"
+         ]
+        ],
+        "why": {
+         "fr": "die Gerechtigkeit = justice. Sie kämpft für Gerechtigkeit.",
+         "en": "die Gerechtigkeit = justice. Sie kämpft für Gerechtigkeit.",
+         "ar": "die Gerechtigkeit = عدل. Sie kämpft für Gerechtigkeit."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Meine Mutter ist mein ___. (modèle (à suivre))",
+         "en": "Meine Mutter ist mein ___. (role model)",
+         "ar": "Meine Mutter ist mein ___. (قدوة)"
+        },
+        "ans": [
+         [
+          "Vorbild"
+         ]
+        ],
+        "why": {
+         "fr": "das Vorbild = modèle (à suivre). Meine Mutter ist mein Vorbild.",
+         "en": "das Vorbild = role model. Meine Mutter ist mein Vorbild.",
+         "ar": "das Vorbild = قدوة. Meine Mutter ist mein Vorbild."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Er sah mich ___ an. (désemparé)",
+         "en": "Er sah mich ___ an. (helpless)",
+         "ar": "Er sah mich ___ an. (عاجز)"
+        },
+        "ans": [
+         [
+          "hilflos"
+         ]
+        ],
+        "why": {
+         "fr": "hilflos = désemparé. Er sah mich hilflos an.",
+         "en": "hilflos = helpless. Er sah mich hilflos an.",
+         "ar": "hilflos = عاجز. Er sah mich hilflos an."
+        }
+       },
+       {
+        "t": "fill",
+        "skill": "VOCABULARY",
+        "obj": 1,
+        "q": {
+         "fr": "Wir brauchen eine faire ___. (règlement, règle)",
+         "en": "Wir brauchen eine faire ___. (arrangement, rule)",
+         "ar": "Wir brauchen eine faire ___. (ترتيب، قاعدة)"
+        },
+        "ans": [
+         [
+          "Regelung"
+         ]
+        ],
+        "why": {
+         "fr": "die Regelung = règlement, règle. Wir brauchen eine faire Regelung.",
+         "en": "die Regelung = arrangement, rule. Wir brauchen eine faire Regelung.",
+         "ar": "die Regelung = ترتيب، قاعدة. Wir brauchen eine faire Regelung."
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -232,6 +232,30 @@ export interface ExerciseOption {
   side: 'LEFT' | 'RIGHT' | null;
 }
 
+/** Listening clip or reading text shared by several questions. */
+export interface Passage {
+  id: string;
+  kind: 'LISTENING' | 'READING';
+  title: string;
+  /** Null for a listening clip inside a check (no transcript before submitting). */
+  text: string | null;
+  audioUrl: string | null;
+}
+
+/** A word taught by a lesson. */
+export interface LessonWord {
+  id: string;
+  german: string;
+  article: 'der' | 'die' | 'das' | null;
+  plural: string | null;
+  partOfSpeech: string;
+  translationFr: string;
+  translationAr: string | null;
+  translationEn: string | null;
+  exampleDe: string | null;
+  exampleTranslation: string | null;
+}
+
 export interface Exercise {
   id: string;
   type: ExerciseType;
@@ -244,6 +268,7 @@ export interface Exercise {
   options: ExerciseOption[];
   blankCount: number | null;
   lastAnswer: { result: AnswerResult; answeredAt: string } | null;
+  passage?: Passage | null;
 }
 
 export type AnswerResult = 'CORRECT' | 'INCORRECT' | 'PARTIAL' | 'PENDING_REVIEW';
@@ -496,4 +521,9 @@ export interface TutorExchange {
   tutor: TutorMessage;
   truncated: boolean;
   remainingToday: number;
+}
+
+export interface ExerciseReview {
+  due: number;
+  exercises: Exercise[];
 }

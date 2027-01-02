@@ -150,6 +150,22 @@
 
       @if (!inSession()) {
         <div class="st-grid rev-grid">
+          <section class="dp-card st-card" aria-labelledby="rev-mix">
+            <h2 id="rev-mix" class="st-card__title">
+              <dp-icon name="rotate-ccw" [size]="18" />{{ i18n.t('mix.title') }}
+            </h2>
+            <p class="dp-muted m-0">{{ i18n.t('mix.lede') }}</p>
+            @if (mixDue(); as n) {
+              <p class="m-0">
+                <strong>{{ i18n.t('mix.due', { n }) }}</strong>
+              </p>
+              <a dpButton routerLink="/app/revision/questions" icon="play">{{
+                i18n.t('mix.start')
+              }}</a>
+            } @else if (mixDue() === 0) {
+              <p class="m-0">{{ i18n.t('mix.empty.body') }}</p>
+            }
+          </section>
           <section class="dp-card st-card" aria-labelledby="rev-weak">
             <h2 id="rev-weak" class="st-card__title">
               <dp-icon name="target" [size]="18" />{{ i18n.t('dash.weak.title') }}

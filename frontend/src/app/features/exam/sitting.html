@@ -1,0 +1,198 @@
+<div class="dp-container st-page">
+  <dp-page-state [loading]="page.loading() && !s()" [error]="page.error()" [hasData]="!!s()" (retry)="page.reload()">
+    @if (s(); as x) {
+      <header class="st-head">
+        <div>
+          <p class="dp-eyebrow"><a routerLink="/app/exams">{{ x.title[i18n.locale()] }}</a></p>
+          <h1 class="dp-h1"><dp-icon [name]="icons[x.skill]" [size]="26" /> {{ i18n.t($any('mock.skill.' + x.skill)) }}</h1>
+        </div>
+      </header>
+
+      @if (running() && !speaking()) {
+        <div class="mx-bar">
+          <span class="mx-time" [class.is-low]="(left() ?? 0) < 300" role="timer" [attr.aria-label]="i18n.t('mock.timeLeft')">
+            <dp-icon name="timer" [size]="20" />{{ clock() }}
+          </span>
+          <span class="pr-muted">{{ i18n.t('mock.answered', { n: answered(), max: total() }) }}</span>
+          <button dpButton size="sm" type="button" icon="send" [loading]="busy()" (click)="askSubmit()">{{ i18n.t('mock.submit') }}</button>
+          @if (confirming()) {
+            <div class="pr-row" role="alertdialog" [attr.aria-label]="i18n.t('mock.submit')">
+              <span>{{ i18n.t('mock.unanswered', { n: total() - answered() }) }}</span>
+              <button dpButton size="sm" type="button" variant="danger" (click)="submit()">{{ i18n.t('mock.submitAnyway') }}</button>
+              <button dpButton size="sm" type="button" variant="ghost" (click)="confirming.set(false)">{{ i18n.t('mock.keepWorking') }}</button>
+            </div>
+          }
+        </div>
+      } @else if (x.state === 'DONE') {
+        <div class="dp-card pr-panel">
+          <div class="pr-score">
+            <dp-progress-ring [value]="x.score ?? 0" [size]="96" [tone]="x.passed ? 'success' : 'primary'" [label]="i18n.t('writing.score')">
+              <strong class="dp-num text-xl">{{ x.score }}</strong>
+            </dp-progress-ring>
+            <div class="grid gap-2">
+              @if (x.correct !== undefined) { <strong>{{ i18n.t('mock.result', { n: x.correct, max: x.questions! }) }}</strong> }
+              <span>{{ i18n.t(x.passed ? 'mock.passed' : 'mock.failed') }}</span>
+              @if (x.selfAssessed) { <span class="pr-muted">{{ i18n.t('mock.by.SELF') }}</span> }
+            </div>
+          </div>
+          <div class="pr-row"><a dpButton variant="secondary" routerLink="/app/exams">{{ i18n.t('mock.title') }}</a></div>
+        </div>
+      } @else {
+        <p class="pr-notice" role="status"><dp-icon name="info" [size]="18" />{{ i18n.t(speaking() ? 'mock.readySpeaking' : 'mock.grading') }}</p>
+      }
+
+      <div class="pr-chips" role="tablist">
+        @for (p of x.parts; track $index) {
+          <button type="button" role="tab" class="pr-chip" [attr.aria-selected]="part() === $index" [class.is-active]="part() === $index" (click)="go($index)">
+            {{ objective() ? p.title : $index + 1 }}
+            @if (x.evaluations[$index]; as e) { · {{ e.percent }} % }
+          </button>
+        }
+      </div>
+
+      @if (running() && x.skill === 'HOEREN') {
+        <audio #player preload="none" (timeupdate)="progress(player)" (ended)="playing.set(null)" (error)="audioFailed()"></audio>
+      }
+
+      @if (current(); as p) {
+        <section class="dp-card pr-panel mx-part">
+          <h2 class="dp-h3" dir="ltr" lang="de">{{ p.title }}</h2>
+          <p class="mx-instructions" dir="ltr" lang="de">{{ p.instructions }}</p>
+
+          @if (objective()) {
+            @if (p.options && p.options[0].text) {
+              <ul class="mx-key pr-passage" dir="ltr" lang="de">
+                @for (o of p.options; track o.key) { <li><b>{{ o.key }}</b><span>{{ o.text }}</span></li> }
+              </ul>
+            }
+            @for (b of p.blocks; track b; let bi = $index) {
+              <div class="mx-block" [class.is-split]="!p.plays && b.text">
+                @if (p.plays) {
+                  @if (running()) {
+                    <div class="mx-player">
+                      <button dpButton type="button" icon="play" [disabled]="!!playing() || playsLeft(p, bi) === 0" (click)="play(p, bi, b)">
+                        {{ i18n.t('mock.listen') }}<span class="dp-sr-only"> {{ b.title }}</span>
+                      </button>
+                      <strong dir="ltr" lang="de">{{ b.title }}</strong>
+                      @if (playing() === 'play-' + part() + '-' + bi) {
+                        <div class="pr-meter" role="progressbar" [attr.aria-valuenow]="played()" [attr.aria-label]="i18n.t('mock.playing')"><span [style.width.%]="played()"></span></div>
+                      } @else {
+                        <span class="pr-muted">{{ playsLeft(p, bi) ? i18n.t('mock.playsLeft', { n: playsLeft(p, bi) }) : i18n.t('mock.noPlays') }}</span>
+                      }
+                    </div>
+                  } @else {
+                    <dp-passage [passage]="transcript(b)" />
+                  }
+                } @else {
+                  <article class="pr-passage mx-text" dir="ltr" lang="de"><h3>{{ b.title }}</h3>{{ '\n' + b.text }}</article>
+                }
+                <div class="mx-questions">
+                  @for (it of questionsOf(p, bi); track it.key) {
+                    <div class="pr-question" role="radiogroup" [attr.aria-labelledby]="'q' + it.key">
+                      <p class="pr-question__text" [id]="'q' + it.key" dir="ltr" lang="de">{{ it.n }}. {{ it.q.question }}</p>
+                      <div [class]="it.q.options ? 'pr-options' : 'pr-chips'" dir="ltr" lang="de">
+                        @for (o of it.q.options ?? p.options ?? []; track o.key) {
+                          <button type="button" role="radio" [class]="it.q.options ? 'pr-option' : 'pr-chip'"
+                                  [attr.aria-checked]="answers()[it.key] === o.key" [disabled]="!running()"
+                                  [class.is-selected]="running() && answers()[it.key] === o.key" [class.is-active]="running() && answers()[it.key] === o.key"
+                                  [class.mx-right]="right(it.q, o.key)" [class.mx-wrong]="wrong(it.q, it.key, o.key)"
+                                  (click)="set(it.key, o.key)">
+                            @if (it.q.options) { <b>{{ o.key }}</b> {{ o.text }} } @else { {{ o.key }} }
+                          </button>
+                        }
+                      </div>
+                      @if (it.q.answer) {
+                        @if (!answers()[it.key]) { <p class="pr-feedback">{{ i18n.t('mock.noAnswer') }}</p> }
+                        <p class="pr-feedback">{{ i18n.t('mock.rightAnswer', { a: it.q.answer }) }}</p>
+                        <blockquote class="mx-evidence" dir="ltr" lang="de">{{ it.q.evidence }}</blockquote>
+                      }
+                    </div>
+                  }
+                </div>
+              </div>
+            }
+          } @else {
+            @if (x.skill === 'SCHREIBEN') {
+              @if (running()) {
+                <textarea class="dp-textarea pr-textarea" lang="de" dir="ltr" spellcheck="false" maxlength="2500" [attr.aria-label]="p.title"
+                          [ngModel]="answers()['text-' + part()] ?? ''" (ngModelChange)="set('text-' + part(), $event)"></textarea>
+                <span class="pr-muted">{{ i18n.t('mock.words', { n: words(answers()['text-' + part()]), max: p.words! }) }}</span>
+              } @else if (answers()['text-' + part()]) {
+                <div class="mx-model">
+                  <span class="pr-muted">{{ i18n.t('mock.yourText') }} · {{ i18n.t('mock.words', { n: words(answers()['text-' + part()]), max: p.words! }) }}</span>
+                  <p class="mx-text" dir="ltr" lang="de">{{ answers()['text-' + part()] }}</p>
+                </div>
+              }
+            }
+
+            @if (evaluation(); as e) { <dp-part-feedback [evaluation]="e" [max]="p.points!" /> }
+
+            @if ((speaking() || !running()) && (!evaluation() || evaluation()!.by === 'SELF')) {
+              @if (!aiReady()) {
+                <p class="pr-notice pr-notice--warn" role="status"><dp-icon name="info" [size]="18" />{{ i18n.t('mock.aiOff') }}</p>
+              }
+              @if (speaking()) {
+                @if (recorder.recording()) {
+                  <div class="grid gap-2" aria-live="polite">
+                    <span>{{ i18n.t('speaking.recording', { s: recorder.seconds(), max: p.seconds! }) }}</span>
+                    <div class="pr-meter" aria-hidden="true"><span [style.width.%]="recorder.level() * 100"></span></div>
+                  </div>
+                  <div class="pr-row"><button dpButton type="button" variant="danger" icon="square" (click)="stop()">{{ i18n.t('speaking.stop') }}</button></div>
+                } @else {
+                  <span class="pr-muted">{{ i18n.t('mock.speakTime', { n: p.seconds! }) }}</span>
+                  @if (!canRecord) { <p class="pr-notice pr-notice--warn">{{ i18n.t('speaking.unsupported') }}</p> }
+                  @if (playback(); as url) {
+                    <label class="grid gap-2"><span class="pr-muted">{{ i18n.t('speaking.listenBack') }}</span><audio controls [src]="url"></audio></label>
+                  }
+                  <div class="pr-row">
+                    <button dpButton type="button" icon="mic" [variant]="wav() ? 'ghost' : 'primary'" [disabled]="!canRecord || busy()" (click)="record()">
+                      {{ i18n.t(wav() ? 'speaking.retry' : 'speaking.record') }}
+                    </button>
+                    @if (wav()) {
+                      <button dpButton type="button" icon="sparkles" [loading]="busy()" [disabled]="!aiReady()" (click)="gradeSpeaking()">{{ i18n.t('mock.gradeAi') }}</button>
+                    }
+                    @if (!evaluation()) {
+                      <button dpButton type="button" variant="secondary" [disabled]="busy()" (click)="openSelf()">{{ i18n.t('mock.gradeSelf') }}</button>
+                    }
+                  </div>
+                  <p class="pr-muted m-0"><dp-icon name="lock" [size]="14" /> {{ i18n.t('speaking.privacy') }}</p>
+                }
+              } @else {
+                <div class="pr-row">
+                  <button dpButton type="button" icon="sparkles" [loading]="busy()" [disabled]="!aiReady()" (click)="gradeWriting()">{{ i18n.t('mock.gradeAi') }}</button>
+                  @if (!evaluation()) {
+                    <button dpButton type="button" variant="secondary" [disabled]="busy()" (click)="openSelf()">{{ i18n.t('mock.gradeSelf') }}</button>
+                  }
+                </div>
+              }
+            }
+
+            @if (selfOpen() ? model() : p.model; as m) {
+              <div class="mx-model">
+                <span class="pr-muted">{{ i18n.t('mock.model') }}</span>
+                @for (line of m; track $index) { <p dir="ltr" lang="de">{{ line }}</p> }
+              </div>
+            }
+            @if (selfOpen() && model()) {
+              <form class="mx-criteria" (ngSubmit)="gradeMyself()">
+                <p class="m-0">{{ i18n.t('mock.selfHelp') }}</p>
+                @for (c of criteria; track c; let i = $index) {
+                  <label>{{ i18n.t(c) }}
+                    <select class="dp-input" [name]="c" [ngModel]="selfScores()[i]" (ngModelChange)="mark(i, $event)">
+                      @for (n of marks; track n) { <option [ngValue]="n">{{ n }} / 5</option> }
+                    </select>
+                  </label>
+                }
+                <div class="pr-row"><button dpButton type="submit" icon="check" [loading]="busy()">{{ i18n.t('mock.selfSave') }}</button></div>
+              </form>
+            }
+          }
+        </section>
+        <div class="pr-row pr-row--between">
+          <button dpButton type="button" variant="ghost" icon="chevron-left" [disabled]="part() === 0" (click)="go(part() - 1)">{{ i18n.t('mock.previous') }}</button>
+          <button dpButton type="button" variant="ghost" trailingIcon="chevron-right" [disabled]="part() === x.parts.length - 1" (click)="go(part() + 1)">{{ i18n.t('mock.next') }}</button>
+        </div>
+      }
+    }
+  </dp-page-state>
+</div>

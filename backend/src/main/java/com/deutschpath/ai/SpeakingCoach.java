@@ -27,7 +27,7 @@ public class SpeakingCoach {
   static final List<String> QUALITY = List.of("GOOD", "NOISY", "TOO_QUIET", "NO_SPEECH", "NOT_GERMAN");
   static final List<String> PRONUNCIATION_TAGS =
       List.of("pronunciation_vowels", "pronunciation_consonants", "pronunciation_stress", "none");
-  static final int MAX_BYTES = 4 * 1024 * 1024;
+  public static final int MAX_BYTES = 4 * 1024 * 1024;
 
   public record Task(String id, String level, String mode, String prompt, String targetText, Map<String, String> hint) {}
 
@@ -130,6 +130,19 @@ public class SpeakingCoach {
   public Feedback evaluate(UUID userId, String taskId, byte[] audio, String explainIn) {
     Task task = TASKS.stream().filter(t -> t.id().equals(taskId)).findFirst()
         .orElseThrow(() -> ApiException.badRequest("UNKNOWN_TASK", "Choose a speaking task."));
+    return evaluate(userId, task, audio, explainIn, null, props.limits().maxRecordingSeconds());
+  }
+
+  /** A mock exam answer: judged against the level of the exam; each task has its own time. */
+  public Feedback evaluateExam(
+      UUID userId, String task, String examCefr, int maxSeconds, byte[] audio, String explainIn) {
+    return evaluate(userId, new Task("exam", examCefr, "ANSWER",
+        task + "\n(Mock exam. The student speaks alone; an exam partner is only imagined.)", null, Map.of()),
+        audio, explainIn, examCefr, maxSeconds);
+  }
+
+  private Feedback evaluate(
+      UUID userId, Task task, byte[] audio, String explainIn, String examCefr, int maxSeconds) {
     if (audio == null || audio.length == 0) throw ApiException.badRequest("EMPTY_AUDIO", "Record your answer first.");
     if (audio.length > MAX_BYTES) throw ApiException.badRequest("AUDIO_TOO_LARGE", "The recording is too large.");
     WavAudio wav;
@@ -139,7 +152,7 @@ public class SpeakingCoach {
       throw ApiException.badRequest("INVALID_AUDIO", "The recording format is not supported.");
     }
     if (wav.seconds() < 1.0) throw ApiException.badRequest("AUDIO_TOO_SHORT", "The recording is too short.");
-    if (wav.seconds() > props.limits().maxRecordingSeconds() + 0.5) {
+    if (wav.seconds() > maxSeconds + 0.5) {
       throw ApiException.badRequest("AUDIO_TOO_LONG", "The recording is too long.");
     }
     int seconds = (int) Math.ceil(wav.seconds());
@@ -150,7 +163,9 @@ public class SpeakingCoach {
     StudentLevels.Learner learner = levels.learner(userId);
     String lang = StudentLevels.languageCode(explainIn, learner);
     String input =
-        "Student CEFR level: " + learner.cefr() + "\n"
+        (examCefr != null
+                ? "Expected CEFR level (judge against it): " + examCefr + "\n"
+                : "Student CEFR level: " + learner.cefr() + "\n")
             + "Explanation language: " + StudentLevels.explanationLanguage(lang, learner) + "\n"
             + "Task type: " + task.mode() + " (task level " + task.level() + ")\n"
             + "Task: " + task.prompt() + "\n"
@@ -158,7 +173,7 @@ public class SpeakingCoach {
             + "The recording follows.";
     Feedback raw = gateway.call(userId, AiFeature.SPEAKING,
         new StructuredAi.Request(StructuredAi.Tier.STANDARD, INSTRUCTIONS, input,
-            List.of(new StructuredAi.Media("audio/wav", audio)), schema(), 1500),
+            List.of(new StructuredAi.Media("audio/wav", audio)), schema(), examCefr != null ? 2800 : 1500),
         seconds, n -> validate(n, "READ".equals(task.mode()), wav.seconds())).value();
 
     if (raw.score() != null) {
